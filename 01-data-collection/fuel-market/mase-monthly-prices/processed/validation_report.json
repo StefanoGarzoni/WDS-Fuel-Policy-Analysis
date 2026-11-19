@@ -1,0 +1,233 @@
+{
+  "status": "study_window_validated_with_historical_warnings",
+  "generated_at_utc": "2026-11-19T19:31:48.961539+00:00",
+  "source_file": "prezzi_carburanti_mensili_dati_completi_dal_1996_a_20261118.json",
+  "source_sha256": "6e8a0b94197409f92bda62aeb7c2ff4ad58a78847c89c1f32613216ecd5c4f79",
+  "source_row_count": 3234,
+  "source_product_counts": {
+    "12: Metano": 48,
+    "13: GNL": 48,
+    "1: Benzina": 523,
+    "2: Gasolio auto": 523,
+    "3: Gasolio riscaldamento": 523,
+    "5: GPL": 523,
+    "6: O.C. fluido BTZ": 523,
+    "8: O.C. denso BTZ": 523
+  },
+  "exported_monthly_petrol_diesel_rows": 740,
+  "excluded_from_export": {
+    "other_products_monthly": 1550,
+    "annual_or_quarterly_summaries": 944
+  },
+  "study_window": {
+    "start_year": 2019,
+    "end_year": 2025,
+    "expected_rows": 168,
+    "actual_rows": 168,
+    "missing_months": [],
+    "arithmetic_anomalies": []
+  },
+  "monthly_rows_by_year_and_fuel": {
+    "1996": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "1997": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "1998": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "1999": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2000": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2001": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2002": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2003": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2004": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2005": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2006": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2007": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2008": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2009": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2010": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2011": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2012": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2013": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2014": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2015": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2016": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2017": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2018": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2019": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2020": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2021": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2022": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2023": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2024": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2025": {
+      "diesel": 12,
+      "petrol": 12
+    },
+    "2026": {
+      "diesel": 10,
+      "petrol": 10
+    }
+  },
+  "whole_source_arithmetic_tolerance_eur_per_1000l": "0.05",
+  "whole_source_arithmetic_anomalies": [
+    {
+      "year": 2002,
+      "period_code": 1,
+      "product_code": 1,
+      "product_name": "Benzina",
+      "difference_original_eur_per_1000l": "-0.14"
+    },
+    {
+      "year": 2013,
+      "period_code": 4,
+      "product_code": 6,
+      "product_name": "O.C. fluido BTZ",
+      "difference_original_eur_per_1000l": "-236.10"
+    },
+    {
+      "year": 2013,
+      "period_code": 5,
+      "product_code": 6,
+      "product_name": "O.C. fluido BTZ",
+      "difference_original_eur_per_1000l": "-125.63"
+    },
+    {
+      "year": 2013,
+      "period_code": 13,
+      "product_code": 6,
+      "product_name": "O.C. fluido BTZ",
+      "difference_original_eur_per_1000l": "-22.32"
+    }
+  ],
+  "applied_verified_corrections": [
+    {
+      "id": "MASE-2002-01-PETROL-NETTO",
+      "key": [
+        2002,
+        1,
+        1
+      ],
+      "field": "NETTO",
+      "original": "285.3",
+      "corrected": "285.16",
+      "evidence_url": "https://documenti.camera.it/_dati/leg14/lavori/documentiparlamentari/indiceetesti/011/003v3/INTERO.pdf"
+    }
+  ],
+  "unresolved_source_discrepancies": [
+    {
+      "year": 2013,
+      "period_code": 4,
+      "product_code": 6,
+      "product_name": "O.C. fluido BTZ",
+      "difference_original_eur_per_1000l": "-236.10"
+    },
+    {
+      "year": 2013,
+      "period_code": 5,
+      "product_code": 6,
+      "product_name": "O.C. fluido BTZ",
+      "difference_original_eur_per_1000l": "-125.63"
+    },
+    {
+      "year": 2013,
+      "period_code": 13,
+      "product_code": 6,
+      "product_name": "O.C. fluido BTZ",
+      "difference_original_eur_per_1000l": "-22.32"
+    }
+  ],
+  "correction_manifest_name": "corrections.json",
+  "notes": [
+    "Raw source is preserved; only independently verified manifest corrections are applied to derived exports.",
+    "MASE original numeric values are divided by 1000 to obtain EUR/litre.",
+    "Source month codes 13-17 are summaries, excluded from monthly exports.",
+    "2026 is partial; only the completed 2019-2025 window is used for the core study.",
+    "Monthly values must not be mixed with weekly observations as if independent.",
+    "No SQL database writes occur in this pipeline."
+  ]
+}
