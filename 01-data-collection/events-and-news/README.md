@@ -8,14 +8,16 @@ A dated evidence layer for policies, public statements, supply shocks and energy
 
 Every row opens a dataset README with its **official source link, contents, field definitions, processing logic and discrepancy register**.
 
-| Dataset directory | External source | Data / use | Grain |
-| --- | --- | --- | --- |
-| [`policy-timeline/`](./policy-timeline/README.md) | [Normattiva/Gazzetta policy event ledger](https://www.normattiva.it/) | Verified primary legal event dates, scopes and amendments. | Event-based |
-| [`geopolitical-news/`](./geopolitical-news/README.md) | [Geopolitical event registry](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/) | Sanctions, supply disruptions and international events around price shocks. | Event-based |
-| [`gdelt-news/`](./gdelt-news/README.md) | [GDELT 2.0 global news events](https://www.gdeltproject.org/data.html) | News metadata, event terms, coverage/tone and country. | 15-minute updates / event feed |
-| [`official-press/`](./official-press/README.md) | [Italian government and EU press releases](https://www.mimit.gov.it/it/notizie-stampa) | Announcements, official statements, press conferences, legislative explanations. | Publication date |
-| [`opec-decisions/`](./opec-decisions/README.md) | [OPEC production decisions and communications](https://www.opec.org/) | Oil supply decisions and expectations affecting Brent, refinery feedstock. | Announcements / monthly |
-| [`eu-sanctions/`](./eu-sanctions/README.md) | [EU energy-sanctions and policy communications](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/) | EU-wide restrictions on Russian energy trade, dates and scope. | Event-based |
+| Dataset directory | External source | Data / use | Grain | Status |
+| --- | --- | --- | --- | --- |
+| [`policy-timeline/`](./policy-timeline/README.md) | [Normattiva/Gazzetta policy event ledger](https://www.normattiva.it/) | Verified primary legal event dates, scopes and amendments. | Event-based | S02 · Catalogued |
+| [`geopolitical-news/`](./geopolitical-news/README.md) | [Geopolitical event registry](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/) | Sanctions, supply disruptions and international events around price shocks. | Event-based | S02 · Catalogued |
+| [`gdelt-news/`](./gdelt-news/README.md) | [GDELT 2.0 global news events](https://www.gdeltproject.org/data.html) | News metadata, event terms, coverage/tone and country. | 15-minute updates / event feed | S02 · Catalogued |
+| [`official-press/`](./official-press/README.md) | [Italian government and EU press releases](https://www.mimit.gov.it/it/notizie-stampa) | Announcements, official statements, press conferences, legislative explanations. | Publication date | S02 · Catalogued |
+| [`opec-decisions/`](./opec-decisions/README.md) | [OPEC production decisions and communications](https://www.opec.org/) | Oil supply decisions and expectations affecting Brent, refinery feedstock. | Announcements / monthly | S02 · Catalogued |
+| [`eu-sanctions/`](./eu-sanctions/README.md) | [EU energy-sanctions and policy communications](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/) | EU-wide restrictions on Russian energy trade, dates and scope. | Event-based | S02 · Catalogued |
+
+Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
 ## What each child directory contains
 

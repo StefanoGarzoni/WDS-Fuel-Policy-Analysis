@@ -8,18 +8,20 @@ Vehicle adoption and charging infrastructure, including the relative cost of dri
 
 Every row opens a dataset README with its **official source link, contents, field definitions, processing logic and discrepancy register**.
 
-| Dataset directory | External source | Data / use | Grain |
-| --- | --- | --- | --- |
-| [`ev-registrations/`](./ev-registrations/README.md) | [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/) | BEV/PHEV sales and sales share as market adoption indicator. | Monthly; country coverage varies |
-| [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | Italy registrations by powertrain and total market denominator. | Monthly |
-| [`aci-fleet/`](./aci-fleet/README.md) | [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | EV fleet stock and vehicle emission classes by geography. | Annual / province |
-| [`charging-infrastructure/`](./charging-infrastructure/README.md) | [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) | Public charging points and installed power, fast vs slow. | Time coverage varies |
-| [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | Regional and city-level EV charging distribution, coverage and spatial measures. | Annual/report snapshots |
-| [`eurostat-charging/`](./eurostat-charging/README.md) | [Eurostat annual charging infrastructure](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) | Comparable EU national public recharging points/pools and power output. | Annual; 2019–2025 |
-| [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat household electricity tariffs](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | Relative running-cost comparison for EV versus internal combustion. | Half-yearly |
-| [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | Current public charging prices and fee differences. | Monthly reports (since 2025) |
-| [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | EV sales/stock, charging rollout, energy and oil displacement estimates. | Annual, indicators vary |
-| [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | EV versus ICE purchase cost, model availability and battery-cost trends. | Annual/selected markets |
+| Dataset directory | External source | Data / use | Grain | Status |
+| --- | --- | --- | --- | --- |
+| [`ev-registrations/`](./ev-registrations/README.md) | [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/) | BEV/PHEV sales and sales share as market adoption indicator. | Monthly; country coverage varies | S02 · Catalogued |
+| [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | Italy registrations by powertrain and total market denominator. | Monthly | S02 · Catalogued |
+| [`aci-fleet/`](./aci-fleet/README.md) | [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | EV fleet stock and vehicle emission classes by geography. | Annual / province | S02 · Catalogued |
+| [`charging-infrastructure/`](./charging-infrastructure/README.md) | [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) | Public charging points and installed power, fast vs slow. | Time coverage varies | S02 · Catalogued |
+| [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | Regional and city-level EV charging distribution, coverage and spatial measures. | Annual/report snapshots | S02 · Catalogued |
+| [`eurostat-charging/`](./eurostat-charging/README.md) | [Eurostat annual charging infrastructure](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) | Comparable EU national public recharging points/pools and power output. | Annual; 2019–2025 | S02 · Catalogued |
+| [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat household electricity tariffs](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | Relative running-cost comparison for EV versus internal combustion. | Half-yearly | S02 · Catalogued |
+| [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | Current public charging prices and fee differences. | Monthly reports (since 2025) | S02 · Catalogued |
+| [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | EV sales/stock, charging rollout, energy and oil displacement estimates. | Annual, indicators vary | S02 · Catalogued |
+| [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | EV versus ICE purchase cost, model availability and battery-cost trends. | Annual/selected markets | S02 · Catalogued |
+
+Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
 ## What each child directory contains
 

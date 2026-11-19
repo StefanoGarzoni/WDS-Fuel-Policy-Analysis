@@ -15,6 +15,35 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 
 [Data collection reference notebook](resources/README.md) · [Python requirements](requirements.txt) · [Repository conventions](../CONTRIBUTING.md)
 
+## Standard dataset lifecycle
+
+Every source folder follows the same nine-stage process. The [category catalogs](#categories-and-what-is-beneath-each-one) report the **latest stage evidenced by versioned artifacts**, not an automatic declaration that every possible source-quality issue is resolved.
+
+| Stage | Name | Procedure | Evidence / output |
+| --- | --- | --- | --- |
+| **S01** | **Requirements Definition** | Define research questions, variables, geography, period, target grain and required accuracy. | Source requirements in the dataset README. |
+| **S02** | **Source Discovery & Assessment** | Find candidate providers; assess relevance, historical coverage, authority, license and acquisition method. | Selected sources and official URLs. |
+| **S03** | **Data Acquisition** | Retrieve via download/API/permitted scraping; preserve original files, version, retrieval time and checksum. | Immutable `raw/` snapshots. |
+| **S04** | **Data Profiling** | Inspect fields, formats, types, units, distributions, completeness, date coverage and source revisions. | Schema profile and transformation plan. |
+| **S05** | **Data Quality & Verification** | Check duplicates, gaps, outliers, cross-source consistency and arithmetic; research anomalies independently and record the decision. | Tests and `DISCREPANCIES.md`. |
+| **S06** | **Cleaning & Normalization** | Apply only verified, traceable corrections; standardize units, dates, codes and keys, keeping source values intact. | Normalized `processed/` files and QA reports. |
+| **S07** | **Database Integration** | Create source-specific, atomic SQL facts with primary keys, constraints and idempotent transactional ingestion. | Reproducible SQL tables and loaders. |
+| **S08** | **Integration & Analytical Validation** | Check joins across datasets, geography, products and incompatible time grains; prevent information leakage from future releases. | Consistent derived analysis views and join tests. |
+| **S09** | **Certification & Publication** | Re-run regression tests; review provenance, discrepancy decisions and known limitations; assign a reproducible version. | Versioned, documented **Analysis Ready** dataset. |
+
+### Status interpretation
+
+- **S02 · Catalogued:** source, intended variables and provider link are recorded; a source page alone is not an acquired dataset or completed rights/coverage audit.
+- **S03 · Acquired:** at least one original raw artifact is stored; cleaning and quality certification are separate.
+- **S04 · Parsing:** source files and parsing/test code are present; the parser is not proof of independently reconciled results.
+- **S06 · Normalized:** validated analysis rows, normalized exports and QA/test evidence are present; SQL integration remains a distinct stage.
+- **S09 · Analysis Ready:** reached only after validated database integration, cross-dataset checks and publication review.
+
+Intermediate S01, S05, S07 and S08 statuses are available when their own outputs are demonstrably the latest completed work. The status is **evidence-based**, not derived from the existence of a README, an unexecuted SQL loader or an empty discrepancy log. Unresolved anomalies remain documented and can restrict only their affected observations.
+
+### Release gates
+
+**Validated Dataset:** passes stages S01–S06 for the intended analysis subset. **Integrated Dataset:** passes S07–S08. **Analysis Ready:** passes S09. Failing a check returns the dataset to the responsible stage; a proposed arithmetic repair never replaces independently verified source evidence.
 ## Research-to-data workflow
 
 ```mermaid
