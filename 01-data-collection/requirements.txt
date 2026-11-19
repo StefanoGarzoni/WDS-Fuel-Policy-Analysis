@@ -1,0 +1,2 @@
+# Optional SQL Server imports only; browsing/source validation does not require this
+pyodbc>=5.0,<6

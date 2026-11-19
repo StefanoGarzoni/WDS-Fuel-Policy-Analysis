@@ -32,12 +32,12 @@ Phases 01–04 form the scientific core. Phase 05 is an optional extension, and 
 - **H6 — Forecasting:** Market, fiscal and mobility features improve true out-of-sample prediction relative to price-history baselines.
 
 ## Data organization
-[Phase 01 catalog](01-data-collection/README.md) divides **sources** into five categories: `fuel-market`, `policies-and-incentives`, `electric-mobility`, `socioeconomic-demand`, and `events-and-news`. Each source has its own folder and README. Create `raw/` and parsing scripts only when data actually exists: no empty folders or repeated copies for every country.
+[Phase 01 catalog — 45 documented dataset/source families](01-data-collection/README.md) divides **sources** into five categories: `fuel-market`, `policies-and-incentives`, `electric-mobility`, `socioeconomic-demand`, and `events-and-news`. Each source has its own folder and README. Create `raw/` and parsing scripts only when data actually exists: no empty folders or repeated copies for every country.
 
 **Pipeline:** official source → immutable raw snapshot → parsed records → quality-controlled atomic tables → derived weekly/monthly analysis views → analysis and forecasting. Track source, terms, time period, publication date, retrieval date, unit, geography and transformation.
 
 **Team:** one workstream manages fuel-market prices and oil drivers; the other manages taxes, fiscal and regulatory policies and incentives. Coordinate the overlapping excise variables without counting them twice. Work through independent branches and PRs.
 
-**Existing files:** Historical price JSON, an excise PDF, EU workbook, refinery data and SQL Server scripts currently remain in `docs/` and `scripts/` for compatibility. They are **not yet declared canonical**. Existing scripts contain hardcoded database credentials: move secrets to environment variables, rotate real credentials and avoid destructive table re-creation before routine execution.
+**Existing assets reorganized:** The previously tracked fuel-price JSON, excise PDF and refinery workbook/extraction now live beside their dataset README files in Phase 01. The generic course notebook is preserved under `01-data-collection/resources/`. SQL Server loaders now use relative paths, environment variables, preview-by-default `--apply`, and avoid `DROP TABLE`. Raw data still need full provenance and QA before becoming canonical. If the password embedded in earlier commits was real, **rotate it**: deleting it from the current tree does not remove historical exposure.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for source and QA standards.

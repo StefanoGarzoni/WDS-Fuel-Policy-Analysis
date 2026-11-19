@@ -1,20 +1,16 @@
-# European Commission Weekly Oil Bulletin
+# European Commission — Weekly Oil Bulletin
 
-**Status:** Official source identified; local EU workbook not verified
-**Source:** https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
-**Geography and frequency:** EU countries, weekly since 2005
+**Source:** [EU Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en)
+**Status:** Source verified; a specifically attributed weekly Oil Bulletin workbook has **not yet** been acquired into this source folder.
+**Geography:** EU countries, primarily Italy plus a compact France/Germany/Spain benchmark.
+**Frequency:** Weekly; historical series since 2005.
 
-## Why collect it?
-Weekly Italy forecasts and limited France/Germany/Spain comparison; do not invent daily observations.
+## Why collect
+Weekly petrol/diesel prices with and without taxes permit price pass-through, EU benchmarking and 1–4-week forecasting. Obtain weekly release date and define fuel grade.
 
-## Fields to extract
-Retail price with/without taxes by fuel/country/week, tax-related fields where supplied
+## Intended data and QA
+Country, reporting week, product, total/ex-tax price and tax amounts where published. Verify units (often EUR/1,000 L), missing dates, grade differences, policy/regional coverage and official revisions. Document weekly-to-monthly aggregation.
 
-## Acquisition / transformation
-Inspect official workbook sheets, confirm units and date conventions, preserve raw, convert with explicit mappings and check source comparability.
+**Do not confuse** the existing `dashboard_data_EU.xlsx` (now stored under refinery-capacity pending provenance confirmation) with an official Weekly Oil Bulletin export merely because it is an EU workbook.
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
-
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+Store the official raw Bulletin workbook here when verified; preserve its download URL, checksum, retrieved-at timestamp and rights.

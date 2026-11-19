@@ -1,20 +1,16 @@
-# Italian Excise and VAT Chronology
+# Italian Excise and VAT History
 
-**Status:** Tax PDF already present; timeline not yet normalized
-**Source:** https://www.adm.gov.it/portale/-/aliquote-nazionali-anni-precedenti
-**Geography and frequency:** Italian fiscal events and rate effective intervals
+**Official historical rate source:** [Agenzia delle Dogane e dei Monopoli — historical rates](https://www.adm.gov.it/portale/-/aliquote-nazionali-anni-precedenti)
+**Legal verification:** [Normattiva](https://www.normattiva.it/) and [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/)
 
-## Why collect it?
-Direct policy input for price decomposition/event study. Never add rate to already gross retail prices twice.
+## Tracked source document
+- [raw/Aliquote_nazionali_2026-11-08.pdf](raw/Aliquote_nazionali_2026-11-08.pdf): historical document moved byte-for-byte from `docs/`, titled “Aliquote nazionali – aggiornamento al 08 novembre 2026”. Exact covered rates/years require structured PDF extraction and reconciliation.
 
-## Fields to extract
-Petrol/diesel rates, unit, VAT, dates announced/effective/expired, legal instrument
+## Data to curate
+Product and tax instrument, original unit (commonly EUR/1,000 L), `announced_at`, `enacted_at`, `effective_from`, `effective_until`, amount, exemptions and primary legal reference.
 
-## Acquisition / transformation
-Cross-check ADM schedules with Gazzetta Ufficiale and Normattiva; account for amendments, special exceptions and unit conversion.
+## Method
+Build event-driven tax intervals; verify later amendments or temporary measures and convert rates only after unit checks. Join to fuel prices on product and legally effective date. **Do not double count excise or VAT already included in MASE price components.** Compare observed tax and legal rates with explicit rounding/averaging conventions.
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
-
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+## Quality and status
+Official document tracked; harmonized dated policy table not yet built. Include source URL, checksum, retrieved-at, version and legal citations before declaring this source complete.
