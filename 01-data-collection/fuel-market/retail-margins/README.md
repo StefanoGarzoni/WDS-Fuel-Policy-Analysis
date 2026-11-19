@@ -25,6 +25,20 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Check the stated formula, compare wholesale and net retail price units, and do not confuse gross margin with net profit. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `FUEL_MARKET__RETAIL_MARGINS` — [central source catalog](../../database/source_catalog.csv) |
+| SQL destination | `dbo.fuel_margins` — **Candidate table family; no physical DDL** |
+| Natural record key | source, period, fuel and margin basis |
+| Data fields | reference period, fuel type, pump price excluding taxes, wholesale reference, theoretical margin. |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+
+| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+
+Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+
 ## Integration
 
 Assess retail margin proxy relative to CIF MED and ex-tax pump price. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

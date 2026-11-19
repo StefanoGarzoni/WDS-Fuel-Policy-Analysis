@@ -8,17 +8,17 @@ Fiscal rules and energy-transition measures, each tied to the dates and jurisdic
 
 Every row opens a dataset README with its **official source link, contents, field definitions, processing logic and discrepancy register**.
 
-| Dataset directory | External source | Data / use | Grain | Status |
-| --- | --- | --- | --- | --- |
-| [`fuel-taxes/`](./fuel-taxes/README.md) | [ADM fuel excise schedules and VAT](https://www.adm.gov.it/portale/-/aliquote-nazionali-anni-precedenti) | Historical petrol/diesel tax rate changes and direct pass-through. | Effective-date intervals | S03 · Acquired |
-| [`ev-incentives/`](./ev-incentives/README.md) | [MIMIT Ecobonus programs](https://www.mimit.gov.it/it/incentivi/ecobonus-automotive) | Eligibility, budgets, planned grant amounts, scrappage rules and dates. | Grant rounds | S02 · Catalogued |
-| [`ecobonus-bookings/`](./ecobonus-bookings/README.md) | [Ecobonus active/completed bookings](https://ecobonus.mimit.gov.it/dati-e-numeri) | Usage of incentives, completed reservations and geographic uptake. | Dashboard snapshots | S02 · Catalogued |
-| [`environmental-regulations/`](./environmental-regulations/README.md) | [Italian/European vehicle restrictions](https://www.normattiva.it/) | National vehicle policy acts, chronology and applicability. | Event-driven | S02 · Catalogued |
-| [`local-emission-zones/`](./local-emission-zones/README.md) | [City/regional ZTL and LEZ](https://www.regione.lombardia.it/) | Access bans by Euro emission class, exemptions and local enforcement. | City/region events | S02 · Catalogued |
-| [`ev-tax-benefits/`](./ev-tax-benefits/README.md) | [EV tax, parking and ownership benefits](https://www.aci.it/) | Bollo exemptions, parking advantages and other purchase/ownership benefits. | Annual/event-based | S02 · Catalogued |
-| [`eu-co2-standards/`](./eu-co2-standards/README.md) | [EU new-car CO2 targets](https://eur-lex.europa.eu/eli/reg/2019/631/oj) | Fleet-average emission targets and amendments affecting manufacturers. | Event-driven | S02 · Catalogued |
-| [`afir-charging-mandates/`](./afir-charging-mandates/README.md) | [AFIR charging infrastructure obligations](https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng) | EU public charging deployment obligations and national implementation. | Event-driven | S02 · Catalogued |
-| [`charging-grants/`](./charging-grants/README.md) | [MIMIT charging infrastructure grants](https://www.mimit.gov.it/it/incentivi) | Public/domestic charger subsidies and funding windows where documented. | Grant windows | S02 · Catalogued |
+| Dataset directory | External source | Data / use | Grain | Status | SQL target |
+| --- | --- | --- | --- | --- | --- |
+| [`fuel-taxes/`](./fuel-taxes/README.md) | [ADM fuel excise schedules and VAT](https://www.adm.gov.it/portale/-/aliquote-nazionali-anni-precedenti) | Historical petrol/diesel tax rate changes and direct pass-through. | Effective-date intervals | S03 · Acquired | `dbo.fuel_tax_rates` (candidate) |
+| [`ev-incentives/`](./ev-incentives/README.md) | [MIMIT Ecobonus programs](https://www.mimit.gov.it/it/incentivi/ecobonus-automotive) | Eligibility, budgets, planned grant amounts, scrappage rules and dates. | Grant rounds | S02 · Catalogued | `dbo.incentive_programs` (candidate) |
+| [`ecobonus-bookings/`](./ecobonus-bookings/README.md) | [Ecobonus active/completed bookings](https://ecobonus.mimit.gov.it/dati-e-numeri) | Usage of incentives, completed reservations and geographic uptake. | Dashboard snapshots | S02 · Catalogued | `dbo.incentive_utilization` (candidate) |
+| [`environmental-regulations/`](./environmental-regulations/README.md) | [Italian/European vehicle restrictions](https://www.normattiva.it/) | National vehicle policy acts, chronology and applicability. | Event-driven | S02 · Catalogued | `dbo.policy_events` (candidate) |
+| [`local-emission-zones/`](./local-emission-zones/README.md) | [City/regional ZTL and LEZ](https://www.regione.lombardia.it/) | Access bans by Euro emission class, exemptions and local enforcement. | City/region events | S02 · Catalogued | `dbo.access_restrictions` (candidate) |
+| [`ev-tax-benefits/`](./ev-tax-benefits/README.md) | [EV tax, parking and ownership benefits](https://www.aci.it/) | Bollo exemptions, parking advantages and other purchase/ownership benefits. | Annual/event-based | S02 · Catalogued | `dbo.policy_benefits` (candidate) |
+| [`eu-co2-standards/`](./eu-co2-standards/README.md) | [EU new-car CO2 targets](https://eur-lex.europa.eu/eli/reg/2019/631/oj) | Fleet-average emission targets and amendments affecting manufacturers. | Event-driven | S02 · Catalogued | `dbo.policy_events` (candidate) |
+| [`afir-charging-mandates/`](./afir-charging-mandates/README.md) | [AFIR charging infrastructure obligations](https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng) | EU public charging deployment obligations and national implementation. | Event-driven | S02 · Catalogued | `dbo.policy_events` (candidate) |
+| [`charging-grants/`](./charging-grants/README.md) | [MIMIT charging infrastructure grants](https://www.mimit.gov.it/it/incentivi) | Public/domestic charger subsidies and funding windows where documented. | Grant windows | S02 · Catalogued | `dbo.incentive_programs` (candidate) |
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
@@ -27,6 +27,10 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 - **`README.md`** — source, scientific role, data schema, files and transformations.
 - **`DISCREPANCIES.md`** — anomaly evidence, independent checks and accepted corrections.
 - **Source-specific artifacts:** `raw/` archives originals; `processed/` holds SQL-compatible exports and QA reports; scripts implement collection, validation and database loading.
+
+## Shared SQL destinations
+
+The **SQL target** column groups compatible source observations into reusable tables; it does not mean that a database table has been deployed. Every row retains its stable `source_id` and raw snapshot fingerprint when loaded. **DDL** = schema written, **logical** = entity/key designed, **candidate** = preliminary destination. See the [ER diagram and table inventory](../database/ER.md) and [source registry](../database/source_catalog.csv).
 
 ## Relationship to other categories
 

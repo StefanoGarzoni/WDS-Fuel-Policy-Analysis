@@ -35,6 +35,22 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Filter calendar month codes 1–12; reconcile gross price = net + VAT + excise, verify 12 months per year, and divide reported price fields by 1,000 to obtain EUR/L. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `MASE_MONTHLY_FUEL_PRICES` — [central source catalog](../../database/source_catalog.csv) |
+| SQL destination | `dbo.fuel_prices` — **DDL defined; deployment not verified** |
+| Natural record key | source, country, month, fuel type/grade, service mode |
+| Data fields | year, month, product code, total price, VAT, excise, net/industrial component (source values ×1,000). |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+| CSV-to-SQL mapping | `processed/fuel_prices_monthly_all.csv` → `dbo.fuel_prices`: `date → period_start`, `product_code → source_product_code`, `fuel_grade = source_defined`; other same-named normalized fields are preserved |
+| Snapshot reference | `source_snapshot_sha256` comes from `processed/validation_report.json.source_sha256` (SHA-256 `6e8a0b94197409f92bda62aeb7c2ff4ad58a78847c89c1f32613216ecd5c4f79`) |
+| Separate loader | `load_to_sqlserver.py` targets a differently shaped `dbo.FuelPrices` table in original units; it is not a canonical `dbo.fuel_prices` importer |
+| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+
+Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+
 ## Integration
 
 Price, VAT, excise and ex-tax components; primary Italy price target. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

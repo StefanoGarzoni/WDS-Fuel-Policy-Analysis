@@ -25,6 +25,19 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS` ([registry](../../database/source_catalog.csv)) |
+| SQL destination | `dbo.ev_registrations + dbo.vehicle_fleet` — **candidate**, subject to S04 profiling |
+| Natural record key | source, country, year, measurement and vehicle type |
+| Proposed fields | country, year, sales/stock, charging indicators and modeled oil displacement. |
+| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
+| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+
+This source may populate **two separate facts** (registration flows versus fleet stock), with each emitted record and target documented at S04.
+
 ## Integration
 
 EV sales/stock, charging rollout, energy and oil displacement estimates. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

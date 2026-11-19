@@ -25,6 +25,19 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `POLICIES_AND_INCENTIVES__EV_INCENTIVES` ([registry](../../database/source_catalog.csv)) |
+| SQL destination | `dbo.incentive_programs` — **candidate table**, physical design starts at S04 |
+| Natural record key | source, program, grant round and validity dates |
+| Proposed fields | program, eligible vehicle/household, grant amount, funding, opening and closing dates. |
+| Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |
+| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+
+The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
+
 ## Integration
 
 Eligibility, budgets, planned grant amounts, scrappage rules and dates. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

@@ -1,0 +1,34 @@
+# Database Architecture & Source Lineage
+
+[Project](../../README.md) → [Phase 01](../README.md) → **Database**
+
+This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
+
+## Directory map
+
+| Artifact | Purpose |
+| --- | --- |
+| [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
+| [source_catalog.csv](source_catalog.csv) | Registry of 45 stable source identifiers, dataset paths and table destinations |
+| [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `dbo.data_sources` and `dbo.source_snapshots` |
+| [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
+| [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
+
+**DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
+
+## Provenance contract
+
+- **`source_id`** is an immutable, repository-wide source identifier (see `source_catalog.csv`); it never changes when two sources reuse one table.
+- **`source_snapshot_sha256`** identifies the exact immutable raw file behind the normalized facts. It references `dbo.source_snapshots`, together with `source_id`.
+- A natural key always includes source, geography, observation period/grain and relevant product/entity qualifiers. Within an operational fact table, a newer snapshot may supersede a previously published row, with previous raw versions retained for replay.
+- `dbo.data_sources` connects a source ID to its provider and repository directory. `dbo.source_snapshots` records source file/version provenance; both are designed before downstream data tables.
+- **A table is not a dataset.** For example `dbo.fuel_prices` combines comparable MASE and EU national price rows, while MIMIT individual-station prices require their own station-level table and station dimension.
+- **Shared field names and units:** ISO geography, period dates, `frequency`, fuel identifiers and explicit `*_eur_l` fields. For event-driven tables preserve announced, enacted and effective timestamps separately.
+
+## Schema governance
+
+**S04:** derive the logical model and data-source mappings from profiling. **S06:** align normalized exports with canonical fields. **S07:** execute reviewed DDL and transactional loaders, assert foreign keys/unique constraints and verify database row counts. **S08:** validate views and cross-source temporal joins. **S09:** record dataset/version certification.
+
+Shared schema changes are made in `database/schema/`, not independently in each source folder; source-specific READMEs record source-to-target mappings. The existing individual SQL loader files may implement a different physical table shape and are **not implicitly canonical ingestion**. Only run a loader when its actual target schema/units have been checked.
+
+[Dataset lifecycle](../README.md#standard-dataset-lifecycle) · [Repository conventions](../../CONTRIBUTING.md)

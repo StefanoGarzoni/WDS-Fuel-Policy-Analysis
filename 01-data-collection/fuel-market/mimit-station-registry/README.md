@@ -25,6 +25,20 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Track identifier changes and geocoding errors; use time-valid station attributes for joins. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `FUEL_MARKET__MIMIT_STATION_REGISTRY` — [central source catalog](../../database/source_catalog.csv) |
+| SQL destination | `dbo.stations` — **Candidate table family; no physical DDL** |
+| Natural record key | source, station ID and record-validity interval |
+| Data fields | station ID, locality and coordinates, brand, road type and metadata-validity date. |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+
+| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+
+Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+
 ## Integration
 
 Station coordinates, brands, motorway locations and stable identifiers for price joins. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

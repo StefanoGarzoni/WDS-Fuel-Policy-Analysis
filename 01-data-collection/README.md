@@ -24,10 +24,10 @@ Every source folder follows the same nine-stage process. The [category catalogs]
 | **S01** | **Requirements Definition** | Define research questions, variables, geography, period, target grain and required accuracy. | Source requirements in the dataset README. |
 | **S02** | **Source Discovery & Assessment** | Find candidate providers; assess relevance, historical coverage, authority, license and acquisition method. | Selected sources and official URLs. |
 | **S03** | **Data Acquisition** | Retrieve via download/API/permitted scraping; preserve original files, version, retrieval time and checksum. | Immutable `raw/` snapshots. |
-| **S04** | **Data Profiling** | Inspect fields, formats, types, units, distributions, completeness, date coverage and source revisions. | Schema profile and transformation plan. |
+| **S04** | **Data Profiling & Schema Design** | Profile real fields, types and coverage; design reusable logical SQL entities, natural keys and source-to-column mappings. | Schema profile, source mapping and ER entry; no database write. |
 | **S05** | **Data Quality & Verification** | Check duplicates, gaps, outliers, cross-source consistency and arithmetic; research anomalies independently and record the decision. | Tests and `DISCREPANCIES.md`. |
 | **S06** | **Cleaning & Normalization** | Apply only verified, traceable corrections; standardize units, dates, codes and keys, keeping source values intact. | Normalized `processed/` files and QA reports. |
-| **S07** | **Database Integration** | Create source-specific, atomic SQL facts with primary keys, constraints and idempotent transactional ingestion. | Reproducible SQL tables and loaders. |
+| **S07** | **Database Integration** | Create canonical shared or source-specific SQL tables, constraints, versioned migrations and transactional loaders. | Executed schema, population logs and verified row counts. |
 | **S08** | **Integration & Analytical Validation** | Check joins across datasets, geography, products and incompatible time grains; prevent information leakage from future releases. | Consistent derived analysis views and join tests. |
 | **S09** | **Certification & Publication** | Re-run regression tests; review provenance, discrepancy decisions and known limitations; assign a reproducible version. | Versioned, documented **Analysis Ready** dataset. |
 
@@ -44,6 +44,7 @@ Intermediate S01, S05, S07 and S08 statuses are available when their own outputs
 ### Release gates
 
 **Validated Dataset:** passes stages S01–S06 for the intended analysis subset. **Integrated Dataset:** passes S07–S08. **Analysis Ready:** passes S09. Failing a check returns the dataset to the responsible stage; a proposed arithmetic repair never replaces independently verified source evidence.
+
 ## Research-to-data workflow
 
 ```mermaid
@@ -84,6 +85,16 @@ flowchart TD
 
 Only applicable data/code directories and files are maintained for each source; the `README.md` and `DISCREPANCIES.md` provide the common navigation contract.
 
+## Database design, table reuse and provenance
+
+**Design at S04; deploy at S07.** A source folder is an acquisition unit, not necessarily a physical SQL table. The [database architecture](database/README.md) owns the shared schema, while each dataset README records its source-to-SQL field mapping. The ER inventory distinguishes **DDL defined**, **logical draft**, **candidate table** and **verified DB deployment**.
+
+- **Reusable facts:** MASE monthly, MASE weekly and the comparable EU weekly bulletin are mapped to `dbo.fuel_prices`; period grain and source stay explicit. Station-level MIMIT reports map to `dbo.station_fuel_prices` rather than losing station identity.
+- **Stable lineage:** Every dataset owns a repository-wide `source_id` from [source_catalog.csv](database/source_catalog.csv). Physical rows also reference `(source_id, source_snapshot_sha256)`, linking to the exact immutable input file in `dbo.source_snapshots`.
+- **Shared source registry:** `dbo.data_sources` maps the identifier to its category, dataset folder and provider URL. Natural/primary keys include source + geography + period + frequency + product/entity qualifiers.
+- **Compatibility:** Type and unit conversions belong in source-specific ETL, not in ad hoc joins; the source README documents CSV-to-table column mappings. Table definitions and versioned changes belong in `database/schema/`.
+- **No implied deployment:** Having a `CREATE TABLE`, an SQL loader or a database design in Git does not establish that tables were executed or populated in a connected SQL Server instance.
+
 ## Shared data contract
 
 - **Identity:** `source_id`, period, country/region and the source-specific product, policy or entity key.
@@ -94,3 +105,7 @@ Only applicable data/code directories and files are maintained for each source; 
 - **Integration:** joins use shared geography and valid time; mixed-frequency indicators remain distinguishable and forecasting features respect their actual public release date.
 
 **Price mechanism:** crude + refined product markets + currency + fiscal components + distribution conditions → pump prices. **Mobility mechanism:** regulation and incentives → EV adoption/charging → fuel demand → potential long-run price response.
+
+## Global Database ER & SQL Table Inventory
+
+The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps all 45 dataset folders to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.

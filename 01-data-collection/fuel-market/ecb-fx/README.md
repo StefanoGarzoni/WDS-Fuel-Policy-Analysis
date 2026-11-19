@@ -25,6 +25,20 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Check currency quote direction (USD per EUR), no market holidays being imputed, and consistent oil-price date alignment. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `FUEL_MARKET__ECB_FX` — [central source catalog](../../database/source_catalog.csv) |
+| SQL destination | `dbo.exchange_rates` — **Candidate table family; no physical DDL** |
+| Natural record key | source, quote date and currency pair |
+| Data fields | business date, quoted USD per EUR and calculated EUR per USD. |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+
+| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+
+Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+
 ## Integration
 
 Convert oil quotes from USD/barrel to EUR/barrel. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

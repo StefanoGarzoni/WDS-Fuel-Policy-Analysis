@@ -25,6 +25,19 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `ELECTRIC_MOBILITY__MOTUS_E_CHARGING` ([registry](../../database/source_catalog.csv)) |
+| SQL destination | `dbo.charging_infrastructure` — **candidate**, subject to S04 profiling |
+| Natural record key | source, report period, territory and power class |
+| Proposed fields | report date, region/municipality, public point count and charger power grouping. |
+| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
+| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+
+Different sources may share this table while retaining their original metric definitions and source IDs.
+
 ## Integration
 
 Regional and city-level EV charging distribution, coverage and spatial measures. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

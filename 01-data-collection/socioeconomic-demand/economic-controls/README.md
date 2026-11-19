@@ -25,6 +25,19 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS` ([registry](../../database/source_catalog.csv)) |
+| SQL destination | `dbo.macro_controls` — **candidate**, finalized after S04 profiling |
+| Natural record key | source, country/region, period and economic indicator |
+| Proposed fields | region/country, period, economic activity, employment and industrial indicators. |
+| Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
+| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+
+Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
+
 ## Integration
 
 Economic production, employment and activity as price/demand controls. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

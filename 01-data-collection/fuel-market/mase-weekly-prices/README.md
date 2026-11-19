@@ -25,6 +25,20 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `FUEL_MARKET__MASE_WEEKLY_PRICES` — [central source catalog](../../database/source_catalog.csv) |
+| SQL destination | `dbo.fuel_prices` — **Candidate table family; no physical DDL** |
+| Natural record key | source, country, reporting week, fuel type/grade, service mode |
+| Data fields | week ending/reference date, fuel code, gross/net pump price and tax components. |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+
+| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+
+Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+
 ## Integration
 
 Weekly Italy fuel-price forecasting and validation of monthly averages. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

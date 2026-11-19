@@ -29,6 +29,22 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Check 17 year-columns against workbook, capacity units, percentages, missing biorefinery values and malformed country labels. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `FUEL_MARKET__REFINERY_CAPACITY` — [central source catalog](../../database/source_catalog.csv) |
+| SQL destination | `dbo.refinery_capacity` — **Logical design; physical DDL deferred** |
+| Natural record key | source, country and year |
+| Data fields | country, year, number of refineries, kbbl/calendar-day, Mt/year, EU share and biorefinery count. |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+| Logical SQL fields | `country → country_code` (ISO conversion), `year`, `refineries`, `primary_capacity_kbbl_cd`, `primary_capacity_mt_a`, `pct_eu_total`, `biorefineries` |
+| Draft relationship | Annual country-level entity; see [refinery logical mapping](../../database/ER.md#draft-refinery-capacity-s04) |
+| Separate loader | Existing `load_to_sqlserver.py` targets `dbo.Refineries` using country names, not the planned canonical table |
+| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+
+Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+
 ## Integration
 
 Number and technical capacity of refineries as structural supply controls. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

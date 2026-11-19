@@ -25,6 +25,19 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `EVENTS_AND_NEWS__POLICY_TIMELINE` ([registry](../../database/source_catalog.csv)) |
+| SQL destination | `dbo.policy_events` — **candidate**, finalized after S04 profiling |
+| Natural record key | source, legal event/act ID, jurisdiction and recorded event date |
+| Proposed fields | event ID, legal source, jurisdiction, scope, announcement, enactment, effective date. |
+| Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |
+| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+
+Maintain separate publication, real-world event and legal effective dates; never treat duplicate syndicated reports as independent events.
+
 ## Integration
 
 Verified primary legal event dates, scopes and amendments. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

@@ -26,6 +26,20 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Reconcile rates to official legal intervals and the fuel-price tax components, accounting for different reference periods and units. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
+## SQL mapping & provenance
+
+| Property | Mapping |
+| --- | --- |
+| Source ID | `POLICIES_AND_INCENTIVES__FUEL_TAXES` ([registry](../../database/source_catalog.csv)) |
+| SQL destination | `dbo.fuel_tax_rates` — **candidate table**, physical design starts at S04 |
+| Natural record key | source, jurisdiction, fuel, tax type, effective_from |
+| Proposed fields | fuel product, tax type, tax rate and unit, enacted/effective/expiry dates and legal citation. |
+| Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |
+| Raw evidence | `raw/Aliquote_nazionali_2026-11-08.pdf`; extract tax validity intervals rather than repeating a nominal annual rate on each month |
+| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+
+The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
+
 ## Integration
 
 Historical petrol/diesel tax rate changes and direct pass-through. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
