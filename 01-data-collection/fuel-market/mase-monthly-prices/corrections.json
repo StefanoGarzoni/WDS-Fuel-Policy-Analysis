@@ -1,0 +1,20 @@
+{
+  "dataset_id": "MASE_MONTHLY_FUEL_PRICES",
+  "policy": "Corrections apply only to processed exports. Raw snapshots are immutable.",
+  "corrections": [
+    {
+      "id": "MASE-2002-01-PETROL-NETTO",
+      "status": "verified_external_source",
+      "key": {
+        "year": 2002,
+        "month": 1,
+        "product_code": 1
+      },
+      "field": "NETTO",
+      "original_value": "285.3",
+      "corrected_value": "285.16",
+      "evidence_url": "https://documenti.camera.it/_dati/leg14/lavori/documentiparlamentari/indiceetesti/011/003v3/INTERO.pdf",
+      "evidence_detail": "Appendix B1.14 reports Jan 2002 gasoline industrial price 285.16 and retail price 992.39. With source IVA=165.40 and ACCISA=541.83 this reconciles exactly."
+    }
+  ]
+}

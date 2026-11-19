@@ -21,6 +21,24 @@ Monthly source prices are day-weighted averages of preceding weekly source inter
 ## Analysis & QA
 Primary target: national petrol and diesel retail price and tax/net components. Validate `PREZZO ≈ IVA + ACCISA + NETTO`, duplicate `(ANNO,CODICE_MESE,CODICE_PRODOTTO)`, yearly/monthly continuity, revisions and exceptional historical rows. Compare legal excise changes against reported component values rather than adding taxes twice. No physical raw file is modified by the loader.
 
+## Reproducible cleaning and discrepancy handling
+
+- [prepare_dataset.py](prepare_dataset.py): validates the full 3,234-row source and exports 740 monthly petrol/diesel rows; `2019–2025` includes 168 complete observations. Standard library only.
+- [test_prepare_dataset.py](test_prepare_dataset.py): unit tests and actual raw-source regression tests.
+- [DISCREPANCIES.md](DISCREPANCIES.md): **mandatory per-dataset discrepancy ledger**, with 4 historical source balance mismatches and direct evidence.
+- [corrections.json](corrections.json): exact-match, externally verified correction **2002-01 petrol NETTO 285.30 → 285.16** in derived data only; other 2013 fluid BTZ discrepancies stay OPEN.
+- [apply_verified_corrections_sqlserver.sql](apply_verified_corrections_sqlserver.sql): optional guarded SQL patch for a pre-existing legacy database, **not automatically executed**.
+- `processed/fuel_prices_monthly_all.csv`, `processed/fuel_prices_monthly_2019_2025.csv`, `processed/validation_report.json` and `processed/validation_report.md` are generated when the preparation command runs.
+
+Run from repository root (no third-party packages, no SQL required):
+
+```bash
+python 01-data-collection/fuel-market/mase-monthly-prices/prepare_dataset.py
+python -m unittest discover -s 01-data-collection/fuel-market/mase-monthly-prices -p "test_prepare_dataset.py" -v
+```
+
+Original JSON is immutable; source SHA-256, source-wide arithmetic anomalies, unapplied issues and the verified override are recorded in the reports. The numeric override applies only after its original key and value match exactly. For more information, see [DISCREPANCIES.md](DISCREPANCIES.md).
+
 ## Loading (optional)
 ```bash
 python 01-data-collection/fuel-market/mase-monthly-prices/load_to_sqlserver.py
@@ -30,4 +48,4 @@ python 01-data-collection/fuel-market/mase-monthly-prices/load_to_sqlserver.py -
 ```
 Install `pyodbc` only for `--apply`. The script does not create or drop the existing `FuelPrices` table. Keep credentials out of Git.
 
-**Still needed:** licensing confirmation, complete provenance, automatic acquisition, source update/revision handling, validated EUR/litre normalized exports.
+**Still needed:** run the source-validation script and review its outputs, build automated acquisition/revision handling, and independently verify unresolved 2013 fluid BTZ components. The official MASE Open Data page specifies IODL 2.0 licensing, with attribution required.
