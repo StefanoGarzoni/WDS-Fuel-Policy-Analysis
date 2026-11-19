@@ -1,25 +1,30 @@
 # MASE national weekly pump prices
 
-**Status:** Source found.
-**Official source:** [MASE national weekly pump prices](https://sisen.mase.gov.it/dgsaie/open-data)
-**Native coverage/frequency:** Weekly; historical.
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **mase-weekly-prices**
 
-## Research relevance
-Weekly Italy fuel-price forecasting and validation of monthly averages.
+## Source and purpose
 
-## Planned extraction
-- Preserve source-reported unit, dates, country/region, product/vehicle class and published/retrieved timestamps.
-- Extract only variables supported by the source documentation. Record original field names before normalization.
-- Document source-level primary keys, any reported missing values and historical availability.
+- **Official source:** [MASE national weekly pump prices](https://sisen.mase.gov.it/dgsaie/open-data)
+- **Original temporal grain:** Weekly; historical
+- **Role in the study:** Weekly Italy fuel-price forecasting and validation of monthly averages.
 
-## Acquisition & quality checks
-Official weekly observation is released after its reference week; verify release lag.
+## What this directory contains
 
-## Source readiness checklist
-- [ ] Inspect original file or API schema, and document provider, license and reuse conditions.
-- [ ] Record URL, download command/method, release date, fetched date, raw file checksum and snapshot version.
-- [ ] Check usable coverage for Italy 2019–2025 (or clearly mark insufficient periods), unique keys and units.
-- [ ] Document planned transformations, joins, publication lags and limitations.
-- [ ] Add an immutable `raw/` file or reproducible retrieval script only when actual data is acquired.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-No dataset has been imported simply by creating this README.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** week ending/reference date, fuel code, gross/net pump price and tax components.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Weekly Italy fuel-price forecasting and validation of monthly averages. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

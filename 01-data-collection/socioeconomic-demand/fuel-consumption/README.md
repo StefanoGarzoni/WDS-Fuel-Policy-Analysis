@@ -1,20 +1,30 @@
-# Italian Petrol and Diesel Deliveries/Consumption
+# MASE domestic petroleum consumption
 
-**Status:** Official tables identified, not yet integrated
-**Source:** https://sisen.mase.gov.it/dgsaie/open-data
-**Geography and frequency:** Italy, monthly/annual depending on product series
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Socioeconomic Drivers & Fuel Demand](../README.md) · **fuel-consumption**
 
-## Why collect it?
-Tests EV adoption → actual fuel demand channel; deliveries are not identical to direct road usage.
+## Source and purpose
 
-## Fields to extract
-Physical petrol/diesel deliveries or inland consumption, units, time, definition
+- **Official source:** [MASE domestic petroleum consumption](https://sisen.mase.gov.it/dgsaie/consumi-petroliferi)
+- **Original temporal grain:** Monthly; product breakdown
+- **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-## Acquisition / transformation
-Retrieve official products, handle mass/volume units and revisions; distinguish road transport from heating/industrial uses.
+## What this directory contains
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** month, fuel product, delivered/consumed volume or mass, unit and revisions.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Motor-fuel deliveries/consumption as intermediate variable from EV adoption. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

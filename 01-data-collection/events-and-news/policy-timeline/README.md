@@ -1,20 +1,30 @@
-# Validated Political and Regulatory Event Timeline
+# Normattiva/Gazzetta policy event ledger
 
-**Status:** To build from official primary texts
-**Source:** https://www.normattiva.it/
-**Geography and frequency:** Italy and major EU events, event dates
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **policy-timeline**
 
-## Why collect it?
-Event study and forecast-safe known future policies; avoid misclassification of postponed measures.
+## Source and purpose
 
-## Fields to extract
-Policy ID, announcement/approval/effective/expiry dates, jurisdiction, affected fuels/vehicles, magnitude and legal URL
+- **Official source:** [Normattiva/Gazzetta policy event ledger](https://www.normattiva.it/)
+- **Original temporal grain:** Event-based
+- **Role in the study:** Verified primary legal event dates, scopes and amendments.
 
-## Acquisition / transformation
-Cross-check Gazzetta Ufficiale, EUR-Lex, ADM/MIMIT, official press; treat announcements and enacted law separately.
+## What this directory contains
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** event ID, legal source, jurisdiction, scope, announcement, enactment, effective date.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Verified primary legal event dates, scopes and amendments. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

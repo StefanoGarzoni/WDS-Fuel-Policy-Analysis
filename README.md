@@ -1,43 +1,45 @@
 # WDS Fuel Policy Analysis
+
 **Fuel Prices, Energy Policies and Electric Vehicle Adoption — The Italian Case**
 
-Web and Data Science (WDS) university project #54. We investigate which market factors and Italian/EU energy and mobility policies are associated with Italian petrol and diesel prices, and whether these variables improve future price forecasts.
+Web and Data Science research on the relationships between Italian petrol/diesel pump prices, global petroleum markets, taxes, environmental policy and electric-vehicle adoption.
 
-## Research scope
-- **Italy: 80%** of research, with a **20%** descriptive benchmark for France, Germany and Spain.
-- **Core period:** 2019–2025 (complete years); longer price history for forecasting. Treat 2026 as incomplete.
-- **Targets:** Italian retail petrol and automotive diesel prices in EUR/litre.
-- **Granularity:** preserve original observations (daily/weekly/monthly/annual); derive analysis-ready country-month and country-week views.
-- **Scientific caution:** policy announcements, enacted rules and observed market changes are different things. Correlations do not establish causal effects, especially for EV policies operating through demand.
+## Research focus
 
-## Six phases
+- **Italy:** primary analysis (2019–2025), with longer historical series for time-series modeling.
+- **European reference:** France, Germany and Spain for a small set of comparable indicators.
+- **Main questions:** What drives pump prices? How do fiscal and EV policies relate to prices and demand? Which variables improve forecasts?
+- **Evidence rule:** associations, identified policy effects and future predictions are reported as distinct claims.
 
-| Phase | Folder | Outcome |
+## Repository map
+
+| Phase / directory | What you find inside | Why it exists |
 | --- | --- | --- |
-| 01 — Data Collection & Integration | [01-data-collection](01-data-collection/README.md) | Versioned, validated, documented atomic data |
-| 02 — Exploratory & Statistical Analysis | [02-exploratory-analysis](02-exploratory-analysis/README.md) | Human-led EDA, tests and interpretations |
-| 03 — AI-Assisted Analysis & Benchmarking | [03-ai-assisted-analysis](03-ai-assisted-analysis/README.md) | ML/AI versus statistical baselines |
-| 04 — Time-Series Forecasting | [04-time-series-forecasting](04-time-series-forecasting/README.md) | Petrol/diesel forecasts with chronological evaluation |
-| 05 — Agentic Analytics Platform | [05-agentic-dashboard](05-agentic-dashboard/README.md) | Optional dashboard and two specialized agents |
-| 06 — Research Report & Presentation | [06-reporting-and-presentation](06-reporting-and-presentation/README.md) | Final report, references, slides and reproducibility |
+| **[01 · Data Collection & Integration](01-data-collection/README.md)** | Five dataset categories → source folders → raw/processed data, ingestion code and discrepancy records | Builds comparable, provenance-backed facts |
+| **[02 · Exploratory & Statistical Analysis](02-exploratory-analysis/README.md)** | Data exploration, statistics, plots, policy-event studies and hypotheses | Explains patterns before prediction |
+| **[03 · AI-Assisted Analysis & Benchmarking](03-ai-assisted-analysis/README.md)** | ML experiments, AI-supported investigation, baseline comparisons and model interpretation | Tests what AI adds to classical statistics |
+| **[04 · Time-Series Forecasting](04-time-series-forecasting/README.md)** | Historical backtests, temporal features and petrol/diesel forecasting models | Evaluates out-of-sample prediction |
+| **[05 · Agentic Analytics Platform](05-agentic-dashboard/README.md)** | Analytics dashboard, ingestion agent and analytical research agent | Makes evidence queryable and extensible |
+| **[06 · Reporting & Presentation](06-reporting-and-presentation/README.md)** | Technical report, results, bibliography, figures and presentation materials | Communicates reproducible conclusions |
+| **[CONTRIBUTING.md](CONTRIBUTING.md)** | Dataset contracts, error-handling rules and collaboration conventions | Keeps all phases consistent |
 
-Phases 01–04 form the scientific core. Phase 05 is an optional extension, and documentation is maintained throughout, then finalized in Phase 06.
+## How to navigate
 
-## Questions and hypotheses
-- **H1 — Market:** Brent, refined fuels and exchange rates explain fuel-price variation and transmission delays.
-- **H2 — Fiscal:** Italian excise/VAT decisions produce measurable changes in pump prices.
-- **H3 — Mobility:** EV incentives and restrictions associate with changing registrations, fleet composition and fuel demand.
-- **H4 — Infrastructure:** Charging availability modifies EV adoption, potentially affecting fuel consumption with long lags.
-- **H5 — External events:** Sanctions, OPEC decisions and geopolitics may explain additional market variation.
-- **H6 — Forecasting:** Market, fiscal and mobility features improve true out-of-sample prediction relative to price-history baselines.
+```text
+README.md                         ← project goals and six phases
+└── 01-data-collection/README.md ← dataset-category map and collection workflow
+    └── <category>/README.md     ← datasets in the category, with links and purpose
+        └── <dataset>/README.md  ← individual source, columns, files and processing
+            ├── DISCREPANCIES.md ← data-quality issues, evidence and corrections
+            ├── raw/             ← immutable source snapshots
+            ├── processed/       ← normalized tables and validation reports
+            └── *.py / *.sql     ← reproducible ingestion, QA and database code
+```
 
-## Data organization
-[Phase 01 catalog — 45 documented dataset/source families](01-data-collection/README.md) divides **sources** into five categories: `fuel-market`, `policies-and-incentives`, `electric-mobility`, `socioeconomic-demand`, and `events-and-news`. Each source has its own folder and README. Create `raw/` and parsing scripts only when data actually exists: no empty folders or repeated copies for every country.
+Directories for files, scripts and outputs are source-specific: only artifacts relevant to a given dataset are stored there. Dataset README pages link the files present in their own folder.
 
-**Pipeline:** official source → immutable raw snapshot → parsed records → quality-controlled atomic tables → derived weekly/monthly analysis views → analysis and forecasting. Track source, terms, time period, publication date, retrieval date, unit, geography and transformation.
+## End-to-end data flow
 
-**Team:** one workstream manages fuel-market prices and oil drivers; the other manages taxes, fiscal and regulatory policies and incentives. Coordinate the overlapping excise variables without counting them twice. Work through independent branches and PRs.
+**Research question → required variables → source discovery → raw snapshots → validation and verified corrections → atomic SQL tables → integrated views → analysis, AI and forecasting → scientific report.**
 
-**Existing assets reorganized:** The previously tracked fuel-price JSON, excise PDF and refinery workbook/extraction now live beside their dataset README files in Phase 01. The generic course notebook is preserved under `01-data-collection/resources/`. SQL Server loaders now use relative paths, environment variables, preview-by-default `--apply`, and avoid `DROP TABLE`. Raw data still need full provenance and QA before becoming canonical. If the password embedded in earlier commits was real, **rotate it**: deleting it from the current tree does not remove historical exposure.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for source and QA standards.
+[Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.

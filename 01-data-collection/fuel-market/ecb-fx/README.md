@@ -1,20 +1,30 @@
-# ECB EUR/USD Rates
+# ECB EUR/USD reference rates
 
-**Status:** Identified, not yet imported
-**Source:** https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
-**Geography and frequency:** Euro area, daily business-day reference rates
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **ecb-fx**
 
-## Why collect it?
-Converts USD crude/wholesale quotes into EUR; needed for economic attribution and forecasting.
+## Source and purpose
 
-## Fields to extract
-Date, USD per EUR, inverse rate if needed
+- **Official source:** [ECB EUR/USD reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html)
+- **Original temporal grain:** Business days
+- **Role in the study:** Convert oil quotes from USD/barrel to EUR/barrel.
 
-## Acquisition / transformation
-Download historical reference rates; explicitly record USD/EUR direction; check missing holidays and join convention.
+## What this directory contains
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** business date, quoted USD per EUR and calculated EUR per USD.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Check currency quote direction (USD per EUR), no market holidays being imputed, and consistent oil-price date alignment. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Convert oil quotes from USD/barrel to EUR/barrel. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

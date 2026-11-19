@@ -1,20 +1,30 @@
-# Public Charging Infrastructure
+# EAFO charging point inventory
 
-**Status:** EAFO available; regional/time coverage to verify
-**Source:** https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure
-**Geography and frequency:** Italy and Europe, annual or more frequent depending on file
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **charging-infrastructure**
 
-## Why collect it?
-Test whether EV uptake differs with charging accessibility; charger supply may respond to existing EV demand.
+## Source and purpose
 
-## Fields to extract
-Public active/installed charging points, AC/DC power bands, regional counts if available
+- **Official source:** [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure)
+- **Original temporal grain:** Time coverage varies
+- **Role in the study:** Public charging points and installed power, fast vs slow.
 
-## Acquisition / transformation
-Prefer harmonized EAFO; cross-check Motus-E reports; reconcile station vs point vs connector, installed vs operational.
+## What this directory contains
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** country/region, period, public charging point count, power class and available power.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Public charging points and installed power, fast vs slow. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

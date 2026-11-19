@@ -1,19 +1,24 @@
-# Contribution Guidelines
+# Repository Conventions
 
-## Workflow
-1. For collaborative changes, prefer narrow branches and pull requests. Direct commits to `main` are possible for agreed maintainer maintenance; always ensure teammate changes are preserved.
-2. Each source gets a README with official dataset URL, license/terms, research purpose, original period and grain, fields, keys, units, acquisition method, source release/retrieval timestamps and quality tests.
-3. Preserve raw snapshots byte-for-byte, maintain checksums and only redistribute content when permitted. Keep parsers and derived outputs reproducible.
-4. No passwords, API tokens, private datasets, machine-specific absolute paths or bytecode in Git. Credentials are read from environment variables.
-5. Use ISO country codes (`IT`, `FR`, `DE`, `ES`), ISO dates, explicit period and product labels, source IDs and unit-aware transformations.
-6. Preserve original daily/weekly/monthly/annual grains. Derived views can aggregate with explicit rules but must not create artificially independent samples.
-7. Separate observation date, public-release date, retrieval date and policy announced/effective dates. Time-series experiments must not know future revisions/outcomes.
-8. Validate schema, unique keys, missing periods, numerical ranges, tax arithmetic and agreement among sources before analysis.
+## Navigation
+Start at [README.md](README.md) → phase README → category README (Phase 01) → dataset README → source files, code and discrepancy ledger.
 
-## Existing dataset import tools
-- `01-data-collection/fuel-market/mase-monthly-prices/load_to_sqlserver.py`
-- `01-data-collection/fuel-market/refinery-capacity/load_to_sqlserver.py`
+## Data acquisition and publication
+1. Define the research question, measurable variable and valid geographic/temporal granularity.
+2. Select an authoritative dataset; record its official URL, owner, license, units, frequency and release schedule in the dataset README.
+3. Save the original download in `raw/` with stable provenance and, where appropriate, a checksum.
+4. Parse into atomic records with stable primary keys and explicit type/unit conversions. Document mappings to SQL tables.
+5. Validate completeness, duplicates, outliers, arithmetic, timestamps and agreement with independent sources.
+6. Log anomalies in the dataset's `DISCREPANCIES.md`; allow exact-key changes in processed output only with verifiable evidence, a documented correction manifest and regression tests.
+7. Write normalized CSV/SQL-ready outputs and QA reports to `processed/`; preserve raw snapshots.
+8. Integrate through source-aware, time-aligned views; retain observation and public-release timestamps for forecasting.
 
-Both are **preview-only by default** and accept `--apply` to write to a configured SQL Server. Set `WDS_DB_SERVER`, `WDS_DB_NAME`, `WDS_DB_DRIVER`, `WDS_DB_USER` and `WDS_DB_PASSWORD` from your local environment. See `.env.example` for variable names (it contains no secrets).
+## Code and SQL
+- Use reproducible Python scripts and relative paths. Put environment-specific credentials in environment variables (`.env.example` lists names).
+- No passwords, binary caches or machine-specific absolute paths in Git.
+- Use transactions and non-destructive inserts/upserts; manually review corrections to external databases.
+- Document SQL schema keys, units, transformation rules and test commands in the source README.
+- Prefer one source per commit with meaningful messages and automated tests.
 
-The scripts deliberately preserve existing table structures/units. Do not run them against a shared database without checking schema compatibility and backing up important data. Older committed scripts contained an embedded password: if it was real, rotate it; moving/removing a file does not erase Git history.
+## Scientific integrity
+Distinguish estimates from observations, annual stock from monthly flows, and association from causality. Do not leak future publications into a backtest. Preserve evidence and publish negative findings where relevant.

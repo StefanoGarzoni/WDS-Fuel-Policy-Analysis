@@ -1,16 +1,30 @@
-# European Commission — Weekly Oil Bulletin
+# EU Weekly Oil Bulletin
 
-**Source:** [EU Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en)
-**Status:** Source verified; a specifically attributed weekly Oil Bulletin workbook has **not yet** been acquired into this source folder.
-**Geography:** EU countries, primarily Italy plus a compact France/Germany/Spain benchmark.
-**Frequency:** Weekly; historical series since 2005.
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **eu-oil-bulletin**
 
-## Why collect
-Weekly petrol/diesel prices with and without taxes permit price pass-through, EU benchmarking and 1–4-week forecasting. Obtain weekly release date and define fuel grade.
+## Source and purpose
 
-## Intended data and QA
-Country, reporting week, product, total/ex-tax price and tax amounts where published. Verify units (often EUR/1,000 L), missing dates, grade differences, policy/regional coverage and official revisions. Document weekly-to-monthly aggregation.
+- **Official source:** [EU Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en)
+- **Original temporal grain:** Weekly; since 2005
+- **Role in the study:** Comparable EU prices with/without tax, limited DE/FR/ES benchmark.
 
-**Do not confuse** the existing `dashboard_data_EU.xlsx` (now stored under refinery-capacity pending provenance confirmation) with an official Weekly Oil Bulletin export merely because it is an EU workbook.
+## What this directory contains
 
-Store the official raw Bulletin workbook here when verified; preserve its download URL, checksum, retrieved-at timestamp and rights.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** country, reporting week, petrol/diesel grade, price including/excluding taxes.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Align reporting weeks, country/fuel grades, tax-inclusive vs tax-exclusive prices, and convert original units consistently. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Comparable EU prices with/without tax, limited DE/FR/ES benchmark. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

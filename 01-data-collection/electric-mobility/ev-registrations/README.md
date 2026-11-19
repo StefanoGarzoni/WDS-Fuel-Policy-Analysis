@@ -1,20 +1,30 @@
-# Monthly EV Sales and National Vehicle Fleet
+# Ember monthly EV sales
 
-**Status:** Official data source identified; historical completeness pending
-**Source:** https://ember-energy.org/data/monthly-ev-sales-data/
-**Geography and frequency:** Italy primary, EU benchmarks; monthly new registrations and annual fleet
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **ev-registrations**
 
-## Why collect it?
-Measures EV diffusion and possible medium-run changes in road fuel demand.
+## Source and purpose
 
-## Fields to extract
-BEV/PHEV/ICE registrations, all-car totals, market shares; ACI/UNRAE/EAFO validation
+- **Official source:** [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/)
+- **Original temporal grain:** Monthly; country coverage varies
+- **Role in the study:** BEV/PHEV sales and sales share as market adoption indicator.
 
-## Acquisition / transformation
-Download Ember series; cross-check powertrain labels and totals with UNRAE/ACI; keep registration flow distinct from fleet stock.
+## What this directory contains
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** country, month, BEV/PHEV powertrain, registrations and total registrations.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+BEV/PHEV sales and sales share as market adoption indicator. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

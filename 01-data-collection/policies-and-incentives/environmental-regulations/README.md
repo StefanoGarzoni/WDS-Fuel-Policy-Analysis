@@ -1,20 +1,30 @@
-# Vehicle Emission Rules and Access Restrictions
+# Italian/European vehicle restrictions
 
-**Status:** EU law accessible; Italy/local timeline to curate
-**Source:** https://eur-lex.europa.eu/eli/reg/2019/631/oj
-**Geography and frequency:** EU standards and selected Italian national/regional/local measures
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **environmental-regulations**
 
-## Why collect it?
-Potential vehicle replacement and mobility response; not nationwide causal price drivers by default.
+## Source and purpose
 
-## Fields to extract
-Euro class and fleet targets, enforcement geography, restrictions, fines if reported, dates and exemptions
+- **Official source:** [Italian/European vehicle restrictions](https://www.normattiva.it/)
+- **Original temporal grain:** Event-driven
+- **Role in the study:** National vehicle policy acts, chronology and applicability.
 
-## Acquisition / transformation
-Record primary legal act, modifications, implementation delays and area affected; only include selected representative regions/cities.
+## What this directory contains
 
-## Dataset publication checklist
-Before calling a dataset validated, document download URL, source owner, rights/license, retrieved and publication dates, source version, original file checksum, units, unique keys, missing periods, duplicate checks, source cross-checks and transformation script. These are **planned fields**; actual file schemas require inspection.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-## Files
-Store a dated immutable original in `raw/` only when downloaded. Add a fetch or parser script only if needed; never commit empty directories or undistributable data. Existing repository files remain in `docs/` until validated migration.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** law identifier, jurisdiction, vehicle scope, adopted/effective/expiry dates, obligation.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+National vehicle policy acts, chronology and applicability. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

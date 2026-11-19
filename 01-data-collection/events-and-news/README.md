@@ -1,34 +1,32 @@
-# Policy Events, News & External Shocks
+# Events, News & Geopolitical Shocks
 
-Verified political, fiscal and geopolitical events; dates and media context without treating headlines as causal truths.
+A dated evidence layer for policies, public statements, supply shocks and energy-market decisions.
 
-## Dataset catalog
+**Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Events, News & Geopolitical Shocks** → individual datasets.
 
-Status is the **repository acquisition state**, not a blanket claim that a full historical CSV has been downloaded. Sources marked *Source found* have a published provider page, but still require a coverage and licensing audit.
+## Dataset directories
 
-| Dataset / local documentation | Official source (direct link) | Status | Native frequency | What we need it for |
-| --- | --- | --- | --- | --- |
-| [Normattiva/Gazzetta policy event ledger](./policy-timeline/README.md) | [Official dataset / provider](https://www.normattiva.it/) | To curate | Event-based | Verified primary legal event dates, scopes and amendments. |
-| [Geopolitical event registry](./geopolitical-news/README.md) | [Official dataset / provider](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/) | To curate | Event-based | Sanctions, supply disruptions and international events around price shocks. |
-| [GDELT 2.0 global news events](./gdelt-news/README.md) | [Official dataset / provider](https://www.gdeltproject.org/data.html) | Source found | 15-minute updates / event feed | News metadata, event terms, coverage/tone and country. |
-| [Italian government and EU press releases](./official-press/README.md) | [Official dataset / provider](https://www.mimit.gov.it/it/notizie-stampa) | Source found | Publication date | Announcements, official statements, press conferences, legislative explanations. |
-| [OPEC production decisions and communications](./opec-decisions/README.md) | [Official dataset / provider](https://www.opec.org/) | Reports found | Announcements / monthly | Oil supply decisions and expectations affecting Brent, refinery feedstock. |
-| [EU energy-sanctions and policy communications](./eu-sanctions/README.md) | [Official dataset / provider](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/) | Source found | Event-based | EU-wide restrictions on Russian energy trade, dates and scope. |
+Every row opens a dataset README with its **official source link, contents, field definitions, processing logic and discrepancy register**.
 
-## Collection and validation workflow
+| Dataset directory | External source | Data / use | Grain |
+| --- | --- | --- | --- |
+| [`policy-timeline/`](./policy-timeline/README.md) | [Normattiva/Gazzetta policy event ledger](https://www.normattiva.it/) | Verified primary legal event dates, scopes and amendments. | Event-based |
+| [`geopolitical-news/`](./geopolitical-news/README.md) | [Geopolitical event registry](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/) | Sanctions, supply disruptions and international events around price shocks. | Event-based |
+| [`gdelt-news/`](./gdelt-news/README.md) | [GDELT 2.0 global news events](https://www.gdeltproject.org/data.html) | News metadata, event terms, coverage/tone and country. | 15-minute updates / event feed |
+| [`official-press/`](./official-press/README.md) | [Italian government and EU press releases](https://www.mimit.gov.it/it/notizie-stampa) | Announcements, official statements, press conferences, legislative explanations. | Publication date |
+| [`opec-decisions/`](./opec-decisions/README.md) | [OPEC production decisions and communications](https://www.opec.org/) | Oil supply decisions and expectations affecting Brent, refinery feedstock. | Announcements / monthly |
+| [`eu-sanctions/`](./eu-sanctions/README.md) | [EU energy-sanctions and policy communications](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/) | EU-wide restrictions on Russian energy trade, dates and scope. | Event-based |
 
-1. Inspect the **original provider page** and confirm period, fields, rights and native granularity.
-2. Preserve an unmodified dated snapshot and record publisher, source URL, checksum, release and retrieval dates.
-3. Normalize to shared atomic keys; use explicit units and stable country/product/fuel codes.
-4. Validate duplicates, missing periods, abnormal values, historical revisions and cross-source consistency.
-5. Publish source-specific facts and reproducible period-aligned views; **do not fabricate missing monthly observations**.
+## What each child directory contains
 
-## Source-specific requirements
+- **`README.md`** — source, scientific role, data schema, files and transformations.
+- **`DISCREPANCIES.md`** — anomaly evidence, independent checks and accepted corrections.
+- **Source-specific artifacts:** `raw/` archives originals; `processed/` holds SQL-compatible exports and QA reports; scripts implement collection, validation and database loading.
 
-- **Fuel market:** convert EUR/1,000 L only after checking source; retain petrol/diesel and self/served differences.
-- **Policies:** distinguish announcement, legal approval and effective date; coordinate excise overlap with the fuel market stream.
-- **Mobility:** differentiate new registrations, vehicle stock, charging stations, charging points and connectors.
-- **Demand:** retain source frequency and publication lag; beware endogenous indicators.
-- **News:** distinguish primary documents from journalism and auto-tagged events; respect text licensing.
+## Relationship to other categories
 
-Each dataset folder contains a source card with expected fields, use case, acquisition notes and QA checks. Create a `raw/` subdirectory when a source file is actually acquired; do not commit empty directories.
+Legislation, press releases, GDELT events, OPEC decisions, sanctions and geopolitical timelines.
+
+**Analysis convention:** Deduplicate syndicated reports, distinguish media description from confirmed event, and retain published-at, event-at and legal effective-at timestamps.
+
+[Collection workflow and SQL-compatible data contract](../README.md).

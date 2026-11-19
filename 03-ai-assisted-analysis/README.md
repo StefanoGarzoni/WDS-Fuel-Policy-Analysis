@@ -1,16 +1,23 @@
 # Phase 03 — AI-Assisted Analysis & Benchmarking
 
-**Objective:** evaluate whether ML and AI-assisted methods contribute robust insight beyond interpretable statistical analysis.
+Compare predictive and analytical ML/AI techniques against classical, interpretable approaches.
 
-### Tasks
-1. Build lagged variables: oil/refined quotes, fuel taxes, exchange rates, demand, mobility stock, approved policy signals.
-2. Compare linear/regularized models with nonlinear ML (e.g., gradient boosting), using chronological partitions and identical targets.
-3. Evaluate model interpretation, feature importance, interactions, data ablations and sensitivity to changing assumptions.
-4. Optionally use an LLM to propose analyses or synthesize results; run and verify every quantitative claim through trusted executable tools.
-5. Measure numerical correctness, predictive/explanatory quality, runtime, feature stability and unsupported claims.
+## What belongs in this branch
 
-### Deliverables
-Versioned experiments, code and notebooks, metrics, comparisons to non-AI baselines, error analysis and documented interpretation.
+| Workstream / artifact | What it contains |
+| --- | --- |
+| **Feature engineering** | Market lags, taxes, event flags, mobility and demand features with source timing. |
+| **Benchmarks** | Linear/regularized baselines versus nonlinear models under chronological splits. |
+| **AI exploration** | LLM-assisted questions and interpretation grounded in SQL/Python computations. |
+| **Model interpretation** | Feature contributions, interactions, ablations and sensitivity analyses. |
+| **Evaluation** | Metrics, reproducible experiment configurations, failure analysis and limitations. |
 
-### Completion criteria
-A clear baseline and evaluation metric for each claimed AI benefit; no future leakage, no AI-generated numeric result accepted without computation.
+## Workflow
+
+`Feature engineering` → `Benchmarks` → `AI exploration` → `Model interpretation` → `Evaluation`.
+
+## Connection to the rest of the repository
+
+Inputs: validated data and hypotheses from Phases 01–02. Outputs: benchmark results, interpretable comparisons and documented experiment code supporting Phase 04 and the research report.
+
+See [project navigation](../README.md) for the full six-phase hierarchy.

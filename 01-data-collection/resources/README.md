@@ -1,7 +1,9 @@
-# Data Collection Reference Material
+# Web Data Collection Resources
 
-This folder preserves a **course tutorial**, not a project-specific ingestion pipeline.
+Supporting material for the [data acquisition workflow](../README.md).
 
-- [Web Data Collection Lab](web-data-collection-lab.ipynb): generic exercises on HTTP, APIs, scraping, crawling, pagination and provenance.
+| File | Contents |
+| --- | --- |
+| [web-data-collection-lab.ipynb](web-data-collection-lab.ipynb) | HTTP requests, API authentication and pagination, BeautifulSoup/Scrapy/Selenium, crawling and FAIR provenance |
 
-The actual fuel/policy dataset ingestion scripts live beside their source README files in the source-family directories under Phase 01. Do not mistake teaching examples for executed production collectors.
+Source-specific ingestion code and datasets reside in the [five source categories](../README.md), not in this reference-material directory.

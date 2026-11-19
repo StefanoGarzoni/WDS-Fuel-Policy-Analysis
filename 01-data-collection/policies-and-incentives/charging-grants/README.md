@@ -1,25 +1,30 @@
 # MIMIT charging infrastructure grants
 
-**Status:** Official portal.
-**Official source:** [MIMIT charging infrastructure grants](https://www.mimit.gov.it/it/incentivi)
-**Native coverage/frequency:** Grant windows.
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **charging-grants**
 
-## Research relevance
-Public/domestic charger subsidies and funding windows where documented.
+## Source and purpose
 
-## Planned extraction
-- Preserve source-reported unit, dates, country/region, product/vehicle class and published/retrieved timestamps.
-- Extract only variables supported by the source documentation. Record original field names before normalization.
-- Document source-level primary keys, any reported missing values and historical availability.
+- **Official source:** [MIMIT charging infrastructure grants](https://www.mimit.gov.it/it/incentivi)
+- **Original temporal grain:** Grant windows
+- **Role in the study:** Public/domestic charger subsidies and funding windows where documented.
 
-## Acquisition & quality checks
-Historical realized installations must be distinguished from allocated funds.
+## What this directory contains
 
-## Source readiness checklist
-- [ ] Inspect original file or API schema, and document provider, license and reuse conditions.
-- [ ] Record URL, download command/method, release date, fetched date, raw file checksum and snapshot version.
-- [ ] Check usable coverage for Italy 2019–2025 (or clearly mark insufficient periods), unique keys and units.
-- [ ] Document planned transformations, joins, publication lags and limitations.
-- [ ] Add an immutable `raw/` file or reproducible retrieval script only when actual data is acquired.
+| File / folder | Contents |
+| --- | --- |
+| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-No dataset has been imported simply by creating this README.
+The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+
+## Data fields and processing
+
+**Core fields:** program, infrastructure type, subsidy amount, application windows and scope.
+
+**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+
+**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+
+## Integration
+
+Public/domestic charger subsidies and funding windows where documented. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).

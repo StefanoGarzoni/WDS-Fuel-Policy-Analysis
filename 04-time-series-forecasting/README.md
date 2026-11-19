@@ -1,17 +1,23 @@
 # Phase 04 — Time-Series Forecasting
 
-**Objective:** forecast national Italian petrol and diesel pump prices, with an empirically tested advantage over naïve methods.
+Predict Italian petrol and diesel prices using explicitly defined forecast horizons and chronological evaluation.
 
-### Tasks
-1. Primary horizon: weekly 1–4 weeks; secondary: monthly 1–3 months. Retain 2005+/1996+ histories where compatible.
-2. Establish last-value and seasonal-naïve baselines, then SARIMA/SARIMAX, regularized lag regression and gradient-boosted approaches; consider deep temporal models only if warranted.
-3. Backtest with rolling/expanding origin and fixed prediction horizons. Calculate MAE and RMSE (EUR/litre) for petrol and diesel separately, with intervals if supported.
-4. Evaluate feature blocks: past prices only → market variables → verified fiscal changes → EV/demand/news features.
-5. Enforce **as-of** availability: actual price releases, EV registrations and policies cannot appear before the publication date. Future Brent values cannot be used as known explanatory inputs to an unconditional forecast.
-6. Differentiate forecasts from conditional policy or oil-price scenarios.
+## What belongs in this branch
 
-### Deliverables
-Forecast dataset snapshots, evaluation scripts, baseline comparison, plots, interval/error analysis, documented release-lag and scenario assumptions.
+| Workstream / artifact | What it contains |
+| --- | --- |
+| **Forecast datasets** | Weekly and monthly series with known-at-prediction-time covariates. |
+| **Baselines** | Last-value and seasonal-naïve forecasts. |
+| **Models** | ARIMA/SARIMAX, lagged regression, boosting and temporal neural approaches where justified. |
+| **Backtesting** | Rolling/expanding windows, MAE/RMSE, horizon-specific errors and intervals. |
+| **Scenario analysis** | Conditional oil-price or fiscal assumptions kept separate from unconditional forecasts. |
 
-### Completion criteria
-Strict chronological evaluation, reproducible results and explicit identification of whether extra features improve the baselines.
+## Workflow
+
+`Forecast datasets` → `Baselines` → `Models` → `Backtesting` → `Scenario analysis`.
+
+## Connection to the rest of the repository
+
+Inputs: time-aligned validated price and market series plus supported policy/EV features. Outputs: backtest tables, reproducible models, forecast plots and model comparisons in EUR/L.
+
+See [project navigation](../README.md) for the full six-phase hierarchy.
