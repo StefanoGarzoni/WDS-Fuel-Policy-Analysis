@@ -1,0 +1,3 @@
+# Immutable dataset originals must retain their exact downloaded bytes on all OSes.
+# In particular, Git must not translate historical JSON LF↔CRLF on Windows.
+**/raw/** -text

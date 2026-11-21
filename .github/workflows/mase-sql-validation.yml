@@ -33,6 +33,28 @@ jobs:
         run: |
           python -m unittest discover -s 01-data-collection/fuel-market/mase-monthly-prices -p "test_*.py" -v
 
+      - name: Reproduce source normalization and compare committed outputs
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mase-monthly-prices/prepare_dataset.py --output /tmp/wds-mase-regen
+          python - <<'PY'
+          import csv, json, pathlib
+          root = pathlib.Path('01-data-collection/fuel-market/mase-monthly-prices/processed')
+          generated = pathlib.Path('/tmp/wds-mase-regen')
+          for name in ('fuel_prices_monthly_all.csv', 'fuel_prices_monthly_2019_2025.csv'):
+              with (root/name).open(newline='', encoding='utf-8') as f:
+                  stored = list(csv.DictReader(f))
+              with (generated/name).open(newline='', encoding='utf-8') as f:
+                  rebuilt = list(csv.DictReader(f))
+              assert stored == rebuilt, f"Non-reproducible processed CSV: {name}"
+          expected = json.loads((root/'validation_report.json').read_text())
+          actual = json.loads((generated/'validation_report.json').read_text())
+          expected.pop('generated_at_utc')
+          actual.pop('generated_at_utc')
+          assert expected == actual, 'Saved QA report differs from reproducible source audit'
+          print('Exact normalized content and QA report reproduced')
+          PY
+
       - name: Install ODBC Driver 18 and pyodbc
         run: |
           curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb

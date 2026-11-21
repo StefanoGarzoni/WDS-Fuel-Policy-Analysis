@@ -1,7 +1,7 @@
 # MASE Monthly Fuel Prices — Data Quality Report
 
 - Status: **study_window_validated_with_historical_warnings**
-- Source SHA-256: `6e8a0b94197409f92bda62aeb7c2ff4ad58a78847c89c1f32613216ecd5c4f79`
+- Source SHA-256: `272950f39020a0a9894a7786c3300d7eaaf4316b77bfbc75a20b4e42c370ddc0`
 - Source records: **3234**
 - Monthly petrol/diesel records: **740**
 - Study window: **2019–2025**, **168 / 168** expected rows

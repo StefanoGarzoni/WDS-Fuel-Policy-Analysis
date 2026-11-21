@@ -40,8 +40,17 @@ def validated_rows(csv_file: Path = CSV_FILE, report_path: Path = REPORT,
                    source_file: Path = SOURCE) -> tuple[list[tuple], dict]:
     """Return SQL-bound rows with exact Decimal values and trusted source fingerprint."""
     report = json.loads(report_path.read_text(encoding="utf-8"))
-    source_hash = hashlib.sha256(source_file.read_bytes()).hexdigest()
+    raw_bytes = source_file.read_bytes()
+    source_hash = hashlib.sha256(raw_bytes).hexdigest()
     if source_hash != report.get("source_sha256"):
+        if (b"\\r\\n" in raw_bytes
+                and hashlib.sha256(raw_bytes.replace(b"\\r\\n", b"\\n")).hexdigest()
+                == report.get("source_sha256")):
+            raise ValueError(
+                "Raw file line-ending conversion detected (Windows CRLF). "
+                "Restore the tracked raw file after pulling .gitattributes; "
+                "do not change its bytes manually."
+            )
         raise ValueError("Source SHA-256 differs from validation report; rerun source QA")
     window = report.get("study_window", {})
     if window.get("missing_months") or window.get("arithmetic_anomalies"):

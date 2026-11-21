@@ -75,6 +75,13 @@ class CanonicalSqlContractTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "SHA-256 differs"):
                 validated_rows(CSV_FILE, REPORT, fake)
 
+    def test_windows_line_endings_mismatch_detected(self):
+        with tempfile.TemporaryDirectory() as d:
+            fake = Path(d) / "source.json"
+            fake.write_bytes(SOURCE.read_bytes().replace(b"\\n", b"\\r\\n"))
+            with self.assertRaisesRegex(ValueError, "line-ending conversion"):
+                validated_rows(CSV_FILE, REPORT, fake)
+
     def test_database_same_facts_comparator(self):
         row = self.records[0]
         existing = (row[1], row[8], *row[9:])

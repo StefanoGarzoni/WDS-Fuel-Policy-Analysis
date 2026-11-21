@@ -48,7 +48,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Data fields | year, month, product code, total price, VAT, excise, net/industrial component (source values ×1,000). |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 | CSV-to-SQL mapping | `processed/fuel_prices_monthly_all.csv` → `wds.fuel_prices`: `date → period_start`, `product_code → source_product_code`, `fuel_grade = source_defined`; other same-named normalized fields are preserved |
-| Snapshot reference | `source_snapshot_sha256` comes from `processed/validation_report.json.source_sha256` (SHA-256 `6e8a0b94197409f92bda62aeb7c2ff4ad58a78847c89c1f32613216ecd5c4f79`) |
+| Snapshot reference | `source_snapshot_sha256` comes from `processed/validation_report.json.source_sha256` (SHA-256 `272950f39020a0a9894a7786c3300d7eaaf4316b77bfbc75a20b4e42c370ddc0`) |
 | Separate loader | `load_to_sqlserver.py` targets a differently shaped `dbo.FuelPrices` table in original units; it is not a canonical `wds.fuel_prices` importer |
 | Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
 
