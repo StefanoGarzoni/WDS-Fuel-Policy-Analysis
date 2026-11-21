@@ -22,7 +22,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 
 ## Large source files
 
-Quarterly MIMIT station-price archives are too large for standard Git history. Store official raw tarballs and large normalized partitions outside Git, with **immutable URL + exact SHA-256 + raw tar member name** recorded in source manifests and `wds.source_snapshots`. The [MIMIT history dataset](../fuel-market/mimit-station-prices/README.md) documents this pattern; its SQL [contract passed CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) on synthetic rows, which **does not prove historical-price acquisition or deployment**.
+All 94 original MIMIT quarter archives (47 prices, 47 registry; 2015-Q1 to 2026-Q3; **7,455,296,144 compressed bytes**) are now retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with the [versioned SHA-256 inventory](../fuel-market/mimit-station-prices/manifest/github_release_assets.json). Historical source files are intentionally excluded from standard Git history. Link each loaded source snapshot to its immutable archive SHA-256 and daily tar member name. The [MIMIT history dataset](../fuel-market/mimit-station-prices/README.md) documents this pattern; its SQL [contract passed CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) on synthetic rows, which **does not prove historical-price acquisition or deployment**.
 
 ## Provenance contract
 

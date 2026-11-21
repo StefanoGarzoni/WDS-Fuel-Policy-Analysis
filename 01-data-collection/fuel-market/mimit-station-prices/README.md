@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT historical station prices**
 
-**Status: S02 · Catalogued.** The expanded 2015–2026 dual-archive acquisition is planned (46 quarters, 92 assets); data uploaded later to GitHub Releases will be reclassified only after SHA/retention verification. The schema has been [tested on disposable SQL Server 2022](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) using synthetic rows; no original historical archive has been downloaded, retained or loaded.
+**Status: S03 · Acquired.** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling has begun with the real 2019-Q1 price archive**, but no 94-archive QA or SQL ingestion has yet been certified. The schema has been [tested on disposable SQL Server 2022](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) using synthetic rows; no original historical archive has been downloaded, retained or loaded.
 
 ## Source, grain and purpose
 
@@ -10,7 +10,7 @@
 | --- | --- |
 | Official source | [MIMIT historical fuel-price archives](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi) |
 | Official specification | [MIMIT CSV metadata](https://www.mimit.gov.it/images/stories/opendata/Metadati_10_febbraio_2026_prezzi_carburanti_archivio.pdf) |
-| Historical coverage | From March 2015; core study window **2019–2025** with 28 price quarters in the [study manifest](manifest/archives_2019_2025.csv) (1,412 MB published compressed sizes). Full-source preservation plan: **2015–2026 Q2**, 46 quarters × **both** price/anagrafica feeds = 92 assets in the [full manifest](manifest/archives_2015_2026_planned.csv) |
+| Historical coverage | From March 2015; core study window **2019–2025** with 28 price quarters in the [study manifest](manifest/archives_2019_2025.csv) (1,412 MB published compressed sizes). Full archive preserved: **2015–2026 Q3**, 47 quarters × **both** price/anagrafica feeds = **94 assets**, with SHA-256 in the [verified dual-source manifest](manifest/archives_2015_2026_planned.csv) |
 | Observational grain | One station × daily 08:00 snapshot × fuel label × self/served |
 | Intended analysis | Distribution of pump prices among stations, spatial differences (after joining separate historical station registry), service and brand differences |
 | Units | Published `prezzo` has **3 decimal places**; EUR/litre for petrol/diesel, EUR/kg for methane |
@@ -23,9 +23,11 @@ The original price snapshots do **not** contain province, coordinates or brand. 
 | Path | What it contains |
 | --- | --- |
 | [`manifest/archives_2019_2025.csv`](manifest/archives_2019_2025.csv) | 28 research-window price URLs and acquisition/SHA registry |
-| [`manifest/archives_2015_2026_planned.csv`](manifest/archives_2015_2026_planned.csv) | Full 92-asset historic plan: both original feeds, year-release names, and SHA fields still blank pending verified upload |
-| `manifest/github_release_assets.json` (generated after upload) | Verified per-asset SHA-256, GitHub Release URL and byte size, **not yet present** |
+| [`manifest/archives_2015_2026_planned.csv`](manifest/archives_2015_2026_planned.csv) | Legacy filename; now the **94 verified/retained archives** with SHA-256 and release tags |
+| [`manifest/github_release_assets.json`](manifest/github_release_assets.json) | **Authoritative verified inventory**: all 94 Release asset URLs, sizes, hashes and status |
 | [`raw/README.md`](raw/README.md) | Rules for retaining huge original archives externally (with exact SHA-256) |
+| [`processed/2019_Q1_source_profile.json`](processed/2019_Q1_source_profile.json) | **Real archive QA**: 90 days and 8,398,152 records, types, missing days, duplicate keys, anomalous prices |
+| [`profile_original_price_quarter.py`](profile_original_price_quarter.py) | Reproducible full-archive price profiling without changing the original |
 | [`probe_archive.py`](probe_archive.py) | Downloads/inspects one official archive without extracting untrusted tar paths; checks daily CSV headers |
 | [`verify_official_index.py`](verify_official_index.py) | Checks the 28 official quarter URLs, published size metadata and optionally the live index |
 | [`test_verify_official_index.py`](test_verify_official_index.py) | Manifest-coverage checks using synthetic HTML, not source-price records |
@@ -48,7 +50,23 @@ The original MIMIT page publishes quarterly `.tar.gz` containers with daily `pre
 5. Produce normalized external `.csv.gz`, checksum-linked to its originating quarter, and JSON QA (counts, date coverage, exclusions, anomalies). Only source-backed corrections may be applied to derived data.
 6. After complete, independently validated source coverage, load into SQL and verify province/brand joins against **historical** registry snapshots, then certify.
 
-**Bulk-source policy:** The full ~6.5 GB compressed, two-feed history will be stored as **GitHub Release assets, grouped by year** (not Git commits). The verified manifest will be committed to `main` after successful uploads. The two original feeds share quarterly filenames, so release asset names are disambiguated without changing original bytes. Archiving all original station snapshots in Git would create multi-gigabyte history. Only code, manifest, QA evidence, SQL definitions and suitably small aggregated outputs belong in Git; external archives and large normalized files must remain reproducibly retrievable and checksummed.
+**Bulk-source policy:** The full **7.455 GB compressed, two-feed history is stored as GitHub Release assets, grouped by year** (not Git commits). The complete verified manifest is committed to `main`. The two original feeds share quarterly filenames, so release asset names are disambiguated without changing original bytes. Archiving all original station snapshots in Git would create multi-gigabyte history. Only code, manifest, QA evidence, SQL definitions and suitably small aggregated outputs belong in Git; external archives and large normalized files must remain reproducibly retrievable and checksummed.
+
+## Real source profiling — 2019 Q1 (S04 started)
+
+The original `mimit_prezzi_2019_Q1.tar.gz` was byte-checked against the release manifest (SHA-256 `6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55`) and **all 90 daily CSV files were inspected**. [Machine-readable results](processed/2019_Q1_source_profile.json):
+
+| Evidence | Verified 2019 Q1 values |
+| --- | ---: |
+| Daily 08:00 files (2019-01-01 to 2019-03-31) | 90; no missing dates |
+| Source records (all fuel labels) | 8,398,152 |
+| Original distinct fuel names | 40 |
+| Standard `Benzina` / `Gasolio` records | 3,136,354 / 3,124,437 |
+| Service mode self / served | 4,489,225 / 3,908,927 |
+| Duplicate station+fuel+mode keys within days | 0 for standard fuel labels |
+| Standard-fuel prices ≤0.010 EUR/L | **487**, retained and flagged for review |
+
+These totals apply **only to 2019 Q1**. This is a valid real-data S04 pilot, not evidence that all other quarters have been profiled. Preserve fuel labels exactly and keep anomalous prices for investigation rather than making silent corrections.
 
 ## SQL mapping and reuse
 

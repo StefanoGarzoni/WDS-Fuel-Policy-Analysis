@@ -34,7 +34,7 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 
 ## Historical MIMIT source retention
 
-The station-price and historical station-registry folders share the official 2015–2026 Q2 archive index. The [92-asset dual-source acquisition plan](mimit-station-prices/manifest/archives_2015_2026_planned.csv) preserves both original columns (prices and anagrafica); **2019–2025 remains the research window**. Large verified original archives will reside in year-grouped GitHub Releases with an on-Git manifest of SHA-256 hashes, not in the Git history. Neither MIMIT dataset is promoted beyond S02 merely because the plan exists.
+The station-price and historical station-registry folders share the official 2015–2026 Q3 archive index. The [92-asset dual-source acquisition plan](mimit-station-prices/manifest/archives_2015_2026_planned.csv) preserves both original columns (prices and anagrafica); **2019–2025 remains the research window**. Large verified original archives will reside in year-grouped GitHub Releases with an on-Git manifest of SHA-256 hashes, not in the Git history. Neither MIMIT dataset is promoted beyond S02 merely because the plan exists.
 
 ## Shared SQL destinations
 

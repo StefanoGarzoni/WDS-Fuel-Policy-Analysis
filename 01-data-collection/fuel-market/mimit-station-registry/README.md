@@ -15,7 +15,7 @@
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-The historical MIMIT [two-feed archive plan](../mimit-station-prices/manifest/archives_2015_2026_planned.csv) includes all **46 quarterly anagrafica archives** from 2015-Q1 through 2026-Q2. The full original archives will be published to GitHub Releases alongside the price archives (one release per year, separate asset names); price and registry data remain separate datasets with distinct source IDs. This is an acquisition **plan**, not completed historical QA or SQL ingestion.
+**Lifecycle: S03 · Acquired.** The original MIMIT [dual-feed verified manifest](../mimit-station-prices/manifest/github_release_assets.json) records all **47 quarterly anagrafica archives** (2015-Q1 through 2026-Q3), retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with exact SHA-256 and byte-size checks. The 47 price counterparts have distinct asset names. Station-registry records have **not yet been profiled, normalized or loaded into SQL**; the schema remains a candidate.
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
