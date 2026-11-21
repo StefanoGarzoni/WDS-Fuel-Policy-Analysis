@@ -37,7 +37,8 @@ jobs:
           print('Non-Monday dates:',sorted(r['DATA_RILEVAZIONE'] for r in rows if to_date(r['DATA_RILEVAZIONE']).weekday()!=0))
           for r in rows:
               d = to_date(r['DATA_RILEVAZIONE'])
-              if datetime.date(2006, 4, 17) <= d <= datetime.date(2006, 5, 15):
+              if (datetime.date(2006, 4, 17) <= d <= datetime.date(2006, 5, 15)
+                  or datetime.date(2022, 12, 19) <= d <= datetime.date(2023, 1, 16)):
                   print('2006 exception:', r.get('DATA_RILEVAZIONE'), 'petrol:',r.get('BENZINA'), 'diesel:',r.get('GASOLIO_AUTO'))
           years = collections.Counter(to_date(r['DATA_RILEVAZIONE']).year for r in rows)
           print('Rows by year:',sorted(years.items()))

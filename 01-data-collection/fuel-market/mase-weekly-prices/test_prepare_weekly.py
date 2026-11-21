@@ -33,6 +33,14 @@ class WeeklyDatasetTest(unittest.TestCase):
             analyze(json.dumps(rows+[rows[0]]).encode(), study_start=2019,
                     study_end=2019, strict_study=False)
 
+    def test_source_sunday_week_end_exception(self):
+        rows = [{"DATA_RILEVAZIONE": "2023-01-01", "BENZINA": 1644.0, "GASOLIO_AUTO": 1710.0}]
+        parsed, _, report = analyze(json.dumps(rows).encode(), study_start=2022,
+                                    study_end=2023, strict_study=False)
+        self.assertEqual(parsed[0]["date"], "2022-12-26")
+        self.assertEqual(parsed[0]["report_date"], "2023-01-01")
+        self.assertEqual(report["nonstandard_report_dates"], ["2023-01-01"])
+
     def test_shifted_reporting_day_keeps_original_reference_week(self):
         result, _, report = analyze(example(first="2019-01-08", weeks=2),
                                     study_start=2018, study_end=2019, strict_study=False)

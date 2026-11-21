@@ -80,9 +80,16 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
             raise ValueError(f"Duplicate source report date: {rd}")
         report_dates.add(rd)
         dates.append(rd)
-        # Ministerial methodology: effective week precedes the reporting week.
-        # The report date is usually Monday, but can shift due to public holidays.
-        week_start = rd - timedelta(days=rd.weekday() + 7)
+        # The regular reporting day is Monday: prices describe the previous week.
+        # A 2006 holiday produced a redundant Tuesday report. The single
+        # 2023-01-01 Sunday row labels a week END rather than its next Monday
+        # report date; map it to 2022-12-26. No raw date/value is altered.
+        if rd.weekday() in (0, 1):
+            week_start = rd - timedelta(days=rd.weekday() + 7)
+        elif rd.isoformat() == "2023-01-01":
+            week_start = rd - timedelta(days=6)
+        else:
+            raise ValueError(f"Unreviewed nonstandard weekly reporting date: {rd}")
         if week_start in calendar_weeks:
             previous = original_by_week[week_start]
             same_fuels = all(
@@ -154,6 +161,7 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
         "original_field_names": sorted(source_fields),
         "source_reporting_period": {"first": min(dates).isoformat(), "last": max(dates).isoformat()},
         "report_weekdays": dict(sorted(Counter(d.strftime("%A") for d in dates).items())),
+        "nonstandard_report_dates": [d.isoformat() for d in dates if d.weekday() != 0],
         "normalized_week_period": {"first": results[0]["date"], "last": results[-1]["date"]},
         "normalized_rows": len(results),
         "study_window": {"start_year": study_start, "end_year": study_end,
@@ -165,8 +173,10 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
         "nonweekly_gaps": date_gaps,
         "duplicate_effective_week_reports": duplicate_reports,
         "price_components": "gross prices only; net/VAT/excise not in report export",
-        "note": ("DATA_RILEVAZIONE is the official reporting date (generally Monday; holiday shifts exist); "
-                 "price refers to the preceding calendar Monday-Sunday. "
+        "note": ("Regular DATA_RILEVAZIONE is Monday for the previous Mon-Sun price; "
+                 "the duplicate 2006-05-02 holiday report is excluded from derived rows, "
+                 "and the source's 2023-01-01 Sunday date denotes a week ending Sunday. "
+                 "Missing source weeks remain NULL/missing, never imputed. "
                  "Do not treat this as a known-at-week-start covariate.")
     }
     return results, study, report
