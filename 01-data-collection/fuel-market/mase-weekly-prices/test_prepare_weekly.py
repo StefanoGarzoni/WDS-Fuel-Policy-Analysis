@@ -1,0 +1,58 @@
+"""Synthetic validation checks for MASE weekly source; no networking required."""
+import json
+import unittest
+from datetime import date, timedelta
+from prepare_weekly import analyze, to_date, to_price
+
+
+def example(first="2019-01-07", weeks=52, overrides=None):
+    start = date.fromisoformat(first)
+    data = [{"DATA_RILEVAZIONE": (start+timedelta(days=7*i)).isoformat(),
+             "BENZINA": "1490.13", "GASOLIO_AUTO": 1434.73} for i in range(weeks)]
+    if overrides:
+        data[0].update(overrides)
+    return json.dumps(data).encode("utf-8")
+
+
+class WeeklyDatasetTest(unittest.TestCase):
+    def test_price(self):
+        self.assertEqual(to_price("1490.13", "a"), "1.49013")
+
+    def test_report_week_is_previous_week(self):
+        data, study, rep = analyze(example(), study_start=2018, study_end=2019,
+                                   strict_study=False)
+        self.assertEqual(data[0]["date"], "2018-12-31")
+        self.assertEqual(data[0]["report_date"], "2019-01-07")
+        self.assertEqual(data[0]["frequency"], "week")
+        self.assertEqual(data[0]["net_price_eur_l"], "")
+        self.assertEqual(rep["normalized_rows"], 104)
+
+    def test_reject_duplicate_report(self):
+        rows = json.loads(example(weeks=2))
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            analyze(json.dumps(rows+[rows[0]]).encode(), study_start=2019,
+                    study_end=2019, strict_study=False)
+
+    def test_reject_nonmonday(self):
+        with self.assertRaisesRegex(ValueError, "Monday"):
+            analyze(example(first="2019-01-08",weeks=2),
+                    study_start=2019, study_end=2019, strict_study=False)
+
+    def test_reject_nan_and_negative(self):
+        for value in ("NaN", -300, None, 20000):
+            with self.subTest(value=value):
+                with self.assertRaises(ValueError):
+                    analyze(example(weeks=2, overrides={"BENZINA": value}),
+                            study_start=2019, study_end=2019, strict_study=False)
+
+    def test_reject_missing_study_weeks(self):
+        with self.assertRaisesRegex(ValueError, "Missing"):
+            analyze(example(), study_start=2019, study_end=2019,
+                    strict_study=True)
+
+    def test_date_parsing(self):
+        self.assertEqual(to_date("07/01/2019"), date(2019, 1, 7))
+
+
+if __name__ == "__main__":
+    unittest.main()

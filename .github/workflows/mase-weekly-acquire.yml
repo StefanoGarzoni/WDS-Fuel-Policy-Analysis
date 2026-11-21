@@ -1,0 +1,42 @@
+name: MASE weekly official-source acquisition
+
+on:
+  push:
+    paths:
+      - '.github/workflows/mase-weekly-acquire.yml'
+      - '01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py'
+      - '01-data-collection/fuel-market/mase-weekly-prices/test_prepare_weekly.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  acquire-official-snapshot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate parser
+        run: |
+          python -m unittest discover -s 01-data-collection/fuel-market/mase-weekly-prices -p 'test_prepare_weekly.py' -v
+      - name: Fetch and validate official MASE snapshot
+        run: |
+          python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py --fetch
+      - name: Stage verified raw snapshot and normalized files in separate branch
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          BRANCH="stage/mase-weekly-${GITHUB_RUN_ID}"
+          git switch -c "$BRANCH"
+          git add 01-data-collection/fuel-market/mase-weekly-prices/raw/ \
+                  01-data-collection/fuel-market/mase-weekly-prices/processed/
+          git commit -m "data: stage official MASE weekly JSON and normalized CSV"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "Snapshot stage branch: $BRANCH"
