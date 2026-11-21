@@ -46,9 +46,11 @@ class WeeklyDatasetTest(unittest.TestCase):
                             study_start=2019, study_end=2019, strict_study=False)
 
     def test_reject_missing_study_weeks(self):
+        rows = json.loads(example(first="2005-01-03", weeks=1140))
+        rows = [r for r in rows if r["DATA_RILEVAZIONE"] != "2022-04-04"]
         with self.assertRaisesRegex(ValueError, "Missing"):
-            analyze(example(), study_start=2019, study_end=2019,
-                    strict_study=True)
+            analyze(json.dumps(rows).encode(), study_start=2019,
+                    study_end=2025, strict_study=True)
 
     def test_date_parsing(self):
         self.assertEqual(to_date("07/01/2019"), date(2019, 1, 7))

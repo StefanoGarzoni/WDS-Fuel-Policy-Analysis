@@ -102,7 +102,7 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
                 "source_id": SOURCE_ID,
             })
 
-    if min(dates).year > 2005 or max(dates).year < study_end:
+    if strict_study and (min(dates).year > 2005 or max(dates).year < study_end):
         raise ValueError("Insufficient historical/reporting date coverage")
     if len(dates) < 1000 and strict_study:
         raise ValueError(f"Short official history: {len(dates)} weeks")
