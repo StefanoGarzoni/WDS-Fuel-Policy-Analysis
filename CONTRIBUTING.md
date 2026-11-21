@@ -22,3 +22,7 @@ Start at [README.md](README.md) → phase README → category README (Phase 01) 
 
 ## Scientific integrity
 Distinguish estimates from observations, annual stock from monthly flows, and association from causality. Do not leak future publications into a backtest. Preserve evidence and publish negative findings where relevant.
+
+## Canonical SQL
+
+The `01-data-collection/database/` directory defines the `wds` schema, stable source IDs and snapshot lineage. Source loaders targeting legacy `dbo.FuelPrices` / `dbo.Refineries` are not canonical loaders; use the corresponding normalized CSV and explicit `wds` importer. Schema design happens at S04; actual database installation and record-by-record validation at S07–S08.

@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.macro_controls` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.macro_controls` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, country/region, period and economic indicator |
 | Proposed fields | region/country, period, economic activity, employment and industrial indicators. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |

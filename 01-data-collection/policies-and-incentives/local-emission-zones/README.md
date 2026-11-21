@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.access_restrictions` — **candidate table**, physical design starts at S04 |
+| SQL destination | `wds.access_restrictions` — **candidate table**, physical design starts at S04 |
 | Natural record key | source, region/city, LEZ, vehicle class and effective date |
 | Proposed fields | region/city, LEZ area, Euro class, restricted hours, exemptions, effective dates. |
 | Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |

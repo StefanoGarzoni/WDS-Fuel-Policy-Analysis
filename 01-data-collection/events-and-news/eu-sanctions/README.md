@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `EVENTS_AND_NEWS__EU_SANCTIONS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.policy_events` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.policy_events` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, legal act, affected scope and effective date |
 | Proposed fields | EU legal measure, announcement/effective date, commodities and sanction scope. |
 | Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |

@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.fuel_demand` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.fuel_demand` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, reference month, country and fuel product |
 | Proposed fields | month, fuel product, delivered/consumed volume or mass, unit and revisions. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |

@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__INFLATION_HICP` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.macro_controls` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.macro_controls` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, country, month and HICP measure |
 | Proposed fields | country, month, harmonized CPI index/rate and reference base. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |

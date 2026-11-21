@@ -21,7 +21,10 @@
 | [`processed/validation_report.md`](processed/validation_report.md) | Normalized data or validation report |
 | [`apply_verified_corrections_sqlserver.sql`](apply_verified_corrections_sqlserver.sql) | Reviewed SQL correction query |
 | [`corrections.json`](corrections.json) | Versioned, verified source overrides |
-| [`load_to_sqlserver.py`](load_to_sqlserver.py) | SQL Server ingestion |
+| [`load_to_sqlserver.py`](load_to_sqlserver.py) | Older `dbo.FuelPrices` ingestion, not canonical |
+| [`load_canonical_sqlserver.py`](load_canonical_sqlserver.py) | Transactional canonical `wds.fuel_prices` import + database audit |
+| [`test_canonical_sqlserver.py`](test_canonical_sqlserver.py) | CSV-to-SQL mapping, checksum and error handling unit tests |
+| [`sql_integration_smoke.py`](sql_integration_smoke.py) | Real SQL Server integration, idempotency and rollback test |
 | [`prepare_dataset.py`](prepare_dataset.py) | Normalize, validate and generate reports |
 | [`test_prepare_dataset.py`](test_prepare_dataset.py) | Unit and source-regression tests |
 
@@ -40,13 +43,13 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `MASE_MONTHLY_FUEL_PRICES` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `dbo.fuel_prices` — **DDL defined; deployment not verified** |
+| SQL destination | `wds.fuel_prices` — **DDL defined; deployment not verified** |
 | Natural record key | source, country, month, fuel type/grade, service mode |
 | Data fields | year, month, product code, total price, VAT, excise, net/industrial component (source values ×1,000). |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
-| CSV-to-SQL mapping | `processed/fuel_prices_monthly_all.csv` → `dbo.fuel_prices`: `date → period_start`, `product_code → source_product_code`, `fuel_grade = source_defined`; other same-named normalized fields are preserved |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
+| CSV-to-SQL mapping | `processed/fuel_prices_monthly_all.csv` → `wds.fuel_prices`: `date → period_start`, `product_code → source_product_code`, `fuel_grade = source_defined`; other same-named normalized fields are preserved |
 | Snapshot reference | `source_snapshot_sha256` comes from `processed/validation_report.json.source_sha256` (SHA-256 `6e8a0b94197409f92bda62aeb7c2ff4ad58a78847c89c1f32613216ecd5c4f79`) |
-| Separate loader | `load_to_sqlserver.py` targets a differently shaped `dbo.FuelPrices` table in original units; it is not a canonical `dbo.fuel_prices` importer |
+| Separate loader | `load_to_sqlserver.py` targets a differently shaped `dbo.FuelPrices` table in original units; it is not a canonical `wds.fuel_prices` importer |
 | Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
 
 Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
@@ -54,6 +57,24 @@ Source folders document how their own records map into shared SQL entities. Anot
 ## Integration
 
 Price, VAT, excise and ex-tax components; primary Italy price target. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+## S07–S09: canonical SQL import and verification
+
+The canonical SQL Server destination is `wds.fuel_prices`, separated from the older `dbo.FuelPrices` table. The import **always uses the validated CSV** and checks the raw snapshot SHA-256; it never rewrites source data or silently overwrites an existing observation.
+
+From the repository root:
+
+```powershell
+python -m pip install pyodbc
+python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py
+# Set WDS_DB_SERVER, WDS_DB_NAME, WDS_DB_USER, WDS_DB_PASSWORD for your dedicated SQL Server DB.
+# Configure WDS_DB_DRIVER; use WDS_DB_TRUST_SERVER_CERTIFICATE=yes only for trusted local test instances.
+python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --apply --audit-output mase_sql_audit.json
+python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --check
+```
+
+`--apply` installs `wds` DDL, registers the source/snapshot, imports and checks every record in one SQL transaction. Re-running it must insert **0** duplicates; a conflicting row causes rollback. The [GitHub Actions test](../../../../.github/workflows/mase-sql-validation.yml) runs these checks in a temporary SQL Server DB. **S09 requires verified real SQL execution and documented analytical suitability**; code alone does not certify deployment. Release timestamps are not derived from the JSON; do not treat this historical source as a known-in-advance predictive covariate.
+
+
 ## Reproduce the processed dataset
 
 ```bash

@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.transport_activity` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.transport_activity` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, road area, reporting period, vehicle class and traffic metric |
 | Proposed fields | road/network, vehicle class, period, traffic intensity and/or freight flows. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |

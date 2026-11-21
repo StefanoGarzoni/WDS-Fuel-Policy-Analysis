@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.tourism_activity` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.tourism_activity` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, territory, month and tourism metric |
 | Proposed fields | region, month, visitors/overnights and related seasonal indicator. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |

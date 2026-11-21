@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.policy_events` — **candidate table**, physical design starts at S04 |
+| SQL destination | `wds.policy_events` — **candidate table**, physical design starts at S04 |
 | Natural record key | source, regulation, fleet class and compliance year |
 | Proposed fields | legal act, fleet target, emission threshold, covered years and adoption/effective dates. |
 | Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |

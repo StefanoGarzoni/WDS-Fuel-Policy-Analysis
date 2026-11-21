@@ -10,20 +10,25 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
 | [source_catalog.csv](source_catalog.csv) | Registry of 45 stable source identifiers, dataset paths and table destinations |
-| [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `dbo.data_sources` and `dbo.source_snapshots` |
+| [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
+| [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
 
-**DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
+**All canonical tables are in schema `wds`** to avoid case-insensitive collisions with old `dbo.FuelPrices` and `dbo.Refineries`. **DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
 
 ## Provenance contract
 
 - **`source_id`** is an immutable, repository-wide source identifier (see `source_catalog.csv`); it never changes when two sources reuse one table.
-- **`source_snapshot_sha256`** identifies the exact immutable raw file behind the normalized facts. It references `dbo.source_snapshots`, together with `source_id`.
+- **`source_snapshot_sha256`** identifies the exact immutable raw file behind the normalized facts. It references `wds.source_snapshots`, together with `source_id`.
 - A natural key always includes source, geography, observation period/grain and relevant product/entity qualifiers. Within an operational fact table, a newer snapshot may supersede a previously published row, with previous raw versions retained for replay.
-- `dbo.data_sources` connects a source ID to its provider and repository directory. `dbo.source_snapshots` records source file/version provenance; both are designed before downstream data tables.
-- **A table is not a dataset.** For example `dbo.fuel_prices` combines comparable MASE and EU national price rows, while MIMIT individual-station prices require their own station-level table and station dimension.
+- `wds.data_sources` connects a source ID to its provider and repository directory. `wds.source_snapshots` records source file/version provenance; both are designed before downstream data tables.
+- **A table is not a dataset.** For example `wds.fuel_prices` combines comparable MASE and EU national price rows, while MIMIT individual-station prices require their own station-level table and station dimension.
 - **Shared field names and units:** ISO geography, period dates, `frequency`, fuel identifiers and explicit `*_eur_l` fields. For event-driven tables preserve announced, enacted and effective timestamps separately.
+
+## Executable S07–S08 integration
+
+The MASE source uses [load_canonical_sqlserver.py](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to validate the processed CSV, execute reviewed DDL, insert the exact rows transactionally, check the database, and reject any conflicting re-import. The script defaults to **offline preview**; `--apply` writes, `--check` verifies read-only. [SQL smoke tests](../fuel-market/mase-monthly-prices/sql_integration_smoke.py) cover repeated imports, direct SQL comparisons and rollback in an isolated test DB. No live server is presumed available.
 
 ## Schema governance
 

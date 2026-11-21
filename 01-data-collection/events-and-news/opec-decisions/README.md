@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `EVENTS_AND_NEWS__OPEC_DECISIONS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.market_events` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.market_events` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, decision ID/date and producer group |
 | Proposed fields | decision date, group/country, output target/adjustment and statement URL. |
 | Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |

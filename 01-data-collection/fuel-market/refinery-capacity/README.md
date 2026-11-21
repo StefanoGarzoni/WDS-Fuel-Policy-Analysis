@@ -34,10 +34,10 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `FUEL_MARKET__REFINERY_CAPACITY` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `dbo.refinery_capacity` — **Logical design; physical DDL deferred** |
+| SQL destination | `wds.refinery_capacity` — **Logical design; physical DDL deferred** |
 | Natural record key | source, country and year |
 | Data fields | country, year, number of refineries, kbbl/calendar-day, Mt/year, EU share and biorefinery count. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 | Logical SQL fields | `country → country_code` (ISO conversion), `year`, `refineries`, `primary_capacity_kbbl_cd`, `primary_capacity_mt_a`, `pct_eu_total`, `biorefineries` |
 | Draft relationship | Annual country-level entity; see [refinery logical mapping](../../database/ER.md#draft-refinery-capacity-s04) |
 | Separate loader | Existing `load_to_sqlserver.py` targets `dbo.Refineries` using country names, not the planned canonical table |

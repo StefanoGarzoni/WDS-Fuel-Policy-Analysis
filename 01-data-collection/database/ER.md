@@ -1,6 +1,10 @@
 # Project Database — ER Diagram & Table Registry
 
-This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; no such shared-database deployment is claimed here.
+This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; no persistent shared-database deployment is claimed here. Canonical tables use schema `wds`, not legacy `dbo`.
+
+## Database namespace and execution evidence
+
+The `wds` namespace deliberately prevents a name collision with the older `dbo.FuelPrices` table on case-insensitive SQL Server installations. The canonical `wds.fuel_prices` DDL and the `wds.v_fuel_prices_monthly` view are versioned. Use the [integration workflow](../../.github/workflows/mase-sql-validation.yml) and the [MASE canonical loader](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to check actual schema creation and per-row values.
 
 ## Source lineage and defined canonical schema
 
@@ -46,19 +50,20 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
 | --- | --- | --- | --- | --- |
-| `dbo.data_sources` | Stable source identity, PK `source_id` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | Not verified |
-| `dbo.source_snapshots` | Raw snapshot ID, PK `(source_id, snapshot_sha256)` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | Not verified |
-| `dbo.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly, EU oil bulletin | **DDL defined** ([002](schema/002_fuel_prices.sql)) | Not verified |
-| `dbo.refinery_capacity` | Annual country capacity, natural key source + country + year | EU refinery capacity | **Logical draft (S04)** | Not verified |
-| `dbo.stations` / `dbo.station_fuel_prices` | Station dimension and timestamped station-level fuel prices | MIMIT registry and station price feeds | Candidate | Not verified |
-| `dbo.oil_market_prices` / `dbo.exchange_rates` / `dbo.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
-| `dbo.oil_supply` / `dbo.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
-| `dbo.fuel_tax_rates` / `dbo.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
-| `dbo.incentive_programs` / `dbo.incentive_utilization` / `dbo.policy_benefits` / `dbo.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
-| `dbo.ev_registrations` / `dbo.vehicle_fleet` | New registrations versus circulating vehicles | Ember, UNRAE, ACI, IEA | Candidate | Not verified |
-| `dbo.charging_infrastructure` / `dbo.electricity_prices` / `dbo.charging_tariffs` / `dbo.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
-| `dbo.fuel_demand` / `dbo.macro_controls` / `dbo.transport_activity` / `dbo.tourism_activity` | Consumption and contextual variables | MASE, ISTAT, Eurostat, MIT | Candidate | Not verified |
-| `dbo.news_events` / `dbo.market_events` | Published events and market decisions | GDELT, press, sanctions, OPEC | Candidate | Not verified |
+| `wds.data_sources` | Stable source identity, PK `source_id` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | Not verified |
+| `wds.source_snapshots` | Raw snapshot ID, PK `(source_id, snapshot_sha256)` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | Not verified |
+| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly, EU oil bulletin | **DDL defined** ([002](schema/002_fuel_prices.sql)) | Not verified |
+| `wds.v_fuel_prices_monthly` | Source-preserving monthly analytical view joining prices, source registry and snapshots | MASE monthly; later compatible sources | **DDL defined** ([004](schema/004_monthly_view.sql)) | Not verified |
+| `wds.refinery_capacity` | Annual country capacity, natural key source + country + year | EU refinery capacity | **Logical draft (S04)** | Not verified |
+| `wds.stations` / `wds.station_fuel_prices` | Station dimension and timestamped station-level fuel prices | MIMIT registry and station price feeds | Candidate | Not verified |
+| `wds.oil_market_prices` / `wds.exchange_rates` / `wds.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
+| `wds.oil_supply` / `wds.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
+| `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
+| `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
+| `wds.ev_registrations` / `wds.vehicle_fleet` | New registrations versus circulating vehicles | Ember, UNRAE, ACI, IEA | Candidate | Not verified |
+| `wds.charging_infrastructure` / `wds.electricity_prices` / `wds.charging_tariffs` / `wds.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
+| `wds.fuel_demand` / `wds.macro_controls` / `wds.transport_activity` / `wds.tourism_activity` | Consumption and contextual variables | MASE, ISTAT, Eurostat, MIT | Candidate | Not verified |
+| `wds.news_events` / `wds.market_events` | Published events and market decisions | GDELT, press, sanctions, OPEC | Candidate | Not verified |
 
 The authoritative *source-to-table* mapping for all 45 dataset directories is [source_catalog.csv](source_catalog.csv), also summarized in each dataset/category README. Candidates are architectural placeholders, not empty deployed tables.
 
@@ -81,7 +86,7 @@ Logical entity `refinery_capacity` for annual structural supply, retained separa
 
 [Dataset README](../fuel-market/mase-monthly-prices/README.md) · [Source JSON](../fuel-market/mase-monthly-prices/raw/prezzi_carburanti_mensili_dati_completi_dal_1996_a_20261118.json) · [Normalized CSV](../fuel-market/mase-monthly-prices/processed/fuel_prices_monthly_all.csv) · [QA report](../fuel-market/mase-monthly-prices/processed/validation_report.json).
 
-| Normalized CSV field | Target `dbo.fuel_prices` | Rule |
+| Normalized CSV field | Target `wds.fuel_prices` | Rule |
 | --- | --- | --- |
 | `source_id` | `source_id` | Constant `MASE_MONTHLY_FUEL_PRICES`; FK to `data_sources` |
 | Validation report `source_sha256` | `source_snapshot_sha256` | FK to `source_snapshots`, snapshot registered before insert |

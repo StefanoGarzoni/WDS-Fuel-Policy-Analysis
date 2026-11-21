@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.policy_benefits` — **candidate table**, physical design starts at S04 |
+| SQL destination | `wds.policy_benefits` — **candidate table**, physical design starts at S04 |
 | Natural record key | source, region, benefit category and validity dates |
 | Proposed fields | jurisdiction, vehicle type, ownership/parking benefit, monetary value and validity. |
 | Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |

@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `ELECTRIC_MOBILITY__EUROSTAT_CHARGING` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.charging_infrastructure` — **candidate**, subject to S04 profiling |
+| SQL destination | `wds.charging_infrastructure` — **candidate**, subject to S04 profiling |
 | Natural record key | source, country, year and charging indicator |
 | Proposed fields | country, year, charging stations/points or charging-power indicator and definition. |
 | Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |

@@ -89,9 +89,9 @@ Only applicable data/code directories and files are maintained for each source; 
 
 **Design at S04; deploy at S07.** A source folder is an acquisition unit, not necessarily a physical SQL table. The [database architecture](database/README.md) owns the shared schema, while each dataset README records its source-to-SQL field mapping. The ER inventory distinguishes **DDL defined**, **logical draft**, **candidate table** and **verified DB deployment**.
 
-- **Reusable facts:** MASE monthly, MASE weekly and the comparable EU weekly bulletin are mapped to `dbo.fuel_prices`; period grain and source stay explicit. Station-level MIMIT reports map to `dbo.station_fuel_prices` rather than losing station identity.
-- **Stable lineage:** Every dataset owns a repository-wide `source_id` from [source_catalog.csv](database/source_catalog.csv). Physical rows also reference `(source_id, source_snapshot_sha256)`, linking to the exact immutable input file in `dbo.source_snapshots`.
-- **Shared source registry:** `dbo.data_sources` maps the identifier to its category, dataset folder and provider URL. Natural/primary keys include source + geography + period + frequency + product/entity qualifiers.
+- **Reusable facts:** MASE monthly, MASE weekly and the comparable EU weekly bulletin are mapped to `wds.fuel_prices`; period grain and source stay explicit. Station-level MIMIT reports map to `wds.station_fuel_prices` rather than losing station identity.
+- **Stable lineage:** Every dataset owns a repository-wide `source_id` from [source_catalog.csv](database/source_catalog.csv). Physical rows also reference `(source_id, source_snapshot_sha256)`, linking to the exact immutable input file in `wds.source_snapshots`.
+- **Shared source registry:** `wds.data_sources` maps the identifier to its category, dataset folder and provider URL. Natural/primary keys include source + geography + period + frequency + product/entity qualifiers.
 - **Compatibility:** Type and unit conversions belong in source-specific ETL, not in ad hoc joins; the source README documents CSV-to-table column mappings. Table definitions and versioned changes belong in `database/schema/`.
 - **No implied deployment:** Having a `CREATE TABLE`, an SQL loader or a database design in Git does not establish that tables were executed or populated in a connected SQL Server instance.
 
@@ -105,6 +105,12 @@ Only applicable data/code directories and files are maintained for each source; 
 - **Integration:** joins use shared geography and valid time; mixed-frequency indicators remain distinguishable and forecasting features respect their actual public release date.
 
 **Price mechanism:** crude + refined product markets + currency + fiscal components + distribution conditions → pump prices. **Mobility mechanism:** regulation and incentives → EV adoption/charging → fuel demand → potential long-run price response.
+
+## Canonical SQL namespace and execution
+
+The project's canonical tables use the **`wds` SQL Server schema**. This deliberately isolates them from older `dbo.FuelPrices` / `dbo.Refineries` tables (SQL Server names are often case-insensitive). A physical table or view is not marked deployed until a real SQL execution and data-integrity audit proves it.
+
+For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/README.md) provides a transactional, repeatable `wds.fuel_prices` importer. The [SQL Server validation workflow](../.github/workflows/mase-sql-validation.yml) tests schema creation, source provenance, full-row comparison, analytical view and idempotency in an isolated database. A transient CI environment demonstrates repeatability; it does not certify a persistent shared server.
 
 ## Global Database ER & SQL Table Inventory
 

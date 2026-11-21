@@ -30,10 +30,10 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `FUEL_MARKET__MASE_WEEKLY_PRICES` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `dbo.fuel_prices` — **Candidate table family; no physical DDL** |
+| SQL destination | `wds.fuel_prices` — **Candidate table family; no physical DDL** |
 | Natural record key | source, country, reporting week, fuel type/grade, service mode |
 | Data fields | week ending/reference date, fuel code, gross/net pump price and tax components. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
 | Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
 

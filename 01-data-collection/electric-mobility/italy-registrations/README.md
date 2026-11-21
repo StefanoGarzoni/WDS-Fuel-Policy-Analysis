@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.ev_registrations` — **candidate**, subject to S04 profiling |
+| SQL destination | `wds.ev_registrations` — **candidate**, subject to S04 profiling |
 | Natural record key | source, Italy, month and powertrain |
 | Proposed fields | Italy registration month, powertrain, unit count and total market. |
 | Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |

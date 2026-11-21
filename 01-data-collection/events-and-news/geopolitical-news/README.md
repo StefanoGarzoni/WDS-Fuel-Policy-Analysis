@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `EVENTS_AND_NEWS__GEOPOLITICAL_NEWS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.news_events` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.news_events` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, event ID, original publication and event date |
 | Proposed fields | event ID, published/event timestamp, geopolitical category, verified source. |
 | Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |

@@ -31,7 +31,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `POLICIES_AND_INCENTIVES__FUEL_TAXES` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.fuel_tax_rates` — **candidate table**, physical design starts at S04 |
+| SQL destination | `wds.fuel_tax_rates` — **candidate table**, physical design starts at S04 |
 | Natural record key | source, jurisdiction, fuel, tax type, effective_from |
 | Proposed fields | fuel product, tax type, tax rate and unit, enacted/effective/expiry dates and legal citation. |
 | Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |

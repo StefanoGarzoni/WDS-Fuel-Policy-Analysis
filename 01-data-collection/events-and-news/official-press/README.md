@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `EVENTS_AND_NEWS__OFFICIAL_PRESS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.news_events` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.news_events` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, publishing institution, primary URL and release timestamp |
 | Proposed fields | publisher, published timestamp, policy/market announcement, authoritative URL. |
 | Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |

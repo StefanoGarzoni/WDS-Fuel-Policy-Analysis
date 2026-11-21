@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__REGIONAL_INCOME` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.macro_controls` — **candidate**, finalized after S04 profiling |
+| SQL destination | `wds.macro_controls` — **candidate**, finalized after S04 profiling |
 | Natural record key | source, NUTS region, year and income indicator |
 | Proposed fields | NUTS region, year, household income indicator, denomination/PPS or EUR. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |

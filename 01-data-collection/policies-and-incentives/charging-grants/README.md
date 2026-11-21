@@ -30,7 +30,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `POLICIES_AND_INCENTIVES__CHARGING_GRANTS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `dbo.incentive_programs` — **candidate table**, physical design starts at S04 |
+| SQL destination | `wds.incentive_programs` — **candidate table**, physical design starts at S04 |
 | Natural record key | source, grant program, infrastructure type and funding window |
 | Proposed fields | program, infrastructure type, subsidy amount, application windows and scope. |
 | Source lineage | Preserve `source_id` and the immutable `source_snapshot_sha256` with the normalized record |

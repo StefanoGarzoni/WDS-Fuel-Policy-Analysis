@@ -30,10 +30,10 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `FUEL_MARKET__OIL_IMPORTS_STOCKS` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `dbo.oil_supply` — **Candidate table family; no physical DDL** |
+| SQL destination | `wds.oil_supply` — **Candidate table family; no physical DDL** |
 | Natural record key | source, country, period, product and flow/stock type |
 | Data fields | country, product, period, import origin/stock category, reported quantity and unit. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `dbo.source_snapshots` |
+| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
 | Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
 
