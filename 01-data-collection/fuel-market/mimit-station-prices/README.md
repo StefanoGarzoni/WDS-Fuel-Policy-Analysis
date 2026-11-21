@@ -10,7 +10,7 @@
 | --- | --- |
 | Official source | [MIMIT historical fuel-price archives](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi) |
 | Official specification | [MIMIT CSV metadata](https://www.mimit.gov.it/images/stories/opendata/Metadati_10_febbraio_2026_prezzi_carburanti_archivio.pdf) |
-| Historical coverage | From March 2015; research window **2019–2025**, with **28** price-archive quarters listed in the [manifest](manifest/archives_2019_2025.csv) |
+| Historical coverage | From March 2015; research window **2019–2025**, with **28** price-archive quarters listed in the [manifest](manifest/archives_2019_2025.csv) (**1,412 MB of ministerial listed compressed sizes**, not bytes downloaded) |
 | Observational grain | One station × daily 08:00 snapshot × fuel label × self/served |
 | Intended analysis | Distribution of pump prices among stations, spatial differences (after joining separate historical station registry), service and brand differences |
 | Units | Published `prezzo` has **3 decimal places**; EUR/litre for petrol/diesel, EUR/kg for methane |
@@ -25,8 +25,12 @@ The original price snapshots do **not** contain province, coordinates or brand. 
 | [`manifest/archives_2019_2025.csv`](manifest/archives_2019_2025.csv) | 28 official quarterly price URLs and acquisition/SHA registry |
 | [`raw/README.md`](raw/README.md) | Rules for retaining huge original archives externally (with exact SHA-256) |
 | [`probe_archive.py`](probe_archive.py) | Downloads/inspects one official archive without extracting untrusted tar paths; checks daily CSV headers |
+| [`verify_official_index.py`](verify_official_index.py) | Checks the 28 official quarter URLs, published size metadata and optionally the live index |
+| [`test_verify_official_index.py`](test_verify_official_index.py) | Manifest-coverage checks using synthetic HTML, not source-price records |
 | [`normalize_station_quarter.py`](normalize_station_quarter.py) | Streaming daily CSV → deterministic compressed source-labelled subset and QA report |
 | [`test_probe_archive.py`](test_probe_archive.py) / [`test_normalize_station_quarter.py`](test_normalize_station_quarter.py) | No-network regression tests based on explicitly synthetic fixtures |
+| [`test_station_schema_sqlserver.py`](test_station_schema_sqlserver.py) | Disposable SQL Server schema/constraint test using **synthetic** station data only |
+| [`mimit-station-sql-contract.yml`](../../../.github/workflows/mimit-station-sql-contract.yml) | CI execution of the proposed schema; **not** a production import or S07 data integration |
 | [`DISCREPANCIES.md`](DISCREPANCIES.md) | Source-access verification and quality-assessment decisions |
 | [Shared station-price SQL design](../../database/schema/007_station_fuel_prices.sql) | Proposed `wds.station_fuel_prices` table; also reusable by the current-price dataset |
 | [ER registry](../../database/ER.md) | Status, keys, relationships and deployment evidence |
@@ -35,7 +39,7 @@ The original price snapshots do **not** contain province, coordinates or brand. 
 
 The original MIMIT page publishes quarterly `.tar.gz` containers with daily `prezzo_alle_8-YYYYMMDD.csv` members. Historical 2019–2025 CSVs use semicolon separators; metadata note a switch to pipe-delimited exports beginning **10 February 2026**, handled by source-header detection.
 
-1. Select an official archive URL from the manifest; retrieve bytes to external controlled storage, record SHA-256, source URL and retrieval time. Never rewrite the original.
+1. Check the [manifest against the live ministerial index](verify_official_index.py), then select an official archive URL; retrieve bytes to external controlled storage, record SHA-256, source URL and retrieval time. Never rewrite the original.
 2. Inspect tar members without extracting filenames to a filesystem. Identify the actual header after `Estrazione del` and retain the date in each daily member's name.
 3. Stream daily rows; retain exact source fuel labels. The current **study subset** includes standard `Benzina`/`Gasolio`, both service modes; other original products remain in the archive for a separate mapping.
 4. Parse IDs, decimal prices and communication timestamps without converting local reported times to invented UTC times. Prices ≤0.010 EUR/unit remain flagged; duplicates and malformed rows fail validation rather than silently disappearing.
@@ -63,10 +67,14 @@ The original MIMIT page publishes quarterly `.tar.gz` containers with daily `pre
 
 ```powershell
 python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p "test_*.py" -v
+python 01-data-collection/fuel-market/mimit-station-prices/verify_official_index.py
+# Add --online to compare against the live ministerial listing
 
 # Once an original MIMIT archive is available in an external data directory:
 python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --archive <path-to-original-2019Q1.tar.gz> --report <profile.json>
 python 01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py --archive <path-to-original-2019Q1.tar.gz> --output <normalized.csv.gz> --report <validation.json>
 ```
 
-The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes offline tests; historical host retrieval timed out in [its first online attempt](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). Source acquisition and physical SQL integration remain separate, evidence-gated steps.
+The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes offline tests; historical host retrieval timed out in [its first online attempt](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). A [separate SQL contract workflow](../../../.github/workflows/mimit-station-sql-contract.yml) exercises the DDL against a temporary SQL Server using **synthetic test rows only**. Source acquisition and historical-price SQL integration remain separate, evidence-gated steps.
+
+**External comparison, not a source substitution:** [Palumbo (2023), Italian Automotive Fuel Prices](https://data.mendeley.com/datasets/7sx5knn6y8/1) reprocesses MIMIT historical observations for 2018–2023. It may support secondary reconciliation after original acquisition, but changes station identifiers/attributes and does not cover the complete 2019–2025 research period. Never register it as an original MIMIT quarter.

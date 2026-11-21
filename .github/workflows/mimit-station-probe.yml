@@ -7,6 +7,8 @@ on:
       - '01-data-collection/fuel-market/mimit-station-prices/probe_archive.py'
       - '01-data-collection/fuel-market/mimit-station-prices/test_*.py'
       - '01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py'
+      - '01-data-collection/fuel-market/mimit-station-prices/verify_official_index.py'
+      - '01-data-collection/fuel-market/mimit-station-prices/manifest/**'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +25,11 @@ jobs:
           python-version: '3.11'
       - name: Offline source format and streaming ETL regression tests
         run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_*.py' -v
+      - name: Validate all 28 official source URLs in the local manifest
+        run: python 01-data-collection/fuel-market/mimit-station-prices/verify_official_index.py
+      - name: Compare against ministerial public index (network diagnostic)
+        continue-on-error: true
+        run: python 01-data-collection/fuel-market/mimit-station-prices/verify_official_index.py --online
       - name: Inspect one official 2019-Q1 price archive; no raw files committed
         if: github.event_name == 'workflow_dispatch'
         run: python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --report mimit_station_probe_2019q1.json

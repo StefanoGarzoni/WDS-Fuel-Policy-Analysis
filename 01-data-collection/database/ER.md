@@ -38,6 +38,7 @@ erDiagram
         char source_snapshot_sha256 FK
         nvarchar archive_member
         decimal price_eur_per_unit
+        bit price_anomaly
         varchar price_unit
         datetime last_communicated_at
     }
@@ -90,7 +91,7 @@ The authoritative *source-to-table* mapping for all 45 dataset directories is [s
 
 A daily station price is **not** a national aggregate. It requires its own table and retains individual station ID, raw fuel label, service mode, as-of-08:00 snapshot date and original `dtComu`. Quarterly `tar.gz` SHA-256 plus the raw member filename provide lineage to the precise daily source. The prospective station registry (separate dataset) may later connect historical province, operator and brand; **no such join is implied to be implemented today**.
 
-**Evidence:** Source structure verified against official MIMIT metadata; no original archived CSV has yet been downloaded or profiled because the archive host timed out in CI. The SQL file is a **schema proposal**, not an executed migration or proof of S04/S07. The overall dataset remains **S02**, and `wds.station_fuel_prices` remains undeployed.
+**Evidence:** Source structure verified against official MIMIT metadata. The 2019–2025 [manifest](../fuel-market/mimit-station-prices/manifest/archives_2019_2025.csv) enumerates 28 exact official links and listed quarter sizes. A separate [SQL design test](../fuel-market/mimit-station-prices/test_station_schema_sqlserver.py) checks the canonical table using **only synthetic records**; no original archived CSV has yet been downloaded or profiled because the archive host timed out in CI. The SQL file is a **schema proposal**, not an executed migration or proof of S04/S07. The overall dataset remains **S02**, and `wds.station_fuel_prices` remains undeployed.
 
 ## Draft: refinery capacity (S04)
 

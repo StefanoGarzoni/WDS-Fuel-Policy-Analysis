@@ -18,6 +18,7 @@ BEGIN
         price_unit VARCHAR(8) NULL,              -- L, KG; NULL until source mapping validated
         is_self BIT NOT NULL,                    -- 1 self, 0 served
         last_communicated_at DATETIME2(0) NULL,  -- original dtComu, may predate snapshot
+        price_anomaly BIT NOT NULL CONSTRAINT DF_wds_station_prices_anomaly DEFAULT (0),
         CONSTRAINT PK_wds_station_fuel_prices PRIMARY KEY (
             source_id, snapshot_date, station_id, source_fuel_label, is_self
         ),

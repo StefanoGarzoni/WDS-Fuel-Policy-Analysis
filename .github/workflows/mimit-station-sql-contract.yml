@@ -1,0 +1,78 @@
+name: MIMIT station-price schema contract
+
+on:
+  push:
+    paths:
+      - '.github/workflows/mimit-station-sql-contract.yml'
+      - '01-data-collection/database/schema/001_provenance.sql'
+      - '01-data-collection/database/schema/007_station_fuel_prices.sql'
+      - '01-data-collection/fuel-market/mimit-station-prices/test_station_schema_sqlserver.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  station-schema:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      WDS_DB_SERVER: '127.0.0.1,1433'
+      WDS_DB_NAME: 'WDS_Integration_Test'
+      WDS_DB_USER: 'sa'
+      WDS_DB_DRIVER: 'ODBC Driver 18 for SQL Server'
+      WDS_DB_ENCRYPT: 'yes'
+      WDS_DB_TRUST_SERVER_CERTIFICATE: 'yes'
+      WDS_DB_INTEGRATION_TEST: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Microsoft ODBC Driver 18 and pyodbc
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install pyodbc
+      - name: Start isolated SQL Server
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print('A#9' + secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-mimit-test-sql --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize dedicated temporary database
+        run: |
+          python - <<'PY'
+          import os, time, pyodbc
+          cs = (
+            'DRIVER={ODBC Driver 18 for SQL Server};'
+            'SERVER=127.0.0.1,1433;DATABASE=master;UID=sa;'
+            f"PWD={os.environ['WDS_DB_PASSWORD']};"
+            'Encrypt=yes;TrustServerCertificate=yes;'
+          )
+          for i in range(60):
+              try:
+                  c = pyodbc.connect(cs, autocommit=True, timeout=3)
+                  c.execute("CREATE DATABASE WDS_Integration_Test")
+                  c.close()
+                  break
+              except pyodbc.Error:
+                  if i == 59:
+                      raise
+                  time.sleep(3)
+          PY
+      - name: Test station-price DDL and synthetic provenance
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-prices/test_station_schema_sqlserver.py
+      - name: SQL logs if failure
+        if: failure()
+        run: docker logs --tail 80 wds-mimit-test-sql || true
