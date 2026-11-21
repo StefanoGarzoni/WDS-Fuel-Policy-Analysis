@@ -11,7 +11,7 @@ from load_weekly_sqlserver import (
     CSV_ALL, REPORT, RAW_FILE, SOURCE_ID, validated_rows, compare,
     SQL_DIR,
 )
-from reconcile_monthly import compare as reconcile_monthly
+from reconcile_monthly import compare as reconcile_monthly, OUTPUT as MONTHLY_REPORT
 
 
 class WeeklySqlContractTests(unittest.TestCase):
@@ -82,6 +82,11 @@ class WeeklySqlContractTests(unittest.TestCase):
                   for r in report["methodological_differences"]}
         self.assertEqual(months, {("2023-01-01", "petrol"), ("2023-01-01", "diesel"),
                                   ("2025-12-01", "petrol"), ("2025-12-01", "diesel")})
+
+    def test_reconciliation_report_is_reproducible(self):
+        expected = reconcile_monthly()
+        persisted = json.loads(MONTHLY_REPORT.read_text(encoding="utf-8"))
+        self.assertEqual(expected, persisted)
 
     def test_sql_extension_is_non_destructive(self):
         migration = (SQL_DIR / "005_weekly_source_report_date.sql").read_text(encoding="utf-8")

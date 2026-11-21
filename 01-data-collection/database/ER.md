@@ -1,10 +1,10 @@
 # Project Database — ER Diagram & Table Registry
 
-This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; no persistent shared-database deployment is claimed here. **MASE's canonical schema was executed and audited on an ephemeral SQL Server 2022 instance** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)). Canonical tables use schema `wds`, not legacy `dbo`.
+This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; no persistent shared-database deployment is claimed here. **Both MASE monthly and weekly datasets were executed and audited on an ephemeral SQL Server 2022 instance** ([combined monthly/weekly SQL run #44904904171](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)). Canonical tables use schema `wds`, not legacy `dbo`.
 
 ## Database namespace and execution evidence
 
-The `wds` namespace deliberately prevents a name collision with the older `dbo.FuelPrices` table on case-insensitive SQL Server installations. The canonical `wds.fuel_prices` DDL and the `wds.v_fuel_prices_monthly` view are versioned. Use the [integration workflow](../../.github/workflows/mase-sql-validation.yml) and the [MASE canonical loader](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to check actual schema creation and per-row values.
+The `wds` namespace deliberately prevents a name collision with the older `dbo.FuelPrices` table on case-insensitive SQL Server installations. The canonical `wds.fuel_prices` DDL, `source_report_date` migration and the monthly/weekly analytical views are versioned. Use the [integration workflow](../../.github/workflows/mase-sql-validation.yml) and the [MASE canonical loader](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to check actual schema creation and per-row values. [Weekly importer](../fuel-market/mase-weekly-prices/load_weekly_sqlserver.py) and [weekly CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) also verify 2,946 combined source-aware records.
 
 ## Source lineage and defined canonical schema
 
@@ -32,6 +32,7 @@ erDiagram
         char source_snapshot_sha256 FK
         char country_code PK
         date period_start PK
+        date source_report_date
         varchar frequency PK
         varchar fuel_type PK
         varchar fuel_grade PK
@@ -52,8 +53,9 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | --- | --- | --- | --- | --- |
 | `wds.data_sources` | Stable source identity, PK `source_id` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.source_snapshots` | Raw snapshot ID, PK `(source_id, snapshot_sha256)` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
-| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly, EU oil bulletin | **DDL defined** ([002](schema/002_fuel_prices.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
+| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly (2,946 verified rows); EU oil bulletin candidate | **DDL defined** ([002](schema/002_fuel_prices.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.v_fuel_prices_monthly` | Source-preserving monthly analytical view joining prices, source registry and snapshots | MASE monthly; later compatible sources | **DDL defined** ([004](schema/004_monthly_view.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
+| `wds.v_fuel_prices_weekly` | Source-preserving weekly view with original report date; no missing-week fill | MASE weekly, later EU bulletin | **DDL defined** ([005](schema/005_weekly_source_report_date.sql), [006](schema/006_weekly_view.sql)) | **CI verified, ephemeral** ([combined SQL run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)); persistent DB not verified |
 | `wds.refinery_capacity` | Annual country capacity, natural key source + country + year | EU refinery capacity | **Logical draft (S04)** | Not verified |
 | `wds.stations` / `wds.station_fuel_prices` | Station dimension and timestamped station-level fuel prices | MIMIT registry and station price feeds | Candidate | Not verified |
 | `wds.oil_market_prices` / `wds.exchange_rates` / `wds.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
@@ -98,6 +100,22 @@ Logical entity `refinery_capacity` for annual structural supply, retained separa
 | `retail_price_eur_l`, `net_price_eur_l`, `vat_eur_l`, `excise_eur_l` | Same named columns | Already scaled from EUR/1,000 L to EUR/L in processed CSV |
 
 The SQL schema maps the **processed** CSV (not the original JSON); its monetary fields use `DECIMAL(12,5)`. Exactly 740 monthly petrol/diesel rows are present in that export, including 168 study-window rows (2019–2025). The source has reached **S09 for historical analysis** after verified canonical SQL integration on an ephemeral SQL Server (see [CERTIFICATION.md](../fuel-market/mase-monthly-prices/CERTIFICATION.md)); a persistent shared database has not been provisioned.
+
+## MASE weekly: shared table, different source ID and grain
+
+[Dataset README](../fuel-market/mase-weekly-prices/README.md) · [S09 certification](../fuel-market/mase-weekly-prices/CERTIFICATION.md) · [QA](../fuel-market/mase-weekly-prices/processed/validation_report.json) · [monthly reconciliation](../fuel-market/mase-weekly-prices/processed/monthly_reconciliation.json)
+
+| Original / normalized value | Shared `wds.fuel_prices` field |
+| --- | --- |
+| `FUEL_MARKET__MASE_WEEKLY_PRICES` | `source_id` (source-specific FK), distinct from monthly |
+| Original MASE weekly raw SHA-256 | `source_snapshot_sha256` (FK to exact original JSON) |
+| Reference Monday `date` | `period_start`, `frequency='week'` |
+| Source `DATA_RILEVAZIONE` / CSV `report_date` | Nullable `source_report_date` (via migration 005) |
+| `BENZINA`/`GASOLIO_AUTO` | `fuel_type`, `source_product_code`, `fuel_grade='source_defined'` |
+| Official price ÷ 1000 | `retail_price_eur_l DECIMAL(12,5)` |
+| Absent source tax components | SQL **NULL**, not calculated or zero-filled |
+
+**Verified SQL coexistence:** [MASE combined integration run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) inserted 740 monthly plus 2,206 weekly observations into the *same* table. All 2,946 identities survived, and the weekly analytical view preserves the 726 historical study rows and reporting dates. The weekly raw series contains two missing 2019 reference weeks and does not prove publication timestamps for forecast backtests.
 
 ## Updates to this inventory
 

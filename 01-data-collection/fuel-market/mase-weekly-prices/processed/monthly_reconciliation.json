@@ -1,0 +1,71 @@
+{
+  "method": "Calendar-day weighted weekly prices (Mon–Sun) versus published monthly retail price, no imputation",
+  "tolerance_eur_l": "0.00003",
+  "monthly_pairs": 168,
+  "comparable_pairs": 166,
+  "within_tolerance_pairs": 162,
+  "methodological_differences": [
+    {
+      "month": "2023-01-01",
+      "fuel_type": "petrol",
+      "official_monthly_eur_l": "1.83359",
+      "weekly_day_weighted_eur_l": "1.82817",
+      "difference_eur_l": "-0.00542",
+      "missing_reference_weeks": [],
+      "within_tolerance": false
+    },
+    {
+      "month": "2023-01-01",
+      "fuel_type": "diesel",
+      "official_monthly_eur_l": "1.88054",
+      "weekly_day_weighted_eur_l": "1.87537",
+      "difference_eur_l": "-0.00517",
+      "missing_reference_weeks": [],
+      "within_tolerance": false
+    },
+    {
+      "month": "2025-12-01",
+      "fuel_type": "petrol",
+      "official_monthly_eur_l": "1.69686",
+      "weekly_day_weighted_eur_l": "1.69452",
+      "difference_eur_l": "-0.00234",
+      "missing_reference_weeks": [],
+      "within_tolerance": false
+    },
+    {
+      "month": "2025-12-01",
+      "fuel_type": "diesel",
+      "official_monthly_eur_l": "1.65260",
+      "weekly_day_weighted_eur_l": "1.65410",
+      "difference_eur_l": "0.00150",
+      "missing_reference_weeks": [],
+      "within_tolerance": false
+    }
+  ],
+  "not_comparable_missing_weeks": [
+    {
+      "month": "2019-12-01",
+      "fuel_type": "petrol",
+      "official_monthly_eur_l": "1.58491",
+      "weekly_day_weighted_eur_l": null,
+      "difference_eur_l": null,
+      "missing_reference_weeks": [
+        "2019-12-16",
+        "2019-12-23"
+      ],
+      "within_tolerance": null
+    },
+    {
+      "month": "2019-12-01",
+      "fuel_type": "diesel",
+      "official_monthly_eur_l": "1.48248",
+      "weekly_day_weighted_eur_l": null,
+      "difference_eur_l": null,
+      "missing_reference_weeks": [
+        "2019-12-16",
+        "2019-12-23"
+      ],
+      "within_tolerance": null
+    }
+  ]
+}

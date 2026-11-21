@@ -1,7 +1,7 @@
 # Discrepancy Register — MASE Weekly Prices
 
 **Source:** [MASE weekly price export](https://sisen.mase.gov.it/dgsaie/api/v1/weekly-prices/report/export?format=JSON&lang=it).  
-**Raw snapshot:** [1,104 original reports](raw/mase_weekly_prices_2026-11-21.json); [QA report](processed/validation_report.json). All original values are retained unchanged. No unverified numeric correction is applied.
+**Raw snapshot:** [1,104 original reports](raw/mase_weekly_prices_2026-11-21.json); [QA report](processed/validation_report.json); [reproducible monthly comparison](processed/monthly_reconciliation.json). All original values are retained unchanged. No unverified numeric correction is applied.
 
 | ID | Original evidence | Effect / disposition | Status |
 | --- | --- | --- | --- |

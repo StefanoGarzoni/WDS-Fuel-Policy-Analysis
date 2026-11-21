@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MASE weekly**
 
-**Lifecycle:** S06 — Cleaned & Normalized (with explicitly documented historical gaps).
+**Lifecycle:** **S09 — Analysis Ready** for observed historical weekly prices. [Read scope and verified SQL certification](CERTIFICATION.md); the original series has documented missing weeks.
 
 ## Source and contents
 
@@ -20,8 +20,14 @@
 | [`processed/fuel_prices_weekly_all.csv`](processed/fuel_prices_weekly_all.csv) | Two gross-price records per unique reference week; time-aligned and source-labelled |
 | [`processed/fuel_prices_weekly_2019_2025.csv`](processed/fuel_prices_weekly_2019_2025.csv) | Analytic window, excluding source-unreported weeks |
 | [`processed/validation_report.json`](processed/validation_report.json) | Snapshot SHA, original field names, periods, duplicate and missing-week audit |
+| [`processed/monthly_reconciliation.json`](processed/monthly_reconciliation.json) | Calendar-day-weighted comparison to MASE monthly, with explicit exceptions |
+| [`CERTIFICATION.md`](CERTIFICATION.md) | Verified S09 scope, SQL CI and interpretation limits |
 | [`prepare_weekly.py`](prepare_weekly.py) | Official acquisition, strict parser, normalization and QA |
 | [`test_prepare_weekly.py`](test_prepare_weekly.py) | Deterministic date, exception, duplicates, prices and coverage tests |
+| [`reconcile_monthly.py`](reconcile_monthly.py) | Monthly reconciliation and missing-period checks |
+| [`load_weekly_sqlserver.py`](load_weekly_sqlserver.py) | Source-aware, idempotent transactional import into `wds.fuel_prices` |
+| [`test_load_weekly_sqlserver.py`](test_load_weekly_sqlserver.py) | Source checksum, CSV-to-SQL and database contract tests |
+| [`sql_integration_smoke.py`](sql_integration_smoke.py) | Real SQL Server import, rollback, coexistence and view checks |
 | [`DISCREPANCIES.md`](DISCREPANCIES.md) | Original-data anomalies and monthly-source reconciliation |
 | [`../../database/ER.md`](../../database/ER.md) | Shared SQL schema and lineage |
 
@@ -48,13 +54,21 @@ The weekly-to-monthly calendar-weighted reconciliation yields **166 comparable m
 
 **Never combine the weekly and monthly rows as independent observations in a regression without accounting for their different frequency and shared underlying source.** The SQL destination is shared; `source_id` + snapshot fingerprint preserve identity.
 
+## SQL verification
+
+`wds.fuel_prices` contains both monthly and weekly MASE data, kept distinct by `source_id`, frequency and natural key. Migration [005](../../database/schema/005_weekly_source_report_date.sql) stores `source_report_date`; [view 006](../../database/schema/006_weekly_view.sql) exposes the observed weekly rows without gap filling.
+
+[SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) passed source reconstruction, **19 unit tests**, a 2,946-row combined schema, weekly reimport with zero duplicates and rollback after a deliberate value mismatch. That CI database was temporary; no persistent shared database is claimed.
+
 ## Reproduce
 
 From the repository root:
 
 ```bash
 python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py
-python -m unittest discover -s 01-data-collection/fuel-market/mase-weekly-prices -p 'test_prepare_weekly.py' -v
+python 01-data-collection/fuel-market/mase-weekly-prices/reconcile_monthly.py --verify-known-pattern
+python -m unittest discover -s 01-data-collection/fuel-market/mase-weekly-prices -p 'test_*.py' -v
+python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.py
 ```
 
 To download the latest official snapshot explicitly: `prepare_weekly.py --fetch`. Acquisition is separate from replaying the archived, immutable 2026-11-21 snapshot.

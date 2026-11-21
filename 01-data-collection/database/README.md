@@ -14,6 +14,8 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
 | [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
+| [schema/005_weekly_source_report_date.sql](schema/005_weekly_source_report_date.sql) | Add original weekly report date to shared fact table, nullable for monthly sources |
+| [schema/006_weekly_view.sql](schema/006_weekly_view.sql) | Source-aware `wds.v_fuel_prices_weekly` view, no imputation |
 
 **All canonical tables are in schema `wds`** to avoid case-insensitive collisions with old `dbo.FuelPrices` and `dbo.Refineries`. **DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
 
@@ -29,6 +31,10 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 ## Executable S07–S08 integration
 
 The MASE source uses [load_canonical_sqlserver.py](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to validate the processed CSV, execute reviewed DDL, insert the exact rows transactionally, check the database, and reject any conflicting re-import. The script defaults to **offline preview**; `--apply` writes, `--check` verifies read-only. [SQL smoke tests](../fuel-market/mase-monthly-prices/sql_integration_smoke.py) cover repeated imports, direct SQL comparisons and rollback in an isolated test DB. A successful [SQL Server 2022 test run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759) establishes the MASE data contract's runtime reproducibility; **no permanent shared instance is implied**.
+
+### Weekly MASE S09 integration
+
+[Weekly importer](../fuel-market/mase-weekly-prices/load_weekly_sqlserver.py) uses the same schema and source/snapshot identity contract. The [weekly SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) verified **2,206 weekly facts alongside 740 monthly facts** in `wds.fuel_prices`, separate SQL views, all monetary values, absence of missing-week filler, idempotent reimport and rollback. [Weekly certification](../fuel-market/mase-weekly-prices/CERTIFICATION.md) defines scientific limitations. This is a successful reproducibility test in an **ephemeral** SQL Server instance, not persistent deployment.
 
 ## Schema governance
 
