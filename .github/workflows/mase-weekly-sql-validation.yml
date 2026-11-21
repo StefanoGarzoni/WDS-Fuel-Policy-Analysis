@@ -1,0 +1,127 @@
+name: MASE weekly SQL Server validation
+
+on:
+  push:
+    paths:
+      - '.github/workflows/mase-weekly-sql-validation.yml'
+      - '01-data-collection/database/schema/**'
+      - '01-data-collection/fuel-market/mase-weekly-prices/**'
+      - '01-data-collection/fuel-market/mase-monthly-prices/processed/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  weekly-sql-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      WDS_DB_SERVER: '127.0.0.1,1433'
+      WDS_DB_NAME: 'WDS_Integration_Test'
+      WDS_DB_USER: 'sa'
+      WDS_DB_DRIVER: 'ODBC Driver 18 for SQL Server'
+      WDS_DB_ENCRYPT: 'yes'
+      WDS_DB_TRUST_SERVER_CERTIFICATE: 'yes'
+      WDS_DB_INTEGRATION_TEST: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Source parsing and canonical SQL contract unit tests
+        run: |
+          python -m unittest discover -s 01-data-collection/fuel-market/mase-weekly-prices -p 'test_*.py' -v
+
+      - name: Rebuild exact weekly CSV and QA report from raw snapshot
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py --output /tmp/wds-weekly-rebuilt
+          python - <<'PY'
+          import csv, json, pathlib
+          stored = pathlib.Path('01-data-collection/fuel-market/mase-weekly-prices/processed')
+          rebuild = pathlib.Path('/tmp/wds-weekly-rebuilt')
+          for name in ('fuel_prices_weekly_all.csv', 'fuel_prices_weekly_2019_2025.csv'):
+              with (stored/name).open(encoding='utf-8', newline='') as f:
+                  original = list(csv.DictReader(f))
+              with (rebuild/name).open(encoding='utf-8', newline='') as f:
+                  regenerated = list(csv.DictReader(f))
+              assert original == regenerated, f'Normalized weekly CSV changed: {name}'
+          a = json.loads((stored/'validation_report.json').read_text())
+          b = json.loads((rebuild/'validation_report.json').read_text())
+          a.pop('generated_at_utc', None)
+          b.pop('generated_at_utc', None)
+          assert a == b, 'Original-source QA report is not reproducible'
+          print('Weekly data and QA reproduced exactly')
+          PY
+
+      - name: Verify cross-source calendar-weighted monthly reconciliation
+        run: |
+          python 01-data-collection/fuel-market/mase-weekly-prices/reconcile_monthly.py --verify-known-pattern --output /tmp/monthly_reconciliation.json
+
+      - name: Install Microsoft ODBC Driver 18 and pyodbc
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install pyodbc
+
+      - name: Start disposable SQL Server 2022 container
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print('A#9' + secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-weekly-ci-sql --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+
+      - name: Create isolated integration database
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, time, pyodbc
+          cs = (
+              'DRIVER={ODBC Driver 18 for SQL Server};'
+              'SERVER=127.0.0.1,1433;DATABASE=master;UID=sa;'
+              f"PWD={os.environ['WDS_DB_PASSWORD']};"
+              'Encrypt=yes;TrustServerCertificate=yes;'
+          )
+          for attempt in range(60):
+              try:
+                  conn = pyodbc.connect(cs, timeout=3, autocommit=True)
+                  if conn.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      conn.execute('CREATE DATABASE WDS_Integration_Test')
+                  conn.close()
+                  break
+              except pyodbc.Error:
+                  if attempt == 59:
+                      raise
+                  time.sleep(3)
+          PY
+
+      - name: Load canonical monthly first, then weekly, and verify source isolation
+        run: |
+          python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --apply
+          python 01-data-collection/fuel-market/mase-weekly-prices/sql_integration_smoke.py
+          python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.py --check --audit-output /tmp/weekly_sql_audit.json
+
+      - name: Upload reproducibility evidence
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mase-weekly-sql-verification
+          path: |
+            /tmp/monthly_reconciliation.json
+            /tmp/weekly_sql_audit.json
+          retention-days: 30
+
+      - name: SQL container logs if failing
+        if: failure()
+        run: docker logs --tail 120 wds-weekly-ci-sql || true
