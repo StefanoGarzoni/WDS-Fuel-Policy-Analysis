@@ -1,0 +1,32 @@
+name: MIMIT historical station prices — source probe
+
+on:
+  push:
+    paths:
+      - '.github/workflows/mimit-station-probe.yml'
+      - '01-data-collection/fuel-market/mimit-station-prices/probe_archive.py'
+      - '01-data-collection/fuel-market/mimit-station-prices/test_probe_archive.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  official-archive-probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Source format regression tests
+        run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_probe_archive.py' -v
+      - name: Inspect one official 2019-Q1 price archive; no raw files committed
+        run: python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --report mimit_station_probe_2019q1.json
+      - name: Save raw SHA-256, header and sample profile
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimit-station-price-probe-2019q1
+          path: mimit_station_probe_2019q1.json
+          retention-days: 30
