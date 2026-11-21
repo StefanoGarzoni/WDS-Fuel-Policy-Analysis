@@ -28,7 +28,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 
 ## Executable S07–S08 integration
 
-The MASE source uses [load_canonical_sqlserver.py](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to validate the processed CSV, execute reviewed DDL, insert the exact rows transactionally, check the database, and reject any conflicting re-import. The script defaults to **offline preview**; `--apply` writes, `--check` verifies read-only. [SQL smoke tests](../fuel-market/mase-monthly-prices/sql_integration_smoke.py) cover repeated imports, direct SQL comparisons and rollback in an isolated test DB. No live server is presumed available.
+The MASE source uses [load_canonical_sqlserver.py](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to validate the processed CSV, execute reviewed DDL, insert the exact rows transactionally, check the database, and reject any conflicting re-import. The script defaults to **offline preview**; `--apply` writes, `--check` verifies read-only. [SQL smoke tests](../fuel-market/mase-monthly-prices/sql_integration_smoke.py) cover repeated imports, direct SQL comparisons and rollback in an isolated test DB. A successful [SQL Server 2022 test run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759) establishes the MASE data contract's runtime reproducibility; **no permanent shared instance is implied**.
 
 ## Schema governance
 

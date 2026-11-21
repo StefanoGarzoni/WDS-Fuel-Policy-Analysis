@@ -1,6 +1,6 @@
 # Project Database — ER Diagram & Table Registry
 
-This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; no persistent shared-database deployment is claimed here. Canonical tables use schema `wds`, not legacy `dbo`.
+This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; no persistent shared-database deployment is claimed here. **MASE's canonical schema was executed and audited on an ephemeral SQL Server 2022 instance** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)). Canonical tables use schema `wds`, not legacy `dbo`.
 
 ## Database namespace and execution evidence
 
@@ -50,10 +50,10 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
 | --- | --- | --- | --- | --- |
-| `wds.data_sources` | Stable source identity, PK `source_id` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | Not verified |
-| `wds.source_snapshots` | Raw snapshot ID, PK `(source_id, snapshot_sha256)` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | Not verified |
-| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly, EU oil bulletin | **DDL defined** ([002](schema/002_fuel_prices.sql)) | Not verified |
-| `wds.v_fuel_prices_monthly` | Source-preserving monthly analytical view joining prices, source registry and snapshots | MASE monthly; later compatible sources | **DDL defined** ([004](schema/004_monthly_view.sql)) | Not verified |
+| `wds.data_sources` | Stable source identity, PK `source_id` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
+| `wds.source_snapshots` | Raw snapshot ID, PK `(source_id, snapshot_sha256)` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
+| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly, EU oil bulletin | **DDL defined** ([002](schema/002_fuel_prices.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
+| `wds.v_fuel_prices_monthly` | Source-preserving monthly analytical view joining prices, source registry and snapshots | MASE monthly; later compatible sources | **DDL defined** ([004](schema/004_monthly_view.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.refinery_capacity` | Annual country capacity, natural key source + country + year | EU refinery capacity | **Logical draft (S04)** | Not verified |
 | `wds.stations` / `wds.station_fuel_prices` | Station dimension and timestamped station-level fuel prices | MIMIT registry and station price feeds | Candidate | Not verified |
 | `wds.oil_market_prices` / `wds.exchange_rates` / `wds.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
@@ -97,7 +97,7 @@ Logical entity `refinery_capacity` for annual structural supply, retained separa
 | `product_code` | `source_product_code` | MASE product code 1 or 2, NOT a cross-source fuel ID |
 | `retail_price_eur_l`, `net_price_eur_l`, `vat_eur_l`, `excise_eur_l` | Same named columns | Already scaled from EUR/1,000 L to EUR/L in processed CSV |
 
-The SQL schema maps the **processed** CSV (not the original JSON); its monetary fields use `DECIMAL(12,5)`. Exactly 740 monthly petrol/diesel rows are present in that export, including 168 study-window rows (2019–2025). The S06 status is unchanged until an S07 load and database verification is performed.
+The SQL schema maps the **processed** CSV (not the original JSON); its monetary fields use `DECIMAL(12,5)`. Exactly 740 monthly petrol/diesel rows are present in that export, including 168 study-window rows (2019–2025). The source has reached **S09 for historical analysis** after verified canonical SQL integration on an ephemeral SQL Server (see [CERTIFICATION.md](../fuel-market/mase-monthly-prices/CERTIFICATION.md)); a persistent shared database has not been provisioned.
 
 ## Updates to this inventory
 

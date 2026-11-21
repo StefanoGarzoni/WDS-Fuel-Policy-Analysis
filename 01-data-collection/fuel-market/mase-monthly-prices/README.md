@@ -1,5 +1,7 @@
 # MASE national monthly pump prices
 
+**Status: S09 · Analysis Ready** (historical national petrol/diesel monthly data). [Certification and CI evidence](CERTIFICATION.md). SQL Server has been tested in CI; deployment to a persistent shared database remains separate.
+
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **mase-monthly-prices**
 
 ## Source and purpose
@@ -14,6 +16,7 @@
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [CERTIFICATION.md](CERTIFICATION.md) | Verified S09 scope, SQL Server evidence and limitations |
 | [`raw/prezzi_carburanti_mensili_dati_completi_dal_1996_a_20261118.json`](raw/prezzi_carburanti_mensili_dati_completi_dal_1996_a_20261118.json) | Original source file |
 | [`processed/fuel_prices_monthly_2019_2025.csv`](processed/fuel_prices_monthly_2019_2025.csv) | Normalized data or validation report |
 | [`processed/fuel_prices_monthly_all.csv`](processed/fuel_prices_monthly_all.csv) | Normalized data or validation report |
@@ -72,7 +75,7 @@ python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserv
 python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --check
 ```
 
-`--apply` installs `wds` DDL, registers the source/snapshot, imports and checks every record in one SQL transaction. Re-running it must insert **0** duplicates; a conflicting row causes rollback. The [GitHub Actions test](../../../../.github/workflows/mase-sql-validation.yml) runs these checks in a temporary SQL Server DB. **S09 requires verified real SQL execution and documented analytical suitability**; code alone does not certify deployment. Release timestamps are not derived from the JSON; do not treat this historical source as a known-in-advance predictive covariate.
+`--apply` installs `wds` DDL, registers the source/snapshot, imports and checks every record in one SQL transaction. Re-running it must insert **0** duplicates; a conflicting row causes rollback. The [GitHub Actions test](../../../.github/workflows/mase-sql-validation.yml) runs these checks in a temporary SQL Server DB. **S09 was verified by [SQL Server integration run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759);** a persistent project instance can be populated with the same loader. Release timestamps are not derived from the JSON; do not treat this historical source as a known-in-advance predictive covariate.
 
 
 ## Reproduce the processed dataset
