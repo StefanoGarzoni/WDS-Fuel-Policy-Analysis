@@ -43,8 +43,8 @@ def validated_rows(csv_file: Path = CSV_FILE, report_path: Path = REPORT,
     raw_bytes = source_file.read_bytes()
     source_hash = hashlib.sha256(raw_bytes).hexdigest()
     if source_hash != report.get("source_sha256"):
-        if (b"\\r\\n" in raw_bytes
-                and hashlib.sha256(raw_bytes.replace(b"\\r\\n", b"\\n")).hexdigest()
+        if (b"\r\n" in raw_bytes
+                and hashlib.sha256(raw_bytes.replace(b"\r\n", b"\n")).hexdigest()
                 == report.get("source_sha256")):
             raise ValueError(
                 "Raw file line-ending conversion detected (Windows CRLF). "

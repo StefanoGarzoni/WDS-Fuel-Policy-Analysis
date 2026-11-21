@@ -78,7 +78,7 @@ class CanonicalSqlContractTest(unittest.TestCase):
     def test_windows_line_endings_mismatch_detected(self):
         with tempfile.TemporaryDirectory() as d:
             fake = Path(d) / "source.json"
-            fake.write_bytes(SOURCE.read_bytes().replace(b"\\n", b"\\r\\n"))
+            fake.write_bytes(SOURCE.read_bytes().replace(b"\n", b"\r\n"))
             with self.assertRaisesRegex(ValueError, "line-ending conversion"):
                 validated_rows(CSV_FILE, REPORT, fake)
 
