@@ -63,6 +63,7 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
     results: list[dict] = []
     seen = set()
     report_dates = set()
+    calendar_weeks = set()
     source_fields = set()
     date_gaps = []
     dates = []
@@ -73,14 +74,16 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
         if not all(k in item for k in ("DATA_RILEVAZIONE", "BENZINA", "GASOLIO_AUTO")):
             raise ValueError(f"Missing price/date field at source row {i}")
         rd = to_date(item["DATA_RILEVAZIONE"])
-        if rd.weekday() != 0:
-            raise ValueError(f"Expected Monday report date: {rd}")
         if rd in report_dates:
             raise ValueError(f"Duplicate source report date: {rd}")
         report_dates.add(rd)
         dates.append(rd)
-        # Ministerial methodology: reported on Monday, valid for preceding Mon-Sun.
-        week_start = rd - timedelta(days=7)
+        # Ministerial methodology: effective week precedes the reporting week.
+        # The report date is usually Monday, but can shift due to public holidays.
+        week_start = rd - timedelta(days=rd.weekday() + 7)
+        if week_start in calendar_weeks:
+            raise ValueError(f"Duplicate effective reference week: {week_start}")
+        calendar_weeks.add(week_start)
         for source_field, fuel, code in FUELS:
             key = (rd.isoformat(), fuel)
             if key in seen:
@@ -106,7 +109,7 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
         raise ValueError("Insufficient historical/reporting date coverage")
     if len(dates) < 1000 and strict_study:
         raise ValueError(f"Short official history: {len(dates)} weeks")
-    for a, b in zip(sorted(dates), sorted(dates)[1:]):
+    for a, b in zip(sorted(calendar_weeks), sorted(calendar_weeks)[1:]):
         if (b - a).days != 7:
             date_gaps.append({"after_report_date": a.isoformat(), "before_report_date": b.isoformat(),
                               "gap_days": (b-a).days})
@@ -131,6 +134,7 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
         "source_row_count": len(original),
         "original_field_names": sorted(source_fields),
         "source_reporting_period": {"first": min(dates).isoformat(), "last": max(dates).isoformat()},
+        "report_weekdays": dict(sorted(Counter(d.strftime("%A") for d in dates).items())),
         "normalized_week_period": {"first": results[0]["date"], "last": results[-1]["date"]},
         "normalized_rows": len(results),
         "study_window": {"start_year": study_start, "end_year": study_end,
@@ -141,8 +145,9 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
                          "missing_weeks": missing_study},
         "nonweekly_gaps": date_gaps,
         "price_components": "gross prices only; net/VAT/excise not in report export",
-        "note": ("DATA_RILEVAZIONE is the Monday reporting date; price refers to "
-                 "preceding Monday-Sunday. Do not treat this as a known-at-week-start covariate.")
+        "note": ("DATA_RILEVAZIONE is the official reporting date (generally Monday; holiday shifts exist); "
+                 "price refers to the preceding calendar Monday-Sunday. "
+                 "Do not treat this as a known-at-week-start covariate.")
     }
     return results, study, report
 

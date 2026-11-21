@@ -33,10 +33,19 @@ class WeeklyDatasetTest(unittest.TestCase):
             analyze(json.dumps(rows+[rows[0]]).encode(), study_start=2019,
                     study_end=2019, strict_study=False)
 
-    def test_reject_nonmonday(self):
-        with self.assertRaisesRegex(ValueError, "Monday"):
-            analyze(example(first="2019-01-08",weeks=2),
-                    study_start=2019, study_end=2019, strict_study=False)
+    def test_shifted_reporting_day_keeps_original_reference_week(self):
+        result, _, report = analyze(example(first="2019-01-08", weeks=2),
+                                    study_start=2018, study_end=2019, strict_study=False)
+        self.assertEqual(result[0]["date"], "2018-12-31")
+        self.assertEqual(result[0]["report_date"], "2019-01-08")
+        self.assertEqual(report["report_weekdays"]["Tuesday"], 2)
+
+    def test_duplicate_calendar_week_rejected(self):
+        rows = json.loads(example(first="2019-01-07", weeks=2))
+        rows[1]["DATA_RILEVAZIONE"] = "2019-01-08"
+        with self.assertRaisesRegex(ValueError, "Duplicate effective reference week"):
+            analyze(json.dumps(rows).encode(), study_start=2019,
+                    study_end=2019, strict_study=False)
 
     def test_reject_nan_and_negative(self):
         for value in ("NaN", -300, None, 20000):
