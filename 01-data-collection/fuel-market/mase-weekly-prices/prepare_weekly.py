@@ -64,6 +64,8 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
     seen = set()
     report_dates = set()
     calendar_weeks = set()
+    original_by_week = {}
+    duplicate_reports = []
     source_fields = set()
     date_gaps = []
     dates = []
@@ -82,8 +84,25 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
         # The report date is usually Monday, but can shift due to public holidays.
         week_start = rd - timedelta(days=rd.weekday() + 7)
         if week_start in calendar_weeks:
-            raise ValueError(f"Duplicate effective reference week: {week_start}")
+            previous = original_by_week[week_start]
+            same_fuels = all(
+                str(item[f]) == str(previous[f]) for f, _, _ in FUELS
+            )
+            if not same_fuels:
+                raise ValueError(f"Conflicting duplicate effective reference week: {week_start}")
+            duplicate_reports.append({
+                "effective_week_start": week_start.isoformat(),
+                "first_report_date": previous["DATA_RILEVAZIONE"],
+                "duplicate_report_date": rd.isoformat(),
+                "prices_equal_for_petrol_diesel": True,
+                "all_source_fields_equal": all(
+                    item.get(k) == previous.get(k)
+                    for k in set(item) | set(previous) if k != "DATA_RILEVAZIONE"
+                ),
+            })
+            continue
         calendar_weeks.add(week_start)
+        original_by_week[week_start] = item
         for source_field, fuel, code in FUELS:
             key = (rd.isoformat(), fuel)
             if key in seen:
@@ -144,6 +163,7 @@ def analyze(raw_bytes: bytes, *, study_start: int = 2019,
                          "actual_rows": len(study),
                          "missing_weeks": missing_study},
         "nonweekly_gaps": date_gaps,
+        "duplicate_effective_week_reports": duplicate_reports,
         "price_components": "gross prices only; net/VAT/excise not in report export",
         "note": ("DATA_RILEVAZIONE is the official reporting date (generally Monday; holiday shifts exist); "
                  "price refers to the preceding calendar Monday-Sunday. "
@@ -193,6 +213,8 @@ def main():
           f"{report['source_reporting_period']['first']}–{report['source_reporting_period']['last']}")
     print("SHA-256", report["source_sha256"], "gaps", len(report["nonweekly_gaps"]))
     print("FIELDS", ",".join(report["original_field_names"]))
+    print("WARNINGS", "missing study weeks:",len(report["study_window"]["missing_weeks"]),
+          "duplicate effective week reports:",len(report["duplicate_effective_week_reports"]))
 
 
 if __name__ == "__main__":

@@ -40,10 +40,18 @@ class WeeklyDatasetTest(unittest.TestCase):
         self.assertEqual(result[0]["report_date"], "2019-01-08")
         self.assertEqual(report["report_weekdays"]["Tuesday"], 2)
 
-    def test_duplicate_calendar_week_rejected(self):
+    def test_duplicate_equal_week_deduplicated_with_evidence(self):
         rows = json.loads(example(first="2019-01-07", weeks=2))
         rows[1]["DATA_RILEVAZIONE"] = "2019-01-08"
-        with self.assertRaisesRegex(ValueError, "Duplicate effective reference week"):
+        prices, _, report = analyze(json.dumps(rows).encode(), study_start=2019,
+                                    study_end=2019, strict_study=False)
+        self.assertEqual(len(prices), 2)
+        self.assertEqual(len(report["duplicate_effective_week_reports"]), 1)
+
+    def test_conflicting_week_duplicate_rejected(self):
+        rows = json.loads(example(first="2019-01-07", weeks=2))
+        rows[1].update(DATA_RILEVAZIONE="2019-01-08", BENZINA=1600)
+        with self.assertRaisesRegex(ValueError, "Conflicting duplicate"):
             analyze(json.dumps(rows).encode(), study_start=2019,
                     study_end=2019, strict_study=False)
 

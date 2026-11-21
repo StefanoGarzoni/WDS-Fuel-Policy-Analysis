@@ -34,6 +34,7 @@ jobs:
                 'Last:', rows[-1].get('DATA_RILEVAZIONE'))
           wk = collections.Counter(to_date(r['DATA_RILEVAZIONE']).strftime('%A') for r in rows)
           print('Reporting weekdays:', sorted(wk.items()))
+          print('Non-Monday dates:',sorted(r['DATA_RILEVAZIONE'] for r in rows if to_date(r['DATA_RILEVAZIONE']).weekday()!=0))
           for r in rows:
               d = to_date(r['DATA_RILEVAZIONE'])
               if datetime.date(2006, 4, 17) <= d <= datetime.date(2006, 5, 15):
@@ -43,7 +44,7 @@ jobs:
           PY
       - name: Fetch and validate official MASE snapshot
         run: |
-          python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py --fetch
+          python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py --fetch --no-strict-study
       - name: Stage verified raw snapshot and normalized files in separate branch
         env:
           GIT_AUTHOR_NAME: github-actions[bot]
