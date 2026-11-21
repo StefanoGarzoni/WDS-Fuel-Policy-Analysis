@@ -1,0 +1,221 @@
+{
+  "source_url": "https://sisen.mase.gov.it/dgsaie/api/v1/weekly-prices/report/export?format=JSON&lang=it",
+  "source_file": "mase_weekly_prices_2026-11-21.json",
+  "source_sha256": "b10ad6d1bdeb9ad885f857cb4af82f142bb6b72b420f4605fcc63e6a4b9b41fa",
+  "source_row_count": 1104,
+  "original_field_names": [
+    "BENZINA",
+    "DATA_RILEVAZIONE",
+    "GASOLIO_AUTO",
+    "GASOLIO_RISCALDAMENTO",
+    "GNL",
+    "GPL",
+    "METANO",
+    "O.C._DENSO_BTZ",
+    "O.C._FLUIDO_BTZ"
+  ],
+  "source_reporting_period": {
+    "first": "2005-01-03",
+    "last": "2026-11-16"
+  },
+  "report_weekdays": {
+    "Monday": 1102,
+    "Sunday": 1,
+    "Tuesday": 1
+  },
+  "nonstandard_report_dates": [
+    "2006-05-02",
+    "2023-01-01"
+  ],
+  "normalized_week_period": {
+    "first": "2004-12-27",
+    "last": "2026-11-09"
+  },
+  "normalized_rows": 2206,
+  "study_window": {
+    "start_year": 2019,
+    "end_year": 2025,
+    "expected_weeks": 365,
+    "actual_weeks": 363,
+    "expected_rows": 730,
+    "actual_rows": 726,
+    "missing_weeks": [
+      "2019-12-16",
+      "2019-12-23"
+    ]
+  },
+  "nonweekly_gaps": [
+    {
+      "after_report_date": "2005-03-14",
+      "before_report_date": "2005-03-28",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2005-08-01",
+      "before_report_date": "2005-08-15",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2005-12-12",
+      "before_report_date": "2005-12-26",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2006-04-03",
+      "before_report_date": "2006-04-17",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2006-12-11",
+      "before_report_date": "2007-01-01",
+      "gap_days": 21
+    },
+    {
+      "after_report_date": "2007-03-26",
+      "before_report_date": "2007-04-09",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2007-12-10",
+      "before_report_date": "2007-12-24",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2008-03-10",
+      "before_report_date": "2008-03-24",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2008-12-15",
+      "before_report_date": "2008-12-29",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2009-03-30",
+      "before_report_date": "2009-04-13",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2010-03-22",
+      "before_report_date": "2010-04-05",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2010-12-13",
+      "before_report_date": "2010-12-27",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2011-04-25",
+      "before_report_date": "2011-05-09",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2011-06-27",
+      "before_report_date": "2011-07-11",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2011-08-01",
+      "before_report_date": "2011-08-15",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2012-02-27",
+      "before_report_date": "2012-03-12",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2012-12-10",
+      "before_report_date": "2013-01-07",
+      "gap_days": 28
+    },
+    {
+      "after_report_date": "2013-03-18",
+      "before_report_date": "2013-04-01",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2013-12-09",
+      "before_report_date": "2013-12-30",
+      "gap_days": 21
+    },
+    {
+      "after_report_date": "2014-04-07",
+      "before_report_date": "2014-04-21",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2014-12-08",
+      "before_report_date": "2014-12-29",
+      "gap_days": 21
+    },
+    {
+      "after_report_date": "2015-03-23",
+      "before_report_date": "2015-04-06",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2015-12-14",
+      "before_report_date": "2015-12-28",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2016-03-14",
+      "before_report_date": "2016-03-28",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2016-04-25",
+      "before_report_date": "2016-05-09",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2016-06-27",
+      "before_report_date": "2016-07-11",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2016-12-12",
+      "before_report_date": "2016-12-26",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2017-04-03",
+      "before_report_date": "2017-04-17",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2017-12-11",
+      "before_report_date": "2017-12-25",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2018-02-26",
+      "before_report_date": "2018-03-12",
+      "gap_days": 14
+    },
+    {
+      "after_report_date": "2018-12-10",
+      "before_report_date": "2018-12-31",
+      "gap_days": 21
+    },
+    {
+      "after_report_date": "2019-12-09",
+      "before_report_date": "2019-12-30",
+      "gap_days": 21
+    }
+  ],
+  "duplicate_effective_week_reports": [
+    {
+      "effective_week_start": "2006-04-24",
+      "first_report_date": "2006-05-01",
+      "duplicate_report_date": "2006-05-02",
+      "prices_equal_for_petrol_diesel": true,
+      "all_source_fields_equal": true
+    }
+  ],
+  "price_components": "gross prices only; net/VAT/excise not in report export",
+  "note": "Regular DATA_RILEVAZIONE is Monday for the previous Mon-Sun price; the duplicate 2006-05-02 holiday report is excluded from derived rows, and the source's 2023-01-01 Sunday date denotes a week ending Sunday. Missing source weeks remain NULL/missing, never imputed. Do not treat this as a known-at-week-start covariate.",
+  "generated_at_utc": "2026-11-21T12:33:02.988453+00:00"
+}

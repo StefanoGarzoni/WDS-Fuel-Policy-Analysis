@@ -53,7 +53,7 @@ def to_price(value: object, source_key: str) -> str:
 
 
 def analyze(raw_bytes: bytes, *, study_start: int = 2019,
-            study_end: int = 2025, strict_study: bool = True) -> tuple[list[dict], list[dict], dict]:
+            study_end: int = 2025, strict_study: bool = False) -> tuple[list[dict], list[dict], dict]:
     if study_start > study_end:
         raise ValueError("Invalid study period")
     original = json.loads(raw_bytes)
@@ -204,10 +204,10 @@ def main():
     p.add_argument("--fetch", action="store_true", help="Acquire official JSON and save snapshot")
     p.add_argument("--raw", type=Path, default=RAW_FILE)
     p.add_argument("--output", type=Path, default=OUT)
-    p.add_argument("--no-strict-study", action="store_true")
+    p.add_argument("--strict-study", action="store_true", help="Require every 2019-2025 Monday week to exist")
     args = p.parse_args()
     raw_bytes = fetch() if args.fetch else args.raw.read_bytes()
-    all_rows, study_rows, report = analyze(raw_bytes, strict_study=not args.no_strict_study)
+    all_rows, study_rows, report = analyze(raw_bytes, strict_study=args.strict_study)
     if args.fetch:
         args.raw.parent.mkdir(parents=True, exist_ok=True)
         args.raw.write_bytes(raw_bytes)

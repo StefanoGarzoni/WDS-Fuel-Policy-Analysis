@@ -1,44 +1,60 @@
-# MASE national weekly pump prices
+# MASE Weekly Fuel Prices
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **mase-weekly-prices**
+[Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MASE weekly**
 
-## Source and purpose
+**Lifecycle:** S06 — Cleaned & Normalized (with explicitly documented historical gaps).
 
-- **Official source:** [MASE national weekly pump prices](https://sisen.mase.gov.it/dgsaie/open-data)
-- **Original temporal grain:** Weekly; historical
-- **Role in the study:** Weekly Italy fuel-price forecasting and validation of monthly averages.
+## Source and contents
 
-## What this directory contains
+- [Official MASE weekly price report](https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti) · [Open data, IODL 2.0](https://sisen.mase.gov.it/dgsaie/open-data)
+- [Exact official JSON export](https://sisen.mase.gov.it/dgsaie/api/v1/weekly-prices/report/export?format=JSON&lang=it)
+- **Raw:** 1,104 reports, 2005-01-03 to 2026-11-16; original values in **EUR/1,000 litres** (petrol/diesel), plus six other petroleum products.
+- **Normalized:** 1,103 distinct reference weeks × 2 fuels = **2,206** petrol/diesel rows. The fixed 2019–2025 study extract has **726** rows representing 363/365 expected Monday weeks.
+- **Granularity:** national Italian **self-service** petrol/diesel price per Mon–Sun reference week; source `DATA_RILEVAZIONE` normally labels the following Monday. **The reported gross-price export does not include NET/IVA/EXCISE.** Those fields remain NULL in SQL; do not fabricate them.
 
-| File / folder | Contents |
+## Files
+
+| File | Meaning |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [`raw/mase_weekly_prices_2026-11-21.json`](raw/mase_weekly_prices_2026-11-21.json) | Exact immutable JSON snapshot from the official endpoint |
+| [`processed/fuel_prices_weekly_all.csv`](processed/fuel_prices_weekly_all.csv) | Two gross-price records per unique reference week; time-aligned and source-labelled |
+| [`processed/fuel_prices_weekly_2019_2025.csv`](processed/fuel_prices_weekly_2019_2025.csv) | Analytic window, excluding source-unreported weeks |
+| [`processed/validation_report.json`](processed/validation_report.json) | Snapshot SHA, original field names, periods, duplicate and missing-week audit |
+| [`prepare_weekly.py`](prepare_weekly.py) | Official acquisition, strict parser, normalization and QA |
+| [`test_prepare_weekly.py`](test_prepare_weekly.py) | Deterministic date, exception, duplicates, prices and coverage tests |
+| [`DISCREPANCIES.md`](DISCREPANCIES.md) | Original-data anomalies and monthly-source reconciliation |
+| [`../../database/ER.md`](../../database/ER.md) | Shared SQL schema and lineage |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+## Transformations and quality
 
-## Data fields and processing
+The official source normally dates reports on a Monday for the **preceding calendar week**. We map it to the previous Monday as `date` (SQL `period_start`) and preserve the original label in `report_date`. A duplicate report dated **2006-05-02** duplicates 2006-05-01 prices exactly and is excluded only from the derived table. The **2023-01-01** Sunday row is mapped to reference week starting 2022-12-26; original date and values are unchanged.
 
-**Core fields:** week ending/reference date, fuel code, gross/net pump price and tax components.
+Every source record is checked for required fields, valid dates, finite plausible prices, duplicate weeks and historical coverage. The two missing weeks **2019-12-16** and **2019-12-23** are *not interpolated*. See [documented discrepancy decisions](DISCREPANCIES.md).
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+The weekly-to-monthly calendar-weighted reconciliation yields **166 comparable monthly prices out of 168** for 2019–2025; four differ by more than 0.00003 EUR/L. These are explicitly recorded as methodological differences, not silently altered values.
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+## SQL mapping
 
-## SQL mapping & provenance
-
-| Property | Mapping |
+| CSV field | Canonical SQL `wds.fuel_prices` |
 | --- | --- |
-| Source ID | `FUEL_MARKET__MASE_WEEKLY_PRICES` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.fuel_prices` — **Candidate table family; no physical DDL** |
-| Natural record key | source, country, reporting week, fuel type/grade, service mode |
-| Data fields | week ending/reference date, fuel code, gross/net pump price and tax components. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
+| `source_id` | `FUEL_MARKET__MASE_WEEKLY_PRICES`, FK `wds.data_sources` |
+| Original raw JSON SHA-256 | `source_snapshot_sha256`, FK `wds.source_snapshots` |
+| `date` | `period_start` (reference Monday) |
+| `report_date` | `source_report_date` (reported date, including anomalies) |
+| `country_code`, `frequency`, `fuel_type`, `service_mode` | Same named fields: `IT`, `week`, `petrol/diesel`, `self_service` |
+| `product_code` | `source_product_code` (MASE 1/2); `fuel_grade='source_defined'` |
+| `retail_price_eur_l` | Decimal EUR/L = raw price / 1,000 |
+| `net_price_eur_l`, `vat_eur_l`, `excise_eur_l` | **SQL NULL** (not in this export) |
 
-| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+**Never combine the weekly and monthly rows as independent observations in a regression without accounting for their different frequency and shared underlying source.** The SQL destination is shared; `source_id` + snapshot fingerprint preserve identity.
 
-Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+## Reproduce
 
-## Integration
+From the repository root:
 
-Weekly Italy fuel-price forecasting and validation of monthly averages. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+```bash
+python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py
+python -m unittest discover -s 01-data-collection/fuel-market/mase-weekly-prices -p 'test_prepare_weekly.py' -v
+```
+
+To download the latest official snapshot explicitly: `prepare_weekly.py --fetch`. Acquisition is separate from replaying the archived, immutable 2026-11-21 snapshot.

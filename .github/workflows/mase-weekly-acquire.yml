@@ -45,7 +45,7 @@ jobs:
           PY
       - name: Fetch and validate official MASE snapshot
         run: |
-          python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py --fetch --no-strict-study
+          python 01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py --fetch
       - name: Stage verified raw snapshot and normalized files in separate branch
         env:
           GIT_AUTHOR_NAME: github-actions[bot]
