@@ -217,5 +217,5 @@
   ],
   "price_components": "gross prices only; net/VAT/excise not in report export",
   "note": "Regular DATA_RILEVAZIONE is Monday for the previous Mon-Sun price; the duplicate 2006-05-02 holiday report is excluded from derived rows, and the source's 2023-01-01 Sunday date denotes a week ending Sunday. Missing source weeks remain NULL/missing, never imputed. Do not treat this as a known-at-week-start covariate.",
-  "generated_at_utc": "2026-11-21T12:33:02.988453+00:00"
+  "generated_at_utc": "2026-11-21T20:43:21.730461+00:00"
 }
