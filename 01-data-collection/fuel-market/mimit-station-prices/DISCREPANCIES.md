@@ -1,9 +1,10 @@
 # MIMIT Historical Station Prices — Source and Discrepancy Register
 
-**Current audit:** Official metadata and archive links reviewed; **no original quarter content audited yet**. Synthetic parser tests provide software checks, not evidence of historical record quality.
+**Current audit:** Official metadata and archive links reviewed. A 2019-Q1 price `.tar.gz` was supplied in this conversation and verified as a valid gzip/tar with 90 CSV daily members (2019-01-01–2019-03-31), SHA-256 `6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55`. **That file is not yet retained in the repository's permanent data storage**, so acquisition certification remains pending. Synthetic parser tests provide software checks, not evidence of historical record quality.
 
 | ID | Evidence / concern | Decision | Status |
 | --- | --- | --- | --- |
+| ACCESS-LOCAL-01 | Original 2019-Q1 price archive directly provided by a user, 90 price CSV members and SHA-256 `6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55` | Byte-level original file valid and inspectable; still to be retained with the other price/anagrafica quarters in GitHub Releases. Not a full dataset ingestion | **Initial source file verified, durable acquisition pending** |
 | ACCESS-01 | Official historical [2019-Q1 price archive](https://opendatacarburanti.mise.gov.it/categorized/prezzo_alle_8/2019/2019_1_tr.tar.gz) did not respond to GitHub Actions within the connection timeout, [run #44906955340](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340) | URL retained in manifest, no fake archive hash or downloaded file, online probe available via manual workflow | **Acquisition blocked in CI; not a source-data error** |
 | CONTRACT-01 | Official MIMIT metadata: `prezzo` uses EUR/standard unit (litre except methane in kg); `dtComu` may precede the snapshot date | Store unit and both dates explicitly; no inferred UTC/publication timestamp | **Mapping defined; source validation pending** |
 | CONTRACT-02 | Price archive lacks geographic/station-registry fields | Use stable `idimpianto` to join a matching historical `anagrafica` snapshot from the separate station-registry dataset | **Join design defined** |

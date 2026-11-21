@@ -32,6 +32,10 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 - **`DISCREPANCIES.md`** — anomaly evidence, independent checks and accepted corrections.
 - **Source-specific artifacts:** `raw/` archives originals; `processed/` holds SQL-compatible exports and QA reports; scripts implement collection, validation and database loading.
 
+## Historical MIMIT source retention
+
+The station-price and historical station-registry folders share the official 2015–2026 Q2 archive index. The [92-asset dual-source acquisition plan](mimit-station-prices/manifest/archives_2015_2026_planned.csv) preserves both original columns (prices and anagrafica); **2019–2025 remains the research window**. Large verified original archives will reside in year-grouped GitHub Releases with an on-Git manifest of SHA-256 hashes, not in the Git history. Neither MIMIT dataset is promoted beyond S02 merely because the plan exists.
+
 ## Shared SQL destinations
 
 The **SQL target** column groups compatible source observations into reusable tables; it does not mean that a database table has been deployed. Every row retains its stable `source_id` and raw snapshot fingerprint when loaded. **DDL** = schema written, **logical** = entity/key designed, **candidate** = preliminary destination. See the [ER diagram and table inventory](../database/ER.md) and [source registry](../database/source_catalog.csv).
