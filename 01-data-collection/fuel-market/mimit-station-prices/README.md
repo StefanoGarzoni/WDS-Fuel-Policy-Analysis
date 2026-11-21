@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT historical station prices**
 
-**Status: S02 · Catalogued.** Canonical SQL design and offline extraction tests are versioned; no original historical archive has been successfully downloaded or validated in this repository.
+**Status: S02 · Catalogued.** The schema has been [tested on disposable SQL Server 2022](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) using synthetic rows; no original historical archive has been downloaded, retained or loaded.
 
 ## Source, grain and purpose
 
@@ -75,6 +75,6 @@ python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --ar
 python 01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py --archive <path-to-original-2019Q1.tar.gz> --output <normalized.csv.gz> --report <validation.json>
 ```
 
-The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes offline tests; historical host retrieval timed out in [its first online attempt](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). A [separate SQL contract workflow](../../../.github/workflows/mimit-station-sql-contract.yml) exercises the DDL against a temporary SQL Server using **synthetic test rows only**. Source acquisition and historical-price SQL integration remain separate, evidence-gated steps.
+The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes offline tests; its live ministerial-index request also timed out from GitHub Actions ([index diagnostic](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303596)), while the catalog URLs were independently inspected on the official web page. The historical archive host timed out in the [initial direct download](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). A [separate SQL contract workflow](../../../.github/workflows/mimit-station-sql-contract.yml) **passed** on SQL Server 2022 ([run #44908303611](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611)) using **two synthetic test records only**, including source/snapshot foreign keys, primary key, decimal values and repeatable DDL. Source acquisition and historical-price SQL integration remain separate, evidence-gated steps.
 
 **External comparison, not a source substitution:** [Palumbo (2023), Italian Automotive Fuel Prices](https://data.mendeley.com/datasets/7sx5knn6y8/1) reprocesses MIMIT historical observations for 2018–2023. It may support secondary reconciliation after original acquisition, but changes station identifiers/attributes and does not cover the complete 2019–2025 research period. Never register it as an original MIMIT quarter.
