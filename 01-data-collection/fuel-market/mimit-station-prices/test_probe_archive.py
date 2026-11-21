@@ -13,6 +13,14 @@ class HistoricalMimitProbeTests(unittest.TestCase):
         self.assertEqual((idx, delim), (1, ";"))
         self.assertEqual(len(fields), 5)
 
+    def test_camelcase_id_column(self):
+        raw = ("Estrazione del 2019-01-01\n"
+               "idImpianto;descCarburante;prezzo;isSelf;dtComu\n"
+               "1001;Benzina;1.519;1;01/01/2019 07:55:00\n").encode()
+        result = sample_member(io.BytesIO(raw), max_rows=10)
+        self.assertEqual(result["malformed_sample_rows"], 0)
+        self.assertEqual(result["fuel_names_in_sample"], {"Benzina": 1})
+
     def test_pipe_header(self):
         idx, delim, fields = select_header(
             ["Estrazione del 2026-02-10", "idimpianto|descCarburante|prezzo|isSelf|dtComu"])

@@ -14,10 +14,15 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
 | [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
+| [schema/007_station_fuel_prices.sql](schema/007_station_fuel_prices.sql) | Proposed large-scale MIMIT station-level prices (not executed/deployed) |
 | [schema/005_weekly_source_report_date.sql](schema/005_weekly_source_report_date.sql) | Add original weekly report date to shared fact table, nullable for monthly sources |
 | [schema/006_weekly_view.sql](schema/006_weekly_view.sql) | Source-aware `wds.v_fuel_prices_weekly` view, no imputation |
 
 **All canonical tables are in schema `wds`** to avoid case-insensitive collisions with old `dbo.FuelPrices` and `dbo.Refineries`. **DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
+
+## Large source files
+
+Quarterly MIMIT station-price archives are too large for standard Git history. Store official raw tarballs and large normalized partitions outside Git, with **immutable URL + exact SHA-256 + raw tar member name** recorded in source manifests and `wds.source_snapshots`. The [MIMIT history dataset](../fuel-market/mimit-station-prices/README.md) documents this pattern; its SQL design is **not deployment evidence**.
 
 ## Provenance contract
 

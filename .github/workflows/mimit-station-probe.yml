@@ -5,7 +5,8 @@ on:
     paths:
       - '.github/workflows/mimit-station-probe.yml'
       - '01-data-collection/fuel-market/mimit-station-prices/probe_archive.py'
-      - '01-data-collection/fuel-market/mimit-station-prices/test_probe_archive.py'
+      - '01-data-collection/fuel-market/mimit-station-prices/test_*.py'
+      - '01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py'
   workflow_dispatch:
 
 permissions:
@@ -20,11 +21,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Source format regression tests
-        run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_probe_archive.py' -v
+      - name: Offline source format and streaming ETL regression tests
+        run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_*.py' -v
       - name: Inspect one official 2019-Q1 price archive; no raw files committed
+        if: github.event_name == 'workflow_dispatch'
         run: python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --report mimit_station_probe_2019q1.json
       - name: Save raw SHA-256, header and sample profile
+        if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4
         with:
           name: mimit-station-price-probe-2019q1

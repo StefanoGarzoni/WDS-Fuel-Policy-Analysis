@@ -56,9 +56,11 @@ def sample_member(stream: io.BufferedReader, max_rows: int = 300) -> dict:
     for row in reader:
         if read >= max_rows:
             break
-        if None in row or not row.get("prezzo") or not row.get("idimpianto"):
+        canonical = {str(k).strip().casefold().replace("_", "").replace(" ", ""): v
+                     for k, v in row.items() if k is not None}
+        if None in row or not canonical.get("prezzo") or not canonical.get("idimpianto"):
             invalid += 1
-        values[str(row.get("descCarburante", ""))] += 1
+        values[str(canonical.get("desccarburante", ""))] += 1
         read += 1
     return {"fields": fields, "delimiter": delimiter, "sampled_rows": read,
             "malformed_sample_rows": invalid, "fuel_names_in_sample": dict(values.most_common(12))}
@@ -108,7 +110,7 @@ def inspect(archive: Path, *, url: str = OFFICIAL_ARCHIVE, sample_files: int = 3
 
 def download(url: str, dst: Path) -> None:
     req = urllib.request.Request(url, headers={"User-Agent": "WDS-Polimi-Research/1.0"})
-    with urllib.request.urlopen(req, timeout=120) as src, dst.open("wb") as out:
+    with urllib.request.urlopen(req, timeout=20) as src, dst.open("wb") as out:
         total = 0
         while chunk := src.read(1024 * 1024):
             total += len(chunk)

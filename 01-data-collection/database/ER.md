@@ -13,6 +13,8 @@ erDiagram
     DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : "has versions"
     DATA_SOURCES ||--o{ FUEL_PRICES : "identifies source"
     SOURCE_SNAPSHOTS ||--o{ FUEL_PRICES : "sourced from"
+    DATA_SOURCES ||--o{ STATION_FUEL_PRICES : "identifies station-price feed"
+    SOURCE_SNAPSHOTS ||--o{ STATION_FUEL_PRICES : "original quarter archive"
 
     DATA_SOURCES {
         varchar source_id PK
@@ -26,6 +28,18 @@ erDiagram
         nvarchar raw_file_path
         datetime retrieved_at
         datetime published_at
+    }
+    STATION_FUEL_PRICES {
+        varchar source_id PK,FK
+        date snapshot_date PK
+        int station_id PK
+        nvarchar source_fuel_label PK
+        bit is_self PK
+        char source_snapshot_sha256 FK
+        nvarchar archive_member
+        decimal price_eur_per_unit
+        varchar price_unit
+        datetime last_communicated_at
     }
     FUEL_PRICES {
         varchar source_id PK,FK
@@ -57,7 +71,8 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | `wds.v_fuel_prices_monthly` | Source-preserving monthly analytical view joining prices, source registry and snapshots | MASE monthly; later compatible sources | **DDL defined** ([004](schema/004_monthly_view.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.v_fuel_prices_weekly` | Source-preserving weekly view with original report date; no missing-week fill | MASE weekly, later EU bulletin | **DDL defined** ([005](schema/005_weekly_source_report_date.sql), [006](schema/006_weekly_view.sql)) | **CI verified, ephemeral** ([combined SQL run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)); persistent DB not verified |
 | `wds.refinery_capacity` | Annual country capacity, natural key source + country + year | EU refinery capacity | **Logical draft (S04)** | Not verified |
-| `wds.stations` / `wds.station_fuel_prices` | Station dimension and timestamped station-level fuel prices | MIMIT registry and station price feeds | Candidate | Not verified |
+| `wds.station_fuel_prices` | Daily station × fuel label × service snapshot; immutable archive provenance | MIMIT historical and daily station-price sources | **DDL design** ([007](schema/007_station_fuel_prices.sql)); source profile [metadata only](../fuel-market/mimit-station-prices/README.md) | Not verified; no historical archive loaded |
+| `wds.stations` | Historical station registry keyed by source-station ID and validity | MIMIT station registry | Candidate | Not verified |
 | `wds.oil_market_prices` / `wds.exchange_rates` / `wds.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
 | `wds.oil_supply` / `wds.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
@@ -68,6 +83,14 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | `wds.news_events` / `wds.market_events` | Published events and market decisions | GDELT, press, sanctions, OPEC | Candidate | Not verified |
 
 The authoritative *source-to-table* mapping for all 45 dataset directories is [source_catalog.csv](source_catalog.csv), also summarized in each dataset/category README. Candidates are architectural placeholders, not empty deployed tables.
+
+## MIMIT historical station prices — shared schema design
+
+[Dataset README](../fuel-market/mimit-station-prices/README.md) · [28-quarter archive manifest](../fuel-market/mimit-station-prices/manifest/archives_2019_2025.csv) · [DDL design](schema/007_station_fuel_prices.sql)
+
+A daily station price is **not** a national aggregate. It requires its own table and retains individual station ID, raw fuel label, service mode, as-of-08:00 snapshot date and original `dtComu`. Quarterly `tar.gz` SHA-256 plus the raw member filename provide lineage to the precise daily source. The prospective station registry (separate dataset) may later connect historical province, operator and brand; **no such join is implied to be implemented today**.
+
+**Evidence:** Source structure verified against official MIMIT metadata; no original archived CSV has yet been downloaded or profiled because the archive host timed out in CI. The SQL file is a **schema proposal**, not an executed migration or proof of S04/S07. The overall dataset remains **S02**, and `wds.station_fuel_prices` remains undeployed.
 
 ## Draft: refinery capacity (S04)
 

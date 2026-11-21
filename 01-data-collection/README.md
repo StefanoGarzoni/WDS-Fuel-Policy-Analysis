@@ -95,6 +95,10 @@ Only applicable data/code directories and files are maintained for each source; 
 - **Compatibility:** Type and unit conversions belong in source-specific ETL, not in ad hoc joins; the source README documents CSV-to-table column mappings. Table definitions and versioned changes belong in `database/schema/`.
 - **No implied deployment:** Having a `CREATE TABLE`, an SQL loader or a database design in Git does not establish that tables were executed or populated in a connected SQL Server instance.
 
+## Large immutable source archives
+
+For multi-gigabyte official sources, Git stores only the **source URL manifest, byte-level SHA-256 fingerprints, transformation code, QA decisions and lightweight derived outputs**. Immutable original archives and large normalized partitions live in versioned external storage, identified by the same hashes in `wds.source_snapshots`. An archive downloaded transiently during CI is not considered permanently acquired; source status advances only after reproducibility and retention are verified. [MIMIT historical station prices](fuel-market/mimit-station-prices/README.md) follows this convention.
+
 ## Shared data contract
 
 - **Identity:** `source_id`, period, country/region and the source-specific product, policy or entity key.

@@ -16,3 +16,7 @@ Thumbs.db
 *.log
 tmp/
 temp/
+
+# Multi-GB historical MIMIT station archives and generated external partitions.
+01-data-collection/fuel-market/mimit-station-prices/raw/**/*.tar.gz
+01-data-collection/fuel-market/mimit-station-prices/processed_external/

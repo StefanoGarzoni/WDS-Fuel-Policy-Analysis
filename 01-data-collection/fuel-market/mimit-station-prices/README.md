@@ -1,44 +1,72 @@
-# MIMIT historical station prices
+# MIMIT — Historical Station Fuel Prices
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **mimit-station-prices**
+[Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT historical station prices**
 
-## Source and purpose
+**Status: S02 · Catalogued.** Canonical SQL design and offline extraction tests are versioned; no original historical archive has been successfully downloaded or validated in this repository.
 
-- **Official source:** [MIMIT historical station prices](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi)
-- **Original temporal grain:** Daily snapshots; since 2015
-- **Role in the study:** Historical pump-price distribution across stations, provinces, brands and service types.
+## Source, grain and purpose
 
-## What this directory contains
-
-| File / folder | Contents |
+| Property | Meaning |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| Official source | [MIMIT historical fuel-price archives](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi) |
+| Official specification | [MIMIT CSV metadata](https://www.mimit.gov.it/images/stories/opendata/Metadati_10_febbraio_2026_prezzi_carburanti_archivio.pdf) |
+| Historical coverage | From March 2015; research window **2019–2025**, with **28** price-archive quarters listed in the [manifest](manifest/archives_2019_2025.csv) |
+| Observational grain | One station × daily 08:00 snapshot × fuel label × self/served |
+| Intended analysis | Distribution of pump prices among stations, spatial differences (after joining separate historical station registry), service and brand differences |
+| Units | Published `prezzo` has **3 decimal places**; EUR/litre for petrol/diesel, EUR/kg for methane |
+| Important temporal distinction | `snapshot_date` = price as of 08:00; `dtComu` = last price communication, which may predate the snapshot |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+The original price snapshots do **not** contain province, coordinates or brand. Those belong to the separately versioned historical **station anagrafica** files; joining today's station registry to historical prices would introduce geographic/brand misclassification.
 
-## Data fields and processing
+## Source-to-artifact hierarchy
 
-**Core fields:** station ID, date/time, fuel, displayed price, self/served flag, geographic identifier.
-
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
-
-**Quality checks:** Detect station ID churn, duplicate snapshots and uneven reporting before computing geographic price aggregates. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
-
-## SQL mapping & provenance
-
-| Property | Mapping |
+| Path | What it contains |
 | --- | --- |
-| Source ID | `FUEL_MARKET__MIMIT_STATION_PRICES` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.station_fuel_prices` — **Candidate table family; no physical DDL** |
-| Natural record key | source, station ID, recorded timestamp, fuel and service |
-| Data fields | station ID, date/time, fuel, displayed price, self/served flag, geographic identifier. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
+| [`manifest/archives_2019_2025.csv`](manifest/archives_2019_2025.csv) | 28 official quarterly price URLs and acquisition/SHA registry |
+| [`raw/README.md`](raw/README.md) | Rules for retaining huge original archives externally (with exact SHA-256) |
+| [`probe_archive.py`](probe_archive.py) | Downloads/inspects one official archive without extracting untrusted tar paths; checks daily CSV headers |
+| [`normalize_station_quarter.py`](normalize_station_quarter.py) | Streaming daily CSV → deterministic compressed source-labelled subset and QA report |
+| [`test_probe_archive.py`](test_probe_archive.py) / [`test_normalize_station_quarter.py`](test_normalize_station_quarter.py) | No-network regression tests based on explicitly synthetic fixtures |
+| [`DISCREPANCIES.md`](DISCREPANCIES.md) | Source-access verification and quality-assessment decisions |
+| [Shared station-price SQL design](../../database/schema/007_station_fuel_prices.sql) | Proposed `wds.station_fuel_prices` table; also reusable by the current-price dataset |
+| [ER registry](../../database/ER.md) | Status, keys, relationships and deployment evidence |
 
-| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+## Extraction and quality workflow
 
-Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+The original MIMIT page publishes quarterly `.tar.gz` containers with daily `prezzo_alle_8-YYYYMMDD.csv` members. Historical 2019–2025 CSVs use semicolon separators; metadata note a switch to pipe-delimited exports beginning **10 February 2026**, handled by source-header detection.
 
-## Integration
+1. Select an official archive URL from the manifest; retrieve bytes to external controlled storage, record SHA-256, source URL and retrieval time. Never rewrite the original.
+2. Inspect tar members without extracting filenames to a filesystem. Identify the actual header after `Estrazione del` and retain the date in each daily member's name.
+3. Stream daily rows; retain exact source fuel labels. The current **study subset** includes standard `Benzina`/`Gasolio`, both service modes; other original products remain in the archive for a separate mapping.
+4. Parse IDs, decimal prices and communication timestamps without converting local reported times to invented UTC times. Prices ≤0.010 EUR/unit remain flagged; duplicates and malformed rows fail validation rather than silently disappearing.
+5. Produce normalized external `.csv.gz`, checksum-linked to its originating quarter, and JSON QA (counts, date coverage, exclusions, anomalies). Only source-backed corrections may be applied to derived data.
+6. After complete, independently validated source coverage, load into SQL and verify province/brand joins against **historical** registry snapshots, then certify.
 
-Historical pump-price distribution across stations, provinces, brands and service types. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+**Bulk-source policy:** Archiving all original station snapshots in Git would create multi-gigabyte history. Only code, manifest, QA evidence, SQL definitions and suitably small aggregated outputs belong in Git; external archives and large normalized files must remain reproducibly retrievable and checksummed.
+
+## SQL mapping and reuse
+
+| Source field / provenance | Canonical SQL target |
+| --- | --- |
+| Stable `source_id` | `FUEL_MARKET__MIMIT_STATION_PRICES` → `wds.data_sources` |
+| Quarterly original SHA-256 | `source_snapshot_sha256` → `wds.source_snapshots` |
+| Name of daily price CSV in quarter | `archive_member` |
+| `prezzo_alle_8-YYYYMMDD.csv` | `snapshot_date` |
+| `idimpianto`, `descCarburante`, `isSelf` | `station_id`, `source_fuel_label`, `is_self` |
+| `prezzo` | `price_eur_per_unit DECIMAL(10,3)`; `price_unit` explicitly set for known fuels |
+| `dtComu` | `last_communicated_at DATETIME2(0)` (no UTC assumption) |
+| Derived only | `fuel_type` standard family and `price_anomaly` indicator |
+
+**Row identity:** source ID + snapshot date + station ID + original fuel label + service mode. Do not collapse independent operators' records or mistake an unchanged daily snapshot price for a new price announcement. `wds.station_fuel_prices` is shared with the current MIMIT feed, but source IDs prevent collisions; `wds.stations` will be designed for the registry source.
+
+## Verify and use the scripts
+
+```powershell
+python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p "test_*.py" -v
+
+# Once an original MIMIT archive is available in an external data directory:
+python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --archive <path-to-original-2019Q1.tar.gz> --report <profile.json>
+python 01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py --archive <path-to-original-2019Q1.tar.gz> --output <normalized.csv.gz> --report <validation.json>
+```
+
+The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes offline tests; historical host retrieval timed out in [its first online attempt](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). Source acquisition and physical SQL integration remain separate, evidence-gated steps.
