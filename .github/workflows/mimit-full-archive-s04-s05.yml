@@ -91,6 +91,26 @@ jobs:
             --anagrafica "/tmp/mimit/mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" \
             --prezzi "/tmp/mimit/mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" \
             --output "/tmp/mimit/${YEAR}_Q${QUARTER}_price_registry_join.json"
+      - name: Diagnose exact original header on profiling failure
+        if: failure()
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, pathlib, tarfile, re, hashlib
+          archive=pathlib.Path("/tmp/mimit")/f"mimit_anagrafica_{os.environ['YEAR']}_Q{os.environ['QUARTER']}.tar.gz"
+          with tarfile.open(archive,"r:gz") as tar:
+              shown=0
+              for member in tar:
+                  if not member.isfile() or not member.name.endswith(".csv"):
+                      continue
+                  with tar.extractfile(member) as file:
+                      raw=file.read(1024)
+                  print("ORIGINAL_HEADER_SAMPLE",member.name,"bytes",member.size,
+                        "first_bytes_repr",repr(raw[:300]))
+                  shown+=1
+                  if shown==3:
+                      break
+          PY
       - name: Triage original malformed rows without corrections
         shell: bash
         run: |
