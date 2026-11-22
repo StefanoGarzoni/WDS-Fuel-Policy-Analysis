@@ -52,6 +52,15 @@ jobs:
           PY
       - name: Inspect complete column groups, units and source dates
         run: python 01-data-collection/fuel-market/eu-oil-bulletin/inspect_source_shape.py /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx
+      - name: Normalize every official observed price and exchange reference, fail on unknown format
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py --raw /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx --output /tmp/wds-eu-oil/normalized
+          python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py --raw /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx --output /tmp/wds-eu-oil/replayed
+          cmp /tmp/wds-eu-oil/normalized/eu_oil_bulletin_prices_all.csv /tmp/wds-eu-oil/replayed/eu_oil_bulletin_prices_all.csv
+          cmp /tmp/wds-eu-oil/normalized/eu_oil_bulletin_exchange_rates_all.csv /tmp/wds-eu-oil/replayed/eu_oil_bulletin_exchange_rates_all.csv
+          cmp /tmp/wds-eu-oil/normalized/validation_report.json /tmp/wds-eu-oil/replayed/validation_report.json
       - uses: actions/upload-artifact@v4
         with:
           name: eu-bulletin-original-probe
