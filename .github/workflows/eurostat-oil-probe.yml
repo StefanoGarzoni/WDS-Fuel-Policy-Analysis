@@ -40,8 +40,20 @@ jobs:
             for line in lines[-3:]:print("TAIL",repr(line[:450]))
             print("SOURCE_FIRST_COLUMN_KEYLEN",collections.Counter(len(line.split('\t')[0]) for line in lines[1:]).most_common(7))
           PY
+      - name: Complete historical source dataset cell/flag audit
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/oil-imports-stocks/profile_eurostat.py             --folder /tmp/eurostat --out /tmp/eurostat/original_full_qa.json
+          python - <<'PY'
+          import json
+          x=json.load(open("/tmp/eurostat/original_full_qa.json"))
+          for code,s in x.items():
+              print("ORIGINAL_STATS",code,json.dumps({k:s[k] for k in ("original_sha256","all_original_series","observed_numeric_cells","missing_cells","zero_numeric_cells","negative_numeric_cells","first_actual_observed_month","last_actual_observed_month","units","numeric_qualifiers","missing_qualifiers","first_sample_source_rows")},ensure_ascii=False))
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: complete-eurostat-source-probe
-          path: /tmp/eurostat/*.source
+          path: |
+            /tmp/eurostat/*.source
+            /tmp/eurostat/*.json
           retention-days: 7
