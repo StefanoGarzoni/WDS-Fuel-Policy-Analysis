@@ -6,6 +6,8 @@ on:
       - '.github/workflows/mimit-station-sql-contract.yml'
       - '01-data-collection/database/schema/001_provenance.sql'
       - '01-data-collection/database/schema/007_station_fuel_prices.sql'
+      - '01-data-collection/database/schema/008_station_registry_snapshots.sql'
+      - '01-data-collection/database/schema/009_station_price_registry_view.sql'
       - '01-data-collection/fuel-market/mimit-station-prices/test_station_schema_sqlserver.py'
   workflow_dispatch:
 
@@ -70,7 +72,7 @@ jobs:
                       raise
                   time.sleep(3)
           PY
-      - name: Test station-price DDL and synthetic provenance
+      - name: Test station-price and registry DDL, snapshot provenance and exact-day join
         run: |
           python 01-data-collection/fuel-market/mimit-station-prices/test_station_schema_sqlserver.py
       - name: SQL logs if failure
