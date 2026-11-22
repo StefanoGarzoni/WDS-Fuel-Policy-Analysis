@@ -1,0 +1,34 @@
+name: Verify MIMIT real 2019 S04 annual QA consolidation
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-2019-qa-consolidation.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/summarize_profiled_year.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_summarize_profiled_year.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/processed/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-year:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Verify the exact original archive provenance and 2019 totals
+        run: |
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/mimit-station-registry \
+            -p 'test_summarize_profiled_year.py' -v
+          python 01-data-collection/fuel-market/mimit-station-registry/summarize_profiled_year.py \
+            --year 2019 --output /tmp/mimit_2019_verified_summary.json
+      - name: Preserve generated annual evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: mimit-2019-year-source-quality
+          path: /tmp/mimit_2019_verified_summary.json
+          retention-days: 90
