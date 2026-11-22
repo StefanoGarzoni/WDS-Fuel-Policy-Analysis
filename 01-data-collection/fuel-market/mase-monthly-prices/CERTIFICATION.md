@@ -39,3 +39,8 @@
 - **Source versions:** Changing the raw snapshot, correction rules or canonical schema requires repeat QA and SQL verification; a new successful run must be referenced for each certified version.
 
 **Reproduce:** run `prepare_dataset.py`, `python -m unittest discover -s 01-data-collection/fuel-market/mase-monthly-prices -p "test_*.py" -v`, then `load_canonical_sqlserver.py --apply` and `--check` on an authorized SQL Server database using `WDS_DB_*` environment variables.
+
+## Project-wide historical boundary check — 1970 policy (2026-11-22)
+
+The **entire available certified original petrol/diesel monthly series** is retained from **January 1996 to October 2026** (740 monthly rows). The project's requested minimum date is **1970-01-01**, but this snapshot's actual official monthly coverage starts in 1996. No 1970–1995 observations are invented or inferred. October 2026 is the latest observed month in this archived version, not a promise of November 2026 publication. The original certification remains valid for its documented product/geography/grain; a future updated official vintage requires new snapshot version and re-certification. **2019–2025 is solely an analysis subset**.
+
