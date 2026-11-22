@@ -4,6 +4,13 @@ Pump prices and their market determinants: crude, refined products, exchange rat
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Fuel Market & Petroleum Prices** → individual datasets.
 
+
+## Full available-history requirement
+
+The 2019–2025 Italian study window is **not a collection cut-off**. All 13 category datasets must collect and process the entire verified source-available historical period using the same quality, normalization, SQL provenance and S09 gates. Source-specific coverage gaps and frequency changes must remain visible, rather than being filled or silently dropped. Published status in the table is the existing certified scope; it does not assert that every past or future release has been acquired.
+
+For historical MIMIT feeds, **47 price/registry quarter pairs (2015-Q1 to 2026-Q3)** have immutable SHA-256 verified Release assets. The **28 pairs from 2019–2025** were S04 profiled first. The **19 additional pairs** remain to be audited; the new `.github/workflows/mimit-full-archive-s04-s05.yml` performs a Release-backed source profile and conservative triage for those 19 pairs and uploads evidence artifacts without auto-correcting source rows or advancing S09.
+
 ## Dataset directories
 
 Every row opens a dataset README with its **official source link, contents, field definitions, processing logic and discrepancy register**.
