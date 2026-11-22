@@ -1,0 +1,237 @@
+name: Eurostat oil stocks and imports complete 2008-2026 S09 SQL certification
+on:
+  push:
+    branches: [work/eurostat-oil-stocks-imports-s09]
+    paths:
+      - ".github/workflows/eurostat-oil-full-history-s09.yml"
+      - "01-data-collection/fuel-market/oil-imports-stocks/*.py"
+      - "01-data-collection/database/schema/017_eurostat_oil_supply.sql"
+      - "01-data-collection/database/schema/018_eurostat_oil_supply_view.sql"
+  workflow_dispatch:
+concurrency:
+  group: eurostat-oil-s09-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  certify-real-original-and-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: "sa"
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Source-format and zero-run losslessness synthetic regression
+        run: python -m unittest discover -s 01-data-collection/fuel-market/oil-imports-stocks -p "test_*.py" -v
+      - name: Download both full original Eurostat sources, with immutable vintage and SHA
+        shell: bash
+        run: |
+          set -euo pipefail
+          raw="01-data-collection/fuel-market/oil-imports-stocks/raw"
+          mkdir -p "$raw"
+          for code in nrg_stk_oilm nrg_ti_oilm; do
+            target="$raw/eurostat_$code""_2026-11-22.tsv.gz"
+            if [[ -f "$target" ]]; then
+              echo "Original Eurostat source exists; do not overwrite $target"
+            else
+              curl -fL --retry 4 --retry-all-errors --retry-delay 2 \
+                --connect-timeout 20 --max-time 220 \
+                "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/$code?format=TSV&compressed=true" \
+                -o "$target"
+            fi
+          done
+          sha256sum "$raw"/*.gz
+      - name: Reproduce all 32 million original numeric observations and 29 million literal zeros
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/oil-imports-stocks/prepare_eurostat.py
+          python 01-data-collection/fuel-market/oil-imports-stocks/prepare_eurostat.py \
+            --output /tmp/eurostat-replayed
+          for file in 01-data-collection/fuel-market/oil-imports-stocks/processed/*; do
+            cmp "$file" "/tmp/eurostat-replayed/$(basename "$file")"
+          done
+          ls -lh 01-data-collection/fuel-market/oil-imports-stocks/processed/
+          python 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver.py
+      - name: Install SQL Server 2022 ODBC and pyodbc
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Launch isolated SQL Server 2022 (no permanent external database)
+        shell: bash
+        run: |
+          set -euo pipefail
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-eurostat-sql --publish 1433:1433 --env ACCEPT_EULA=Y \
+            --env "MSSQL_SA_PASSWORD=$PW" mcr.microsoft.com/mssql/server:2022-latest
+      - name: Create isolated test database
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};"
+              "SERVER=127.0.0.1,1433;DATABASE=master;UID=sa;"
+              f"PWD={os.environ['WDS_DB_PASSWORD']};Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(80):
+              try:
+                  conn=pyodbc.connect(cs,autocommit=True,timeout=3)
+                  if conn.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      conn.execute("CREATE DATABASE WDS_Integration_Test")
+                  conn.close()
+                  print("EUROSTAT_SQL_SERVER_READY")
+                  break
+              except pyodbc.Error:
+                  if i==79:raise
+                  time.sleep(3)
+          PY
+      - name: Load original 1996-2026 MASE monthly values for aligned Italy-month integration
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --apply
+      - name: Full original Eurostat SQL load of all countries and both datasets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -u 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver.py \
+            --apply --evidence /tmp/eurostat-first-load.json
+      - name: "Idempotency: repeat entire original source and compare exact SQL rows"
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -u 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver.py \
+            --apply --evidence /tmp/eurostat-second-load.json
+      - name: Cross-source Italy months, source integrity and deliberate conflict rollback
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,sys,os
+          from pathlib import Path
+          sys.path.insert(0,"01-data-collection/fuel-market/oil-imports-stocks")
+          from load_eurostat_sqlserver import connect,verify_complete,validate_raw_qa,parsed_records,stage_and_compare
+          root=Path("01-data-collection/fuel-market/oil-imports-stocks")
+          qa=validate_raw_qa()
+          first=json.loads(Path("/tmp/eurostat-first-load.json").read_text())
+          second=json.loads(Path("/tmp/eurostat-second-load.json").read_text())
+          expected_sum=sum(q["original_numeric_cells"] for q in qa.values())
+          expanded_sum=sum(q["expanded_real_source_numeric_facts"] for q in first["real_sql_source_coverage"].values())
+          assert expected_sum==expanded_sum,(expected_sum,expanded_sum)
+          assert second["real_sql_source_coverage"]==first["real_sql_source_coverage"]
+          assert all(s["inserted"]==0 for s in second["staged_exact_original_rows"].values())
+          con=connect()
+          try:
+              c=con.cursor()
+              checked=verify_complete(c,qa)
+              c.execute("""SELECT COUNT(*) FROM wds.fuel_prices m
+                   WHERE m.source_id='MASE_MONTHLY_FUEL_PRICES'
+                     AND m.country_code='IT' AND m.frequency='month'
+                     AND EXISTS(SELECT 1 FROM wds.oil_supply_nonzero o
+                                WHERE o.dataset_code='nrg_ti_oilm'
+                                  AND o.geo_code='IT'
+                                  AND o.period_start=m.period_start)""")
+              mase_import_matches=int(c.fetchone()[0])
+              c.execute("""SELECT COUNT(*) FROM wds.fuel_prices m
+                   WHERE m.source_id='MASE_MONTHLY_FUEL_PRICES'
+                     AND m.country_code='IT' AND m.frequency='month'
+                     AND EXISTS(SELECT 1 FROM wds.oil_supply_nonzero o
+                                WHERE o.dataset_code='nrg_stk_oilm'
+                                  AND o.geo_code='IT'
+                                  AND o.period_start=m.period_start)""")
+              mase_stock_matches=int(c.fetchone()[0])
+              assert mase_import_matches>=200 and mase_stock_matches>=150,(mase_import_matches,mase_stock_matches)
+              # Validity test: a deliberately changed original SQL fact must
+              # fail exact batch check (from the first source CSV row).
+              first_row=next(parsed_records("nrg_stk_oilm","nonzero"))
+              c.execute("""UPDATE wds.oil_supply_nonzero
+                SET quantity_thousand_tonnes=quantity_thousand_tonnes+1
+                WHERE dataset_code=? AND original_series_key=? AND period_start=?""",
+                first_row[2],first_row[3],first_row[4])
+              assert c.rowcount==1
+              try:
+                  stage_and_compare(c,"nrg_stk_oilm","nonzero",apply=False,batch_size=300)
+              except ValueError as error:
+                  assert "conflict" in str(error),str(error)
+                  print("EUROSTAT_ORIGINAL_SOURCE_SQL_CONFLICT_DETECTED",str(error))
+              else:
+                  raise AssertionError("Corruption of a real original Eurostat SQL quantity was not rejected")
+              finally:
+                  con.rollback()
+              assert verify_complete(con.cursor(),qa)==checked
+              evidence={
+                  "source_id":"FUEL_MARKET__OIL_IMPORTS_STOCKS",
+                  "s09_ci_run_id":int(os.environ["GITHUB_RUN_ID"]),
+                  "source_vintage_date":"2026-11-22",
+                  "source_shas":{x:v["original_sha256"] for x,v in qa.items()},
+                  "provider_start_end":{x:[v["first_actual_observation"],v["last_actual_observation"]] for x,v in qa.items()},
+                  "original_all_numeric_observations":expected_sum,
+                  "original_all_zero_values":sum(v["original_zero_cells"] for v in qa.values()),
+                  "original_nonzero_sql_rows":sum(v["real_sql_nonzero_facts"] for v in checked.values()),
+                  "original_source_zero_run_sql_rows":sum(v["real_sql_zero_runs"] for v in checked.values()),
+                  "original_missing_cells":sum(v["source_missing_cells"] for v in qa.values()),
+                  "original_negative_values":sum(v["source_negative_nonzero_cells"] for v in qa.values()),
+                  "original_provisional_values":sum(v["source_provisional_cells"] for v in qa.values()),
+                  "mase_monthly_italy_import_month_price_joins":mase_import_matches,
+                  "mase_monthly_italy_stock_month_price_joins":mase_stock_matches,
+                  "all_dataset_countries_products_partners_and_periods_processed":True,
+                  "original_cell_units_preserved_thousand_tonnes":True,
+                  "original_missing_status_preserved":True,
+                  "all_original_numeric_cells_losslessly_reconstructible":True,
+                  "all_sql_rows_exactly_checked_against_full_source":True,
+                  "reimported_rows_inserted":0,
+                  "intentional_source_price_corruption_detected":True,
+                  "rollback_checked":True,
+                  "sql_environment":"ephemeral GitHub Actions SQL Server 2022",
+                  "persistent_project_database_deployed":False
+              }
+              (root/"processed"/"sql_integration_evidence.json").write_text(
+                  json.dumps(evidence,indent=2)+"\n")
+              print("EUROSTAT_ORIGINAL_S09_EVIDENCE",json.dumps(evidence))
+          finally:
+              con.close()
+          PY
+      - name: Commit original source gzip, deterministic RLE outputs, real SQL QA evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/oil-imports-stocks/raw/
+          git add 01-data-collection/fuel-market/oil-imports-stocks/processed/
+          if git diff --cached --quiet; then
+            echo "Source vintage and SQL proof already published on branch"
+          else
+            git commit -m "data(eurostat): preserve full 2008–2026 imports and 2013–2026 stocks S09 proof"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: full-eurostat-oil-s09-original-source-sql-evidence
+          path: |
+            /tmp/eurostat-first-load.json
+            /tmp/eurostat-second-load.json
+            01-data-collection/fuel-market/oil-imports-stocks/processed/sql_integration_evidence.json
+          retention-days: 30
+      - name: SQL logs on failure
+        if: failure()
+        run: docker logs --tail 70 wds-eurostat-sql || true

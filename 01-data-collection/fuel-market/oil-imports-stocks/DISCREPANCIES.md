@@ -1,14 +1,21 @@
-# Discrepancy Register — oil-imports-stocks
+# Eurostat oil stocks/imports — Source anomalies & scientific restrictions
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+Primary, original Eurostat bulk TSV snapshots acquired **2026-11-22**:
+- [`nrg_stk_oilm` monthly stock level source](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_stk_oilm), original gzip SHA-256 `8dac7006fe8b52946dafe1dc94822949d01b7d2ac5d6b131b42b47ac5e419e19`.
+- [`nrg_ti_oilm` monthly imports by partner](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm), original gzip SHA-256 `c517110aa35957707b66b714f24ffc138976099938bc2c425a8d731e030adf41`.
 
-| Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+The complete original-source S04–S06 checks were run on every series and month and reproduced byte-for-byte in [full original-source normalization CI #45067911229](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45067911229). **S09 has passed full original-source SQL certification:** [GitHub Actions #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448), with all **32,320,255** observed numeric facts represented by **2,938,609** individual nonzero rows and **832,628** fully reversible zero-runs. The complete second source import inserted **0 rows**, an intentionally changed value was detected and its SQL transaction rolled back. [Real SQL audit](processed/sql_integration_evidence.json). Exactly **448** original Italian MASE monthly price facts aligned with import months and **328** with stock months. The immutable originals remain authoritative.
 
-## Resolution protocol
-1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
-2. Distinguish **suspected** from **independently verified**; link dated primary evidence and record exact affected key and original value.
-3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
-4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
-5. Confirm the fix with a new quality report and regression test.
+| Issue | Original source evidence | Scientific/data-engineering treatment |
+| --- | --- | --- |
+| OIL-HISTORY-01 | Stock source `nrg_stk_oilm` begins **2013-01**, imports source `nrg_ti_oilm` begins **2008-01**; both have a most recent source month **2026-10** in the frozen 2026-11-22 files | Source availability limits the project-wide 1970 floor. Do **not** invent pre-2008/2013 data or a November 2026 monthly observation |
+| OIL-MISSING-01 | Stock matrix has **2,920,791** official missing cells; imports **22,435,004**, total **25,355,795**. Original missing marker is `:`; **94** have the explicit `@C` qualification (60 stock, 34 imports) | Missing is not zero. Missing source cells remain absent from numeric SQL facts, with the original location preserved in the raw TSV and qualifier counts in machine-readable QA |
+| OIL-ZERO-01 | **6,042,597** stock observations and **23,339,049** import observations are explicitly reported **numeric zero**; total **29,381,646** | Keep exactly these published zero observations, original numeric strings, status flags, dates, series and line number. Preserve in **832,628 losslessly expandable same-series contiguous-month SQL zero runs**; never treat missing `:` as a zero |
+| OIL-NEGATIVE-01 | Official source has **1,630** negative stock cells and **210** negative import cells, total **1,840** | Preserve values/sign and original status; flag for source-specific review. Do not arbitrarily coerce negative original quantities to zero or claim every negative is an error |
+| OIL-PROVISIONAL-01 | Official numeric entries qualified `p` total **193,469** (stock 76,403; imports 117,066) | Preserve provisional flags, including on zero-run source months. Distinguish provisional observations from finalized source revisions in sensitivity analysis |
+| OIL-UNIT-01 | The two original statistical datasets use `THS_T` (thousands of tonnes); not tonnes, barrels or litres | Store the original unit explicitly; conversion to metric tonnes is ×1,000 but only as a separately named derived measure |
+| OIL-DIM-01 | Stock data are keyed by `freq,stk_flow,siec,unit,geo`; import data by `freq,siec,partner,unit,geo` | Preserve original dimensions and source series keys. **Stock levels and import flows are not interchangeable**. Products, stock-flow types and import partners may contain overlapping aggregates; do not blindly sum them |
+| OIL-REPORT-01 | Eurostat month labels correspond to the measured reference month, not an authenticated first-publication timestamp | Preserve snapshot/retrieval vintage separately. Modeling must respect actual reporting/publication lag; the original monthly measurement cannot automatically be used to predict its own month |
+| OIL-REVISIONS-01 | Eurostat publishes mutable latest dataset editions rather than a dated archive of every historic revision | Freeze both original gzip files and SHA. For future releases acquire a separately named raw vintage; diff every source key/value and status flag before any replacement or S09 recertification |
+
+**No original source observations were corrected, rounded, deleted, interpolated or given invented country/product metadata.** Exact code meanings should be resolved via the official Eurostat code lists before selecting additive or causal models. The untouched original files, [full-source QA report](processed/source_quality.json) and [S09 certification](CERTIFICATION.md) allow future forensic inspection of each original series/month. Original source SHA and SQL values were tested on disposable SQL Server 2022; no permanent database deployment is claimed.

@@ -1,0 +1,739 @@
+{
+  "nrg_stk_oilm": {
+    "all_missing_values_unfilled": true,
+    "compressed_zero_runs": 127683,
+    "first_actual_observation": "2013-01",
+    "first_missing_it_examples": [
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-01",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-02",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-03",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-04",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-05",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-06",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-07",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-08",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-09",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-10",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2013-11",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2020-01",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2020-02",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2020-03",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_stk_oilm",
+        "period": "2020-04",
+        "series": "M,STKCL_ABR_IMP,O4000,THS_T,IT",
+        "source_missing_marker": ":"
+      }
+    ],
+    "first_month_column": "2013-01",
+    "first_negative_examples": [
+      {
+        "line": 415,
+        "original": "-3.000",
+        "period": "2016-09",
+        "qualifier": "",
+        "series": "M,STKCL_ABR_IMP,O4640,THS_T,DE"
+      },
+      {
+        "line": 420,
+        "original": "-3.000",
+        "period": "2016-09",
+        "qualifier": "",
+        "series": "M,STKCL_ABR_IMP,O4640,THS_T,EU27_2020"
+      },
+      {
+        "line": 489,
+        "original": "-5.000",
+        "period": "2018-12",
+        "qualifier": "",
+        "series": "M,STKCL_ABR_IMP,O4652,THS_T,DE"
+      },
+      {
+        "line": 526,
+        "original": "-5.000",
+        "period": "2018-12",
+        "qualifier": "",
+        "series": "M,STKCL_ABR_IMP,O4652XR5210B,THS_T,DE"
+      },
+      {
+        "line": 10658,
+        "original": "-9.000",
+        "period": "2017-10",
+        "qualifier": "",
+        "series": "M,STKCL_EUE,O4682,THS_T,DK"
+      },
+      {
+        "line": 10658,
+        "original": "-9.000",
+        "period": "2017-11",
+        "qualifier": "",
+        "series": "M,STKCL_EUE,O4682,THS_T,DK"
+      },
+      {
+        "line": 10658,
+        "original": "-9.000",
+        "period": "2017-12",
+        "qualifier": "",
+        "series": "M,STKCL_EUE,O4682,THS_T,DK"
+      },
+      {
+        "line": 10658,
+        "original": "-6.000",
+        "period": "2018-10",
+        "qualifier": "",
+        "series": "M,STKCL_EUE,O4682,THS_T,DK"
+      },
+      {
+        "line": 10658,
+        "original": "-4.000",
+        "period": "2018-11",
+        "qualifier": "",
+        "series": "M,STKCL_EUE,O4682,THS_T,DK"
+      },
+      {
+        "line": 10658,
+        "original": "-2.000",
+        "period": "2018-12",
+        "qualifier": "",
+        "series": "M,STKCL_EUE,O4682,THS_T,DK"
+      },
+      {
+        "line": 11408,
+        "original": "-2.000",
+        "period": "2020-02",
+        "qualifier": "",
+        "series": "M,STKCL_EUE_ABR_EU_OTH_OA,O4652,THS_T,NL"
+      },
+      {
+        "line": 11445,
+        "original": "-2.000",
+        "period": "2020-02",
+        "qualifier": "",
+        "series": "M,STKCL_EUE_ABR_EU_OTH_OA,O4652XR5210B,THS_T,NL"
+      },
+      {
+        "line": 11630,
+        "original": "-11.000",
+        "period": "2020-02",
+        "qualifier": "",
+        "series": "M,STKCL_EUE_ABR_EU_OTH_OA,O4671,THS_T,NL"
+      },
+      {
+        "line": 11667,
+        "original": "-11.000",
+        "period": "2020-02",
+        "qualifier": "",
+        "series": "M,STKCL_EUE_ABR_EU_OTH_OA,O46711,THS_T,NL"
+      },
+      {
+        "line": 11741,
+        "original": "-11.000",
+        "period": "2020-02",
+        "qualifier": "",
+        "series": "M,STKCL_EUE_ABR_EU_OTH_OA,O4671XR5220B,THS_T,NL"
+      },
+      {
+        "line": 17019,
+        "original": "-186.000",
+        "period": "2014-11",
+        "qualifier": "p",
+        "series": "M,STKCL_EUE_NAT_CEO_DIR,O4100_TOT,THS_T,NL"
+      },
+      {
+        "line": 17113,
+        "original": "-12.000",
+        "period": "2018-04",
+        "qualifier": "",
+        "series": "M,STKCL_EUE_NAT_CEO_DIR,O4300,THS_T,EL"
+      },
+      {
+        "line": 17130,
+        "original": "-154.000",
+        "period": "2015-01",
+        "qualifier": "p",
+        "series": "M,STKCL_EUE_NAT_CEO_DIR,O4300,THS_T,NL"
+      },
+      {
+        "line": 17130,
+        "original": "-265.000",
+        "period": "2015-02",
+        "qualifier": "p",
+        "series": "M,STKCL_EUE_NAT_CEO_DIR,O4300,THS_T,NL"
+      },
+      {
+        "line": 17130,
+        "original": "-216.000",
+        "period": "2015-03",
+        "qualifier": "p",
+        "series": "M,STKCL_EUE_NAT_CEO_DIR,O4300,THS_T,NL"
+      }
+    ],
+    "last_actual_observation": "2026-10",
+    "last_month_column": "2026-10",
+    "missing_qualifiers": {
+      "": 2920731,
+      "@C": 60
+    },
+    "numeric_qualifiers": {
+      "": 7858210,
+      "p": 76403
+    },
+    "numeric_values_unrounded": true,
+    "observed_geo_counts": {
+      "AL": 116586,
+      "AT": 244850,
+      "BE": 247426,
+      "BG": 246140,
+      "CY": 244378,
+      "CZ": 243603,
+      "DE": 247111,
+      "DK": 244633,
+      "EE": 239785,
+      "EL": 250736,
+      "ES": 247804,
+      "EU27_2020": 266782,
+      "FI": 247165,
+      "FR": 248814,
+      "GE": 115542,
+      "HR": 244632,
+      "HU": 244169,
+      "IE": 244185,
+      "IT": 246473,
+      "LT": 243697,
+      "LU": 242620,
+      "LV": 242180,
+      "MD": 113177,
+      "ME": 76464,
+      "MK": 115032,
+      "MT": 244213,
+      "NL": 253544,
+      "NO": 116322,
+      "PL": 241995,
+      "PT": 246847,
+      "RO": 241339,
+      "RS": 134946,
+      "SE": 258958,
+      "SI": 242046,
+      "SK": 242640,
+      "TR": 116424,
+      "UK": 131355
+    },
+    "observed_year_counts": {
+      "2013": 149585,
+      "2014": 582552,
+      "2015": 582552,
+      "2016": 582552,
+      "2017": 582552,
+      "2018": 577585,
+      "2019": 524615,
+      "2020": 251852,
+      "2021": 703015,
+      "2022": 703069,
+      "2023": 723158,
+      "2024": 727117,
+      "2025": 734638,
+      "2026": 509771
+    },
+    "original_compressed_bytes": 4954656,
+    "original_nonzero_cells": 1892016,
+    "original_numeric_cells": 7934613,
+    "original_relative_path": "01-data-collection/fuel-market/oil-imports-stocks/raw/eurostat_nrg_stk_oilm_2026-11-22.tsv.gz",
+    "original_series": 65394,
+    "original_sha256": "8dac7006fe8b52946dafe1dc94822949d01b7d2ac5d6b131b42b47ac5e419e19",
+    "original_units": "THS_T = thousands of tonnes (not tonne or barrel)",
+    "original_zero_cells": 6042597,
+    "original_zero_geo_counts": {
+      "AL": 116586,
+      "AT": 178598,
+      "BE": 178827,
+      "BG": 183925,
+      "CY": 190501,
+      "CZ": 193310,
+      "DE": 180039,
+      "DK": 170625,
+      "EE": 196843,
+      "EL": 184053,
+      "ES": 167076,
+      "EU27_2020": 105591,
+      "FI": 196194,
+      "FR": 164414,
+      "GE": 108135,
+      "HR": 196570,
+      "HU": 183795,
+      "IE": 183622,
+      "IT": 162357,
+      "LT": 191856,
+      "LU": 197838,
+      "LV": 205039,
+      "MD": 105443,
+      "ME": 72563,
+      "MK": 103402,
+      "MT": 200789,
+      "NL": 182100,
+      "NO": 105441,
+      "PL": 189156,
+      "PT": 170831,
+      "RO": 191443,
+      "RS": 114701,
+      "SE": 194256,
+      "SI": 200710,
+      "SK": 188747,
+      "TR": 106227,
+      "UK": 80994
+    },
+    "scope": "Full original Eurostat dataset: every country/geo, product, stock flow or partner, and published month, including numeric source zeros and flags.",
+    "snapshot_date": "2026-11-22",
+    "source_dataset_code": "nrg_stk_oilm",
+    "source_id": "FUEL_MARKET__OIL_IMPORTS_STOCKS",
+    "source_missing_cells": 2920791,
+    "source_month_columns": 166,
+    "source_negative_nonzero_cells": 1630,
+    "source_provisional_cells": 76403,
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_stk_oilm?format=TSV&compressed=true",
+    "status": "S06 prepared. S07\u2013S09 require real SQL integration.",
+    "zero_runs_losslessly_expandable": true
+  },
+  "nrg_ti_oilm": {
+    "all_missing_values_unfilled": true,
+    "compressed_zero_runs": 704945,
+    "first_actual_observation": "2008-01",
+    "first_missing_it_examples": [
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-01",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-02",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-03",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-04",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-05",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-06",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-07",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-08",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-09",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-10",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-11",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2008-12",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2009-01",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2009-02",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      },
+      {
+        "dataset": "nrg_ti_oilm",
+        "period": "2009-03",
+        "series": "M,O4000,AD,THS_T,IT",
+        "source_missing_marker": ":"
+      }
+    ],
+    "first_month_column": "2008-01",
+    "first_negative_examples": [
+      {
+        "line": 4712,
+        "original": "-400.000",
+        "period": "2020-09",
+        "qualifier": "",
+        "series": "M,O4000,NSP,THS_T,NL"
+      },
+      {
+        "line": 4712,
+        "original": "-137.000",
+        "period": "2021-06",
+        "qualifier": "",
+        "series": "M,O4000,NSP,THS_T,NL"
+      },
+      {
+        "line": 50779,
+        "original": "-43.506",
+        "period": "2021-06",
+        "qualifier": "",
+        "series": "M,O4600,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 50794,
+        "original": "-426.000",
+        "period": "2020-09",
+        "qualifier": "",
+        "series": "M,O4600,NSP,THS_T,NL"
+      },
+      {
+        "line": 50794,
+        "original": "-140.000",
+        "period": "2021-06",
+        "qualifier": "",
+        "series": "M,O4600,NSP,THS_T,NL"
+      },
+      {
+        "line": 64003,
+        "original": "-2.000",
+        "period": "2020-08",
+        "qualifier": "",
+        "series": "M,O4630,NSP,THS_T,NL"
+      },
+      {
+        "line": 70603,
+        "original": "-31.000",
+        "period": "2020-08",
+        "qualifier": "",
+        "series": "M,O4640,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 70603,
+        "original": "-284.000",
+        "period": "2020-09",
+        "qualifier": "",
+        "series": "M,O4640,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 70603,
+        "original": "-23.094",
+        "period": "2021-09",
+        "qualifier": "",
+        "series": "M,O4640,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 70619,
+        "original": "-31.000",
+        "period": "2020-08",
+        "qualifier": "",
+        "series": "M,O4640,NSP,THS_T,NL"
+      },
+      {
+        "line": 70619,
+        "original": "-318.000",
+        "period": "2020-09",
+        "qualifier": "",
+        "series": "M,O4640,NSP,THS_T,NL"
+      },
+      {
+        "line": 70619,
+        "original": "-23.094",
+        "period": "2021-09",
+        "qualifier": "",
+        "series": "M,O4640,NSP,THS_T,NL"
+      },
+      {
+        "line": 83835,
+        "original": "-4.000",
+        "period": "2020-03",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 83835,
+        "original": "-26.000",
+        "period": "2020-04",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 83835,
+        "original": "-45.686",
+        "period": "2021-03",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 83835,
+        "original": "-0.132",
+        "period": "2021-07",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 83835,
+        "original": "-3.436",
+        "period": "2021-11",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,EU27_2020"
+      },
+      {
+        "line": 83851,
+        "original": "-5.000",
+        "period": "2020-03",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,NL"
+      },
+      {
+        "line": 83851,
+        "original": "-26.000",
+        "period": "2020-04",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,NL"
+      },
+      {
+        "line": 83851,
+        "original": "-51.686",
+        "period": "2021-03",
+        "qualifier": "",
+        "series": "M,O4652,NSP,THS_T,NL"
+      }
+    ],
+    "last_actual_observation": "2026-10",
+    "last_month_column": "2026-10",
+    "missing_qualifiers": {
+      "": 22434970,
+      "@C": 34
+    },
+    "numeric_qualifiers": {
+      "": 24268576,
+      "p": 117066
+    },
+    "numeric_values_unrounded": true,
+    "observed_geo_counts": {
+      "AL": 414899,
+      "AT": 714666,
+      "BE": 720419,
+      "BG": 716029,
+      "CY": 711841,
+      "CZ": 711308,
+      "DE": 743462,
+      "DK": 730092,
+      "EA21": 160998,
+      "EE": 702458,
+      "EL": 734978,
+      "ES": 717751,
+      "EU27_2020": 754348,
+      "FI": 723827,
+      "FR": 563524,
+      "GE": 343839,
+      "HR": 718290,
+      "HU": 729130,
+      "IE": 707145,
+      "IS": 164040,
+      "IT": 715609,
+      "LT": 714587,
+      "LU": 714673,
+      "LV": 713810,
+      "MD": 319750,
+      "ME": 228687,
+      "MK": 596902,
+      "MT": 687083,
+      "NL": 745123,
+      "NO": 701158,
+      "PL": 670722,
+      "PT": 712095,
+      "RO": 707393,
+      "RS": 401852,
+      "SE": 768183,
+      "SI": 711658,
+      "SK": 708296,
+      "TR": 714493,
+      "UK": 370524
+    },
+    "observed_year_counts": {
+      "2008": 819587,
+      "2009": 874368,
+      "2010": 875745,
+      "2011": 905648,
+      "2012": 902175,
+      "2013": 155685,
+      "2014": 1209660,
+      "2015": 1209660,
+      "2016": 1209660,
+      "2017": 1209660,
+      "2018": 1235341,
+      "2019": 1153653,
+      "2020": 478820,
+      "2021": 2051805,
+      "2022": 2048156,
+      "2023": 2111698,
+      "2024": 2185494,
+      "2025": 2228631,
+      "2026": 1520196
+    },
+    "original_compressed_bytes": 6040276,
+    "original_nonzero_cells": 1046593,
+    "original_numeric_cells": 24385642,
+    "original_relative_path": "01-data-collection/fuel-market/oil-imports-stocks/raw/eurostat_nrg_ti_oilm_2026-11-22.tsv.gz",
+    "original_series": 207171,
+    "original_sha256": "c517110aa35957707b66b714f24ffc138976099938bc2c425a8d731e030adf41",
+    "original_units": "THS_T = thousands of tonnes (not tonne or barrel)",
+    "original_zero_cells": 23339049,
+    "original_zero_geo_counts": {
+      "AL": 412451,
+      "AT": 685148,
+      "BE": 683984,
+      "BG": 692538,
+      "CY": 699232,
+      "CZ": 690138,
+      "DE": 685195,
+      "DK": 709519,
+      "EA21": 131390,
+      "EE": 693071,
+      "EL": 710958,
+      "ES": 675458,
+      "EU27_2020": 575466,
+      "FI": 708079,
+      "FR": 507502,
+      "GE": 332674,
+      "HR": 697383,
+      "HU": 707104,
+      "IE": 693643,
+      "IS": 164040,
+      "IT": 674356,
+      "LT": 697036,
+      "LU": 704354,
+      "LV": 694954,
+      "MD": 315504,
+      "ME": 223148,
+      "MK": 584947,
+      "MT": 675797,
+      "NL": 671701,
+      "NO": 678205,
+      "PL": 633590,
+      "PT": 694219,
+      "RO": 684999,
+      "RS": 393889,
+      "SE": 744475,
+      "SI": 695606,
+      "SK": 691084,
+      "TR": 682739,
+      "UK": 343473
+    },
+    "scope": "Full original Eurostat dataset: every country/geo, product, stock flow or partner, and published month, including numeric source zeros and flags.",
+    "snapshot_date": "2026-11-22",
+    "source_dataset_code": "nrg_ti_oilm",
+    "source_id": "FUEL_MARKET__OIL_IMPORTS_STOCKS",
+    "source_missing_cells": 22435004,
+    "source_month_columns": 226,
+    "source_negative_nonzero_cells": 210,
+    "source_provisional_cells": 117066,
+    "source_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_ti_oilm?format=TSV&compressed=true",
+    "status": "S06 prepared. S07\u2013S09 require real SQL integration.",
+    "zero_runs_losslessly_expandable": true
+  }
+}

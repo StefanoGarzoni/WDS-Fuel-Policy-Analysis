@@ -1,0 +1,59 @@
+name: Eurostat stocks/imports primary complete-source probe
+on:
+  push:
+    branches: [work/eurostat-oil-stocks-imports-s09]
+    paths: [".github/workflows/eurostat-oil-probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query complete Eurostat originals and inspect exact source dimensions
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/eurostat
+          for code in nrg_stk_oilm nrg_ti_oilm; do
+            echo "----- $code -----"
+            curl -fL --retry 2 --retry-all-errors --connect-timeout 20 --max-time 240 \
+                "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/$code?format=TSV&compressed=true" \
+                -o "/tmp/eurostat/$code.source"
+            file "/tmp/eurostat/$code.source"
+            ls -lh "/tmp/eurostat/$code.source"
+            sha256sum "/tmp/eurostat/$code.source"
+          done
+          python - <<'PY'
+          from pathlib import Path
+          import gzip,collections
+          for path in Path("/tmp/eurostat").glob("*.source"):
+            data=path.read_bytes()
+            print("SOURCE",path.name,"bytes",len(data),"magic",data[:16])
+            body=gzip.decompress(data) if data.startswith(b'\x1f\x8b') else data
+            print("DECOMPRESSED_BYTES",len(body))
+            lines=body.decode("utf-8-sig").splitlines()
+            print("SOURCE_LINES",len(lines))
+            for line in lines[:7]:print("HEAD",repr(line[:450]))
+            for line in lines[-3:]:print("TAIL",repr(line[:450]))
+            print("SOURCE_FIRST_COLUMN_KEYLEN",collections.Counter(len(line.split('\t')[0]) for line in lines[1:]).most_common(7))
+          PY
+      - name: Complete historical source dataset cell/flag audit
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/oil-imports-stocks/profile_eurostat.py             --folder /tmp/eurostat --out /tmp/eurostat/original_full_qa.json
+          python - <<'PY'
+          import json
+          x=json.load(open("/tmp/eurostat/original_full_qa.json"))
+          for code,s in x.items():
+              print("ORIGINAL_STATS",code,json.dumps({k:s[k] for k in ("original_sha256","all_original_series","observed_numeric_cells","missing_cells","zero_numeric_cells","negative_numeric_cells","first_actual_observed_month","last_actual_observed_month","units","numeric_qualifiers","missing_qualifiers","first_sample_source_rows")},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-eurostat-source-probe
+          path: |
+            /tmp/eurostat/*.source
+            /tmp/eurostat/*.json
+          retention-days: 7

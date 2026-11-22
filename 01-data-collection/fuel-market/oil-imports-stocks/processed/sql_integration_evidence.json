@@ -1,0 +1,38 @@
+{
+  "source_id": "FUEL_MARKET__OIL_IMPORTS_STOCKS",
+  "s09_ci_run_id": 45068798448,
+  "source_vintage_date": "2026-11-22",
+  "source_shas": {
+    "nrg_stk_oilm": "8dac7006fe8b52946dafe1dc94822949d01b7d2ac5d6b131b42b47ac5e419e19",
+    "nrg_ti_oilm": "c517110aa35957707b66b714f24ffc138976099938bc2c425a8d731e030adf41"
+  },
+  "provider_start_end": {
+    "nrg_stk_oilm": [
+      "2013-01",
+      "2026-10"
+    ],
+    "nrg_ti_oilm": [
+      "2008-01",
+      "2026-10"
+    ]
+  },
+  "original_all_numeric_observations": 32320255,
+  "original_all_zero_values": 29381646,
+  "original_nonzero_sql_rows": 2938609,
+  "original_source_zero_run_sql_rows": 832628,
+  "original_missing_cells": 25355795,
+  "original_negative_values": 1840,
+  "original_provisional_values": 193469,
+  "mase_monthly_italy_import_month_price_joins": 448,
+  "mase_monthly_italy_stock_month_price_joins": 328,
+  "all_dataset_countries_products_partners_and_periods_processed": true,
+  "original_cell_units_preserved_thousand_tonnes": true,
+  "original_missing_status_preserved": true,
+  "all_original_numeric_cells_losslessly_reconstructible": true,
+  "all_sql_rows_exactly_checked_against_full_source": true,
+  "reimported_rows_inserted": 0,
+  "intentional_source_price_corruption_detected": true,
+  "rollback_checked": true,
+  "sql_environment": "ephemeral GitHub Actions SQL Server 2022",
+  "persistent_project_database_deployed": false
+}
