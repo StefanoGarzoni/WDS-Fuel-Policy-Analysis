@@ -1,0 +1,284 @@
+{
+  "scope": "S04 original-archive parsing forensics only; NO source content changes",
+  "archive": "mimit_anagrafica_2022_Q2.tar.gz",
+  "kind": "anagrafica",
+  "original_archive_sha256": "f1c7f48c671d4f052a486bec310cd213dbcf347cb62cd4f9805746a7f1142911",
+  "original_header": [
+    "idImpianto",
+    "Gestore",
+    "Bandiera",
+    "Tipo Impianto",
+    "Nome Impianto",
+    "Indirizzo",
+    "Comune",
+    "Provincia",
+    "Latitudine",
+    "Longitudine"
+  ],
+  "counts": {
+    "csv_member_entries": 91,
+    "malformed_row_field_count": 2527,
+    "nonblank_raw_data_rows": 1972808,
+    "source_members_with_header": 91
+  },
+  "malformed_observed_field_counts": {
+    "11": 2395,
+    "12": 132
+  },
+  "examples_first_n": [
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 498,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "50833",
+        "IP",
+        "Api-Ip",
+        "Stradale",
+        "IP",
+        "STRADA STAT. SS 16 KM 283+630, LOCALITA&#039",
+        " MARINA SNC 60018, MONTEMARCIANO (AN)  60018",
+        "MONTEMARCIANO",
+        "AN",
+        "43.65660808741167",
+        "13.332945954167167"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 516,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "31000",
+        "POLUCCI ENI",
+        "Agip Eni",
+        "Stradale",
+        "POLUCCI ENI",
+        "VIA VIA D&#039",
+        "ANCONA N. 67/D - LOC. SAN BIAGIO - S.P. 361 60027, OSIMO (AN) 67/D 60027",
+        "OSIMO",
+        "AN",
+        "43.51599094267703",
+        "13.497541879651521"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 786,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "46802",
+        "MED OIL 48078 L'Aquila",
+        "Api-Ip",
+        "Stradale",
+        "MED OIL 48078 L'Aquila",
+        "VIA S.S. 17 BIS LOC. VASCAPENTA SNC 67100, L&#039",
+        "AQUILA (AQ)  67100",
+        "L'AQUILA",
+        "AQ",
+        "42.354419040809574",
+        "13.424482205566733"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 791,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "38377",
+        "Stazione Eni PV53935 - Ciclo Otto S.n.c.",
+        "Agip Eni",
+        "Stradale",
+        "Stazione Eni PV53935 - Ciclo Otto S.n.c.",
+        "VIA DELLA CROCE ROSSA S.N. 67100, L&#039",
+        "AQUILA (AQ) S.N.C. 67100",
+        "L'AQUILA",
+        "AQ",
+        "42.35648062196618",
+        "13.393569141626358"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 1145,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "52823",
+        "DIS-CAR DI SARRA PAOLO & C. S.N.C.",
+        "DIS-CAR",
+        "Stradale",
+        "DISCAR VILLANOVA D'ASTI ",
+        "STRADA EX S.S. N. 10 PADANA INFERIORE KM. 35+100 S.N. 14019, VILLANOVA D&#039",
+        "ASTI (AT) +100 14019",
+        "VILLANOVA D'ASTI",
+        "AT",
+        "44.936763559936885",
+        "7.948329683447253"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 1214,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "29362",
+        "ALL RENT CERVINARA PIANO D'ARDINE",
+        "Pompe Bianche",
+        "Stradale",
+        "ALL RENT CERVINARA PIANO D'ARDINE",
+        "VIA STRADA A SCORRIMENTO VELOCE PIANO D&#039",
+        "ARDINE SNC 83012, CERVINARA (AV) SNC 83012",
+        "CERVINARA",
+        "AV",
+        "41.03976678365542",
+        "14.61267739534378"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 2471,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "40525",
+        "QUADRIFOGLIO SNC DI LUCA BORTOLIN E C.",
+        "Api-Ip",
+        "Stradale",
+        "QUADRIFOGLIO SNC DI LUCA BORTOLIN E C.",
+        "VIA VIA DELL&#039",
+        "INDUSTRIA 2 40133, BOLOGNA (BO) 34/A-B-C 40127",
+        "BOLOGNA",
+        "BO",
+        "44.50505862736531",
+        "11.399923413991928"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 2526,
+      "observed_field_count": 12,
+      "fields_preview": [
+        "47049",
+        "ALA CARBURANTI S.R.L.",
+        "Pompe Bianche",
+        "Stradale",
+        "PV CASTEL D'AIANO",
+        "VIA VIA VAL D&#039",
+        "ANEVA 3 40034, CASTEL D&#039",
+        "AIANO (BO) 3 40034",
+        "CASTEL D'AIANO",
+        "BO",
+        "44.28008834518202",
+        "11.0047435760498"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 3239,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "11323",
+        "stazione di servizio IP",
+        "Api-Ip",
+        "Stradale",
+        "stazione di servizio IP",
+        "VIA VIA BRESCIA 0 25036, PALAZZOLO SULL&#039",
+        "OGLIO (BS) S.N.C. 25036",
+        "PALAZZOLO SULL'OGLIO",
+        "BS",
+        "45.59093620582133",
+        "9.899529218673706"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 3274,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "39367",
+        "STAZIONE DI SERVIZIO IP",
+        "Api-Ip",
+        "Stradale",
+        "STAZIONE DI SERVIZIO IP",
+        "VIA VIA PROVINCIALE IX KM 30+875 0 25027, QUINZANO D&#039",
+        "OGLIO (BS)  25027",
+        "QUINZANO D'OGLIO",
+        "BS",
+        "45.315633531068656",
+        "9.99312240081781"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 3320,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "5179",
+        "SMP SALO'",
+        "San Marco Petroli",
+        "Stradale",
+        "SMP SALO'",
+        "VIA VIA ZETTE 18 25087, SALO&#039",
+        " (BS)  25087",
+        "SALO'",
+        "BS",
+        "45.5894231789393",
+        "10.521836578845978"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-04-01",
+      "archive_member": "anagrafica_impianti_attivi-20220401.csv",
+      "tar_entry_index": 0,
+      "csv_line_number": 4302,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "15862",
+        "MED OIL 48081 Fara San Martino",
+        "Api-Ip",
+        "Stradale",
+        "MED OIL 48081 Fara San Martino",
+        "VIA LOCALITA&#039",
+        " MEZZE MACCHIE 22 66015, FARA SAN MARTINO (CH)  66015",
+        "FARA SAN MARTINO",
+        "CH",
+        "42.101124039604464",
+        "14.230554682209004"
+      ]
+    }
+  ],
+  "sampling_note": "At most the first N bad lines across the quarter; aggregate counts scan all source rows"
+}
