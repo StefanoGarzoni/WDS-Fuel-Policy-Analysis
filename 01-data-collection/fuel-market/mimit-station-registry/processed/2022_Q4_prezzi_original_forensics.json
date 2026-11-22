@@ -1,0 +1,118 @@
+{
+  "scope": "S04 original-archive parsing forensics only; NO source content changes",
+  "archive": "mimit_prezzi_2022_Q4.tar.gz",
+  "kind": "prezzi",
+  "original_archive_sha256": "d11a11003a3f63ae85f8794672eb12365122f34ed293cd978b7f6347425cb2c1",
+  "original_header": [
+    "idImpianto",
+    "descCarburante",
+    "prezzo",
+    "isSelf",
+    "dtComu"
+  ],
+  "counts": {
+    "csv_member_entries": 92,
+    "malformed_row_field_count": 4,
+    "nonblank_raw_data_rows": 8442399,
+    "noninteger_station_id": 2,
+    "source_members_with_header": 92
+  },
+  "malformed_observed_field_counts": {
+    "1": 1,
+    "3": 1,
+    "7": 1,
+    "8": 1
+  },
+  "examples_first_n": [
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-12-27",
+      "archive_member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20221227.csv",
+      "tar_entry_index": 91,
+      "csv_line_number": 91881,
+      "observed_field_count": 8,
+      "fields_preview": [
+        "55164",
+        "Benzina",
+        "1.769",
+        "0",
+        "15/12/2022 17:42:31Super",
+        "1.979",
+        "0",
+        "22/12/2022 13:19:22"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-12-27",
+      "archive_member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20221227.csv",
+      "tar_entry_index": 91,
+      "csv_line_number": 91889,
+      "observed_field_count": 3,
+      "fields_preview": [
+        "55220",
+        "Benzina",
+        "1.\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ftproot/osservaprezzi/copied/prezzo_alle_8-20221229.csv\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      ]
+    },
+    {
+      "reason": "noninteger_station_id",
+      "day": "2022-12-27",
+      "archive_member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20221227.csv",
+      "tar_entry_index": 91,
+      "csv_line_number": 91890,
+      "observed_field_count": 5,
+      "fields_preview": [
+        "idImpianto",
+        "descCarburante",
+        "prezzo",
+        "isSelf",
+        "dtComu"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-12-27",
+      "archive_member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20221227.csv",
+      "tar_entry_index": 91,
+      "csv_line_number": 91901,
+      "observed_field_count": 7,
+      "fields_preview": [
+        "3471",
+        "Benzina",
+        "1.674",
+        "1",
+        "28/12/2022 18:00:.899",
+        "0",
+        "23/12/2022 19:17:23"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-12-27",
+      "archive_member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20221227.csv",
+      "tar_entry_index": 91,
+      "csv_line_number": 91922,
+      "observed_field_count": 1,
+      "fields_preview": [
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000ftproot/osservaprezzi/copied/prezzo_alle_8-20221228.csv\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000"
+      ]
+    },
+    {
+      "reason": "noninteger_station_id",
+      "day": "2022-12-27",
+      "archive_member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20221227.csv",
+      "tar_entry_index": 91,
+      "csv_line_number": 91923,
+      "observed_field_count": 5,
+      "fields_preview": [
+        "idImpianto",
+        "descCarburante",
+        "prezzo",
+        "isSelf",
+        "dtComu"
+      ]
+    }
+  ],
+  "sampling_note": "At most the first N bad lines across the quarter; aggregate counts scan all source rows"
+}
