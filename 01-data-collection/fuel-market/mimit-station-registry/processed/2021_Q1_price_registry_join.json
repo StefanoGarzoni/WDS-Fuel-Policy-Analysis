@@ -14,7 +14,8 @@
         "uncompressed_bytes": 8216,
         "tar_data_offset": 183096832,
         "csv_sha256": "34dbe2d9968b87bae52ac658a4440ec038f48f27e3c060310ce972c30303d7e0",
-        "data_status": "metadata_only"
+        "data_status": "metadata_only",
+        "csv_delimiter": null
       },
       {
         "tar_entry_index": 53,
@@ -22,7 +23,8 @@
         "uncompressed_bytes": 3678800,
         "tar_data_offset": 183124480,
         "csv_sha256": "0667ad8410c89c60763ada0253c2132bb22f3b530096b1e2cba7126472bc7f16",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ],
     "2021-02-21": [
@@ -32,7 +34,8 @@
         "uncompressed_bytes": 8216,
         "tar_data_offset": 183106048,
         "csv_sha256": "e27b8186fab4cddd62d87bcb0969adbace1226fea0965601347c2b69a478f58a",
-        "data_status": "metadata_only"
+        "data_status": "metadata_only",
+        "csv_delimiter": null
       },
       {
         "tar_entry_index": 54,
@@ -40,7 +43,8 @@
         "uncompressed_bytes": 3678800,
         "tar_data_offset": 186804224,
         "csv_sha256": "ce9fe83614d06455e099e1349583043f496a8602a4bd3d70af126d8fb18de947",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ],
     "2021-02-22": [
@@ -50,7 +54,8 @@
         "uncompressed_bytes": 8216,
         "tar_data_offset": 183115264,
         "csv_sha256": "59001fad3f1dcd5624b343f9a1974b18eb55a67772de448a37bfcd77fe33df05",
-        "data_status": "metadata_only"
+        "data_status": "metadata_only",
+        "csv_delimiter": null
       },
       {
         "tar_entry_index": 55,
@@ -58,7 +63,8 @@
         "uncompressed_bytes": 3678800,
         "tar_data_offset": 190483968,
         "csv_sha256": "a7966fcfde3053b662b710323d73f29df51c2f206e62a5e73b72490a21ca099c",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ],
     "2021-03-09": [
@@ -68,7 +74,8 @@
         "uncompressed_bytes": 8216,
         "tar_data_offset": 240943104,
         "csv_sha256": "a02eaad56b40a7b70deade98da777345592dc2d593d7d2e36311f79f11843a03",
-        "data_status": "metadata_only"
+        "data_status": "metadata_only",
+        "csv_delimiter": null
       },
       {
         "tar_entry_index": 71,
@@ -76,7 +83,8 @@
         "uncompressed_bytes": 3211455,
         "tar_data_offset": 240952320,
         "csv_sha256": "f76192990bc1b7db1f5b115140b2ece1ffbd0f3854bffde06932163f23725ef0",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ]
   },
@@ -88,7 +96,8 @@
         "uncompressed_bytes": 8216,
         "tar_data_offset": 215658496,
         "csv_sha256": "59001fad3f1dcd5624b343f9a1974b18eb55a67772de448a37bfcd77fe33df05",
-        "data_status": "metadata_only"
+        "data_status": "metadata_only",
+        "csv_delimiter": null
       },
       {
         "tar_entry_index": 53,
@@ -96,7 +105,8 @@
         "uncompressed_bytes": 4337725,
         "tar_data_offset": 215667712,
         "csv_sha256": "ddd402ba08e385b1693d8eb16ca6f72dbb39e9dfdce639f5c59259f827586146",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ],
     "2021-03-09": [
@@ -106,7 +116,8 @@
         "uncompressed_bytes": 8216,
         "tar_data_offset": 275057152,
         "csv_sha256": "a02eaad56b40a7b70deade98da777345592dc2d593d7d2e36311f79f11843a03",
-        "data_status": "metadata_only"
+        "data_status": "metadata_only",
+        "csv_delimiter": null
       },
       {
         "tar_entry_index": 69,
@@ -114,7 +125,8 @@
         "uncompressed_bytes": 3775849,
         "tar_data_offset": 275066368,
         "csv_sha256": "455e4dbfd837de034407264e3a8856abaef8e5ec8233daaf4f393b003b4cea14",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ]
   },
