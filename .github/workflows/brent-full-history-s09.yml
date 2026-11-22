@@ -51,7 +51,7 @@ jobs:
           if [[ -f "$source_path" ]]; then
             echo "Original snapshot exists: never overwrite"
           else
-            curl --fail --location --retry 4 --connect-timeout 20 --max-time 180 \
+            curl --http1.1 --fail --location --retry 5 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 180 \
               --user-agent "WDS-Polimi-Research/1.0" \
               "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=1970-01-01&coed=2026-11-22" \
               --output "$source_path"
