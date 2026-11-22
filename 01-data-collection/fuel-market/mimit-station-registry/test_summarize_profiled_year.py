@@ -4,6 +4,14 @@ import unittest
 from summarize_profiled_year import summarize, REPORTS
 
 class AnnualSummaryTest(unittest.TestCase):
+    def test_seven_annual_reports_replay_exact_original_quarters(self):
+        reports=sorted(REPORTS.glob("20??_source_year_summary.json"))
+        self.assertEqual([int(p.name[:4]) for p in reports], list(range(2019,2026)))
+        for path in reports:
+            with self.subTest(year=path.name[:4]):
+                self.assertEqual(json.loads(path.read_text(encoding="utf-8")),
+                                 summarize(int(path.name[:4])))
+
     def test_saved_2019_summary_matches_replay(self):
         expected = json.loads((REPORTS / "2019_source_year_summary.json").read_text(encoding="utf-8"))
         self.assertEqual(expected, summarize(2019))

@@ -1,0 +1,48 @@
+name: MIMIT S04 original 2019-2025 research-source quality
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-research-window-s04.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/summarize_research_window.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_summarize_research_window.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_summarize_profiled_year.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/processed/*_source_year_summary.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-core-study:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Replay all seven annual source-profile reports
+        run: |
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/mimit-station-registry \
+            -p 'test_summarize_profiled_year.py' -v
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/mimit-station-registry \
+            -p 'test_summarize_research_window.py' -v
+      - name: Build source-authenticated aggregate S04 QA
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/summarize_research_window.py \
+            --output /tmp/2019_2025_research_window_source_QA.json
+      - name: Stage compact verified QA on review branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="stage/mimit-s04-research-window-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          DEST="01-data-collection/fuel-market/mimit-station-registry/processed/2019_2025_research_window_source_QA.json"
+          cp /tmp/2019_2025_research_window_source_QA.json "$DEST"
+          git add "$DEST"
+          git commit -m "data(mimit): stage original-source authenticated 2019-2025 study QA"
+          git push origin "HEAD:refs/heads/$BRANCH"
