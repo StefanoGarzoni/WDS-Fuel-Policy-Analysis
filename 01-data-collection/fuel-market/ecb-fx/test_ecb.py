@@ -8,7 +8,6 @@ import zipfile
 from datetime import date, timedelta
 from decimal import Decimal
 from pathlib import Path
-from unittest.mock import patch
 
 from prepare_ecb import parse_zip, run, FIELDS
 from load_ecb_sqlserver import record_key
@@ -64,15 +63,13 @@ class ECBSourceTests(unittest.TestCase):
             root = Path(t)
             raw = root / "source.zip"
             raw.write_bytes(zip_source())
-            with patch("prepare_ecb.date") as fake_date:
-                fake_date.today.return_value = TODAY
-                run(raw, root / "processed", today=TODAY)
-                first = (root / "processed" / "ecb_usd_eur_daily_all.csv").read_bytes()
-                info = json.loads((root / "processed" / "validation_report.json").read_text())
-                run(raw, root / "second", today=TODAY)
-                self.assertEqual(first, (root / "second" / "ecb_usd_eur_daily_all.csv").read_bytes())
-                self.assertEqual(info, json.loads((root / "second" / "validation_report.json").read_text()))
-                self.assertEqual(next(csv.reader(io.StringIO(first.decode()))), FIELDS)
+            run(raw, root / "processed", today=TODAY)
+            first = (root / "processed" / "ecb_usd_eur_daily_all.csv").read_bytes()
+            info = json.loads((root / "processed" / "validation_report.json").read_text())
+            run(raw, root / "second", today=TODAY)
+            self.assertEqual(first, (root / "second" / "ecb_usd_eur_daily_all.csv").read_bytes())
+            self.assertEqual(info, json.loads((root / "second" / "validation_report.json").read_text()))
+            self.assertEqual(next(csv.reader(io.StringIO(first.decode()))), FIELDS)
 
 
 if __name__ == "__main__":
