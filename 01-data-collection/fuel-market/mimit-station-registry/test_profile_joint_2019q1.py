@@ -48,5 +48,25 @@ class JoinDateTest(unittest.TestCase):
             self.assertEqual(result["counts"]["price_rows_joinable_same_day"],1)
             self.assertEqual(result["nonstandard_price_header_preambles"],{"2019-01-01": 2})
 
+
+    def test_original_metadata_only_day_reported_as_missing_data(self):
+        with tempfile.TemporaryDirectory() as d:
+            registry=Path(d)/"registry.tar.gz"
+            price=Path(d)/"price.tar.gz"
+            build(registry, "anagrafica_impianti_attivi", REGISTRY_HEADER,
+                  "100;GESTORE;MARCHIO;Altro;A;via 1;Milano;MI;45.4;9.2")
+            raw = ("Estrazione del 2019-01-01\n" * 20).encode("utf-8")
+            with tarfile.open(price,"w:gz") as tar:
+                member=tarfile.TarInfo("ftproot/prezzo_alle_8-20190101.csv")
+                member.size=len(raw)
+                tar.addfile(member,io.BytesIO(raw))
+            result=audit(registry,price)
+            self.assertEqual(result["counts"]["price_daily_files"],1)
+            self.assertEqual(result["counts"]["price_metadata_only_files"],1)
+            self.assertEqual(result["price_days_without_usable_records"],["2019-01-01"])
+            self.assertEqual(result["counts"].get("price_rows",0),0)
+            self.assertEqual(
+                result["unparseable_price_members"]["2019-01-01"]["repeated_extraction_metadata_lines"],20)
+
 if __name__=="__main__":
     unittest.main()
