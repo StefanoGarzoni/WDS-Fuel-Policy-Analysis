@@ -164,7 +164,7 @@ jobs:
                   con.rollback()
               audit=verify(con.cursor(),prices,fx)
               evidence={
-                 "s09_ci_run_id":int("${GITHUB_RUN_ID}"),
+                 "s09_ci_run_id":int(__import__("os").environ["GITHUB_RUN_ID"]),
                  "snapshot_date":qa["snapshot_acquired_on"],
                  "original_sha256":qa["source_sha256"],
                  "original_source_first":qa["first_price_date"],
