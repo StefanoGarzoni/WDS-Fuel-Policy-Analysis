@@ -12,6 +12,16 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 
 The project requests data since **1970 where a source supports it**, up to its latest verifiably published observation. Not all providers exist in 1970; ECB EUR reference rates start 1999. Sources must be acquired and treated over *all* actually available dates, not just 2019–2025.
 
+## EIA Brent primary-source S09 schema and real-data verification
+
+The [complete EIA Brent certification](../fuel-market/brent-crude/CERTIFICATION.md) records 9,132 official original XLS observations (1987-05-20 through 2026-11-17), from the 2026-11-22 immutable `RBRTEd.xls` source. [SQL Server integration run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178) passed with **9,132 exact original rows**, **475 monthly averages**, **6,642 same-day ECB matches**, **740 monthly MASE fact joins**, 0 additional rows on reimport and rollback of a deliberately changed price.
+
+- `wds.oil_market_prices` ([012](schema/012_oil_market_prices.sql)): daily market quote with stable `FUEL_MARKET__BRENT_CRUDE` source ID, source/date/commodity/currency/unit primary key and original XLS SHA FK.
+- `wds.v_brent_eur_daily` ([013](schema/013_brent_fx_daily_view.sql)): keep every Brent USD price and join only exact-day ECB FX; NULL where unmatched, no invented 1987–1998 euro prices.
+- `wds.v_brent_monthly` ([014](schema/014_brent_monthly_view.sql)): observed-day average, never calendar-date interpolation.
+
+These SQL tables and views were tested against **real** source data in an **ephemeral SQL Server 2022 integration database**. No persistent/shared SQL database deployment is claimed. The project 1970 lower boundary remains source-limited; EIA spot Brent daily history begins 1987.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -22,6 +32,9 @@ The project requests data since **1970 where a source supports it**, up to its l
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
 | [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
+| [schema/012_oil_market_prices.sql](schema/012_oil_market_prices.sql) | Source-aware Brent and future commodity quotes, exact original-source FK and 9,132 real EIA records CI-verified |
+| [schema/013_brent_fx_daily_view.sql](schema/013_brent_fx_daily_view.sql) | Brent/USD quotes with exact-date ECB FX LEFT JOIN and NULL when unavailable |
+| [schema/014_brent_monthly_view.sql](schema/014_brent_monthly_view.sql) | Brent observed-day monthly means with 475 real-source months |
 | [schema/008_station_registry_snapshots.sql](schema/008_station_registry_snapshots.sql) | Original MIMIT station identity and daily historical metadata; synthetic CI passed |
 | [schema/009_station_price_registry_view.sql](schema/009_station_price_registry_view.sql) | Exact-day LEFT JOIN to the registry, retaining unmatched prices |
 | [schema/007_station_fuel_prices.sql](schema/007_station_fuel_prices.sql) | MIMIT station-price schema designed; [SQL contract CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) with synthetic rows only, no real deployment |
