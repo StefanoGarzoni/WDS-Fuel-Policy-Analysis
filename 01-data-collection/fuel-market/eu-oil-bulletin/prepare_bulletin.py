@@ -235,6 +235,20 @@ def audit_workbook(raw: bytes, *, strict: bool = True):
         if value<no_tax:
             negative_tax_spreads.append({"date":day,"geography":geo,"product":product,
                                          "with_tax":str(value),"without_tax":str(no_tax)})
+    suspect_price_pairs = {
+        (a["date"], a["geography"], a["product"])
+        for a in negative_tax_spreads
+    }
+    flagged=[]
+    for r in prices:
+        date_iso, geo, product = r[2], r[3], r[4]
+        if (date_iso, geo, product) in suspect_price_pairs and r[-1]=="observed_positive":
+            flagged.append((*r[:-1], "suspect_tax_inversion"))
+        else:
+            flagged.append(r)
+    prices=flagged
+    assert len(prices)==len(original_keys)
+    suspect_rows=sum(r[-1]=="suspect_tax_inversion" for r in prices)
     report={
         "stage":"S06 source normalization, S07–S09 require real SQL verification",
         "source_id":SOURCE_ID,
@@ -267,7 +281,8 @@ def audit_workbook(raw: bytes, *, strict: bool = True):
         "positive_price_cells":quality["observed_positive"],
         "paired_taxed_and_untaxed_observations":pair_count,
         "unexpected_negative_tax_spread_count":len(negative_tax_spreads),
-        "unexpected_negative_tax_spreads_first_100":negative_tax_spreads[:100],
+        "anomaly_price_rows_flagged_and_excluded_from_derived_tax_spreads":suspect_rows,
+        "unexpected_negative_tax_spreads_all":negative_tax_spreads,
         "preserved_original_price_precision":True,
         "source_values_changed":False,
         "imputed_periods":0,
