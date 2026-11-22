@@ -3,6 +3,10 @@
 ## Navigation
 Start at [README.md](README.md) → phase README → category README (Phase 01) → dataset README → source files, code and discrepancy ledger.
 
+## Temporal policy
+
+The default acquisition/quality/integration interval starts **1970-01-01** and continues through the newest actual observation published by each source at the date of acquisition. A provider may start later; never extrapolate missing pre-source periods. Preserve earlier authentic records if published. Do not restrict collection/QA/SQL to the 2019–2025 scientific study filter. Every newer source release requires a separately versioned immutable snapshot, discrepancy review, SQL reconciliation and updated S09 certification.
+
 ## Data acquisition and publication
 1. Define the research question, measurable variable and valid geographic/temporal granularity.
 2. Select an authoritative dataset; record its official URL, owner, license, units, frequency and release schedule in the dataset README.
