@@ -52,3 +52,8 @@ python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.p
 python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.py --apply
 python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.py --check
 ```
+
+## Project-wide historical boundary check — 1970 policy (2026-11-22)
+
+The **entire available certified original petrol/diesel weekly series** in this snapshot is retained, with original reporting dates **2005-01-03 to 2026-11-16** (2,206 normalized price rows from 1,103 distinct reference weeks). The source does not supply 1970–2004 ECB-like or MASE weekly reports in this captured export; no pre-2005 values are created. Missing real historical weekly source dates stay missing. The 1970 lower requirement is **subject to the availability of each source**; the rolling upper boundary is the last genuinely published source week at acquisition. The original certification remains valid for its proven petrol/diesel scope; future source versions need re-certification.
+
