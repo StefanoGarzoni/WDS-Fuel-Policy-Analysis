@@ -1,9 +1,13 @@
 {
-  "scope": "Full actual 2019 Q1 price + station-registry archives, same-date matching; no imputation",
+  "scope": "Full original MIMIT price + station-registry quarterly pair; exact-date matching, no imputation",
+  "registry_archive_filename": "mimit_anagrafica_2019_Q1.tar.gz",
+  "price_archive_filename": "mimit_prezzi_2019_Q1.tar.gz",
   "source_archive_sha256": {
     "prices": "6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55",
     "anagrafica": "48b50ae74f168d8d3bdb15e981365a70948a06f415c975d70ad45b5cd612ca66"
   },
+  "nonstandard_registry_header_preambles": {},
+  "nonstandard_price_header_preambles": {},
   "registry_header": [
     "idImpianto",
     "Gestore",
