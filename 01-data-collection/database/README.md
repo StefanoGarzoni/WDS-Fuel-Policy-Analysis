@@ -32,6 +32,16 @@ The [original-source certification](../fuel-market/eu-oil-bulletin/CERTIFICATION
 - Additional Consumption, VAT and excise sheets are preserved in the same original XLSX, **not** represented as certified SQL facts by the weekly-price dataset. Such different statistical grains require separate normalization/QA.
 - All proof was executed in **ephemeral SQL Server 2022**, **not a persistent project database**.
 
+## Eurostat original Oil Imports & Stocks — real-data S09 integration
+
+The [Eurostat source certification](../fuel-market/oil-imports-stocks/CERTIFICATION.md) and [successful SQL Server 2022 original-source CI #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448) verify **all 32,320,255 authentic original numeric observations** from two complete 2026-11-22 official gzip snapshots. The stock source `nrg_stk_oilm` covers **2013-01–2026-10**, imports `nrg_ti_oilm` covers **2008-01–2026-10**; the requested 1970 floor is source-limited.
+
+- [017_eurostat_oil_supply.sql](schema/017_eurostat_oil_supply.sql) creates `wds.oil_supply_nonzero` (**2,938,609 original individual nonzero numeric rows**), `wds.oil_supply_zero_runs` (**832,628 compressed original numeric zero runs**), `wds.oil_supply_month_calendar` and strict original-source FK/series/month constraints.
+- [018_eurostat_oil_supply_view.sql](schema/018_eurostat_oil_supply_view.sql) reconstructs original numeric zero observations only on the original source months; **29,381,646 genuine original source numeric zero facts** remain present in the observed-data view without physically materializing each as a base table row. **25,355,795 missing source cells** remain missing; original **1,840 negative** values and **193,469 provisional `p`** observations retain their signs/flags.
+- Every original physical SQL row/value, raw source SHA and original-data counts were reconciled. **448** Italy MASE monthly fact matches with the import-month history and **328** with stock-month history were verified. **Second SQL import inserted zero rows**; deliberate altered quantity was detected and its transaction rolled back.
+- The source unit is Eurostat **`THS_T` = thousand tonnes**, and each original record preserves dataset, geography, petroleum product, partner/stock-flow, source flag and original series. Do not treat stocks as flows, aggregate partner and product totals blindly, or use reference-month data before actual source publication.
+- Integration is certified on **ephemeral SQL Server 2022 CI**, not on an asserted persistent/shared project database. Future source revisions require new immutable original snapshots and recertification.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -44,6 +54,8 @@ The [original-source certification](../fuel-market/eu-oil-bulletin/CERTIFICATION
 | [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
 | [schema/015_eu_oil_bulletin_prices.sql](schema/015_eu_oil_bulletin_prices.sql) | Original EC bulletin price facts and source FX reference facts, original XLSX SHA and quality flags; 319,465 authentic SQL facts verified |
 | [schema/016_eu_oil_bulletin_road_fuels_view.sql](schema/016_eu_oil_bulletin_road_fuels_view.sql) | EC petrol/diesel EUR/L analytic view with suspect price exclusion and 2,122 MASE weekly fact joins |
+| [schema/017_eurostat_oil_supply.sql](schema/017_eurostat_oil_supply.sql) | Original source-FK monthly Eurostat stock/import facts, exact 2.94m nonzero and 0.83m losslessly compressed numeric zero runs plus actual month calendars |
+| [schema/018_eurostat_oil_supply_view.sql](schema/018_eurostat_oil_supply_view.sql) | Original-source-only reconstruction of 32,320,255 Eurostat numeric observations with 25.36m missing cells never imputed |
 | [schema/012_oil_market_prices.sql](schema/012_oil_market_prices.sql) | Source-aware Brent and future commodity quotes, exact original-source FK and 9,132 real EIA records CI-verified |
 | [schema/013_brent_fx_daily_view.sql](schema/013_brent_fx_daily_view.sql) | Brent/USD quotes with exact-date ECB FX LEFT JOIN and NULL when unavailable |
 | [schema/014_brent_monthly_view.sql](schema/014_brent_monthly_view.sql) | Brent observed-day monthly means with 475 real-source months |
