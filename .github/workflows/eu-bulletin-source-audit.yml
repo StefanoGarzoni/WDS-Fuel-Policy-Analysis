@@ -50,6 +50,8 @@ jobs:
                       print('SOURCE_ROW',repr(ws.title),i,repr(interesting[:22])[:1600])
                   if i>=max(indexes): break
           PY
+      - name: Inspect complete column groups, units and source dates
+        run: python 01-data-collection/fuel-market/eu-oil-bulletin/inspect_source_shape.py /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx
       - uses: actions/upload-artifact@v4
         with:
           name: eu-bulletin-original-probe
