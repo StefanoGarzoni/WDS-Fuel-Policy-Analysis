@@ -1,0 +1,176 @@
+name: ECB EUR USD full-source S09 integration
+
+on:
+  push:
+    branches: [work/ecb-fx-full-history-s09]
+    paths:
+      - ".github/workflows/ecb-fx-full-history-s09.yml"
+      - "01-data-collection/fuel-market/ecb-fx/*.py"
+      - "01-data-collection/database/schema/010_exchange_rates.sql"
+      - "01-data-collection/database/schema/011_exchange_rates_monthly_view.sql"
+  workflow_dispatch:
+
+concurrency:
+  group: ecb-fx-s09-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  original-source-sql-certification:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: "sa"
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Synthetic original-source and reproducibility tests
+        run: |
+          python -m unittest discover -s 01-data-collection/fuel-market/ecb-fx -p "test_*.py" -v
+      - name: Acquire byte-immutable original ECB full-history source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p 01-data-collection/fuel-market/ecb-fx/raw
+          target="01-data-collection/fuel-market/ecb-fx/raw/ecb_eurofxref_hist_2026-11-22.zip"
+          if [[ -e "$target" ]]; then
+            echo "Source snapshot exists; will not overwrite"
+          else
+            curl --fail --location --retry 4 --connect-timeout 20 --max-time 130 \
+              --user-agent "WDS-Polimi-Research/1.0" \
+              "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip" \
+              --output "$target"
+          fi
+          sha256sum "$target"
+      - name: Normalize complete source and reproduce exact output
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/ecb-fx/prepare_ecb.py
+          python 01-data-collection/fuel-market/ecb-fx/prepare_ecb.py --output /tmp/ecb-fx-rebuild
+          cmp 01-data-collection/fuel-market/ecb-fx/processed/ecb_usd_eur_daily_all.csv \
+              /tmp/ecb-fx-rebuild/ecb_usd_eur_daily_all.csv
+          cmp 01-data-collection/fuel-market/ecb-fx/processed/validation_report.json \
+              /tmp/ecb-fx-rebuild/validation_report.json
+          python 01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py
+      - name: Install SQL Server ODBC Driver
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install pyodbc
+      - name: Start isolated SQL Server
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name ecb-s09-sql --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize disposable SQL database
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};"
+              "SERVER=127.0.0.1,1433;DATABASE=master;UID=sa;"
+              f"PWD={os.environ['WDS_DB_PASSWORD']};"
+              "Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(60):
+              try:
+                  con=pyodbc.connect(cs,timeout=3,autocommit=True)
+                  if con.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      con.execute("CREATE DATABASE WDS_Integration_Test")
+                  con.close()
+                  print("ISOLATED_SQL_READY")
+                  break
+              except pyodbc.Error:
+                  if i==59: raise
+                  time.sleep(3)
+          PY
+      - name: Load real MASE and ECB, test SQL idempotency, rollback, analytical joins
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --apply
+          python 01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py --apply --audit-output /tmp/ecb_sql_audit.json
+          python 01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py --apply --audit-output /tmp/ecb_sql_repeat.json
+          python 01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py --check
+          python - <<'PY'
+          import json,sys
+          from pathlib import Path
+          sys.path.insert(0,"01-data-collection/fuel-market/ecb-fx")
+          from load_ecb_sqlserver import connect, validated_rows, verify
+          report=json.loads(Path("/tmp/ecb_sql_repeat.json").read_text())
+          assert report["inserted"]==0 and report["unchanged"]>6000
+          con=connect()
+          try:
+              cur=con.cursor()
+              cur.execute("""SELECT COUNT(*) FROM wds.fuel_prices AS p
+                  INNER JOIN wds.v_exchange_rates_monthly AS r
+                    ON p.period_start=r.period_start
+                  WHERE p.source_id='MASE_MONTHLY_FUEL_PRICES'
+                    AND p.frequency='month'
+                    AND r.source_id='FUEL_MARKET__ECB_FX'""")
+              joined=cur.fetchone()[0]
+              assert joined>600, f"Unexpectedly low monthly MASE/ECB join {joined}"
+              expected,_=validated_rows()
+              cur.execute("""UPDATE TOP(1) wds.exchange_rates
+                             SET usd_per_eur=usd_per_eur+0.010000
+                             WHERE source_id='FUEL_MARKET__ECB_FX'""")
+              try:
+                  verify(cur,expected)
+              except ValueError as ex:
+                  assert "differs" in str(ex)
+                  print("ROLLBACK_CONFLICT_PROVEN",str(ex))
+              else:
+                  raise AssertionError("Intentionally corrupted SQL value went undetected")
+              finally:
+                  con.rollback()
+              verify(con.cursor(),expected)
+              print("CROSS_SOURCE_MASE_ECB_MONTHLY_JOIN",joined)
+              print("REAL_SQL_PROVEN_ALL_ROWS",len(expected))
+          finally:
+              con.close()
+          PY
+      - name: Commit original and normalized source only after complete SQL tests
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/ecb-fx/raw/ecb_eurofxref_hist_2026-11-22.zip
+          git add 01-data-collection/fuel-market/ecb-fx/processed/ecb_usd_eur_daily_all.csv
+          git add 01-data-collection/fuel-market/ecb-fx/processed/validation_report.json
+          git commit -m "data(ecb): retain complete source and audited historical FX observations"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+      - name: Upload reproducible SQL evidence
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ecb-real-source-sql-audit
+          path: |
+            /tmp/ecb_sql_audit.json
+            /tmp/ecb_sql_repeat.json
+          retention-days: 30
+      - name: SQL Server diagnostics on failure
+        if: failure()
+        run: docker logs --tail 75 ecb-s09-sql || true
