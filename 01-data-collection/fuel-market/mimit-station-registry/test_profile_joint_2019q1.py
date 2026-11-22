@@ -1,0 +1,38 @@
+"""Synthetic daily TAR fixtures test parsing; real-data claims come from CI Release files."""
+import io
+import tarfile
+import tempfile
+import unittest
+from pathlib import Path
+from profile_joint_2019q1 import REGISTRY_HEADER, PRICE_HEADER, audit
+
+def build(path, label, header, data):
+    with tarfile.open(path, "w:gz") as t:
+        body=("Estrazione del 2019-01-01\n"+";".join(header)+"\n"+data+"\n").encode("utf-8")
+        info=tarfile.TarInfo(f"ftproot/osservaprezzi/copied/{label}-20190101.csv")
+        info.size=len(body)
+        t.addfile(info,io.BytesIO(body))
+
+class JoinDateTest(unittest.TestCase):
+    def test_exact_date_match(self):
+        with tempfile.TemporaryDirectory() as d:
+            a=Path(d)/"registry.tar.gz";p=Path(d)/"prices.tar.gz"
+            build(a,"anagrafica_impianti_attivi",REGISTRY_HEADER,
+                  "100;GESTORE;MARCHIO;Altro;A;via 1;Milano;MI;45.4;9.2")
+            build(p,"prezzo_alle_8",PRICE_HEADER,"100;Benzina;1.500;1;01/01/2019 07:00:00")
+            r=audit(a,p)
+            self.assertEqual(r["counts"]["price_rows_joinable_same_day"],1)
+            self.assertEqual(r["counts"].get("price_rows_without_same_day_registry",0),0)
+            self.assertEqual(r["counts"]["registry_rows"],1)
+    def test_unmatched_price_detected(self):
+        with tempfile.TemporaryDirectory() as d:
+            a=Path(d)/"registry.tar.gz";p=Path(d)/"prices.tar.gz"
+            build(a,"anagrafica_impianti_attivi",REGISTRY_HEADER,
+                  "100;GESTORE;MARCHIO;Altro;A;via 1;Milano;MI;45.4;9.2")
+            build(p,"prezzo_alle_8",PRICE_HEADER,"101;Gasolio;1.400;1;01/01/2019 07:00:00")
+            r=audit(a,p)
+            self.assertEqual(r["counts"]["price_rows_without_same_day_registry"],1)
+            self.assertEqual(r["days_with_unmatched_station_ids"],1)
+
+if __name__=="__main__":
+    unittest.main()
