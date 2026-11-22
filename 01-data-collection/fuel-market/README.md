@@ -4,6 +4,10 @@ Pump prices and their market determinants: crude, refined products, exchange rat
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Fuel Market & Petroleum Prices** → individual datasets.
 
+## Collection horizon (project-wide)
+
+**Collect and process every period available from each primary source from 1 January 1970 through the most recent official published observation as of acquisition**; 2019–2025 remains only the main scientific comparison. If a dataset begins after 1970 (e.g., the ECB EUR reference rate starts in 1999 or historical MIMIT station archives begin in 2015), document that original-source boundary and do not invent older values. If a provider publishes additional dates, acquire a new immutable snapshot and re-run the relevant S03–S09 gates. Historical source rows earlier than 1970 need not be artificially discarded. An S09 claim applies only to the separately documented certified original-source vintage and scope.
+
 ## Dataset directories
 
 Every row opens a dataset README with its **official source link, contents, field definitions, processing logic and discrepancy register**.
@@ -17,7 +21,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | [`mimit-station-registry/`](./mimit-station-registry/README.md) | [MIMIT station registry](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti) | Station coordinates, brands, motorway locations and stable identifiers for price joins. | Daily historical snapshots | S04 · Profiling | `wds.stations` + `wds.station_registry_snapshots` (DDL) |
 | [`eu-oil-bulletin/`](./eu-oil-bulletin/README.md) | [EU Weekly Oil Bulletin](https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en) | Comparable EU prices with/without tax, limited DE/FR/ES benchmark. | Weekly; since 2005 | S02 · Catalogued | `wds.fuel_prices` (candidate) |
 | [`brent-crude/`](./brent-crude/README.md) | [FRED/EIA Brent spot](https://fred.stlouisfed.org/series/DCOILBRENTEU) | Crude oil cost benchmark in USD/barrel; test lead/lag effects. | Trading days | S02 · Catalogued | `wds.oil_market_prices` (candidate) |
-| [`ecb-fx/`](./ecb-fx/README.md) | [ECB EUR/USD reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) | Convert oil quotes from USD/barrel to EUR/barrel. | Business days | S02 · Catalogued | `wds.exchange_rates` (candidate) |
+| [`ecb-fx/`](./ecb-fx/README.md) | [ECB original EUR/USD history](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip) | 7,141 official daily EUR/USD quotes, 1999–2026; conversion to EUR/barrel. | Business days; 1999–2026 | S09 · Analysis Ready | `wds.exchange_rates` (SQL CI verified) |
 | [`refined-wholesale/`](./refined-wholesale/README.md) | [CIF MED refined-product quotations](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti) | Wholesale Mediterranean gasoline and diesel inputs beyond crude Brent. | Quarterly reports / referenced quotes | S02 · Catalogued | `wds.oil_market_prices` (candidate) |
 | [`retail-margins/`](./retail-margins/README.md) | [MIMIT theoretical gross distribution margin](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti) | Assess retail margin proxy relative to CIF MED and ex-tax pump price. | Quarterly reports | S02 · Catalogued | `wds.fuel_margins` (candidate) |
 | [`refinery-capacity/`](./refinery-capacity/README.md) | [EU refinery capacity / biorefineries](https://ec.europa.eu/eurostat/web/energy/database) | Number and technical capacity of refineries as structural supply controls. | Annual; 2009–2025 | S04 · Parsing | `wds.refinery_capacity` (logical) |
