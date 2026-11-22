@@ -1,0 +1,106 @@
+name: MIMIT S04 research-year quarterly source profiling
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-research-quarter-profiling.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  profile-original-quarters:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        year: [2020]
+        quarter: [1, 2, 3, 4]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify synthetic source parsing/temporal join regression
+        run: |
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/mimit-station-registry \
+            -p 'test_profile_joint_2019q1.py' -v
+      - name: Download and SHA-verify official 2-file historical quarter
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-source
+          gh release download "mimit-archivi-${YEAR}" \
+            --repo "${{ github.repository }}" \
+            --pattern "mimit_*_${YEAR}_Q${QUARTER}.tar.gz" \
+            --dir /tmp/mimit-source
+          python - <<'PY'
+          import os, hashlib, json, pathlib
+          y=int(os.environ['YEAR']); q=int(os.environ['QUARTER'])
+          manifest=json.loads(pathlib.Path('01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json').read_text(encoding='utf-8'))
+          files=[a for a in manifest['assets'] if int(a['year'])==y and int(a['quarter'])==q]
+          assert len(files)==2 and {a['kind'] for a in files}=={'prezzi','anagrafica'}, 'Expected both official files'
+          for a in files:
+              p=pathlib.Path('/tmp/mimit-source')/a['name']
+              assert p.is_file() and p.stat().st_size==a['size_bytes'],f'Byte size mismatch: {p}'
+              with p.open('rb') as inp:
+                  digest=hashlib.file_digest(inp,'sha256').hexdigest()
+              assert digest==a['sha256'],f'SHA256 mismatch: {p}'
+              print("ORIGINAL_ARCHIVE_VERIFIED",a['name'],digest,p.stat().st_size)
+          PY
+      - name: Audit complete original daily price/anagrafica source, no imputation
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py \
+            --anagrafica "/tmp/mimit-source/mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" \
+            --prezzi "/tmp/mimit-source/mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" \
+            --output "/tmp/mimit-source/${YEAR}_Q${QUARTER}_price_registry_join.json"
+      - name: Verify reported source profile is for requested calendar quarter
+        shell: bash
+        run: |
+          python - <<'PY'
+          import calendar, datetime, json, os, pathlib
+          y=int(os.environ['YEAR']); q=int(os.environ['QUARTER'])
+          path=pathlib.Path(f'/tmp/mimit-source/{y}_Q{q}_price_registry_join.json')
+          d=json.loads(path.read_text(encoding='utf-8'))
+          start=datetime.date(y,3*(q-1)+1,1)
+          end=datetime.date(y,3*q,calendar.monthrange(y,3*q)[1])
+          expected=[start+datetime.timedelta(days=i) for i in range((end-start).days+1)]
+          for k in ('registry_date_range','price_date_range'):
+              actual=d[k]
+              assert actual == [start.isoformat(),end.isoformat()],f'{k} calendar bounds mismatch: {actual}'
+          missing_r=d.get('missing_registry_days',[])
+          missing_p=d.get('missing_price_days_in_range',[])
+          assert not missing_r and not missing_p, f'Original missing source CSV members: {missing_r} {missing_p}'
+          counts=d['counts']
+          if counts.get('malformed_price_rows',0) or counts.get('malformed_registry_rows',0):
+              print("SOURCE_QUALITY_WARNING malformed rows",counts)
+          for key in ('price_daily_files','registry_daily_files'):
+              if counts[key]!=len(expected):
+                  raise AssertionError(f'{key} does not cover source quarter: {counts[key]}/{len(expected)}')
+          print('QUARTER_SOURCE_DATES_VALIDATED',y,q,len(expected))
+          print('REPORTED_ROWS',json.dumps(counts,sort_keys=True))
+          PY
+      - name: Stage compact original-source audit in isolated review branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="stage/mimit-s04-${YEAR}-Q${QUARTER}-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          DEST="01-data-collection/fuel-market/mimit-station-registry/processed/${YEAR}_Q${QUARTER}_price_registry_join.json"
+          mkdir -p "$(dirname "$DEST")"
+          cp "/tmp/mimit-source/${YEAR}_Q${QUARTER}_price_registry_join.json" "$DEST"
+          git add "$DEST"
+          git commit -m "data(mimit): stage original ${YEAR} Q${QUARTER} price and registry source audit"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "S04_QA_REVIEW_BRANCH=$BRANCH"
