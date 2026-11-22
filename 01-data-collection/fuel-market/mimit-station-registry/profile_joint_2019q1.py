@@ -43,7 +43,12 @@ def csv_members(path, header):
             source = tar.extractfile(member)
             if source is None:
                 raise ValueError(f"Unreadable TAR source member: {member.name}")
-            with source, io.TextIOWrapper(source, encoding="utf-8-sig", newline="") as text:
+            # Byte fingerprint per daily member permits safe, exact dedup of
+            # identical repeated TAR entries (one bounded daily file at a time).
+            with source:
+                original_bytes = source.read()
+            member_digest = hashlib.sha256(original_bytes).hexdigest()
+            with io.TextIOWrapper(io.BytesIO(original_bytes), encoding="utf-8-sig", newline="") as text:
                 records = csv.reader(text, delimiter=";")
                 metadata_count = 0
                 metadata_only = False
@@ -70,6 +75,7 @@ def csv_members(path, header):
                     "member": member.name,
                     "uncompressed_bytes": member.size,
                     "tar_data_offset": member.offset_data,
+                    "csv_sha256": member_digest,
                     "data_status": "metadata_only" if metadata_only else "csv_header_present",
                 }
                 yield day, member.name, None if metadata_only else records, metadata_count, entry
@@ -87,6 +93,7 @@ def audit(registry_path: Path, price_path: Path) -> dict:
     registry_by_day = {}
     registry_member_days = set()
     registry_member_entries = collections.defaultdict(list)
+    registry_usable_digests = {}
     unparseable_registry_members = {}
     counts = collections.Counter()
     absent = collections.Counter()
@@ -113,7 +120,11 @@ def audit(registry_path: Path, price_path: Path) -> dict:
             counts["registry_metadata_only_files"] += 1
             continue
         if day in registry_by_day:
-            raise ValueError(f"Ambiguous duplicate USABLE registry daily CSV at {day}; manual source review needed")
+            if registry_usable_digests[day] != entry["csv_sha256"]:
+                raise ValueError(f"Ambiguous duplicate USABLE registry daily CSV at {day}; original contents differ")
+            counts["duplicate_identical_registry_source_members"] += 1
+            continue
+        registry_usable_digests[day] = entry["csv_sha256"]
         ids = set()
         counts["registry_daily_files"] += 1
         registry_firstlast[0] = min(registry_firstlast[0], day) if registry_firstlast[0] else day
@@ -170,6 +181,7 @@ def audit(registry_path: Path, price_path: Path) -> dict:
     nonstandard_price_preambles = {}
     price_dates = set()
     price_member_entries = collections.defaultdict(list)
+    price_usable_digests = {}
     price_usable_dates = set()
     unparseable_price_members = {}
     unmatched_stations_by_day = {}
@@ -191,7 +203,11 @@ def audit(registry_path: Path, price_path: Path) -> dict:
             counts["price_metadata_only_files"] += 1
             continue
         if day in price_usable_dates:
-            raise ValueError(f"Ambiguous duplicate USABLE price daily CSV at {day}; manual source review needed")
+            if price_usable_digests[day] != entry["csv_sha256"]:
+                raise ValueError(f"Ambiguous duplicate USABLE price daily CSV at {day}; original contents differ")
+            counts["duplicate_identical_price_source_members"] += 1
+            continue
+        price_usable_digests[day] = entry["csv_sha256"]
         price_usable_dates.add(day)
         known = registry_by_day.get(day, set())
         if day not in registry_by_day:

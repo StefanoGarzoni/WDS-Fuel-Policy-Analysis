@@ -105,14 +105,37 @@ class JoinDateTest(unittest.TestCase):
             body=("Estrazione del 2019-01-01\n"+";".join(REGISTRY_HEADER)+
                   "\n100;TEST;Q8;Altro;A;via 1;Milano;MI;45.4;9.2\n").encode()
             with tarfile.open(registry,"w:gz") as tar:
-                for _ in range(2):
+                for i in range(2):
+                    content=body.replace(b"TEST", b"OTHER") if i else body
                     member=tarfile.TarInfo("ftproot/anagrafica_impianti_attivi-20190101.csv")
-                    member.size=len(body)
-                    tar.addfile(member,io.BytesIO(body))
+                    member.size=len(content)
+                    tar.addfile(member,io.BytesIO(content))
             build(price,"prezzo_alle_8",PRICE_HEADER,
                   "100;Gasolio;1.400;1;01/01/2019 07:00:00")
             with self.assertRaisesRegex(ValueError,"Ambiguous duplicate USABLE"):
                 audit(registry,price)
+
+
+    def test_two_byte_identical_usable_daily_price_members_count_once(self):
+        with tempfile.TemporaryDirectory() as d:
+            registry=Path(d)/"registry.tar.gz"
+            prices=Path(d)/"prices.tar.gz"
+            build(registry, "anagrafica_impianti_attivi", REGISTRY_HEADER,
+                  "100;TEST;Q8;Altro;A;via 1;Milano;MI;45.4;9.2")
+            body=("Estrazione del 2019-01-01\n"+";".join(PRICE_HEADER)+
+                  "\n100;Benzina;1.500;1;01/01/2019 07:00:00\n").encode("utf-8")
+            with tarfile.open(prices,"w:gz") as t:
+                for _ in range(2):
+                    member=tarfile.TarInfo("ftproot/prezzo_alle_8-20190101.csv")
+                    member.size=len(body)
+                    t.addfile(member,io.BytesIO(body))
+            r=audit(registry,prices)
+            self.assertEqual(r["counts"]["price_rows"],1)
+            self.assertEqual(r["counts"]["duplicate_identical_price_source_members"],1)
+            self.assertEqual(r["counts"]["price_daily_files"],1)
+            self.assertEqual(r["counts"]["price_tar_csv_members"],2)
+            entries=r["duplicate_price_daily_tar_entries"]["2019-01-01"]
+            self.assertEqual(entries[0]["csv_sha256"],entries[1]["csv_sha256"])
 
 if __name__=="__main__":
     unittest.main()
