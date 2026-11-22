@@ -9,6 +9,10 @@ on:
       - "01-data-collection/fuel-market/mimit-station-registry/s05_triage_original.py"
       - "01-data-collection/fuel-market/mimit-station-registry/test_profile_source_formats.py"
 
+concurrency:
+  group: mimit-full-history-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
