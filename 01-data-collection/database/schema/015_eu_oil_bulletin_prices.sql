@@ -33,7 +33,7 @@ BEGIN
         ),
         CONSTRAINT CK_wds_eu_oil_value CHECK (
           price_per_original_unit>=0 AND original_excel_row>=4 AND
-          quality_status IN ('observed_zero','observed_positive')
+          quality_status IN ('observed_zero','observed_positive','suspect_tax_inversion')
         )
     );
     CREATE INDEX IX_wds_eu_oil_country_week
