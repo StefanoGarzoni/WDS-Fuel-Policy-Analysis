@@ -204,7 +204,7 @@ def prepare_one(code:str,raw_dir:Path=RAW,out_dir:Path=PROCESSED,*,strict=True):
         raise ValueError(f"Official original {code} source vintage unexpectedly differs: {(source_series,observed,zero)}")
     info={
        "source_id":SOURCE_ID,"source_dataset_code":code,"snapshot_date":SOURCE_DATE,
-       "source_url":ENDPOINT.format(dataset=code),"original_relative_path":str(raw_path.relative_to(HERE.parent.parent.parent)),
+       "source_url":ENDPOINT.format(dataset=code),"original_relative_path":str((RAW/SOURCE_FILES[code]).relative_to(HERE.parents[2])),
        "original_sha256":fingerprint,"original_compressed_bytes":raw_path.stat().st_size,
        "original_series":source_series,"first_month_column":min_time,
        "last_month_column":max_time,"source_month_columns":len(months),
