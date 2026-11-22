@@ -1,0 +1,284 @@
+{
+  "scope": "S04 original-archive parsing forensics only; NO source content changes",
+  "archive": "mimit_anagrafica_2023_Q4.tar.gz",
+  "kind": "anagrafica",
+  "original_archive_sha256": "7acf42caf116f52a4be8a050438ceecad45e52ff7028c2bad1519715fd65f9dd",
+  "original_header": [
+    "idImpianto",
+    "Gestore",
+    "Bandiera",
+    "Tipo Impianto",
+    "Nome Impianto",
+    "Indirizzo",
+    "Comune",
+    "Provincia",
+    "Latitudine",
+    "Longitudine"
+  ],
+  "counts": {
+    "csv_member_entries": 92,
+    "malformed_row_field_count": 2018,
+    "nonblank_raw_data_rows": 2084626,
+    "source_members_with_header": 92
+  },
+  "malformed_observed_field_counts": {
+    "11": 1926,
+    "12": 92
+  },
+  "examples_first_n": [
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 568,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "38517",
+        "FORINI S.P.A.",
+        "Tamoil",
+        "Stradale",
+        "TAMOIL - SASSOFERRATO",
+        "VIA S.P.360  KM 49 039",
+        "892 LOC. FORNACI SN 60041, SASSOFERRATO (AN) - 60041",
+        "SASSOFERRATO",
+        "AN",
+        "43.43613231961849",
+        "12.873085635581901"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 839,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "55115",
+        "G.P. SERVICE DI PESCE GIANCARLO & C. - SOCIETA' IN NOME COLLETTIV O",
+        "Api-Ip",
+        "Stradale",
+        "G.P. SERVICE SNC",
+        "VIA S.S. 80 KM. 3+303 SNC 67100, L&#039",
+        "AQUILA (AQ) snc 67100",
+        "L'AQUILA",
+        "AQ",
+        "42.36802438534309",
+        "13.359614381134035"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 847,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "56750",
+        "MED OIL - SOCIETA' A RESPONSABILITA' LIMITATA",
+        "Api-Ip",
+        "Stradale",
+        "Med Oil 41411",
+        "VIA SS 17 KM.32+462 LOC.S.ANTONIO SNC 67100, L&#039",
+        "AQUILA (AQ)  67100",
+        "L'AQUILA",
+        "AQ",
+        "42.360130756325056",
+        "13.374076735543216"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 1359,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "51792",
+        "AD PETROLI S.R.L.",
+        "Agip Eni",
+        "Stradale",
+        "Eni",
+        "VIA S.P.N.5 LOCALITA&#039",
+        " CHIUSA SNC 83025, MONTORO (AV) SNC 83025",
+        "MONTORO",
+        "AV",
+        "45.7965933856281",
+        "13.275433331727976"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 1602,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "54670",
+        "FANIZZI ANTONELLO",
+        "Api-Ip",
+        "Stradale",
+        "Stazione di Servizio IP",
+        "VIA VIA BARI-ANG.VIA LIBERTA&#039",
+        " SN 70010, CASAMASSIMA (BA)  70010",
+        "CASAMASSIMA",
+        "BA",
+        "40.958605",
+        "16.917526"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 2266,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "46531",
+        "COSTANTIN CORTINA",
+        "Costantin",
+        "Stradale",
+        "COSTANTIN CORTINA",
+        "VIA VIA DELLO STADIO 7 32043, CORTINA D&#039",
+        "AMPEZZO (BL) 7 32043",
+        "CORTINA D'AMPEZZO",
+        "BL",
+        "46.54138243351324",
+        "12.132331285274063"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 6313,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "55222",
+        "SILVESTRO CITTADINO",
+        "Agip Eni",
+        "Stradale",
+        "Eni",
+        "VIA ROMA 27 27 47100, FORLI&#039",
+        " (FC) 27 47121",
+        "FORLÌ",
+        "FC",
+        "44.21657967568403",
+        "12.054480285515481"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 7202,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "56935",
+        "AL-GEDI S.R.L.",
+        "7sette",
+        "Stradale",
+        "SETTE AQUINO",
+        "PIAZZA SAN TOMMASO D&#039",
+        "AQUINO SNC 03031, AQUINO (FR) sn 03031",
+        "AQUINO",
+        "FR",
+        "41.49394105887207",
+        "13.701370060443878"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 7660,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "55817",
+        "BOUSETTA MOURAD",
+        "Api-Ip",
+        "Stradale",
+        "IP DI BOUSETTA MOURAD",
+        "VIA VIA FRATELLI CANEPA 122/2 16010, SERRA RICCO&#039",
+        " (GE) 56 16010",
+        "SERRA RICCÒ",
+        "GE",
+        "44.4956672",
+        "8.9161728"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 8294,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "55073",
+        "DE MIRTO EMANUELE",
+        "Api-Ip",
+        "Stradale",
+        "IP VIA DELL' ABATE",
+        "VIA VIA DELL&#039",
+        "ABATE SNC 73100, LECCE (LE) SNC 73100",
+        "LECCE",
+        "LE",
+        "40.339561",
+        "18.1732"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 8654,
+      "observed_field_count": 12,
+      "fields_preview": [
+        "36746",
+        "PIACENTINI PAOLA & C SNC",
+        "Agip Eni",
+        "Stradale",
+        "eni",
+        "VIALE VL UNITA&#039",
+        " D&#039",
+        "ITALIA 121 121 57025, PIOMBINO (LI) 121 57025",
+        "PIOMBINO",
+        "LI",
+        "42.943653746540605",
+        "10.537413932540858"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2023-11-24",
+      "archive_member": "./2023_4_tr/anagrafica_impianti_attivi-20231124.csv",
+      "tar_entry_index": 1,
+      "csv_line_number": 8880,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "54534",
+        "BETTI CRISTIAN",
+        "Agip Eni",
+        "Stradale",
+        " stazione di servizio Eni 26708",
+        "VIA S.R. 148 \"PONTINA\" KM 66+443 (LOCALITA&#039",
+        " BORGO PIAVE) SNC 04100, LATINA (LT) SNC 04100",
+        "LATINA",
+        "LT",
+        "41.48428922904395",
+        "12.858107747460936"
+      ]
+    }
+  ],
+  "sampling_note": "At most the first N bad lines across the quarter; aggregate counts scan all source rows"
+}

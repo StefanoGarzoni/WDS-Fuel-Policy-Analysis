@@ -1,0 +1,285 @@
+{
+  "scope": "S04 original-archive parsing forensics only; NO source content changes",
+  "archive": "mimit_anagrafica_2022_Q1.tar.gz",
+  "kind": "anagrafica",
+  "original_archive_sha256": "77675b28e79497549393250412b9aa8bc3d1bfe47ce84c6578c7b456aab49303",
+  "original_header": [
+    "idImpianto",
+    "Gestore",
+    "Bandiera",
+    "Tipo Impianto",
+    "Nome Impianto",
+    "Indirizzo",
+    "Comune",
+    "Provincia",
+    "Latitudine",
+    "Longitudine"
+  ],
+  "counts": {
+    "csv_member_entries": 88,
+    "malformed_row_field_count": 724,
+    "nonblank_raw_data_rows": 1939089,
+    "source_members_with_header": 88
+  },
+  "malformed_observed_field_counts": {
+    "11": 665,
+    "12": 59
+  },
+  "examples_first_n": [
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-17",
+      "archive_member": "anagrafica_impianti_attivi-20220317.csv",
+      "tar_entry_index": 73,
+      "csv_line_number": 14708,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "9004",
+        "Moro_Torre d'Isola",
+        "Pompe Bianche",
+        "Stradale",
+        "Moro_Torre d'Isola",
+        "VIA EX S.S. 526 KM 33+206 SNC 27020, TORRE D&#039",
+        "ISOLA (PV)  27020",
+        "TORRE D'ISOLA",
+        "PV",
+        "45.2308335446205",
+        "9.075836881382656"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-17",
+      "archive_member": "anagrafica_impianti_attivi-20220317.csv",
+      "tar_entry_index": 73,
+      "csv_line_number": 18804,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "41948",
+        "Stazione IP C.da Selva",
+        "Api-Ip",
+        "Stradale",
+        "Stazione IP C.da Selva",
+        "VIA S.S. 80 KM.9+830 LOC. SELVA PIANA SNC 64023, MOSCIANO SANT&#039",
+        "ANGELO (TE) SN 64023",
+        "MOSCIANO SANT'ANGELO",
+        "TE",
+        "42.70677959626925",
+        "13.86673629283905"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 7827,
+      "observed_field_count": 12,
+      "fields_preview": [
+        "40265",
+        "CIARDO ANDREA",
+        "Api-Ip",
+        "Stradale",
+        "IP  Ciardo Andrea",
+        "VIA VIA UNITA&#039",
+        " D&#039",
+        "ITALIA SNC 73034, GAGLIANO DEL CAPO (LE) 29 73034",
+        "GAGLIANO DEL CAPO",
+        "LE",
+        "39.84180419752631",
+        "18.36582737468801"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 9317,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "50211",
+        "GOLD S.A.S. DI MICCIULLA BIAGIO & C.",
+        "Esso",
+        "Stradale",
+        "GOLD S.A.S. DI MICCIULLA BIAGIO & C.",
+        "VIA MEDICI  (S.S.113 KM.121+230) SNC 98076, SANT&#039",
+        "AGATA DI MILITELLO (ME)  98076",
+        "SANT'AGATA DI MILITELLO",
+        "ME",
+        "38.06997126193195",
+        "14.643554251817525"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 13338,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "21140",
+        "IP di Falconi Annalisa",
+        "Api-Ip",
+        "Stradale",
+        "IP di Falconi Annalisa",
+        "VIA STRADA PROVINCIALE N.1 VAL D&#039",
+        "ARZINO-LOC.PISSARELLE 5/A 33078, SAN VITO AL TAGLIAMENTO (PN) 5/A 33078",
+        "SAN VITO AL TAGLIAMENTO",
+        "PN",
+        "45.897641841063724",
+        "12.822833955287933"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 14023,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "9004",
+        "Moro_Torre d'Isola",
+        "Pompe Bianche",
+        "Stradale",
+        "Moro_Torre d'Isola",
+        "VIA EX S.S. 526 KM 33+206 SNC 27020, TORRE D&#039",
+        "ISOLA (PV)  27020",
+        "TORRE D'ISOLA",
+        "PV",
+        "45.2308335446205",
+        "9.075836881382656"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 14453,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "7518",
+        "ESSO  COGLIANDRO DEMETRIO SAS",
+        "Esso",
+        "Stradale",
+        "ESSO  COGLIANDRO DEMETRIO SAS",
+        "VIA S.S. 106  LOCALITA&#039",
+        " LAZZARO KM 19+10 89065, MOTTA SAN GIOVANNI (RC)  89065",
+        "MOTTA SAN GIOVANNI",
+        "RC",
+        "37.97169990066154",
+        "15.665083676576614"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 17925,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "41948",
+        "Stazione IP C.da Selva",
+        "Api-Ip",
+        "Stradale",
+        "Stazione IP C.da Selva",
+        "VIA S.S. 80 KM.9+830 LOC. SELVA PIANA SNC 64023, MOSCIANO SANT&#039",
+        "ANGELO (TE) SN 64023",
+        "MOSCIANO SANT'ANGELO",
+        "TE",
+        "42.70677959626925",
+        "13.86673629283905"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-18",
+      "archive_member": "anagrafica_impianti_attivi-20220318.csv",
+      "tar_entry_index": 74,
+      "csv_line_number": 18981,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "29926",
+        "ADAMO IDROCARBURI CUORE DI GESU'",
+        "Adamo Idrocarburi",
+        "Stradale",
+        "ADAMO IDROCARBURI CUORE DI GESU'",
+        "VIA EX S.P. STRASATTI-CIAVOLO  C.DA CUORE DI GESU&#039",
+        " 342 91025, MARSALA (TP) 342 91025",
+        "MARSALA",
+        "TP",
+        "37.73295577513512",
+        "12.517924457788467"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-19",
+      "archive_member": "anagrafica_impianti_attivi-20220319.csv",
+      "tar_entry_index": 75,
+      "csv_line_number": 494,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "50833",
+        "IP",
+        "Api-Ip",
+        "Stradale",
+        "IP",
+        "STRADA STAT. SS 16 KM 283+630, LOCALITA&#039",
+        " MARINA SNC 60018, MONTEMARCIANO (AN)  60018",
+        "MONTEMARCIANO",
+        "AN",
+        "43.65660808741167",
+        "13.332945954167167"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-19",
+      "archive_member": "anagrafica_impianti_attivi-20220319.csv",
+      "tar_entry_index": 75,
+      "csv_line_number": 786,
+      "observed_field_count": 11,
+      "fields_preview": [
+        "46802",
+        "MED OIL 48078 L'Aquila",
+        "Api-Ip",
+        "Stradale",
+        "MED OIL 48078 L'Aquila",
+        "VIA S.S. 17 BIS LOC. VASCAPENTA SNC 67100, L&#039",
+        "AQUILA (AQ)  67100",
+        "L'AQUILA",
+        "AQ",
+        "42.354419040809574",
+        "13.424482205566733"
+      ]
+    },
+    {
+      "reason": "wrong_number_of_fields",
+      "day": "2022-03-19",
+      "archive_member": "anagrafica_impianti_attivi-20220319.csv",
+      "tar_entry_index": 75,
+      "csv_line_number": 2517,
+      "observed_field_count": 12,
+      "fields_preview": [
+        "47049",
+        "ALA CARBURANTI S.R.L.",
+        "Pompe Bianche",
+        "Stradale",
+        "PV CASTEL D'AIANO",
+        "VIA VIA VAL D&#039",
+        "ANEVA 3 40034, CASTEL D&#039",
+        "AIANO (BO) 3 40034",
+        "CASTEL D'AIANO",
+        "BO",
+        "44.28008834518202",
+        "11.0047435760498"
+      ]
+    }
+  ],
+  "sampling_note": "At most the first N bad lines across the quarter; aggregate counts scan all source rows"
+}
