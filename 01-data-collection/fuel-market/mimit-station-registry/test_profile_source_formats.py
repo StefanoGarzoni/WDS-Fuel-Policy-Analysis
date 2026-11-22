@@ -37,6 +37,21 @@ class OriginalFormatTests(unittest.TestCase):
                 result = audit(registry, price)
                 self.assertEqual(result["counts"]["price_rows_joinable_same_day"], 1)
 
+    def test_verified_header_without_extraction_preamble(self):
+        with tempfile.TemporaryDirectory() as temp:
+            archive = Path(temp) / "price.tar.gz"
+            body = (";".join(PRICE_HEADER) + "\n" +
+                    "123;Gasolio;1.500;1;09/02/2015 12:00:00\n").encode()
+            with tarfile.open(archive, "w:gz") as t:
+                m = tarfile.TarInfo("prezzo_alle_8-20150210.csv")
+                m.size = len(body)
+                t.addfile(m, io.BytesIO(body))
+            for day, name, rows, meta, entry in csv_members(archive, PRICE_HEADER):
+                self.assertEqual(meta, 0)
+                self.assertEqual(next(rows)[0], "123")
+                self.assertEqual(rows.line_num, 2)
+                break
+
     def test_member_line_numbers_are_absolute(self):
         with tempfile.TemporaryDirectory() as temp:
             price = Path(temp) / "price.tar.gz"
