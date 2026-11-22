@@ -84,6 +84,12 @@ erDiagram
 
 The composite foreign key `(source_id, source_snapshot_sha256)` points to the exact raw snapshot. Fact-table keys do **not** merge two agencies' measurements just because their country/date/fuel coincide. `fuel_grade` and `service_mode` preserve source product distinctions; source-specific product codes are retained separately.
 
+## ECB EUR/USD — real-data S09 integration (2026-11-22)
+
+[ECB S09 certification](../fuel-market/ecb-fx/CERTIFICATION.md) · [successful SQL integration run #45055698229](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45055698229). The primary official source history covers **1999-01-04–2026-11-20** (7,141 real observations), which is the actual source-constrained coverage within the project's **1970-to-latest** acquisition horizon.
+
+`wds.exchange_rates` ([DDL 010](schema/010_exchange_rates.sql)) references the immutable official ZIP via `(source_id, source_snapshot_sha256)` FK. Primary key is (source, date, base currency, quote currency). `wds.v_exchange_rates_monthly` ([view 011](schema/011_exchange_rates_monthly_view.sql)) aggregates the original 7,141 quotes into **335** months without calendar imputation; SQL CI confirmed **668** joined MASE monthly fuel-price observations. All values, reimport idempotency, and transaction rollback were verified on an isolated SQL Server 2022 instance. This is **not evidence of a persistent database deployment**.
+
 ## Table inventory
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
@@ -98,7 +104,8 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | `wds.stations` | Persistent MIMIT station identity only; no timeless brand/location | MIMIT historical registry | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); no historic rows loaded |
 | `wds.station_registry_snapshots` | Time-varying station metadata, PK source+day+ID and archive SHA FK | MIMIT historical registry | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); no historic rows loaded |
 | `wds.v_station_prices_with_registry` | Exact-day station ID LEFT JOIN; missing registry stays NULL | MIMIT prices + historical registry | **DDL defined** ([009](schema/009_station_price_registry_view.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); real data join verified outside SQL |
-| `wds.oil_market_prices` / `wds.exchange_rates` / `wds.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
+| `wds.exchange_rates` / `wds.v_exchange_rates_monthly` | ECB EUR/USD original quote dates, source SHA and no-imputation monthly view | ECB (7,141 real rows) | **DDL defined** ([010](schema/010_exchange_rates.sql), [011](schema/011_exchange_rates_monthly_view.sql)) | **CI verified, ephemeral** ([run #45055698229](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45055698229)); persistent DB not verified |
+| `wds.oil_market_prices` / `wds.fuel_margins` | Brent/CIF MED prices and gross margins | Brent, CIF MED, MIMIT | Candidate | Not verified |
 | `wds.oil_supply` / `wds.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
