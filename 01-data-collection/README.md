@@ -2,6 +2,15 @@
 
 This branch organizes datasets by **research domain** and then by **source**. A category README maps all its dataset folders; each dataset README documents official links, fields, local artifacts, transformations and its discrepancy ledger.
 
+
+## Historical coverage policy (2026-11-22)
+
+**Collection and processing scope:** For every dataset, acquire and quality-check **all historical periods actually available and reproducibly retrievable from its provider**, not merely the 2019–2025 central research window. Cover every available period consistently through S03–S09, explicitly documenting provider-limited coverage, data gaps, revisions and publication dates. Never invent missing periods or claim that a currently live API implies a preserved historical snapshot.
+
+**Analysis scope:** Italy 2019–2025 remains the primary scientific comparison interval, but it is an analytical filter over the full canonical data history, not an acquisition or certification boundary. Longer series are preserved for sensitivity, lead/lag and forecasting experiments. A partial historical range must be labeled honestly and must not be called full-history S09.
+
+**Evidence gate:** Store source snapshots and their hashes, reports at source grain, flagged/rejected row evidence, normalized full-history outputs, SQL row-count and key audits, cross-source checks and a versioned certification for the actual available temporal extent. An archive retained without profiling is still S03 for that extent.
+
 ## Categories and what is beneath each one
 
 | Category | Source folders | Data you find beneath it | Research role |
