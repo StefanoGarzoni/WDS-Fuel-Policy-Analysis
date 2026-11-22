@@ -1,11 +1,15 @@
-# Discrepancy Register — European Refinery Capacity
+# Discrepancy Register — European refinery capacity
 
-**Status: OPEN DATA QUALITY ITEMS (not yet fully audited)**
+**Status: S04, NOT S09. Original data provenance not yet established; canonical SQL records NOT certified.** This was independently investigated on 2026-11-22 in [GitHub Actions forensic audit #45063335622](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45063335622).
 
-| Issue | Affected data | Description | Required validation | Decision |
-| --- | --- | --- | --- | --- |
-| REF-001 | Trailing `undefined` group | The original extracted text ends in an invalid/non-country header. | Compare source workbook country labels and trailing cells; determine whether it is a scrape artifact or a missing country code. | Excluded from parser as an invalid header; raw text preserved. |
-| REF-002 | Workbook origin | The upstream source/version and sheet structure of `dashboard_data_EU.xlsx` have not been independently documented. | Inspect Excel metadata and official provider's original release. | Data not certified for modeling. |
-| REF-003 | Optional biorefinery field | Some country blocks contain 5 columns, others 4. | Verify original year-to-column alignment and missing values. | Parser smoke-tested structurally, not independently source-validated. |
+| Finding | Direct evidence | Disposition |
+| --- | --- | --- |
+| **REF-001: wrong raw XLSX** | `raw/dashboard_data_EU.xlsx`, SHA-256 `9e40586b8ff14900eef955fdc1a4db879bb49cc68d65ce1efa925900d28456fb`, contains four sheets on **EV charging stations and TEN-T coverage** (`Number of Charging Points`, `AFIR Power Target`, `TEN-T Core Coverage EU`, `TEN-T Core Coverage Country`). **It contains no refinery observations.** | **Excluded from refinery source evidence**. Do not use to cross-check or load refinery data; retained in raw unchanged for audit only. Correct provenance/rehome to Electric Mobility when appropriately validated. |
+| **REF-002: extracted TXT is not an independently verified raw original** | `raw/refineries_extracted.txt` reports countries × 2009–2025 and includes malformed `undefined` block; its original downloading/extraction procedure and exact original snapshot SHA cannot be reconstructed from the provided files. | Parser output is **NOT certified**. Do not run existing legacy `dbo.Refineries` upsert as if fully verified. |
+| **REF-003: original primary source clarified** | [Concawe Refinery and Biorefinery Sites in Europe](https://www.concawe.eu/refineries-map/) explicitly documents original historical map **2009–2025**, refinery count, capacities and biorefineries; the initial Eurostat dataset link did **not** identify the corresponding original capacity/count mapping. | The public page provides methodological/source context, **not a verified dataset export**. No 1970–2008 figures may be created from these pages. |
+| **REF-004: acquisition/use restrictions** | [Concawe Terms of Use §8](https://www.concawe.eu/terms-of-use/) restrict extraction/reproduction and explicitly prohibit robots, scraping, or data mining without written consent. | Do **not** write a crawler or reproduce the full Concawe map via automated extraction without permission. Obtain an authorized first-party export/license or select another appropriately licensed public source; record permission and raw checksum before S03–S09. |
+| **REF-005: biorefineries optional and percentage denominator uncertain** | Legacy extracted TXT omits the biorefinery field in some country/year blocks and retains `NaN` cells. The percentage-of-total denominator must be verified from the original source. | No silent zero-fill or percentage reinterpretation. Mark unresolved until original data contract verified. |
 
-Record future anomalies with original values, dates, source URLs and disposition before approving corrections.
+**Next steps to reach S09:** obtain an authoritative licensed machine-readable original dataset with complete available historical coverage, record retrieval and content hashes, compare every parsed country/year cell with original, classify nulls and inconsistent totals, build source-aware `wds.refinery_capacity`, run real SQL Server integration and cross-country/year QA, then publish certification and update the category/ER. Existing parser `load_to_sqlserver.py` remains an unverified legacy text parser targeting `dbo.Refineries` and does not satisfy S07.
+
+The requested project horizon is 1970 to the latest available official observation *subject to source availability*; the Concawe map series begins 2009. The previous S04 tag is retained strictly as partial profiling/design, **not source verification**.

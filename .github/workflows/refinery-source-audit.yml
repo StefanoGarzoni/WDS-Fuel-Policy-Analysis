@@ -1,0 +1,50 @@
+name: Refinery source workbook forensic audit
+
+on:
+  push:
+    branches: [work/refinery-capacity-full-history-s09]
+    paths:
+      - ".github/workflows/refinery-source-audit.yml"
+      - "01-data-collection/fuel-market/refinery-capacity/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  original-workbook-metadata:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m pip install "openpyxl==3.1.5"
+      - name: Identify exact original workbook structure and source/coverage
+        shell: bash
+        run: |
+          python - <<'PY'
+          from openpyxl import load_workbook
+          from pathlib import Path
+          from hashlib import sha256
+          root=Path('01-data-collection/fuel-market/refinery-capacity/raw')
+          f=root/'dashboard_data_EU.xlsx'
+          print('WORKBOOK_ORIGINAL_SHA256',sha256(f.read_bytes()).hexdigest())
+          print('WORKBOOK_SIZE',f.stat().st_size)
+          wb=load_workbook(f,data_only=False,read_only=False)
+          print('WORKBOOK_CREATOR',repr(wb.properties.creator))
+          print('WORKBOOK_TITLE',repr(wb.properties.title))
+          print('WORKBOOK_DESCRIPTION',repr(wb.properties.description))
+          print('SHEETS',wb.sheetnames)
+          for ws in wb.worksheets:
+              print('SHEET',repr(ws.title),'rows',ws.max_row,'cols',ws.max_column)
+              print('MERGES',str(list(ws.merged_cells.ranges)[:18]))
+              for i,row in enumerate(ws.iter_rows(values_only=True),1):
+                  if i<=22 or i in range(max(23,ws.max_row-4),ws.max_row+1):
+                      print('SHEET_ROW',repr(ws.title),i,repr(row[:22])[:1700])
+              for row in ws.iter_rows():
+                  found=[(c.coordinate,str(c.value)[:100]) for c in row if isinstance(c.value,str) and any(t in c.value.lower() for t in ['refiner','country','2009','2025','italy','biorefiner'])]
+                  if found:
+                      print('SHEET_KEYWORDS',repr(ws.title),row[0].row,repr(found[:10]))
+                  if row[0].row>=80: break
+          print('EXTRACTED_TEXT_FIRST_8',repr((root/'refineries_extracted.txt').read_text().splitlines()[:8]))
+          PY

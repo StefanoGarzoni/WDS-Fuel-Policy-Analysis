@@ -4,7 +4,7 @@
 
 ## Source and purpose
 
-- **Official source:** [EU refinery capacity / biorefineries](https://ec.europa.eu/eurostat/web/energy/database)
+- **Primary source for the 2009–2025 map:** [Concawe Refinery and Biorefinery Sites in Europe](https://www.concawe.eu/refineries-map/); [terms](https://www.concawe.eu/terms-of-use/) require written consent for automatic data extraction or scraping. The existing repo's raw refinery figures have **not** been verified against an authorized original export.
 - **Original temporal grain:** Annual; 2009–2025
 - **Role in the study:** Number and technical capacity of refineries as structural supply controls.
 
@@ -14,8 +14,8 @@
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
-| [`raw/dashboard_data_EU.xlsx`](raw/dashboard_data_EU.xlsx) | Original source file |
-| [`raw/refineries_extracted.txt`](raw/refineries_extracted.txt) | Original source file |
+| [`raw/dashboard_data_EU.xlsx`](raw/dashboard_data_EU.xlsx) | **MISPLACED, NOT REFINERY DATA:** actual workbook is EV charging/TEN-T tables, identified by [forensic CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45063335622). Do not use for refinery QA. |
+| [`raw/refineries_extracted.txt`](raw/refineries_extracted.txt) | Unverified historical text extraction, original acquisition/export procedure unknown. Not original first-party evidence. |
 | [`load_to_sqlserver.py`](load_to_sqlserver.py) | SQL Server ingestion |
 | [`test_parser.py`](test_parser.py) | Refinery parsing checks |
 
@@ -23,11 +23,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 ## Data fields and processing
 
-**Core fields:** country, year, number of refineries, kbbl/calendar-day, Mt/year, EU share and biorefinery count.
+**Pending-source fields (NOT certified):** country, year, number of refineries, kbbl/calendar-day, Mt/year, EU share and biorefinery count.
 
 **Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
 
-**Quality checks:** Check 17 year-columns against workbook, capacity units, percentages, missing biorefinery values and malformed country labels. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+**Quality checks:** FIRST acquire a permission-compliant original refinery export; check 17 year-columns against that export (not the misplaced charging workbook), capacity units, percentages, missing biorefinery values and malformed country labels. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
 ## SQL mapping & provenance
 
@@ -57,4 +57,4 @@ python 01-data-collection/fuel-market/refinery-capacity/load_to_sqlserver.py
 python 01-data-collection/fuel-market/refinery-capacity/load_to_sqlserver.py --apply
 ```
 
-The capacity table represents **annual potential throughput**, not actual refinery utilization. The workbook and text extraction are kept as distinct raw artifacts.
+The capacity table represents **annual potential throughput**, not actual refinery utilization. The available XLSX is an unrelated EV charging dataset, while the refinery TXT has no verifiable source extraction trail. **S04 remains partial; S05–S09 must not advance without authorized original data.** See [forensic discrepancies](DISCREPANCIES.md).
