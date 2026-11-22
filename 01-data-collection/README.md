@@ -15,6 +15,15 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 
 [Data collection reference notebook](resources/README.md) · [Python requirements](requirements.txt) · [Repository conventions](../CONTRIBUTING.md)
 
+## Temporal acquisition and certification policy (updated 2026-11-22)
+
+- **Requested minimum date:** 1970-01-01, **subject to actual provider availability**. Do not fabricate historical rows if a source begins later; retain valid pre-1970 original observations rather than discarding them.
+- **Requested upper boundary:** rolling present, interpreted as the latest *published* official observation accessible at each acquisition (not necessarily today's calendar date, since markets have nontrading days and publications are delayed).
+- **Every source:** acquire, profile, validate, normalize, integrate and certify **all of its original available history** in this horizon, regardless of whether dates fall inside the 2019–2025 main research comparison. Do not limit SQL facts or QA to that scientific subset.
+- **Versioned snapshots:** an original downloaded snapshot has a fixed SHA-256 and acquisition date. As newer dates become available, store new immutable snapshots; compare revised historic values and re-certify before publishing new source versions.
+- **Source-specific exceptions:** e.g., original ECB EUR/USD reference fixings only begin in 1999, MIMIT station archives begin in 2015, MASE weekly sample begins in 2005. These are legitimate source-limited coverages, not invented missing rows.
+- **S09 rule:** requires verified original-source dates, full available source scope for that snapshot, published QA, exact SQL load/reconciliation, cross-source checks and a versioned certification. A raw data archive or an ephemeral synthetic schema test is insufficient.
+
 ## Standard dataset lifecycle
 
 Every source folder follows the same nine-stage process. The [category catalogs](#categories-and-what-is-beneath-each-one) report the **latest stage evidenced by versioned artifacts**, not an automatic declaration that every possible source-quality issue is resolved.
