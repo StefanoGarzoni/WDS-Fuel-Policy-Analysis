@@ -7,12 +7,12 @@ SELECT source_id, source_snapshot_sha256, period_start,
        CAST(MAX(CASE WHEN tax_status='with_tax' AND price_per_original_unit>0 AND quality_status='observed_positive'
             THEN price_per_original_unit/1000 ELSE NULL END) AS DECIMAL(22,12))
             AS with_tax_eur_l,
-       CAST(MAX(CASE WHEN tax_status='without_tax' AND price_per_original_unit>0
+       CAST(MAX(CASE WHEN tax_status='without_tax' AND price_per_original_unit>0 AND quality_status='observed_positive'
             THEN price_per_original_unit/1000 ELSE NULL END) AS DECIMAL(22,12))
             AS without_tax_eur_l,
        CAST(MAX(CASE WHEN tax_status='with_tax' AND price_per_original_unit>0 AND quality_status='observed_positive'
             THEN price_per_original_unit/1000 ELSE NULL END)
-          - MAX(CASE WHEN tax_status='without_tax' AND price_per_original_unit>0
+          - MAX(CASE WHEN tax_status='without_tax' AND price_per_original_unit>0 AND quality_status='observed_positive'
             THEN price_per_original_unit/1000 ELSE NULL END) AS DECIMAL(22,12))
             AS tax_component_eur_l,
        COUNT(*) AS observed_source_tax_rows
