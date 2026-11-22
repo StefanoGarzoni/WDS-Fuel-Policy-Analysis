@@ -1,0 +1,263 @@
+{
+  "research_window": {
+    "first_year": 2019,
+    "last_year": 2025
+  },
+  "lifecycle": "S04 source profiling complete for study period; S05-S09 not certified",
+  "quarter_pairs_profiled": 28,
+  "original_archives_profiled": 56,
+  "archived_out_of_scope_quarter_pairs_not_profiled": 19,
+  "totals": {
+    "calendar_days": 2557,
+    "physical_price_file_days": 2554,
+    "usable_price_days": 2548,
+    "physical_registry_file_days": 2555,
+    "usable_registry_days": 2554,
+    "raw_price_csv_rows": 239893687,
+    "parseable_price_rows": 239893681,
+    "same_day_price_registry_matches": 239187127,
+    "unmatched_price_rows": 706554,
+    "raw_registry_csv_rows": 58441161,
+    "parseable_registry_rows": 58428233,
+    "malformed_registry_csv_rows": 12928,
+    "malformed_price_csv_rows": 4,
+    "invalid_price_station_id_rows": 2,
+    "same_day_join_coverage_percent": 99.70547
+  },
+  "price_days_without_usable_source": [
+    {
+      "date": "2019-10-03",
+      "reason": "original_csv_metadata_only"
+    },
+    {
+      "date": "2019-10-04",
+      "reason": "original_csv_metadata_only"
+    },
+    {
+      "date": "2020-05-07",
+      "reason": "original_csv_metadata_only"
+    },
+    {
+      "date": "2020-12-25",
+      "reason": "original_csv_metadata_only"
+    },
+    {
+      "date": "2021-02-20",
+      "reason": "original_csv_metadata_only"
+    },
+    {
+      "date": "2021-02-21",
+      "reason": "original_csv_metadata_only"
+    },
+    {
+      "date": "2022-03-15",
+      "reason": "original_csv_missing"
+    },
+    {
+      "date": "2022-03-16",
+      "reason": "original_csv_missing"
+    },
+    {
+      "date": "2025-01-11",
+      "reason": "original_csv_missing"
+    }
+  ],
+  "duplicate_daily_tar_member_dates": [
+    {
+      "year": 2020,
+      "date": "2020-05-07",
+      "kind": "anagrafica",
+      "quarter": 2
+    },
+    {
+      "year": 2020,
+      "date": "2020-09-09",
+      "kind": "prezzi",
+      "quarter": 3
+    },
+    {
+      "year": 2021,
+      "date": "2021-02-20",
+      "kind": "anagrafica",
+      "quarter": 1
+    },
+    {
+      "year": 2021,
+      "date": "2021-02-21",
+      "kind": "anagrafica",
+      "quarter": 1
+    },
+    {
+      "year": 2021,
+      "date": "2021-02-22",
+      "kind": "anagrafica",
+      "quarter": 1
+    },
+    {
+      "year": 2021,
+      "date": "2021-02-22",
+      "kind": "prezzi",
+      "quarter": 1
+    },
+    {
+      "year": 2021,
+      "date": "2021-03-09",
+      "kind": "anagrafica",
+      "quarter": 1
+    },
+    {
+      "year": 2021,
+      "date": "2021-03-09",
+      "kind": "prezzi",
+      "quarter": 1
+    },
+    {
+      "year": 2022,
+      "date": "2022-07-08",
+      "kind": "anagrafica",
+      "quarter": 3
+    },
+    {
+      "year": 2022,
+      "date": "2022-07-08",
+      "kind": "prezzi",
+      "quarter": 3
+    }
+  ],
+  "annual_profiles": [
+    {
+      "year": 2019,
+      "annual_report": "2019_source_year_summary.json",
+      "calendar_days": 365,
+      "physical_price_file_days": 365,
+      "usable_price_days": 363,
+      "physical_registry_file_days": 365,
+      "usable_registry_days": 365,
+      "raw_price_csv_rows": 34787377,
+      "parseable_price_rows": 34787377,
+      "same_day_price_registry_matches": 34758291,
+      "unmatched_price_rows": 29086,
+      "raw_registry_csv_rows": 8316189,
+      "parseable_registry_rows": 8316189,
+      "malformed_registry_csv_rows": 0,
+      "malformed_price_csv_rows": 0,
+      "invalid_price_station_id_rows": 0,
+      "usable_price_join_percent": 99.91639
+    },
+    {
+      "year": 2020,
+      "annual_report": "2020_source_year_summary.json",
+      "calendar_days": 366,
+      "physical_price_file_days": 366,
+      "usable_price_days": 364,
+      "physical_registry_file_days": 366,
+      "usable_registry_days": 365,
+      "raw_price_csv_rows": 36175861,
+      "parseable_price_rows": 36175861,
+      "same_day_price_registry_matches": 36044707,
+      "unmatched_price_rows": 131154,
+      "raw_registry_csv_rows": 8608524,
+      "parseable_registry_rows": 8608524,
+      "malformed_registry_csv_rows": 0,
+      "malformed_price_csv_rows": 0,
+      "invalid_price_station_id_rows": 0,
+      "usable_price_join_percent": 99.63745
+    },
+    {
+      "year": 2021,
+      "annual_report": "2021_source_year_summary.json",
+      "calendar_days": 365,
+      "physical_price_file_days": 365,
+      "usable_price_days": 363,
+      "physical_registry_file_days": 365,
+      "usable_registry_days": 365,
+      "raw_price_csv_rows": 33630533,
+      "parseable_price_rows": 33630533,
+      "same_day_price_registry_matches": 33518820,
+      "unmatched_price_rows": 111713,
+      "raw_registry_csv_rows": 8022446,
+      "parseable_registry_rows": 8022446,
+      "malformed_registry_csv_rows": 0,
+      "malformed_price_csv_rows": 0,
+      "invalid_price_station_id_rows": 0,
+      "usable_price_join_percent": 99.66782
+    },
+    {
+      "year": 2022,
+      "annual_report": "2022_source_year_summary.json",
+      "calendar_days": 365,
+      "physical_price_file_days": 363,
+      "usable_price_days": 363,
+      "physical_registry_file_days": 363,
+      "usable_registry_days": 363,
+      "raw_price_csv_rows": 33670105,
+      "parseable_price_rows": 33670099,
+      "same_day_price_registry_matches": 33519530,
+      "unmatched_price_rows": 150569,
+      "raw_registry_csv_rows": 7956881,
+      "parseable_registry_rows": 7952814,
+      "malformed_registry_csv_rows": 4067,
+      "malformed_price_csv_rows": 4,
+      "invalid_price_station_id_rows": 2,
+      "usable_price_join_percent": 99.55281
+    },
+    {
+      "year": 2023,
+      "annual_report": "2023_source_year_summary.json",
+      "calendar_days": 365,
+      "physical_price_file_days": 365,
+      "usable_price_days": 365,
+      "physical_registry_file_days": 365,
+      "usable_registry_days": 365,
+      "raw_price_csv_rows": 33947543,
+      "parseable_price_rows": 33947543,
+      "same_day_price_registry_matches": 33797587,
+      "unmatched_price_rows": 149956,
+      "raw_registry_csv_rows": 8214734,
+      "parseable_registry_rows": 8208065,
+      "malformed_registry_csv_rows": 6669,
+      "malformed_price_csv_rows": 0,
+      "invalid_price_station_id_rows": 0,
+      "usable_price_join_percent": 99.55827
+    },
+    {
+      "year": 2024,
+      "annual_report": "2024_source_year_summary.json",
+      "calendar_days": 366,
+      "physical_price_file_days": 366,
+      "usable_price_days": 366,
+      "physical_registry_file_days": 366,
+      "usable_registry_days": 366,
+      "raw_price_csv_rows": 33980867,
+      "parseable_price_rows": 33980867,
+      "same_day_price_registry_matches": 33902049,
+      "unmatched_price_rows": 78818,
+      "raw_registry_csv_rows": 8506807,
+      "parseable_registry_rows": 8505345,
+      "malformed_registry_csv_rows": 1462,
+      "malformed_price_csv_rows": 0,
+      "invalid_price_station_id_rows": 0,
+      "usable_price_join_percent": 99.76805
+    },
+    {
+      "year": 2025,
+      "annual_report": "2025_source_year_summary.json",
+      "calendar_days": 365,
+      "physical_price_file_days": 364,
+      "usable_price_days": 364,
+      "physical_registry_file_days": 365,
+      "usable_registry_days": 365,
+      "raw_price_csv_rows": 33701401,
+      "parseable_price_rows": 33701401,
+      "same_day_price_registry_matches": 33646143,
+      "unmatched_price_rows": 55258,
+      "raw_registry_csv_rows": 8815580,
+      "parseable_registry_rows": 8814850,
+      "malformed_registry_csv_rows": 730,
+      "malformed_price_csv_rows": 0,
+      "invalid_price_station_id_rows": 0,
+      "usable_price_join_percent": 99.83604
+    }
+  ],
+  "methodological_note": "Historical source snapshots by station and date, NOT independent stations or observed new price announcements. Invalid original raw CSV rows remain unrepaired, original archives are immutable, unmatched price facts retained by same-day station LEFT JOIN, and no production SQL import is claimed."
+}
