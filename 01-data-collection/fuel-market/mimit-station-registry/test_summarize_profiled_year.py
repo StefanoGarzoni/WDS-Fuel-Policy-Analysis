@@ -1,8 +1,13 @@
 """Reproduce the 2019 verified paired-source summary from archived quarter QA."""
+import json
 import unittest
-from summarize_profiled_year import summarize
+from summarize_profiled_year import summarize, REPORTS
 
 class AnnualSummaryTest(unittest.TestCase):
+    def test_saved_2019_summary_matches_replay(self):
+        expected = json.loads((REPORTS / "2019_source_year_summary.json").read_text(encoding="utf-8"))
+        self.assertEqual(expected, summarize(2019))
+
     def test_2019_original_source_integrity(self):
         s=summarize(2019)
         self.assertEqual(s["total_quarters_profiled"],4)

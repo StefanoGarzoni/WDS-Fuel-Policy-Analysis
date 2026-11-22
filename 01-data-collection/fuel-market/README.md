@@ -36,6 +36,9 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 
 The station-price and historical station-registry folders share the official 2015–2026 Q3 archive index. The [92-asset dual-source acquisition plan](mimit-station-prices/manifest/archives_2015_2026_planned.csv) preserves both original columns (prices and anagrafica); **2019–2025 remains the research window**. Large verified original archives will reside in year-grouped GitHub Releases with an on-Git manifest of SHA-256 hashes, not in the Git history. Neither MIMIT dataset is promoted beyond S02 merely because the plan exists.
 
+### 2019 original-source S04 milestone
+
+The [verified 2019 summary](mimit-station-registry/processed/2019_source_year_summary.json) consolidates the **four quarterly original price/anagrafica pairs**: 365 daily price files, **363 days with usable price observations**, **34,787,377** observed price facts, **8,316,189** registry station-day rows, **34,758,291 (99.91639%)** same-day matched price facts and **29,086** unmatched facts. The two original price files for 2019-10-03 and 2019-10-04 contain extraction metadata only and **no price records**. Missing historical values have not been manufactured. The other 43 quarter-pairs are retained but still await S04 source profiling.
 ## Shared SQL destinations
 
 The **SQL target** column groups compatible source observations into reusable tables; it does not mean that a database table has been deployed. Every row retains its stable `source_id` and raw snapshot fingerprint when loaded. **DDL** = schema written, **logical** = entity/key designed, **candidate** = preliminary destination. See the [ER diagram and table inventory](../database/ER.md) and [source registry](../database/source_catalog.csv).

@@ -165,6 +165,11 @@ The SQL schema maps the **processed** CSV (not the original JSON); its monetary 
 
 **Verified SQL coexistence:** [MASE combined integration run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) inserted 740 monthly plus 2,206 weekly observations into the *same* table. All 2,946 identities survived, and the weekly analytical view preserves the 726 historical study rows and reporting dates. The weekly raw series contains two missing 2019 reference weeks and does not prove publication timestamps for forecast backtests.
 
+### 2019 S04 historical source evidence
+
+[Full-year 2019 source QA](../fuel-market/mimit-station-registry/processed/2019_source_year_summary.json) records 365 physically present daily price CSVs, **363 usable daily price snapshots**, 34,787,377 actual price facts, 8,316,189 historical registry station-days and **99.91639%** exact-date price-row match rate. The two original CSVs dated 2019-10-03 and 2019-10-04 contain only repeated extraction metadata (316 copies each) and **no prices**; this is an open original-source coverage gap. Never assert complete 365-day price data or create artificial replacement observations.
+
+The SQL schema/LEFT JOIN is CI-tested against synthetic records and protects unmatched prices. **No historic prices or anagrafiche have yet been loaded into SQL**. Both datasets remain **S04 (full 2019 examined, other 43 quarters pending)**.
 ## Updates to this inventory
 
 At **S04**, add/adjust the logical entity and source mapping. At **S07**, create or migrate the canonical SQL table, record the execution/migration and confirm its existence/constraints in the real DB. Keep this inventory aligned with the per-source README and source catalog; never infer deployment from an unexecuted SQL file.

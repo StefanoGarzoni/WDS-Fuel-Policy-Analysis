@@ -15,7 +15,7 @@
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-**Lifecycle: S04 · Profiling in progress (2019 Q1 completed; remaining 46 quarters pending).** The original MIMIT [dual-feed verified manifest](../mimit-station-prices/manifest/github_release_assets.json) records all **47 quarterly anagrafica archives** (2015-Q1 through 2026-Q3), retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with exact SHA-256 and byte-size checks. The 47 price counterparts have distinct asset names. 2019-Q1 original registry data have been profiled and matched to original prices. The remaining 46 quarters are not yet profiled; no historic registry observations have been normalized or loaded into SQL. The database schema is defined and tested in disposable SQL Server with synthetic records only.
+**Lifecycle: S04 · Profiling in progress (full 2019 source year completed; remaining 43 quarters pending).** The original MIMIT [dual-feed verified manifest](../mimit-station-prices/manifest/github_release_assets.json) records all **47 quarterly anagrafica archives** (2015-Q1 through 2026-Q3), retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with exact SHA-256 and byte-size checks. The 47 price counterparts have distinct asset names. 2019-Q1 original registry data have been profiled and matched to original prices. The remaining 43 quarters are not yet profiled; no historic registry observations have been normalized or loaded into SQL. The database schema is defined and tested in disposable SQL Server with synthetic records only.
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -59,6 +59,20 @@ Both original MIMIT 2019-Q1 Release archives were independently verified against
 
 **Temporal rule:** Station manager, brand, municipality, province and coordinates belong to the original daily snapshot, not to a timeless station row. Join prices and registry on the exact same day and `idImpianto`. A SQL LEFT JOIN preserves unmatched prices with NULL attributes, never inferring a location from future snapshots.
 
+## S04 — Full 2019: verified multi-quarter original-source reconciliation
+
+The [yearly QA summary](processed/2019_source_year_summary.json) is reproducible by [summarize_profiled_year.py](summarize_profiled_year.py) and cross-checks all 8 original 2019 archive SHA-256 fingerprints. [Annual automated checks](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45048565289) passed.
+
+| Observed 2019 quantity | Result |
+| --- | ---: |
+| Daily registry CSV files / station-day observations | **365 / 8,316,189** |
+| Daily price CSV files / days containing real measurements | **365 / 363** |
+| Real price observations / exact-date registry matches | **34,787,377 / 34,758,291** |
+| Price rows without matching same-day station metadata | **29,086** |
+| Registry rows with invalid/missing coordinates | **1,071** (station-days, not distinct stations) |
+| Registry rows outside conservative Italian coordinate box | **694** (station-days) |
+
+The original price files dated **2019-10-03 and 2019-10-04** contain **metadata only (316 repetitions each)**, despite being present in the archive. They have zero usable source observations, and are flagged without inventing data. From 2019-11-01 an additional group of source price station IDs lacks same-day anagrafica; this is a **referential discrepancy**, not proof of a location or station closure. [Quarterly detail](processed/2019_Q4_price_registry_join.json).
 ## Normalized SQL mapping (S04 design; no real source rows loaded)
 
 | Original field | Canonical destination |

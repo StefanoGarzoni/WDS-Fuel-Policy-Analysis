@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT historical station prices**
 
-**Status: S04 · Profiling in progress (2019 Q1 verified; remaining 46 quarters pending).** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling has begun with the real 2019-Q1 price archive**, but no 94-archive QA or SQL ingestion has yet been certified. The 94 original archives are durably retained. The extended station-price and time-varying registry SQL schema has been [tested on an isolated SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic records only; no original source rows have been loaded to SQL.
+**Status: S04 · Profiling in progress (2019 full-year source QA completed; remaining 43 quarters pending).** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling has begun with the real 2019-Q1 price archive**, but no 94-archive QA or SQL ingestion has yet been certified. The 94 original archives are durably retained. The extended station-price and time-varying registry SQL schema has been [tested on an isolated SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic records only; no original source rows have been loaded to SQL.
 
 ## Source, grain and purpose
 
@@ -73,6 +73,22 @@ These totals apply **only to 2019 Q1**. This is a valid real-data S04 pilot, not
 The full [2019-Q1 source join profile](../mimit-station-registry/processed/2019_Q1_price_registry_join.json) checked **8,398,152** original price facts against **2,010,651** original station-day registry observations. **8,395,992** prices joined by exactly `idImpianto + snapshot_date` (**99.974%**); **2,160** retained prices have no same-day station record. All 90 registry and price days are present. [Real-source CI audit](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047185973).
 
 Historical brand, manager and coordinates must come from the **same-day** registry, not today's station metadata. The canonical [LEFT JOIN view](../../database/schema/009_station_price_registry_view.sql) preserves all price facts and leaves unmatched geography NULL. Its behavior has passed a [SQL Server test](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with **synthetic** records; actual historic database import is not yet S07 verified.
+## S04 — Full 2019 source audit (four quarters)
+
+The [2019 aggregate source report](../mimit-station-registry/processed/2019_source_year_summary.json) consolidates **all eight original 2019 price and anagrafica archives**, independently matched by SHA-256 to the GitHub Release inventory. [Annual QA CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45048565289).
+
+| Quality measure | Verified 2019 result |
+| --- | ---: |
+| Original price files physically present | 365 |
+| Days with usable price rows | **363** |
+| Original station price facts actually available | **34,787,377** |
+| Same-day prices successfully linked to historical anagrafica | **34,758,291 (99.91639%)** |
+| Prices without same-day anagrafica | **29,086** — **preserved** |
+| Original registry station-day rows | **8,316,189** |
+
+**Source-data corruption:** The original `prezzo_alle_8-20191003.csv` and `prezzo_alle_8-20191004.csv` each contain **316 repeats of `Estrazione del ...`**, with **no price header and no price observations**. Their files are present, but those two dates are *missing usable source data*. No values have been fabricated or forward-filled. Consult [DISCREPANCIES.md](DISCREPANCIES.md).
+
+Only the **2019** annual batch has been fully profiled so far. The 43 other quarterly price archives are retained and await systematic S04 analysis. The SQL station-price schema is still tested only with synthetic rows; no historical source observations were loaded.
 ## SQL mapping and reuse
 
 | Source field / provenance | Canonical SQL target |

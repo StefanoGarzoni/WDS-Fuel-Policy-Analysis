@@ -43,11 +43,13 @@ The MASE source uses [load_canonical_sqlserver.py](../fuel-market/mase-monthly-p
 
 [Weekly importer](../fuel-market/mase-weekly-prices/load_weekly_sqlserver.py) uses the same schema and source/snapshot identity contract. The [weekly SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) verified **2,206 weekly facts alongside 740 monthly facts** in `wds.fuel_prices`, separate SQL views, all monetary values, absence of missing-week filler, idempotent reimport and rollback. [Weekly certification](../fuel-market/mase-weekly-prices/CERTIFICATION.md) defines scientific limitations. This is a successful reproducibility test in an **ephemeral** SQL Server instance, not persistent deployment.
 
-### MIMIT S04 real-data pilot: station metadata and price joins
+### MIMIT S04 real-source audit: station metadata and 2019 price joins
 
 The [original 2019-Q1 paired-source audit](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047185973) confirmed **8,395,992 / 8,398,152** price facts can link to a same-day registry entry, **2,160** cannot. Registry source profiling found **2,010,651** station-days from **22,976** distinct stations, and documented 358 coordinate problem rows (256 invalid/missing + 102 outside a conservative bounding box). The original data are unchanged.
 
 `wds.stations` holds the identity; `wds.station_registry_snapshots` stores source-date-specific location, brand and manager with the original archive SHA. `wds.v_station_prices_with_registry` performs LEFT JOIN on **exact ID and date**, preserving unmatched price records. [SQL schema CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) passed with synthetic records; this is **not proof of loading source data into SQL Server**.
+
+**2019 source milestone:** [all-four-quarter yearly audit](../fuel-market/mimit-station-registry/processed/2019_source_year_summary.json) has checked the provenance of eight official original archives. It found **34,787,377** actual price facts, **34,758,291** exact-date registry matches and two price files containing no usable data (2019-10-03, 2019-10-04). This is source-level QA: **no historic records have been imported to SQL**.
 ## Schema governance
 
 **S04:** derive the logical model and data-source mappings from profiling. **S06:** align normalized exports with canonical fields. **S07:** execute reviewed DDL and transactional loaders, assert foreign keys/unique constraints and verify database row counts. **S08:** validate views and cross-source temporal joins. **S09:** record dataset/version certification.
