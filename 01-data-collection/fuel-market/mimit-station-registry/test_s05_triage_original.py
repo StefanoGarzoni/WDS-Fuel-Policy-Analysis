@@ -51,6 +51,24 @@ class TriageTests(unittest.TestCase):
             self.assertEqual(bad[0]["original_fields"][5:7], ["VIA L&#039", "AQUILA"])
             self.assertEqual(bad[0]["disposition"], "UNRESOLVED_NO_AUTOMATIC_REPAIR")
 
+    def test_duplicate_source_member_is_counted_only_once(self):
+        data = ("Estrazione del 2022-03-17\n"
+                "idImpianto;Gestore;Bandiera;Tipo Impianto;Nome Impianto;"
+                "Indirizzo;Comune;Provincia;Latitudine;Longitudine\n"
+                "1;Manager;Brand;Road;Name;VIA L&#039;AQUILA;City;BS;45.1;10.1\n").encode()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            archive = root / "archive.tar.gz"
+            with tarfile.open(archive, "w:gz") as tar:
+                for _ in range(2):
+                    member = tarfile.TarInfo("anagrafica_impianti_attivi-20220317.csv")
+                    member.size = len(data)
+                    tar.addfile(member, io.BytesIO(data))
+            report = triage(archive, "anagrafica",
+                            root / "summary.json", root / "anomalies.gz")
+            self.assertEqual(report["counts"]["anomalous_rows"], 1)
+            self.assertEqual(report["counts"]["duplicate_identical_usable_members"], 1)
+
     def test_checksum_guard_prevents_processing(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
