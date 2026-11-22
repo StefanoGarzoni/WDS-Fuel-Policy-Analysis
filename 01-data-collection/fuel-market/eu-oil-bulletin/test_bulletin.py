@@ -63,16 +63,16 @@ class EUOriginalWorkbookTests(unittest.TestCase):
         self.assertEqual(qa["weeks_observed"],2)
         self.assertEqual(qa["first_price_date"],"2026-11-09")
         self.assertEqual(qa["last_price_date"],"2026-11-16")
-        self.assertEqual(qa["unexpected_negative_tax_spread_count"],1)
-        self.assertEqual(qa["anomaly_price_rows_flagged_and_excluded_from_derived_tax_spreads"],2)
+        self.assertEqual(qa["unexpected_negative_tax_spread_count"],2)
+        self.assertEqual(qa["anomaly_price_rows_flagged_and_excluded_from_derived_tax_spreads"],3)
         self.assertEqual(qa["zero_price_cells"],1)
         self.assertEqual(qa["missing_price_cells_count"],1)
         self.assertEqual(len(prices),2*2*2*6-1)
         self.assertEqual(len(fx),0)
         bad=[r for r in prices if r[-1]=="suspect_tax_inversion"]
-        self.assertEqual(len(bad),2)
+        self.assertEqual(len(bad),3)
         self.assertEqual({r[5] for r in bad},{"with_tax","without_tax"})
-        self.assertEqual({r[7] for r in bad},{"1200.0","1350.0"})
+        self.assertEqual({r[7] for r in bad},{"1200.0","1350.0","1300.0"})
 
     def test_invalid_column_and_duplicate_week_fail(self):
         with self.assertRaisesRegex(ValueError,"Unknown source header"):
