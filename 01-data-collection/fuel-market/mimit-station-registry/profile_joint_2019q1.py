@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""S04: audit actual MIMIT 2019-Q1 registry and price archives together.
+"""S04: audit an actual MIMIT quarterly registry+prices archive pair together.
 
 One record per daily station-registry snapshot (not a timeless station).
 Reads tar members in memory-bounded streams; keeps only daily station ID sets
@@ -162,7 +162,9 @@ def audit(registry_path: Path, price_path: Path) -> dict:
         if unmatched_ids:
             unmatched_stations_by_day[day.isoformat()] = len(unmatched_ids)
     output = {
-        "scope": "Full actual 2019 Q1 price + station-registry archives, same-date matching; no imputation",
+        "scope": "Full original MIMIT price + station-registry quarterly pair; exact-date matching, no imputation",
+        "registry_archive_filename": Path(registry_path).name,
+        "price_archive_filename": Path(price_path).name,
         "source_archive_sha256": {
             "prices": fingerprint(price_path),
             "anagrafica": fingerprint(registry_path)

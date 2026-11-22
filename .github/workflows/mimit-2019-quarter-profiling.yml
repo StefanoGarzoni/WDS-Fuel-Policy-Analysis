@@ -1,0 +1,76 @@
+name: MIMIT S04 complete 2019 quarterly source profiling
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-2019-quarter-profiling.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  profile-2019:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        quarter: [2, 3, 4]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Test synthetic source parsing and join contract
+        run: |
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/mimit-station-registry \
+            -p 'test_profile_joint_2019q1.py' -v
+      - name: Fetch BOTH original 2019 Q${{ matrix.quarter }} archive assets
+        shell: bash
+        run: |
+          mkdir -p /tmp/mimit-quarter
+          gh release download mimit-archivi-2019 \
+            --repo ${{ github.repository }} \
+            --pattern "mimit_*_2019_Q${QUARTER}.tar.gz" \
+            --dir /tmp/mimit-quarter --clobber
+          python - <<'PY'
+          import pathlib,hashlib,json,os
+          q=int(os.environ['QUARTER'])
+          m=json.loads(pathlib.Path('01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json').read_text())
+          selected=[a for a in m['assets'] if a['year']==2019 and a['quarter']==q]
+          assert {a['kind'] for a in selected}=={'prezzi','anagrafica'}
+          for a in selected:
+              p=pathlib.Path('/tmp/mimit-quarter')/a['name']
+              with p.open('rb') as fd: sha=hashlib.file_digest(fd,'sha256').hexdigest()
+              assert sha==a['sha256'] and p.stat().st_size==a['size_bytes'],a['name']
+              print("VERIFIED_ORIGINAL",a['name'],sha)
+          PY
+      - name: Full source QA and exact-date price/registry join
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py \
+            --anagrafica "/tmp/mimit-quarter/mimit_anagrafica_2019_Q${QUARTER}.tar.gz" \
+            --prezzi "/tmp/mimit-quarter/mimit_prezzi_2019_Q${QUARTER}.tar.gz" \
+            --output "/tmp/mimit-quarter/joint_2019_Q${QUARTER}_profile.json"
+      - name: Stage each verified quarter separately for review
+        shell: bash
+        run: |
+          set -eu
+          BRANCH="stage/mimit-s04-2019-Q${QUARTER}-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          mkdir -p 01-data-collection/fuel-market/mimit-station-registry/processed
+          cp "/tmp/mimit-quarter/joint_2019_Q${QUARTER}_profile.json" \
+            "01-data-collection/fuel-market/mimit-station-registry/processed/2019_Q${QUARTER}_price_registry_join.json"
+          git add "01-data-collection/fuel-market/mimit-station-registry/processed/2019_Q${QUARTER}_price_registry_join.json"
+          git commit -m "data(mimit): stage original 2019 Q${QUARTER} joint source quality evidence"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "REVIEW_BRANCH=$BRANCH"
