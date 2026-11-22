@@ -1,0 +1,220 @@
+name: EU Weekly Oil Bulletin full historical S09 source and SQL validation
+on:
+  push:
+    branches: [work/eu-oil-bulletin-full-history-s09]
+    paths:
+      - ".github/workflows/eu-bulletin-full-history-s09.yml"
+      - "01-data-collection/fuel-market/eu-oil-bulletin/*.py"
+      - "01-data-collection/database/schema/015_eu_oil_bulletin_prices.sql"
+      - "01-data-collection/database/schema/016_eu_oil_bulletin_road_fuels_view.sql"
+  workflow_dispatch:
+concurrency:
+  group: eu-bulletin-s09-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  original-source-to-real-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Unit tests with synthetic original worksheets and tax anomaly
+        run: |
+          python -m pip install "openpyxl==3.1.5"
+          python -m unittest discover -s 01-data-collection/fuel-market/eu-oil-bulletin -p "test_*.py" -v
+      - name: Acquire entire official original 2005–current EC XLSX
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p 01-data-collection/fuel-market/eu-oil-bulletin/raw
+          raw="01-data-collection/fuel-market/eu-oil-bulletin/raw/ec_weekly_oil_bulletin_history_2026-11-22.xlsx"
+          if [[ ! -f "$raw" ]]; then
+            curl --http1.1 --fail --location --retry 4 --retry-all-errors \
+              --connect-timeout 20 --max-time 180 \
+              "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx" -o "$raw"
+          fi
+          sha256sum "$raw"
+      - name: Full source QA, exact replay of 2005–2026 price and FX matrices
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py
+          python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py --output /tmp/eu-replay
+          for name in eu_oil_bulletin_prices_all.csv eu_oil_bulletin_exchange_rates_all.csv validation_report.json; do
+            cmp "01-data-collection/fuel-market/eu-oil-bulletin/processed/$name" "/tmp/eu-replay/$name"
+          done
+          python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py
+      - name: Install ODBC driver 18 and pyodbc
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install pyodbc
+      - name: Launch isolated SQL Server 2022
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name eu-wds-sql --publish 1433:1433 --env ACCEPT_EULA=Y \
+            --env "MSSQL_SA_PASSWORD=$PW" mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize isolated test database
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};"
+              "SERVER=127.0.0.1,1433;DATABASE=master;UID=sa;"
+              f"PWD={os.environ['WDS_DB_PASSWORD']};Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(60):
+              try:
+                  conn=pyodbc.connect(cs,autocommit=True,timeout=3)
+                  if conn.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      conn.execute("CREATE DATABASE WDS_Integration_Test")
+                  conn.close()
+                  print("SQL_SERVER_READY")
+                  break
+              except pyodbc.Error:
+                  if i==59: raise
+                  time.sleep(3)
+          PY
+      - name: Integrate real MASE national monthly and weekly original observations
+        run: |
+          python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --apply
+          python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.py --apply
+      - name: EU source complete exact SQL import, reimport and read-only check
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py \
+            --apply --audit-output /tmp/eu-first-sql.json
+          python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py \
+            --apply --audit-output /tmp/eu-repeat-sql.json
+          python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py --check
+      - name: Full cross-agency SQL, tax flags, rollback and evidence
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,sys
+          from pathlib import Path
+          sys.path.insert(0,"01-data-collection/fuel-market/eu-oil-bulletin")
+          from load_bulletin_sqlserver import connect,validated_rows,verify,SOURCE_ID
+          root=Path("01-data-collection/fuel-market/eu-oil-bulletin")
+          qa=json.loads((root/"processed/validation_report.json").read_text())
+          first=json.loads(Path("/tmp/eu-first-sql.json").read_text())
+          repeat=json.loads(Path("/tmp/eu-repeat-sql.json").read_text())
+          assert first["sql_price_rows"]==qa["source_price_rows_normalized"]
+          assert first["sql_fx_reference_rows"]==qa["source_fx_reference_rows_normalized"]
+          assert repeat["inserted_price_rows"]==0 and repeat["inserted_fx_rows"]==0
+          assert repeat["unchanged_price_rows"]==first["sql_price_rows"]
+          assert repeat["unchanged_fx_rows"]==first["sql_fx_reference_rows"]
+          prices,fx,_=validated_rows()
+          con=connect()
+          try:
+              cur=con.cursor()
+              cur.execute("SELECT geography_code, COUNT(*) FROM wds.eu_oil_bulletin_prices WHERE source_id=? GROUP BY geography_code", SOURCE_ID)
+              countries=dict(cur.fetchall())
+              assert len(countries)==30
+              for c in ("IT","DE","FR","ES","EU","EUR"):
+                  assert countries.get(c,0)>1000, c
+              cur.execute("""SELECT COUNT(*) FROM wds.v_eu_oil_bulletin_road_fuels AS eu
+                JOIN wds.fuel_prices AS mase
+                  ON mase.period_start=eu.period_start
+                 AND mase.country_code='IT'
+                 AND mase.source_id='FUEL_MARKET__MASE_WEEKLY_PRICES'
+                 AND mase.frequency='week'
+                 AND ((eu.product_code='euro95' AND mase.fuel_type='petrol')
+                   OR (eu.product_code='diesel' AND mase.fuel_type='diesel'))
+                WHERE eu.source_id=? AND eu.geography_code='IT'
+                  AND eu.with_tax_eur_l IS NOT NULL""",SOURCE_ID)
+              mase_matches=int(cur.fetchone()[0])
+              assert mase_matches>200, mase_matches
+              cur.execute("""SELECT COUNT(*) FROM wds.eu_oil_bulletin_prices
+                  WHERE source_id=? AND quality_status='suspect_tax_inversion'""",SOURCE_ID)
+              anomaly_rows=int(cur.fetchone()[0])
+              assert anomaly_rows==qa["anomaly_price_rows_flagged_and_excluded_from_derived_tax_spreads"]
+              cur.execute("""UPDATE TOP (1) wds.eu_oil_bulletin_prices
+                  SET price_per_original_unit=price_per_original_unit+0.001
+                  WHERE source_id=?""",SOURCE_ID)
+              try:
+                  verify(cur,prices,fx)
+              except ValueError as error:
+                  assert "differs" in str(error),str(error)
+                  print("ORIGINAL_PRICE_CONFLICT_DETECTED",error)
+              else:
+                  raise AssertionError("Original SQL price corruption was not caught")
+              finally:
+                  con.rollback()
+              audit=verify(con.cursor(),prices,fx)
+              evidence={
+                 "s09_ci_run_id":int(__import__("os").environ["GITHUB_RUN_ID"]),
+                 "snapshot_date":qa["snapshot_acquired_on"],
+                 "original_sha256":qa["source_sha256"],
+                 "original_source_first":qa["first_price_date"],
+                 "original_source_last":qa["last_price_date"],
+                 "original_weeks":qa["weeks_observed"],
+                 "full_eu_geographies":len(countries),
+                 "sql_real_price_rows":audit["sql_price_rows"],
+                 "sql_real_fx_reference_rows":audit["sql_fx_reference_rows"],
+                 "sql_road_fuel_view_rows":audit["sql_road_fuel_view_rows"],
+                 "mase_weekly_italy_joined_rows":mase_matches,
+                 "source_missing_cells":qa["missing_price_cells_count"],
+                 "source_zero_prices":qa["zero_price_cells"],
+                 "source_tax_inversions":qa["unexpected_negative_tax_spread_count"],
+                 "source_flagged_tax_inversion_rows":anomaly_rows,
+                 "source_snapshot_fks_verified":True,
+                 "all_sql_rows_compared_to_raw_exactly":True,
+                 "repeated_insert_price_rows":0,
+                 "repeated_insert_fx_rows":0,
+                 "corruption_detected_rollback_checked":True,
+                 "persistent_db_deployed":False,
+                 "additional_vat_excise_consumption_sheets_retained_raw_only":True
+              }
+              (root/"processed/sql_integration_evidence.json").write_text(json.dumps(evidence,indent=2)+"\n")
+              print("SOURCE_EU_BULLETIN_S09_EVIDENCE",json.dumps(evidence))
+          finally:
+              con.close()
+          PY
+      - name: Commit immutable source, QA, full history and real SQL proof to branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/eu-oil-bulletin/raw/ec_weekly_oil_bulletin_history_2026-11-22.xlsx
+          git add 01-data-collection/fuel-market/eu-oil-bulletin/processed/
+          if git diff --cached --quiet; then
+            echo "Source and proof already committed"
+          else
+            git commit -m "data(eu): retain complete official Oil Bulletin history with QA and SQL audit"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: eu-bulletin-real-source-sql
+          path: |
+            /tmp/eu-first-sql.json
+            /tmp/eu-repeat-sql.json
+            01-data-collection/fuel-market/eu-oil-bulletin/processed/sql_integration_evidence.json
+          retention-days: 30
+      - name: SQL Server diagnostics on failure
+        if: failure()
+        run: docker logs --tail 90 eu-wds-sql || true

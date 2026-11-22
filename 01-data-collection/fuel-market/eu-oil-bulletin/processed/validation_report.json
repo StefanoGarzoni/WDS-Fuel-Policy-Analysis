@@ -1,0 +1,1979 @@
+{
+  "stage": "S06 source normalization, S07–S09 require real SQL verification",
+  "source_id": "FUEL_MARKET__EU_OIL_BULLETIN",
+  "official_source_page": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+  "original_download_url": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+  "original_filename": "ec_weekly_oil_bulletin_history_2026-11-22.xlsx",
+  "snapshot_acquired_on": "2026-11-22",
+  "source_sha256": "d03df345caa9b7ddad9a70b4fccf81b658dd7122fa55f61b49f6637e968f70d5",
+  "research_lower_bound": "1970-01-01",
+  "original_workbook_sheets": [
+    "Prices with taxes",
+    "Prices wo taxes",
+    "Consumption",
+    "VAT",
+    "Excise duties",
+    "Excise duties - components",
+    "Other Indirect Taxes"
+  ],
+  "additional_sheets_retained_unprocessed_for_other_logical_datasets": [
+    "Consumption",
+    "VAT",
+    "Excise duties",
+    "Excise duties - components",
+    "Other Indirect Taxes"
+  ],
+  "price_sheets_normalized": [
+    "Prices with taxes",
+    "Prices wo taxes"
+  ],
+  "country_or_aggregate_codes": [
+    "AT",
+    "BE",
+    "BG",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "EU",
+    "EUR",
+    "FI",
+    "FR",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "UK"
+  ],
+  "price_products": [
+    "euro95",
+    "diesel",
+    "heating_oil",
+    "fuel_oil_1",
+    "fuel_oil_2",
+    "LPG"
+  ],
+  "first_price_date": "2005-01-03",
+  "last_price_date": "2026-11-16",
+  "weeks_observed": 1093,
+  "missing_week_intervals": [
+    {
+      "previous": "2005-03-21",
+      "next": "2005-04-04",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2005-10-24",
+      "next": "2005-11-07",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2005-12-19",
+      "next": "2006-01-09",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2006-04-10",
+      "next": "2006-04-24",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2006-12-18",
+      "next": "2007-01-08",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2007-04-02",
+      "next": "2007-04-16",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2007-12-17",
+      "next": "2008-01-07",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2008-03-17",
+      "next": "2008-03-31",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2008-12-15",
+      "next": "2009-01-05",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2009-04-06",
+      "next": "2009-04-20",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2009-12-21",
+      "next": "2010-01-04",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2010-03-29",
+      "next": "2010-04-12",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2010-10-25",
+      "next": "2010-11-08",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2010-12-20",
+      "next": "2011-01-03",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2011-04-18",
+      "next": "2011-05-02",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2011-08-08",
+      "next": "2011-08-22",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2011-12-19",
+      "next": "2012-01-09",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2012-04-02",
+      "next": "2012-04-16",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2012-12-17",
+      "next": "2013-01-07",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2013-12-16",
+      "next": "2014-01-06",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2014-04-14",
+      "next": "2014-04-28",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2014-12-15",
+      "next": "2015-01-05",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2015-03-30",
+      "next": "2015-04-13",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2015-12-14",
+      "next": "2016-01-04",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2016-03-21",
+      "next": "2016-04-04",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2016-12-19",
+      "next": "2017-01-02",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2017-04-10",
+      "next": "2017-04-24",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2017-12-18",
+      "next": "2018-01-01",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2018-03-26",
+      "next": "2018-04-09",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2018-12-17",
+      "next": "2019-01-07",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2019-04-15",
+      "next": "2019-04-29",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2019-12-16",
+      "next": "2020-01-06",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2020-04-06",
+      "next": "2020-04-20",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2020-12-21",
+      "next": "2021-01-11",
+      "missing_weeks": 2
+    },
+    {
+      "previous": "2021-03-29",
+      "next": "2021-04-12",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2021-12-20",
+      "next": "2022-01-03",
+      "missing_weeks": 1
+    },
+    {
+      "previous": "2022-04-11",
+      "next": "2022-04-25",
+      "missing_weeks": 1
+    }
+  ],
+  "missing_weeks_total": 49,
+  "source_price_rows_normalized": 288711,
+  "source_fx_reference_rows_normalized": 30754,
+  "price_rows_by_tax_status": {
+    "with_tax": 144355,
+    "without_tax": 144356
+  },
+  "price_rows_by_product_tax": [
+    {
+      "tax": "with_tax",
+      "product": "LPG",
+      "rows": 22235
+    },
+    {
+      "tax": "with_tax",
+      "product": "diesel",
+      "rows": 31765
+    },
+    {
+      "tax": "with_tax",
+      "product": "euro95",
+      "rows": 31764
+    },
+    {
+      "tax": "with_tax",
+      "product": "fuel_oil_1",
+      "rows": 22177
+    },
+    {
+      "tax": "with_tax",
+      "product": "fuel_oil_2",
+      "rows": 6020
+    },
+    {
+      "tax": "with_tax",
+      "product": "heating_oil",
+      "rows": 30394
+    },
+    {
+      "tax": "without_tax",
+      "product": "LPG",
+      "rows": 22235
+    },
+    {
+      "tax": "without_tax",
+      "product": "diesel",
+      "rows": 31765
+    },
+    {
+      "tax": "without_tax",
+      "product": "euro95",
+      "rows": 31765
+    },
+    {
+      "tax": "without_tax",
+      "product": "fuel_oil_1",
+      "rows": 22177
+    },
+    {
+      "tax": "without_tax",
+      "product": "fuel_oil_2",
+      "rows": 6020
+    },
+    {
+      "tax": "without_tax",
+      "product": "heating_oil",
+      "rows": 30394
+    }
+  ],
+  "price_rows_by_geography": {
+    "AT": 8532,
+    "BE": 10920,
+    "BG": 7588,
+    "CY": 8930,
+    "CZ": 10600,
+    "DE": 9236,
+    "DK": 8712,
+    "EE": 8806,
+    "ES": 10919,
+    "EU": 13116,
+    "EUR": 12040,
+    "FI": 7018,
+    "FR": 11226,
+    "GR": 8546,
+    "HR": 6750,
+    "HU": 10930,
+    "IE": 8702,
+    "IT": 10920,
+    "LT": 10874,
+    "LU": 8812,
+    "LV": 9218,
+    "MT": 7242,
+    "NL": 10154,
+    "PL": 13116,
+    "PT": 10930,
+    "RO": 9460,
+    "SE": 8744,
+    "SI": 10224,
+    "SK": 11410,
+    "UK": 5036
+  },
+  "source_rate_rows_by_geography": {
+    "BG": 1890,
+    "CY": 2186,
+    "CZ": 2184,
+    "DK": 2186,
+    "EE": 2184,
+    "HR": 1350,
+    "HU": 2186,
+    "LT": 2186,
+    "LV": 2186,
+    "PL": 2186,
+    "RO": 1892,
+    "SE": 2186,
+    "SI": 2186,
+    "SK": 2186,
+    "UK": 1580
+  },
+  "missing_price_cells_count": 104769,
+  "missing_price_cells_by_geography_tax_product": [
+    {
+      "tax": "with_tax",
+      "geography": "AT",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "AT",
+      "product": "diesel",
+      "missing": 2
+    },
+    {
+      "tax": "with_tax",
+      "geography": "AT",
+      "product": "euro95",
+      "missing": 2
+    },
+    {
+      "tax": "with_tax",
+      "geography": "AT",
+      "product": "fuel_oil_1",
+      "missing": 100
+    },
+    {
+      "tax": "with_tax",
+      "geography": "AT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "AT",
+      "product": "heating_oil",
+      "missing": 2
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BE",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BE",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BE",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BE",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BE",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BG",
+      "product": "LPG",
+      "missing": 148
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BG",
+      "product": "diesel",
+      "missing": 148
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BG",
+      "product": "euro95",
+      "missing": 148
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BG",
+      "product": "fuel_oil_1",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BG",
+      "product": "fuel_oil_2",
+      "missing": 894
+    },
+    {
+      "tax": "with_tax",
+      "geography": "BG",
+      "product": "heating_oil",
+      "missing": 333
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CY",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CY",
+      "product": "fuel_oil_1",
+      "missing": 117
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CY",
+      "product": "fuel_oil_2",
+      "missing": 883
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CZ",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CZ",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CZ",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CZ",
+      "product": "fuel_oil_1",
+      "missing": 354
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CZ",
+      "product": "fuel_oil_2",
+      "missing": 900
+    },
+    {
+      "tax": "with_tax",
+      "geography": "CZ",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "DE",
+      "product": "fuel_oil_1",
+      "missing": 847
+    },
+    {
+      "tax": "with_tax",
+      "geography": "DE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "DK",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "DK",
+      "product": "fuel_oil_1",
+      "missing": 16
+    },
+    {
+      "tax": "with_tax",
+      "geography": "DK",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EE",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EE",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EE",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EE",
+      "product": "fuel_oil_1",
+      "missing": 1058
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EE",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "ES",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "ES",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "ES",
+      "product": "euro95",
+      "missing": 2
+    },
+    {
+      "tax": "with_tax",
+      "geography": "ES",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "ES",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "ES",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "EUR",
+      "product": "fuel_oil_2",
+      "missing": 538
+    },
+    {
+      "tax": "with_tax",
+      "geography": "FI",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "FI",
+      "product": "fuel_oil_1",
+      "missing": 863
+    },
+    {
+      "tax": "with_tax",
+      "geography": "FI",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "FR",
+      "product": "fuel_oil_1",
+      "missing": 98
+    },
+    {
+      "tax": "with_tax",
+      "geography": "FR",
+      "product": "fuel_oil_2",
+      "missing": 847
+    },
+    {
+      "tax": "with_tax",
+      "geography": "GR",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "GR",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "GR",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "GR",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "GR",
+      "product": "fuel_oil_2",
+      "missing": 957
+    },
+    {
+      "tax": "with_tax",
+      "geography": "GR",
+      "product": "heating_oil",
+      "missing": 232
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HR",
+      "product": "LPG",
+      "missing": 418
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HR",
+      "product": "diesel",
+      "missing": 418
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HR",
+      "product": "euro95",
+      "missing": 418
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HR",
+      "product": "fuel_oil_1",
+      "missing": 418
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HR",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HR",
+      "product": "heating_oil",
+      "missing": 418
+    },
+    {
+      "tax": "with_tax",
+      "geography": "HU",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IE",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IE",
+      "product": "fuel_oil_1",
+      "missing": 21
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IT",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IT",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IT",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IT",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "IT",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "LT",
+      "product": "fuel_oil_1",
+      "missing": 1039
+    },
+    {
+      "tax": "with_tax",
+      "geography": "LT",
+      "product": "fuel_oil_2",
+      "missing": 82
+    },
+    {
+      "tax": "with_tax",
+      "geography": "LU",
+      "product": "fuel_oil_1",
+      "missing": 1059
+    },
+    {
+      "tax": "with_tax",
+      "geography": "LU",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "LV",
+      "product": "fuel_oil_1",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "LV",
+      "product": "fuel_oil_2",
+      "missing": 856
+    },
+    {
+      "tax": "with_tax",
+      "geography": "MT",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "MT",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "MT",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "MT",
+      "product": "fuel_oil_1",
+      "missing": 748
+    },
+    {
+      "tax": "with_tax",
+      "geography": "MT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "MT",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "with_tax",
+      "geography": "NL",
+      "product": "fuel_oil_1",
+      "missing": 194
+    },
+    {
+      "tax": "with_tax",
+      "geography": "NL",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "NL",
+      "product": "heating_oil",
+      "missing": 194
+    },
+    {
+      "tax": "with_tax",
+      "geography": "PT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "RO",
+      "product": "LPG",
+      "missing": 147
+    },
+    {
+      "tax": "with_tax",
+      "geography": "RO",
+      "product": "diesel",
+      "missing": 147
+    },
+    {
+      "tax": "with_tax",
+      "geography": "RO",
+      "product": "euro95",
+      "missing": 147
+    },
+    {
+      "tax": "with_tax",
+      "geography": "RO",
+      "product": "fuel_oil_1",
+      "missing": 147
+    },
+    {
+      "tax": "with_tax",
+      "geography": "RO",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "RO",
+      "product": "heating_oil",
+      "missing": 147
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SE",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SI",
+      "product": "fuel_oil_1",
+      "missing": 353
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SI",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SK",
+      "product": "fuel_oil_1",
+      "missing": 46
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SK",
+      "product": "fuel_oil_2",
+      "missing": 46
+    },
+    {
+      "tax": "with_tax",
+      "geography": "SK",
+      "product": "heating_oil",
+      "missing": 761
+    },
+    {
+      "tax": "with_tax",
+      "geography": "UK",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "UK",
+      "product": "diesel",
+      "missing": 303
+    },
+    {
+      "tax": "with_tax",
+      "geography": "UK",
+      "product": "euro95",
+      "missing": 303
+    },
+    {
+      "tax": "with_tax",
+      "geography": "UK",
+      "product": "fuel_oil_1",
+      "missing": 945
+    },
+    {
+      "tax": "with_tax",
+      "geography": "UK",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "with_tax",
+      "geography": "UK",
+      "product": "heating_oil",
+      "missing": 303
+    },
+    {
+      "tax": "without_tax",
+      "geography": "AT",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "AT",
+      "product": "diesel",
+      "missing": 2
+    },
+    {
+      "tax": "without_tax",
+      "geography": "AT",
+      "product": "euro95",
+      "missing": 2
+    },
+    {
+      "tax": "without_tax",
+      "geography": "AT",
+      "product": "fuel_oil_1",
+      "missing": 100
+    },
+    {
+      "tax": "without_tax",
+      "geography": "AT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "AT",
+      "product": "heating_oil",
+      "missing": 2
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BE",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BE",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BE",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BE",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BE",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BG",
+      "product": "LPG",
+      "missing": 148
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BG",
+      "product": "diesel",
+      "missing": 148
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BG",
+      "product": "euro95",
+      "missing": 148
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BG",
+      "product": "fuel_oil_1",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BG",
+      "product": "fuel_oil_2",
+      "missing": 894
+    },
+    {
+      "tax": "without_tax",
+      "geography": "BG",
+      "product": "heating_oil",
+      "missing": 333
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CY",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CY",
+      "product": "fuel_oil_1",
+      "missing": 117
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CY",
+      "product": "fuel_oil_2",
+      "missing": 883
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CZ",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CZ",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CZ",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CZ",
+      "product": "fuel_oil_1",
+      "missing": 354
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CZ",
+      "product": "fuel_oil_2",
+      "missing": 900
+    },
+    {
+      "tax": "without_tax",
+      "geography": "CZ",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "DE",
+      "product": "fuel_oil_1",
+      "missing": 847
+    },
+    {
+      "tax": "without_tax",
+      "geography": "DE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "DK",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "DK",
+      "product": "fuel_oil_1",
+      "missing": 16
+    },
+    {
+      "tax": "without_tax",
+      "geography": "DK",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EE",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EE",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EE",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EE",
+      "product": "fuel_oil_1",
+      "missing": 1058
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EE",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "ES",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "ES",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "ES",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "ES",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "ES",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "ES",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "EUR",
+      "product": "fuel_oil_2",
+      "missing": 538
+    },
+    {
+      "tax": "without_tax",
+      "geography": "FI",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "FI",
+      "product": "fuel_oil_1",
+      "missing": 863
+    },
+    {
+      "tax": "without_tax",
+      "geography": "FI",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "FR",
+      "product": "fuel_oil_1",
+      "missing": 98
+    },
+    {
+      "tax": "without_tax",
+      "geography": "FR",
+      "product": "fuel_oil_2",
+      "missing": 847
+    },
+    {
+      "tax": "without_tax",
+      "geography": "GR",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "GR",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "GR",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "GR",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "GR",
+      "product": "fuel_oil_2",
+      "missing": 957
+    },
+    {
+      "tax": "without_tax",
+      "geography": "GR",
+      "product": "heating_oil",
+      "missing": 232
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HR",
+      "product": "LPG",
+      "missing": 418
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HR",
+      "product": "diesel",
+      "missing": 418
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HR",
+      "product": "euro95",
+      "missing": 418
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HR",
+      "product": "fuel_oil_1",
+      "missing": 418
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HR",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HR",
+      "product": "heating_oil",
+      "missing": 418
+    },
+    {
+      "tax": "without_tax",
+      "geography": "HU",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IE",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IE",
+      "product": "fuel_oil_1",
+      "missing": 21
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IT",
+      "product": "LPG",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IT",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IT",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IT",
+      "product": "fuel_oil_1",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "IT",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "LT",
+      "product": "fuel_oil_1",
+      "missing": 1039
+    },
+    {
+      "tax": "without_tax",
+      "geography": "LT",
+      "product": "fuel_oil_2",
+      "missing": 82
+    },
+    {
+      "tax": "without_tax",
+      "geography": "LU",
+      "product": "fuel_oil_1",
+      "missing": 1059
+    },
+    {
+      "tax": "without_tax",
+      "geography": "LU",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "LV",
+      "product": "fuel_oil_1",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "LV",
+      "product": "fuel_oil_2",
+      "missing": 856
+    },
+    {
+      "tax": "without_tax",
+      "geography": "MT",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "MT",
+      "product": "diesel",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "MT",
+      "product": "euro95",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "MT",
+      "product": "fuel_oil_1",
+      "missing": 748
+    },
+    {
+      "tax": "without_tax",
+      "geography": "MT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "MT",
+      "product": "heating_oil",
+      "missing": 1
+    },
+    {
+      "tax": "without_tax",
+      "geography": "NL",
+      "product": "fuel_oil_1",
+      "missing": 194
+    },
+    {
+      "tax": "without_tax",
+      "geography": "NL",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "NL",
+      "product": "heating_oil",
+      "missing": 194
+    },
+    {
+      "tax": "without_tax",
+      "geography": "PT",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "RO",
+      "product": "LPG",
+      "missing": 147
+    },
+    {
+      "tax": "without_tax",
+      "geography": "RO",
+      "product": "diesel",
+      "missing": 147
+    },
+    {
+      "tax": "without_tax",
+      "geography": "RO",
+      "product": "euro95",
+      "missing": 147
+    },
+    {
+      "tax": "without_tax",
+      "geography": "RO",
+      "product": "fuel_oil_1",
+      "missing": 147
+    },
+    {
+      "tax": "without_tax",
+      "geography": "RO",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "RO",
+      "product": "heating_oil",
+      "missing": 147
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SE",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SE",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SI",
+      "product": "fuel_oil_1",
+      "missing": 353
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SI",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SK",
+      "product": "fuel_oil_1",
+      "missing": 46
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SK",
+      "product": "fuel_oil_2",
+      "missing": 46
+    },
+    {
+      "tax": "without_tax",
+      "geography": "SK",
+      "product": "heating_oil",
+      "missing": 761
+    },
+    {
+      "tax": "without_tax",
+      "geography": "UK",
+      "product": "LPG",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "UK",
+      "product": "diesel",
+      "missing": 303
+    },
+    {
+      "tax": "without_tax",
+      "geography": "UK",
+      "product": "euro95",
+      "missing": 303
+    },
+    {
+      "tax": "without_tax",
+      "geography": "UK",
+      "product": "fuel_oil_1",
+      "missing": 945
+    },
+    {
+      "tax": "without_tax",
+      "geography": "UK",
+      "product": "fuel_oil_2",
+      "missing": 1093
+    },
+    {
+      "tax": "without_tax",
+      "geography": "UK",
+      "product": "heating_oil",
+      "missing": 303
+    }
+  ],
+  "zero_price_cells": 4,
+  "positive_price_cells": 288707,
+  "paired_taxed_and_untaxed_observations": 144355,
+  "unexpected_negative_tax_spread_count": 43,
+  "anomaly_price_rows_flagged_and_excluded_from_derived_tax_spreads": 86,
+  "unexpected_negative_tax_spreads_all": [
+    {
+      "date": "2026-11-16",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "562.7883368770357",
+      "without_tax": "569.1112305172564"
+    },
+    {
+      "date": "2026-11-09",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "590.1734146760418",
+      "without_tax": "597.4996889306987"
+    },
+    {
+      "date": "2026-11-02",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "696.2807052475757",
+      "without_tax": "707.8755160076214"
+    },
+    {
+      "date": "2026-10-26",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "660.2282240558937",
+      "without_tax": "670.3619601253462"
+    },
+    {
+      "date": "2026-10-19",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "658.6928002393258",
+      "without_tax": "668.6500397362769"
+    },
+    {
+      "date": "2026-10-12",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "630.7620139197729",
+      "without_tax": "639.6770216276849"
+    },
+    {
+      "date": "2026-10-05",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "606.7207687485551",
+      "without_tax": "614.676472144331"
+    },
+    {
+      "date": "2026-09-28",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "608.8750559041906",
+      "without_tax": "616.8915313667198"
+    },
+    {
+      "date": "2026-09-21",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "597.2929446852697",
+      "without_tax": "604.7842904342207"
+    },
+    {
+      "date": "2026-09-14",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "578.4701170179737",
+      "without_tax": "585.1849688057893"
+    },
+    {
+      "date": "2026-09-07",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "570.5353961193824",
+      "without_tax": "576.8240152299211"
+    },
+    {
+      "date": "2026-08-31",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "530.9607341530043",
+      "without_tax": "535.7682250574816"
+    },
+    {
+      "date": "2026-08-24",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "576.3154347030134",
+      "without_tax": "582.8206501573814"
+    },
+    {
+      "date": "2026-08-17",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "534.5447853998979",
+      "without_tax": "539.412005364045"
+    },
+    {
+      "date": "2026-08-10",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "507.38862819611103",
+      "without_tax": "511.1684847920979"
+    },
+    {
+      "date": "2026-08-03",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "540.5538892195578",
+      "without_tax": "545.6447774339942"
+    },
+    {
+      "date": "2026-07-27",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "573.1547008049312",
+      "without_tax": "579.589018935076"
+    },
+    {
+      "date": "2026-07-20",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "531.192931435112",
+      "without_tax": "536.0242175828961"
+    },
+    {
+      "date": "2026-07-13",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "491.66551909560405",
+      "without_tax": "494.92184870504974"
+    },
+    {
+      "date": "2026-07-06",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "469.64434055429047",
+      "without_tax": "471.90796512120613"
+    },
+    {
+      "date": "2026-06-29",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "490.0113355640973",
+      "without_tax": "493.0671586472355"
+    },
+    {
+      "date": "2026-06-22",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "501.0267707864064",
+      "without_tax": "504.44030447802135"
+    },
+    {
+      "date": "2026-06-15",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "574.1999758231589",
+      "without_tax": "580.3893860888679"
+    },
+    {
+      "date": "2026-06-08",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "594.6198004709936",
+      "without_tax": "601.5930536223543"
+    },
+    {
+      "date": "2026-06-01",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "607.5711538272285",
+      "without_tax": "615.0148177598006"
+    },
+    {
+      "date": "2026-05-25",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "663.7123540693619",
+      "without_tax": "673.3558160944699"
+    },
+    {
+      "date": "2026-05-18",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "659.783325454829",
+      "without_tax": "669.3108634076234"
+    },
+    {
+      "date": "2026-05-11",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "656.0545400376708",
+      "without_tax": "665.419100532814"
+    },
+    {
+      "date": "2026-05-04",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "631.7155867399571",
+      "without_tax": "640.194724709756"
+    },
+    {
+      "date": "2026-04-27",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "595.0769976440871",
+      "without_tax": "602.075782556002"
+    },
+    {
+      "date": "2026-04-20",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "588.0934222581129",
+      "without_tax": "594.7778126653358"
+    },
+    {
+      "date": "2026-04-13",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "631.1969303524949",
+      "without_tax": "639.6455121733363"
+    },
+    {
+      "date": "2026-04-06",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "659.7575745293888",
+      "without_tax": "669.401985578343"
+    },
+    {
+      "date": "2026-03-30",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "642.2486708434743",
+      "without_tax": "651.257751996404"
+    },
+    {
+      "date": "2026-03-23",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "665.8626780486771",
+      "without_tax": "675.5237186972207"
+    },
+    {
+      "date": "2026-03-16",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "626.3769287394243",
+      "without_tax": "634.6903405308448"
+    },
+    {
+      "date": "2026-03-09",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "544.6015433988316",
+      "without_tax": "549.7576747416416"
+    },
+    {
+      "date": "2026-03-02",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "442.28334289131385",
+      "without_tax": "443.3097323433178"
+    },
+    {
+      "date": "2026-02-23",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "428.75693757885006",
+      "without_tax": "429.1517768756992"
+    },
+    {
+      "date": "2026-02-16",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "422.57373432995786",
+      "without_tax": "422.7005077318319"
+    },
+    {
+      "date": "2026-02-09",
+      "geography": "EU",
+      "product": "fuel_oil_2",
+      "with_tax": "420.3998229020504",
+      "without_tax": "420.44669698798225"
+    },
+    {
+      "date": "2025-05-26",
+      "geography": "IE",
+      "product": "fuel_oil_1",
+      "with_tax": "657.62",
+      "without_tax": "738.88"
+    },
+    {
+      "date": "2024-06-10",
+      "geography": "BE",
+      "product": "fuel_oil_1",
+      "with_tax": "461.53",
+      "without_tax": "576.28"
+    }
+  ],
+  "preserved_original_price_precision": true,
+  "source_values_changed": false,
+  "imputed_periods": 0,
+  "unit_rule": "EUR per original 1000 litres or EUR per tonne. Do NOT mix units; derived EUR/l only for volume products.",
+  "exchange_rate_semantics": "Source FX columns retained verbatim without inferring quote direction",
+  "time_availability_warning": "Observation week start not necessarily actual public availability; source bulletin delivered Thursdays"
+}

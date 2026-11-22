@@ -13,6 +13,10 @@ erDiagram
     DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : "has versions"
     DATA_SOURCES ||--o{ FUEL_PRICES : "identifies source"
     SOURCE_SNAPSHOTS ||--o{ FUEL_PRICES : "sourced from"
+    DATA_SOURCES ||--o{ EU_OIL_BULLETIN_PRICES : "identifies EC price history"
+    SOURCE_SNAPSHOTS ||--o{ EU_OIL_BULLETIN_PRICES : "original EC price XLSX"
+    DATA_SOURCES ||--o{ EU_OIL_BULLETIN_FX : "identifies EC FX references"
+    SOURCE_SNAPSHOTS ||--o{ EU_OIL_BULLETIN_FX : "original EC FX columns"
     DATA_SOURCES ||--o{ EXCHANGE_RATES : "identifies ECB historical source"
     SOURCE_SNAPSHOTS ||--o{ EXCHANGE_RATES : "original ECB historical ZIP"
     DATA_SOURCES ||--o{ OIL_MARKET_PRICES : "identifies EIA oil price source"
@@ -87,6 +91,30 @@ erDiagram
         varchar source_quote_text
         decimal price_per_unit
     }
+    EU_OIL_BULLETIN_PRICES {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        date period_start PK
+        varchar geography_code PK
+        varchar product_code PK
+        varchar tax_status PK
+        varchar original_unit
+        varchar source_header
+        int original_excel_row
+        varchar original_price_text
+        decimal price_per_original_unit
+        varchar quality_status
+    }
+    EU_OIL_BULLETIN_FX {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        date period_start PK
+        varchar geography_code PK
+        varchar source_price_sheet PK
+        varchar original_exchange_rate_text
+        decimal original_exchange_rate
+        int original_excel_row
+    }
     FUEL_PRICES {
         varchar source_id PK,FK
         char source_snapshot_sha256 FK
@@ -122,15 +150,27 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 - **Observed-day monthly mean:** `wds.v_brent_monthly`, [view 014](schema/014_brent_monthly_view.sql), **475** observed months, matched to **740** MASE monthly petrol/diesel facts.
 - **S08 checks:** second real-data SQL load **0** inserted and 9,132 unchanged, deliberate quote corruption rejected and transaction rolled back. The integration database is **ephemeral SQL Server 2022**, not a deployed permanent shared SQL Server.
 
+## European Commission Weekly Oil Bulletin — S09 real-data verification (2026-11-22)
+
+[Complete original-source certification](../fuel-market/eu-oil-bulletin/CERTIFICATION.md) · [successful SQL Server 2022 run #45064897959](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959). The official original price matrices contain **1,093** reported Monday weeks from **2005-01-03 through 2026-11-16**, **30** geography/aggregate codes, **6** petroleum products and both taxed/untaxed variants. The requested project acquisition floor remains **1970**, limited by genuine provider historical coverage.
+
+- **Canonical source price table:** `wds.eu_oil_bulletin_prices`, [schema 015](schema/015_eu_oil_bulletin_prices.sql), primary key source/period/geography/product/tax status with original XLSX source SHA-256 FK. **288,711** real price facts loaded and source-replayed row-by-row. Original source values retained even when suspect; quality flags record four zeros and 86 rows implicated in 43 tax-inversion pairs.
+- **Original FX reference table:** `wds.eu_oil_bulletin_fx_references`, same [schema 015](schema/015_eu_oil_bulletin_prices.sql). **30,754** source-exchange cells with original header/row and FK, not confused with independently quoted ECB rates.
+- **Road-fuel analytic view:** `wds.v_eu_oil_bulletin_road_fuels` ([view 016](schema/016_eu_oil_bulletin_road_fuels_view.sql)): **63,530** week × geography × petrol/diesel groups; EUR/1000L converted to EUR/L for valid quotes, with anomalous or zero source observations excluded from derived numeric values rather than deleted from base tables.
+- **Integration proof:** **2,122** original Italian weekly price facts matched to MASE weekly records in real SQL Server. Second EU import inserted **zero** price/FX rows; intentional changed original price was detected and rolled back. The CI database is **ephemeral**, not a permanent WDS deployment.
+- **Scope:** The original XLSX also includes Consumption, VAT, Excise and Other Indirect Tax tabs, retained unchanged. These distinct fiscal/demand logical datasets are **not** certified S09 in this weekly-price dataset.
+
 ## Table inventory
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
 | --- | --- | --- | --- | --- |
 | `wds.data_sources` | Stable source identity, PK `source_id` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.source_snapshots` | Raw snapshot ID, PK `(source_id, snapshot_sha256)` | All 45 | **DDL defined** ([001](schema/001_provenance.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
-| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly (2,946 verified rows); EU oil bulletin candidate | **DDL defined** ([002](schema/002_fuel_prices.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
+| `wds.fuel_prices` | National/aggregate pump prices, PK source + country + date + frequency + fuel + grade + service | MASE monthly/weekly (2,946 verified rows) | **DDL defined** ([002](schema/002_fuel_prices.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.v_fuel_prices_monthly` | Source-preserving monthly analytical view joining prices, source registry and snapshots | MASE monthly; later compatible sources | **DDL defined** ([004](schema/004_monthly_view.sql)) | **CI verified, ephemeral** ([CI run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759)); persistent DB not verified |
 | `wds.v_fuel_prices_weekly` | Source-preserving weekly view with original report date; no missing-week fill | MASE weekly, later EU bulletin | **DDL defined** ([005](schema/005_weekly_source_report_date.sql), [006](schema/006_weekly_view.sql)) | **CI verified, ephemeral** ([combined SQL run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)); persistent DB not verified |
+| `wds.eu_oil_bulletin_prices` / `wds.eu_oil_bulletin_fx_references` | Complete official EC original price/FX facts with source/period/geo/product/tax and price-sheet keys; immutable workbook FK | EU Weekly Oil Bulletin (**288,711 prices**, **30,754 source FX refs**) | **DDL defined** ([015](schema/015_eu_oil_bulletin_prices.sql)) | **Real-data CI verified, ephemeral** ([run #45064897959](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959)); persistent DB not verified |
+| `wds.v_eu_oil_bulletin_road_fuels` | Source-qualified observed prices and tax spreads (EUR/L) for valid petrol/diesel source values | EU Weekly Oil Bulletin + MASE weekly | **View DDL** ([016](schema/016_eu_oil_bulletin_road_fuels_view.sql)) | **Real-data CI verified** (63,530 row groups; 2,122 Italian matched MASE facts) |
 | `wds.refinery_capacity` | Annual country capacity, natural key source + country + year; **original workbook mismatch identified** | Concawe refinery map 2009–2025, source permission required | **Logical draft (S04); source unverified** ([discrepancies](../fuel-market/refinery-capacity/DISCREPANCIES.md)) | Not verified |
 | `wds.station_fuel_prices` | Daily station × fuel label × service snapshot; immutable archive provenance | MIMIT historical and daily station-price sources | **DDL designed and schema CI tested** ([007](schema/007_station_fuel_prices.sql)) | **Synthetic CI success** ([run #44908303611](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611)); **no historical archive loaded**, no persistent DB |
 | `wds.stations` | Persistent MIMIT station identity only; no timeless brand/location | MIMIT historical registry | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); no historic rows loaded |

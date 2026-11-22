@@ -22,6 +22,16 @@ The [complete EIA Brent certification](../fuel-market/brent-crude/CERTIFICATION.
 
 These SQL tables and views were tested against **real** source data in an **ephemeral SQL Server 2022 integration database**. No persistent/shared SQL database deployment is claimed. The project 1970 lower boundary remains source-limited; EIA spot Brent daily history begins 1987.
 
+## European Commission Weekly Oil Bulletin — full historical S09 SQL proof
+
+The [original-source certification](../fuel-market/eu-oil-bulletin/CERTIFICATION.md) and [SQL Server real-data CI #45064897959](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959) verify every actual EC consumer-price and ancillary exchange-rate reference cell from the 2026-11-22 frozen official XLSX. The certified price series covers **2005-01-03 to 2026-11-16**, with **1,093 observed Mondays, 30 source geographies/aggregates, six petroleum products, both tax variants**. The project floor **1970** remains source-limited.
+
+- [015_eu_oil_bulletin_prices.sql](schema/015_eu_oil_bulletin_prices.sql) defines `wds.eu_oil_bulletin_prices` (**288,711** source-backed facts) and `wds.eu_oil_bulletin_fx_references` (**30,754** independently preserved source FX reference facts). Source ID `FUEL_MARKET__EU_OIL_BULLETIN`, exact original XLSX snapshot FK, source/period/geography/product/tax-status keys; source units EUR/1000L vs EUR/tonne are explicit.
+- [016_eu_oil_bulletin_road_fuels_view.sql](schema/016_eu_oil_bulletin_road_fuels_view.sql) defines `wds.v_eu_oil_bulletin_road_fuels`, **63,530** source petrol/diesel week+geography+product groups. The view provides EUR/L only for positive non-suspect source rows; 43 gross-below-net pairs (86 flagged source rows) remain intact in base tables.
+- **2,122** original Italian weekly prices join corresponding real MASE weekly SQL facts; second EC import inserts **0** facts; deliberate price corruption was detected and rolled back.
+- Additional Consumption, VAT and excise sheets are preserved in the same original XLSX, **not** represented as certified SQL facts by the weekly-price dataset. Such different statistical grains require separate normalization/QA.
+- All proof was executed in **ephemeral SQL Server 2022**, **not a persistent project database**.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -32,6 +42,8 @@ These SQL tables and views were tested against **real** source data in an **ephe
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
 | [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
+| [schema/015_eu_oil_bulletin_prices.sql](schema/015_eu_oil_bulletin_prices.sql) | Original EC bulletin price facts and source FX reference facts, original XLSX SHA and quality flags; 319,465 authentic SQL facts verified |
+| [schema/016_eu_oil_bulletin_road_fuels_view.sql](schema/016_eu_oil_bulletin_road_fuels_view.sql) | EC petrol/diesel EUR/L analytic view with suspect price exclusion and 2,122 MASE weekly fact joins |
 | [schema/012_oil_market_prices.sql](schema/012_oil_market_prices.sql) | Source-aware Brent and future commodity quotes, exact original-source FK and 9,132 real EIA records CI-verified |
 | [schema/013_brent_fx_daily_view.sql](schema/013_brent_fx_daily_view.sql) | Brent/USD quotes with exact-date ECB FX LEFT JOIN and NULL when unavailable |
 | [schema/014_brent_monthly_view.sql](schema/014_brent_monthly_view.sql) | Brent observed-day monthly means with 475 real-source months |

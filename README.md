@@ -14,9 +14,11 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Verified Phase 01 — Fuel Market status (2026-11-22)
 
-**4/13 datasets S09** in [Category 1 · Fuel Market & Petroleum Prices](01-data-collection/fuel-market/README.md): MASE monthly, MASE weekly, ECB EUR/USD and **[primary EIA Brent daily](01-data-collection/fuel-market/brent-crude/CERTIFICATION.md)**. Brent was certified on the **complete original 1987–2026 source history**: 9,132 genuine quotations, 475 monthly aggregates, 6,642 exact-date ECB matches and 740 MASE monthly joins ([real-data SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)).
+**5/13 datasets S09** in [Category 1 · Fuel Market & Petroleum Prices](01-data-collection/fuel-market/README.md): MASE monthly, MASE weekly, ECB EUR/USD, **[EU Weekly Oil Bulletin full history](01-data-collection/fuel-market/eu-oil-bulletin/CERTIFICATION.md)** and **[primary EIA Brent daily](01-data-collection/fuel-market/brent-crude/CERTIFICATION.md)**. Brent was certified on the **complete original 1987–2026 source history**: 9,132 genuine quotations, 475 monthly aggregates, 6,642 exact-date ECB matches and 740 MASE monthly joins ([real-data SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)).
 
 All source snapshots follow the **1970 → latest published date** project acquisition horizon **only where each source has historical observations**. S09 is source-vintage-specific and means reproducible data engineering plus real SQL integration evidence, **not** that a permanent project SQL instance has already been populated. The two MIMIT historical datasets remain at S04, with additional original-source anomalies tracked separately; they are not silently advanced.
+
+The European Commission's weekly source has additionally reached **S09** with **288,711** genuine taxed/untaxed prices and **30,754** source FX references on **1,093** observed weeks (2005–2026), 30 geographies, and **2,122** real MASE weekly SQL matches ([EC SQL proof](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959)). All original missingness and 43 suspect tax inversions are preserved/flagged. The source's additional VAT, excise and consumption worksheets remain raw for separate fiscal/demand work.
 
 ## Repository map
 

@@ -1,0 +1,68 @@
+name: EU Oil Bulletin official 2005-onward workbook forensic audit
+
+on:
+  push:
+    branches: [work/eu-oil-bulletin-full-history-s09]
+    paths:
+      - ".github/workflows/eu-bulletin-source-audit.yml"
+      - "01-data-collection/fuel-market/eu-oil-bulletin/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  original-workbook-forensics:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m pip install "openpyxl==3.1.5"
+      - name: Download exact public Commission official original
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/wds-eu-oil
+          curl --fail --location --http1.1 --retry 3 --retry-all-errors \
+            --connect-timeout 20 --max-time 180 \
+            "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx" \
+            -o /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx
+          sha256sum /tmp/wds-eu-oil/*.xlsx
+      - name: Inspect sheets and source semantics without certifying facts
+        shell: bash
+        run: |
+          python - <<'PY'
+          from openpyxl import load_workbook
+          from pathlib import Path
+          path=Path('/tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx')
+          print('OFFICIAL_ORIGINAL_BYTES',path.stat().st_size)
+          wb=load_workbook(path,read_only=True,data_only=True)
+          print('OFFICIAL_SHEETS',repr(wb.sheetnames))
+          for ws in wb.worksheets:
+              print('SOURCE_SHEET',repr(ws.title),'rows',ws.max_row,'cols',ws.max_column)
+              indexes=set(range(1,min(ws.max_row,17)+1))
+              indexes.update(range(max(1,ws.max_row-5),ws.max_row+1))
+              for i,row in enumerate(ws.iter_rows(values_only=True),1):
+                  if i in indexes:
+                      interesting=[(j,str(v)[:70]) for j,v in enumerate(row) if v is not None]
+                      print('SOURCE_ROW',repr(ws.title),i,repr(interesting[:22])[:1600])
+                  if i>=max(indexes): break
+          PY
+      - name: Inspect complete column groups, units and source dates
+        run: python 01-data-collection/fuel-market/eu-oil-bulletin/inspect_source_shape.py /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx
+      - name: Normalize every official observed price and exchange reference, fail on unknown format
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py --raw /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx --output /tmp/wds-eu-oil/normalized
+          python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py --raw /tmp/wds-eu-oil/commission_prices_history_2026-11-22.xlsx --output /tmp/wds-eu-oil/replayed
+          cmp /tmp/wds-eu-oil/normalized/eu_oil_bulletin_prices_all.csv /tmp/wds-eu-oil/replayed/eu_oil_bulletin_prices_all.csv
+          cmp /tmp/wds-eu-oil/normalized/eu_oil_bulletin_exchange_rates_all.csv /tmp/wds-eu-oil/replayed/eu_oil_bulletin_exchange_rates_all.csv
+          cmp /tmp/wds-eu-oil/normalized/validation_report.json /tmp/wds-eu-oil/replayed/validation_report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eu-bulletin-original-probe
+          path: /tmp/wds-eu-oil/*.xlsx
+          retention-days: 5
