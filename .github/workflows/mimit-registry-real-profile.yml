@@ -1,0 +1,59 @@
+name: MIMIT S04 real station registry source probe
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-registry-real-profile.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/probe_original_registry.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  registry-2019-q1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch exact MIMIT 2019 Q1 registry from private Release
+        shell: bash
+        run: |
+          mkdir -p /tmp/mimit-registry
+          gh release download mimit-archivi-2019 \
+            --repo ${{ github.repository }} \
+            --pattern mimit_anagrafica_2019_Q1.tar.gz \
+            --dir /tmp/mimit-registry --clobber
+          python - <<'PY'
+          import hashlib,json,pathlib
+          data=json.loads(pathlib.Path('01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json').read_text())
+          a=next(x for x in data['assets'] if x['year']==2019 and x['quarter']==1 and x['kind']=='anagrafica')
+          f=pathlib.Path('/tmp/mimit-registry')/a['name']
+          assert f.stat().st_size==a['size_bytes'], 'Source registry archive size mismatch'
+          with f.open('rb') as fp:
+              sha=hashlib.file_digest(fp,'sha256').hexdigest()
+          assert sha==a['sha256'], 'Source registry archive SHA256 mismatch'
+          print('Verified exact original registry bytes',f.stat().st_size,sha)
+          PY
+      - name: Probe real 2019-Q1 registry daily headers and sample data
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/probe_original_registry.py \
+            --archive /tmp/mimit-registry/mimit_anagrafica_2019_Q1.tar.gz \
+            --output /tmp/mimit-registry/registry_2019_Q1_schema_profile.json
+      - name: Publish small evidence JSON on isolated review branch
+        shell: bash
+        run: |
+          set -eu
+          BRANCH="stage/mimit-s04-registry-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          mkdir -p 01-data-collection/fuel-market/mimit-station-registry/processed
+          cp /tmp/mimit-registry/registry_2019_Q1_schema_profile.json \
+             01-data-collection/fuel-market/mimit-station-registry/processed/2019_Q1_schema_profile.json
+          git add 01-data-collection/fuel-market/mimit-station-registry/processed/2019_Q1_schema_profile.json
+          git commit -m "data(mimit): stage genuine 2019 Q1 station registry source schema evidence"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "PROVENANCE_BRANCH=$BRANCH"
