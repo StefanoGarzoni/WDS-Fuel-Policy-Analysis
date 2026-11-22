@@ -4,6 +4,14 @@
 
 This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
 
+## ECB real-data S09 schema and evidence
+
+- [010_exchange_rates.sql](schema/010_exchange_rates.sql) defines `wds.exchange_rates`, keyed by source/quote date/currency pair, linked to the original ZIP source snapshot.
+- [011_exchange_rates_monthly_view.sql](schema/011_exchange_rates_monthly_view.sql) defines observed quote-day monthly averages without interpolation.
+- [ECB certification](../fuel-market/ecb-fx/CERTIFICATION.md) records **7,141 real source observations** 1999–2026, **335 months**, **668** joins with MASE monthly facts and successful [ephemeral SQL Server 2022 CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45055698229). Persistent DB integration is not claimed.
+
+The project requests data since **1970 where a source supports it**, up to its latest verifiably published observation. Not all providers exist in 1970; ECB EUR reference rates start 1999. Sources must be acquired and treated over *all* actually available dates, not just 2019–2025.
+
 ## Directory map
 
 | Artifact | Purpose |
