@@ -16,7 +16,7 @@ BEGIN
         price_per_original_unit DECIMAL(38,24) NOT NULL,
         source_header VARCHAR(90) NOT NULL,
         original_excel_row INT NOT NULL,
-        quality_status VARCHAR(20) NOT NULL,
+        quality_status VARCHAR(24) NOT NULL,
         CONSTRAINT PK_wds_eu_oil_bulletin_prices PRIMARY KEY
          (source_id,period_start,geography_code,product_code,tax_status),
         CONSTRAINT FK_wds_eu_oil_bulletin_prices_snapshot FOREIGN KEY
