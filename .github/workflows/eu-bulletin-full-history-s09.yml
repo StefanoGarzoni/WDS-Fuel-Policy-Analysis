@@ -138,7 +138,7 @@ jobs:
                 JOIN wds.fuel_prices AS mase
                   ON mase.period_start=eu.period_start
                  AND mase.country_code='IT'
-                 AND mase.source_id='MASE_WEEKLY_FUEL_PRICES'
+                 AND mase.source_id='FUEL_MARKET__MASE_WEEKLY_PRICES'
                  AND mase.frequency='week'
                  AND ((eu.product_code='euro95' AND mase.fuel_type='petrol')
                    OR (eu.product_code='diesel' AND mase.fuel_type='diesel'))
