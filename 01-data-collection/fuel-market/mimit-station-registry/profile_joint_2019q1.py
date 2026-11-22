@@ -68,8 +68,10 @@ def csv_members(path, header):
                     raise ValueError(f"Unrecognized pre-header row at {day}: {line[:160]}")
                 else:
                     raise ValueError(f"Excessive repeated source metadata at {day}")
-                if metadata_count == 0:
-                    raise ValueError(f"Missing original source extraction date at {day}")
+                # Older official files may start directly with the verified header.
+                # Absence of extraction metadata is audited (count=0), never invented.
+                if metadata_count == 0 and not header_present:
+                    raise ValueError(f"Missing metadata and verified CSV header at {day}")
                 # Rewind and make CSV line_num refer to the physical source line,
                 # not a position relative to the header.
                 source_text.seek(0)
