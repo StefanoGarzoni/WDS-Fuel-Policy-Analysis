@@ -1,0 +1,219 @@
+name: Brent EIA FRED full-history S09 SQL validation
+
+on:
+  push:
+    branches: [work/brent-crude-full-history-s09]
+    paths:
+      - ".github/workflows/brent-full-history-s09.yml"
+      - "01-data-collection/fuel-market/brent-crude/*.py"
+      - "01-data-collection/database/schema/012_oil_market_prices.sql"
+      - "01-data-collection/database/schema/013_brent_fx_daily_view.sql"
+      - "01-data-collection/database/schema/014_brent_monthly_view.sql"
+  workflow_dispatch:
+
+concurrency:
+  group: brent-history-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  certify-complete-original-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: "sa"
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install legacy Excel BIFF8 readers for primary EIA source
+        run: python -m pip install "xlrd==2.0.1" "xlwt==1.3.0"
+      - name: Check synthetic original format and fail-closed regressions
+        run: |
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/brent-crude \
+            -p 'test_*.py' -v
+      - name: Download official full EIA Brent history, immutable BIFF8 source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p 01-data-collection/fuel-market/brent-crude/raw
+          source_path="01-data-collection/fuel-market/brent-crude/raw/eia_RBRTEd_2026-11-22.xls"
+          if [[ -f "$source_path" ]]; then
+            echo "Original official EIA snapshot exists; never overwrite it"
+          else
+            curl --http1.1 --fail --location --retry 3 --retry-all-errors \
+              --retry-delay 2 --connect-timeout 15 --max-time 90 \
+              --user-agent "WDS-Polimi-Research/1.0" \
+              "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls" \
+              --output "$source_path"
+          fi
+          sha256sum "$source_path"
+          file "$source_path"
+      - name: Verify full history and exact source regeneration
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/brent-crude/prepare_brent.py
+          python 01-data-collection/fuel-market/brent-crude/prepare_brent.py \
+            --output /tmp/brent-replayed
+          cmp 01-data-collection/fuel-market/brent-crude/processed/brent_usd_barrel_daily_all.csv \
+              /tmp/brent-replayed/brent_usd_barrel_daily_all.csv
+          cmp 01-data-collection/fuel-market/brent-crude/processed/validation_report.json \
+              /tmp/brent-replayed/validation_report.json
+          python 01-data-collection/fuel-market/brent-crude/load_brent_sqlserver.py
+      - name: Install Microsoft ODBC SQL Server driver
+        shell: bash
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install pyodbc
+      - name: Create temporary SQL Server 2022 instance
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9" + secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name brent-verify-sql --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize clean test database
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};"
+              "SERVER=127.0.0.1,1433;DATABASE=master;UID=sa;"
+              f"PWD={os.environ['WDS_DB_PASSWORD']};"
+              "Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(60):
+              try:
+                  con=pyodbc.connect(cs,timeout=3,autocommit=True)
+                  if con.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      con.execute("CREATE DATABASE WDS_Integration_Test")
+                  con.close()
+                  print("ISOLATED_SQL_READY")
+                  break
+              except pyodbc.Error:
+                  if i==59: raise
+                  time.sleep(3)
+          PY
+      - name: Load authentic MASE and ECB; load Brent, verify complete market history
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --apply
+          python 01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py --apply
+          python 01-data-collection/fuel-market/brent-crude/load_brent_sqlserver.py \
+            --apply --audit-output /tmp/brent_actual_sql.json
+          python 01-data-collection/fuel-market/brent-crude/load_brent_sqlserver.py \
+            --apply --audit-output /tmp/brent_sql_idempotent.json
+          python 01-data-collection/fuel-market/brent-crude/load_brent_sqlserver.py --check
+          python - <<'PY'
+          import json,sys
+          from pathlib import Path
+          from decimal import Decimal
+          sys.path.insert(0,"01-data-collection/fuel-market/brent-crude")
+          from load_brent_sqlserver import validated_rows, connect, verify
+          repeat=json.loads(Path("/tmp/brent_sql_idempotent.json").read_text())
+          assert repeat["inserted"]==0
+          assert repeat["unchanged"]>8000
+          actual=json.loads(Path("/tmp/brent_actual_sql.json").read_text())
+          assert actual["all_rows_compared_exactly"] is True
+          assert actual["original_snapshot_fk_verified"] is True
+          assert actual["same_day_ecb_matched_prices"]>6000
+          source_rows,_=validated_rows()
+          con=connect()
+          try:
+              cur=con.cursor()
+              cur.execute("""SELECT COUNT(*) FROM wds.fuel_prices AS m
+                   INNER JOIN wds.v_brent_monthly AS b
+                     ON m.period_start=b.period_start
+                   WHERE m.source_id='MASE_MONTHLY_FUEL_PRICES'
+                     AND m.frequency='month'""")
+              mase_join=int(cur.fetchone()[0])
+              assert mase_join>700, f"MASE/Brent original-month overlap too sparse: {mase_join}"
+              cur.execute("""SELECT COUNT(*)
+                 FROM wds.v_brent_eur_daily
+                 WHERE observation_date<'1999-01-01'
+                   AND brent_eur_per_barrel IS NOT NULL""")
+              assert cur.fetchone()[0]==0, "Invented pre-ECB EUR conversion"
+              cur.execute("""SELECT TOP (1) brent_usd_per_barrel, usd_per_eur,
+                                   brent_eur_per_barrel
+                 FROM wds.v_brent_eur_daily
+                 WHERE brent_eur_per_barrel IS NOT NULL
+                 ORDER BY observation_date""")
+              brent,fx,eur = cur.fetchone()
+              assert abs(Decimal(brent)/Decimal(fx)-Decimal(eur))<Decimal("0.00000002")
+              # Intentional data corruption must be detected, and then rolled back.
+              cur.execute("""UPDATE TOP(1) wds.oil_market_prices
+                 SET price_per_unit=price_per_unit+0.01000
+                 WHERE source_id='FUEL_MARKET__BRENT_CRUDE'""")
+              try:
+                  verify(cur,source_rows)
+              except ValueError as e:
+                  assert "differs" in str(e)
+                  print("BRENT_SQL_CONFLICT_DETECTED",e)
+              else:
+                  raise AssertionError("Deliberately corrupted Brent SQL price passed verification")
+              finally:
+                  con.rollback()
+              verify(con.cursor(),source_rows)
+              print("MASE_BRENT_MONTHLY_MATCHED_ROWS",mase_join)
+              print("ECB_BRENT_SAME_DAY_MATCHED_ROWS",actual["same_day_ecb_matched_prices"])
+              print("BRRENT_VERIFIED_SOURCE_ROWS",len(source_rows))
+              Path("/tmp/brent_cross_source.json").write_text(
+                  json.dumps({
+                    "mase_brent_monthly_matched_rows":mase_join,
+                    "ecb_brent_same_day_matched_rows":actual["same_day_ecb_matched_prices"],
+                    "pre_ecb_date_conversions":0,
+                    "deliberate_sql_corruption_detected_and_rolled_back":True
+                  },indent=2)+"\n")
+          finally:
+              con.close()
+          PY
+      - name: Preserve exact raw and full-history processed outputs on branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/brent-crude/raw/eia_RBRTEd_2026-11-22.xls
+          git add 01-data-collection/fuel-market/brent-crude/processed/brent_usd_barrel_daily_all.csv
+          git add 01-data-collection/fuel-market/brent-crude/processed/validation_report.json
+          if git diff --cached --quiet; then
+            echo "Immutable original + processed outputs already committed; nothing changed"
+          else
+            git commit -m "data(brent): retain official EIA raw and reproducible full-history QA"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - name: Publish reproducible SQL audit evidence
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: brent-full-source-sql-audit
+          path: |
+            /tmp/brent_actual_sql.json
+            /tmp/brent_sql_idempotent.json
+            /tmp/brent_cross_source.json
+          retention-days: 30
+      - name: SQL diagnostics if anything fails
+        if: failure()
+        run: docker logs --tail 75 brent-verify-sql || true

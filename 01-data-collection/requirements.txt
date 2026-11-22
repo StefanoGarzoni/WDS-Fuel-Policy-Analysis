@@ -1,2 +1,7 @@
 # Optional SQL Server imports only; browsing/source validation does not require this
 pyodbc>=5.0,<6
+
+# Legacy BIFF8 original EIA daily Brent XLS (not a reconstituted CSV)
+xlrd==2.0.1
+# Used only for synthetic BIFF8 XLS regression fixtures
+xlwt==1.3.0

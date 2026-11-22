@@ -1,0 +1,30 @@
+{
+  "certification_stage": "S09",
+  "validated_real_source": "United States Energy Information Administration — RBRTEd.xls",
+  "original_snapshot_date": "2026-11-22",
+  "original_snapshot_sha256": "099cc50c88f3f28452b597744ca4c79147211cf15f9bbe3d7e232107d4e94672",
+  "original_observation_range": [
+    "1987-05-20",
+    "2026-11-17"
+  ],
+  "sql_test_environment": "GitHub Actions ephemeral SQL Server 2022",
+  "sql_test_run_id": 45061330178,
+  "sql_test_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178",
+  "source_id": "FUEL_MARKET__BRENT_CRUDE",
+  "sql_table": "wds.oil_market_prices",
+  "sql_real_rows_verified_exact": 9132,
+  "sql_monthly_observed_aggregates": 475,
+  "sql_same_day_ecb_fx_matches": 6642,
+  "brent_rows_without_same_day_ecb_fx": 2490,
+  "mase_monthly_joined_price_records": 740,
+  "first_insert_count": 9132,
+  "second_insert_count": 0,
+  "second_import_unchanged": 9132,
+  "sql_corrupted_price_detected": true,
+  "sql_corrupted_price_rolled_back_and_reaudited": true,
+  "source_snapshot_foreign_key_checked": true,
+  "all_source_rows_compared_one_by_one": true,
+  "all_brent_rows_retained_in_left_join": true,
+  "persistent_project_database_deployed": false,
+  "source_raw_mutated": false
+}

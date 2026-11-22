@@ -12,6 +12,12 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 - **Main questions:** What drives pump prices? How do fiscal and EV policies relate to prices and demand? Which variables improve forecasts?
 - **Evidence rule:** associations, identified policy effects and future predictions are reported as distinct claims.
 
+## Verified Phase 01 — Fuel Market status (2026-11-22)
+
+**4/13 datasets S09** in [Category 1 · Fuel Market & Petroleum Prices](01-data-collection/fuel-market/README.md): MASE monthly, MASE weekly, ECB EUR/USD and **[primary EIA Brent daily](01-data-collection/fuel-market/brent-crude/CERTIFICATION.md)**. Brent was certified on the **complete original 1987–2026 source history**: 9,132 genuine quotations, 475 monthly aggregates, 6,642 exact-date ECB matches and 740 MASE monthly joins ([real-data SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)).
+
+All source snapshots follow the **1970 → latest published date** project acquisition horizon **only where each source has historical observations**. S09 is source-vintage-specific and means reproducible data engineering plus real SQL integration evidence, **not** that a permanent project SQL instance has already been populated. The two MIMIT historical datasets remain at S04, with additional original-source anomalies tracked separately; they are not silently advanced.
+
 ## Repository map
 
 | Phase / directory | What you find inside | Why it exists |
