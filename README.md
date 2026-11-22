@@ -6,7 +6,8 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Research focus
 
-- **Italy:** primary analysis (2019–2025), with longer historical series for time-series modeling.
+- **Collection and processing horizon:** 1970-01-01 through the most recent source-published observation as of acquisition, **only when that source actually covers the period**. Preserve all original available years, with no fabricated pre-source values.
+- **Italy:** primary scientific analysis (2019–2025), with all available older/newer observations retained for data engineering and forecasting.
 - **European reference:** France, Germany and Spain for a small set of comparable indicators.
 - **Main questions:** What drives pump prices? How do fiscal and EV policies relate to prices and demand? Which variables improve forecasts?
 - **Evidence rule:** associations, identified policy effects and future predictions are reported as distinct claims.
