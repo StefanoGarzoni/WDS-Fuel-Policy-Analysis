@@ -85,13 +85,13 @@ def next_month(iso:str):
     y,m=map(int,iso.split("-"))
     return f"{y+1:04d}-01" if m==12 else f"{y:04d}-{m+1:02d}"
 
-def prepare_one(code:str,raw_dir:Path=RAW,out_dir:Path=PROCESSED):
+def prepare_one(code:str,raw_dir:Path=RAW,out_dir:Path=PROCESSED,*,strict=True):
     if code not in SOURCE_FILES:raise ValueError("Unexpected Eurostat source dataset")
     raw_path=raw_dir/SOURCE_FILES[code]
     fingerprint=sha256(raw_path)
-    if fingerprint!=SOURCE_HASHES[code]:
+    if strict and fingerprint!=SOURCE_HASHES[code]:
         raise ValueError(f"Original {code} compressed source checksum changed; acquire a separate certified vintage. Got {fingerprint}")
-    if raw_path.stat().st_size<1000000:raise ValueError("Source gzip unexpectedly small")
+    if strict and raw_path.stat().st_size<1000000:raise ValueError("Source gzip unexpectedly small")
     non_path=out_dir/f"{code}_nonzero_all.csv.gz"
     zero_path=out_dir/f"{code}_zero_runs_all.csv.gz"
     observed=zero=missing=negative=provisional=0
@@ -125,8 +125,8 @@ def prepare_one(code:str,raw_dir:Path=RAW,out_dir:Path=PROCESSED):
         min_time,max_time=months[0],months[-1]
         if min_time<"1970-01" or max_time>SOURCE_DATE[:7]:
             raise ValueError("Original monthly source dates outside 1970-to-acquisition period")
-        if code=="nrg_stk_oilm" and min_time!="2013-01":raise ValueError("Eurostat stock provider start unexpectedly changed")
-        if code=="nrg_ti_oilm" and min_time!="2008-01":raise ValueError("Eurostat import provider start unexpectedly changed")
+        if strict and code=="nrg_stk_oilm" and min_time!="2013-01":raise ValueError("Eurostat stock provider start unexpectedly changed")
+        if strict and code=="nrg_ti_oilm" and min_time!="2008-01":raise ValueError("Eurostat import provider start unexpectedly changed")
         seen_series=set()
         for line_no,line in enumerate(source,2):
             values=line.rstrip("\r\n").split("\t")
@@ -197,10 +197,10 @@ def prepare_one(code:str,raw_dir:Path=RAW,out_dir:Path=PROCESSED):
         if len(seen_series)!=source_series:raise ValueError("Original series cardinality invalid")
     if observed!=zero+(observed-zero) or observed+missing != source_series*len(months):
         raise ValueError("Eurostat original matrix accounting mismatch")
-    if source_series<50000 or observed<1000000:
+    if strict and (source_series<50000 or observed<1000000):
         raise ValueError("Eurostat complete original input unexpectedly shortened")
     expected=(65394,7934613,6042597) if code=="nrg_stk_oilm" else (207171,24385642,23339049)
-    if (source_series,observed,zero)!=expected:
+    if strict and (source_series,observed,zero)!=expected:
         raise ValueError(f"Official original {code} source vintage unexpectedly differs: {(source_series,observed,zero)}")
     info={
        "source_id":SOURCE_ID,"source_dataset_code":code,"snapshot_date":SOURCE_DATE,
@@ -228,9 +228,9 @@ def prepare_one(code:str,raw_dir:Path=RAW,out_dir:Path=PROCESSED):
     }
     return info
 
-def prepare_all(raw_dir=RAW,out_dir=PROCESSED):
+def prepare_all(raw_dir=RAW,out_dir=PROCESSED,*,strict=True):
     out_dir.mkdir(parents=True,exist_ok=True)
-    report={x:prepare_one(x,raw_dir,out_dir) for x in SOURCE_FILES}
+    report={x:prepare_one(x,raw_dir,out_dir,strict=strict) for x in SOURCE_FILES}
     (out_dir/"source_quality.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     return report
 
