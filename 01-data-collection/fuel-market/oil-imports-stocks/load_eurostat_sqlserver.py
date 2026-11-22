@@ -46,7 +46,8 @@ def connect():
         "UID="+os.environ["WDS_DB_USER"]+";"
         "PWD="+os.environ["WDS_DB_PASSWORD"]+";"
         "Encrypt="+os.getenv("WDS_DB_ENCRYPT","yes")+";"
-        "TrustServerCertificate="+os.getenv("WDS_DB_TRUST_SERVER_CERTIFICATE","no")+";",
+        "TrustServerCertificate="+os.getenv("WDS_DB_TRUST_SERVER_CERTIFICATE","no")+";"
+        "UseFMTONLY=Yes;",
         timeout=30,autocommit=False
     )
 
