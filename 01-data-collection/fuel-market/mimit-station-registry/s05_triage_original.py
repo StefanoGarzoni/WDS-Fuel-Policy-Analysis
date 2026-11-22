@@ -54,6 +54,7 @@ def triage(archive: Path, kind: str, summary_path: Path, anomaly_path: Path,
     totals = collections.Counter()
     by_class = collections.Counter()
     by_day = collections.Counter()
+    usable_days = {}
     summary_path.parent.mkdir(parents=True, exist_ok=True)
     anomaly_path.parent.mkdir(parents=True, exist_ok=True)
     # No publication of partial outputs when an original member cannot parse.
@@ -65,6 +66,16 @@ def triage(archive: Path, kind: str, summary_path: Path, anomaly_path: Path,
                 if rows is None:
                     totals["metadata_only_members"] += 1
                     continue
+                # Count each source day once while retaining the archive's full
+                # duplicate/member forensic evidence in S04. Two distinct
+                # populated members for one day must halt, not be guessed.
+                key = day.isoformat()
+                if key in usable_days:
+                    if usable_days[key] != entry["csv_sha256"]:
+                        raise ValueError(f"Conflicting populated source members for {key}")
+                    totals["duplicate_identical_usable_members"] += 1
+                    continue
+                usable_days[key] = entry["csv_sha256"]
                 totals["csv_members_with_header"] += 1
                 for fields in rows:
                     if not fields:
