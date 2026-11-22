@@ -4,6 +4,11 @@
 
 **Status: S04 · Profiling of the complete 2019–2025 research window (28 source quarter-pairs) verified.** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling now covers all 28 paired original price/registry archives in 2019–2025 (56 original files)**, but 19 extra quarter-pairs (2015–2018 and 2026 Q1–Q3) remain outside the profiled window; no real historical SQL import has yet been certified. The 94 original archives are durably retained. The extended station-price and time-varying registry SQL schema has been [tested on an isolated SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic records only; no original source rows have been loaded to SQL.
 
+
+## Updated full-history requirement
+
+**The intended certification scope is ALL retained original history (2015-Q1–2026-Q3, 47 quarters), not only 2019–2025.** The 28 research-period pairs have verified S04 audit; the 19 other pairs are retained but require the same real-source profiling, S05 anomaly triage, S06 normalization, S07 real-row SQL validation, S08 integration and S09 certification. The workflow [full-archive S04/S05](../../../.github/workflows/mimit-full-archive-s04-s05.yml) checks the 19 remaining quarters against Release SHA-256 inventories; a workflow definition alone is **not evidence of a completed run**. Original source gaps and anomalies restrict individual observations rather than authorizing invented replacements.
+
 ## Source, grain and purpose
 
 | Property | Meaning |
