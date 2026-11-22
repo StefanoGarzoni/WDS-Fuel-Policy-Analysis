@@ -198,8 +198,12 @@ jobs:
           git add 01-data-collection/fuel-market/brent-crude/raw/eia_RBRTEd_2026-11-22.xls
           git add 01-data-collection/fuel-market/brent-crude/processed/brent_usd_barrel_daily_all.csv
           git add 01-data-collection/fuel-market/brent-crude/processed/validation_report.json
-          git commit -m "data(brent): retain original FRED/EIA source and full-history QA"
-          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          if git diff --cached --quiet; then
+            echo "Immutable original + processed outputs already committed; nothing changed"
+          else
+            git commit -m "data(brent): retain official EIA raw and reproducible full-history QA"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
       - name: Publish reproducible SQL audit evidence
         if: success()
         uses: actions/upload-artifact@v4
