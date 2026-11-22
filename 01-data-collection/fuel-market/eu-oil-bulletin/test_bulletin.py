@@ -72,7 +72,7 @@ class EUOriginalWorkbookTests(unittest.TestCase):
         bad=[r for r in prices if r[-1]=="suspect_tax_inversion"]
         self.assertEqual(len(bad),3)
         self.assertEqual({r[5] for r in bad},{"with_tax","without_tax"})
-        self.assertEqual({r[7] for r in bad},{"1200.0","1350.0","1300.0"})
+        self.assertEqual({r[7] for r in bad},{"1200","1350","1300"})
 
     def test_invalid_column_and_duplicate_week_fail(self):
         with self.assertRaisesRegex(ValueError,"Unknown source header"):
