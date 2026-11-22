@@ -26,6 +26,20 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
              "price_rows_without_same_day_registry": 0}
     quarters, bad_price_days, calendar_coverage = [], [], []
     geo_missing = geo_out = 0
+    quality = {
+        "malformed_registry_raw_rows": 0,
+        "invalid_registry_station_id_rows": 0,
+        "duplicate_registry_station_day_keys": 0,
+        "malformed_price_raw_rows": 0,
+        "invalid_price_station_id_rows": 0,
+    }
+    quality_source_keys = {
+        "malformed_registry_raw_rows": "malformed_registry_rows",
+        "invalid_registry_station_id_rows": "invalid_station_id_rows",
+        "duplicate_registry_station_day_keys": "duplicate_station_per_day",
+        "malformed_price_raw_rows": "malformed_price_rows",
+        "invalid_price_station_id_rows": "invalid_price_station_ids",
+    }
     for q in range(1, quarter_count + 1):
         path = report_dir / f"{year}_Q{q}_price_registry_join.json"
         report = json.loads(path.read_text(encoding="utf-8"))
@@ -35,13 +49,22 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
             if len(source) != 1 or report["source_archive_sha256"][key] != source[0]["sha256"]:
                 raise ValueError(f"Profile source does not match exact archived {year} Q{q} {kind}")
         counts = report["counts"]
-        if counts["price_rows"] != (counts["price_rows_joinable_same_day"]
-                                    + counts["price_rows_without_same_day_registry"]):
-            raise ValueError(f"Inconsistent source join coverage in {path}")
-        if counts.get("malformed_registry_rows", 0) or counts.get("malformed_price_rows", 0):
-            raise ValueError(f"Source parser reported malformed rows: {path}")
+        if counts["price_rows"] != (
+            counts["price_rows_joinable_same_day"]
+            + counts["price_rows_without_same_day_registry"]
+            + counts.get("malformed_price_rows", 0)
+            + counts.get("invalid_price_station_ids", 0)
+        ):
+            raise ValueError(f"Original price rows not fully accounted for in {path}")
+        if counts["registry_rows"] < (
+            counts.get("malformed_registry_rows", 0)
+            + counts.get("invalid_station_id_rows", 0)
+        ):
+            raise ValueError(f"Registry raw rows not fully accounted for in {path}")
         for key in total:
             total[key] += counts.get(key, 0)
+        for dest, source in quality_source_keys.items():
+            quality[dest] += counts.get(source, 0)
         bad = report.get("price_days_without_usable_records", [])
         if report.get("calendar_quarter_coverage") is not None:
             calendar_coverage.append({"quarter": q, **report["calendar_quarter_coverage"]})
@@ -82,6 +105,24 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
         if len(calendar_coverage) != quarter_count:
             raise ValueError("Partly missing source calendar evidence across quarters")
         result["calendar_quarter_coverage"] = calendar_coverage
+    if any(quality.values()):
+        valid_registry = total["registry_rows"] - quality["malformed_registry_raw_rows"] - quality["invalid_registry_station_id_rows"]
+        valid_price = total["price_rows"] - quality["malformed_price_raw_rows"] - quality["invalid_price_station_id_rows"]
+        if valid_price != total["price_rows_joinable_same_day"] + total["price_rows_without_same_day_registry"]:
+            raise ValueError("Expected parsed source prices to equal joined+unmatched observations")
+        result["source_row_quality"] = {
+            **quality,
+            "registry_parseable_station_rows": valid_registry,
+            "price_parseable_station_rows": valid_price,
+            "same_day_join_coverage_among_parseable_prices_percent": round(
+                100 * total["price_rows_joinable_same_day"] / valid_price, 5
+            ),
+            "scope_note": (
+                "Raw row totals include malformed original CSV lines; only parseable "
+                "station/price rows may be treated as observations. No inferred repair "
+                "or imputation is applied. Consult quarter QA and original forensics."
+            )
+        }
     return result
 
 

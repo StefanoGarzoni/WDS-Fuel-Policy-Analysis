@@ -1,0 +1,52 @@
+name: MIMIT S04 annual original-source QA for research years 2021–2025
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-research-annual-qa.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/summarize_profiled_year.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-and-stage-year:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        year: [2021, 2022, 2023, 2024, 2025]
+    env:
+      YEAR: ${{ matrix.year }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify prior checked-in annual reports still replay
+        run: |
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/mimit-station-registry \
+            -p "test_summarize_profiled_year.py" -v
+      - name: Recompute exact original annual profile with source SHAs and corrupted-row accounting
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/summarize_profiled_year.py \
+            --year "${YEAR}" \
+            --output "/tmp/mimit_${YEAR}_source_year_summary.json"
+      - name: Stage each source-reviewed year summary separately
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="stage/mimit-research-year-${YEAR}-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          DEST="01-data-collection/fuel-market/mimit-station-registry/processed/${YEAR}_source_year_summary.json"
+          cp "/tmp/mimit_${YEAR}_source_year_summary.json" "$DEST"
+          git add "$DEST"
+          git commit -m "data(mimit): stage reproducible ${YEAR} original source annual quality evidence"
+          git push origin "HEAD:refs/heads/$BRANCH"
