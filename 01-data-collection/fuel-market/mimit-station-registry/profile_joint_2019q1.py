@@ -48,37 +48,45 @@ def csv_members(path, header):
             with source:
                 original_bytes = source.read()
             member_digest = hashlib.sha256(original_bytes).hexdigest()
-            with io.TextIOWrapper(io.BytesIO(original_bytes), encoding="utf-8-sig", newline="") as text:
-                records = csv.reader(text, delimiter=";")
+            with io.TextIOWrapper(io.BytesIO(original_bytes), encoding="utf-8-sig", newline="") as source_text:
                 metadata_count = 0
-                metadata_only = False
+                delimiter = None
+                header_present = False
                 for _ in range(100000):
-                    line = next(records, None)
-                    if line is None:
-                        metadata_only = True
+                    line = source_text.readline()
+                    if not line:
                         break
-                    if tuple(line) == header:
-                        break
-                    if line == [f"Estrazione del {day.isoformat()}"]:
+                    if line.rstrip("\r\n") == f"Estrazione del {day.isoformat()}":
                         metadata_count += 1
                         continue
-                    raise ValueError(f"Unrecognized pre-header row at {day}: {line[:4]}")
+                    delimiter = "|" if line.count("|") > line.count(";") else ";"
+                    columns = next(csv.reader([line], delimiter=delimiter))
+                    canon = lambda col: col.strip().casefold().replace("_", "").replace(" ", "")
+                    if tuple(map(canon, columns)) == tuple(map(canon, header)):
+                        header_present = True
+                        break
+                    raise ValueError(f"Unrecognized pre-header row at {day}: {line[:160]}")
                 else:
                     raise ValueError(f"Excessive repeated source metadata at {day}")
                 if metadata_count == 0:
                     raise ValueError(f"Missing original source extraction date at {day}")
-                # Some official original files repeat only the extraction date
-                # hundreds of times, without CSV header OR price records.
-                # Yield a fully traceable missing-usable-day marker, not rows.
+                # Rewind and make CSV line_num refer to the physical source line,
+                # not a position relative to the header.
+                source_text.seek(0)
+                records = csv.reader(source_text, delimiter=delimiter or ";")
+                for _ in range(metadata_count + int(header_present)):
+                    if next(records, None) is None:
+                        raise ValueError(f"Truncated original CSV member at {day}")
                 entry = {
                     "tar_entry_index": tar_index,
                     "member": member.name,
                     "uncompressed_bytes": member.size,
                     "tar_data_offset": member.offset_data,
                     "csv_sha256": member_digest,
-                    "data_status": "metadata_only" if metadata_only else "csv_header_present",
+                    "data_status": "csv_header_present" if header_present else "metadata_only",
+                    "csv_delimiter": delimiter,
                 }
-                yield day, member.name, None if metadata_only else records, metadata_count, entry
+                yield day, member.name, records if header_present else None, metadata_count, entry
 
 
 def complete_days(days):
