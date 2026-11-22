@@ -32,16 +32,24 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 - **`DISCREPANCIES.md`** — anomaly evidence, independent checks and accepted corrections.
 - **Source-specific artifacts:** `raw/` archives originals; `processed/` holds SQL-compatible exports and QA reports; scripts implement collection, validation and database loading.
 
-## Historical MIMIT original archives & QA
+## Historical MIMIT source profiling — full 2019–2025 study period
 
-Both historical MIMIT datasets are **S04 (Data Profiling)**. All **94 original archives** (47 price quarters + 47 registry quarters) from 2015-Q1 through 2026-Q3 are retained in [12 year-grouped GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and the [SHA-256 inventory](mimit-station-prices/manifest/github_release_assets.json). The research focus remains **2019–2025**; no original archives are committed to ordinary Git history.
+**Both historical MIMIT datasets are S04.** All **94 immutable source archives** (47 price + 47 registry) from 2015-Q1 to 2026-Q3 are retained via [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with the [versioned original SHA-256 inventory](mimit-station-prices/manifest/github_release_assets.json). All **28 quarter-pairs** of the core 2019–2025 research period have undergone original-source profiling ([global research-window QA](mimit-station-registry/processed/2019_2025_research_window_source_QA.json)), while the 19 extra quarters outside the study period are stored but not yet profiled.
 
-| Completed original-content source year | Price rows | Historical registry station-days | Same-day matched price rows | Unmatched price rows | Price days with usable data |
+| Year | Parseable price observations | Parseable station-day registry rows | Same-day joined prices | Missing-match price rows | Days with usable prices |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [2019](mimit-station-registry/processed/2019_source_year_summary.json) | 34,787,377 | 8,316,189 | 34,758,291 | 29,086 | 363 / 365 |
-| [2020](mimit-station-registry/processed/2020_source_year_summary.json) | 36,175,861 | 8,608,524 | 36,044,707 | 131,154 | 364 / 366 |
+| [2019](mimit-station-registry/processed/2019_source_year_summary.json) | 34,787,377 | 8,316,189 | 34,758,291 | 29,086 | 363/365 |
+| [2020](mimit-station-registry/processed/2020_source_year_summary.json) | 36,175,861 | 8,608,524 | 36,044,707 | 131,154 | 364/366 |
+| [2021](mimit-station-registry/processed/2021_source_year_summary.json) | 33,630,533 | 8,022,446 | 33,518,820 | 111,713 | 363/365 |
+| [2022](mimit-station-registry/processed/2022_source_year_summary.json) | 33,670,099 | 7,952,814 | 33,519,530 | 150,569 | 363/365 |
+| [2023](mimit-station-registry/processed/2023_source_year_summary.json) | 33,947,543 | 8,208,065 | 33,797,587 | 149,956 | 365/365 |
+| [2024](mimit-station-registry/processed/2024_source_year_summary.json) | 33,980,867 | 8,505,345 | 33,902,049 | 78,818 | 366/366 |
+| [2025](mimit-station-registry/processed/2025_source_year_summary.json) | 33,701,401 | 8,814,850 | 33,646,143 | 55,258 | 364/365 |
+| **Total** | **239,893,681** | **58,428,233** | **239,187,127** | **706,554** | **2,548/2,557** |
 
-2020 source exceptions: May 7 and December 25 prices are metadata-only; December 25 registry is also metadata-only; May 7 has one metadata-only + one valid registry TAR entry; September 9 prices are duplicated but byte-identical. Every exception is documented in dataset-level `DISCREPANCIES.md`. **39 further quarter-pairs are not yet audited**, and no real MIMIT observations have been imported to SQL. The station dimension and exact-day LEFT JOIN view remain DDL-tested with synthetic rows only.
+**Important quality distinctions:** The raw originals contain six further unparseable price CSV lines and **12,928 malformed anagrafica lines**; these are **not included** among parseable observations. Nine dates have no usable price observations, including original metadata-only CSVs and entirely missing daily members; see the [day-by-day ledger](mimit-station-registry/processed/2019_2025_research_window_source_QA.json). Corrupted lines, unescaped semicolons in addresses and original TAR duplicates remain traceable in the corresponding dataset `DISCREPANCIES.md` files.
+
+**No real MIMIT observations have been inserted into SQL yet**. `wds.station_fuel_prices`, `wds.station_registry_snapshots` and the same-day LEFT JOIN view are defined and synthetic CI-tested; S05 cleaning/quality decisions and S06–S09 execution remain to complete.
 
 ## Shared SQL destinations
 

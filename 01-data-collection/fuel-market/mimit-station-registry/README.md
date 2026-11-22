@@ -15,7 +15,7 @@
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-**Lifecycle: S04 · Profiling (2019 and 2020 source years audited; 39 quarter-pairs remain).** The original MIMIT [dual-feed verified manifest](../mimit-station-prices/manifest/github_release_assets.json) records all **47 quarterly anagrafica archives** (2015-Q1 through 2026-Q3), retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with exact SHA-256 and byte-size checks. The 47 price counterparts have distinct asset names. The real **2019 and 2020 full source years** have been profiled and matched to original prices. The remaining **39 quarter-pairs** have not been profiled yet; no historic registry observations have been normalized or loaded into SQL. The database schema is defined and tested in disposable SQL Server with synthetic records only.
+**Lifecycle: S04 · Source profiling verified across the whole 2019–2025 research window; 19 extra quarter-pairs not profiled.** The original MIMIT [dual-feed verified manifest](../mimit-station-prices/manifest/github_release_assets.json) records all **47 quarterly anagrafica archives** (2015-Q1 through 2026-Q3), retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with exact SHA-256 and byte-size checks. The 47 price counterparts have distinct asset names. The original **2019–2025 research-window sources** have been fully profiled and matched to prices (28 quarter-pairs, 56 original files). The **19 extra quarters** from 2015–2018 and 2026 Q1–Q3 remain outside source-content profiling; no historic registry observations have been normalized or loaded into SQL. The database schema is defined and tested in disposable SQL Server with synthetic records only.
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -81,6 +81,14 @@ The [full 2020 annual QA](processed/2020_source_year_summary.json) links all fou
 
 The registry sample includes **1,120 station-day rows** with invalid/missing coordinates and **655** outside the conservative Italy coordinate bounding box. These are observation counts, *not* distinct installations or independently verified geolocation errors. This is **source profiling (S04)**, not an executed load of actual source rows into SQL.
 
+## S04 — 2019–2025 verified original registry source coverage
+
+[Core study QA](processed/2019_2025_research_window_source_QA.json) reconciles all 28 source pairs against GitHub Release SHA-256s and seven annual summaries. **58,441,161** original registry CSV lines were encountered; **58,428,233** have the expected column count and numeric station ID. Exactly **12,928** original lines have malformed CSV field counts (not repaired); these occur in 2022 (**4,067**), 2023 (**6,669**), 2024 (**1,462**) and 2025 (**730**). Source-forensic reports retain affected original dates, line numbers and a bounded number of examples.
+
+Common [malformed anagrafica examples](processed/2022_Q2_anagrafica_original_forensics.json) include unescaped semicolons inside the original `Indirizzo` text (notably the HTML entity `&#039;`); other cases insert an extra empty field. **No heuristic merge or silent deletion has been certified.** These rows need explicit S05 parsing-repair policy with regression tests and exact source lineage before their attributes can be SQL-loaded.
+
+The price-to-station exact-day match rate across **239,893,681** parseable price observations is **99.70547%**; **706,554** price rows have no same-day registry. They remain in the source-aware LEFT JOIN with missing geographic attributes. There are **19 extra quarter-pairs not yet profiled** beyond the central 2019–2025 study. The registry table definitions and view are DDL-tested with synthetic observations only; **no real source SQL import exists yet**.
+
 ## Normalized SQL mapping (S04 design; no real source rows loaded)
 
 | Original field | Canonical destination |
@@ -93,7 +101,7 @@ The registry sample includes **1,120 station-day rows** with invalid/missing coo
 | `Comune`, `Provincia` | `source_municipality`, `source_province` |
 | `Latitudine`, `Longitudine` | preserve exact `source_latitude/longitude`, derive checked decimal `latitude/longitude`, set `coordinate_anomaly` |
 
-[DDL 008](../../database/schema/008_station_registry_snapshots.sql) · [Exact-day LEFT JOIN view 009](../../database/schema/009_station_price_registry_view.sql) · [Synthetic SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459). DDL was executed against an ephemeral test instance only. No 2019 source observations have been inserted into SQL.
+[DDL 008](../../database/schema/008_station_registry_snapshots.sql) · [Exact-day LEFT JOIN view 009](../../database/schema/009_station_price_registry_view.sql) · [Synthetic SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459). DDL was executed against an ephemeral test instance only. No original MIMIT registry observations have been inserted into SQL.
 
 ## Integration
 

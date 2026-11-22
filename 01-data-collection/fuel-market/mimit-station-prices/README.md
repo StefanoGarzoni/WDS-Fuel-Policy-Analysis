@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT historical station prices**
 
-**Status: S04 · Profiling (2019 and 2020 audited in full; remaining 39 source quarter-pairs not yet profiled).** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling now covers all eight paired original 2019–2020 quarterly archives**, but no 94-archive QA or SQL ingestion has yet been certified. The 94 original archives are durably retained. The extended station-price and time-varying registry SQL schema has been [tested on an isolated SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic records only; no original source rows have been loaded to SQL.
+**Status: S04 · Profiling of the complete 2019–2025 research window (28 source quarter-pairs) verified.** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling now covers all 28 paired original price/registry archives in 2019–2025 (56 original files)**, but 19 extra quarter-pairs (2015–2018 and 2026 Q1–Q3) remain outside the profiled window; no real historical SQL import has yet been certified. The 94 original archives are durably retained. The extended station-price and time-varying registry SQL schema has been [tested on an isolated SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic records only; no original source rows have been loaded to SQL.
 
 ## Source, grain and purpose
 
@@ -53,7 +53,7 @@ The original MIMIT page publishes quarterly `.tar.gz` containers with daily `pre
 
 **Bulk-source policy:** The full **7.455 GB compressed, two-feed history is stored as GitHub Release assets, grouped by year** (not Git commits). The complete verified manifest is committed to `main`. The two original feeds share quarterly filenames, so release asset names are disambiguated without changing original bytes. Archiving all original station snapshots in Git would create multi-gigabyte history. Only code, manifest, QA evidence, SQL definitions and suitably small aggregated outputs belong in Git; external archives and large normalized files must remain reproducibly retrievable and checksummed.
 
-## Real source profiling — 2019 Q1 (S04 started)
+## Historical source profiling detail — 2019 Q1
 
 The original `mimit_prezzi_2019_Q1.tar.gz` was byte-checked against the release manifest (SHA-256 `6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55`) and **all 90 daily CSV files were inspected**. [Machine-readable results](processed/2019_Q1_source_profile.json):
 
@@ -89,7 +89,7 @@ The [2019 aggregate source report](../mimit-station-registry/processed/2019_sour
 
 **Source-data corruption:** The original `prezzo_alle_8-20191003.csv` and `prezzo_alle_8-20191004.csv` each contain **316 repeats of `Estrazione del ...`**, with **no price header and no price observations**. Their files are present, but those two dates are *missing usable source data*. No values have been fabricated or forward-filled. Consult [DISCREPANCIES.md](DISCREPANCIES.md).
 
-Only the **2019** annual batch has been fully profiled so far. The 43 other quarterly price archives are retained and await systematic S04 analysis. The SQL station-price schema is still tested only with synthetic rows; no historical source observations were loaded.
+**2019–2025 has now been profiled in full**; this older section documents the 2019 baseline. The 19 extra quarters (2015–2018 and 2026 Q1–Q3) remain outside S04 content profiling. The SQL station-price schema is still tested only with synthetic rows; no historical source observations were loaded.
 ## S04 — Full 2020 historical price source audit
 
 [2020 original annual QA](../mimit-station-registry/processed/2020_source_year_summary.json) records all **four real price/anagrafica quarter pairs**, each verified against immutable GitHub Release SHA-256 values.
@@ -106,6 +106,25 @@ Only the **2019** annual batch has been fully profiled so far. The 43 other quar
 **Missing source observations:** the daily price files **2020-05-07** and **2020-12-25** have no usable data. The **2020-09-09** daily price CSV appears twice in Q3 with **byte-identical** contents (same SHA-256 `857f3331ee13fcc83f88a5012420bb259b07c8090b35b293be981954dd156f0d`): the profiling counts it once but records both TAR entries. The original archive remains unchanged. [Discrepancy register](DISCREPANCIES.md).
 
 The real **2020-Q2 registry** also duplicates a TAR member for May 7, with one metadata-only and one valid original CSV; this was checked before any selection. No source data have yet been imported into SQL Server.
+
+## S04 — Core research-window source profile: 2019–2025
+
+[Full original-source study QA](../mimit-station-registry/processed/2019_2025_research_window_source_QA.json) · [Automatic replay of all seven annual reports](../../../.github/workflows/mimit-research-window-s04.yml) · [28 quarterly original-source inspections](../mimit-station-registry/processed/)
+
+| Original 2019–2025 evidence | Verified |
+| --- | ---: |
+| Quarterly price/anagrafica pairs profiled | **28** (56 original Release assets, SHA-256 verified) |
+| Calendar days | **2,557** |
+| Days with usable price data | **2,548** |
+| Raw CSV price lines | **239,893,687** |
+| Parseable station price observations | **239,893,681** |
+| Same-day matching registry observations | **239,187,127** (**99.70547%** of parseable prices) |
+| Prices lacking same-day registry | **706,554**, retained |
+| Unparseable original price lines | **6** (4 malformed CSV lines + 2 invalid IDs; all in 2022 Q4) |
+
+**Nine dates have no usable price observations:** 2019-10-03/04, 2020-05-07 and 2020-12-25, 2021-02-20/21 (source CSVs have only extraction metadata), 2022-03-15/16 and 2025-01-11 (price CSV missing from original TAR). Dates are recorded individually with reason in the [global QA](../mimit-station-registry/processed/2019_2025_research_window_source_QA.json); **no filler, interpolation or invented observation**. Byte-identical duplicate source TAR entries are fingerprinted and counted once; conflicting populated duplicates fail the profiler.
+
+The original source contains an anomalous [2022-12-27 CSV](../mimit-station-registry/processed/2022_Q4_prezzi_original_forensics.json) with malformed lines and NUL bytes. It remains intact. **This milestone verifies S04 source availability/profile only**: S05 quality decisions, S06 normalization and S07–S09 SQL/analysis certification are still pending.
 
 ## SQL mapping and reuse
 
