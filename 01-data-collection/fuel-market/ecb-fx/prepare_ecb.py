@@ -113,7 +113,7 @@ def parse_zip(original: bytes, *, today: date | None = None) -> tuple[list[tuple
         "missing_calendar_days_are_not_imputed": True,
         "quote_direction": "1 EUR equals USD amount; EUR per USD is a derived inverse",
         "raw_no_corrections": True,
-        "year_counts": dict(sorted(__import__("collections").Counter(d.year for d, _, _ in parsed).items()))
+        "year_counts": {str(y): count for y, count in sorted(__import__("collections").Counter(d.year for d, _, _ in parsed).items())}
     }
     return records, summary
 
