@@ -1,0 +1,50 @@
+name: Eurostat stock/import official full-history lossless normalize QA
+on:
+  push:
+    branches: [work/eurostat-oil-stocks-imports-s09]
+    paths:
+      - ".github/workflows/eurostat-oil-normalize.yml"
+      - "01-data-collection/fuel-market/oil-imports-stocks/prepare_eurostat.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire official Eurostat full monthly dataset gzip originals
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/euro-originals
+          for code in nrg_stk_oilm nrg_ti_oilm; do
+            curl -fL --retry 3 --retry-all-errors --connect-timeout 20 --max-time 180 \
+              "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/$code?format=TSV&compressed=true" \
+              -o "/tmp/euro-originals/eurostat_$code""_2026-11-22.tsv.gz"
+          done
+          sha256sum /tmp/euro-originals/*.gz
+      - name: Normalize all original source values, 29m zeros and statistical flags
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/oil-imports-stocks/prepare_eurostat.py \
+            --raw /tmp/euro-originals --output /tmp/euro-normalized
+          ls -lh /tmp/euro-normalized/
+      - name: Exact second full-source replay proof
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/oil-imports-stocks/prepare_eurostat.py \
+            --raw /tmp/euro-originals --output /tmp/euro-replayed
+          for file in /tmp/euro-normalized/*; do
+            cmp "$file" "/tmp/euro-replayed/$(basename "$file")"
+          done
+          sha256sum /tmp/euro-normalized/*.gz
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: eurostat-complete-s06-normalized
+          path: |
+            /tmp/euro-normalized/*.gz
+            /tmp/euro-normalized/source_quality.json
+          retention-days: 7
