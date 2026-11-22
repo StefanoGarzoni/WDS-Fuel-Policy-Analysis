@@ -98,18 +98,21 @@ jobs:
           python - <<'PY'
           import os, pathlib, tarfile, re, hashlib
           archive=pathlib.Path("/tmp/mimit")/f"mimit_anagrafica_{os.environ['YEAR']}_Q{os.environ['QUARTER']}.tar.gz"
+          targets={2015:("20150114",), 2016:("20160601",)}
+          selected=targets.get(int(os.environ["YEAR"]),())
           with tarfile.open(archive,"r:gz") as tar:
               shown=0
               for member in tar:
                   if not member.isfile() or not member.name.endswith(".csv"):
                       continue
+                  if not any(d in member.name for d in selected):
+                      continue
                   with tar.extractfile(member) as file:
-                      raw=file.read(1024)
-                  print("ORIGINAL_HEADER_SAMPLE",member.name,"bytes",member.size,
-                        "first_bytes_repr",repr(raw[:300]))
+                      raw=file.read(4096)
+                  print("ORIGINAL_HEADER_TARGET",member.name,"bytes",member.size,
+                        "first_bytes_repr",repr(raw[:500]))
                   shown+=1
-                  if shown==3:
-                      break
+              print("DIAGNOSTIC_TARGET_MEMBERS",shown)
           PY
       - name: Triage original malformed rows without corrections
         shell: bash
