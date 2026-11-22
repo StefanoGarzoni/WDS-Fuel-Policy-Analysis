@@ -45,13 +45,20 @@ def csv_members(path, header):
                 raise ValueError(f"Unreadable TAR source member: {member.name}")
             with source, io.TextIOWrapper(source, encoding="utf-8-sig", newline="") as text:
                 records = csv.reader(text, delimiter=";")
-                metadata = next(records, [])
-                actual = tuple(next(records, []))
-                if actual != header:
-                    raise ValueError(f"Unexpected original columns at {day}: {actual}")
-                if metadata != [f"Estrazione del {day.isoformat()}"]:
-                    raise ValueError(f"Original metadata/date mismatch at {day}: {metadata}")
-                yield day, member.name, records
+                metadata_count = 0
+                for _ in range(12):
+                    line = next(records, [])
+                    if tuple(line) == header:
+                        break
+                    if line == [f"Estrazione del {day.isoformat()}"]:
+                        metadata_count += 1
+                        continue
+                    raise ValueError(f"Unrecognized pre-header row at {day}: {line[:4]}")
+                else:
+                    raise ValueError(f"Missing original CSV header at {day}")
+                if metadata_count == 0:
+                    raise ValueError(f"Missing original source extraction date at {day}")
+                yield day, member.name, records, metadata_count
 
 
 def complete_days(days):
@@ -74,7 +81,10 @@ def audit(registry_path: Path, price_path: Path) -> dict:
     coordinate_anomalies = 0
     missing_coordinate = 0
     registry_firstlast = [None, None]
-    for day, member, rows in csv_members(registry_path, REGISTRY_HEADER):
+    nonstandard_registry_preambles = {}
+    for day, member, rows, preamble_count in csv_members(registry_path, REGISTRY_HEADER):
+        if preamble_count != 1:
+            nonstandard_registry_preambles[day.isoformat()] = preamble_count
         if day in registry_by_day:
             raise ValueError(f"Duplicate registry daily snapshot {day}")
         ids = set()
@@ -130,9 +140,12 @@ def audit(registry_path: Path, price_path: Path) -> dict:
         raise ValueError("No original station-registry daily records")
 
     price_firstlast = [None,None]
+    nonstandard_price_preambles = {}
     price_dates = set()
     unmatched_stations_by_day = {}
-    for day, member, rows in csv_members(price_path, PRICE_HEADER):
+    for day, member, rows, preamble_count in csv_members(price_path, PRICE_HEADER):
+        if preamble_count != 1:
+            nonstandard_price_preambles[day.isoformat()] = preamble_count
         price_dates.add(day)
         counts["price_daily_files"] += 1
         price_firstlast[0] = min(price_firstlast[0], day) if price_firstlast[0] else day
@@ -169,6 +182,8 @@ def audit(registry_path: Path, price_path: Path) -> dict:
             "prices": fingerprint(price_path),
             "anagrafica": fingerprint(registry_path)
         },
+        "nonstandard_registry_header_preambles": nonstandard_registry_preambles,
+        "nonstandard_price_header_preambles": nonstandard_price_preambles,
         "registry_header": list(REGISTRY_HEADER),
         "price_header": list(PRICE_HEADER),
         "registry_date_range": [d.isoformat() for d in registry_firstlast],
