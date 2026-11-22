@@ -21,6 +21,10 @@ erDiagram
     SOURCE_SNAPSHOTS ||--o{ EXCHANGE_RATES : "original ECB historical ZIP"
     DATA_SOURCES ||--o{ OIL_MARKET_PRICES : "identifies EIA oil price source"
     SOURCE_SNAPSHOTS ||--o{ OIL_MARKET_PRICES : "immutable EIA original XLS"
+    DATA_SOURCES ||--o{ OIL_SUPPLY_NONZERO : "Eurostat source identity"
+    SOURCE_SNAPSHOTS ||--o{ OIL_SUPPLY_NONZERO : "immutable stocks/import original"
+    DATA_SOURCES ||--o{ OIL_SUPPLY_ZERO_RUNS : "Eurostat zeros source"
+    SOURCE_SNAPSHOTS ||--o{ OIL_SUPPLY_ZERO_RUNS : "original zero source vintage"
     DATA_SOURCES ||--o{ STATION_FUEL_PRICES : "identifies station-price feed"
     SOURCE_SNAPSHOTS ||--o{ STATION_FUEL_PRICES : "original quarter archive"
     DATA_SOURCES ||--o{ STATION_REGISTRY_SNAPSHOTS : "registry source"
@@ -80,6 +84,42 @@ erDiagram
         char source_snapshot_sha256 FK
         decimal usd_per_eur
         decimal eur_per_usd
+    }
+    OIL_SUPPLY_NONZERO {
+        varchar source_id FK
+        char source_snapshot_sha256 FK
+        varchar dataset_code PK
+        varchar original_series_key PK
+        date period_start PK
+        varchar geo_code
+        varchar product_code
+        varchar unit_code
+        varchar stock_flow_code
+        varchar partner_code
+        decimal quantity_thousand_tonnes
+        varchar original_numeric_text
+        varchar original_flag
+        int original_tsv_row
+    }
+    OIL_SUPPLY_ZERO_RUNS {
+        varchar source_id FK
+        char source_snapshot_sha256 FK
+        varchar dataset_code PK
+        varchar original_series_key PK
+        date first_period PK
+        date last_period
+        int number_of_months
+        varchar geo_code
+        varchar product_code
+        varchar stock_flow_code
+        varchar partner_code
+        varchar original_numeric_text
+        varchar original_flag
+        int original_tsv_row
+    }
+    OIL_SUPPLY_MONTH_CALENDAR {
+        varchar dataset_code PK
+        date period_start PK
     }
     OIL_MARKET_PRICES {
         varchar source_id PK,FK
@@ -160,6 +200,16 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 - **Integration proof:** **2,122** original Italian weekly price facts matched to MASE weekly records in real SQL Server. Second EU import inserted **zero** price/FX rows; intentional changed original price was detected and rolled back. The CI database is **ephemeral**, not a permanent WDS deployment.
 - **Scope:** The original XLSX also includes Consumption, VAT, Excise and Other Indirect Tax tabs, retained unchanged. These distinct fiscal/demand logical datasets are **not** certified S09 in this weekly-price dataset.
 
+## Eurostat original oil stocks/imports — complete historical S09 SQL integration (2026-11-22)
+
+[Certified source, QA and limits](../fuel-market/oil-imports-stocks/CERTIFICATION.md) · [successful original-source SQL Server CI #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448). Both complete official original compressed TSV sources have **distinct SHA-256** snapshot identities under stable `FUEL_MARKET__OIL_IMPORTS_STOCKS`. Eurostat original `nrg_ti_oilm` imports start **2008-01**, `nrg_stk_oilm` stocks start **2013-01**; the frozen 2026-11-22 versions end at **2026-10**. The project's 1970 earliest-period rule is limited by provider coverage.
+
+- [Schema 017](schema/017_eurostat_oil_supply.sql) defines `wds.oil_supply_nonzero` (**2,938,609 original nonzero records**), `wds.oil_supply_zero_runs` (**832,628 reversibly encoded actual source-zero intervals**) and `wds.oil_supply_month_calendar` (exact 166 stock and 226 import months). Every source fact retains dataset, original Eurostat series key, month, geo, product, stock flow or partner, `THS_T` unit, original string/flag/row, and immutable original-file SHA FK.
+- [View 018](schema/018_eurostat_oil_supply_view.sql) expands *only original reported zeros*, reconstructing **32,320,255 authentic numeric observations**. **25,355,795 explicitly missing original cells** remain absent, not fabricated zeros. Negatives (**1,840**) and provisional `p` cells (**193,469**) remain distinguishable, with no arbitrary corrections.
+- SQL Server 2022 **real-source CI verified every stored row and fully reconciled the expanded original count and flags**. Integration found **448** compatible original Italian monthly MASE price matches to imports and **328** to stock periods, without mixing monthly stock levels with trade flows or summing aggregate source codes.
+- Second complete SQL load inserted **0** records; intentional alteration of an original source numeric fact was detected, then the SQL transaction rolled back.
+- **Ephemeral SQL Server in CI only.** The DDL and source-audit do *not* imply that a persistent WDS database was deployed.
+
 ## Table inventory
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
@@ -180,7 +230,9 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | `wds.oil_market_prices` | Source-aware original oil-market quotations; PK source+date+commodity+currency+unit | EIA Brent (**9,132** real source rows); refined wholesale candidate only | **DDL defined** ([012](schema/012_oil_market_prices.sql)) | **Real-data CI verified, ephemeral** ([run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)); no permanent DB |
 | `wds.v_brent_eur_daily` / `wds.v_brent_monthly` | Same-date ECB LEFT JOIN, and observed-day monthly oil-price aggregates | EIA Brent + ECB + MASE monthly | **View DDL** ([013](schema/013_brent_fx_daily_view.sql), [014](schema/014_brent_monthly_view.sql)) | **Real-data CI verified** (6,642 FX matches, 475 oil months, 740 MASE facts); no permanent DB |
 | `wds.fuel_margins` | Source-defined distributor/retail gross margin measures | MIMIT theoretical margins | Candidate | Not verified |
-| `wds.oil_supply` / `wds.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
+| `wds.oil_supply_nonzero` / `wds.oil_supply_zero_runs` | All source-observed Eurostat monthly nonzero values + losslessly encoded *numeric* original zeros; source/series/month keys and raw SHA FK | Eurostat stocks and imports (**2,938,609 nonzero + 832,628 zero runs**) | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql)) | **Real-data CI verified** ([run #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448)), ephemeral; persistent DB not verified |
+| `wds.oil_supply_month_calendar` / `wds.v_oil_supply_all_observed` | Original source monthly axes and observed-only zero-run expansion reconstructing 32,320,255 authentic numeric source observations | Eurostat monthly stocks/imports | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql), [018](schema/018_eurostat_oil_supply_view.sql)) | **Real source CI verified**, missing cells not imputed |
+| `wds.oil_production` | Source-specific production quantities, distinct from stock/import dimensions | OPEC and potential other production sources | Candidate | Not verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
 | `wds.ev_registrations` / `wds.vehicle_fleet` | New registrations versus circulating vehicles | Ember, UNRAE, ACI, IEA | Candidate | Not verified |
