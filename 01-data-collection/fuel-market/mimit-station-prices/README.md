@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT historical station prices**
 
-**Status: S03 · Acquired.** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling has begun with the real 2019-Q1 price archive**, but no 94-archive QA or SQL ingestion has yet been certified. The schema has been [tested on disposable SQL Server 2022](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) using synthetic rows; no original historical archive has been downloaded, retained or loaded.
+**Status: S04 · Profiling in progress (2019 Q1 verified; remaining 46 quarters pending).** All **94 historical original archives** (47 prices + 47 anagrafiche) are retained as [GitHub Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and independently matched to [manifest SHA-256/size metadata](manifest/github_release_assets.json). **S04 profiling has begun with the real 2019-Q1 price archive**, but no 94-archive QA or SQL ingestion has yet been certified. The 94 original archives are durably retained. The extended station-price and time-varying registry SQL schema has been [tested on an isolated SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic records only; no original source rows have been loaded to SQL.
 
 ## Source, grain and purpose
 
@@ -68,6 +68,11 @@ The original `mimit_prezzi_2019_Q1.tar.gz` was byte-checked against the release 
 
 These totals apply **only to 2019 Q1**. This is a valid real-data S04 pilot, not evidence that all other quarters have been profiled. Preserve fuel labels exactly and keep anomalous prices for investigation rather than making silent corrections.
 
+## S04 — Verified exact-day match with historical anagrafica
+
+The full [2019-Q1 source join profile](../mimit-station-registry/processed/2019_Q1_price_registry_join.json) checked **8,398,152** original price facts against **2,010,651** original station-day registry observations. **8,395,992** prices joined by exactly `idImpianto + snapshot_date` (**99.974%**); **2,160** retained prices have no same-day station record. All 90 registry and price days are present. [Real-source CI audit](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047185973).
+
+Historical brand, manager and coordinates must come from the **same-day** registry, not today's station metadata. The canonical [LEFT JOIN view](../../database/schema/009_station_price_registry_view.sql) preserves all price facts and leaves unmatched geography NULL. Its behavior has passed a [SQL Server test](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with **synthetic** records; actual historic database import is not yet S07 verified.
 ## SQL mapping and reuse
 
 | Source field / provenance | Canonical SQL target |
@@ -81,7 +86,7 @@ These totals apply **only to 2019 Q1**. This is a valid real-data S04 pilot, not
 | `dtComu` | `last_communicated_at DATETIME2(0)` (no UTC assumption) |
 | Derived only | `fuel_type` standard family and `price_anomaly` indicator |
 
-**Row identity:** source ID + snapshot date + station ID + original fuel label + service mode. Do not collapse independent operators' records or mistake an unchanged daily snapshot price for a new price announcement. `wds.station_fuel_prices` is shared with the current MIMIT feed, but source IDs prevent collisions; `wds.stations` will be designed for the registry source.
+**Row identity:** source ID + snapshot date + station ID + original fuel label + service mode. Do not collapse independent operators' records or mistake an unchanged daily snapshot price for a new price announcement. `wds.station_fuel_prices` is shared with the current MIMIT feed, but source IDs prevent collisions; `wds.stations` and `wds.station_registry_snapshots` are defined for the time-varying registry source.
 
 ## Verify and use the scripts
 

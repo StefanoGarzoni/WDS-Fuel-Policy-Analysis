@@ -3,7 +3,7 @@ MASE_MONTHLY_FUEL_PRICES,fuel-market,mase-monthly-prices,wds.fuel_prices,ddl_def
 FUEL_MARKET__MASE_WEEKLY_PRICES,fuel-market,mase-weekly-prices,wds.fuel_prices,ddl_defined,https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti
 FUEL_MARKET__MIMIT_STATION_PRICES,fuel-market,mimit-station-prices,wds.station_fuel_prices,ddl_defined,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi
 FUEL_MARKET__MIMIT_DAILY_PRICES,fuel-market,mimit-daily-prices,wds.station_fuel_prices,candidate,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
-FUEL_MARKET__MIMIT_STATION_REGISTRY,fuel-market,mimit-station-registry,wds.stations,candidate,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+FUEL_MARKET__MIMIT_STATION_REGISTRY,fuel-market,mimit-station-registry,wds.stations + wds.station_registry_snapshots,ddl_defined,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 FUEL_MARKET__EU_OIL_BULLETIN,fuel-market,eu-oil-bulletin,wds.fuel_prices,candidate,https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
 FUEL_MARKET__BRENT_CRUDE,fuel-market,brent-crude,wds.oil_market_prices,candidate,https://fred.stlouisfed.org/series/DCOILBRENTEU
 FUEL_MARKET__ECB_FX,fuel-market,ecb-fx,wds.exchange_rates,candidate,https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html

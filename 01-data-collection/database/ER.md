@@ -15,6 +15,9 @@ erDiagram
     SOURCE_SNAPSHOTS ||--o{ FUEL_PRICES : "sourced from"
     DATA_SOURCES ||--o{ STATION_FUEL_PRICES : "identifies station-price feed"
     SOURCE_SNAPSHOTS ||--o{ STATION_FUEL_PRICES : "original quarter archive"
+    DATA_SOURCES ||--o{ STATION_REGISTRY_SNAPSHOTS : "registry source"
+    SOURCE_SNAPSHOTS ||--o{ STATION_REGISTRY_SNAPSHOTS : "original registry quarter"
+    STATIONS ||--o{ STATION_REGISTRY_SNAPSHOTS : "daily attributes"
 
     DATA_SOURCES {
         varchar source_id PK
@@ -28,6 +31,25 @@ erDiagram
         nvarchar raw_file_path
         datetime retrieved_at
         datetime published_at
+    }
+    STATIONS {
+        int station_id PK
+    }
+    STATION_REGISTRY_SNAPSHOTS {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        date snapshot_date PK
+        int station_id PK,FK
+        nvarchar archive_member
+        nvarchar source_manager
+        nvarchar source_brand
+        nvarchar source_municipality
+        nvarchar source_province
+        nvarchar source_latitude
+        nvarchar source_longitude
+        decimal latitude
+        decimal longitude
+        bit coordinate_anomaly
     }
     STATION_FUEL_PRICES {
         varchar source_id PK,FK
@@ -73,7 +95,9 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | `wds.v_fuel_prices_weekly` | Source-preserving weekly view with original report date; no missing-week fill | MASE weekly, later EU bulletin | **DDL defined** ([005](schema/005_weekly_source_report_date.sql), [006](schema/006_weekly_view.sql)) | **CI verified, ephemeral** ([combined SQL run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)); persistent DB not verified |
 | `wds.refinery_capacity` | Annual country capacity, natural key source + country + year | EU refinery capacity | **Logical draft (S04)** | Not verified |
 | `wds.station_fuel_prices` | Daily station × fuel label × service snapshot; immutable archive provenance | MIMIT historical and daily station-price sources | **DDL designed and schema CI tested** ([007](schema/007_station_fuel_prices.sql)) | **Synthetic CI success** ([run #44908303611](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611)); **no historical archive loaded**, no persistent DB |
-| `wds.stations` | Historical station registry keyed by source-station ID and validity | MIMIT station registry | Candidate | Not verified |
+| `wds.stations` | Persistent MIMIT station identity only; no timeless brand/location | MIMIT historical registry | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); no historic rows loaded |
+| `wds.station_registry_snapshots` | Time-varying station metadata, PK source+day+ID and archive SHA FK | MIMIT historical registry | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); no historic rows loaded |
+| `wds.v_station_prices_with_registry` | Exact-day station ID LEFT JOIN; missing registry stays NULL | MIMIT prices + historical registry | **DDL defined** ([009](schema/009_station_price_registry_view.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); real data join verified outside SQL |
 | `wds.oil_market_prices` / `wds.exchange_rates` / `wds.fuel_margins` | Market quotes, FX and margin indicators | Brent, CIF MED, ECB, MIMIT | Candidate | Not verified |
 | `wds.oil_supply` / `wds.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
@@ -89,9 +113,9 @@ The authoritative *source-to-table* mapping for all 45 dataset directories is [s
 
 [Dataset README](../fuel-market/mimit-station-prices/README.md) · [28-quarter archive manifest](../fuel-market/mimit-station-prices/manifest/archives_2019_2025.csv) · [DDL design](schema/007_station_fuel_prices.sql)
 
-A daily station price is **not** a national aggregate. It requires its own table and retains individual station ID, raw fuel label, service mode, as-of-08:00 snapshot date and original `dtComu`. Quarterly `tar.gz` SHA-256 plus the raw member filename provide lineage to the precise daily source. The prospective station registry (separate dataset) may later connect historical province, operator and brand; **no such join is implied to be implemented today**.
+A daily station price is **not** a national aggregate. It requires its own table and retains individual station ID, raw fuel label, service mode, as-of-08:00 snapshot date and original `dtComu`. Quarterly `tar.gz` SHA-256 plus the raw member filename provide lineage to the precise daily source. Historical registry fields are now designed in `wds.stations` (ID only) and `wds.station_registry_snapshots` (daily manager, brand, location). [View 009](schema/009_station_price_registry_view.sql) preserves all station-price rows through LEFT JOIN on matching date+station ID; no later labels are retroactively applied. The view was executed in ephemeral SQL Server with synthetic test data only.
 
-**Evidence:** Source structure verified against official MIMIT metadata. The [full two-feed archive plan](../fuel-market/mimit-station-prices/manifest/archives_2015_2026_planned.csv) tracks 47 historic quarters from 2015-Q1 through 2026-Q3 (94 separate price/station-registry files). The 2019–2025 [manifest](../fuel-market/mimit-station-prices/manifest/archives_2019_2025.csv) enumerates 28 exact official links and listed quarter sizes. A [successful SQL Server schema CI test](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) checks the canonical table's constraints and repeatable DDL using **only synthetic records**; all 94 original archives are now retained and verified in [GitHub Releases](../fuel-market/mimit-station-prices/manifest/github_release_assets.json). The [real 2019-Q1 price source profile](../fuel-market/mimit-station-prices/processed/2019_Q1_source_profile.json) verifies 90 daily files and 8,398,152 raw records, and identifies 487 suspicious standard-fuel prices ≤0.010 EUR/L. Other quarters and anagrafiche are not yet profiled. The SQL file is a **schema proposal**, not an executed migration or proof of S04/S07. Both historical MIMIT datasets are **S03 Acquired**, with real-data S04 profiling in progress for prices; `wds.station_fuel_prices` remains undeployed (the CI schema test used synthetic rows only).
+**Evidence:** Source structure verified against official MIMIT metadata. The [full two-feed archive plan](../fuel-market/mimit-station-prices/manifest/archives_2015_2026_planned.csv) tracks 47 historic quarters from 2015-Q1 through 2026-Q3 (94 separate price/station-registry files). The 2019–2025 [manifest](../fuel-market/mimit-station-prices/manifest/archives_2019_2025.csv) enumerates 28 exact official links and listed quarter sizes. A [successful SQL Server schema CI test](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) checks the canonical table's constraints and repeatable DDL using **only synthetic records**; all 94 original archives are now retained and verified in [GitHub Releases](../fuel-market/mimit-station-prices/manifest/github_release_assets.json). The [real 2019-Q1 price source profile](../fuel-market/mimit-station-prices/processed/2019_Q1_source_profile.json) verifies 90 daily files and 8,398,152 raw records, and identifies 487 suspicious standard-fuel prices ≤0.010 EUR/L. Other quarters and anagrafiche are not yet profiled. Both historical MIMIT datasets have reached **S04 Profiling**, completed for a real 2019-Q1 pilot only; the remaining 46 quarters must still be profiled. The station schema and temporal view have been [successfully executed in disposable SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic rows; **no historical source facts have been imported and no persistent database has been deployed**.
 
 ## Draft: refinery capacity (S04)
 

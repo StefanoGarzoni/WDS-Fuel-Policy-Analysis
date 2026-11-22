@@ -14,6 +14,8 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
 | [schema/004_monthly_view.sql](schema/004_monthly_view.sql) | Shared, source-aware analytical view `wds.v_fuel_prices_monthly` |
+| [schema/008_station_registry_snapshots.sql](schema/008_station_registry_snapshots.sql) | Original MIMIT station identity and daily historical metadata; synthetic CI passed |
+| [schema/009_station_price_registry_view.sql](schema/009_station_price_registry_view.sql) | Exact-day LEFT JOIN to the registry, retaining unmatched prices |
 | [schema/007_station_fuel_prices.sql](schema/007_station_fuel_prices.sql) | MIMIT station-price schema designed; [SQL contract CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) with synthetic rows only, no real deployment |
 | [schema/005_weekly_source_report_date.sql](schema/005_weekly_source_report_date.sql) | Add original weekly report date to shared fact table, nullable for monthly sources |
 | [schema/006_weekly_view.sql](schema/006_weekly_view.sql) | Source-aware `wds.v_fuel_prices_weekly` view, no imputation |
@@ -41,6 +43,11 @@ The MASE source uses [load_canonical_sqlserver.py](../fuel-market/mase-monthly-p
 
 [Weekly importer](../fuel-market/mase-weekly-prices/load_weekly_sqlserver.py) uses the same schema and source/snapshot identity contract. The [weekly SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) verified **2,206 weekly facts alongside 740 monthly facts** in `wds.fuel_prices`, separate SQL views, all monetary values, absence of missing-week filler, idempotent reimport and rollback. [Weekly certification](../fuel-market/mase-weekly-prices/CERTIFICATION.md) defines scientific limitations. This is a successful reproducibility test in an **ephemeral** SQL Server instance, not persistent deployment.
 
+### MIMIT S04 real-data pilot: station metadata and price joins
+
+The [original 2019-Q1 paired-source audit](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047185973) confirmed **8,395,992 / 8,398,152** price facts can link to a same-day registry entry, **2,160** cannot. Registry source profiling found **2,010,651** station-days from **22,976** distinct stations, and documented 358 coordinate problem rows (256 invalid/missing + 102 outside a conservative bounding box). The original data are unchanged.
+
+`wds.stations` holds the identity; `wds.station_registry_snapshots` stores source-date-specific location, brand and manager with the original archive SHA. `wds.v_station_prices_with_registry` performs LEFT JOIN on **exact ID and date**, preserving unmatched price records. [SQL schema CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) passed with synthetic records; this is **not proof of loading source data into SQL Server**.
 ## Schema governance
 
 **S04:** derive the logical model and data-source mappings from profiling. **S06:** align normalized exports with canonical fields. **S07:** execute reviewed DDL and transactional loaders, assert foreign keys/unique constraints and verify database row counts. **S08:** validate views and cross-source temporal joins. **S09:** record dataset/version certification.
