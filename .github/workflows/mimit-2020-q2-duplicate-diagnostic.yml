@@ -1,0 +1,55 @@
+name: MIMIT 2020 Q2 duplicate registry source member forensic
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-2020-q2-duplicate-diagnostic.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-raw-archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch verified original registry quarter
+        shell: bash
+        run: |
+          mkdir -p /tmp/mimit-2020q2
+          gh release download mimit-archivi-2020 --repo ${{ github.repository }} \
+            --pattern mimit_anagrafica_2020_Q2.tar.gz --dir /tmp/mimit-2020q2
+      - name: Audit duplicate same-day TAR member contents without extraction
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib,tarfile,collections,pathlib,json,re
+          original=pathlib.Path('/tmp/mimit-2020q2/mimit_anagrafica_2020_Q2.tar.gz')
+          manifest=json.loads(pathlib.Path('01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json').read_text())
+          expected=next(x for x in manifest['assets'] if (x['year'],x['quarter'],x['kind'])==(2020,2,'anagrafica'))
+          with original.open('rb') as f:sha=hashlib.file_digest(f,'sha256').hexdigest()
+          assert sha==expected['sha256'] and original.stat().st_size==expected['size_bytes']
+          dates=collections.defaultdict(list)
+          with tarfile.open(original,'r:gz') as t:
+            for m in t:
+              if not m.isfile() or not m.name.endswith('.csv'):continue
+              day=re.search(r'(\d{8})\.csv$',m.name)
+              if not day:
+                print('MISSING_DAY',repr(m.name))
+                continue
+              with t.extractfile(m) as f:
+                data=f.read()
+              dates[day[1]].append({'name':m.name,'size':len(data),
+                  'sha256':hashlib.sha256(data).hexdigest(),
+                  'head_lines':[repr(x[:180]) for x in data.splitlines()[:3]]})
+          duplicate={k:v for k,v in dates.items() if len(v)>1}
+          print('ORIGINAL_ARCHIVE_SHA256',sha)
+          print('DAILY_MEMBERS',sum(map(len,dates.values())),'UNIQUE_DATES',len(dates))
+          print('DUPLICATE_DATES_COUNT',len(duplicate))
+          print('DUPLICATE_DATE_DETAILS',json.dumps(duplicate,ensure_ascii=False))
+          print('DATE_20200507',json.dumps(dates.get('20200507',[]),ensure_ascii=False))
+          PY
