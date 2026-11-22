@@ -2,6 +2,11 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **mimit-station-registry**
 
+
+## Updated full-history requirement
+
+**Full source coverage is the goal:** all 47 immutable quarterly station-registry archives from 2015-Q1 through 2026-Q3 must be audited and processed under the same data-quality and SQL certification rules. The currently verified S04 study subset consists of 28 quarters (2019–2025); the 19 additional archived quarters are **not yet certified**. New forensic S05 code inventories all malformed original rows without modification and the full-history workflow audits the remaining quarters from SHA-256-verified Releases. A successful synthetic unit test is not proof of full-history source integrity.
+
 ## Source and purpose
 
 - **Official source:** [MIMIT station registry](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti)
