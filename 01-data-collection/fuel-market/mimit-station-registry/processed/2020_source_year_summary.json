@@ -1,0 +1,171 @@
+{
+  "year": 2020,
+  "status": "S04 partial historical data profile; not complete QA for all years; no real SQL import",
+  "total_quarters_profiled": 4,
+  "totals": {
+    "registry_daily_files": 365,
+    "price_daily_files": 366,
+    "registry_rows": 8608524,
+    "price_rows": 36175861,
+    "price_rows_joinable_same_day": 36044707,
+    "price_rows_without_same_day_registry": 131154
+  },
+  "price_days_without_usable_records": [
+    "2020-05-07",
+    "2020-12-25"
+  ],
+  "price_usable_days": 364,
+  "registry_invalid_or_missing_coordinate_station_days": 1120,
+  "registry_coordinates_outside_italy_box_station_days": 655,
+  "exact_day_join_coverage_percent": 99.63745,
+  "quarters": [
+    {
+      "quarter": 1,
+      "registry_archive_sha256": "b89723372a081b2fd0dc36b4f4a6d6932fe4ab8ea6a16028eb0555ed06e61eea",
+      "price_archive_sha256": "7cd7b426a33a17138ee5ded989f27fd7952ea9bff230ab2e9d42aa506bef4dfa",
+      "registry_days": 91,
+      "price_file_days": 91,
+      "price_usable_days": 91,
+      "registry_rows": 2120002,
+      "price_rows": 8995024,
+      "joined_price_rows": 8961906,
+      "unmatched_price_rows": 33118,
+      "metadata_only_price_days": [],
+      "metadata_only_members": {}
+    },
+    {
+      "quarter": 2,
+      "registry_archive_sha256": "d4e1257db1f90d096b51d787672d27e85eae39bb787dca85ac31ad76caafd9ec",
+      "price_archive_sha256": "3c9cf70843cfa55a7862f07a6674da404cbdf4730844a3b381178de7a5f255b6",
+      "registry_days": 91,
+      "price_file_days": 91,
+      "price_usable_days": 90,
+      "registry_rows": 2135971,
+      "price_rows": 8932854,
+      "joined_price_rows": 8900558,
+      "unmatched_price_rows": 32296,
+      "metadata_only_price_days": [
+        "2020-05-07"
+      ],
+      "metadata_only_members": {
+        "2020-05-07": {
+          "member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20200507.csv",
+          "repeated_extraction_metadata_lines": 316,
+          "reason": "missing CSV header and data; metadata only"
+        }
+      }
+    },
+    {
+      "quarter": 3,
+      "registry_archive_sha256": "a6a81496c6f31e35b45430f6a5bc920b91c04aa27cd183aa8580cf077fd169e1",
+      "price_archive_sha256": "eed96330558aab3cb914c8aae876c9c1f67b49615d3d2d900075c74328a6b8a9",
+      "registry_days": 92,
+      "price_file_days": 92,
+      "price_usable_days": 92,
+      "registry_rows": 2178823,
+      "price_rows": 9127158,
+      "joined_price_rows": 9094060,
+      "unmatched_price_rows": 33098,
+      "metadata_only_price_days": [],
+      "metadata_only_members": {}
+    },
+    {
+      "quarter": 4,
+      "registry_archive_sha256": "9a9619ba65b4ab870878f58555b53fb73b4c5d73f383e4d4af1a4a0d325197bf",
+      "price_archive_sha256": "b4233235a1561af239fc408e06bd24f67c18e1433e2d821da89d5fc67c6bdf25",
+      "registry_days": 91,
+      "price_file_days": 92,
+      "price_usable_days": 91,
+      "registry_rows": 2173728,
+      "price_rows": 9120825,
+      "joined_price_rows": 9088183,
+      "unmatched_price_rows": 32642,
+      "metadata_only_price_days": [
+        "2020-12-25"
+      ],
+      "metadata_only_members": {
+        "2020-12-25": {
+          "member": "ftproot/osservaprezzi/copied/prezzo_alle_8-20201225.csv",
+          "repeated_extraction_metadata_lines": 316,
+          "reason": "missing CSV header and data; metadata only"
+        }
+      }
+    }
+  ],
+  "calendar_quarter_coverage": [
+    {
+      "quarter": 1,
+      "calendar_start": "2020-01-01",
+      "calendar_end": "2020-03-31",
+      "expected_calendar_days": 91,
+      "registry_source_file_days": 91,
+      "price_source_file_days": 91,
+      "registry_dates_absent_from_archive": [],
+      "price_dates_absent_from_archive": [],
+      "registry_dates_with_no_usable_records": [],
+      "price_dates_with_no_usable_records": [],
+      "registry_duplicate_raw_member_dates": [],
+      "price_duplicate_raw_member_dates": [],
+      "registry_total_tar_csv_members": 91,
+      "price_total_tar_csv_members": 91
+    },
+    {
+      "quarter": 2,
+      "calendar_start": "2020-04-01",
+      "calendar_end": "2020-06-30",
+      "expected_calendar_days": 91,
+      "registry_source_file_days": 91,
+      "price_source_file_days": 91,
+      "registry_dates_absent_from_archive": [],
+      "price_dates_absent_from_archive": [],
+      "registry_dates_with_no_usable_records": [],
+      "price_dates_with_no_usable_records": [
+        "2020-05-07"
+      ],
+      "registry_duplicate_raw_member_dates": [
+        "2020-05-07"
+      ],
+      "price_duplicate_raw_member_dates": [],
+      "registry_total_tar_csv_members": 92,
+      "price_total_tar_csv_members": 91
+    },
+    {
+      "quarter": 3,
+      "calendar_start": "2020-07-01",
+      "calendar_end": "2020-09-30",
+      "expected_calendar_days": 92,
+      "registry_source_file_days": 92,
+      "price_source_file_days": 92,
+      "registry_dates_absent_from_archive": [],
+      "price_dates_absent_from_archive": [],
+      "registry_dates_with_no_usable_records": [],
+      "price_dates_with_no_usable_records": [],
+      "registry_duplicate_raw_member_dates": [],
+      "price_duplicate_raw_member_dates": [
+        "2020-09-09"
+      ],
+      "registry_total_tar_csv_members": 92,
+      "price_total_tar_csv_members": 93
+    },
+    {
+      "quarter": 4,
+      "calendar_start": "2020-10-01",
+      "calendar_end": "2020-12-31",
+      "expected_calendar_days": 92,
+      "registry_source_file_days": 92,
+      "price_source_file_days": 92,
+      "registry_dates_absent_from_archive": [],
+      "price_dates_absent_from_archive": [],
+      "registry_dates_with_no_usable_records": [
+        "2020-12-25"
+      ],
+      "price_dates_with_no_usable_records": [
+        "2020-12-25"
+      ],
+      "registry_duplicate_raw_member_dates": [],
+      "price_duplicate_raw_member_dates": [],
+      "registry_total_tar_csv_members": 92,
+      "price_total_tar_csv_members": 92
+    }
+  ]
+}

@@ -8,6 +8,16 @@ class AnnualSummaryTest(unittest.TestCase):
         expected = json.loads((REPORTS / "2019_source_year_summary.json").read_text(encoding="utf-8"))
         self.assertEqual(expected, summarize(2019))
 
+    def test_saved_2020_summary_matches_replay(self):
+        expected = json.loads((REPORTS / "2020_source_year_summary.json").read_text(encoding="utf-8"))
+        self.assertEqual(expected, summarize(2020))
+        self.assertEqual(expected["price_usable_days"], 364)
+        self.assertEqual(expected["price_days_without_usable_records"], ["2020-05-07", "2020-12-25"])
+        self.assertEqual(expected["totals"]["price_rows"], 36175861)
+        self.assertEqual(expected["totals"]["registry_rows"], 8608524)
+        self.assertEqual(expected["totals"]["price_rows_without_same_day_registry"], 131154)
+        self.assertEqual(len(expected["calendar_quarter_coverage"]), 4)
+
     def test_2019_original_source_integrity(self):
         s=summarize(2019)
         self.assertEqual(s["total_quarters_profiled"],4)

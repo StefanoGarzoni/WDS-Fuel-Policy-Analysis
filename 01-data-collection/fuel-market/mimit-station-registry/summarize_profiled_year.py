@@ -24,7 +24,7 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
              "registry_rows": 0, "price_rows": 0,
              "price_rows_joinable_same_day": 0,
              "price_rows_without_same_day_registry": 0}
-    quarters, bad_price_days = [], []
+    quarters, bad_price_days, calendar_coverage = [], [], []
     geo_missing = geo_out = 0
     for q in range(1, quarter_count + 1):
         path = report_dir / f"{year}_Q{q}_price_registry_join.json"
@@ -43,6 +43,8 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
         for key in total:
             total[key] += counts.get(key, 0)
         bad = report.get("price_days_without_usable_records", [])
+        if report.get("calendar_quarter_coverage") is not None:
+            calendar_coverage.append({"quarter": q, **report["calendar_quarter_coverage"]})
         if len(bad) > counts.get("price_metadata_only_files", 0):
             raise ValueError(f"Unaccounted original metadata-only source days in {path}")
         if not set(bad).issubset(set(report.get("unparseable_price_members", {}))):
@@ -76,6 +78,10 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
             100.0 * total["price_rows_joinable_same_day"] / total["price_rows"], 5),
         "quarters": quarters,
     }
+    if calendar_coverage:
+        if len(calendar_coverage) != quarter_count:
+            raise ValueError("Partly missing source calendar evidence across quarters")
+        result["calendar_quarter_coverage"] = calendar_coverage
     return result
 
 

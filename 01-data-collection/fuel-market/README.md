@@ -32,13 +32,17 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 - **`DISCREPANCIES.md`** — anomaly evidence, independent checks and accepted corrections.
 - **Source-specific artifacts:** `raw/` archives originals; `processed/` holds SQL-compatible exports and QA reports; scripts implement collection, validation and database loading.
 
-## Historical MIMIT source retention
+## Historical MIMIT original archives & QA
 
-The station-price and historical station-registry folders share the official 2015–2026 Q3 archive index. The [92-asset dual-source acquisition plan](mimit-station-prices/manifest/archives_2015_2026_planned.csv) preserves both original columns (prices and anagrafica); **2019–2025 remains the research window**. Large verified original archives will reside in year-grouped GitHub Releases with an on-Git manifest of SHA-256 hashes, not in the Git history. Neither MIMIT dataset is promoted beyond S02 merely because the plan exists.
+Both historical MIMIT datasets are **S04 (Data Profiling)**. All **94 original archives** (47 price quarters + 47 registry quarters) from 2015-Q1 through 2026-Q3 are retained in [12 year-grouped GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) and the [SHA-256 inventory](mimit-station-prices/manifest/github_release_assets.json). The research focus remains **2019–2025**; no original archives are committed to ordinary Git history.
 
-### 2019 original-source S04 milestone
+| Completed original-content source year | Price rows | Historical registry station-days | Same-day matched price rows | Unmatched price rows | Price days with usable data |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [2019](mimit-station-registry/processed/2019_source_year_summary.json) | 34,787,377 | 8,316,189 | 34,758,291 | 29,086 | 363 / 365 |
+| [2020](mimit-station-registry/processed/2020_source_year_summary.json) | 36,175,861 | 8,608,524 | 36,044,707 | 131,154 | 364 / 366 |
 
-The [verified 2019 summary](mimit-station-registry/processed/2019_source_year_summary.json) consolidates the **four quarterly original price/anagrafica pairs**: 365 daily price files, **363 days with usable price observations**, **34,787,377** observed price facts, **8,316,189** registry station-day rows, **34,758,291 (99.91639%)** same-day matched price facts and **29,086** unmatched facts. The two original price files for 2019-10-03 and 2019-10-04 contain extraction metadata only and **no price records**. Missing historical values have not been manufactured. The other 43 quarter-pairs are retained but still await S04 source profiling.
+2020 source exceptions: May 7 and December 25 prices are metadata-only; December 25 registry is also metadata-only; May 7 has one metadata-only + one valid registry TAR entry; September 9 prices are duplicated but byte-identical. Every exception is documented in dataset-level `DISCREPANCIES.md`. **39 further quarter-pairs are not yet audited**, and no real MIMIT observations have been imported to SQL. The station dimension and exact-day LEFT JOIN view remain DDL-tested with synthetic rows only.
+
 ## Shared SQL destinations
 
 The **SQL target** column groups compatible source observations into reusable tables; it does not mean that a database table has been deployed. Every row retains its stable `source_id` and raw snapshot fingerprint when loaded. **DDL** = schema written, **logical** = entity/key designed, **candidate** = preliminary destination. See the [ER diagram and table inventory](../database/ER.md) and [source registry](../database/source_catalog.csv).
