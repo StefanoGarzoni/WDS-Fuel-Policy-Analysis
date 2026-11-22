@@ -51,10 +51,33 @@ jobs:
           if [[ -f "$source_path" ]]; then
             echo "Original snapshot exists: never overwrite"
           else
-            curl --http1.1 --fail --location --retry 5 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 180 \
+            if ! curl --http1.1 --fail --location --retry 1 --retry-all-errors \
+              --retry-delay 1 --connect-timeout 10 --max-time 35 \
               --user-agent "WDS-Polimi-Research/1.0" \
               "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=1970-01-01&coed=2026-11-22" \
-              --output "$source_path"
+              --output "$source_path"; then
+              echo "FRED graph CSV endpoint unavailable; probing original EIA XLS alternative"
+              rm -f "$source_path"
+              curl --http1.1 --fail --location --retry 1 --retry-all-errors \
+                --retry-delay 1 --connect-timeout 10 --max-time 55 \
+                "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls" \
+                --output /tmp/eia_RBRTEd.xls
+              python -m pip install "xlrd==2.0.1"
+              python - <<'PY'
+          import xlrd, pathlib
+          p=pathlib.Path("/tmp/eia_RBRTEd.xls")
+          print("OFFICIAL_EIA_WORKBOOK_BYTES",p.stat().st_size)
+          book=xlrd.open_workbook(str(p))
+          print("OFFICIAL_EIA_SHEETS",book.sheet_names())
+          for sheet in book.sheets():
+              print("EIA_SHEET",sheet.name,sheet.nrows,sheet.ncols)
+              for i in list(range(min(8,sheet.nrows)))+list(range(max(8,sheet.nrows-3),sheet.nrows)):
+                  if i < sheet.nrows:
+                      print("EIA_SHEET_ROW",i,repr(sheet.row_values(i)[:6]))
+          PY
+              echo "EIA source structurally probed; parser adaptation required"
+              exit 1
+            fi
           fi
           sha256sum "$source_path"
           head -n 4 "$source_path"
