@@ -126,7 +126,8 @@ def parse_header(sheet, tax_status: str, *, strict: bool):
 
 def audit_workbook(raw: bytes, *, strict: bool = True):
     from openpyxl import load_workbook
-    if not raw.startswith(b"PK") or not 100000 < len(raw) < 12000000:
+    minimum_bytes = 100000 if strict else 3000
+    if not raw.startswith(b"PK") or not minimum_bytes < len(raw) < 12000000:
         raise ValueError("Source original should be a complete official XLSX")
     sha = hashlib.sha256(raw).hexdigest()
     book = load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
