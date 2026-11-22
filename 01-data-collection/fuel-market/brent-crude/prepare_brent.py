@@ -29,6 +29,7 @@ CURRENCY = "USD"
 UNIT = "USD/BBL"
 LOWER_BOUND = date(1970, 1, 1)
 SOURCE_FIRST_DATE = date(1987, 5, 20)
+SOURCE_SNAPSHOT_DATE = date(2026, 11, 22)
 SOURCE_SHEET = "Data 1"
 OLE_SIGNATURE = bytes.fromhex("D0CF11E0A1B11AE1")
 FIELDS = (
@@ -110,8 +111,11 @@ def analyze(original: bytes, *, today: date | None = None) -> tuple[list[tuple],
     first, last = date.fromisoformat(observations[0][2]), date.fromisoformat(observations[-1][2])
     if not SOURCE_FIRST_DATE <= first <= date(1987, 6, 1):
         raise ValueError(f"Unexpected original Brent history start: {first}")
-    if (today - last).days > 45:
-        raise ValueError("Official original EIA workbook is unexpectedly stale")
+    # Freshness is judged relative to the IMMUTABLE vintage's acquisition date.
+    # Comparing to today's date would break historical reproducibility in 2027+.
+    snapshot_lag = (SOURCE_SNAPSHOT_DATE - last).days
+    if snapshot_lag < 0 or snapshot_lag > 45:
+        raise ValueError("Original EIA latest price is incompatible with its dated snapshot")
     counts = collections.Counter(r[2][:4] for r in observations)
     missing_years = set(range(1987, last.year + 1)) - {int(x) for x in counts}
     if missing_years:
@@ -128,6 +132,8 @@ def analyze(original: bytes, *, today: date | None = None) -> tuple[list[tuple],
         "original_format": "BIFF8 XLS; original never modified",
         "original_sheet": SOURCE_SHEET,
         "requested_lower_bound": LOWER_BOUND.isoformat(),
+        "snapshot_acquired_on": SOURCE_SNAPSHOT_DATE.isoformat(),
+        "source_lag_at_acquisition_days": snapshot_lag,
         "provider_begins_after_lower_bound": True,
         "first_price_date": first.isoformat(),
         "last_price_date": last.isoformat(),
