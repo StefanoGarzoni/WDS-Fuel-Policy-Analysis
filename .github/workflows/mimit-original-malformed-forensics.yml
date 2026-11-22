@@ -1,0 +1,77 @@
+name: MIMIT S04 forensics of original malformed source rows
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-original-malformed-forensics.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/diagnose_malformed_original.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  examine-quarter:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - {year: 2022, quarter: 1, kind: anagrafica}
+          - {year: 2022, quarter: 2, kind: anagrafica}
+          - {year: 2022, quarter: 4, kind: prezzi}
+          - {year: 2023, quarter: 4, kind: anagrafica}
+          - {year: 2024, quarter: 2, kind: anagrafica}
+          - {year: 2025, quarter: 4, kind: anagrafica}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+      KIND: ${{ matrix.kind }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Download authentic MIMIT source from immutable annual Release
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-forensic
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" \
+            --pattern "mimit_${KIND}_${YEAR}_Q${QUARTER}.tar.gz" \
+            --dir /tmp/mimit-forensic
+          python - <<'PY'
+          import hashlib,json,os,pathlib
+          year=int(os.environ['YEAR']); q=int(os.environ['QUARTER']); kind=os.environ['KIND']
+          manifest=json.loads(pathlib.Path('01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json').read_text())
+          a=next(x for x in manifest['assets'] if (x['year'],x['quarter'],x['kind'])==(year,q,kind))
+          p=pathlib.Path('/tmp/mimit-forensic')/a['name']
+          assert p.stat().st_size==a['size_bytes']
+          with p.open('rb') as f:sha=hashlib.file_digest(f,'sha256').hexdigest()
+          assert sha==a['sha256']
+          print('SOURCE_ARCHIVE_SHA256_VERIFIED',kind,year,q,sha)
+          PY
+      - name: Inspect malformed original source rows without substitutions
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/diagnose_malformed_original.py \
+            --archive "/tmp/mimit-forensic/mimit_${KIND}_${YEAR}_Q${QUARTER}.tar.gz" \
+            --kind "${KIND}" \
+            --output "/tmp/mimit-forensic/${YEAR}_Q${QUARTER}_${KIND}_original_forensics.json"
+      - name: Store tiny original-source forensic evidence in review branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="stage/mimit-forensics-${YEAR}-Q${QUARTER}-${KIND}-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          DEST="01-data-collection/fuel-market/mimit-station-registry/processed/${YEAR}_Q${QUARTER}_${KIND}_original_forensics.json"
+          mkdir -p "$(dirname "$DEST")"
+          cp "/tmp/mimit-forensic/${YEAR}_Q${QUARTER}_${KIND}_original_forensics.json" "$DEST"
+          git add "$DEST"
+          git commit -m "data(mimit): stage forensic sample for ${YEAR} Q${QUARTER} ${KIND} anomalies"
+          git push origin "HEAD:refs/heads/$BRANCH"
