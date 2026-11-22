@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - ".github/workflows/mimit-research-quarter-profiling.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_profile_joint_2019q1.py"
   workflow_dispatch:
 
 permissions:
@@ -63,31 +65,56 @@ jobs:
             --anagrafica "/tmp/mimit-source/mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" \
             --prezzi "/tmp/mimit-source/mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" \
             --output "/tmp/mimit-source/${YEAR}_Q${QUARTER}_price_registry_join.json"
-      - name: Verify reported source profile is for requested calendar quarter
+      - name: Validate temporal quarter bounds and account for source gaps without inventing observations
         shell: bash
         run: |
           python - <<'PY'
           import calendar, datetime, json, os, pathlib
-          y=int(os.environ['YEAR']); q=int(os.environ['QUARTER'])
-          path=pathlib.Path(f'/tmp/mimit-source/{y}_Q{q}_price_registry_join.json')
+          year=int(os.environ['YEAR']); quarter=int(os.environ['QUARTER'])
+          path=pathlib.Path(f'/tmp/mimit-source/{year}_Q{quarter}_price_registry_join.json')
           d=json.loads(path.read_text(encoding='utf-8'))
-          start=datetime.date(y,3*(q-1)+1,1)
-          end=datetime.date(y,3*q,calendar.monthrange(y,3*q)[1])
-          expected=[start+datetime.timedelta(days=i) for i in range((end-start).days+1)]
-          for k in ('registry_date_range','price_date_range'):
-              actual=d[k]
-              assert actual == [start.isoformat(),end.isoformat()],f'{k} calendar bounds mismatch: {actual}'
-          missing_r=d.get('missing_registry_days',[])
-          missing_p=d.get('missing_price_days_in_range',[])
-          assert not missing_r and not missing_p, f'Original missing source CSV members: {missing_r} {missing_p}'
+          start=datetime.date(year,3*(quarter-1)+1,1)
+          end=datetime.date(year,3*quarter,calendar.monthrange(year,3*quarter)[1])
+          expected={ (start+datetime.timedelta(days=i)).isoformat()
+                     for i in range((end-start).days+1) }
+          reg=set(d['observed_registry_source_dates'])
+          prices=set(d['observed_price_source_dates'])
+          if (reg|prices)-expected:
+              raise ValueError(f"Source archive includes dates from another quarter: {sorted((reg|prices)-expected)}")
           counts=d['counts']
-          if counts.get('malformed_price_rows',0) or counts.get('malformed_registry_rows',0):
-              print("SOURCE_QUALITY_WARNING malformed rows",counts)
-          for key in ('price_daily_files','registry_daily_files'):
-              if counts[key]!=len(expected):
-                  raise AssertionError(f'{key} does not cover source quarter: {counts[key]}/{len(expected)}')
-          print('QUARTER_SOURCE_DATES_VALIDATED',y,q,len(expected))
-          print('REPORTED_ROWS',json.dumps(counts,sort_keys=True))
+          if counts['price_rows'] != (counts.get('price_rows_joinable_same_day',0)+
+                                     counts.get('price_rows_without_same_day_registry',0)+
+                                     counts.get('invalid_price_station_ids',0)+
+                                     counts.get('malformed_price_rows',0)):
+              raise ValueError('Unaccounted original price rows')
+          if len(reg)!=len(d['observed_registry_source_dates']) or len(prices)!=len(d['observed_price_source_dates']):
+              raise ValueError('Duplicate source date in canonical day lists')
+          if counts['price_daily_files']!=len(prices):
+              raise ValueError('Price day-count discrepancy')
+          coverage={
+              'calendar_start':start.isoformat(),'calendar_end':end.isoformat(),
+              'expected_calendar_days':len(expected),
+              'registry_source_file_days':len(reg),'price_source_file_days':len(prices),
+              'registry_dates_absent_from_archive':sorted(expected-reg),
+              'price_dates_absent_from_archive':sorted(expected-prices),
+              'registry_dates_with_no_usable_records':d.get('registry_days_without_usable_records',[]),
+              'price_dates_with_no_usable_records':d.get('price_days_without_usable_records',[]),
+              'registry_duplicate_raw_member_dates':sorted(d.get('duplicate_registry_daily_tar_entries',{})),
+              'price_duplicate_raw_member_dates':sorted(d.get('duplicate_price_daily_tar_entries',{})),
+              'registry_total_tar_csv_members':counts.get('registry_tar_csv_members',0),
+              'price_total_tar_csv_members':counts.get('price_tar_csv_members',0)
+          }
+          d['calendar_quarter_coverage']=coverage
+          path.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+          print('CALENDAR_COVERAGE',json.dumps(coverage,ensure_ascii=False))
+          print('ROW_CONSERVATION',json.dumps(counts,sort_keys=True))
+          if (coverage['registry_dates_absent_from_archive'] or
+              coverage['price_dates_absent_from_archive'] or
+              coverage['registry_dates_with_no_usable_records'] or
+              coverage['price_dates_with_no_usable_records'] or
+              coverage['registry_duplicate_raw_member_dates'] or
+              coverage['price_duplicate_raw_member_dates']):
+              print('SOURCE_QUALITY_WARNING: noncanonical original files fully documented; no imputation')
           PY
       - name: Stage compact original-source audit in isolated review branch
         shell: bash

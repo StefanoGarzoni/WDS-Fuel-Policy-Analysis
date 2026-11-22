@@ -32,7 +32,7 @@ def fingerprint(path):
 
 def csv_members(path, header):
     with tarfile.open(path, "r:gz") as tar:
-        for member in tar:
+        for tar_index, member in enumerate(tar):
             if not member.isfile() or not member.name.lower().endswith(".csv"):
                 continue
             match = DATE_RE.search(member.name)
@@ -65,7 +65,14 @@ def csv_members(path, header):
                 # Some official original files repeat only the extraction date
                 # hundreds of times, without CSV header OR price records.
                 # Yield a fully traceable missing-usable-day marker, not rows.
-                yield day, member.name, None if metadata_only else records, metadata_count
+                entry = {
+                    "tar_entry_index": tar_index,
+                    "member": member.name,
+                    "uncompressed_bytes": member.size,
+                    "tar_data_offset": member.offset_data,
+                    "data_status": "metadata_only" if metadata_only else "csv_header_present",
+                }
+                yield day, member.name, None if metadata_only else records, metadata_count, entry
 
 
 def complete_days(days):
@@ -79,6 +86,7 @@ def complete_days(days):
 def audit(registry_path: Path, price_path: Path) -> dict:
     registry_by_day = {}
     registry_member_days = set()
+    registry_member_entries = collections.defaultdict(list)
     unparseable_registry_members = {}
     counts = collections.Counter()
     absent = collections.Counter()
@@ -91,12 +99,12 @@ def audit(registry_path: Path, price_path: Path) -> dict:
     missing_coordinate = 0
     registry_firstlast = [None, None]
     nonstandard_registry_preambles = {}
-    for day, member, rows, preamble_count in csv_members(registry_path, REGISTRY_HEADER):
+    for day, member, rows, preamble_count, entry in csv_members(registry_path, REGISTRY_HEADER):
         if preamble_count != 1:
             nonstandard_registry_preambles[day.isoformat()] = preamble_count
-        if day in registry_member_days:
-            raise ValueError(f"Duplicate registry daily snapshot {day}")
         registry_member_days.add(day)
+        registry_member_entries[day.isoformat()].append(entry)
+        counts["registry_tar_csv_members"] += 1
         if rows is None:
             unparseable_registry_members[day.isoformat()] = {
                 "member": member, "repeated_extraction_metadata_lines": preamble_count,
@@ -104,6 +112,8 @@ def audit(registry_path: Path, price_path: Path) -> dict:
             }
             counts["registry_metadata_only_files"] += 1
             continue
+        if day in registry_by_day:
+            raise ValueError(f"Ambiguous duplicate USABLE registry daily CSV at {day}; manual source review needed")
         ids = set()
         counts["registry_daily_files"] += 1
         registry_firstlast[0] = min(registry_firstlast[0], day) if registry_firstlast[0] else day
@@ -159,16 +169,18 @@ def audit(registry_path: Path, price_path: Path) -> dict:
     price_firstlast = [None,None]
     nonstandard_price_preambles = {}
     price_dates = set()
+    price_member_entries = collections.defaultdict(list)
     price_usable_dates = set()
     unparseable_price_members = {}
     unmatched_stations_by_day = {}
-    for day, member, rows, preamble_count in csv_members(price_path, PRICE_HEADER):
+    for day, member, rows, preamble_count, entry in csv_members(price_path, PRICE_HEADER):
         if preamble_count != 1:
             nonstandard_price_preambles[day.isoformat()] = preamble_count
-        if day in price_dates:
-            raise ValueError(f"Duplicate original price CSV member date {day}")
-        price_dates.add(day)
-        counts["price_daily_files"] += 1
+        price_member_entries[day.isoformat()].append(entry)
+        counts["price_tar_csv_members"] += 1
+        if day not in price_dates:
+            price_dates.add(day)
+            counts["price_daily_files"] += 1
         price_firstlast[0] = min(price_firstlast[0], day) if price_firstlast[0] else day
         price_firstlast[1] = max(price_firstlast[1], day) if price_firstlast[1] else day
         if rows is None:
@@ -178,6 +190,8 @@ def audit(registry_path: Path, price_path: Path) -> dict:
             }
             counts["price_metadata_only_files"] += 1
             continue
+        if day in price_usable_dates:
+            raise ValueError(f"Ambiguous duplicate USABLE price daily CSV at {day}; manual source review needed")
         price_usable_dates.add(day)
         known = registry_by_day.get(day, set())
         if day not in registry_by_day:
@@ -210,6 +224,14 @@ def audit(registry_path: Path, price_path: Path) -> dict:
             "prices": fingerprint(price_path),
             "anagrafica": fingerprint(registry_path)
         },
+        "duplicate_registry_daily_tar_entries": {
+            day: entries for day, entries in registry_member_entries.items() if len(entries) > 1
+        },
+        "duplicate_price_daily_tar_entries": {
+            day: entries for day, entries in price_member_entries.items() if len(entries) > 1
+        },
+        "observed_registry_source_dates": sorted(d.isoformat() for d in registry_member_days),
+        "observed_price_source_dates": sorted(d.isoformat() for d in price_dates),
         "nonstandard_registry_header_preambles": nonstandard_registry_preambles,
         "nonstandard_price_header_preambles": nonstandard_price_preambles,
         "registry_header": list(REGISTRY_HEADER),

@@ -43,8 +43,10 @@ def summarize(year: int, report_dir: Path = REPORTS, manifest_path: Path = MANIF
         for key in total:
             total[key] += counts.get(key, 0)
         bad = report.get("price_days_without_usable_records", [])
-        if len(bad) != counts.get("price_metadata_only_files", 0):
-            raise ValueError(f"Metadata-only source file audit mismatch in {path}")
+        if len(bad) > counts.get("price_metadata_only_files", 0):
+            raise ValueError(f"Unaccounted original metadata-only source days in {path}")
+        if not set(bad).issubset(set(report.get("unparseable_price_members", {}))):
+            raise ValueError(f"Missing metadata-only source member details in {path}")
         bad_price_days.extend(bad)
         geo_missing += report["invalid_or_missing_coordinate_rows"]
         geo_out += report["out_of_italian_bounding_box_coordinate_rows"]

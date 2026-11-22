@@ -68,5 +68,51 @@ class JoinDateTest(unittest.TestCase):
             self.assertEqual(
                 result["unparseable_price_members"]["2019-01-01"]["repeated_extraction_metadata_lines"],20)
 
+
+    def test_metadata_only_and_valid_same_day_registry_are_preserved_and_audited(self):
+        with tempfile.TemporaryDirectory() as d:
+            registry=Path(d)/"registry.tar.gz"
+            price=Path(d)/"prices.tar.gz"
+            day="2019-01-01"
+            with tarfile.open(registry,"w:gz") as tar:
+                name="ftproot/anagrafica_impianti_attivi-20190101.csv"
+                for body in (
+                    "Estrazione del 2019-01-01\n" * 5,
+                    "Estrazione del 2019-01-01\n"+";".join(REGISTRY_HEADER)+
+                    "\n100;TEST;Q8;Altro;A;via 1;Milano;MI;45.4;9.2\n",
+                ):
+                    data=body.encode("utf-8")
+                    member=tarfile.TarInfo(name)
+                    member.size=len(data)
+                    tar.addfile(member,io.BytesIO(data))
+            build(price,"prezzo_alle_8",PRICE_HEADER,
+                  "100;Benzina;1.500;1;01/01/2019 07:00:00")
+            r=audit(registry,price)
+            self.assertEqual(r["counts"]["registry_tar_csv_members"],2)
+            self.assertEqual(r["counts"]["registry_daily_files"],1)
+            self.assertEqual(r["counts"]["registry_metadata_only_files"],1)
+            self.assertEqual(r["counts"]["registry_rows"],1)
+            self.assertEqual(r["counts"]["price_rows_joinable_same_day"],1)
+            entries=r["duplicate_registry_daily_tar_entries"]["2019-01-01"]
+            self.assertEqual([e["data_status"] for e in entries],
+                             ["metadata_only","csv_header_present"])
+            self.assertEqual(r["registry_days_without_usable_records"],[])
+
+    def test_two_populated_duplicate_dates_fail_closed(self):
+        with tempfile.TemporaryDirectory() as d:
+            registry=Path(d)/"registry.tar.gz"
+            price=Path(d)/"prices.tar.gz"
+            body=("Estrazione del 2019-01-01\n"+";".join(REGISTRY_HEADER)+
+                  "\n100;TEST;Q8;Altro;A;via 1;Milano;MI;45.4;9.2\n").encode()
+            with tarfile.open(registry,"w:gz") as tar:
+                for _ in range(2):
+                    member=tarfile.TarInfo("ftproot/anagrafica_impianti_attivi-20190101.csv")
+                    member.size=len(body)
+                    tar.addfile(member,io.BytesIO(body))
+            build(price,"prezzo_alle_8",PRICE_HEADER,
+                  "100;Gasolio;1.400;1;01/01/2019 07:00:00")
+            with self.assertRaisesRegex(ValueError,"Ambiguous duplicate USABLE"):
+                audit(registry,price)
+
 if __name__=="__main__":
     unittest.main()
