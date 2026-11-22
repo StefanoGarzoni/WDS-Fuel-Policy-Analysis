@@ -13,6 +13,8 @@ erDiagram
     DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : "has versions"
     DATA_SOURCES ||--o{ FUEL_PRICES : "identifies source"
     SOURCE_SNAPSHOTS ||--o{ FUEL_PRICES : "sourced from"
+    DATA_SOURCES ||--o{ EXCHANGE_RATES : "identifies ECB historical source"
+    SOURCE_SNAPSHOTS ||--o{ EXCHANGE_RATES : "original ECB historical ZIP"
     DATA_SOURCES ||--o{ STATION_FUEL_PRICES : "identifies station-price feed"
     SOURCE_SNAPSHOTS ||--o{ STATION_FUEL_PRICES : "original quarter archive"
     DATA_SOURCES ||--o{ STATION_REGISTRY_SNAPSHOTS : "registry source"
@@ -63,6 +65,15 @@ erDiagram
         bit price_anomaly
         varchar price_unit
         datetime last_communicated_at
+    }
+    EXCHANGE_RATES {
+        varchar source_id PK,FK
+        date quote_date PK
+        char base_currency PK
+        char quote_currency PK
+        char source_snapshot_sha256 FK
+        decimal usd_per_eur
+        decimal eur_per_usd
     }
     FUEL_PRICES {
         varchar source_id PK,FK
