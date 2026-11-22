@@ -67,8 +67,8 @@ def original_decimal(value: object, *, context: str) -> str:
     num = Decimal(str(value))
     if not num.is_finite() or num < 0 or num > Decimal("1000000"):
         raise ValueError(f"Invalid original price / FX value at {context}: {value!r}")
-    if abs(num.as_tuple().exponent) > 17:
-        raise ValueError(f"Original numeric cell exceeds canonical 17 decimal places: {context}")
+    if abs(num.as_tuple().exponent) > 24:
+        raise ValueError(f"Original numeric cell exceeds canonical 24 decimal places: {context}")
     return format(num, "f")
 
 
