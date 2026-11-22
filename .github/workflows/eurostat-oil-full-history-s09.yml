@@ -114,7 +114,7 @@ jobs:
           set -euo pipefail
           python -u 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver.py \
             --apply --evidence /tmp/eurostat-first-load.json
-      - name: Idempotency: repeat entire original source and compare exact SQL rows
+      - name: "Idempotency: repeat entire original source and compare exact SQL rows"
         shell: bash
         run: |
           set -euo pipefail
