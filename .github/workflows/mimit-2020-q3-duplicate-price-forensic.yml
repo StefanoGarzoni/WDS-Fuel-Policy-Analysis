@@ -1,0 +1,58 @@
+name: MIMIT 2020 Q3 original duplicate populated price day forensic
+
+on:
+  push:
+    paths:
+      - ".github/workflows/mimit-2020-q3-duplicate-price-forensic.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compare-original-entries:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve original 2020-Q3 station prices
+        shell: bash
+        run: |
+          mkdir -p /tmp/mimit
+          gh release download mimit-archivi-2020 \
+            --repo ${{ github.repository }} \
+            --pattern mimit_prezzi_2020_Q3.tar.gz --dir /tmp/mimit
+      - name: Confirm archive SHA and compare full same-day member bytes
+        shell: bash
+        run: |
+          python - <<'PY'
+          import collections,hashlib,tarfile,json,pathlib
+          src=pathlib.Path('/tmp/mimit/mimit_prezzi_2020_Q3.tar.gz')
+          a=next(x for x in json.loads(pathlib.Path(
+              '01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json'
+          ).read_text())['assets'] if (x['year'],x['quarter'],x['kind'])==(2020,3,'prezzi'))
+          with src.open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==a['sha256']
+          assert src.stat().st_size==a['size_bytes']
+          dates=collections.defaultdict(list)
+          with tarfile.open(src,'r:gz') as t:
+              for i,m in enumerate(t):
+                  if not m.isfile() or not m.name.endswith('.csv'):continue
+                  key=m.name[-12:-4]
+                  if key!='20200909':continue
+                  with t.extractfile(m) as f:content=f.read()
+                  lines=content.splitlines()
+                  rec={'tar_index':i,'tar_data_offset':m.offset_data,
+                       'member_name':m.name,'uncompressed_bytes':m.size,
+                       'csv_sha256':hashlib.sha256(content).hexdigest(),
+                       'line_count':len(lines),
+                       'first_lines':[repr(x[:130]) for x in lines[:5]],
+                       'last_lines':[repr(x[:130]) for x in lines[-3:]]}
+                  dates[key].append(rec)
+          docs=dates['20200909']
+          assert len(docs)>1,'Source duplicate missing'
+          print('ORIGINAL_ARCHIVE_SHA256',a['sha256'])
+          print('SOURCE_20200909_MEMBER_INFO',json.dumps(docs,ensure_ascii=False))
+          print('FULL_CONTENT_IDENTICAL',len(set(x['csv_sha256'] for x in docs))==1)
+          PY
