@@ -15,6 +15,8 @@ erDiagram
     SOURCE_SNAPSHOTS ||--o{ FUEL_PRICES : "sourced from"
     DATA_SOURCES ||--o{ EXCHANGE_RATES : "identifies ECB historical source"
     SOURCE_SNAPSHOTS ||--o{ EXCHANGE_RATES : "original ECB historical ZIP"
+    DATA_SOURCES ||--o{ OIL_MARKET_PRICES : "identifies EIA oil price source"
+    SOURCE_SNAPSHOTS ||--o{ OIL_MARKET_PRICES : "immutable EIA original XLS"
     DATA_SOURCES ||--o{ STATION_FUEL_PRICES : "identifies station-price feed"
     SOURCE_SNAPSHOTS ||--o{ STATION_FUEL_PRICES : "original quarter archive"
     DATA_SOURCES ||--o{ STATION_REGISTRY_SNAPSHOTS : "registry source"
@@ -75,6 +77,16 @@ erDiagram
         decimal usd_per_eur
         decimal eur_per_usd
     }
+    OIL_MARKET_PRICES {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        date observation_date PK
+        varchar commodity_code PK
+        char quote_currency PK
+        varchar quote_unit PK
+        varchar source_quote_text
+        decimal price_per_unit
+    }
     FUEL_PRICES {
         varchar source_id PK,FK
         char source_snapshot_sha256 FK
@@ -101,6 +113,15 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 
 `wds.exchange_rates` ([DDL 010](schema/010_exchange_rates.sql)) references the immutable official ZIP via `(source_id, source_snapshot_sha256)` FK. Primary key is (source, date, base currency, quote currency). `wds.v_exchange_rates_monthly` ([view 011](schema/011_exchange_rates_monthly_view.sql)) aggregates the original 7,141 quotes into **335** months without calendar imputation; SQL CI confirmed **668** joined MASE monthly fuel-price observations. All values, reimport idempotency, and transaction rollback were verified on an isolated SQL Server 2022 instance. This is **not evidence of a persistent database deployment**.
 
+## Brent Europe primary EIA — full-history S09 integration (2026-11-22)
+
+[Brent EIA certification](../fuel-market/brent-crude/CERTIFICATION.md) · [full real-data SQL Server CI #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178). The original EIA daily spot source `RBRTE` (USD/barrel) covers **1987-05-20–2026-11-17**, preserving **9,132 genuine quotes** from the immutable 2026-11-22 BIFF8 workbook, SHA-256 `099cc50c88f3f28452b597744ca4c79147211cf15f9bbe3d7e232107d4e94672`. This is legitimate provider-limited coverage under the project's **1970-to-latest** policy.
+
+- **Canonical real-data entity:** `wds.oil_market_prices`, [DDL 012](schema/012_oil_market_prices.sql), source+date+commodity+currency+unit natural key, exact original-source `source_snapshot_sha256` FK; **9,132** original records loaded/audited row-by-row.
+- **Daily FX LEFT JOIN:** `wds.v_brent_eur_daily`, [view 013](schema/013_brent_fx_daily_view.sql), original same-date `wds.exchange_rates` ECB rate; **6,642** rows convert from USD/barrel to EUR/barrel and **2,490** USD rows remain present with NULL EUR conversion, including the pre-euro period.
+- **Observed-day monthly mean:** `wds.v_brent_monthly`, [view 014](schema/014_brent_monthly_view.sql), **475** observed months, matched to **740** MASE monthly petrol/diesel facts.
+- **S08 checks:** second real-data SQL load **0** inserted and 9,132 unchanged, deliberate quote corruption rejected and transaction rolled back. The integration database is **ephemeral SQL Server 2022**, not a deployed permanent shared SQL Server.
+
 ## Table inventory
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
@@ -116,7 +137,9 @@ The composite foreign key `(source_id, source_snapshot_sha256)` points to the ex
 | `wds.station_registry_snapshots` | Time-varying station metadata, PK source+day+ID and archive SHA FK | MIMIT historical registry | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); no historic rows loaded |
 | `wds.v_station_prices_with_registry` | Exact-day station ID LEFT JOIN; missing registry stays NULL | MIMIT prices + historical registry | **DDL defined** ([009](schema/009_station_price_registry_view.sql)) | [Synthetic CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459); real data join verified outside SQL |
 | `wds.exchange_rates` / `wds.v_exchange_rates_monthly` | ECB EUR/USD original quote dates, source SHA and no-imputation monthly view | ECB (7,141 real rows) | **DDL defined** ([010](schema/010_exchange_rates.sql), [011](schema/011_exchange_rates_monthly_view.sql)) | **CI verified, ephemeral** ([run #45055698229](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45055698229)); persistent DB not verified |
-| `wds.oil_market_prices` / `wds.fuel_margins` | Brent/CIF MED prices and gross margins | Brent, CIF MED, MIMIT | Candidate | Not verified |
+| `wds.oil_market_prices` | Source-aware original oil-market quotations; PK source+date+commodity+currency+unit | EIA Brent (**9,132** real source rows); refined wholesale candidate only | **DDL defined** ([012](schema/012_oil_market_prices.sql)) | **Real-data CI verified, ephemeral** ([run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)); no permanent DB |
+| `wds.v_brent_eur_daily` / `wds.v_brent_monthly` | Same-date ECB LEFT JOIN, and observed-day monthly oil-price aggregates | EIA Brent + ECB + MASE monthly | **View DDL** ([013](schema/013_brent_fx_daily_view.sql), [014](schema/014_brent_monthly_view.sql)) | **Real-data CI verified** (6,642 FX matches, 475 oil months, 740 MASE facts); no permanent DB |
+| `wds.fuel_margins` | Source-defined distributor/retail gross margin measures | MIMIT theoretical margins | Candidate | Not verified |
 | `wds.oil_supply` / `wds.oil_production` | Stocks, imports and production | Eurostat, OPEC | Candidate | Not verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
