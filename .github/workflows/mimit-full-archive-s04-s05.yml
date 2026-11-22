@@ -1,0 +1,110 @@
+name: MIMIT full available-history source audit (2015-2026)
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-full-archive-s04-s05.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/s05_triage_original.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_profile_source_formats.py"
+
+permissions:
+  contents: read
+
+jobs:
+  source-formats:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p 'test_*.py' -v
+
+  historical-extra-quarters:
+    needs: source-formats
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2026, quarter: 1}
+          - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Download source-matched quarterly price and registry archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" \
+            --pattern "mimit_*_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          y=int(os.environ["YEAR"]);q=int(os.environ["QUARTER"])
+          meta=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          matched=[a for a in meta["assets"] if int(a["year"])==y and int(a["quarter"])==q]
+          assert len(matched)==2 and {a["kind"] for a in matched}=={"prezzi","anagrafica"}
+          for a in matched:
+              file=Path("/tmp/mimit")/a["name"]
+              assert file.stat().st_size==a["size_bytes"]
+              with file.open("rb") as fd: digest=hashlib.file_digest(fd,"sha256").hexdigest()
+              assert digest==a["sha256"], f"Source SHA-256 differs: {a['name']}"
+              print("ORIGINAL_VERIFIED",a["name"],digest)
+          PY
+      - name: Complete actual-source quarter profiling
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd 01-data-collection/fuel-market/mimit-station-registry
+          python profile_joint_2019q1.py \
+            --anagrafica "/tmp/mimit/mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" \
+            --prezzi "/tmp/mimit/mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" \
+            --output "/tmp/mimit/${YEAR}_Q${QUARTER}_price_registry_join.json"
+      - name: Triage original malformed rows without corrections
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd 01-data-collection/fuel-market/mimit-station-registry
+          for kind in prezzi anagrafica; do
+            python s05_triage_original.py \
+              --archive "/tmp/mimit/mimit_${kind}_${YEAR}_Q${QUARTER}.tar.gz" --kind "${kind}" \
+              --summary "/tmp/mimit/${YEAR}_Q${QUARTER}_${kind}_s05_triage.json" \
+              --anomalies "/tmp/mimit/${YEAR}_Q${QUARTER}_${kind}_s05_anomalies.jsonl.gz"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mimit-original-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/mimit/*_price_registry_join.json
+            /tmp/mimit/*_s05_triage.json
+            /tmp/mimit/*_s05_anomalies.jsonl.gz
+          if-no-files-found: warn
+          retention-days: 30
