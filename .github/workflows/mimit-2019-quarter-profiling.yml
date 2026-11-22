@@ -5,6 +5,7 @@ on:
     paths:
       - ".github/workflows/mimit-2019-quarter-profiling.yml"
       - "01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_profile_joint_2019q1.py"
   workflow_dispatch:
 
 permissions:
