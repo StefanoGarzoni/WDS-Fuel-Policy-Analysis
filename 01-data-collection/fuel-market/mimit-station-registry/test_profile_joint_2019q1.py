@@ -8,7 +8,9 @@ from profile_joint_2019q1 import REGISTRY_HEADER, PRICE_HEADER, audit
 
 def build(path, label, header, data, extra_metadata=False):
     with tarfile.open(path, "w:gz") as t:
-        body=("Estrazione del 2019-01-01\n"+";".join(header)+"\n"+data+"\n").encode("utf-8")
+        metadata = "Estrazione del 2019-01-01\\n"
+        body = (metadata + (metadata if extra_metadata else "") +
+                ";".join(header) + "\\n" + data + "\\n").encode("utf-8")
         info=tarfile.TarInfo(f"ftproot/osservaprezzi/copied/{label}-20190101.csv")
         info.size=len(body)
         t.addfile(info,io.BytesIO(body))
