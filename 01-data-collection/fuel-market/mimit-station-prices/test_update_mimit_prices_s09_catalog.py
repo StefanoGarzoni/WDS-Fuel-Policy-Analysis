@@ -4,17 +4,19 @@ from update_mimit_prices_s09_catalog import make,PATHS
 ROOT=Path(__file__).resolve().parents[3]
 class CatalogPromotionGates(unittest.TestCase):
  def evidence(self):
-    n=385935170
+    n=385935154
     return {"stage":"S09 · Analysis Ready: original MIMIT historical station prices ONLY",
       "original_unmodified_price_rows":385935353,
       "source_corrupt_tail_rows_quarantined_without_invention":182,
+      "source_total_price_rows_quarantined":196,
+      "source_nonphysical_price_rows_quarantined":14,
       "all_47_original_price_quarters_SQL2022_verified":True,
       "no_persistent_WDS_SQL_database_claimed":True,
       "complete_real_original_SQL_proof":{
         "source_totals":{"all_original_price_rows":385935353,
-                         "source_quarantined_price_rows":182,
+                         "source_quarantined_price_rows":196,
                          "verified_canonical_sql_price_rows":n,
-                         "source_identical_duplicate_price_rows":1},
+                         "source_identical_duplicate_price_rows":3},
         "complete_original_price_SQL_evidence":[{} for _ in range(47)]}}
  def test_complete_synthetic_contract_can_prepare_catalog_offline(self):
     docs=make(ROOT,self.evidence())

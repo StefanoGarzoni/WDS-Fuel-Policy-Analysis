@@ -47,11 +47,15 @@ def reconcile(artifacts):
             raise ValueError("Original price source row count mismatch "+str(key))
         if n.get("source_communication_precision_second_iso",0)>0 and qa["source_fuel_label_count"]<1:
             raise ValueError("Missing original source labels after timestamp normalization")
-        if (y,q)==(2022,4):
-            if bad!=182 or n.get("corrupt_original_daily_tail_members",0)!=1:
-                raise ValueError("Original 2022-Q4 corruption boundary differs from audited source")
-        elif bad:
-            raise ValueError("Unreviewed original-source price quarantine outside 2022-Q4 "+str(key))
+        expected_bad={(2022,1):8,(2022,4):182,(2026,1):6}.get(key,0)
+        expected_duplicates={(2015,2):1,(2019,4):2}.get(key,0)
+        if bad!=expected_bad or duplicate!=expected_duplicates:
+            raise ValueError("Unreviewed original-source price exception/deduplication "+str(key))
+        expected_reason="quarantine_untrustworthy_source_tail" if key==(2022,4) else "out_of_range_original_price"
+        if bad and qa.get("quarantine_classifications")!={expected_reason:expected_bad}:
+            raise ValueError("Original source quarantine reason differs from genuine forensics "+str(key))
+        if key==(2022,4) and n.get("corrupt_original_daily_tail_members")!=1:
+            raise ValueError("Original 2022-Q4 corruption boundary differs from audited source")
         totals.update(original_source_price_rows=raw,normalized_canonical_price_rows=good,
             original_source_quarantine_rows=bad,identical_original_price_duplicates=duplicate,
             unclassified_source_fuel_label_rows=n.get("unknown_type_unclassified_original_rows",0),
@@ -68,13 +72,17 @@ def reconcile(artifacts):
         raise ValueError("One or more immutable source quarters unverified")
     if totals["original_source_price_rows"]!=full["full_source_totals"]["original_price_source_rows"]:
         raise ValueError("Full original source price history total does not reconcile")
+    if totals["original_source_quarantine_rows"]!=196 or totals["identical_original_price_duplicates"]!=3:
+        raise ValueError("Original 47-quarter forensics totals do not reconcile with actual anomalies")
     return {"status":"S06 original historical prices full 47-quarter normalized source verified; S07-S09 pending",
         "original_source_quarters":47,"original_price_archive_assets":47,
         "original_dual_feed_archive_assets":94,
         "source_period":"2015-Q1–2026-Q3 available original history; no invented pre-2015 source values",
         "source_row_totals":dict(totals),
-        "genuine_quarantined_source_rows":182,
-        "corruption_policy":"After the first structurally damaged original 2022-12-27 daily price CSV row, the remainder (182 rows) is quarantined whole, original TAR unchanged. No first-wins price selection.",
+        "genuine_quarantined_source_rows":196,
+        "source_corrupted_suffix_rows":182,
+        "source_nonphysical_price_outlier_rows":14,
+        "corruption_policy":"The corrupted 2022-12-27 suffix (182 rows) and original nonphysical 2022-Q1 (8), 2026-Q1 (6) prices are retained as 196 source-anchored exception rows. Original TARs unchanged; no inferred decimal scaling, no first-wins.",
         "fuel_policy":"All original source fuel labels retained; only explicit exact Benzina/Gasolio mapping assigned; unknown products keep NULL unit/type.",
         "communication_precision_policy":"Original date-only values never given invented time; original ISO and day-second formats retained with source precision.",
         "historical_price_S09":False,

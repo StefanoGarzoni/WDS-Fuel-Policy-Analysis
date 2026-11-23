@@ -26,11 +26,11 @@ def certify(s06,sql,runs,out):
         raise ValueError("Missing source-original price-to-registry full history QA")
     if qa["full_source_totals"]["price_rows_without_same_day_registry"]!=992350:
         raise ValueError("Original exact-day registry join QA differs")
-    if totals["all_original_price_rows"]!=385935353 or totals["source_quarantined_price_rows"]!=182:
+    if totals["all_original_price_rows"]!=385935353 or totals["source_quarantined_price_rows"]!=196:
         raise ValueError("Unexpected original price coverage or corrupt-tail quarantine")
     good=totals["verified_canonical_sql_price_rows"]
     dup=totals["source_identical_duplicate_price_rows"]
-    if good+dup+182!=385935353:
+    if good+dup+196!=385935353:
         raise ValueError("Original 47-quarter data conservation failure")
     result={
       "stage":"S09 · Analysis Ready: original MIMIT historical station prices ONLY",
@@ -41,6 +41,8 @@ def certify(s06,sql,runs,out):
       "source_canonical_price_rows_SQL2022_verified":good,
       "original_identical_price_duplicates":dup,
       "source_corrupt_tail_rows_quarantined_without_invention":182,
+      "source_total_price_rows_quarantined":196,
+      "source_nonphysical_price_rows_quarantined":14,
       "all_47_original_price_quarters_SQL2022_verified":True,
       "all_original_fuel_labels_retained":True,
       "date_only_communication_raw_text_preserved_no_midnight_invented":True,
@@ -63,11 +65,11 @@ def certify(s06,sql,runs,out):
     md+="## Original first-party price row conservation\n\n"
     md+="| Measure | Verified | \n| --- | ---: |\n"
     md+=f"| Original price observations | **385,935,353** |\n| Exact SQL Server 2022 price records field-by-field verified | **{good:,}** |\n"
-    md+=f"| Identical original source duplicates retained only in source | **{dup:,}** |\n| Corrupted source rows quarantined with original provenance | **182** |\n"
+    md+=f"| Identical original source duplicates retained only in source | **{dup:,}** |\n| Source rows quarantined with original provenance | **196** (182 damaged CSV suffix + 14 nonphysical published prices) |\n"
     md+=f"| Full original price source days verified in SQL | **{totals['original_source_days_verified_in_sql']:,}** |\n\n"
-    md+=f"Conservation: 385,935,353 = {good:,} + {dup:,} identical duplicates + 182 original corrupted tail rows.\n\n"
+    md+=f"Conservation: 385,935,353 = {good:,} + {dup:,} identical duplicates + 196 original quarantined rows (182 corrupted tail + 14 out-of-range published prices).\n\n"
     md+="## Authentic SQL and temporal safeguards\n\nAll 47 original first-party quarterly TARs were SHA-verified. All commercially published fuel labels were retained. Every accepted normalized price was checked in SQL Server 2022, re-imported with zero additional rows and tested for deliberate alteration and rollback. SQL environments were disposable; **no permanent project database is claimed**. The original same-day price-to-registry SQL join tests passed and historical registry records are separately certified S09; prices without exact-day registry metadata do not receive invented future coordinates.\n\n"
-    md+="## Documented limits\n\nThe original 2022-12-27 daily CSV is contaminated after the first structural corruption: 182 rows are preserved in the immutable original and exception ledger but excluded from analytical SQL. 2015 date-only communication timestamps are retained without inventing midnight. ISO communication dates are preserved. Missing source days are not imputed. The **992,350 unmatched prices** are the full source-level S04 QA count, not the sanitized SQL unmatched count. The project 1970 floor does not imply an original pre-2015 MIMIT archive exists.\n\n"
+    md+="## Documented limits\n\nThe original 2022-12-27 daily CSV is contaminated after the first structural corruption: 182 rows are preserved in the immutable original and exception ledger but excluded from analytical SQL. Additionally, eight original 2022-Q1 observations report 1974.000 and six original 2026-Q1 observations report 1820.000–2170.000; these 14 nonphysical published values are also quarantined with original SHA/line and not silently rescaled. 2015 date-only communication timestamps are retained without inventing midnight. ISO communication dates are preserved. Missing source days are not imputed. The **992,350 unmatched prices** are the full source-level S04 QA count, not the sanitized SQL unmatched count. The project 1970 floor does not imply an original pre-2015 MIMIT archive exists.\n\n"
     md+="## Independent reproducibility\n\n"
     for label in ("s05","s06","sql47","join","registry"):
         md+=f"- {label}: {refs[label]}\n"

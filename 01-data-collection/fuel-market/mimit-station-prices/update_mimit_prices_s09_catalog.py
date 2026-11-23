@@ -21,16 +21,18 @@ def make(root,evidence):
       evidence.get("stage")=="S09 · Analysis Ready: original MIMIT historical station prices ONLY"
       and evidence.get("original_unmodified_price_rows")==385935353
       and evidence.get("source_corrupt_tail_rows_quarantined_without_invention")==182
+      and evidence.get("source_total_price_rows_quarantined")==196
+      and evidence.get("source_nonphysical_price_rows_quarantined")==14
       and evidence.get("all_47_original_price_quarters_SQL2022_verified") is True
       and evidence.get("no_persistent_WDS_SQL_database_claimed") is True
       and len(evidence.get("complete_real_original_SQL_proof",{}).get("complete_original_price_SQL_evidence",[]))==47
       and totals.get("all_original_price_rows")==385935353
-      and totals.get("source_quarantined_price_rows")==182
+      and totals.get("source_quarantined_price_rows")==196
       and totals.get("verified_canonical_sql_price_rows",0)>385000000):
         raise ValueError("Refuse to promote historical prices: incomplete actual original S09 certificate")
     n=totals["verified_canonical_sql_price_rows"]
     d=totals["source_identical_duplicate_price_rows"]
-    if n+d+182!=385935353:raise ValueError("Original data conservation fails")
+    if n+d+196!=385935353:raise ValueError("Original data conservation fails")
     docs={p:(root/p).read_text(encoding="utf-8") for p in PATHS}
     def sub(path,old,new):
         value=docs[path]
