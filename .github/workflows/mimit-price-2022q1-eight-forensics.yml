@@ -43,3 +43,34 @@ jobs:
           assert {r["disposition"] for r in rows}=={"out_of_range_original_price"}
           print("ORIGINAL_PRICE_PATTERNS",json.dumps(dict(Counter(r["original_fields"][2] for r in rows)),ensure_ascii=False))
           PY
+      - name: Enumerate every 47-quarter original source quarantine before any publication decision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-47
+          gh run download 45186437500 --repo "$GITHUB_REPOSITORY" \
+            --pattern "original-mimit-price-s06-*" --dir /tmp/mimit-47
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          files=list(Path("/tmp/mimit-47").glob("**/*_s06.json"))
+          assert len(files)==47
+          problematic=[];dup=[]
+          for file in files:
+            q=json.loads(file.read_text())
+            n=q["counts"]
+            if n.get("source_rows_quarantined",0):
+              problematic.append({"archive":q["original_archive"],
+                  "source_sha256":q["original_archive_sha256"],
+                  "quarantined":n["source_rows_quarantined"],
+                  "reasons":q["quarantine_classifications"],
+                  "ledger_sha256":q["source_exceptions_jsonl_gz_sha256"]})
+            if n.get("identical_duplicate_source_price_rows",0):
+              dup.append({"archive":q["original_archive"],
+                          "exact_duplicates":n["identical_duplicate_source_price_rows"]})
+          print("ALL_47_ORIGINAL_QUARTERS_SOURCE_QUARANTINES",json.dumps(problematic))
+          print("ALL_47_ORIGINAL_QUARTERS_EXACT_DUPLICATES",json.dumps(dup))
+          print("ALL_47_TOTAL_ORIGINAL_SOURCE_QUARANTINED",sum(x["quarantined"] for x in problematic))
+          PY
