@@ -34,10 +34,23 @@ def recover(row,delimiter):
     # belongs to the station-name field. Only exact vendor literal is joined.
     if delimiter=="|":
         work=list(row)
-        while len(work)>10 and len(work)>5 and work[5]==VENDOR:
-            work[4]=work[4]+"|"+work.pop(5)
-        if valid_repaired(work) and delimiter.join(work)==old:
-            return work,"exact_vendor_literal_pipe_name",True
+        used_manager=False
+        used_name=False
+        while len(work)>10:
+            if len(work)>2 and work[2]==VENDOR and not used_manager:
+                work[1]=work[1]+"|"+work.pop(2)
+                used_manager=True
+                continue
+            if len(work)>5 and work[5]==VENDOR and not used_name:
+                work[4]=work[4]+"|"+work.pop(5)
+                used_name=True
+                continue
+            break
+        if valid_repaired(work) and delimiter.join(work)==old and (used_manager or used_name):
+            rule=("exact_vendor_literal_pipe_manager_and_name" if used_manager and used_name
+                  else "exact_vendor_literal_pipe_manager" if used_manager
+                  else "exact_vendor_literal_pipe_name")
+            return work,rule,True
         return None,"quarantine_ambiguous_pipe",False
     if delimiter==";":
         # An exact extra empty field between manager and brand (observed 2025).

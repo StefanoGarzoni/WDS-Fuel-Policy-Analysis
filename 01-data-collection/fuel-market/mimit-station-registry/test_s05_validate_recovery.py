@@ -19,6 +19,18 @@ class SourceRepairTests(unittest.TestCase):
         row=["1","METIS","","Agip Eni","Stradale","Station","Street","FONTEVIVO","PR","44.8","10.2"]
         v,rule,rev=recover(row,";")
         self.assertEqual((v[2],v[3],rule,rev),("Agip Eni","Stradale","explicit_extra_empty_after_manager",False))
+    def test_double_vendor_original_manager_and_name(self):
+        source=["54386","PRADELLI - MONTEOMBRARO "," gestori.prezzibenzina.it",
+                "Pompe Bianche","Stradale","PRADELLI - MONTEOMBRARO ",
+                " gestori.prezzibenzina.it","Via dei Martiri 255 41059",
+                "ZOCCA","MO","44.37912317059676","11.004677838023897"]
+        result,rule,reversible=recover(source,"|")
+        self.assertEqual(rule,"exact_vendor_literal_pipe_manager_and_name")
+        self.assertTrue(reversible)
+        self.assertEqual(len(result),10)
+        self.assertEqual("|".join(result),"|".join(source))
+        self.assertEqual(result[1],"PRADELLI - MONTEOMBRARO | gestori.prezzibenzina.it")
+        self.assertEqual(result[4],"PRADELLI - MONTEOMBRARO | gestori.prezzibenzina.it")
     def test_ambiguous_source_refused(self):
         row=["1","M","extra","B","Stradale","N","Street","City","PR","44.8","10.2"]
         self.assertIsNone(recover(row,";")[0])
