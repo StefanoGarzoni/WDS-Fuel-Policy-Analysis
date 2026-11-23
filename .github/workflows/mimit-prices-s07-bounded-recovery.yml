@@ -100,6 +100,8 @@ jobs:
             try:
               con=pyodbc.connect(s,autocommit=True,timeout=3)
               con.execute("CREATE DATABASE WDS_Integration_Test")
+              con.execute("ALTER DATABASE WDS_Integration_Test SET RECOVERY SIMPLE")
+              con.execute("ALTER DATABASE WDS_Integration_Test MODIFY FILE (NAME = 'WDS_Integration_Test_log', FILEGROWTH = 64MB)")
               con.close()
               print("ORIGINAL_PRICE_QUARTER_SQL_READY");break
             except pyodbc.Error:
