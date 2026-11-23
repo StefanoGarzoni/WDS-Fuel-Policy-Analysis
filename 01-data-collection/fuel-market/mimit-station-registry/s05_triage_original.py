@@ -54,6 +54,7 @@ def triage(archive: Path, kind: str, summary_path: Path, anomaly_path: Path,
     totals = collections.Counter()
     by_class = collections.Counter()
     by_day = collections.Counter()
+    zero_byte_by_day = collections.Counter()
     usable_days = {}
     summary_path.parent.mkdir(parents=True, exist_ok=True)
     anomaly_path.parent.mkdir(parents=True, exist_ok=True)
@@ -68,7 +69,8 @@ def triage(archive: Path, kind: str, summary_path: Path, anomaly_path: Path,
                            if entry["data_status"] == "zero_byte_original_member"
                            else "metadata_only_members")
                     totals[key] += 1
-                    by_day[day.isoformat()] += 1 if key == "zero_byte_original_members" else 0
+                    if key == "zero_byte_original_members":
+                        zero_byte_by_day[day.isoformat()] += 1
                     continue
                 # Count each source day once while retaining the archive's full
                 # duplicate/member forensic evidence in S04. Two distinct
@@ -116,6 +118,7 @@ def triage(archive: Path, kind: str, summary_path: Path, anomaly_path: Path,
         "counts": dict(sorted(totals.items())),
         "anomalies_by_class": dict(sorted(by_class.items())),
         "anomalies_by_date": dict(sorted(by_day.items())),
+        "zero_byte_original_members_by_date": dict(sorted(zero_byte_by_day.items())),
         "anomaly_evidence_file": anomaly_path.name,
         "rule": "All malformed records remain unresolved; no reconstructed fields are trusted"
     }
