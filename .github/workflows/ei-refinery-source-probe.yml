@@ -1,0 +1,46 @@
+name: Energy Institute 2026 original refinery capacity source discovery
+on:
+  push:
+    branches: [work/refinery-capacity-ei-2026-s09]
+    paths: [".github/workflows/ei-refinery-source-probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  official-source-probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Inspect official Energy Institute 2026 download page and discover original files
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fLSs --retry 2 --connect-timeout 20 --max-time 90 \
+            'https://www.energyinst.org/statistical-review/resources-and-data-downloads' \
+            -o /tmp/energyinst.html
+          wc -c /tmp/energyinst.html
+          python - <<'PY'
+          import re,html
+          from pathlib import Path
+          text=Path('/tmp/energyinst.html').read_text(errors='replace')
+          print('PAGE_TITLE',re.findall(r'<title[^>]*>(.*?)</title>',text,re.S|re.I)[:2])
+          for key in ('Statistical Review of World Energy Data','Consolidated Dataset - Narrow format','data-downloads','xlsx','csv','2026-files','__data/assets','data-url','data-href'):
+              print('MATCH',repr(key),'COUNT',text.lower().count(key.lower()))
+              for m in list(re.finditer(re.escape(key),text,re.I))[:7]:
+                  print('HTML_CONTEXT',repr(text[max(0,m.start()-350):m.end()+350])[:1600])
+          urls=re.findall(r'(?:(?:href|src|data-url|data-href|file|download)=["\'])([^"\']+)',text,re.I)
+          urls=sorted(set(html.unescape(x) for x in urls))
+          print('OFFICIAL_LINKS_RELEVANT',*[x for x in urls if any(k in x.lower() for k in ('xlsx','xls','csv','statistical','consolidated','assets','download','data'))][:100],sep='\n')
+          PY
+      - name: Check directly published original EI download files if exposed
+        run: |
+          python - <<'PY'
+          import re,html
+          from pathlib import Path
+          s=Path('/tmp/energyinst.html').read_text(errors='replace')
+          for term in ('Statistical Review of World Energy Data','Consolidated Dataset - Narrow format'):
+              for x in re.finditer(re.escape(term),s,re.I):
+                  near=s[max(0,x.start()-1400):x.end()+1800]
+                  print("SOURCE_ELEMENT",term,re.sub(r'\s+',' ',near)[:3200])
+                  break
+          PY
