@@ -29,3 +29,16 @@ jobs:
             'https://api.eia.gov/v2/international/data/?frequency=monthly&data%5B0%5D=value&facets%5BactivityId%5D%5B%5D=1&facets%5BproductId%5D%5B%5D=57&facets%5BcountryRegionId%5D%5B%5D=WORL&facets%5Bunit%5D%5B%5D=TBPD&length=1' \
              | head -c 1600
           echo
+
+      - name: Test first-party open EIA bulk file, without API key or third party copy
+        shell: bash
+        run: |
+          set +e
+          for url in "https://www.eia.gov/opendata/bulk/INTL.zip" "https://api.eia.gov/bulk/INTL.zip"; do
+            echo "BULK_PROBE $url"
+            curl -L --range 0-1023 --connect-timeout 15 --max-time 50 \
+              -w 'RETURN status=%{http_code} size=%{size_download} url=%{url_effective}\n' \
+              -o /tmp/eia-first-bytes "$url"
+            wc -c /tmp/eia-first-bytes
+            head -c 90 /tmp/eia-first-bytes | od -An -tx1
+          done
