@@ -1,0 +1,61 @@
+name: Full original EIA OPEC/global crude+condensate 1973-2026 source QA
+on:
+  push:
+    branches: [work/opec-eia-crude-production-full-history-s09]
+    paths:
+      - ".github/workflows/eia-opec-production-s06.yml"
+      - "01-data-collection/fuel-market/opec-production/prepare_eia_production.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  original-source-s06:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Capture original EIA government bulk source with exact independently profiled SHA
+        shell: bash
+        run: |
+          set -euo pipefail
+          raw=01-data-collection/fuel-market/opec-production/raw
+          mkdir -p "$raw"
+          if [[ ! -f "$raw/eia_intl_2026-11-23.zip" ]]; then
+            curl -fLsS --retry 3 --retry-all-errors --connect-timeout 20 \
+              --max-time 260 https://www.eia.gov/opendata/bulk/INTL.zip \
+              -o "$raw/eia_intl_2026-11-23.zip"
+          fi
+          printf '%s  %s\n' \
+            2a79be689b8d93787745b129630b1a5a97365ecb4528381d02da490264628857 \
+            "$raw/eia_intl_2026-11-23.zip" | sha256sum -c -
+      - name: Normalize all original producer countries and EIA OPEC aggregate, annual and monthly
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/opec-production/prepare_eia_production.py
+          python 01-data-collection/fuel-market/opec-production/prepare_eia_production.py \
+            --output /tmp/eia-full-replay
+          for f in 01-data-collection/fuel-market/opec-production/processed/*; do
+            cmp "$f" "/tmp/eia-full-replay/$(basename "$f")"
+          done
+          ls -lh 01-data-collection/fuel-market/opec-production/processed/
+          sha256sum 01-data-collection/fuel-market/opec-production/processed/*.gz
+      - name: Publish frozen public-domain EIA source original and byte-replayed QA to working branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/opec-production/raw/eia_intl_2026-11-23.zip
+          git add 01-data-collection/fuel-market/opec-production/processed/
+          if git diff --cached --quiet; then
+            echo "Full EIA original SHA and deterministic source output already present"
+          else
+            git commit -m "data(eia): freeze complete original INTL vintage and all 1973–2026 producer observations"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
