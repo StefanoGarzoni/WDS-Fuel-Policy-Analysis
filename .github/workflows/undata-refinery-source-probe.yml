@@ -15,7 +15,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          url='https://data.un.org/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv'
+          url='https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv'
           echo "ORIGINAL_UNDATA_URL=$url"
           curl -fLSs --retry 3 --retry-delay 2 --retry-all-errors --connect-timeout 20 \
             --max-time 180 "$url" -o /tmp/undata-original.zip
