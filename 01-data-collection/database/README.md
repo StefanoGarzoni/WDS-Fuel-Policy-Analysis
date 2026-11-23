@@ -50,6 +50,15 @@ The current-source S09 executes [007](schema/007_station_fuel_prices.sql) price 
 
 **Scope/provenance restriction:** independent HTTPS source download from MIMIT was blocked by CI network timeouts. Source authenticity is based on the repository owner's manually downloaded official originals plus fully checked uploaded bytes/header/date. **Historical 2015–2026 Q3 MIMIT quarterly datasets are still S04** with synthetic SQL schema tests only; this current-feed S09 certifies **one** reference date, not a historical 1970–2026 series.
 
+## EIA International oil production (OPEC research variable) — source-SHA S09 SQL
+
+[Full EIA original-source S09 certification](../fuel-market/opec-production/CERTIFICATION.md) · [successful real SQL Server CI #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223). EIA directly publishes historical **crude oil including lease condensate**, **NOT** official OPEC-authored crude-only production or OPEC quotas. The complete source-vintage-specific EIA `INTL.zip` original was captured **2026-11-23** with SHA-256 `2a79be689b8d93787745b129630b1a5a97365ecb4528381d02da490264628857`. This provider covers **January 1973–July 2026 monthly**, **1973–2025 annual**, subject to producer/geographic availability.
+
+- [Schema 020](schema/020_eia_opec_crude_production.sql) defines `wds.oil_production_series` and `wds.oil_production` with immutable original ZIP source FK, exact original numeric/missing `--` token, series metadata, original geography group expression, source year/month and separate numeric `DECIMAL(38,18)` representation. **522 source series and 117,527 original source observations** inserted and compared field by field against normalized original evidence.
+- **109,066** authentic numeric observations include **35,718 published numeric zeros**, while **8,461 source missing `--`** cells are stored with NULL numeric quantity. None are fabricated, interpolated or dropped.
+- [View 021](schema/021_eia_opec_crude_production_view.sql) uses EIA's own **OPEC** and **WORL** aggregates, verifies **696** matching original monthly/annual reporting periods, avoids retroactively guessing OPEC country membership. **Second complete source import inserted 0**, intentional changed source value was detected and rolled back.
+- SQL ran in **ephemeral GitHub Actions SQL Server 2022**, **not a permanently deployed project SQL instance**. The study's 1970 earliest data acquisition cutoff is bounded by the actual EIA original series' first 1973 observation; the most recent available monthly source is July 2026, not November 2026.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -68,6 +77,8 @@ The current-source S09 executes [007](schema/007_station_fuel_prices.sql) price 
 | [schema/013_brent_fx_daily_view.sql](schema/013_brent_fx_daily_view.sql) | Brent/USD quotes with exact-date ECB FX LEFT JOIN and NULL when unavailable |
 | [schema/014_brent_monthly_view.sql](schema/014_brent_monthly_view.sql) | Brent observed-day monthly means with 475 real-source months |
 | [schema/008_station_registry_snapshots.sql](schema/008_station_registry_snapshots.sql) | Original MIMIT station identity and daily historical metadata; synthetic CI passed |
+| [schema/020_eia_opec_crude_production.sql](schema/020_eia_opec_crude_production.sql) | Complete first-party EIA crude+condensate original production series/facts with source snapshot SHA FK: 522 series, 117,527 original monthly/annual cells, including missing `--` |
+| [schema/021_eia_opec_crude_production_view.sql](schema/021_eia_opec_crude_production_view.sql) | Provider-defined EIA OPEC–World observed original periods, 643 monthly + 53 annual matches, no artificially inferred membership |
 | [schema/019_mimit_current_daily_join_view.sql](schema/019_mimit_current_daily_join_view.sql) | **Real-data verified** source/day/station joined MIMIT live prices and station registry, 92,833 original price facts and 0 unmatched ([CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110)) |
 | [schema/009_station_price_registry_view.sql](schema/009_station_price_registry_view.sql) | Exact-day LEFT JOIN to the registry, retaining unmatched prices |
 | [schema/007_station_fuel_prices.sql](schema/007_station_fuel_prices.sql) | MIMIT station-price schema designed; [SQL contract CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) with synthetic rows only, no real deployment |
