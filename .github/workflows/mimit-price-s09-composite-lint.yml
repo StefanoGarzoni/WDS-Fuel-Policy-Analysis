@@ -32,6 +32,7 @@ jobs:
             'S05: "45185526933"', 'S06: "45186437500"',
             'SQL_ORIGINAL: "45190269813"',
             'SQL_REPAIR1: "45203451590"', 'SQL_REPAIR2: "45203594473"',
+            'SQL_REPAIR3: "45210145545"',
             'REGISTRY: "45157622732"', 'DAY_JOIN: "45158443326"',
             "--run", "--out-dir", "combine_mimit_price_sql_runs.py",
             "aggregate_mimit_price_sql_evidence.py", "385935353,385935154,196,3",
