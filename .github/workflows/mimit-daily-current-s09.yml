@@ -1,0 +1,186 @@
+name: MIMIT 2026-11-22 current daily source full real SQL S09 proof
+on:
+  push:
+    branches: [work/mimit-daily-current-s09]
+    paths:
+      - ".github/workflows/mimit-daily-current-s09.yml"
+      - "01-data-collection/fuel-market/mimit-daily-prices/*.py"
+      - "01-data-collection/database/schema/019_mimit_current_daily_join_view.sql"
+  workflow_dispatch:
+concurrency:
+  group: mimit-daily-current-s09-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  source-s09-real-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Verify both manually uploaded source original SHAs and precise extraction date
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum 01-data-collection/fuel-market/mimit-daily-prices/raw/*.csv
+          python -m unittest discover -s 01-data-collection/fuel-market/mimit-daily-prices -p 'test_*.py' -v
+      - name: Normalize all 116810 original rows, deterministic replay and atomic source audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mimit-daily-prices/normalize_daily.py
+          python 01-data-collection/fuel-market/mimit-daily-prices/normalize_daily.py \
+            --output /tmp/mimit-replay
+          for file in 01-data-collection/fuel-market/mimit-daily-prices/processed/*; do
+            cmp "$file" "/tmp/mimit-replay/$(basename "$file")"
+          done
+          python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py
+      - name: Install ODBC driver 18 and pyodbc
+        shell: bash
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Boot isolated SQL Server 2022 with random masked password
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-mimit-daily-ci --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Create authorized disposable SQL integration DB
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;"
+              "DATABASE=master;UID=sa;"
+              f"PWD={os.environ['WDS_DB_PASSWORD']};Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(60):
+              try:
+                  con=pyodbc.connect(cs,autocommit=True,timeout=3)
+                  if con.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      con.execute("CREATE DATABASE WDS_Integration_Test")
+                  con.close()
+                  print("MIMIT_DAILY_SQL_READY")
+                  break
+              except pyodbc.Error:
+                  if i==59:raise
+                  time.sleep(3)
+          PY
+      - name: Real SQL insert all original prices and repaired source registry lines
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py \
+             --apply --evidence /tmp/mimit-first-load.json
+      - name: Repeat complete original source load and prove zero new SQL rows
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py \
+             --apply --evidence /tmp/mimit-second-load.json
+          python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py --check
+      - name: Detect source SQL corruption, roll back, validate day-matched price geography and save certification
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,os,sys
+          from pathlib import Path
+          sys.path.insert(0,"01-data-collection/fuel-market/mimit-daily-prices")
+          from load_daily_sqlserver import connect,verify,expected_prices,expected_registry,SOURCE_ID,DATE
+          root=Path("01-data-collection/fuel-market/mimit-daily-prices")
+          qa=json.loads((root/"processed/validation_report.json").read_text())
+          first=json.loads(Path("/tmp/mimit-first-load.json").read_text())
+          second=json.loads(Path("/tmp/mimit-second-load.json").read_text())
+          assert first["inserted_prices"]==92833 and first["inserted_registry"]==23977
+          assert second["inserted_prices"]==0 and second["inserted_registry"]==0
+          assert second["unchanged_prices"]==92833 and second["unchanged_registry"]==23977
+          assert first["same_day_station_registry_joined_prices"]==92833
+          prices,registry=expected_prices(),expected_registry()
+          conn=connect()
+          try:
+              cur=conn.cursor()
+              cur.execute("""UPDATE TOP(1) wds.station_fuel_prices
+                 SET price_eur_per_unit=price_eur_per_unit+0.001
+                 WHERE source_id=? AND snapshot_date=?""",SOURCE_ID,DATE)
+              if cur.rowcount!=1:raise AssertionError("Cannot test real SQL mutation")
+              try:
+                  verify(cur,prices,registry)
+              except ValueError as err:
+                  assert "differs" in str(err),str(err)
+                  print("MIMIT_SOURCE_QUOTE_SQL_CORRUPTION_CAUGHT",str(err))
+              else:raise AssertionError("Corrupted official source price was accepted")
+              finally:conn.rollback()
+              verified=verify(conn.cursor(),prices,registry)
+              source={
+                "status":"S09 · Analysis Ready for the 2026-11-22 source vintage only",
+                "source_id":SOURCE_ID,
+                "s09_ci_run_id":int(os.environ["GITHUB_RUN_ID"]),
+                "source_extraction_date":DATE,
+                "price_source_sha256":qa["original_prices_sha256"],
+                "registry_source_sha256":qa["original_registry_sha256"],
+                "price_rows_sql_exact":verified["real_sql_prices"],
+                "registry_rows_sql_exact":verified["real_sql_registry_snapshots"],
+                "repaired_source_registry_rows":qa["source_registry_pipe_reconstructions"],
+                "unrepairable_source_registry_rows":qa["unrepairable_registry_source_rows"],
+                "price_rows_joined_same_day_to_registry":verified["same_day_station_registry_joined_prices"],
+                "unmatched_price_rows":verified["unmatched_same_day_prices"],
+                "observed_fuel_labels":qa["published_price_fuel_labels_count"],
+                "coordinate_sql_rounding_rows":qa["source_geo_derived_sql_coordinates_rounded_to_15_decimals"],
+                "coordinate_null_invalid_rows":qa["registry_coordinates_missing_or_invalid"],
+                "reimport_inserts_prices":0,"reimport_inserts_registry":0,
+                "source_corruption_detected_and_rolled_back":True,
+                "all_source_sql_values_checked_one_by_one":True,
+                "source_origins":"Manual user upload, headers and source date verified; first-party HTTPS independent re-download blocked",
+                "historical_mimit_station_prices_and_registry_certified":False,
+                "sql_test_environment":"isolated GitHub Actions SQL Server 2022",
+                "permanent_database_populated":False
+              }
+              (root/"processed/sql_integration_evidence.json").write_text(json.dumps(source,indent=2)+"\n")
+              print("MIMIT_CURRENT_DAILY_S09_EVIDENCE",json.dumps(source))
+          finally:conn.close()
+          PY
+      - name: Commit immutable-source-based normalized data and real SQL evidence on working branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/mimit-daily-prices/processed/
+          if git diff --cached --quiet; then echo "Already recorded full original source and real SQL proof"; else
+            git commit -m "data(mimit): preserve complete uploaded 2026-11-22 originals, normalized rows and SQL S09 evidence"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-current-2026-11-22-original-source-sql-proof
+          path: |
+            /tmp/mimit-first-load.json
+            /tmp/mimit-second-load.json
+            01-data-collection/fuel-market/mimit-daily-prices/processed/sql_integration_evidence.json
+          retention-days: 30
+      - name: Diagnostic SQL logs on failure
+        if: failure()
+        run: docker logs --tail 80 wds-mimit-daily-ci || true
