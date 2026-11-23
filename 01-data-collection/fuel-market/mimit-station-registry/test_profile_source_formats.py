@@ -70,9 +70,9 @@ class OriginalFormatTests(unittest.TestCase):
             prices = directory / "prices.tar.gz"
             for dest, is_registry in ((registry, True), (prices, False)):
                 header = REGISTRY_HEADER if is_registry else PRICE_HEADER
-                body = ("Estrazione del 2015-01-15\\n" + ";".join(header) + "\\n" +
-                        ("1;M;B;Road;Station;Street;Brescia;BS;45.5;10.2\\n"
-                         if is_registry else "1;Gasolio;1.500;1;15/01/2015 12:00:00\\n")).encode()
+                body = ("Estrazione del 2015-01-15\n" + ";".join(header) + "\n" +
+                        ("1;M;B;Road;Station;Street;Brescia;BS;45.5;10.2\n"
+                         if is_registry else "1;Gasolio;1.500;1;15/01/2015 12:00:00\n")).encode()
                 with tarfile.open(dest, "w:gz") as tar:
                     empty = tarfile.TarInfo(("anagrafica_impianti_attivi" if is_registry else
                                              "prezzo_alle_8") + "-20150114.csv")
