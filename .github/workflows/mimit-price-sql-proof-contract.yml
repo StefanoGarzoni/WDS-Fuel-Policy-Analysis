@@ -1,0 +1,18 @@
+name: MIMIT price real-original 47-quarter SQL evidence full gate regression
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-price-sql-proof-contract.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/aggregate_mimit_price_sql_evidence.py"
+      - "01-data-collection/fuel-market/mimit-station-prices/test_aggregate_mimit_price_sql_evidence.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-strict-proof:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_aggregate_mimit_price_sql_evidence.py' -v
