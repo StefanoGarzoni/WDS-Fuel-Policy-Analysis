@@ -211,6 +211,7 @@ def main():
                 raise ValueError("Second full original SQL load was not idempotent")
             corruption=corruption_rollback(con,byday)
             evidence={"status":"S07 real-source SQL verification and S08 integrity proof; per-quarter only",
+                      "original_source_archive":quality["source_archive_name"],
                       "source_sha256":args.original_source_sha,
                       "normalized_csv_sha256":quality["normalized_csv_sha256"],
                       "all_original_normalized_rows_checked":first["original_source_rows_exactly_checked"],

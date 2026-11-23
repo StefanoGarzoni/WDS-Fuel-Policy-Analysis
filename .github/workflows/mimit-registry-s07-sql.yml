@@ -1,4 +1,4 @@
-name: MIMIT historical registry real SQL Server full-quarter proof (pilot)
+name: MIMIT historical registry S07-S08 real SQL full 47-quarter proof
 on:
   pull_request:
     paths:
@@ -10,8 +10,62 @@ permissions:
 jobs:
   full-quarter-source-sql:
     runs-on: ubuntu-24.04
-    timeout-minutes: 100
+    timeout-minutes: 105
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2019, quarter: 1}
+          - {year: 2019, quarter: 2}
+          - {year: 2019, quarter: 3}
+          - {year: 2019, quarter: 4}
+          - {year: 2020, quarter: 1}
+          - {year: 2020, quarter: 2}
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+          - {year: 2021, quarter: 3}
+          - {year: 2021, quarter: 4}
+          - {year: 2022, quarter: 1}
+          - {year: 2022, quarter: 2}
+          - {year: 2022, quarter: 3}
+          - {year: 2022, quarter: 4}
+          - {year: 2023, quarter: 1}
+          - {year: 2023, quarter: 2}
+          - {year: 2023, quarter: 3}
+          - {year: 2023, quarter: 4}
+          - {year: 2024, quarter: 1}
+          - {year: 2024, quarter: 2}
+          - {year: 2024, quarter: 3}
+          - {year: 2024, quarter: 4}
+          - {year: 2025, quarter: 1}
+          - {year: 2025, quarter: 2}
+          - {year: 2025, quarter: 3}
+          - {year: 2025, quarter: 4}
+          - {year: 2026, quarter: 1}
+          - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
     env:
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
       GH_TOKEN: ${{ github.token }}
       WDS_DB_SERVER: "127.0.0.1,1433"
       WDS_DB_NAME: "WDS_Integration_Test"
@@ -23,22 +77,23 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - name: Fetch and SHA-verify full original 2015 Q1 registry TAR
+      - name: Fetch and SHA-verify exact original quarterly registry TAR
         run: |
           set -euo pipefail
           mkdir -p /tmp/mimit
-          gh release download mimit-archivi-2015 --repo "${{ github.repository }}" --pattern mimit_anagrafica_2015_Q1.tar.gz --dir /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
           python - <<'PY'
-          import hashlib,json
+          import hashlib,json,os
           from pathlib import Path
           m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
-          a=next(x for x in m["assets"] if x["year"]==2015 and x["quarter"]==1 and x["kind"]=="anagrafica")
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          a=next(x for x in m["assets"] if x["year"]==y and x["quarter"]==q and x["kind"]=="anagrafica")
           p=Path("/tmp/mimit")/a["name"]
           with p.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
           assert sha==a["sha256"] and p.stat().st_size==a["size_bytes"]
           Path("/tmp/mimit/source_pin.json").write_text(json.dumps(a))
           PY
-      - name: Rebuild complete original source quarter S06 without dropping records
+      - name: Rebuild all original quarterly S06 facts without dropping records
         run: |
           python - <<'PY'
           import json,subprocess
@@ -48,6 +103,28 @@ jobs:
              "--archive","/tmp/mimit/"+a["name"],"--expected-sha256",a["sha256"],
              "--out-csv","/tmp/mimit/registry.csv.gz","--qa","/tmp/mimit/source_qa.json",
              "--quarantine","/tmp/mimit/source_recovery.jsonl.gz"],check=True)
+          PY
+      - name: Reconcile real S06 original source count to independent S04 quarter evidence
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          root=Path("01-data-collection/fuel-market/mimit-station-registry")
+          qa=json.loads(Path("/tmp/mimit/source_qa.json").read_text())
+          if 2019<=y<=2025:
+              x=json.loads((root/f"processed/{y}_Q{q}_price_registry_join.json").read_text())
+              expected=x["counts"]["registry_rows"]
+          else:
+              x=json.loads((root/"processed/2015_2026_full_source_s04_qa.json").read_text())
+              matches=[x for x in x["extra_19_quarterly_profiles"] if x["year"]==y and x["quarter"]==q]
+              assert len(matches)==1
+              expected=matches[0]["original_registry_rows"]
+          c=qa["counts"]
+          assert c["source_rows"]==expected,(y,q,c,expected)
+          assert c["normalized_rows"]+c.get("quarantined_rows",0)+c.get("duplicate_exact_rows",0)==expected
+          assert c.get("quarantined_rows",0)==0,(y,q,c)
+          print("S07_SOURCE_COUNTS_MATCH_OFFICIAL_ORIGINAL",y,q,expected,c["normalized_rows"])
           PY
       - name: Install ODBC Driver 18 and Python SQL client
         run: |
@@ -85,7 +162,7 @@ jobs:
                   if i==79:raise
                   time.sleep(3)
           PY
-      - name: SQL load, exact 1.72m source facts, full reimport and corruption rollback
+      - name: SQL load all original quarter facts, repeat import, intentional mutation and rollback
         run: |
           python - <<'PY'
           import json,subprocess
@@ -101,7 +178,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: mimit-original-2015q1-historical-registry-real-sql-proof
+          name: mimit-historical-registry-sql-${{ matrix.year }}-Q${{ matrix.quarter }}
           path: |
             /tmp/mimit/source_qa.json
             /tmp/mimit/sql_evidence.json
