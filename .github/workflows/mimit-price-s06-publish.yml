@@ -1,0 +1,88 @@
+name: MIMIT price historical 47-quarter authenticated S06 QA publisher
+on:
+  workflow_run:
+    workflows:
+      - MIMIT S06 full-original historical all-label price normalization
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: mimit-price-original-47-quarter-s06-source-publication
+  cancel-in-progress: false
+jobs:
+  verify-complete-source-proof-and-publish-review-branch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+      S06_RUN: "45186437500"
+      VERIFIED_SOURCE_HEAD: "168eb171194635ec77e8707f2a0d1dcce084218b"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Require original complete 47-quarter source CI success on pinned code
+        shell: bash
+        run: |
+          set -euo pipefail
+          STATUS="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${S06_RUN}" --jq '.conclusion')"
+          HEAD="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${S06_RUN}" --jq '.head_sha')"
+          if [ "$STATUS" != "success" ] || [ "$HEAD" != "$VERIFIED_SOURCE_HEAD" ]; then
+            echo "::error::Original 47-quarter source evidence not independently green and SHA-pinned (${STATUS}/${HEAD})"
+            exit 1
+          fi
+          COUNT="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${S06_RUN}/artifacts?per_page=100" --jq '[.artifacts[] | select(.name | startswith("original-mimit-price-s06-"))] | length')"
+          if [ "$COUNT" != 47 ]; then
+            echo "::error::Require exactly 47 immutable-source S06 quarter artifacts: saw $COUNT"
+            exit 1
+          fi
+      - name: Download all exact first-party source S06 QA proofs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-s06/quarters
+          gh run download "$S06_RUN" --repo "$GITHUB_REPOSITORY" \
+            --pattern "original-mimit-price-s06-*" --dir /tmp/mimit-s06/quarters
+      - name: Reconcile full S04 historical original source count and all 47 S06 SHA-pinned reports
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mimit-station-prices/aggregate_mimit_price_s06.py \
+            --artifact-dir /tmp/mimit-s06/quarters \
+            --output /tmp/mimit-s06/2015_2026_all_fuel_original_price_s06_qa.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          path=Path("/tmp/mimit-s06/2015_2026_all_fuel_original_price_s06_qa.json")
+          report=json.loads(path.read_text(encoding="utf-8"))
+          assert report["historical_price_S09"] is False
+          assert report["original_source_quarters"]==47
+          assert report["source_row_totals"]["original_source_price_rows"]==385935353
+          assert report["genuine_quarantined_source_rows"]==182
+          assert len(report["full_original_source_quarter_evidence"])==47
+          print("ORIGINAL_MIMIT_ALL_47_SOURCE_S06_VERIFIED",report["source_row_totals"])
+          PY
+      - name: Push verified original S06 QA only; DO NOT promote historical prices to S09
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="work/mimit-prices-s06-source-certified-${GITHUB_RUN_ID}"
+          git switch -c "$BRANCH"
+          DIR="01-data-collection/fuel-market/mimit-station-prices"
+          mkdir -p "$DIR/processed"
+          cp /tmp/mimit-s06/2015_2026_all_fuel_original_price_s06_qa.json "$DIR/processed/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DIR/processed/2015_2026_all_fuel_original_price_s06_qa.json"
+          git commit -m "data(mimit): reconcile all 47 original historical price quarters at S06"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "Source-original S06 QA branch: $BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          echo "NOT S09: full original-source SQL proof and historical join/cross-quarter gates still required." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: original-mimit-price-all-47-source-verified-S06
+          path: /tmp/mimit-s06/2015_2026_all_fuel_original_price_s06_qa.json
+          retention-days: 90

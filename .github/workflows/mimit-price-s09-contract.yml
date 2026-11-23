@@ -1,0 +1,18 @@
+name: MIMIT historical original prices S09 strict certificate regression
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-price-s09-contract.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/certify_historical_prices_s09.py"
+      - "01-data-collection/fuel-market/mimit-station-prices/test_certify_historical_prices_s09.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-evidence-only-test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p "test_certify_historical_prices_s09.py" -v
