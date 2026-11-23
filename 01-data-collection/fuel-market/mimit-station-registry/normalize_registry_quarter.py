@@ -18,7 +18,9 @@ COLS=("source_id","source_snapshot_sha256","archive_member","snapshot_date","sta
       "source_address","source_municipality","source_province","source_latitude",
       "source_longitude","latitude","longitude","coordinate_anomaly",
       "original_csv_line","source_reconstruction_rule","source_member_sha256")
-MAX_LEN={"archive_member":260,"source_manager":300,"source_brand":160,"source_station_type":120,
+# Manager text is unrestricted in the original MIMIT source, so SQL migration 024
+# stores this field NVARCHAR(MAX), not a truncating NVARCHAR(300).
+MAX_LEN={"archive_member":260,"source_brand":160,"source_station_type":120,
          "source_station_name":350,"source_address":500,"source_municipality":180,
          "source_province":10,"source_latitude":64,"source_longitude":64}
 FIELDS=("source_manager","source_brand","source_station_type","source_station_name",

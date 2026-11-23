@@ -28,6 +28,21 @@ class S06Tests(unittest.TestCase):
             self.assertEqual(a["normalized_csv_sha256"],b["normalized_csv_sha256"])
             with gzip.open(d/"a.csv.gz","rt") as f:self.assertEqual(len(f.readlines()),3)
             with gzip.open(d/"a.ledger.gz","rt") as f:self.assertEqual(len(f.readlines()),2)
+    def test_original_manager_over_300_characters_kept_without_truncation(self):
+        with tempfile.TemporaryDirectory() as root:
+            d=Path(root); archive=d/"source.tar.gz"
+            manager="A"*540
+            row=("Estrazione del 2015-01-01\n"+
+                 "idImpianto;Gestore;Bandiera;Tipo Impianto;Nome Impianto;Indirizzo;Comune;Provincia;Latitudine;Longitudine\n"+
+                 f"1;{manager};Brand;Stradale;N;Street;Brescia;BS;45.5;10.2\n").encode()
+            with tarfile.open(archive,"w:gz") as tf:
+                m=tarfile.TarInfo("anagrafica_impianti_attivi-20150101.csv")
+                m.size=len(row);tf.addfile(m,io.BytesIO(row))
+            pin=hashlib.sha256(archive.read_bytes()).hexdigest()
+            qa=emit(archive,pin,d/"norm.gz",d/"qa.json",d/"ledger.gz")
+            self.assertEqual(qa["max_source_field_length"]["source_manager"],540)
+            with gzip.open(d/"norm.gz","rt") as f:
+                self.assertIn(manager,f.read())
     def test_geo_not_replaced_by_future_data(self):
         self.assertEqual(geo("999",Decimal(35),Decimal(49))[1],True)
         self.assertEqual(geo("45.23456789012345678",Decimal(35),Decimal(49))[2],True)
