@@ -1,0 +1,35 @@
+{
+  "source_id": "FUEL_MARKET__OPEC_PRODUCTION",
+  "primary_publisher": "EIA, U.S. Energy Information Administration",
+  "not_opec_official_crude_only_production": true,
+  "original_zip_sha256": "2a79be689b8d93787745b129630b1a5a97365ecb4528381d02da490264628857",
+  "source_date": "2026-11-23",
+  "s09_ci_run_id": 45144469223,
+  "all_original_EIA_series_rows": 522,
+  "all_original_EIA_data_cells": 117527,
+  "all_original_numeric_cells": 109066,
+  "all_original_explicit_zero_cells": 35718,
+  "all_original_missing_markers": 8461,
+  "missing_marker_literal": "--",
+  "real_sql_OPEC_world_matching_periods": 696,
+  "original_eia_opec_coverage": {
+    "A": [
+      53,
+      "1973-01-01",
+      "2025-01-01"
+    ],
+    "M": [
+      643,
+      "1973-01-01",
+      "2026-07-01"
+    ]
+  },
+  "reimported_original_rows": 0,
+  "all_source_original_value_strings_preserved": true,
+  "all_normalized_source_rows_equal_real_SQL": true,
+  "deliberate_SQL_source_mutation_detected_and_rolled_back": true,
+  "historical_OPEC_membership_reconstructed": false,
+  "sql_server": "GitHub Actions ephemeral SQL Server 2022",
+  "persistent_database_deployed": false,
+  "opec_original_publisher_certified": false
+}
