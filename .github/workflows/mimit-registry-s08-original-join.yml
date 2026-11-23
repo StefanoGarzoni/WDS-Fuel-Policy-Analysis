@@ -1,0 +1,129 @@
+name: MIMIT real original S08 SQL same-day historical price to station proof
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-registry-s08-original-join.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/verify_historical_sql_join.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-referential-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {year: 2019, quarter: 1, day: "2019-01-01"}
+          - {year: 2026, quarter: 2, day: "2026-05-11"}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+      DAY: ${{ matrix.day }}
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: SHA-verify both original MIMIT quarterly price and registry TAR
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_*_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          found=[a for a in m["assets"] if a["year"]==y and a["quarter"]==q]
+          assert len(found)==2 and {a["kind"] for a in found}=={"prezzi","anagrafica"}
+          for a in found:
+              p=Path("/tmp/mimit")/a["name"]
+              with p.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+              assert sha==a["sha256"] and p.stat().st_size==a["size_bytes"]
+          PY
+      - name: Source-replay S06 all registry observations for the actual quarter
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          a=next(z for z in m["assets"] if z["year"]==y and z["quarter"]==q and z["kind"]=="anagrafica")
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+           "--archive","/tmp/mimit/"+a["name"],"--expected-sha256",a["sha256"],
+           "--out-csv","/tmp/mimit/registry.csv.gz","--qa","/tmp/mimit/registry_qa.json",
+           "--quarantine","/tmp/mimit/source_anomalies.jsonl.gz"],check=True)
+          PY
+      - name: Install SQL Server ODBC driver and client
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Start isolated SQL Server 2022 database
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-registry-s08 --publish 1433:1433 --env ACCEPT_EULA=Y \
+            --env "MSSQL_SA_PASSWORD=$PW" mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize test-only database
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;DATABASE=master;"
+              "UID=sa;PWD="+os.environ["WDS_DB_PASSWORD"]+";Encrypt=yes;TrustServerCertificate=yes;")
+          for attempt in range(80):
+              try:
+                  conn=pyodbc.connect(cs,autocommit=True,timeout=3)
+                  conn.execute("CREATE DATABASE WDS_Integration_Test")
+                  conn.close()
+                  print("SQL_READY");break
+              except pyodbc.Error:
+                  if attempt==79:raise
+                  time.sleep(3)
+          PY
+      - name: Validate real 2019 or 2026 source joined into canonical SQL view
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          p=next(a for a in m["assets"] if a["year"]==y and a["quarter"]==q and a["kind"]=="prezzi")
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/verify_historical_sql_join.py",
+            "--registry-csv","/tmp/mimit/registry.csv.gz",
+            "--registry-qa","/tmp/mimit/registry_qa.json",
+            "--price-tar","/tmp/mimit/"+p["name"],
+            "--manifest","01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+            "--year",str(y),"--quarter",str(q),"--day",os.environ["DAY"],
+            "--evidence","/tmp/mimit/s08_sql_join_evidence.json"],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-historical-real-sql-join-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: /tmp/mimit/s08_sql_join_evidence.json
+          retention-days: 90
+      - name: Diagnose SQL container on failure
+        if: failure()
+        run: docker logs --tail 70 wds-registry-s08 || true
