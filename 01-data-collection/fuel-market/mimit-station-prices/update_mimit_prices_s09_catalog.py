@@ -30,6 +30,10 @@ def make(root,evidence):
       and totals.get("source_quarantined_price_rows")==196
       and totals.get("verified_canonical_sql_price_rows",0)>385000000):
         raise ValueError("Refuse to promote historical prices: incomplete actual original S09 certificate")
+    sql_run=evidence.get("verified_original_CI_runs",{}).get("sql47")
+    base_url="https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/"
+    if not (isinstance(sql_run,str) and sql_run.startswith(base_url) and sql_run[len(base_url):].isdigit()):
+        raise ValueError("A successful authentic 47-quarter SQL composite run ID is required for catalog citation")
     n=totals["verified_canonical_sql_price_rows"]
     d=totals["source_identical_duplicate_price_rows"]
     if n+d+196!=385935353:raise ValueError("Original data conservation fails")
@@ -87,7 +91,7 @@ def make(root,evidence):
     sub(db,"complete historical station-price SQL work remains open","complete historical station-price SQL proof was subsequently completed across all 47 original quarters")
     heading="## MIMIT original historical station registry — S09 real-source SQL certification"
     sub(db,heading,
-       "## MIMIT historical station prices — S09 full genuine-original SQL verification\n\n[Full historical price S09 certificate](../fuel-market/mimit-station-prices/CERTIFICATION.md) · [all 47 authentic original SQL quarter results](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45190269813). "+f"{n:,}"+" original price records verified field by field in SQL Server 2022; "+str(d)+" identical original duplicates and 182 corrupted original 2022-12-27 suffix rows preserved in source audit. The all-label original S06 normalizations and S07–S08 repeat SQL imports/rollback were independently checked across 47 original quarterly archives. All tests ran on isolated ephemeral SQL Server instances, not a permanent WDS database. The 2019/2026 original price-to-registry temporal SQL joins remain separate cross-source checks; unmatched source prices retain NULL station metadata.\n\n"+heading)
+       "## MIMIT historical station prices — S09 full genuine-original SQL verification\n\n[Full historical price S09 certificate](../fuel-market/mimit-station-prices/CERTIFICATION.md) · [all 47 authentic original SQL quarter results]("+sql_run+"). "+f"{n:,}"+" original price records verified field by field in SQL Server 2022; "+str(d)+" identical original duplicates and 182 corrupted original 2022-12-27 suffix rows preserved in source audit. The all-label original S06 normalizations and S07–S08 repeat SQL imports/rollback were independently checked across 47 original quarterly archives. All tests ran on isolated ephemeral SQL Server instances, not a permanent WDS database. The 2019/2026 original price-to-registry temporal SQL joins remain separate cross-source checks; unmatched source prices retain NULL station metadata.\n\n"+heading)
     sub(er,"the historical station-price series is S04","the historical station-price series is independently S09")
     sub(er,"the separate original historical station-price series remains S04, without full-price SQL certification.",
        "the separate original historical station-price series is independently S09, with complete genuine-original 47-quarter SQL certification.")
@@ -99,7 +103,7 @@ def make(root,evidence):
        "**Both historical price and registry original source datasets were subsequently tested and fully verified in isolated SQL Server 2022 CI across all 47 quarterly archives; no permanent project SQL database has been deployed**.")
     heading="## MIMIT historical station registry — real-original SQL S09"
     sub(er,heading,
-       "## MIMIT original historical station prices — all 47 quarters genuine-original SQL S09\n\n[Verified full original price certificate](../fuel-market/mimit-station-prices/CERTIFICATION.md) · [real 47-quarter SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45190269813). "+f"{n:,}"+" genuine source prices verified row-by-row, all original commercial labels retained, "+str(d)+" byte-identical original duplicate price rows and 182 original 2022-12-27 corrupt-tail rows preserved in source quarantine. No source imputation, no borrowed future geographic data, no permanent DB claim.\n\n"+heading)
+       "## MIMIT original historical station prices — all 47 quarters genuine-original SQL S09\n\n[Verified full original price certificate](../fuel-market/mimit-station-prices/CERTIFICATION.md) · [real 47-quarter SQL Server CI]("+sql_run+"). "+f"{n:,}"+" genuine source prices verified row-by-row, all original commercial labels retained, "+str(d)+" byte-identical original duplicate price rows and 182 original 2022-12-27 corrupt-tail rows preserved in source quarantine. No source imputation, no borrowed future geographic data, no permanent DB claim.\n\n"+heading)
     return docs
 def main():
     p=argparse.ArgumentParser()
