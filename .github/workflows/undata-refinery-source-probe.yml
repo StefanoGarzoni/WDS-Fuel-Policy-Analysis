@@ -27,8 +27,8 @@ jobs:
           from pathlib import Path
           p=Path("/tmp/undata-original.zip")
           if not zipfile.is_zipfile(p):
-              print("INVALID_SOURCE_FIRST_BYTES",repr(p.read_bytes()[:400]))
-              raise ValueError("UNdata first-party exporter did not respond with ZIP source")
+              print("INVALID_SOURCE_HTML",p.read_text(errors="replace")[:5000])
+              exit(0) # preserve diagnostic, continue to independent official endpoints
           with zipfile.ZipFile(p) as z:
               print("ORIGINAL_MEMBERS",[(i.filename,i.file_size) for i in z.infolist()])
               for name in z.namelist():
@@ -51,3 +51,22 @@ jobs:
                   print("FIRST_FIVE_OBSERVATIONS",repr(samples)[:2500])
                   print("YEAR_CENSUS",sorted((k[1],v) for k,v in counts.items() if k[0]=='year'))
           PY
+
+      - name: Compare legacy UNdata and first-party SDMX exported endpoints
+        shell: bash
+        run: |
+          set +e
+          for url in \
+            'https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131' \
+            'https://data.un.org/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131' \
+            'https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv' \
+            'https://data.un.org/ws/rest/dataflow' \
+            'https://data.un.org/ws/rest/v2/dataflow'; do
+             echo "OFFICIAL_UN_URL=$url"
+             curl -Ls --connect-timeout 10 --max-time 20 \
+               -w "OFFICIAL_UN_RESPONSE %{http_code} type=%{content_type} size=%{size_download} redirected_to=%{url_effective}\n" \
+               -o /tmp/undata-probe "$url"
+             file /tmp/undata-probe
+             head -c 120 /tmp/undata-probe | tr '\n' ' '
+             echo
+          done
