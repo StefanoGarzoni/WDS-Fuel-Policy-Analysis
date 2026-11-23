@@ -15,7 +15,7 @@
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-**Lifecycle: S06 — all 47 original historical registry quarters (2015-Q1–2026-Q3) source-normalized and verified.** The original 47 anagrafica and 47 price TAR files remain SHA-256-pinned in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases). The [complete source S04 audit](processed/2015_2026_full_source_s04_qa.json), [47-quarter S05 recovery verification](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45156535194) and [47-quarter S06 normalization verification](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45156535165) reconcile 94,610,645 original registry rows into 94,609,790 canonical unique station-day rows plus 855 exact duplicate original records. All 30,008 structurally malformed source rows were recovered with controlled, source-traceable rules (0 quarantined). The 2015-Q1 [real SQL Server 2022 integration pilot](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45156434023) verified 1,720,343 real records, zero second-import inserts and rollback. **Full-history SQL S07–S08 and S09 are still pending**; the historical price dataset remains S04.
+**Lifecycle: S09 · Analysis Ready** for the source-frozen original MIMIT 2015-Q1–2026-Q3 registry. See [full S09 certification](CERTIFICATION.md) and [47-quarter machine-readable SQL evidence](processed/2015_2026_historical_registry_s09_evidence.json). All **94,610,645** original registry source rows reconcile into **94,609,790** unique SQL-verified station-day observations plus 855 byte-identical source duplicates. All 30,008 original field-width defects were recovered with source-keyed audited rules (zero quarantines). SQL Server 2022 tests verified 47 full original quarters, second imports with zero new rows, intentional corruption/rollback, genuine original price-to-registry same-day joins and two authentic adjacent-quarter cohabitation tests. Source date gaps, questionable coordinates and missing same-day price metadata remain unfilled. These tests ran in isolated CI databases, not a permanent WDS database. The separate historical station-price series remains S04.
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -37,7 +37,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Data fields | station ID, locality and coordinates, brand, road type and metadata-validity date. |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
-| Database state | Real 2015-Q1 source verified in disposable SQL Server 2022 (1,720,343 rows), complete 47-quarter SQL proof still pending; [ER inventory](../../database/ER.md) |
+| Database state | **47 complete original registry quarters verified in real SQL Server 2022 CI**; 94,609,790 unique source-accurate station/day facts, real repeat-load and corruption rollback; no permanent SQL deployment; [ER inventory](../../database/ER.md) |
 
 Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
 
@@ -87,9 +87,9 @@ The registry sample includes **1,120 station-day rows** with invalid/missing coo
 
 Common [malformed anagrafica examples](processed/2022_Q2_anagrafica_original_forensics.json) include unescaped semicolons inside the original `Indirizzo` text (notably the HTML entity `&#039;`); other cases insert an extra empty field. All these source-width defects were subsequently recovered by auditable [S05 rules](s05_validate_recovery.py), checked against the original SHA-pinned archives over all 47 quarters. No original TAR was rewritten; extra empty-field corrections are recorded in the source anomaly ledger.
 
-The price-to-station exact-day match rate across **239,893,681** parseable price observations is **99.70547%**; **706,554** price rows have no same-day registry. They remain in the source-aware LEFT JOIN with missing geographic attributes. The additional **19 quarter-pairs are now also fully source-profiled and normalized** (47/47 historical quarters). A real-source SQL Server 2015-Q1 pilot passed; full 47-quarter SQL proof remains pending.
+The price-to-station exact-day match rate across **239,893,681** parseable price observations is **99.70547%**; **706,554** price rows have no same-day registry. They remain in the source-aware LEFT JOIN with missing geographic attributes. The additional **19 quarter-pairs are now also fully source-profiled and normalized** (47/47 historical quarters). The source SQL Server pilot and the complete **47-quarter original-source SQL test suite passed**; [S09 certificate](CERTIFICATION.md).
 
-## Normalized SQL mapping (S06 source-proven; full SQL pending)
+## Normalized SQL mapping (S09 original-source SQL verified)
 
 | Original field | Canonical destination |
 | --- | --- |
@@ -101,7 +101,7 @@ The price-to-station exact-day match rate across **239,893,681** parseable price
 | `Comune`, `Provincia` | `source_municipality`, `source_province` |
 | `Latitudine`, `Longitudine` | preserve exact `source_latitude/longitude`, derive checked decimal `latitude/longitude`, set `coordinate_anomaly` |
 
-[DDL 008](../../database/schema/008_station_registry_snapshots.sql) · [Exact-day LEFT JOIN view 009](../../database/schema/009_station_price_registry_view.sql) · [Synthetic SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459). DDL was executed against an ephemeral test instance only. No original MIMIT registry observations have been inserted into SQL.
+[DDL 008](../../database/schema/008_station_registry_snapshots.sql) · [Exact-day LEFT JOIN view 009](../../database/schema/009_station_price_registry_view.sql) · [Synthetic SQL Server CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459). DDL was executed against an ephemeral test instance only. All 47 full historical MIMIT registry quarters have been loaded and verified in isolated SQL Server 2022 CI; no permanent WDS SQL database is claimed.
 
 ## Integration
 
