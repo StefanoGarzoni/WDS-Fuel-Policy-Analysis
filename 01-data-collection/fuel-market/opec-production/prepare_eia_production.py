@@ -23,7 +23,7 @@ SOURCE_ID="FUEL_MARKET__OPEC_PRODUCTION"
 NUMERIC_PRECISION=Decimal("0.000000000000000001")
 SERIES_RE=re.compile(r"^INTL\.57-1-([A-Z0-9]+)-TBPD\.([AM])$")
 S_COLUMNS=("source_id","source_snapshot_sha256","original_series_id","frequency",
-  "geo_code","original_series_name","original_unit","source_series_start",
+  "geo_code","original_geography_expression","original_series_name","original_unit","source_series_start",
   "source_series_end","source_last_updated","original_jsonl_line")
 F_COLUMNS=("source_id","source_snapshot_sha256","original_series_id","frequency",
   "geo_code","period_start","original_source_period","original_value_text",
@@ -88,7 +88,7 @@ def process(raw=RAW,out=OUT,expected_sha=ORIGINAL_SHA,strict=True):
         sid=item["series_id"]
         if sid in seen_series:raise ValueError("Duplicated EIA source series ID")
         seen_series.add(sid)
-        if item["f"]!=freq or item["geography"]!=geo or item["units"]!="thousand barrels per day":
+        if item["f"]!=freq or not isinstance(item["geography"],str) or not item["geography"] or item["units"]!="thousand barrels per day":
             raise ValueError(f"Original EIA series metadata changed at {sid}: f={item.get('f')!r}, geography={item.get('geography')!r}, units={item.get('units')!r}, parsed_geo={geo!r}")
         if "Crude oil including lease condensate production" not in item["name"]:
             raise ValueError(f"Source product definition changed at {sid}")
@@ -99,7 +99,7 @@ def process(raw=RAW,out=OUT,expected_sha=ORIGINAL_SHA,strict=True):
         last=item.get("end","")
         if first not in [d[0] for d in item["data"]] or last not in [d[0] for d in item["data"]]:
             raise ValueError(f"Original source period boundaries differ {sid}")
-        series_records.append((SOURCE_ID,sha,sid,freq,geo,item["name"],
+        series_records.append((SOURCE_ID,sha,sid,freq,geo,item["geography"],item["name"],
             item["units"],first,last,source_last_updated,line_no))
         geo_by_freq[freq].add(geo)
         observed_periods=set()
