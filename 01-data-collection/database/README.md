@@ -59,6 +59,16 @@ The current-source S09 executes [007](schema/007_station_fuel_prices.sql) price 
 - [View 021](schema/021_eia_opec_crude_production_view.sql) uses EIA's own **OPEC** and **WORL** aggregates, verifies **696** matching original monthly/annual reporting periods, avoids retroactively guessing OPEC country membership. **Second complete source import inserted 0**, intentional changed source value was detected and rolled back.
 - SQL ran in **ephemeral GitHub Actions SQL Server 2022**, **not a permanently deployed project SQL instance**. The study's 1970 earliest data acquisition cutoff is bounded by the actual EIA original series' first 1973 observation; the most recent available monthly source is July 2026, not November 2026.
 
+## United Nations refinery capacity original 1990–2024 — full S09 real SQL integration
+
+[First-party UNSD/UNdata source certification](../fuel-market/refinery-capacity/CERTIFICATION.md) · [successful original-source SQL Server 2022 CI #45148800831](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148800831). The original official UNdata Energy Statistics Database national/area **"Crude petroleum - refinery capacity"** ZIP (2026-11-23 vintage, SHA-256 `2cbe427064dc46dba5f48d367d41df49cf0c95b5a1f10b7c00e73c3a1b447aa1`) has **4,045** original country/area-year observations, **146** original published area names, **1990–2024** annual dates, and original unit `Metric tons,  thousand`. The latest 2024 reporting year is **incomplete (27 areas)** and no pre-1990 data are invented.
+
+- [Schema 022](schema/022_undata_refinery_capacity.sql) creates canonical `wds.refinery_capacity`, keyed by original source, original area string and year, with immutable ZIP SHA FK, exact original member SHA, physical CSV row, numeric original text, original unit and *both* source `Quantity Footnotes` columns separately retained. **685** values have the official `1,Estimate` footnote; **10** are authentic published numeric zero.
+- [View 023](schema/023_undata_refinery_capacity_view.sql) retains all **4,045** original observations and calculates year-on-year values only for **3,898** genuine immediately consecutive actual source years, never filling source-absent country/years with zero.
+- SQL Server 2022 real-data CI actually inserted and compared all 4,045 original rows and source values, verified full source units/flags, found **0** inserted rows on a complete repeat, and detected/rolled back deliberate original-value corruption.
+- **Do not conflate UNdata national annual capacity with the unverified Concawe refinery site map and counts**: `raw/dashboard_data_EU.xlsx` is unrelated EV charging data and `raw/refineries_extracted.txt` lacks original source provenance. The legacy `dbo.Refineries` parser/loader was not used.
+- SQL runs used isolated **ephemeral** SQL Server 2022 in Actions, **not a persistent WDS database deployment**.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -78,6 +88,8 @@ The current-source S09 executes [007](schema/007_station_fuel_prices.sql) price 
 | [schema/014_brent_monthly_view.sql](schema/014_brent_monthly_view.sql) | Brent observed-day monthly means with 475 real-source months |
 | [schema/008_station_registry_snapshots.sql](schema/008_station_registry_snapshots.sql) | Original MIMIT station identity and daily historical metadata; synthetic CI passed |
 | [schema/020_eia_opec_crude_production.sql](schema/020_eia_opec_crude_production.sql) | Complete first-party EIA crude+condensate original production series/facts with source snapshot SHA FK: 522 series, 117,527 original monthly/annual cells, including missing `--` |
+| [schema/022_undata_refinery_capacity.sql](schema/022_undata_refinery_capacity.sql) | Original first-party UNdata/UNSD annual country/area refinery capacity 1990–2024, 4,045 source observations, two exact source footnote fields, ZIP/member SHA lineage |
+| [schema/023_undata_refinery_capacity_view.sql](schema/023_undata_refinery_capacity_view.sql) | All observed original refinery capacity facts plus 3,898 genuine gap-safe annual changes, no invented 2024 area coverage |
 | [schema/021_eia_opec_crude_production_view.sql](schema/021_eia_opec_crude_production_view.sql) | Provider-defined EIA OPEC–World observed original periods, 643 monthly + 53 annual matches, no artificially inferred membership |
 | [schema/019_mimit_current_daily_join_view.sql](schema/019_mimit_current_daily_join_view.sql) | **Real-data verified** source/day/station joined MIMIT live prices and station registry, 92,833 original price facts and 0 unmatched ([CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110)) |
 | [schema/009_station_price_registry_view.sql](schema/009_station_price_registry_view.sql) | Exact-day LEFT JOIN to the registry, retaining unmatched prices |
