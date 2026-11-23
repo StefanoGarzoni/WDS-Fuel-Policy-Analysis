@@ -1,0 +1,28 @@
+name: MIMIT daily official domain fallback probe
+on:
+  push:
+    branches: [work/mimit-daily-current-s09]
+    paths: [".github/workflows/mimit-alternative-official-probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - name: Test independent official host names without accepting untrusted mirrors
+        shell: bash
+        run: |
+          for host in www.mise.gov.it mimit.gov.it www.mimit.gov.it opendatacarburanti.mise.gov.it download.mise.gov.it; do
+            echo "TRY_OFFICIAL_HOST=$host"
+            curl -fsSL --connect-timeout 6 --max-time 16 --retry 0 \
+              -A 'WDS-Academic-Research/1.0' \
+              -w 'RESULT host=%{url_effective} code=%{http_code} size=%{size_download} ip=%{remote_ip}\n' \
+              "https://$host/images/exportCSV/prezzo_alle_8.csv" -o "/tmp/$host.csv" || true
+            if [[ -s "/tmp/$host.csv" ]]; then
+              wc -c "/tmp/$host.csv"
+              head -c 100 "/tmp/$host.csv"; echo
+              sha256sum "/tmp/$host.csv"
+            fi
+          done
