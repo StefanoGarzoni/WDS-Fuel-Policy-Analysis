@@ -1,0 +1,45 @@
+name: MIMIT composite genuine SQL S09 publisher workflow contract lint
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-price-s09-composite-publish.yml"
+      - ".github/workflows/mimit-price-s09-composite-lint.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-s09-source-guard-contract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m pip install "PyYAML==6.0.2"
+      - name: Validate workflow structure, real original SHA gates and total conservation
+        run: |
+          python - <<'PY'
+          import yaml
+          from pathlib import Path
+          p=Path(".github/workflows/mimit-price-s09-composite-publish.yml")
+          raw=p.read_text(encoding="utf-8")
+          flow=yaml.safe_load(raw)
+          jobs=flow.get("jobs",{})
+          assert set(jobs)=={"certify-full-source"}
+          job=jobs["certify-full-source"]
+          assert job["timeout-minutes"]<=90
+          assert len(job["steps"])>=7
+          required=[
+            'S05: "45185526933"', 'S06: "45186437500"',
+            'SQL_ORIGINAL: "45190269813"',
+            'SQL_REPAIR1: "45203451590"', 'SQL_REPAIR2: "45203594473"',
+            'REGISTRY: "45157622732"', 'DAY_JOIN: "45158443326"',
+            "--run", "--out-dir", "combine_mimit_price_sql_runs.py",
+            "aggregate_mimit_price_sql_evidence.py", "385935353,385935154,196,3",
+            "certify_historical_prices_s09.py", "update_mimit_prices_s09_catalog.py",
+            "git diff --cached --check", "git push origin"
+          ]
+          missing=[x for x in required if x not in raw]
+          assert not missing,missing
+          assert "workflow_dispatch" in raw
+          print("MIMIT_COMPOSITE_S09_WORKFLOW_STRICT_LINT_SUCCESS")
+          PY
