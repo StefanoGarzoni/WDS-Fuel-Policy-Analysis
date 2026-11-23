@@ -2,7 +2,7 @@ name: OPEC production source reproducibility feasibility
 on:
   push:
     branches: [work/opec-production-source-feasibility]
-    paths: [".github/workflows/opec-source-feasibility.yml"]
+    paths: [".github/workflows/opec-source-feasibility.yml", "01-data-collection/fuel-market/opec-production/probe_eia_intl.py"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -62,3 +62,7 @@ jobs:
             with z.open(member) as f:
               print("ORIGINAL_MEMBER_HEAD",member.filename,repr(f.read(2500)),flush=True)
           PY
+
+      - uses: actions/checkout@v4
+      - name: Profile all original EIA country-level crude-production rows and units
+        run: python 01-data-collection/fuel-market/opec-production/probe_eia_intl.py /tmp/INTL.zip --out /tmp/eia_production_source_census.json
