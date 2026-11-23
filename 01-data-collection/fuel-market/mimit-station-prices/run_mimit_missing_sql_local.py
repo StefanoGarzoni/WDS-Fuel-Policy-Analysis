@@ -116,10 +116,20 @@ def preflight(folder):
 
 
 def start_sql(container, port, password):
-    run("docker", "run", "--rm", "-d", "--name", container,
-        "-p", f"127.0.0.1:{port}:1433",
-        "-e", "ACCEPT_EULA=Y", "-e", "MSSQL_PID=Developer",
-        "-e", "MSSQL_SA_PASSWORD=" + password, IMAGE, capture=True)
+    # Never include the temporary SQL credential in command-line arguments,
+    # traceback messages, shell history, or captured Docker diagnostics.
+    command = ["docker", "run", "--rm", "-d", "--name", container,
+               "-p", f"127.0.0.1:{port}:1433",
+               "-e", "ACCEPT_EULA=Y", "-e", "MSSQL_PID=Developer",
+               "-e", "MSSQL_SA_PASSWORD", IMAGE]
+    docker_env = os.environ.copy()
+    docker_env["MSSQL_SA_PASSWORD"] = password
+    result = subprocess.run(command, text=True, stdout=subprocess.PIPE,
+                            stderr=subprocess.PIPE, env=docker_env)
+    if result.returncode:
+        detail = (result.stderr or result.stdout or "Docker supplied no details").strip()
+        raise RuntimeError(f"Docker SQL container start failed (exit {result.returncode}): "
+                           + detail.replace(password, "[REDACTED]"))
     import pyodbc
     connstr = ("DRIVER={ODBC Driver 18 for SQL Server};"
                f"SERVER=127.0.0.1,{port};DATABASE=master;UID=sa;PWD={password};"
@@ -198,12 +208,22 @@ def execute(quarters, out, port, keep_inputs):
         csv_file = work / "normalized_original.csv.gz"
         local_qa = work / "source_qa.json"
         exceptions = work / "original_exceptions.jsonl.gz"
-        run(sys.executable, required[1], "--archive", source,
-            "--expected-sha256", asset["sha256"], "--out-csv", csv_file,
-            "--qa", local_qa, "--exceptions", exceptions)
-        qa = json.loads(local_qa.read_text(encoding="utf-8"))
-        assert_source_reproducible(qa, originals[key], asset)
-        print(f"S06 REPRODUCED {y}Q{q}: {qa['counts']['normalized_source_rows']:,} rows", flush=True)
+        cached = all(p.is_file() for p in (csv_file, local_qa, exceptions))
+        if cached:
+            qa = json.loads(local_qa.read_text(encoding="utf-8"))
+            if (hash_file(csv_file) != qa["normalized_full_fuel_csv_sha256"] or
+                    hash_file(exceptions) != qa["source_exceptions_jsonl_gz_sha256"]):
+                raise ValueError(f"Cached source S06 hash mismatch for {y}Q{q}; refusing silent reuse")
+            assert_source_reproducible(qa, originals[key], asset)
+            print(f"S06 REUSED {y}Q{q}: {qa['counts']['normalized_source_rows']:,} "
+                  "SHA-verified original rows", flush=True)
+        else:
+            run(sys.executable, required[1], "--archive", source,
+                "--expected-sha256", asset["sha256"], "--out-csv", csv_file,
+                "--qa", local_qa, "--exceptions", exceptions)
+            qa = json.loads(local_qa.read_text(encoding="utf-8"))
+            assert_source_reproducible(qa, originals[key], asset)
+            print(f"S06 REPRODUCED {y}Q{q}: {qa['counts']['normalized_source_rows']:,} rows", flush=True)
         container = f"wds-mimit-sql-{y}-q{q}-{secrets.token_hex(3)}"
         password = "A#9_" + secrets.token_urlsafe(24)
         env = os.environ.copy()
