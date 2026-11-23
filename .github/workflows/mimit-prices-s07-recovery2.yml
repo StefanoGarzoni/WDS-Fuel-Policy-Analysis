@@ -1,0 +1,133 @@
+name: MIMIT historical MIMIT price SQL source-case recovery 2020 2021 originals
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-prices-s07-recovery2.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/verify_original_price_sql_quarter.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  genuine-original-quarter-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: WDS_Integration_Test
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Acquire unmodified original first-party quarterly price TAR and rebuild complete S06
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import json,os,hashlib,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          root=Path("01-data-collection/fuel-market")
+          manifest=json.loads((root/"mimit-station-prices/manifest/github_release_assets.json").read_text())
+          source=[v for v in manifest["assets"] if (v["year"],v["quarter"],v["kind"])==(y,q,"prezzi")]
+          assert len(source)==1
+          a=source[0];raw=Path("/tmp/mimit")/a["name"]
+          assert raw.stat().st_size==a["size_bytes"]
+          with raw.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==a["sha256"]
+          subprocess.run(["python",str(root/"mimit-station-prices/normalize_full_original_price_quarter.py"),
+            "--archive",str(raw),"--expected-sha256",sha,
+            "--out-csv","/tmp/mimit/full_quarter_prices.csv.gz",
+            "--qa","/tmp/mimit/source_qa.json",
+            "--exceptions","/tmp/mimit/source_anomalies.jsonl.gz"],check=True)
+          qa=json.loads(Path("/tmp/mimit/source_qa.json").read_text())
+          if 2019<=y<=2025:
+            profile=json.loads((root/f"mimit-station-registry/processed/{y}_Q{q}_price_registry_join.json").read_text())
+            expected=profile["counts"]["price_rows"]
+          else:
+            full=json.loads((root/"mimit-station-registry/processed/2015_2026_full_source_s04_qa.json").read_text())
+            pairs=[x for x in full["extra_19_quarterly_profiles"] if (x["year"],x["quarter"])==(y,q)]
+            assert len(pairs)==1
+            expected=pairs[0]["original_price_rows"]
+          assert qa["counts"]["original_source_rows"]==expected
+          Path("/tmp/mimit/source_asset.json").write_text(json.dumps(a))
+          PY
+      - name: Prepare verified ODBC SQL Server 2022 client
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Create empty disposable real SQL Server 2022
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name mimit-price-original-quarter --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize temporary SQL database with readiness gate
+        run: |
+          python - <<'PY'
+          import pyodbc,os,time
+          s=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;"
+             "DATABASE=master;UID=sa;PWD="+os.environ["WDS_DB_PASSWORD"]+";"
+             "Encrypt=yes;TrustServerCertificate=yes;")
+          for n in range(80):
+            try:
+              con=pyodbc.connect(s,autocommit=True,timeout=3)
+              con.execute("CREATE DATABASE WDS_Integration_Test")
+              con.close()
+              print("ORIGINAL_PRICE_QUARTER_SQL_READY");break
+            except pyodbc.Error:
+              if n==79:raise
+              time.sleep(3)
+          PY
+      - name: Insert and verify EVERY genuine original source price, fully reimport and deliberately corrupt/rollback
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          a=json.loads(Path("/tmp/mimit/source_asset.json").read_text())
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-prices/verify_original_price_sql_quarter.py",
+              "--normalized","/tmp/mimit/full_quarter_prices.csv.gz",
+              "--qa","/tmp/mimit/source_qa.json",
+              "--original-sha",a["sha256"],"--original-url",a["github_url"],
+              "--evidence","/tmp/mimit/sql_full_original_quarter.json"],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-original-price-sql-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/mimit/source_qa.json
+            /tmp/mimit/sql_full_original_quarter.json
+          retention-days: 90
+      - name: Diagnose database failure
+        if: failure()
+        run: docker logs --tail 90 mimit-price-original-quarter || true
