@@ -1,0 +1,68 @@
+name: MIMIT historical price source label SQL key-collision forensics
+on:
+  pull_request:
+    paths:
+      - .github/workflows/mimit-price-label-collation-forensics.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {year: 2015, quarter: 2, day: "2015-06-05", station: "30240", self: "0"}
+          - {year: 2016, quarter: 3, day: "2016-08-10", station: "19941", self: "1"}
+          - {year: 2019, quarter: 2, day: "2019-04-24", station: "42763", self: "1"}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+      DAY: ${{ matrix.day }}
+      STATION: ${{ matrix.station }}
+      MODE: ${{ matrix.self }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan exact genuine SHA-pinned price member and report original field differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "$GITHUB_REPOSITORY" --pattern "mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib,json,os,re,sys,unicodedata
+          from pathlib import Path
+          root=Path("01-data-collection/fuel-market")
+          sys.path.insert(0,str(root/"mimit-station-registry"))
+          from profile_joint_2019q1 import csv_members,PRICE_HEADER
+          manifest=json.loads((root/"mimit-station-prices/manifest/github_release_assets.json").read_text())
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          asset=[a for a in manifest["assets"] if (a["year"],a["quarter"],a["kind"])==(y,q,"prezzi")]
+          assert len(asset)==1
+          a=asset[0];path=Path("/tmp/mimit")/a["name"]
+          with path.open("rb") as fd:sha=hashlib.file_digest(fd,"sha256").hexdigest()
+          assert sha==a["sha256"]
+          day=os.environ["DAY"];id=os.environ["STATION"];mode=os.environ["MODE"]
+          matching=[]
+          for snapshot,member,rows,meta,entry in csv_members(path,PRICE_HEADER):
+              if snapshot.isoformat()!=day or rows is None:continue
+              for row in rows:
+                if len(row)!=5:continue
+                if row[0].lstrip("0")==id and row[3]==mode and "special" in row[1].casefold():
+                  matching.append({"source_day":day,"csv_line":rows.line_num,
+                      "member":member,"member_sha":entry["csv_sha256"],
+                      "original_fields":row,"fuel_repr":repr(row[1]),
+                      "fuel_codepoints":[f"U+{ord(c):04X}" for c in row[1]],
+                      "sql_fold":row[1].rstrip(" ").casefold(),
+                      "literal_utf16le_sha":hashlib.sha256(row[1].encode("utf-16le")).hexdigest()})
+          print("GENUINE_SOURCE_SQL_COLLATION_CASE",json.dumps({"year":y,"quarter":q,"rows":matching},ensure_ascii=False))
+          assert len(matching)>=2,"Expected collision candidate not seen in original source"
+          pairs={}
+          for v in matching:pairs.setdefault(v["sql_fold"],[]).append(v)
+          impacted=[vals for vals in pairs.values() if len({x["original_fields"][1] for x in vals})>=2]
+          assert impacted,"Collision not explained by original label equality after trim/casefold"
+          print("ORIGINAL_LABEL_DISTINCT_WHILE_DEFAULT_SQL_COLLATION_EQUALS",len(impacted))
+          PY
