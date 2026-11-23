@@ -31,7 +31,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p /tmp/mimit
-          gh release download "mimit-archivi-$YEAR" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_$YEAR_Q$QUARTER.tar.gz" --dir /tmp/mimit
+          gh release download "mimit-archivi-$YEAR" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
           python - <<'PY'
           import collections,csv,hashlib,io,json,os,re,tarfile
           from pathlib import Path
