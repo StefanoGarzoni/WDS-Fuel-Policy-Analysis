@@ -1,0 +1,127 @@
+name: MIMIT S06 full-original historical all-label price normalization
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-prices-s06-normalize.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/normalize_full_original_price_quarter.py"
+      - "01-data-collection/fuel-market/mimit-station-prices/test_normalize_full_original_price_quarter.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p "test_normalize_full_original_price_quarter.py" -v
+  original:
+    needs: synthetic
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2019, quarter: 1}
+          - {year: 2019, quarter: 2}
+          - {year: 2019, quarter: 3}
+          - {year: 2019, quarter: 4}
+          - {year: 2020, quarter: 1}
+          - {year: 2020, quarter: 2}
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+          - {year: 2021, quarter: 3}
+          - {year: 2021, quarter: 4}
+          - {year: 2022, quarter: 1}
+          - {year: 2022, quarter: 2}
+          - {year: 2022, quarter: 3}
+          - {year: 2022, quarter: 4}
+          - {year: 2023, quarter: 1}
+          - {year: 2023, quarter: 2}
+          - {year: 2023, quarter: 3}
+          - {year: 2023, quarter: 4}
+          - {year: 2024, quarter: 1}
+          - {year: 2024, quarter: 2}
+          - {year: 2024, quarter: 3}
+          - {year: 2024, quarter: 4}
+          - {year: 2025, quarter: 1}
+          - {year: 2025, quarter: 2}
+          - {year: 2025, quarter: 3}
+          - {year: 2025, quarter: 4}
+          - {year: 2026, quarter: 1}
+          - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Normalize authentic original full fuel-label source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          root=Path("01-data-collection/fuel-market")
+          manifest=json.loads((root/"mimit-station-prices/manifest/github_release_assets.json").read_text())
+          match=[v for v in manifest["assets"] if v["year"]==y and v["quarter"]==q and v["kind"]=="prezzi"]
+          assert len(match)==1
+          asset=match[0];original=Path("/tmp/mimit")/asset["name"]
+          assert original.stat().st_size==asset["size_bytes"]
+          with original.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==asset["sha256"]
+          subprocess.run(["python",str(root/"mimit-station-prices/normalize_full_original_price_quarter.py"),
+             "--archive",str(original),"--expected-sha256",sha,
+             "--out-csv",f"/tmp/mimit/{y}_Q{q}_all_fuels.csv.gz",
+             "--qa",f"/tmp/mimit/{y}_Q{q}_s06.json",
+             "--exceptions",f"/tmp/mimit/{y}_Q{q}_source_exceptions.jsonl.gz"],check=True)
+          qa=json.loads(Path(f"/tmp/mimit/{y}_Q{q}_s06.json").read_text())
+          if 2019<=y<=2025:
+              source=json.loads((root/f"mimit-station-registry/processed/{y}_Q{q}_price_registry_join.json").read_text())
+              expected=source["counts"]["price_rows"]
+          else:
+              source=json.loads((root/"mimit-station-registry/processed/2015_2026_full_source_s04_qa.json").read_text())
+              match=[x for x in source["extra_19_quarterly_profiles"] if (x["year"],x["quarter"])==(y,q)]
+              assert len(match)==1
+              expected=match[0]["original_price_rows"]
+          c=qa["counts"]
+          assert c["original_source_rows"]==expected
+          assert c["normalized_source_rows"]+c.get("source_rows_quarantined",0)+c.get("identical_duplicate_source_price_rows",0)==expected
+          print("MIMIT_S06_FULL_SOURCE_COUNT_RECONCILED",y,q,expected,c)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: original-mimit-price-s06-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/mimit/*_s06.json
+            /tmp/mimit/*_source_exceptions.jsonl.gz
+          retention-days: 90
