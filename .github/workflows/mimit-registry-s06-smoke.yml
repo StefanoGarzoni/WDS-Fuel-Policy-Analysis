@@ -1,0 +1,66 @@
+name: MIMIT historical S06 registry source ETL smoke (real originals)
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-registry-s06-smoke.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_normalize_registry_quarter.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p "test_normalize_registry_quarter.py" -v
+  source:
+    needs: unit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2026, quarter: 2}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Exact original SHA gate and source-faithful normalization
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/source
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/source
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          manifest=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          a=[x for x in manifest["assets"] if x["year"]==y and x["quarter"]==q and x["kind"]=="anagrafica"]
+          assert len(a)==1
+          src=Path("/tmp/source")/a[0]["name"]
+          assert src.stat().st_size==a[0]["size_bytes"]
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+            "--archive",str(src),"--expected-sha256",a[0]["sha256"],
+            "--out-csv",f"/tmp/source/{y}_Q{q}_registry_normalized.csv.gz",
+            "--qa",f"/tmp/source/{y}_Q{q}_registry_s06_qa.json",
+            "--quarantine",f"/tmp/source/{y}_Q{q}_registry_anomalies.jsonl.gz"],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-registry-s06-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/source/*_registry_normalized.csv.gz
+            /tmp/source/*_registry_s06_qa.json
+            /tmp/source/*_registry_anomalies.jsonl.gz
+          retention-days: 30
