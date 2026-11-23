@@ -1,0 +1,18 @@
+name: MIMIT historical registry S09 certification strict unit gates
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-historical-registry-certifier-tests.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/certify_historical_registry_s09.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_certify_historical_registry_s09.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fail-closed-certifier-regression:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p "test_certify_historical_registry_s09.py" -v
