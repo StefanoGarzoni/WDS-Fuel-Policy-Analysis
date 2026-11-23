@@ -5,6 +5,7 @@ on:
     paths:
       - ".github/workflows/mimit-upload-source-audit.yml"
       - "01-data-collection/fuel-market/mimit-daily-prices/raw/*.csv"
+      - "01-data-collection/fuel-market/mimit-daily-prices/audit_daily.py"
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,6 +15,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Full-source QA with original MIMIT 2026-11-22 prices, registry, malformed rows
+        run: python 01-data-collection/fuel-market/mimit-daily-prices/audit_daily.py
       - name: Inspect actual uploaded raw CSV bytes, MIMIT extraction dates, schema and quality
         run: |
           python - <<'PY'
