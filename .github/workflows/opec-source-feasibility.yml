@@ -42,3 +42,23 @@ jobs:
             wc -c /tmp/eia-first-bytes
             head -c 90 /tmp/eia-first-bytes | od -An -tx1
           done
+
+      - name: Download and inspect complete original EIA international bulk source (no API key)
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fLsS --retry 3 --retry-all-errors --connect-timeout 20 \
+            --max-time 720 "https://www.eia.gov/opendata/bulk/INTL.zip" \
+            -o /tmp/INTL.zip
+          sha256sum /tmp/INTL.zip
+          ls -lh /tmp/INTL.zip
+          file /tmp/INTL.zip
+          python - <<'PY'
+          from zipfile import ZipFile
+          import hashlib
+          z=ZipFile("/tmp/INTL.zip")
+          print("EIA_BULK_MEMBERS",[(x.filename,x.file_size,x.compress_size) for x in z.infolist()[:60]],flush=True)
+          for member in z.infolist()[:5]:
+            with z.open(member) as f:
+              print("ORIGINAL_MEMBER_HEAD",member.filename,repr(f.read(2500)),flush=True)
+          PY
