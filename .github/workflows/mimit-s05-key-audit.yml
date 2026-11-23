@@ -1,0 +1,92 @@
+name: MIMIT S05 inspect source station key collisions
+on:
+  pull_request:
+    paths: [".github/workflows/mimit-s05-key-audit.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      max-parallel: 4
+      fail-fast: false
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Inspect real original source duplicate keys and row widths
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-$YEAR" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_$YEAR_Q$QUARTER.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import collections,csv,hashlib,io,json,os,re,tarfile
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          root=Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json")
+          manifest=json.loads(root.read_text())
+          assets=[a for a in manifest["assets"] if int(a["year"])==y and int(a["quarter"])==q and a["kind"]=="anagrafica"]
+          assert len(assets)==1
+          a=assets[0];path=Path("/tmp/mimit")/a["name"]
+          assert path.stat().st_size==a["size_bytes"]
+          with path.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==a["sha256"],"Original SHA mismatch"
+          counters=collections.Counter();width=collections.Counter();examples={"malformed":[],"duplicate_exact":[],"duplicate_conflicting":[]}
+          for tar in [tarfile.open(path,"r:gz")]:
+            with tar:
+              for member in tar:
+                if not member.isfile() or not member.name.lower().endswith(".csv"):continue
+                m=re.search(r"(\d{8})\.csv$",member.name);assert m
+                day=m.group(1);counters["original_csv_members"]+=1
+                with tar.extractfile(member) as f:raw=f.read()
+                if not raw:counters["zero_byte_days"]+=1;continue
+                f=io.StringIO(raw.decode("utf-8-sig"),newline="")
+                line=f.readline()
+                while line.rstrip("\r\n").startswith("Estrazione del "):line=f.readline()
+                delim="|" if line.count("|")>line.count(";") else ";"
+                header=next(csv.reader([line],delimiter=delim),[])
+                if len(header)!=10 or header[0].casefold().replace("_","")!="idimpianto":
+                  counters["unexpected_header"]+=1;continue
+                known={}
+                for lineno,row in enumerate(csv.reader(f,delimiter=delim),2):
+                  if not row:continue
+                  counters["original_rows"]+=1;width[str(len(row))]+=1
+                  if len(row)!=10 or not row[0].isdigit():
+                    counters["malformed"]+=1
+                    if len(examples["malformed"])<5:examples["malformed"].append({"date":day,"line":lineno,"row":row[:14]})
+                    continue
+                  previous=known.get(row[0])
+                  if previous is None:known[row[0]]=tuple(row)
+                  elif previous==tuple(row):
+                    counters["identical_duplicate_keys"]+=1
+                    if len(examples["duplicate_exact"])<3:examples["duplicate_exact"].append({"date":day,"station":row[0]})
+                  else:
+                    counters["conflicting_duplicate_keys"]+=1
+                    if len(examples["duplicate_conflicting"])<3:
+                      differences=[i for i in range(10) if previous[i]!=row[i]]
+                      examples["duplicate_conflicting"].append({"date":day,"station":row[0],"changed_columns":differences,"first":list(previous),"second":row})
+                counters["unique_station_day_keys"]+=len(known)
+          report={"year":y,"quarter":q,"source_sha256":sha,"counts":dict(counters),"source_row_widths":dict(width),"examples":examples}
+          Path(f"/tmp/mimit/{y}_Q{q}_forensics.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print("FORENSIC_SUMMARY",json.dumps({k:report[k] for k in ["year","quarter","counts","source_row_widths"]},ensure_ascii=False))
+          print("FORENSIC_EXAMPLES",json.dumps(examples,ensure_ascii=False)[:5000])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-key-forensics-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: /tmp/mimit/*_forensics.json
+          retention-days: 30
