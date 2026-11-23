@@ -89,7 +89,7 @@ def process(raw=RAW,out=OUT,expected_sha=ORIGINAL_SHA,strict=True):
         if sid in seen_series:raise ValueError("Duplicated EIA source series ID")
         seen_series.add(sid)
         if item["f"]!=freq or item["geography"]!=geo or item["units"]!="thousand barrels per day":
-            raise ValueError(f"Original EIA series metadata changed at {sid}")
+            raise ValueError(f"Original EIA series metadata changed at {sid}: f={item.get('f')!r}, geography={item.get('geography')!r}, units={item.get('units')!r}, parsed_geo={geo!r}")
         if "Crude oil including lease condensate production" not in item["name"]:
             raise ValueError(f"Source product definition changed at {sid}")
         if item["source"]!="EIA, U.S. Energy Information Administration":
