@@ -14,7 +14,8 @@
         "uncompressed_bytes": 3305834,
         "tar_data_offset": 23143424,
         "csv_sha256": "8a6a73b92f078a30e3295cd05804d0dfbeb0bfa8f5220ace32fbe5313f4a9db0",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       },
       {
         "tar_entry_index": 8,
@@ -22,7 +23,8 @@
         "uncompressed_bytes": 3305834,
         "tar_data_offset": 26449920,
         "csv_sha256": "8a6a73b92f078a30e3295cd05804d0dfbeb0bfa8f5220ace32fbe5313f4a9db0",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ]
   },
@@ -34,7 +36,8 @@
         "uncompressed_bytes": 3993746,
         "tar_data_offset": 27956224,
         "csv_sha256": "f5946c8f28e90fcda2e2b180d701bfa1f07bb2cf9f7e5e30945b979dfc518ca2",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       },
       {
         "tar_entry_index": 8,
@@ -42,7 +45,8 @@
         "uncompressed_bytes": 3993746,
         "tar_data_offset": 31950848,
         "csv_sha256": "f5946c8f28e90fcda2e2b180d701bfa1f07bb2cf9f7e5e30945b979dfc518ca2",
-        "data_status": "csv_header_present"
+        "data_status": "csv_header_present",
+        "csv_delimiter": ";"
       }
     ]
   },
