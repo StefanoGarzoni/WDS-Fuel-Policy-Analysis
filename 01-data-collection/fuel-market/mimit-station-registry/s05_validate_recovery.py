@@ -9,6 +9,7 @@ from decimal import Decimal,InvalidOperation
 from pathlib import Path
 from profile_joint_2019q1 import REGISTRY_HEADER,csv_members
 VENDOR=" gestori.prezzibenzina.it"
+MANAGER_VENDOR_TOKENS={VENDOR," BENZINA.IT"}
 TYPES={"Stradale","Autostradale","Altro"}
 
 def valid_repaired(row):
@@ -37,7 +38,7 @@ def recover(row,delimiter):
         used_manager=False
         used_name=False
         while len(work)>10:
-            if len(work)>2 and work[2]==VENDOR and not used_manager:
+            if len(work)>2 and work[2] in MANAGER_VENDOR_TOKENS and not used_manager:
                 work[1]=work[1]+"|"+work.pop(2)
                 used_manager=True
                 continue

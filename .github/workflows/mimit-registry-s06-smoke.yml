@@ -1,0 +1,135 @@
+name: MIMIT historical S06 registry full 47-quarter source normalization
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-registry-s06-smoke.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_normalize_registry_quarter.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p "test_normalize_registry_quarter.py" -v
+  source:
+    needs: unit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2019, quarter: 1}
+          - {year: 2019, quarter: 2}
+          - {year: 2019, quarter: 3}
+          - {year: 2019, quarter: 4}
+          - {year: 2020, quarter: 1}
+          - {year: 2020, quarter: 2}
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+          - {year: 2021, quarter: 3}
+          - {year: 2021, quarter: 4}
+          - {year: 2022, quarter: 1}
+          - {year: 2022, quarter: 2}
+          - {year: 2022, quarter: 3}
+          - {year: 2022, quarter: 4}
+          - {year: 2023, quarter: 1}
+          - {year: 2023, quarter: 2}
+          - {year: 2023, quarter: 3}
+          - {year: 2023, quarter: 4}
+          - {year: 2024, quarter: 1}
+          - {year: 2024, quarter: 2}
+          - {year: 2024, quarter: 3}
+          - {year: 2024, quarter: 4}
+          - {year: 2025, quarter: 1}
+          - {year: 2025, quarter: 2}
+          - {year: 2025, quarter: 3}
+          - {year: 2025, quarter: 4}
+          - {year: 2026, quarter: 1}
+          - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Exact original SHA gate and source-faithful normalization
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/source
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/source
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          manifest=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          a=[x for x in manifest["assets"] if x["year"]==y and x["quarter"]==q and x["kind"]=="anagrafica"]
+          assert len(a)==1
+          src=Path("/tmp/source")/a[0]["name"]
+          assert src.stat().st_size==a[0]["size_bytes"]
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+            "--archive",str(src),"--expected-sha256",a[0]["sha256"],
+            "--out-csv",f"/tmp/source/{y}_Q{q}_registry_normalized.csv.gz",
+            "--qa",f"/tmp/source/{y}_Q{q}_registry_s06_qa.json",
+            "--quarantine",f"/tmp/source/{y}_Q{q}_registry_anomalies.jsonl.gz"],check=True)
+          PY
+      - name: Exact S06-to-original 47-quarter S04 count reconciliation
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          root=Path("01-data-collection/fuel-market/mimit-station-registry")
+          qa=json.loads(Path(f"/tmp/source/{y}_Q{q}_registry_s06_qa.json").read_text())
+          if 2019<=y<=2025:
+              source=json.loads((root/f"processed/{y}_Q{q}_price_registry_join.json").read_text())
+              expected=source["counts"]["registry_rows"]
+          else:
+              full=json.loads((root/"processed/2015_2026_full_source_s04_qa.json").read_text())
+              entry=[x for x in full["extra_19_quarterly_profiles"] if x["year"]==y and x["quarter"]==q]
+              assert len(entry)==1
+              expected=entry[0]["original_registry_rows"]
+          assert qa["counts"]["source_rows"]==expected,(y,q,expected,qa["counts"])
+          n=qa["counts"]
+          assert n["source_rows"]==n["normalized_rows"]+n.get("duplicate_exact_rows",0)+n.get("quarantined_rows",0)
+          assert n.get("quarantined_rows",0)==0,(y,q,n)
+          print("S06_SOURCE_FULL_SOURCE_RECONCILIATION",y,q,expected,n["normalized_rows"])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-registry-s06-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/source/*_registry_normalized.csv.gz
+            /tmp/source/*_registry_s06_qa.json
+            /tmp/source/*_registry_anomalies.jsonl.gz
+          retention-days: 30
