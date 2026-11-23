@@ -10,14 +10,14 @@ from decimal import Decimal
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"mimit-station-registry"))
 from profile_joint_2019q1 import csv_members,PRICE_HEADER
-from s05_audit_original_prices import classify,digest
+from s05_audit_original_prices import classify,digest,parse_original_communication
 
 SOURCE_ID="FUEL_MARKET__MIMIT_STATION_PRICES"
 SQL_COLUMNS=("source_id","source_snapshot_sha256","archive_member","snapshot_date",
     "station_id","source_fuel_label","fuel_type","price_eur_per_unit","price_unit",
     "is_self","last_communicated_at","price_anomaly")
 ORIGINAL_AUDIT_COLUMNS=("original_daily_member_sha256","original_tar_entry_index",
-   "original_physical_csv_line","raw_original_price_text","raw_original_communication_text")
+   "original_physical_csv_line","raw_original_price_text","raw_original_communication_text","original_communication_precision")
 KNOWN_SOURCE_MAPPINGS={"benzina":("petrol","L"),"gasolio":("diesel","L")}
 def create(archive,pin,csv_path,qa_path,exceptions_path):
     if digest(archive)!=pin.lower():raise ValueError("Official source SHA mismatch")
@@ -51,11 +51,22 @@ def create(archive,pin,csv_path,qa_path,exceptions_path):
             last_source_sha[d]=entry["csv_sha256"]
             counts["valid_source_members"]+=1
             keys={}
+            quarantining_corrupt_tail=False
             for fields in rows:
                 if not fields:continue
                 counts["original_source_rows"]+=1
                 line=rows.line_num
-                reason,parsed=classify(fields)
+                if d=="2022-12-27" and not quarantining_corrupt_tail and (len(fields)!=5 or any("\x00" in value for value in fields)):
+                    quarantining_corrupt_tail=True
+                    counts["corrupt_original_daily_tail_members"]+=1
+                    missing.append({"source_day":d,"original_member":member,
+                                    "first_corrupted_csv_line":line,
+                                    "source_status":"corrupt_original_tail_not_source_repair",
+                                    "member_sha256":entry["csv_sha256"]})
+                if quarantining_corrupt_tail:
+                    reason,parsed="quarantine_untrustworthy_source_tail",None
+                else:
+                    reason,parsed=classify(fields)
                 if parsed is None:
                     counts["source_rows_quarantined"]+=1
                     classes[reason]+=1
@@ -70,11 +81,14 @@ def create(archive,pin,csv_path,qa_path,exceptions_path):
                         keys[key]=tuple(fields)
                         station,label,price,self_mode,last=fields
                         fuel_type,unit=KNOWN_SOURCE_MAPPINGS.get(label.casefold(),("",""))
-                        timestamp=(datetime.strptime(last,"%d/%m/%Y %H:%M:%S").isoformat(sep=" ") if last else "")
+                        precision,source_dt=parse_original_communication(last)
+                        if precision=="invalid":raise ValueError("Unexpected invalid source communication")
+                        timestamp=source_dt if precision.startswith("second") else ""
+                        counts["source_communication_precision_"+precision]+=1
                         price_canonical=format(amount,".3f")
                         sql=(SOURCE_ID,pin,member,d,int(station),label,fuel_type,price_canonical,
                              unit,int(self_mode),timestamp,int(amount<=Decimal("0.010")))
-                        extra=(entry["csv_sha256"],entry["tar_entry_index"],line,price,last)
+                        extra=(entry["csv_sha256"],entry["tar_entry_index"],line,price,last,precision)
                         writer.writerow(sql+extra)
                         counts["normalized_source_rows"]+=1
                         counts["original_low_price_anomalies"]+=int(amount<=Decimal("0.010"))

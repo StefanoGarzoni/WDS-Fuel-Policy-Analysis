@@ -2,6 +2,40 @@ import csv,gzip,hashlib,io,json,tarfile,tempfile,unittest
 from pathlib import Path
 from normalize_full_original_price_quarter import create,SQL_COLUMNS
 class OriginalPriceS06Tests(unittest.TestCase):
+ def test_date_only_source_is_not_invented_as_midnight(self):
+    with tempfile.TemporaryDirectory() as p:
+      root=Path(p);a=root/"raw.tar.gz"
+      data=("Estrazione del 2015-01-22\n"
+           "idImpianto;descCarburante;prezzo;isSelf;dtComu\n"
+           "3516;Benzina;1.555;0;13/10/2012\n"
+           "3516;Gasolio;1.412;1;2015-01-21 13:30:07\n").encode()
+      with tarfile.open(a,"w:gz") as tar:
+        m=tarfile.TarInfo("prezzo_alle_8-20150122.csv");m.size=len(data)
+        tar.addfile(m,io.BytesIO(data))
+      pin=hashlib.sha256(a.read_bytes()).hexdigest()
+      qa=create(a,pin,root/"out.gz",root/"qa.json",root/"anomalies.gz")
+      self.assertEqual(qa["counts"]["normalized_source_rows"],2)
+      with gzip.open(root/"out.gz","rt") as f:rows=list(csv.DictReader(f))
+      self.assertEqual(rows[0]["last_communicated_at"],"")
+      self.assertEqual(rows[0]["original_communication_precision"],"date_only")
+      self.assertEqual(rows[0]["raw_original_communication_text"],"13/10/2012")
+      self.assertEqual(rows[1]["last_communicated_at"],"2015-01-21 13:30:07")
+ def test_corrupted_original_tail_is_quarantined(self):
+    with tempfile.TemporaryDirectory() as p:
+      root=Path(p);a=root/"raw.tar.gz"
+      data=("Estrazione del 2022-12-27\n"
+           "idImpianto;descCarburante;prezzo;isSelf;dtComu\n"
+           "3464;Benzina;2.009;0;23/12/2022 14:00:09\n"
+           "broken;row;fragment\n"
+           "3464;Benzina;2.014;0;28/12/2022 19:00:07\n").encode()
+      with tarfile.open(a,"w:gz") as tar:
+        m=tarfile.TarInfo("prezzo_alle_8-20221227.csv");m.size=len(data)
+        tar.addfile(m,io.BytesIO(data))
+      pin=hashlib.sha256(a.read_bytes()).hexdigest()
+      qa=create(a,pin,root/"out.gz",root/"qa.json",root/"anomalies.gz")
+      self.assertEqual(qa["counts"]["normalized_source_rows"],1)
+      self.assertEqual(qa["counts"]["source_rows_quarantined"],2)
+      self.assertEqual(qa["counts"]["corrupt_original_daily_tail_members"],1)
  def test_lossless_all_labels_corruption_quarantine_and_deterministic_gzip(self):
     with tempfile.TemporaryDirectory() as path:
       root=Path(path);archive=root/"original.tar.gz"
