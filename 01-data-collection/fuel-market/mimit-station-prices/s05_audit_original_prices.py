@@ -13,6 +13,18 @@ from profile_joint_2019q1 import csv_members,PRICE_HEADER
 def digest(path):
     with path.open("rb") as fd:return hashlib.file_digest(fd,"sha256").hexdigest()
 
+def parse_original_communication(value):
+    """Recognize actual published precisions; never invent midnight for date-only values."""
+    if not value:return "missing",""
+    for fmt,kind in (("%d/%m/%Y %H:%M:%S","second"),
+                     ("%Y-%m-%d %H:%M:%S","second_iso"),
+                     ("%d/%m/%Y","date_only")):
+        try:
+            dt=datetime.strptime(value.strip(),fmt)
+            return kind,(dt.date().isoformat() if kind=="date_only" else dt.isoformat(sep=" "))
+        except ValueError:continue
+    return "invalid",""
+
 def classify(row):
     if len(row)!=5:return "malformed_source_field_count",None
     station,label,price,mode,communicated=row
@@ -25,10 +37,9 @@ def classify(row):
         if amount.as_tuple().exponent < -3:return "unrepresentable_original_price_precision",None
     except (ValueError,InvalidOperation):
         return "invalid_original_price",None
-    if communicated:
-        try:datetime.strptime(communicated,"%d/%m/%Y %H:%M:%S")
-        except ValueError:return "invalid_original_communication_timestamp",None
-    return "valid_source_price",((station,label,mode),amount)
+    if parse_original_communication(communicated)[0]=="invalid":
+        return "invalid_original_communication_timestamp",None
+    return "valid_source_price",((str(int(station)),label,mode),amount)
 
 def audit(archive,expected_sha,qa_path,ledger):
     if digest(archive)!=expected_sha.lower():raise ValueError("Original price TAR SHA-256 mismatch")
@@ -56,10 +67,19 @@ def audit(archive,expected_sha,qa_path,ledger):
             seen[d]=entry["csv_sha256"]
             counts["usable_daily_members"]+=1
             keys={}
+            quarantining_corrupt_tail=False
             for row in rows:
                 if not row:continue
                 counts["source_rows"]+=1
-                classification,parsed=classify(row)
+                if d=="2022-12-27" and not quarantining_corrupt_tail and (len(row)!=5 or any("\x00" in v for v in row)):
+                    quarantining_corrupt_tail=True
+                    counts["corrupted_daily_tail_members"]+=1
+                    bad_days.append({"day":d,"archive_member":member,"status":"observed_corruption_tail_quarantined",
+                        "first_corrupt_csv_line":rows.line_num,"member_sha256":entry["csv_sha256"]})
+                if quarantining_corrupt_tail:
+                    classification,parsed="quarantine_untrustworthy_source_tail",None
+                else:
+                    classification,parsed=classify(row)
                 if parsed is None:
                     counts["quarantined_original_rows"]+=1
                     kinds[classification]+=1
