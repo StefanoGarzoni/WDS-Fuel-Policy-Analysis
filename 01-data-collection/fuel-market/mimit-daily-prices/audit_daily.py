@@ -27,7 +27,9 @@ def parse_csv(path):
         m=PREAMBLE.fullmatch(preamble)
         if not m:raise ValueError(f"Unexpected MIMIT source extraction marker: {preamble}")
         snapshot=date.fromisoformat(m.group(1))
-        reader=csv.reader(fd,delimiter="|",quotechar='"',strict=True)
+        # Original ministry file has literal double quotes in station names but no reliable CSV escaping.
+        # Never allow a stray quote to merge separate physical source records.
+        reader=csv.reader(fd,delimiter="|",quoting=csv.QUOTE_NONE,strict=True)
         heading=next(reader)
         if tuple(heading)!=HEADERS[path.name]:
             raise ValueError(f"Original source headers/delimiter changed {path.name}: {heading}")
