@@ -5,6 +5,7 @@ on:
       - "MIMIT all original historical prices S07-S08 real SQL full quarter"
       - "MIMIT price original SQL source-case binary recovery complete-quarter"
       - "MIMIT historical MIMIT price SQL source-case recovery 2020 2021 originals"
+      - "MIMIT original full-quarter day bounded SQL disk recovery 2020 Q3 Q4"
     types: [completed]
   workflow_dispatch:
   push:
@@ -31,12 +32,12 @@ jobs:
         run: |
           set -euo pipefail
           ready=true
-          for id in 45190269813 45203451590 45203594473; do
+          for id in 45190269813 45203451590 45203594473 45210145545; do
             if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.status')" != completed ]; then
               ready=false
             fi
           done
-          for id in 45203451590 45203594473; do
+          for id in 45203451590 45210145545; do
             if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.conclusion')" != success ]; then
               ready=false
             fi
@@ -62,6 +63,8 @@ jobs:
       SQL_REPAIR1_SHA: "6b691eccf09754cc867f91ceb7b92ecca91e862c"
       SQL_REPAIR2: "45203594473"
       SQL_REPAIR2_SHA: "c36a0ebcbd402c62a93961a7328862a1e317df62"
+      SQL_REPAIR3: "45210145545"
+      SQL_REPAIR3_SHA: "760d9b033044e591cd89fbbd789e8db6ce8009e5"
       REGISTRY: "45157622732"
       DAY_JOIN: "45158443326"
     steps:
@@ -76,13 +79,16 @@ jobs:
             test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.conclusion')" = success || { echo "::error::Missing genuine original source CI success $id"; exit 1; }
           done
           test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$S06" --jq '.head_sha')" = "$S06_SHA"
-          for pair in "$SQL_ORIGINAL:$SQL_ORIGINAL_SHA" "$SQL_REPAIR1:$SQL_REPAIR1_SHA" "$SQL_REPAIR2:$SQL_REPAIR2_SHA"; do
+          for pair in "$SQL_ORIGINAL:$SQL_ORIGINAL_SHA" "$SQL_REPAIR1:$SQL_REPAIR1_SHA" "$SQL_REPAIR2:$SQL_REPAIR2_SHA" "$SQL_REPAIR3:$SQL_REPAIR3_SHA"; do
             id="${pair%%:*}"; pin="${pair#*:}"
             test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.status')" = completed || { echo "::error::Original SQL $id still running"; exit 1; }
             test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.head_sha')" = "$pin" || { echo "::error::SQL tested code SHA changed $id"; exit 1; }
-            if [ "$id" != "$SQL_ORIGINAL" ]; then
+            if [ "$id" = "$SQL_REPAIR1" ] || [ "$id" = "$SQL_REPAIR3" ]; then
               test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.conclusion')" = success || { echo "::error::Original SQL recovery $id not successful"; exit 1; }
             fi
+            # A completed workflow containing both successful and failed jobs
+            # contributes ONLY the successful per-quarter original SQL artifacts.
+            # A failed case/disk quarter is never counted in the S09 union.
           done
       - name: Download only published artifacts from successful genuine SQL quarter jobs
         shell: bash
@@ -90,7 +96,7 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/mimit/s06
           gh run download "$S06" --repo "$GITHUB_REPOSITORY" --pattern "original-mimit-price-s06-*" --dir /tmp/mimit/s06
-          for id in "$SQL_ORIGINAL" "$SQL_REPAIR1" "$SQL_REPAIR2"; do
+          for id in "$SQL_ORIGINAL" "$SQL_REPAIR1" "$SQL_REPAIR2" "$SQL_REPAIR3"; do
             mkdir -p "/tmp/mimit/sql-$id"
             gh run download "$id" --repo "$GITHUB_REPOSITORY" --pattern "mimit-original-price-sql-*" --dir "/tmp/mimit/sql-$id"
           done
@@ -104,6 +110,7 @@ jobs:
             --run "$SQL_ORIGINAL" "/tmp/mimit/sql-$SQL_ORIGINAL" \
             --run "$SQL_REPAIR1" "/tmp/mimit/sql-$SQL_REPAIR1" \
             --run "$SQL_REPAIR2" "/tmp/mimit/sql-$SQL_REPAIR2" \
+            --run "$SQL_REPAIR3" "/tmp/mimit/sql-$SQL_REPAIR3" \
             --out-dir /tmp/mimit/combined --attestation /tmp/mimit/real_sql_run_attestation.json
           python "$DIR/aggregate_mimit_price_sql_evidence.py" --s06-artifacts /tmp/mimit/s06 \
             --sql-artifacts /tmp/mimit/combined --output /tmp/mimit/real_47_sql.json
