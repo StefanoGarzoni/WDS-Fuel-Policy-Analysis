@@ -1,5 +1,11 @@
 name: MIMIT original full historical price S09 verified SQL composite publisher
 on:
+  workflow_run:
+    workflows:
+      - "MIMIT all original historical prices S07-S08 real SQL full quarter"
+      - "MIMIT price original SQL source-case binary recovery complete-quarter"
+      - "MIMIT historical MIMIT price SQL source-case recovery 2020 2021 originals"
+    types: [completed]
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,7 +18,37 @@ permissions:
   contents: write
   actions: read
 jobs:
+  source-evidence-ready:
+    runs-on: ubuntu-24.04
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+    steps:
+      - name: Skip without claiming S09 unless all original GitHub SQL jobs complete
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          ready=true
+          for id in 45190269813 45203451590 45203594473; do
+            if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.status')" != completed ]; then
+              ready=false
+            fi
+          done
+          for id in 45203451590 45203594473; do
+            if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.conclusion')" != success ]; then
+              ready=false
+            fi
+          done
+          if gh api "repos/$GITHUB_REPOSITORY/contents/01-data-collection/fuel-market/mimit-station-prices/CERTIFICATION.md" >/dev/null 2>&1; then
+            ready=false
+          fi
+          echo "ready=$ready" >> "$GITHUB_OUTPUT"
+          echo "MIMIT original 47 quarter SQL proof readiness: $ready" >> "$GITHUB_STEP_SUMMARY"
   certify-full-source:
+    needs: source-evidence-ready
+    if: needs.source-evidence-ready.outputs.ready == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 80
     env:

@@ -24,7 +24,7 @@ jobs:
           raw=p.read_text(encoding="utf-8")
           flow=yaml.safe_load(raw)
           jobs=flow.get("jobs",{})
-          assert set(jobs)=={"certify-full-source"}
+          assert set(jobs)=={"source-evidence-ready","certify-full-source"}
           job=jobs["certify-full-source"]
           assert job["timeout-minutes"]<=90
           assert len(job["steps"])>=7
