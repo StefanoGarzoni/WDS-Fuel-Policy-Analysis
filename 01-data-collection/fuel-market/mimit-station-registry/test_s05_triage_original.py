@@ -92,7 +92,7 @@ class TriageTests(unittest.TestCase):
                             root / "anomalies.jsonl.gz")
             self.assertEqual(report["counts"]["zero_byte_original_members"], 1)
             self.assertEqual(report["counts"].get("nonblank_rows", 0), 0)
-            self.assertEqual(report["anomalies_by_date"]["2015-01-14"], 1)
+            self.assertEqual(report["zero_byte_original_members_by_date"]["2015-01-14"], 1)
             with gzip.open(root / "anomalies.jsonl.gz", "rt", encoding="utf-8") as fh:
                 self.assertEqual(fh.read(), "")
 
