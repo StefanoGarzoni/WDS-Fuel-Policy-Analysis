@@ -1,0 +1,18 @@
+name: MIMIT historical price 47 original SQL recovery composite strict regression
+on:
+  pull_request:
+    paths:
+      - "01-data-collection/fuel-market/mimit-station-prices/combine_mimit_price_sql_runs.py"
+      - "01-data-collection/fuel-market/mimit-station-prices/test_combine_mimit_price_sql_runs.py"
+      - ".github/workflows/mimit-price-sql-combine-tests.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  combined-original-evidence-contract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_combine_mimit_price_sql_runs.py' -v
