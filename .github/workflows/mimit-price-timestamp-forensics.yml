@@ -1,0 +1,52 @@
+name: MIMIT historical price actual timestamp and source conflict forensics
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-price-timestamp-forensics.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/inspect_original_price_timestamps.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect-real-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2022, quarter: 4}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: SHA-verify and inspect only original anomalous date strings
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          x=[v for v in m["assets"] if (v["year"],v["quarter"],v["kind"])==(y,q,"prezzi")]
+          assert len(x)==1
+          v=x[0];src=Path("/tmp/mimit")/v["name"]
+          with src.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==v["sha256"] and src.stat().st_size==v["size_bytes"]
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-prices/inspect_original_price_timestamps.py",
+              "--archive",str(src),"--sha",sha,
+              "--output",f"/tmp/mimit/{y}_Q{q}_real_price_anomalies.json"],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-mimit-price-timestamp-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: /tmp/mimit/*_real_price_anomalies.json
+          retention-days: 90
