@@ -97,5 +97,22 @@ class LocalMimitRunnerContracts(unittest.TestCase):
                 self.assertEqual(sha, hashlib.sha256((root / rel).read_bytes()).hexdigest())
 
 
+    def test_docker_125_diagnostic_never_exposes_temporary_sql_password(self):
+        import subprocess
+        from run_mimit_missing_sql_local import start_sql
+        password = "only-temporary-test-secret"
+        response = subprocess.CompletedProcess(
+            args=["docker"], returncode=125, stdout="",
+            stderr="docker: port 11433 is already allocated")
+        with patch("run_mimit_missing_sql_local.subprocess.run", return_value=response) as call:
+            with self.assertRaisesRegex(RuntimeError, "port 11433 is already allocated") as error:
+                start_sql("wds-sql-test", 11433, password)
+        self.assertNotIn(password, str(error.exception))
+        arguments = call.call_args.args[0]
+        self.assertIn("MSSQL_SA_PASSWORD", arguments)
+        self.assertNotIn(password, " ".join(arguments))
+        self.assertEqual(call.call_args.kwargs["env"]["MSSQL_SA_PASSWORD"], password)
+
+
 if __name__ == "__main__":
     unittest.main()
