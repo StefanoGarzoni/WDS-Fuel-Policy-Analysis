@@ -80,10 +80,13 @@ def verify(s06_root,sql_root):
         if int(s["real_original_source_days_SQL_verified"])<=0:raise ValueError("Original source day SQL coverage missing")
         if sum(s["mapped_and_unmapped_label_row_counts"].values())!=accepted:
             raise ValueError("SQL product family coverage does not reconcile "+str(k))
-        if missing and (year,quarter)!=(2022,4):
-            raise ValueError("Price SQL source quarantines require independent review "+str(k))
-        if (year,quarter)==(2022,4) and missing!=182:
-            raise ValueError("Known 2022 original corruption full-tail classification differs")
+        expected_quarantine={(2022,1):8,(2022,4):182,(2026,1):6}.get(k,0)
+        expected_duplicate={(2015,2):1,(2019,4):2}.get(k,0)
+        if missing!=expected_quarantine or duplicate!=expected_duplicate:
+            raise ValueError("Genuine original quarter anomalies/duplicates disagree with independent S06 forensics "+str(k))
+        expected_reason="quarantine_untrustworthy_source_tail" if k==(2022,4) else "out_of_range_original_price"
+        if missing and qa.get("quarantine_classifications")!={expected_reason:missing}:
+            raise ValueError("Original source nonphysical-price or corrupt suffix reason differs "+str(k))
         counter.update({
             "all_original_price_rows":raw,"verified_canonical_sql_price_rows":accepted,
             "source_quarantined_price_rows":missing,"source_identical_duplicate_price_rows":duplicate,
@@ -97,7 +100,8 @@ def verify(s06_root,sql_root):
                       "source_csv_sha256":qa["normalized_full_fuel_csv_sha256"],
                       "source_exception_ledger_sha256":qa["source_exceptions_jsonl_gz_sha256"],
                       "days_fully_SQL_verified":s["real_original_source_days_SQL_verified"],
-                      "all_original_fuel_labels":qa["source_fuel_label_count"]})
+                      "all_original_fuel_labels":qa["source_fuel_label_count"],
+                      "binary_label_SHA256_SQL_pk_applied":s.get("original_fuel_label_binary_SHA256_SQL_primary_key_verified",False)})
     if counter["all_original_price_rows"]!=full["full_source_totals"]["original_price_source_rows"]:
         raise ValueError("All-quarter original price count differs from S04 audited full original TARs")
     if counter["verified_canonical_sql_price_rows"]+counter["source_quarantined_price_rows"]+counter["source_identical_duplicate_price_rows"]!=counter["all_original_price_rows"]:

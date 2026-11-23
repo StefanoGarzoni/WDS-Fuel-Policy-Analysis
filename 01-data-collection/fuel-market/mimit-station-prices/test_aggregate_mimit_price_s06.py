@@ -12,14 +12,15 @@ class QAProofTests(unittest.TestCase):
             if 2019<=y<=2025:
                 expected=json.loads((REG/f"{y}_Q{q}_price_registry_join.json").read_text())["counts"]["price_rows"]
             else:expected=ex[y,q]
-            bad=182 if (y,q)==(2022,4) else 0
-            dupe=1 if (y,q)==(2015,2) else 0
+            bad={(2022,1):8,(2022,4):182,(2026,1):6}.get((y,q),0)
+            dupe={(2015,2):1,(2019,4):2}.get((y,q),0)
             n={"original_source_rows":expected,"normalized_source_rows":expected-bad-dupe,
                "source_rows_quarantined":bad,"identical_duplicate_source_price_rows":dupe}
-            if bad:n["corrupt_original_daily_tail_members"]=1
+            if (y,q)==(2022,4):n["corrupt_original_daily_tail_members"]=1
             qa={"original_archive":a["name"],"original_archive_sha256":a["sha256"],
                 "original_source_files_mutated":False,"normalized_full_fuel_csv_sha256":"a"*64,
                 "source_exceptions_jsonl_gz_sha256":"b"*64,"source_fuel_label_count":40,
+                "quarantine_classifications":({"quarantine_untrustworthy_source_tail":bad} if (y,q)==(2022,4) else {"out_of_range_original_price":bad} if bad else {}),
                 "counts":n}
             p=base/f"{y}_Q{q}_s06.json"
             p.write_text(json.dumps(qa))
@@ -30,6 +31,8 @@ class QAProofTests(unittest.TestCase):
             self.assertEqual(q["original_source_quarters"],47)
             self.assertEqual(q["source_row_totals"]["original_source_price_rows"],385935353)
             self.assertFalse(q["historical_price_S09"])
+            self.assertEqual(q["genuine_quarantined_source_rows"],196)
+            self.assertEqual(q["source_row_totals"]["identical_original_price_duplicates"],3)
     def test_missing_source_report_fails(self):
         with tempfile.TemporaryDirectory() as p:
             folder=Path(p);self.fake(folder)

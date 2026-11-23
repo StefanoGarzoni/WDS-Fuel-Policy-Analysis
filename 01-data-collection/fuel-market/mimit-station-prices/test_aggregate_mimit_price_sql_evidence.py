@@ -14,8 +14,8 @@ class FullOriginalSqlProofGateTests(unittest.TestCase):
                 p=json.loads((REG/f"{y}_Q{q}_price_registry_join.json").read_text())
                 original=p["counts"]["price_rows"]
             else:original=extra[y,q]
-            quarantined=182 if (y,q)==(2022,4) else 0
-            duplicates=1 if (y,q)==(2015,2) else 0
+            quarantined={(2022,1):8,(2022,4):182,(2026,1):6}.get((y,q),0)
+            duplicates={(2015,2):1,(2019,4):2}.get((y,q),0)
             good=original-quarantined-duplicates
             label_count=35
             result={"original_archive":a["name"],
@@ -23,6 +23,7 @@ class FullOriginalSqlProofGateTests(unittest.TestCase):
                 "normalized_full_fuel_csv_sha256":"a"*64,
                 "source_exceptions_jsonl_gz_sha256":"b"*64,
                 "source_fuel_label_count":label_count,
+                "quarantine_classifications":({"quarantine_untrustworthy_source_tail":quarantined} if (y,q)==(2022,4) else {"out_of_range_original_price":quarantined} if quarantined else {}),
                 "counts":{"original_source_rows":original,
                           "normalized_source_rows":good,
                           "source_rows_quarantined":quarantined,

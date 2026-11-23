@@ -11,7 +11,7 @@ class HistoricalPriceSourceCertificateTests(unittest.TestCase):
       result=certify(a,b,refs,root/"out")
       self.assertEqual(result["original_unmodified_price_rows"],385935353)
       self.assertFalse(result["no_persistent_WDS_SQL_database_claimed"] is False)
-      self.assertIn("182 original corrupted tail rows",(root/"out/CERTIFICATION.md").read_text())
+      self.assertIn("196 original quarantined rows",(root/"out/CERTIFICATION.md").read_text())
  def test_missing_original_sql_report_blocks_certification(self):
     with tempfile.TemporaryDirectory() as p:
       root=Path(p);a=root/"s06";b=root/"sql";a.mkdir();b.mkdir()

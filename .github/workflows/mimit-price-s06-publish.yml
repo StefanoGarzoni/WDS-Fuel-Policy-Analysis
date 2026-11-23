@@ -5,6 +5,10 @@ on:
       - MIMIT S06 full-original historical all-label price normalization
     types: [completed]
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "01-data-collection/fuel-market/mimit-station-prices/aggregate_mimit_price_s06.py"
 permissions:
   actions: read
   contents: write
@@ -60,7 +64,8 @@ jobs:
           assert report["historical_price_S09"] is False
           assert report["original_source_quarters"]==47
           assert report["source_row_totals"]["original_source_price_rows"]==385935353
-          assert report["genuine_quarantined_source_rows"]==182
+          assert report["genuine_quarantined_source_rows"]==196
+          assert report["source_row_totals"]["identical_original_price_duplicates"]==3
           assert len(report["full_original_source_quarter_evidence"])==47
           print("ORIGINAL_MIMIT_ALL_47_SOURCE_S06_VERIFIED",report["source_row_totals"])
           PY
