@@ -1,0 +1,122 @@
+name: MIMIT genuine 2015 2022 2026 original all-label SQL price day pilot
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-prices-s07-pilot.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/verify_real_price_sql_day.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  real-original-price-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - {year: 2015, quarter: 1, day: "2015-01-22"}
+          - {year: 2022, quarter: 4, day: "2022-12-27"}
+          - {year: 2026, quarter: 2, day: "2026-05-11"}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+      DAY: ${{ matrix.day }}
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Original source SHA gate plus all-label normalization
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_prezzi_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          match=[a for a in m["assets"] if (a["year"],a["quarter"],a["kind"])==(y,q,"prezzi")]
+          assert len(match)==1
+          a=match[0];raw=Path("/tmp/mimit")/a["name"]
+          assert raw.stat().st_size==a["size_bytes"]
+          with raw.open("rb") as fd:s=hashlib.file_digest(fd,"sha256").hexdigest()
+          assert s==a["sha256"]
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-prices/normalize_full_original_price_quarter.py",
+            "--archive",str(raw),"--expected-sha256",s,
+            "--out-csv","/tmp/mimit/all_source_prices.csv.gz",
+            "--qa","/tmp/mimit/all_source_prices_qa.json",
+            "--exceptions","/tmp/mimit/source_exceptions.jsonl.gz"],check=True)
+          Path("/tmp/mimit/asset.json").write_text(json.dumps(a))
+          PY
+      - name: Install SQL Server ODBC Driver 18
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Launch real SQL Server 2022 in isolated CI database
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-mimit-price-source --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Initialize temporary SQL Server DB
+        run: |
+          python - <<'PY'
+          import os,pyodbc,time
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;"
+              "DATABASE=master;UID=sa;PWD="+os.environ["WDS_DB_PASSWORD"]+";"
+              "Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(80):
+            try:
+              db=pyodbc.connect(cs,autocommit=True,timeout=3)
+              db.execute("CREATE DATABASE WDS_Integration_Test")
+              db.close()
+              print("SQL_TEMP_READY");break
+            except pyodbc.Error:
+              if i==79:raise
+              time.sleep(3)
+          PY
+      - name: Insert all genuine fuel labels for one source day, compare row by row, repeat load and rollback
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          a=json.loads(Path("/tmp/mimit/asset.json").read_text())
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-prices/verify_real_price_sql_day.py",
+            "--qa","/tmp/mimit/all_source_prices_qa.json",
+            "--normalized","/tmp/mimit/all_source_prices.csv.gz",
+            "--original-sha",a["sha256"],"--original-url",a["github_url"],
+            "--day",os.environ["DAY"],"--evidence","/tmp/mimit/real_price_sql_proof.json"],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-price-source-sql-pilot-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/mimit/all_source_prices_qa.json
+            /tmp/mimit/real_price_sql_proof.json
+          retention-days: 90
+      - name: Diagnose SQL Server on failure
+        if: failure()
+        run: docker logs --tail 70 wds-mimit-price-source || true
