@@ -6,6 +6,7 @@ on:
       - ".github/workflows/mimit-upload-source-audit.yml"
       - "01-data-collection/fuel-market/mimit-daily-prices/raw/*.csv"
       - "01-data-collection/fuel-market/mimit-daily-prices/audit_daily.py"
+      - "01-data-collection/fuel-market/mimit-daily-prices/normalize_daily.py"
   workflow_dispatch:
 permissions:
   contents: read
@@ -60,3 +61,20 @@ jobs:
               print("NONEMPTY_COUNTS",fn,repr(nonempty))
               print("EXTRACTION_DATE",fn,re.findall(r"\d{4}[-/]\d\d[-/]\d\d",lines[0])[:4])
           PY
+
+      - name: Normalize all original records and prove byte-identical replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mimit-daily-prices/normalize_daily.py --output /tmp/mimit-current-norm
+          python 01-data-collection/fuel-market/mimit-daily-prices/normalize_daily.py --output /tmp/mimit-current-replay
+          for file in /tmp/mimit-current-norm/*; do
+            cmp "$file" "/tmp/mimit-current-replay/$(basename "$file")"
+          done
+          sha256sum /tmp/mimit-current-norm/*
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-upload-complete-normalization
+          path: /tmp/mimit-current-norm/
+          retention-days: 14
