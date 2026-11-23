@@ -1,0 +1,90 @@
+name: MIMIT historical station registry S09 proof-controlled publisher
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/mimit-registry-s09-publish.yml"
+  workflow_dispatch:
+concurrency:
+  group: mimit-historical-registry-s09-source-proof-publication
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: read
+jobs:
+  prepare-evidence-backed-s09-commit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SQL_RUN: "45157622732"
+      JOIN_RUN: "45158443326"
+      CROSS_RUN: "45160221870"
+      S05_RUN: "45156535194"
+      S06_RUN: "45156535165"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Require success from real-original 47-quarter SQL, S05/S06 and both cross-source/cross-quarter CI jobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          for id in "$S05_RUN" "$S06_RUN" "$SQL_RUN" "$JOIN_RUN" "$CROSS_RUN"; do
+            outcome="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${id}" --jq .conclusion)"
+            if [ "$outcome" != success ]; then
+              echo "::error::Official source or SQL integrity run ${id} is not certified SUCCESS (got: ${outcome})"
+              exit 1
+            fi
+          done
+      - name: Collect SHA-pinned 47 complete original-source SQL proofs and real SQL join evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/wds-proof/sql /tmp/wds-proof/joins /tmp/wds-proof/cross
+          gh run download "$SQL_RUN" --repo "${GITHUB_REPOSITORY}" \
+            --pattern "mimit-historical-registry-sql-*" --dir /tmp/wds-proof/sql
+          gh run download "$JOIN_RUN" --repo "${GITHUB_REPOSITORY}" \
+            --pattern "mimit-historical-real-sql-join-*" --dir /tmp/wds-proof/joins
+          gh run download "$CROSS_RUN" --repo "${GITHUB_REPOSITORY}" \
+            --pattern "mimit-multi-quarter-sql-*" --dir /tmp/wds-proof/cross
+      - name: Execute fail-closed original-source registry-only S09 certifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/mimit-station-registry/certify_historical_registry_s09.py \
+            --sql-dir /tmp/wds-proof/sql \
+            --joins-dir /tmp/wds-proof/joins \
+            --cross-dir /tmp/wds-proof/cross \
+            --sql-run "$SQL_RUN" \
+            --join-run "$JOIN_RUN" \
+            --cross-run "$CROSS_RUN" \
+            --output-dir /tmp/wds-proof/certificate
+          test -s /tmp/wds-proof/certificate/CERTIFICATION.md
+          test -s /tmp/wds-proof/certificate/s09_evidence.json
+      - name: Commit verified S09 certificate and complete real-original 47-quarter evidence on isolated publication branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="work/mimit-registry-s09-certified-${GITHUB_RUN_ID}"
+          git switch -c "$BRANCH"
+          REG="01-data-collection/fuel-market/mimit-station-registry"
+          cp /tmp/wds-proof/certificate/CERTIFICATION.md "$REG/CERTIFICATION.md"
+          cp /tmp/wds-proof/certificate/s09_evidence.json "$REG/processed/2015_2026_historical_registry_s09_evidence.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$REG/CERTIFICATION.md" "$REG/processed/2015_2026_historical_registry_s09_evidence.json"
+          git commit -m "data(mimit): certify complete 47-quarter original registry at S09 with real SQL proof"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "Verified certificate branch: $BRANCH" >> "$GITHUB_STEP_SUMMARY"
+          echo "Source original TAR assets remain unchanged; historical price dataset NOT S09." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-registry-2015-2026-S09-complete-original-source-certificate
+          path: |
+            /tmp/wds-proof/certificate/CERTIFICATION.md
+            /tmp/wds-proof/certificate/s09_evidence.json
+          retention-days: 90
