@@ -1,0 +1,18 @@
+name: MIMIT historical price S09 catalog offline promotion contract
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-price-s09-catalog-tests.yml"
+      - "01-data-collection/fuel-market/mimit-station-prices/update_mimit_prices_s09_catalog.py"
+      - "01-data-collection/fuel-market/mimit-station-prices/test_update_mimit_prices_s09_catalog.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-doc-source-proof:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-prices -p 'test_update_mimit_prices_s09_catalog.py' -v
