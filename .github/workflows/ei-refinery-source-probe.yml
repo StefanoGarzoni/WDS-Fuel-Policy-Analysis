@@ -15,9 +15,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          curl -fLSs --retry 2 --connect-timeout 20 --max-time 90 \
+          curl -LSs --retry 1 --connect-timeout 12 --max-time 30 \
             'https://www.energyinst.org/statistical-review/resources-and-data-downloads' \
-            -o /tmp/energyinst.html
+            -o /tmp/energyinst.html || true
           wc -c /tmp/energyinst.html
           python - <<'PY'
           import re,html
@@ -44,3 +44,18 @@ jobs:
                   print("SOURCE_ELEMENT",term,re.sub(r'\s+',' ',near)[:3200])
                   break
           PY
+
+      - name: Verify availability of first-party direct files and independent government alternatives
+        shell: bash
+        run: |
+          set +e
+          for url in \
+            "https://www.energyinst.org/__data/assets/excel_doc/0008/1656215/EI-Stats-Review-ALL-data.xlsx" \
+            "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Relazione_trimestrale_periodo_gennaio_-_marzo_2026.pdf" \
+            "https://unstats.un.org/unsd/energystats/pubs/yearbook/2022/t17.pdf" \
+            "https://www.energyinst.org/__data/assets/pdf_file/0005/1848245/2609-SR-USER-GUIDE31c.pdf" ; do
+            echo "CHECK_FIRST_PARTY_URL $url"
+            curl -LIs --connect-timeout 8 --max-time 16 --retry 0 \
+              -w "SOURCE_HTTP code=%{http_code} type=%{content_type} url=%{url_effective}\n" "$url" \
+              | grep -Ei 'HTTP/|content-(type|length)|SOURCE_HTTP'
+          done
