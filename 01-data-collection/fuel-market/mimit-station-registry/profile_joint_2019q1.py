@@ -48,37 +48,61 @@ def csv_members(path, header):
             with source:
                 original_bytes = source.read()
             member_digest = hashlib.sha256(original_bytes).hexdigest()
-            with io.TextIOWrapper(io.BytesIO(original_bytes), encoding="utf-8-sig", newline="") as text:
-                records = csv.reader(text, delimiter=";")
-                metadata_count = 0
-                metadata_only = False
-                for _ in range(100000):
-                    line = next(records, None)
-                    if line is None:
-                        metadata_only = True
-                        break
-                    if tuple(line) == header:
-                        break
-                    if line == [f"Estrazione del {day.isoformat()}"]:
-                        metadata_count += 1
-                        continue
-                    raise ValueError(f"Unrecognized pre-header row at {day}: {line[:4]}")
-                else:
-                    raise ValueError(f"Excessive repeated source metadata at {day}")
-                if metadata_count == 0:
-                    raise ValueError(f"Missing original source extraction date at {day}")
-                # Some official original files repeat only the extraction date
-                # hundreds of times, without CSV header OR price records.
-                # Yield a fully traceable missing-usable-day marker, not rows.
+            # A real zero-byte CSV member is an observed source gap, not a
+            # parser exception and never an inferred station/price observation.
+            if not original_bytes:
                 entry = {
                     "tar_entry_index": tar_index,
                     "member": member.name,
                     "uncompressed_bytes": member.size,
                     "tar_data_offset": member.offset_data,
                     "csv_sha256": member_digest,
-                    "data_status": "metadata_only" if metadata_only else "csv_header_present",
+                    "data_status": "zero_byte_original_member",
+                    "csv_delimiter": None,
                 }
-                yield day, member.name, None if metadata_only else records, metadata_count, entry
+                yield day, member.name, None, 0, entry
+                continue
+            with io.TextIOWrapper(io.BytesIO(original_bytes), encoding="utf-8-sig", newline="") as source_text:
+                metadata_count = 0
+                delimiter = None
+                header_present = False
+                for _ in range(100000):
+                    line = source_text.readline()
+                    if not line:
+                        break
+                    if line.rstrip("\r\n") == f"Estrazione del {day.isoformat()}":
+                        metadata_count += 1
+                        continue
+                    delimiter = "|" if line.count("|") > line.count(";") else ";"
+                    columns = next(csv.reader([line], delimiter=delimiter))
+                    canon = lambda col: col.strip().casefold().replace("_", "").replace(" ", "")
+                    if tuple(map(canon, columns)) == tuple(map(canon, header)):
+                        header_present = True
+                        break
+                    raise ValueError(f"Unrecognized pre-header row at {day}: {line[:160]}")
+                else:
+                    raise ValueError(f"Excessive repeated source metadata at {day}")
+                # Older official files may start directly with the verified header.
+                # Absence of extraction metadata is audited (count=0), never invented.
+                if metadata_count == 0 and not header_present:
+                    raise ValueError(f"Missing metadata and verified CSV header at {day}")
+                # Rewind and make CSV line_num refer to the physical source line,
+                # not a position relative to the header.
+                source_text.seek(0)
+                records = csv.reader(source_text, delimiter=delimiter or ";")
+                for _ in range(metadata_count + int(header_present)):
+                    if next(records, None) is None:
+                        raise ValueError(f"Truncated original CSV member at {day}")
+                entry = {
+                    "tar_entry_index": tar_index,
+                    "member": member.name,
+                    "uncompressed_bytes": member.size,
+                    "tar_data_offset": member.offset_data,
+                    "csv_sha256": member_digest,
+                    "data_status": "csv_header_present" if header_present else "metadata_only",
+                    "csv_delimiter": delimiter,
+                }
+                yield day, member.name, records if header_present else None, metadata_count, entry
 
 
 def complete_days(days):
@@ -113,11 +137,14 @@ def audit(registry_path: Path, price_path: Path) -> dict:
         registry_member_entries[day.isoformat()].append(entry)
         counts["registry_tar_csv_members"] += 1
         if rows is None:
+            zero_byte = entry["data_status"] == "zero_byte_original_member"
             unparseable_registry_members[day.isoformat()] = {
                 "member": member, "repeated_extraction_metadata_lines": preamble_count,
-                "reason": "missing CSV header and data; metadata only"
+                "csv_sha256": entry["csv_sha256"], "uncompressed_bytes": entry["uncompressed_bytes"],
+                "reason": "original member contains zero bytes" if zero_byte
+                          else "missing CSV header and data; metadata only"
             }
-            counts["registry_metadata_only_files"] += 1
+            counts["registry_zero_byte_original_members" if zero_byte else "registry_metadata_only_files"] += 1
             continue
         if day in registry_by_day:
             if registry_usable_digests[day] != entry["csv_sha256"]:
@@ -196,11 +223,14 @@ def audit(registry_path: Path, price_path: Path) -> dict:
         price_firstlast[0] = min(price_firstlast[0], day) if price_firstlast[0] else day
         price_firstlast[1] = max(price_firstlast[1], day) if price_firstlast[1] else day
         if rows is None:
+            zero_byte = entry["data_status"] == "zero_byte_original_member"
             unparseable_price_members[day.isoformat()] = {
                 "member": member, "repeated_extraction_metadata_lines": preamble_count,
-                "reason": "missing CSV header and data; metadata only"
+                "csv_sha256": entry["csv_sha256"], "uncompressed_bytes": entry["uncompressed_bytes"],
+                "reason": "original member contains zero bytes" if zero_byte
+                          else "missing CSV header and data; metadata only"
             }
-            counts["price_metadata_only_files"] += 1
+            counts["price_zero_byte_original_members" if zero_byte else "price_metadata_only_files"] += 1
             continue
         if day in price_usable_dates:
             if price_usable_digests[day] != entry["csv_sha256"]:
