@@ -68,7 +68,7 @@ jobs:
               assert len(pair)==1
               expected=pair[0]["original_price_rows"]
           assert qa["counts"]["source_rows"]==expected,(y,q,qa["counts"],expected)
-          assert qa["counts"]["canonical_source_rows"]+qa["counts"].get("quarantined_original_rows",0)+qa["counts"].get("identical_duplicate_price_rows",0)==expected
+          assert qa["counts"]["canonical_source_rows"]+qa["counts"].get("quarantined_original_rows",0)+qa["counts"].get("identical_duplicate_price_rows",0)+qa["counts"].get("conflicting_duplicate_price_rows",0)==expected
           print("ORIGINAL_PRICE_ROWS_RECONCILED",y,q,expected)
           PY
       - uses: actions/upload-artifact@v4
