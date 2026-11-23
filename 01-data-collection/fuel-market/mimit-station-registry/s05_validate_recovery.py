@@ -90,7 +90,6 @@ def audit(archive,sha_pin,summary_path,ledger_path):
                             if not fields:continue
                             counters["original_source_rows"]+=1
                             row,rule,reversible=recover(fields,delimiter)
-                            by_rule[rule]+=1
                             index=rows.line_num
                             if row is None:
                                 counters["quarantined_unusable_rows"]+=1
@@ -103,12 +102,12 @@ def audit(archive,sha_pin,summary_path,ledger_path):
                                         raise ValueError("Conflicting same-day station ID "+key+" on "+day)
                                     counters["identical_duplicate_station_day_rows"]+=1
                                     rule="identical_station_day_duplicate_source_row"
-                                    by_rule[rule]+=1
                                 else:
                                     unique[key]=tuple(row)
                                     counters["canonical_candidate_rows"]+=1
                                     if rule!="source_complete":
                                         counters["recovered_source_rows"]+=1
+                            by_rule[rule]+=1
                             if rule!="source_complete":
                                 ev={"archive_sha256":sha,"daily_sha256":entry["csv_sha256"],
                                     "date":day,"member":member,"source_line":index,
@@ -124,6 +123,8 @@ def audit(archive,sha_pin,summary_path,ledger_path):
         tmp.unlink(missing_ok=True)
     if counters["canonical_candidate_rows"]+counters["quarantined_unusable_rows"]+counters["identical_duplicate_station_day_rows"]!=counters["original_source_rows"]:
         raise ValueError("Unaccounted original source rows")
+    if sum(by_rule.values())!=counters["original_source_rows"]:
+        raise ValueError("Source classification ledger does not reconcile every row")
     summary={"stage":"S05 CLASSIFICATION ONLY — NO S06/S09","original_archive":archive.name,
         "original_archive_sha256":sha,"counts":dict(sorted(counters.items())),
         "source_row_classifications":dict(sorted(by_rule.items())),
@@ -143,5 +144,6 @@ def main():
     qa=audit(args.archive,args.expected_sha256,args.summary,args.ledger)
     print("S05_SOURCE_RECOVERY_CLASSIFIED",json.dumps({"archive":qa["original_archive"],
           "counts":qa["counts"],"rules":qa["source_row_classifications"],
-          "source_sha":qa["original_archive_sha256"],"ledger_sha":qa["ledger_sha256"]},ensure_ascii=False))
+          "source_sha":qa["original_archive_sha256"],"ledger_sha":qa["ledger_sha256"],
+          "quarantine_examples":{k:v[:2] for k,v in qa["bounded_examples"].items() if k.startswith("quarantine")}},ensure_ascii=False))
 if __name__=="__main__":main()
