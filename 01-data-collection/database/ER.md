@@ -25,6 +25,8 @@ erDiagram
     SOURCE_SNAPSHOTS ||--o{ EIA_OIL_PRODUCTION_SERIES : "immutable EIA INTL ZIP"
     EIA_OIL_PRODUCTION_SERIES ||--o{ EIA_OIL_PRODUCTION : "source EIA series-month or year"
     SOURCE_SNAPSHOTS ||--o{ EIA_OIL_PRODUCTION : "original EIA snapshot"
+    DATA_SOURCES ||--o{ REFINERY_CAPACITY : "UNSD primary country-year source"
+    SOURCE_SNAPSHOTS ||--o{ REFINERY_CAPACITY : "immutable UNdata ZIP original"
     DATA_SOURCES ||--o{ OIL_SUPPLY_NONZERO : "Eurostat source identity"
     SOURCE_SNAPSHOTS ||--o{ OIL_SUPPLY_NONZERO : "immutable stocks/import original"
     DATA_SOURCES ||--o{ OIL_SUPPLY_ZERO_RUNS : "Eurostat zeros source"
@@ -124,6 +126,23 @@ erDiagram
     OIL_SUPPLY_MONTH_CALENDAR {
         varchar dataset_code PK
         date period_start PK
+    }
+    REFINERY_CAPACITY {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        char original_member_sha256
+        nvarchar original_csv_member
+        int original_csv_row
+        nvarchar country_or_area_original PK
+        nvarchar original_transaction
+        int year PK
+        nvarchar unit_original
+        nvarchar quantity_original_text
+        decimal capacity_thousand_metric_tonnes_derived
+        bit derived_decimal_rounded
+        nvarchar quantity_footnote_1
+        nvarchar quantity_footnote_2
+        bit estimated_source_flag
     }
     EIA_OIL_PRODUCTION_SERIES {
         varchar source_id PK,FK
@@ -271,7 +290,8 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.v_fuel_prices_weekly` | Source-preserving weekly view with original report date; no missing-week fill | MASE weekly, later EU bulletin | **DDL defined** ([005](schema/005_weekly_source_report_date.sql), [006](schema/006_weekly_view.sql)) | **CI verified, ephemeral** ([combined SQL run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)); persistent DB not verified |
 | `wds.eu_oil_bulletin_prices` / `wds.eu_oil_bulletin_fx_references` | Complete official EC original price/FX facts with source/period/geo/product/tax and price-sheet keys; immutable workbook FK | EU Weekly Oil Bulletin (**288,711 prices**, **30,754 source FX refs**) | **DDL defined** ([015](schema/015_eu_oil_bulletin_prices.sql)) | **Real-data CI verified, ephemeral** ([run #45064897959](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959)); persistent DB not verified |
 | `wds.v_eu_oil_bulletin_road_fuels` | Source-qualified observed prices and tax spreads (EUR/L) for valid petrol/diesel source values | EU Weekly Oil Bulletin + MASE weekly | **View DDL** ([016](schema/016_eu_oil_bulletin_road_fuels_view.sql)) | **Real-data CI verified** (63,530 row groups; 2,122 Italian matched MASE facts) |
-| `wds.refinery_capacity` | Annual country capacity, natural key source + country + year; **original workbook mismatch identified** | Concawe refinery map 2009–2025, source permission required | **Logical draft (S04); source unverified** ([discrepancies](../fuel-market/refinery-capacity/DISCREPANCIES.md)) | Not verified |
+| `wds.refinery_capacity` | **4,045** original UNSD annual country/area capacity values, source/year/area PK and original UNdata ZIP SHA FK; both source estimate footnotes | [UNSD/UNdata capacity 1990–2024](../fuel-market/refinery-capacity/CERTIFICATION.md), **not Concawe site counts** | **DDL defined** ([022](schema/022_undata_refinery_capacity.sql)) | **Real-data SQL Server 2022 certified** ([#45148800831](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148800831)); ephemeral only |
+| `wds.v_refinery_capacity_observed` | Original 4,045 source country-years and only genuine consecutive-year deltas (3,898) | UNSD original observed annual capacity | **View defined** ([023](schema/023_undata_refinery_capacity_view.sql)) | **Real-data CI verified**, original absent years not inferred |
 | `wds.station_fuel_prices` | Station × original fuel label × service snapshot, source/date and immutable original SHA keys | MIMIT historical S04; **MIMIT current 2026-11-22 S09** | **DDL defined** ([007](schema/007_station_fuel_prices.sql)) | **92,833 actual current source prices SQL verified** ([#45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110)); no historical archive data loaded, no persistent DB |
 | `wds.stations` | Station identity only; no timeless brand/location | MIMIT historical registry S04; current 2026-11-22 S09 | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | **23,977 actual 2026-11-22 station identities loaded** ([#45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110)); no historic rows loaded |
 | `wds.station_registry_snapshots` | Time-varying registry, original source/day/station keys and immutable original SHA FK | MIMIT historical S04; current 2026-11-22 S09 | **DDL defined** ([008](schema/008_station_registry_snapshots.sql)) | **23,977 actual current registry rows with original source text and source-restoration QA verified** ([#45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110)); no historic rows loaded |
@@ -302,20 +322,17 @@ A daily station price is **not** a national aggregate. It requires its own table
 
 **Evidence:** Source structure verified against official MIMIT metadata. The [full two-feed archive plan](../fuel-market/mimit-station-prices/manifest/archives_2015_2026_planned.csv) tracks 47 historic quarters from 2015-Q1 through 2026-Q3 (94 separate price/station-registry files). The 2019–2025 [manifest](../fuel-market/mimit-station-prices/manifest/archives_2019_2025.csv) enumerates 28 exact official links and listed quarter sizes. A [successful SQL Server schema CI test](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) checks the canonical table's constraints and repeatable DDL using **only synthetic records**; all 94 original archives are now retained and verified in [GitHub Releases](../fuel-market/mimit-station-prices/manifest/github_release_assets.json). The [real 2019-Q1 price source profile](../fuel-market/mimit-station-prices/processed/2019_Q1_source_profile.json) verifies 90 daily files and 8,398,152 raw records, and identifies 487 suspicious standard-fuel prices ≤0.010 EUR/L. Other quarters and anagrafiche are not yet profiled. Both historical MIMIT datasets have reached **S04 Profiling**, completed for a real 2019-Q1 pilot only; the remaining 46 quarters must still be profiled. The station schema and temporal view have been [successfully executed in disposable SQL Server](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45047392459) with synthetic rows; **no historical source facts have been imported and no persistent database has been deployed**.
 
-## Draft: refinery capacity (S04)
+## UNSD national refinery capacity — S09 real original source, 1990–2024
 
-Logical entity `refinery_capacity` for annual structural supply, retained separately from price time series:
+[Full original-country/year UNSD S09 certificate](../fuel-market/refinery-capacity/CERTIFICATION.md) · [successful real SQL Server #45148800831](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148800831).
 
-| Attribute | Source field | Proposed SQL column / type |
-| --- | --- | --- |
-| Source ID, raw version | Directory + raw file fingerprint | `source_id VARCHAR(64)`, `source_snapshot_sha256 CHAR(64)` |
-| Country and reporting year | `country`, `year` | `country_code CHAR(2)`, `[year] SMALLINT` |
-| Refineries | `refineries` | `refineries INT NULL` |
-| Primary technical throughput | `primary_capacity_kbbl_cd`, `primary_capacity_mt_a` | `DECIMAL(14,3) NULL` |
-| Share of EU capacity | `pct_eu_total` | `DECIMAL(10,6) NULL` |
-| Biorefineries | `biorefineries` | `INT NULL` |
+The complete first-party UNdata/UNSD Energy Statistics export contains **4,045** observed national/area crude petroleum refinery-capacity values for **146** country/area name strings during **1990–2024** (2024 **partial: only 27** original areas), all in the original unit **`Metric tons,  thousand`**. The source has **685** original footnote-`1` `Estimate` rows and **10** genuine numeric zeros. Its original ZIP SHA `2cbe427064dc46dba5f48d367d41df49cf0c95b5a1f10b7c00e73c3a1b447aa1` and original CSV member SHA are fixed and audited.
 
-**Proposed key:** `(source_id, country_code, year)`; planned composite snapshot FK to `source_snapshots`. Country names must be normalized to ISO-2 codes, annual alignment checked against the original workbook and source discrepancies resolved before physical DDL is approved. The existing `dbo.Refineries` loader creates a different table with `country` names; it is not a migration into this planned canonical shape.
+- [DDL 022](schema/022_undata_refinery_capacity.sql): `wds.refinery_capacity`, **original exact country/area string + year + source** keys, source-SHA FK, original member SHA, exact original quantity string, published source unit, two separately retained (same-named) source note columns, `Estimate` indicator and derived decimal quantity (not an invented per-day capacity).
+- [View 023](schema/023_undata_refinery_capacity_view.sql): preserves 4,045 real source observations, produces **3,898** meaningful consecutive-year changes only where immediately consecutive actual source years exist. Missing countries in 2024 and source-absent years are **not zero-filled**.
+- Real SQL Server 2022 on GitHub Actions compared all **4,045** original source strings/values/flags, second load inserted **0** rows, deliberate source corruption was detected and rolled back.
+- **Previous Concawe logical S04 plan** `refineries`, `primary_capacity_kbbl_cd`, `pct_eu_total`, `biorefineries`, proposed `country_code` mapping and the old `dbo.Refineries` loader are **not certified** and must not be mistaken for source-backed UNSD fields. The old `raw/dashboard_data_EU.xlsx` holds EV charging data; `raw/refineries_extracted.txt` lacks original provenance. Both retained, **not ingested**.
+- No permanent database installed: CI certification used a disposable SQL Server 2022. The overall 1970 lower bound is limited by the UNdata first published **1990** source year.
 
 ## MASE monthly: defined mapping
 
