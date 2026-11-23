@@ -1,4 +1,4 @@
-name: MIMIT historical S06 registry source ETL smoke (real originals)
+name: MIMIT historical S06 registry full 47-quarter source normalization
 on:
   pull_request:
     paths:
@@ -22,10 +22,56 @@ jobs:
     timeout-minutes: 45
     strategy:
       fail-fast: false
+      max-parallel: 6
       matrix:
         include:
           - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2019, quarter: 1}
+          - {year: 2019, quarter: 2}
+          - {year: 2019, quarter: 3}
+          - {year: 2019, quarter: 4}
+          - {year: 2020, quarter: 1}
+          - {year: 2020, quarter: 2}
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+          - {year: 2021, quarter: 3}
+          - {year: 2021, quarter: 4}
+          - {year: 2022, quarter: 1}
+          - {year: 2022, quarter: 2}
+          - {year: 2022, quarter: 3}
+          - {year: 2022, quarter: 4}
+          - {year: 2023, quarter: 1}
+          - {year: 2023, quarter: 2}
+          - {year: 2023, quarter: 3}
+          - {year: 2023, quarter: 4}
+          - {year: 2024, quarter: 1}
+          - {year: 2024, quarter: 2}
+          - {year: 2024, quarter: 3}
+          - {year: 2024, quarter: 4}
+          - {year: 2025, quarter: 1}
+          - {year: 2025, quarter: 2}
+          - {year: 2025, quarter: 3}
+          - {year: 2025, quarter: 4}
+          - {year: 2026, quarter: 1}
           - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
     env:
       GH_TOKEN: ${{ github.token }}
       YEAR: ${{ matrix.year }}
@@ -54,6 +100,29 @@ jobs:
             "--out-csv",f"/tmp/source/{y}_Q{q}_registry_normalized.csv.gz",
             "--qa",f"/tmp/source/{y}_Q{q}_registry_s06_qa.json",
             "--quarantine",f"/tmp/source/{y}_Q{q}_registry_anomalies.jsonl.gz"],check=True)
+          PY
+      - name: Exact S06-to-original 47-quarter S04 count reconciliation
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          root=Path("01-data-collection/fuel-market/mimit-station-registry")
+          qa=json.loads(Path(f"/tmp/source/{y}_Q{q}_registry_s06_qa.json").read_text())
+          if 2019<=y<=2025:
+              source=json.loads((root/f"processed/{y}_Q{q}_price_registry_join.json").read_text())
+              expected=source["counts"]["registry_rows"]
+          else:
+              full=json.loads((root/"processed/2015_2026_full_source_s04_qa.json").read_text())
+              entry=[x for x in full["extra_19_quarterly_profiles"] if x["year"]==y and x["quarter"]==q]
+              assert len(entry)==1
+              expected=entry[0]["original_registry_rows"]
+          assert qa["counts"]["source_rows"]==expected,(y,q,expected,qa["counts"])
+          n=qa["counts"]
+          assert n["source_rows"]==n["normalized_rows"]+n.get("duplicate_exact_rows",0)+n.get("quarantined_rows",0)
+          assert n.get("quarantined_rows",0)==0,(y,q,n)
+          print("S06_SOURCE_FULL_SOURCE_RECONCILIATION",y,q,expected,n["normalized_rows"])
           PY
       - uses: actions/upload-artifact@v4
         if: success()
