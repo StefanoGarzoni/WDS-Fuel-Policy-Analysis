@@ -21,6 +21,10 @@ erDiagram
     SOURCE_SNAPSHOTS ||--o{ EXCHANGE_RATES : "original ECB historical ZIP"
     DATA_SOURCES ||--o{ OIL_MARKET_PRICES : "identifies EIA oil price source"
     SOURCE_SNAPSHOTS ||--o{ OIL_MARKET_PRICES : "immutable EIA original XLS"
+    DATA_SOURCES ||--o{ EIA_OIL_PRODUCTION_SERIES : "original EIA production series"
+    SOURCE_SNAPSHOTS ||--o{ EIA_OIL_PRODUCTION_SERIES : "immutable EIA INTL ZIP"
+    EIA_OIL_PRODUCTION_SERIES ||--o{ EIA_OIL_PRODUCTION : "source EIA series-month or year"
+    SOURCE_SNAPSHOTS ||--o{ EIA_OIL_PRODUCTION : "original EIA snapshot"
     DATA_SOURCES ||--o{ OIL_SUPPLY_NONZERO : "Eurostat source identity"
     SOURCE_SNAPSHOTS ||--o{ OIL_SUPPLY_NONZERO : "immutable stocks/import original"
     DATA_SOURCES ||--o{ OIL_SUPPLY_ZERO_RUNS : "Eurostat zeros source"
@@ -121,6 +125,35 @@ erDiagram
         varchar dataset_code PK
         date period_start PK
     }
+    EIA_OIL_PRODUCTION_SERIES {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        varchar original_series_id PK
+        char frequency
+        varchar geo_code
+        nvarchar original_geography_expression
+        nvarchar original_series_name
+        varchar original_unit
+        varchar source_series_start
+        varchar source_series_end
+        varchar source_last_updated
+        int original_jsonl_line
+    }
+    EIA_OIL_PRODUCTION {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 FK
+        varchar original_series_id PK,FK
+        char frequency
+        varchar geo_code
+        date period_start PK
+        varchar original_source_period
+        varchar original_value_text
+        bit source_is_numeric
+        decimal quantity_thousand_bpd_derived
+        bit numeric_derivation_rounded
+        int original_jsonl_line
+        int original_series_cell_index
+    }
     OIL_MARKET_PRICES {
         varchar source_id PK,FK
         char source_snapshot_sha256 FK
@@ -218,6 +251,15 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 
 **Do not confuse scope:** the 2015–2026 Q3 historical quarterly MIMIT source assets are separately S04; their synthetic schema tests do not certify their original source records. Current live S09 covers **only the frozen, manually uploaded 2026-11-22 snapshot**. The original owner-uploaded file hashes and date were verified, while a separate MIMIT HTTPS re-download was unavailable in CI.
 
+## EIA (not OPEC-published) world/OPEC crude+lease-condensate production — full original S09
+
+[Source-specific S09 certification](../fuel-market/opec-production/CERTIFICATION.md) · [successful real SQL Server 2022 CI #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223). The original 2026-11-23 [EIA International Energy Statistics ZIP](../fuel-market/opec-production/raw/eia_intl_2026-11-23.zip) is pinned by SHA-256. The source contains **261** monthly producer/geography/aggregate series and **261** annual counterparts, **117,527** original values (including **8,461** original `--` missing markers and **35,718** authentic numeric zeros). Real SQL has all **522** original metadata series and all **117,527** original observation rows, with **696** same-date/frequency EIA OPEC/World aggregate matches, idempotent full reimport **0** new records, deliberate source corruption detection and rollback.
+
+- [Schema 020](schema/020_eia_opec_crude_production.sql): `wds.oil_production_series` and `wds.oil_production`, preserving the publisher's **crude including lease condensate** unit **thousand barrels per day**, original exact value strings and missing tokens, source JSONL line/cell, geography codes **and original group expression**, immutable EIA ZIP SHA FK. Source month begins January **1973** and last monthly reference is July **2026**; annual 1973–2025. The 1970 project floor cannot create pre-source values.
+- [View 021](schema/021_eia_opec_crude_production_view.sql): `wds.v_eia_opec_world_production` uses **source-provided** `OPEC` and `WORL`, joins only same frequency/month-or-year; does not reconstruct historic changing membership or infer a missing period.
+- **Scientific boundary:** The research folder maintains slug `opec-production`, but this source is **EIA** (not OPEC's own crude-only survey or production target/quotas). OPEC-origin numeric table and policy announcements are **not claimed certified** here.
+- **SQL environment:** disposable original-source SQL Server 2022 CI, not an asserted permanent/shared WDS database.
+
 ## Table inventory
 
 | SQL table | Role / key | Source folders | Design in Git | DB deployment |
@@ -241,7 +283,8 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.fuel_margins` | Source-defined distributor/retail gross margin measures | MIMIT theoretical margins | Candidate | Not verified |
 | `wds.oil_supply_nonzero` / `wds.oil_supply_zero_runs` | All source-observed Eurostat monthly nonzero values + losslessly encoded *numeric* original zeros; source/series/month keys and raw SHA FK | Eurostat stocks and imports (**2,938,609 nonzero + 832,628 zero runs**) | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql)) | **Real-data CI verified** ([run #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448)), ephemeral; persistent DB not verified |
 | `wds.oil_supply_month_calendar` / `wds.v_oil_supply_all_observed` | Original source monthly axes and observed-only zero-run expansion reconstructing 32,320,255 authentic numeric source observations | Eurostat monthly stocks/imports | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql), [018](schema/018_eurostat_oil_supply_view.sql)) | **Real source CI verified**, missing cells not imputed |
-| `wds.oil_production` | Source-specific production quantities, distinct from stock/import dimensions | OPEC and potential other production sources | Candidate | Not verified |
+| `wds.oil_production_series` / `wds.oil_production` | All **522** EIA original crude+lease-condensate producer/aggregate monthly+annual source series and **117,527** numeric+missing original facts; primary source SHA, series/geography/period keys | EIA production source / provider-defined OPEC and World aggregates (source folder `opec-production`) | **DDL defined** ([020](schema/020_eia_opec_crude_production.sql)) | **Real-data SQL Server CI verified** ([run #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223)); no persistent database |
+| `wds.v_eia_opec_world_production` | Same-frequency original EIA provider-defined OPEC and World series, ratio only on numeric same-period observations | EIA OPEC/global production (not original OPEC crude-only/quotas) | **View DDL** ([021](schema/021_eia_opec_crude_production_view.sql)) | **696 real-data same-period OPEC/World matches**, SQL CI verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
 | `wds.ev_registrations` / `wds.vehicle_fleet` | New registrations versus circulating vehicles | Ember, UNRAE, ACI, IEA | Candidate | Not verified |
