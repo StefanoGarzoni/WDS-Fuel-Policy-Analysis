@@ -48,6 +48,7 @@ def audit():
     dt_future=collections.Counter()
     missing=collections.Counter()
     malformed=[]
+    requires_manual=[]
     bad_rows=[]
     price_ids=set()
     reg_ids=set()
@@ -98,7 +99,9 @@ def audit():
             markers=sum(v.strip()=="gestori.prezzibenzina.it" for v in row)
             r[f"malformed_vendor_marker_count_{markers}"]+=1
             if markers==len(row)-10:r["candidate_deterministic_vendor_pipe_reconstruction"]+=1
-            else:r["requires_individual_manual_source_review"]+=1
+            else:
+                r["requires_individual_manual_source_review"]+=1
+                requires_manual.append({"row":rowi,"fields":row})
 
             r[f"malformed_width_{len(row)}"]+=1
             if len(malformed)<30:
@@ -144,6 +147,7 @@ def audit():
       "original_fuel_service_count":[{"fuel":k[0],"self":k[1],"count":v} for k,v in sorted(fuel_self_counts.items())],
       "registry_blank_fields":dict(sorted(missing.items())),
       "malformed_registry_source_samples":malformed,
+      "unresolved_original_rows":requires_manual,
       "bad_price_source_samples":bad_rows,
       "inference_warning":"Source extraction date represents published 08:00 observation date, not price communication time or download time; source cross-check via independent HTTPS not achieved."
     }
@@ -152,6 +156,7 @@ if __name__=="__main__":
     result=audit()
     print("FULL_SOURCE_FORENSIC_QA",json.dumps({k:v for k,v in result.items() if k not in ("original_fuel_service_count","malformed_registry_source_samples","bad_price_source_samples")},ensure_ascii=False))
     print("MALFORMED_REGISTRY_EXAMPLES",json.dumps(result["malformed_registry_source_samples"][:8],ensure_ascii=False))
+    print("UNRESOLVED_SOURCE_ROWS",json.dumps(result["unresolved_original_rows"][:5],ensure_ascii=False))
     print("PRICE_ANOMALY_EXAMPLES",json.dumps(result["bad_price_source_samples"][:8],ensure_ascii=False))
     path=ROOT/"processed"/"source_audit.json"
     path.parent.mkdir(parents=True,exist_ok=True)
