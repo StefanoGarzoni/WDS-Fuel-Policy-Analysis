@@ -1,0 +1,31 @@
+name: OPEC production source reproducibility feasibility
+on:
+  push:
+    branches: [work/opec-production-source-feasibility]
+    paths: [".github/workflows/opec-source-feasibility.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Inspect OPEC official public distribution and EIA alternative without storing copyrighted archives
+        shell: bash
+        run: |
+          set +e
+          for url in \
+            "https://publications.opec.org/asb/Download" \
+            "https://publications.opec.org/ASSETS/assetdb/asb-2026.pdf" \
+            "https://api.eia.gov/bulk/INTL.zip" \
+            "https://www.eia.gov/international/data/" ; do
+              echo "OFFICIAL_URL $url"
+              curl -LIs --connect-timeout 12 --max-time 50 "$url" | \
+                grep -Ei '^HTTP/|^content-type:|^content-length:|^location:|^last-modified:|^content-disposition:' | tail -14
+          done
+          echo "EIA_ANONYMOUS_INTERNATIONAL_API"
+          curl -LsS --connect-timeout 10 --max-time 30 \
+            'https://api.eia.gov/v2/international/data/?frequency=monthly&data%5B0%5D=value&facets%5BactivityId%5D%5B%5D=1&facets%5BproductId%5D%5B%5D=57&facets%5BcountryRegionId%5D%5B%5D=WORL&facets%5Bunit%5D%5B%5D=TBPD&length=1' \
+             | head -c 1600
+          echo
