@@ -1,0 +1,18 @@
+name: MIMIT full original 47-quarter S04 evidence regression
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-original-47-quarter-s04.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/processed/2015_2026_full_source_s04_qa.json"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_full_history_qa.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-ledger:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python 01-data-collection/fuel-market/mimit-station-registry/test_full_history_qa.py
