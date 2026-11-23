@@ -22,12 +22,56 @@ jobs:
     timeout-minutes: 70
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 6
       matrix:
         include:
           - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2019, quarter: 1}
+          - {year: 2019, quarter: 2}
+          - {year: 2019, quarter: 3}
+          - {year: 2019, quarter: 4}
+          - {year: 2020, quarter: 1}
+          - {year: 2020, quarter: 2}
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+          - {year: 2021, quarter: 3}
+          - {year: 2021, quarter: 4}
+          - {year: 2022, quarter: 1}
+          - {year: 2022, quarter: 2}
+          - {year: 2022, quarter: 3}
           - {year: 2022, quarter: 4}
+          - {year: 2023, quarter: 1}
+          - {year: 2023, quarter: 2}
+          - {year: 2023, quarter: 3}
+          - {year: 2023, quarter: 4}
+          - {year: 2024, quarter: 1}
+          - {year: 2024, quarter: 2}
+          - {year: 2024, quarter: 3}
+          - {year: 2024, quarter: 4}
+          - {year: 2025, quarter: 1}
+          - {year: 2025, quarter: 2}
+          - {year: 2025, quarter: 3}
+          - {year: 2025, quarter: 4}
+          - {year: 2026, quarter: 1}
           - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
     env:
       GH_TOKEN: ${{ github.token }}
       YEAR: ${{ matrix.year }}

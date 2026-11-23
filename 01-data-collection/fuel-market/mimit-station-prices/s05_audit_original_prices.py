@@ -100,6 +100,13 @@ def audit(archive,expected_sha,qa_path,ledger):
       "bounded_examples":examples,"source_exception_ledger_sha256":digest(ledger),"original_archive_mutated":False}
     qa_path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print("MIMIT_PRICE_S05_SOURCE_QA",json.dumps({k:result[k] for k in ("source_archive","counts","quarantine_classes","distinct_fuel_labels","source_exception_ledger_sha256")},ensure_ascii=False))
+    if result["source_conflicts_require_review"]:
+        print("MIMIT_ORIGINAL_PRICE_CONFLICT_EXAMPLES",
+              json.dumps([{"source_day":p["day"],"source_csv_line":p["source_csv_line"],
+                           "first_csv_line":p.get("first_physical_csv_line"),
+                           "first_fields":p.get("first_original_fields")}
+                          for p in result["bounded_examples"].get("conflicting_original_station_fuel_mode",[])],
+                         ensure_ascii=False))
     return result
 if __name__=="__main__":
     p=argparse.ArgumentParser()
