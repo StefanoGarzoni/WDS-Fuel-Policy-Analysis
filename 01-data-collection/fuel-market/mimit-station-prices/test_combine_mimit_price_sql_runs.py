@@ -3,10 +3,15 @@ from pathlib import Path
 from test_aggregate_mimit_price_sql_evidence import FullOriginalSqlProofGateTests
 from combine_mimit_price_sql_runs import combine
 class OriginalSqlRecoveryEvidenceTests(unittest.TestCase):
+ def stage_provenance(self,qa,sql):
+    for d in sql.iterdir():
+      (d/"source_qa.json").write_text((qa/(d.name+"_s06.json")).read_text())
+
  def test_complete_original_shape_and_47_verified(self):
     with tempfile.TemporaryDirectory() as p:
       root=Path(p);source=root/"source";first=root/"first";out=root/"out";source.mkdir();first.mkdir()
       FullOriginalSqlProofGateTests().synthetic(source,first)
+      self.stage_provenance(source,first)
       result=combine(source,[("45190269813",first)],out)
       self.assertEqual(result["original_source_complete_verified_quarters"],47)
       self.assertEqual(result["all_SQL_original_source_observation_rows"],385935154)
@@ -15,6 +20,7 @@ class OriginalSqlRecoveryEvidenceTests(unittest.TestCase):
     with tempfile.TemporaryDirectory() as p:
       root=Path(p);qa=root/"source";a=root/"first";b=root/"recovery";out=root/"out";qa.mkdir();a.mkdir();b.mkdir()
       FullOriginalSqlProofGateTests().synthetic(qa,a)
+      self.stage_provenance(qa,a)
       dir=next(a.iterdir())
       recovery=b/dir.name;recovery.mkdir()
       for n in ("sql_full_original_quarter.json","source_qa.json"):
@@ -28,6 +34,7 @@ class OriginalSqlRecoveryEvidenceTests(unittest.TestCase):
     with tempfile.TemporaryDirectory() as p:
       root=Path(p);qa=root/"source";a=root/"first";out=root/"out";qa.mkdir();a.mkdir()
       FullOriginalSqlProofGateTests().synthetic(qa,a)
+      self.stage_provenance(qa,a)
       next(a.rglob("sql_full_original_quarter.json")).unlink()
       with self.assertRaisesRegex(ValueError,"Exactly 47"):combine(qa,[("45190269813",a)],out)
 if __name__=="__main__":unittest.main()
