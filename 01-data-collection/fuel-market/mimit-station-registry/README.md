@@ -15,7 +15,7 @@
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 
-**Lifecycle: S04 · Source profiling verified across the whole 2019–2025 research window; 19 extra quarter-pairs not profiled.** The original MIMIT [dual-feed verified manifest](../mimit-station-prices/manifest/github_release_assets.json) records all **47 quarterly anagrafica archives** (2015-Q1 through 2026-Q3), retained in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases) with exact SHA-256 and byte-size checks. The 47 price counterparts have distinct asset names. The original **2019–2025 research-window sources** have been fully profiled and matched to prices (28 quarter-pairs, 56 original files). The **19 extra quarters** from 2015–2018 and 2026 Q1–Q3 remain outside source-content profiling; no historic registry observations have been normalized or loaded into SQL. The database schema is defined and tested in disposable SQL Server with synthetic records only.
+**Lifecycle: S06 — all 47 original historical registry quarters (2015-Q1–2026-Q3) source-normalized and verified.** The original 47 anagrafica and 47 price TAR files remain SHA-256-pinned in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases). The [complete source S04 audit](processed/2015_2026_full_source_s04_qa.json), [47-quarter S05 recovery verification](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45156535194) and [47-quarter S06 normalization verification](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45156535165) reconcile 94,610,645 original registry rows into 94,609,790 canonical unique station-day rows plus 855 exact duplicate original records. All 30,008 structurally malformed source rows were recovered with controlled, source-traceable rules (0 quarantined). The 2015-Q1 [real SQL Server 2022 integration pilot](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45156434023) verified 1,720,343 real records, zero second-import inserts and rollback. **Full-history SQL S07–S08 and S09 are still pending**; the historical price dataset remains S04.
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -33,11 +33,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | --- | --- |
 | Source ID | `FUEL_MARKET__MIMIT_STATION_REGISTRY` — [central source catalog](../../database/source_catalog.csv) |
 | SQL destination | `wds.stations` + `wds.station_registry_snapshots` — **DDL defined and synthetic CI-tested** |
-| Natural record key | source, station ID and record-validity interval |
+| Natural record key | source ID + actual daily snapshot date + station ID; no invented validity periods |
 | Data fields | station ID, locality and coordinates, brand, road type and metadata-validity date. |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
-| Database state | **DDL tested on an isolated SQL Server with synthetic records; real-source rows not loaded**; [ER inventory](../../database/ER.md) |
+| Database state | Real 2015-Q1 source verified in disposable SQL Server 2022 (1,720,343 rows), complete 47-quarter SQL proof still pending; [ER inventory](../../database/ER.md) |
 
 Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
 
@@ -85,11 +85,11 @@ The registry sample includes **1,120 station-day rows** with invalid/missing coo
 
 [Core study QA](processed/2019_2025_research_window_source_QA.json) reconciles all 28 source pairs against GitHub Release SHA-256s and seven annual summaries. **58,441,161** original registry CSV lines were encountered; **58,428,233** have the expected column count and numeric station ID. Exactly **12,928** original lines have malformed CSV field counts (not repaired); these occur in 2022 (**4,067**), 2023 (**6,669**), 2024 (**1,462**) and 2025 (**730**). Source-forensic reports retain affected original dates, line numbers and a bounded number of examples.
 
-Common [malformed anagrafica examples](processed/2022_Q2_anagrafica_original_forensics.json) include unescaped semicolons inside the original `Indirizzo` text (notably the HTML entity `&#039;`); other cases insert an extra empty field. **No heuristic merge or silent deletion has been certified.** These rows need explicit S05 parsing-repair policy with regression tests and exact source lineage before their attributes can be SQL-loaded.
+Common [malformed anagrafica examples](processed/2022_Q2_anagrafica_original_forensics.json) include unescaped semicolons inside the original `Indirizzo` text (notably the HTML entity `&#039;`); other cases insert an extra empty field. All these source-width defects were subsequently recovered by auditable [S05 rules](s05_validate_recovery.py), checked against the original SHA-pinned archives over all 47 quarters. No original TAR was rewritten; extra empty-field corrections are recorded in the source anomaly ledger.
 
-The price-to-station exact-day match rate across **239,893,681** parseable price observations is **99.70547%**; **706,554** price rows have no same-day registry. They remain in the source-aware LEFT JOIN with missing geographic attributes. There are **19 extra quarter-pairs not yet profiled** beyond the central 2019–2025 study. The registry table definitions and view are DDL-tested with synthetic observations only; **no real source SQL import exists yet**.
+The price-to-station exact-day match rate across **239,893,681** parseable price observations is **99.70547%**; **706,554** price rows have no same-day registry. They remain in the source-aware LEFT JOIN with missing geographic attributes. The additional **19 quarter-pairs are now also fully source-profiled and normalized** (47/47 historical quarters). A real-source SQL Server 2015-Q1 pilot passed; full 47-quarter SQL proof remains pending.
 
-## Normalized SQL mapping (S04 design; no real source rows loaded)
+## Normalized SQL mapping (S06 source-proven; full SQL pending)
 
 | Original field | Canonical destination |
 | --- | --- |
