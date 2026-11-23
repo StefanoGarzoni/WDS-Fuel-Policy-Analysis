@@ -1,16 +1,20 @@
-# Original MIMIT daily 08:00 CSV snapshots — awaiting first-party files
+# MIMIT original live daily source snapshot, immutable
 
-This folder exists so the project owner can upload the **unmodified original files directly downloaded from MIMIT**. Do not transform, open/resave in Excel, change encoding, rename columns, or normalize delimiters before storing original CSV bytes.
+**Uploaded and audited successfully** for both original files on reference/extraction date **2026-11-22**. Source bytes are not normalized or corrected here.
 
-Official live source page:
-https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+| File | SHA-256 (original uploaded bytes) |
+| --- | --- |
+| `prezzo_alle_8.csv` | `45bf4e59513f52e2cd2faf6e2c2f1cce9ecba7522ab6dd667a2eb4fc4f87664c` |
+| `anagrafica_impianti_attivi.csv` | `88aa720926d15ba0734ea67f5efb198c17ab2b3a250da3393b7f9ee90048514e` |
 
-Official source downloads:
-- [prezzo_alle_8.csv](https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv)
-- [anagrafica_impianti_attivi.csv](https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv)
+Official primary data page: https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 
-Upload both under this `raw/` directory on **branch `work/mimit-daily-current-s09`**, using original filenames. Once present, record each exact byte SHA-256, extract the dates from the *file content* (`Estrazione del YYYY-MM-DD`, which can precede the acquisition date), freeze the source vintage without mutating original bytes, then run S04–S09.
+Source download endpoints:
+- https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv
+- https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv
 
-**As of 2026-11-23 this source is BLOCKED at S02:** direct HTTPS download failed in [official probe #45135484757](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45135484757) after five connection timeouts. Independent official host probe [#45135849590](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45135849590) also could not connect. Do not treat a third-party mirror as first-party original or claim S09 until source authenticity and real SQL tests succeed.
+**Actual provenance:** originals manually acquired and uploaded by the repository owner because the ministerial HTTPS downloads timed out from GitHub Actions. The 2026-11-22 original dates, official-source file shape and exact uploaded byte fingerprints were checked by CI, but a second independent HTTPS re-download was unavailable. [Full certification and restrictions](../CERTIFICATION.md).
 
-The separate 2015–2026 historical MIMIT quarterly price/registry archives remain distinct S04 datasets. Certifying a live single daily source vintage **does not certify** that full historical period.
+**Do not overwrite the 2026-11-22 originals.** For new daily acquisitions, preserve each separate two-file original pair in a **dated subdirectory** under `raw/vintages/YYYY-MM-DD/` based on the source's first-line `Estrazione del YYYY-MM-DD`, with SHA-256, UTC acquisition timestamp and official direct URLs logged. Re-downloads of the *same* source-extraction date with differing hashes must be quarantined as revisions and never silently replace certified bytes. The historical 2015–2026 quarterly MIMIT originals already exist in GitHub Releases and are managed separately.
+
+This current feed is *not* a bulk historical source. Completing one daily S09 version cannot fill missing days or certify the separate full historical price/registry datasets.
