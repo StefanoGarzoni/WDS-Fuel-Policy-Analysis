@@ -1,0 +1,349 @@
+{
+  "source_id": "FUEL_MARKET__REFINERY_CAPACITY",
+  "original_publisher": "United Nations Statistics Division (UNdata EDATA)",
+  "primary_source_query": "https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv",
+  "original_raw_zip_sha256": "2cbe427064dc46dba5f48d367d41df49cf0c95b5a1f10b7c00e73c3a1b447aa1",
+  "original_member_sha256": "fe537c06d04975329601d5953f551d47ef84145e19f45119ddd7009f5cc76555",
+  "original_member_filename": "UNdata_Export_20261123_093156431.csv",
+  "source_snapshot_retrieved_utc": "2026-11-23T09:31:57.149686+00:00",
+  "original_variable": "Crude petroleum - refinery capacity",
+  "original_unit": "Metric tons,  thousand",
+  "original_temporal_frequency": "annual",
+  "source_start_year": 1990,
+  "source_latest_year": 2024,
+  "source_latest_year_partial": true,
+  "original_country_area_names": 146,
+  "source_row_counts": {
+    "source_estimated_observations": 685,
+    "source_explicit_numeric_zeros": 10,
+    "source_numeric_observations": 4045,
+    "source_observations": 4045
+  },
+  "original_quantity_min_text": "0",
+  "original_quantity_max_text": "981700",
+  "original_year_counts": [
+    {
+      "year": 1990,
+      "observations": 114
+    },
+    {
+      "year": 1991,
+      "observations": 113
+    },
+    {
+      "year": 1992,
+      "observations": 125
+    },
+    {
+      "year": 1993,
+      "observations": 124
+    },
+    {
+      "year": 1994,
+      "observations": 123
+    },
+    {
+      "year": 1995,
+      "observations": 123
+    },
+    {
+      "year": 1996,
+      "observations": 124
+    },
+    {
+      "year": 1997,
+      "observations": 125
+    },
+    {
+      "year": 1998,
+      "observations": 123
+    },
+    {
+      "year": 1999,
+      "observations": 122
+    },
+    {
+      "year": 2000,
+      "observations": 122
+    },
+    {
+      "year": 2001,
+      "observations": 122
+    },
+    {
+      "year": 2002,
+      "observations": 122
+    },
+    {
+      "year": 2003,
+      "observations": 119
+    },
+    {
+      "year": 2004,
+      "observations": 118
+    },
+    {
+      "year": 2005,
+      "observations": 116
+    },
+    {
+      "year": 2006,
+      "observations": 116
+    },
+    {
+      "year": 2007,
+      "observations": 115
+    },
+    {
+      "year": 2008,
+      "observations": 115
+    },
+    {
+      "year": 2009,
+      "observations": 117
+    },
+    {
+      "year": 2010,
+      "observations": 118
+    },
+    {
+      "year": 2011,
+      "observations": 119
+    },
+    {
+      "year": 2012,
+      "observations": 118
+    },
+    {
+      "year": 2013,
+      "observations": 117
+    },
+    {
+      "year": 2014,
+      "observations": 117
+    },
+    {
+      "year": 2015,
+      "observations": 116
+    },
+    {
+      "year": 2016,
+      "observations": 115
+    },
+    {
+      "year": 2017,
+      "observations": 115
+    },
+    {
+      "year": 2018,
+      "observations": 115
+    },
+    {
+      "year": 2019,
+      "observations": 115
+    },
+    {
+      "year": 2020,
+      "observations": 114
+    },
+    {
+      "year": 2021,
+      "observations": 115
+    },
+    {
+      "year": 2022,
+      "observations": 114
+    },
+    {
+      "year": 2023,
+      "observations": 112
+    },
+    {
+      "year": 2024,
+      "observations": 27
+    }
+  ],
+  "original_country_or_area_counts": {
+    "Afghanistan": 14,
+    "Albania": 35,
+    "Algeria": 34,
+    "Angola": 34,
+    "Antigua and Barbuda": 13,
+    "Argentina": 35,
+    "Aruba": 29,
+    "Australia": 34,
+    "Austria": 34,
+    "Azerbaijan": 32,
+    "Bahrain": 35,
+    "Bangladesh": 34,
+    "Barbados": 8,
+    "Belarus": 32,
+    "Belgium": 34,
+    "Bolivia (Plur. State of)": 35,
+    "Bosnia and Herzegovina": 24,
+    "Brazil": 35,
+    "Brunei Darussalam": 34,
+    "Bulgaria": 34,
+    "Cameroon": 35,
+    "Canada": 34,
+    "Chad": 14,
+    "Chile": 35,
+    "China": 34,
+    "Colombia": 34,
+    "Congo": 34,
+    "Costa Rica": 22,
+    "Croatia": 32,
+    "Cuba": 34,
+    "Curaçao": 12,
+    "Cyprus": 15,
+    "Czechia": 32,
+    "Czechoslovakia (former)": 2,
+    "Côte d'Ivoire": 34,
+    "Dem. Rep. of the Congo": 17,
+    "Denmark": 34,
+    "Dominican Republic": 34,
+    "Ecuador": 34,
+    "Egypt": 34,
+    "El Salvador": 23,
+    "Eritrea": 5,
+    "Ethiopia, incl. Eritrea": 4,
+    "Finland": 34,
+    "France": 35,
+    "Gabon": 34,
+    "Georgia": 32,
+    "German Dem. R. (former)": 1,
+    "Germany": 33,
+    "Germany, Fed. R. (former)": 1,
+    "Ghana": 35,
+    "Greece": 34,
+    "Guatemala": 34,
+    "Honduras": 10,
+    "Hungary": 34,
+    "India": 34,
+    "Indonesia": 35,
+    "Iran (Islamic Rep. of)": 35,
+    "Iraq": 35,
+    "Ireland": 34,
+    "Israel": 34,
+    "Italy": 34,
+    "Jamaica": 35,
+    "Japan": 34,
+    "Jordan": 34,
+    "Kazakhstan": 33,
+    "Kenya": 25,
+    "Korea, Dem.Ppl's.Rep.": 34,
+    "Korea, Republic of": 34,
+    "Kuwait": 34,
+    "Kyrgyzstan": 28,
+    "Lebanon": 13,
+    "Libya": 34,
+    "Lithuania": 32,
+    "Madagascar": 15,
+    "Malaysia": 34,
+    "Martinique": 21,
+    "Mauritania": 8,
+    "Mexico": 35,
+    "Morocco": 34,
+    "Mozambique": 14,
+    "Myanmar": 34,
+    "Neth. Antilles (former)": 22,
+    "Netherlands (Kingd. of the)": 34,
+    "New Zealand": 34,
+    "Nicaragua": 34,
+    "Niger": 14,
+    "Nigeria": 34,
+    "North Macedonia": 28,
+    "Norway": 34,
+    "Oman": 35,
+    "Other Asia": 34,
+    "Pakistan": 34,
+    "Panama": 13,
+    "Papua New Guinea": 34,
+    "Paraguay": 35,
+    "Peru": 34,
+    "Philippines": 34,
+    "Poland": 34,
+    "Portugal": 34,
+    "Qatar": 34,
+    "Republic of Moldova": 15,
+    "Romania": 34,
+    "Russian Federation": 32,
+    "Saudi Arabia": 34,
+    "Senegal": 34,
+    "Serbia": 19,
+    "Serbia and Montenegro": 13,
+    "Sierra Leone": 35,
+    "Singapore": 34,
+    "Slovakia": 32,
+    "Slovenia": 30,
+    "Somalia": 10,
+    "South Africa": 34,
+    "South Sudan": 2,
+    "Spain": 34,
+    "Sri Lanka": 34,
+    "Sudan": 12,
+    "Sudan (former)": 22,
+    "Suriname": 27,
+    "Sweden": 34,
+    "Switzerland": 34,
+    "Syrian Arab Republic": 34,
+    "Tajikistan": 33,
+    "Thailand": 35,
+    "Togo": 3,
+    "Trinidad and Tobago": 34,
+    "Tunisia": 34,
+    "Turkmenistan": 32,
+    "Türkiye": 34,
+    "USSR (former)": 2,
+    "Ukraine": 31,
+    "United Arab Emirates": 34,
+    "United Kingdom": 34,
+    "United Rep. of Tanzania": 26,
+    "United States": 35,
+    "Uruguay": 35,
+    "Uzbekistan": 32,
+    "Venezuela (Bolivar. Rep.)": 34,
+    "Viet Nam": 15,
+    "Yemen": 34,
+    "Yemen Arab Rep. (former)": 1,
+    "Yemen, Dem. (former)": 1,
+    "Yugoslavia, SFR (former)": 2,
+    "Zambia": 34,
+    "Zimbabwe": 2
+  },
+  "footnote_first_column_original_values": {
+    "": 3360,
+    "1": 685
+  },
+  "footnote_second_column_original_values": {
+    "": 3360,
+    "1": 685
+  },
+  "original_footer": [
+    {
+      "original_csv_row": 4047,
+      "source_cells": []
+    },
+    {
+      "original_csv_row": 4048,
+      "source_cells": [
+        "fnSeqID",
+        "Footnote"
+      ]
+    },
+    {
+      "original_csv_row": 4049,
+      "source_cells": [
+        "1",
+        "Estimate"
+      ]
+    }
+  ],
+  "original_non_numeric_examples": [],
+  "no_pre_1990_years_in_UNdata_EDATA_export": true,
+  "source_is_not_refinery_site_locations_or_biorefinery_counts": true,
+  "legacy_concawe_extracted_text_not_verified_or_used": true,
+  "unrelated_EV_charging_workbook_not_used": true,
+  "source_original_zip_mutated": false,
+  "certification": "S06 complete; SQL integration required for S09"
+}

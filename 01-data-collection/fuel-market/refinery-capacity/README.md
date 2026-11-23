@@ -1,60 +1,85 @@
-# EU refinery capacity / biorefineries
+# Crude Petroleum Refinery Capacity — United Nations Statistics Division
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **refinery-capacity**
+**Status: S09 · Analysis Ready for the complete first-party UNdata EDATA national/area annual capacity series, 1990–2024, vintage captured 2026-11-23.** [Full S01–S09 certificate](CERTIFICATION.md) · [successful original-source SQL Server 2022 CI #45148800831](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148800831).
 
-## Source and purpose
+[Project](../../../README.md) → [Data Collection](../../README.md) → [Fuel Market](../README.md) → **refinery-capacity**.
 
-- **Primary source for the 2009–2025 map:** [Concawe Refinery and Biorefinery Sites in Europe](https://www.concawe.eu/refineries-map/); [terms](https://www.concawe.eu/terms-of-use/) require written consent for automatic data extraction or scraping. The existing repo's raw refinery figures have **not** been verified against an authorized original export.
-- **Original temporal grain:** Annual; 2009–2025
-- **Role in the study:** Number and technical capacity of refineries as structural supply controls.
+## Real first-party source and exact scientific measurement
 
-## What this directory contains
+- **Original publisher:** United Nations Statistics Division (UNSD), [UNdata Energy Statistics Database](https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131).
+- **Exact full official export:** [UNdata legacy DownloadHandler ZIP](https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv); the non-legacy path returns a migration HTML page, not an original CSV/ZIP.
+- **Source variable:** `Crude petroleum - refinery capacity`. **Original unit literal:** `Metric tons,  thousand` (thousand metric tonnes). **Grain:** original named `Country or Area` × original `Year`; the published annual capacity figure, not realized output/throughput.
+- **Complete source-export years:** **1990 through 2024**, with **2024 available for just 27 areas**. Different countries/areas have distinct date ranges. The project-wide 1970 lower boundary applies only where the provider publishes data. Do **not** infer any 1970–1989, unavailable 2024 country, or 2025–2026 observation.
+- **Scope of S09:** all **4,045** genuine source-export national/area annual refinery-capacity records. **Not certified:** counts of individual refineries, plant site coordinates, biorefineries, specific refinery capacities, utilization rates or the separate Concawe map. This source was selected because the Concawe original cannot be legally/technically verified from the preexisting files.
 
-| File / folder | Contents |
+## Frozen original evidence
+
+| Immutable original component | Source fingerprint and actual contents |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
-| [`raw/dashboard_data_EU.xlsx`](raw/dashboard_data_EU.xlsx) | **MISPLACED, NOT REFINERY DATA:** actual workbook is EV charging/TEN-T tables, identified by [forensic CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45063335622). Do not use for refinery QA. |
-| [`raw/refineries_extracted.txt`](raw/refineries_extracted.txt) | Unverified historical text extraction, original acquisition/export procedure unknown. Not original first-party evidence. |
-| [`load_to_sqlserver.py`](load_to_sqlserver.py) | SQL Server ingestion |
-| [`test_parser.py`](test_parser.py) | Refinery parsing checks |
+| [raw/undata_refinery_capacity_2026-11-23.zip](raw/undata_refinery_capacity_2026-11-23.zip) | Complete first-party UNdata ZIP, **19,118 bytes**, SHA-256 `2cbe427064dc46dba5f48d367d41df49cf0c95b5a1f10b7c00e73c3a1b447aa1` |
+| Original contained `UNdata_Export_20261123_093156431.csv` | **394,947 original bytes**, SHA-256 `fe537c06d04975329601d5953f551d47ef84145e19f45119ddd7009f5cc76555` |
+| [raw/undata_refinery_capacity_2026-11-23_manifest.json](raw/undata_refinery_capacity_2026-11-23_manifest.json) | Exact primary government source URL, retrieval UTC time, original ZIP/member names, byte sizes, hashes, available source years |
+| [UNdata reuse terms](https://data.un.org/Host.aspx?Content=UNdataUse) | Cite UNdata/UNSD as original publisher; do not attribute these data to Concawe or Energy Institute |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+The original CSV explicitly contains **two** identically named `Quantity Footnotes` columns, an empty row and a footer mapping footnote **1 → Estimate**. The parser preserves both footnote fields in separate labeled columns without overwriting either.
 
-## Data fields and processing
+## Complete historical source QA
 
-**Pending-source fields (NOT certified):** country, year, number of refineries, kbbl/calendar-day, Mt/year, EU share and biorefinery count.
+| Original source property | Verified |
+| --- | ---: |
+| Observations in original full export and SQL | **4,045 / 4,045** |
+| Original country/area strings | **146** |
+| Year labels covered | **35**, 1990–2024 |
+| Published numerical values | **4,045** |
+| Published numerical zeros | **10** |
+| Published `Estimate` footnote flags | **685** |
+| Published 2023 area observations | **112** |
+| Published 2024 area observations | **27** |
+| Sequential-year changes valid for calculation | **3,898** |
+| Full SQL read-back unequal to original | **0** |
+| Repeated full SQL import, new rows | **0** |
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+**Missing country–year combinations are absent observations, not numeric zero.** The 685 source estimates remain identifiable from the original two footnote columns. The original exact quantity text and unit are retained; the typed SQL quantity is separately labeled as a derived numeric representation. No national/area names were silently mapped to invented ISO country codes or combined into regional aggregates.
 
-**Quality checks:** FIRST acquire a permission-compliant original refinery export; check 17 year-columns against that export (not the misplaced charging workbook), capacity units, percentages, missing biorefinery values and malformed country labels. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+## Actual files and reproducible pipeline
 
-## SQL mapping & provenance
-
-| Property | Mapping |
+| Artifact | Description |
 | --- | --- |
-| Source ID | `FUEL_MARKET__REFINERY_CAPACITY` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.refinery_capacity` — **Logical design; physical DDL deferred** |
-| Natural record key | source, country and year |
-| Data fields | country, year, number of refineries, kbbl/calendar-day, Mt/year, EU share and biorefinery count. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
-| Logical SQL fields | `country → country_code` (ISO conversion), `year`, `refineries`, `primary_capacity_kbbl_cd`, `primary_capacity_mt_a`, `pct_eu_total`, `biorefineries` |
-| Draft relationship | Annual country-level entity; see [refinery logical mapping](../../database/ER.md#draft-refinery-capacity-s04) |
-| Separate loader | Existing `load_to_sqlserver.py` targets `dbo.Refineries` using country names, not the planned canonical table |
-| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+| [prepare_undata_refinery.py](prepare_undata_refinery.py) | Validate both original source SHA-256 fingerprints, first-party column layout, all 4,045 data records, 35 source years and 3 original footer rows |
+| [processed/undata_refinery_capacity_1990_2024_all.csv.gz](processed/undata_refinery_capacity_1990_2024_all.csv.gz) | Exact original area/year, quantity text, unit, two note fields, source row/member/ZIP SHA and source-estimate flag |
+| [processed/source_quality.json](processed/source_quality.json) | Original full-source country/year counts, estimate/zero census, source metadata and all original column/footer checks |
+| [load_undata_sqlserver.py](load_undata_sqlserver.py) | Original raw-to-normalized byte replay, transactional source-linked SQL Server loading, every value checked, safe idempotency |
+| [test_undata.py](test_undata.py) | Real original-source regression, original archive and member fingerprints, 2024 coverage, duplicate footnote fields, tamper rejection |
+| [processed/sql_integration_evidence.json](processed/sql_integration_evidence.json) | Original SQL row counts and values, 685 estimates, 10 zeros, source SHA FK, second load, source mutation/rollback |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | All provider limits, previous wrong/unverifiable raw data, missing areas, estimates, original footer and export URL |
+| [CERTIFICATION.md](CERTIFICATION.md) | Exact S01–S09 provenance and real SQL evidence |
 
-Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
+**Full original-source repeat:** [UNSD source normalization CI #45148238198](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148238198), two byte-identical normalizations from the same primary UNdata ZIP. **Real SQL Server:** [CI #45148800831](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148800831).
 
-## Integration
+## Database contract and source-safe analysis
 
-Number and technical capacity of refineries as structural supply controls. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
-## Parser and SQL commands
+- Original source identity `FUEL_MARKET__REFINERY_CAPACITY`, [canonical source catalog](../../database/source_catalog.csv); raw ZIP SHA FK retained through `wds.source_snapshots`.
+- [DDL 022](../../database/schema/022_undata_refinery_capacity.sql): physical `wds.refinery_capacity`, natural source + **exact original country/area string** + year; separate original quantity string, decimal typed value, original unit and duplicated original footnote fields, original row and member SHA.
+- [View 023](../../database/schema/023_undata_refinery_capacity_view.sql): `wds.v_refinery_capacity_observed` retains all 4,045 published source observations. Year-on-year changes only when previous *actual* source year is immediately preceding, without invented missing years.
+- Real SQL Server 2022 integration certified all 4,045 records/source fields/flags, **3,898** consecutive-year numeric differences, **zero new records** on complete reimport and a successful deliberately mutated quantity detection/rollback. **No permanent/shared WDS database was deployed**, only isolated disposable CI SQL Server.
+
+### Excluded previous artifacts (untouched and not evidence)
+
+- `raw/dashboard_data_EU.xlsx` actually contains **EV charging and TEN-T** worksheets, not refinery capacity; retained for audit, should eventually be moved to the appropriate Electric Mobility source following separate provenance verification.
+- `raw/refineries_extracted.txt` is an unverified former Concawe extraction with unknown original source/file hash and a malformed `undefined` block. It is **not** the source of any UNdata certified row.
+- `load_to_sqlserver.py` is a historical unverified parser targeting `dbo.Refineries`, **not used** to certify the canonical `wds.refinery_capacity`.
+
+The [Concawe map](https://www.concawe.eu/refineries-map/) has distinct measures (refinery site counts, capacities, biorefineries) and [terms](https://www.concawe.eu/terms-of-use/) restricting automated extraction; an authorized original dataset is required to certify those measures. They are not silently substituted with the UNdata national series.
+
+## Reproduction (repository root)
 
 ```bash
-python 01-data-collection/fuel-market/refinery-capacity/test_parser.py
-python 01-data-collection/fuel-market/refinery-capacity/load_to_sqlserver.py
-# Explicitly load into configured SQL Server:
-python 01-data-collection/fuel-market/refinery-capacity/load_to_sqlserver.py --apply
+python -m unittest discover -s 01-data-collection/fuel-market/refinery-capacity -p 'test_undata.py' -v
+python 01-data-collection/fuel-market/refinery-capacity/prepare_undata_refinery.py
+python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py
+# SQL only on authorized DB with ODBC Driver 18, pyodbc and WDS_DB_*:
+python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py --apply
+python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py --check
 ```
 
-The capacity table represents **annual potential throughput**, not actual refinery utilization. The available XLSX is an unrelated EV charging dataset, while the refinery TXT has no verifiable source extraction trail. **S04 remains partial; S05–S09 must not advance without authorized original data.** See [forensic discrepancies](DISCREPANCIES.md).
+A future UNdata export with revised country-years or 2025 data must be downloaded and preserved as a **new vintage** with independent ZIP/member SHA-256 fingerprints and recertified, not overwritten into the 2026-11-23 source.

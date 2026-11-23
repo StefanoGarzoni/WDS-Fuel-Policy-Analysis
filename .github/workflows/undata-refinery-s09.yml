@@ -1,0 +1,173 @@
+name: UN Statistics 1990–2024 refinery full source real SQL S09
+on:
+  push:
+    branches: [work/refinery-capacity-undata-s09]
+    paths:
+      - ".github/workflows/undata-refinery-s09.yml"
+      - "01-data-collection/fuel-market/refinery-capacity/prepare_undata_refinery.py"
+      - "01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py"
+      - "01-data-collection/fuel-market/refinery-capacity/test_undata.py"
+      - "01-data-collection/database/schema/022_undata_refinery_capacity.sql"
+      - "01-data-collection/database/schema/023_undata_refinery_capacity_view.sql"
+  workflow_dispatch:
+concurrency:
+  group: undata-refinery-s09-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  original-source-real-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Check complete UNdata source from original government ZIP, SHA, footnotes and exact replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m unittest discover \
+            -s 01-data-collection/fuel-market/refinery-capacity -p 'test_undata.py' -v
+          python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py
+      - name: Install SQL Server ODBC driver 18
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Start isolated Microsoft SQL Server 2022
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-undata-refinery --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Create disposable SQL database
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          conn_str=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;"
+                "DATABASE=master;UID=sa;"
+                f"PWD={os.environ['WDS_DB_PASSWORD']};Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(60):
+              try:
+                  db=pyodbc.connect(conn_str,autocommit=True,timeout=3)
+                  if db.execute("SELECT DB_ID('WDS_Integration_Test')").fetchone()[0] is None:
+                      db.execute("CREATE DATABASE WDS_Integration_Test")
+                  db.close()
+                  print("UNSD_REFINERY_SQL_READY")
+                  break
+              except pyodbc.Error:
+                  if i==59:raise
+                  time.sleep(3)
+          PY
+      - name: Apply first-party 4045 original UNSD rows into canonical SQL tables and read back each field
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py \
+            --apply --evidence /tmp/undata-first.json
+      - name: Repeat full SQL original source load and confirm zero additional rows
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py \
+            --apply --evidence /tmp/undata-second.json
+          python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py --check
+      - name: Detect deliberate SQL corruption and rollback; write S09 machine-readable proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json,os,sys
+          from pathlib import Path
+          sys.path.insert(0,"01-data-collection/fuel-market/refinery-capacity")
+          from load_undata_sqlserver import connect,verify,source_facts,replay_original,SOURCE_ID
+          root=Path("01-data-collection/fuel-market/refinery-capacity")
+          man,qa=replay_original();source=source_facts()
+          first=json.loads(Path("/tmp/undata-first.json").read_text())
+          second=json.loads(Path("/tmp/undata-second.json").read_text())
+          assert first["inserted_source_rows"]==4045
+          assert second["inserted_source_rows"]==0
+          db=connect()
+          try:
+              cur=db.cursor()
+              cur.execute("""UPDATE TOP(1) wds.refinery_capacity
+                 SET quantity_original_text='9999999999'
+                 WHERE source_id=? AND estimated_source_flag=1""",SOURCE_ID)
+              assert cur.rowcount==1
+              try:
+                  verify(cur,source,man,qa)
+              except ValueError as exc:
+                  assert "corruption" in str(exc),str(exc)
+                  print("UNSD_REFINERY_MUTATION_DETECTED",str(exc))
+              else:raise AssertionError("UN first-party original data mutation not detected")
+              finally:db.rollback()
+              good=verify(db.cursor(),source,man,qa)
+              evidence={
+                **good,
+                "certification":"S09 · Analysis Ready for original UNSD country/year annual crude petroleum refinery capacity, 1990–2024",
+                "s09_ci_run_id":int(os.environ["GITHUB_RUN_ID"]),
+                "original_source_date":"2026-11-23",
+                "source_country_years_1990_through_2024":True,
+                "original_zip_sha256":man["raw_zip_sha256"],
+                "original_member_sha256":man["original_csv_member_sha256"],
+                "original_country_area_names":qa["original_country_area_names"],
+                "historical_Concawe_refineries_site_count_certified":False,
+                "source_2024_partial":True,
+                "first_full_load_inserted_rows":first["inserted_source_rows"],
+                "second_full_load_inserted_rows":second["inserted_source_rows"],
+                "deliberate_original_quantity_change_caught_and_rolled_back":True,
+                "original_source_rows_all_verified_exactly":True,
+                "persistent_project_database_deployed":False
+              }
+              (root/"processed/sql_integration_evidence.json").write_text(json.dumps(evidence,indent=2)+"\n")
+              print("UNSD_REFINERY_REAL_DATA_S09",json.dumps(evidence))
+          finally:db.close()
+          PY
+      - name: Publish validated real SQL evidence in Git working branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/refinery-capacity/processed/sql_integration_evidence.json
+          if git diff --cached --quiet; then
+            echo "SQL proof unchanged"
+          else
+            git commit -m "data(refinery): certify all original UNSD 1990–2024 annual country capacities in real SQL"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: undata-refinery-original-country-capacity-s09-proof
+          path: |
+            /tmp/undata-first.json
+            /tmp/undata-second.json
+            01-data-collection/fuel-market/refinery-capacity/processed/sql_integration_evidence.json
+          retention-days: 30
+      - name: SQL Server diagnostics
+        if: failure()
+        run: docker logs --tail 70 wds-undata-refinery || true

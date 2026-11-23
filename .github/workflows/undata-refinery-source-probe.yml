@@ -1,0 +1,72 @@
+name: UN Statistics original refinery capacity full-history acquisition probe
+on:
+  push:
+    branches: [work/refinery-capacity-undata-s09]
+    paths: [".github/workflows/undata-refinery-source-probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Download unfiltered official UNdata EDATA crude refinery capacity as original ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          url='https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv'
+          echo "ORIGINAL_UNDATA_URL=$url"
+          curl -fLSs --retry 3 --retry-delay 2 --retry-all-errors --connect-timeout 20 \
+            --max-time 180 "$url" -o /tmp/undata-original.zip
+          file /tmp/undata-original.zip
+          wc -c /tmp/undata-original.zip
+          sha256sum /tmp/undata-original.zip
+          python - <<'PY'
+          import io,zipfile,csv,hashlib,collections
+          from pathlib import Path
+          p=Path("/tmp/undata-original.zip")
+          if not zipfile.is_zipfile(p):
+              print("INVALID_SOURCE_HTML",p.read_text(errors="replace")[:5000])
+              exit(0) # preserve diagnostic, continue to independent official endpoints
+          with zipfile.ZipFile(p) as z:
+              print("ORIGINAL_MEMBERS",[(i.filename,i.file_size) for i in z.infolist()])
+              for name in z.namelist():
+                  raw=z.read(name)
+                  print("MEMBER_SHA",name,hashlib.sha256(raw).hexdigest())
+                  text=raw.decode('utf-8-sig',errors='replace')
+                  print("UTF8_BAD_MARKERS",text.count('\ufffd'))
+                  print("FIRST_10_LINES",repr(text.splitlines()[:10])[:3000])
+                  print("LAST_5_LINES",repr(text.splitlines()[-5:])[:1800])
+                  reader=csv.reader(io.StringIO(text))
+                  head=next(reader)
+                  counts=collections.Counter()
+                  samples=[]
+                  for i,row in enumerate(reader,2):
+                      counts[('width',len(row))]+=1
+                      counts[('year',row[2] if len(row)>2 else "short")]+=1
+                      if len(samples)<5:samples.append(row)
+                  print("HEADERS",repr(head))
+                  print("ROWS_AND_WIDTH",sum(v for k,v in counts.items() if k[0]=='width'),{str(k):v for k,v in counts.items() if k[0]=='width'})
+                  print("FIRST_FIVE_OBSERVATIONS",repr(samples)[:2500])
+                  print("YEAR_CENSUS",sorted((k[1],v) for k,v in counts.items() if k[0]=='year'))
+          PY
+
+      - name: Compare legacy UNdata and first-party SDMX exported endpoints
+        shell: bash
+        run: |
+          set +e
+          for url in \
+            'https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131' \
+            'https://data.un.org/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131' \
+            'https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv' \
+            'https://data.un.org/ws/rest/dataflow' \
+            'https://data.un.org/ws/rest/v2/dataflow'; do
+             echo "OFFICIAL_UN_URL=$url"
+             curl -Ls --connect-timeout 10 --max-time 20 \
+               -w "OFFICIAL_UN_RESPONSE %{http_code} type=%{content_type} size=%{size_download} redirected_to=%{url_effective}\n" \
+               -o /tmp/undata-probe "$url"
+             file /tmp/undata-probe
+             head -c 120 /tmp/undata-probe | tr '\n' ' '
+             echo
+          done

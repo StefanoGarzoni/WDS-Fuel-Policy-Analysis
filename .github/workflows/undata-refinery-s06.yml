@@ -1,0 +1,44 @@
+name: UNSD 1990–2024 refinery original full source deterministic S06
+on:
+  push:
+    branches: [work/refinery-capacity-undata-s09]
+    paths:
+      - ".github/workflows/undata-refinery-s06.yml"
+      - "01-data-collection/fuel-market/refinery-capacity/prepare_undata_refinery.py"
+      - "01-data-collection/fuel-market/refinery-capacity/raw/undata_refinery_capacity_2026-11-23*"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  full-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - name: Complete original United Nations first-party ZIP and data manifest SHA checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python 01-data-collection/fuel-market/refinery-capacity/prepare_undata_refinery.py
+          python 01-data-collection/fuel-market/refinery-capacity/prepare_undata_refinery.py \
+            --output /tmp/undata-refinery-duplicate
+          for file in 01-data-collection/fuel-market/refinery-capacity/processed/undata_refinery_capacity_1990_2024_all.csv.gz \
+                      01-data-collection/fuel-market/refinery-capacity/processed/source_quality.json; do
+            cmp "$file" "/tmp/undata-refinery-duplicate/$(basename "$file")"
+          done
+          sha256sum 01-data-collection/fuel-market/refinery-capacity/processed/*
+      - name: Preserve complete normalized original source and QA after byte-identical replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 01-data-collection/fuel-market/refinery-capacity/processed/source_quality.json
+          git add 01-data-collection/fuel-market/refinery-capacity/processed/undata_refinery_capacity_1990_2024_all.csv.gz
+          if git diff --cached --quiet; then echo "No new source changes"; else
+            git commit -m "data(refinery): normalize every original UNSD country-year capacity and footnote 1990–2024"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          fi
