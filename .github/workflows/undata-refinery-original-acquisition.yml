@@ -1,0 +1,84 @@
+name: Freeze original UN Statistics Division refinery capacities 1990-2024
+on:
+  push:
+    branches: [work/refinery-capacity-undata-s09]
+    paths: [".github/workflows/undata-refinery-original-acquisition.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: true
+      - name: Download original full UNdata source export one time and freeze exact source SHA
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="01-data-collection/fuel-market/refinery-capacity"
+          DST="$ROOT/raw/undata_refinery_capacity_2026-11-23.zip"
+          MAN="$ROOT/raw/undata_refinery_capacity_2026-11-23_manifest.json"
+          if [ -e "$DST" ] || [ -e "$MAN" ]; then
+            test -s "$DST" && test -s "$MAN"
+            python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path("01-data-collection/fuel-market/refinery-capacity/raw/undata_refinery_capacity_2026-11-23.zip")
+          m=json.loads(p.with_name("undata_refinery_capacity_2026-11-23_manifest.json").read_text())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==m["raw_zip_sha256"]
+          print("ORIGINAL_ALREADY_PRESERVED",m)
+          PY
+            exit 0
+          fi
+          mkdir -p "$ROOT/raw"
+          curl -fLSs --retry 4 --retry-delay 2 --retry-all-errors --connect-timeout 20 \
+            --max-time 240 \
+            'https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv' \
+            -o "$DST"
+          python - <<'PY'
+          import hashlib,json,zipfile,csv,io
+          from datetime import datetime,timezone
+          from pathlib import Path
+          root=Path("01-data-collection/fuel-market/refinery-capacity/raw")
+          original=root/"undata_refinery_capacity_2026-11-23.zip"
+          assert zipfile.is_zipfile(original),"Original first-party UNdata download is not ZIP"
+          with zipfile.ZipFile(original) as z:
+              members=z.infolist()
+              if len(members)!=1 or not members[0].filename.startswith("UNdata_Export_") or not members[0].filename.endswith(".csv"):
+                  raise ValueError("Unexpected original UNdata export member list")
+              data=z.read(members[0])
+              rows=list(csv.reader(io.StringIO(data.decode("utf-8-sig"))))
+              if rows[0]!=["Country or Area","Commodity - Transaction","Year","Unit","Quantity","Quantity Footnotes","Quantity Footnotes"]:
+                  raise ValueError("Original source CSV header changed")
+              facts=[row for row in rows[1:] if len(row)==7]
+              if len(facts)!=4045 or any(row[1]!="Crude petroleum - refinery capacity" for row in facts):
+                  raise ValueError("UN first-party capacity original does not match expected complete provider export")
+              source={
+                "source_id":"FUEL_MARKET__REFINERY_CAPACITY",
+                "publisher":"United Nations Statistics Division (UNdata Energy Statistics Database)",
+                "original_query_url":"https://data.un.org/legacy/Handlers/DownloadHandler.ashx?DataFilter=cmID%3ACR%3BtrID%3A131&DataMartId=EDATA&Format=csv",
+                "original_data_page":"https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131",
+                "retrieved_utc":datetime.now(timezone.utc).isoformat(),
+                "raw_zip_filename":original.name,
+                "raw_zip_bytes":original.stat().st_size,
+                "raw_zip_sha256":hashlib.sha256(original.read_bytes()).hexdigest(),
+                "original_csv_member_name":members[0].filename,
+                "original_csv_member_bytes":len(data),
+                "original_csv_member_sha256":hashlib.sha256(data).hexdigest(),
+                "original_observation_rows":len(facts),
+                "source_years_min":min(int(row[2]) for row in facts),
+                "source_years_max":max(int(row[2]) for row in facts),
+                "source_reuse_notice":"UNdata terms permit copying/distribution with UNdata cited; cite UNSD/UNdata."
+              }
+              (root/"undata_refinery_capacity_2026-11-23_manifest.json").write_text(json.dumps(source,indent=2)+"\n")
+              print("FROZEN_UNDATA_ORIGINAL",json.dumps(source))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$DST" "$MAN"
+          git commit -m "data(refinery): freeze all 4045 original UNSD 1990-2024 refinery capacity observations and SHA"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
