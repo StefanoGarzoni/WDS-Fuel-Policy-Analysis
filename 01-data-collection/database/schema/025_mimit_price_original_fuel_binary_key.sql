@@ -11,7 +11,7 @@ IF COL_LENGTH('wds.station_fuel_prices', 'source_fuel_label_sha256') IS NULL
 BEGIN
     ALTER TABLE wds.station_fuel_prices
     ADD source_fuel_label_sha256
-        AS CONVERT(BINARY(32),HASHBYTES('SHA2_256',CONVERT(VARBINARY(200),source_fuel_label))) PERSISTED;
+        AS ISNULL(CONVERT(BINARY(32),HASHBYTES('SHA2_256',CONVERT(VARBINARY(200),source_fuel_label))), CONVERT(BINARY(32),0x00)) PERSISTED;
 END;
 
 IF EXISTS (
