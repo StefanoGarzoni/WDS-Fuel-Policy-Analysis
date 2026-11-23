@@ -1,0 +1,59 @@
+name: MIMIT uploaded original daily source forensic audit
+on:
+  push:
+    branches: [work/mimit-daily-current-s09]
+    paths:
+      - ".github/workflows/mimit-upload-source-audit.yml"
+      - "01-data-collection/fuel-market/mimit-daily-prices/raw/*.csv"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  raw-probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect actual uploaded raw CSV bytes, MIMIT extraction dates, schema and quality
+        run: |
+          python - <<'PY'
+          import csv,collections,hashlib,re
+          from pathlib import Path
+          root=Path("01-data-collection/fuel-market/mimit-daily-prices/raw")
+          for fn in ("prezzo_alle_8.csv","anagrafica_impianti_attivi.csv"):
+              p=root/fn
+              data=p.read_bytes()
+              print("RAW_SOURCE",fn,"BYTES",len(data),"SHA256",hashlib.sha256(data).hexdigest(),
+                    "BYTE_PREFIX",data[:18],"NUL",data.count(b'\x00'),flush=True)
+              print("LINE_ENDINGS",fn,"CRLF",data.count(b'\r\n'),"LF",data.count(b'\n'))
+              for enc in ("utf-8-sig","cp1252"):
+                  try: text=data.decode(enc);break
+                  except UnicodeError: continue
+              print("ENCODING",fn,enc)
+              lines=text.splitlines()
+              print("SOURCE_LINE_COUNT",fn,len(lines))
+              print("FIRST_LINES",fn,repr(lines[:5])[:1600])
+              print("LAST_LINES",fn,repr(lines[-3:])[:1200])
+              sep='|' if '|' in lines[1] else ';'
+              print("CSV_SEPARATOR",fn,repr(sep))
+              rd=csv.reader(lines[1:],delimiter=sep)
+              header=next(rd)
+              print("HEADERS",fn,repr(header))
+              widths=collections.Counter()
+              nonempty=collections.Counter()
+              ids=collections.Counter()
+              sample={}
+              for i,row in enumerate(rd,3):
+                  widths[len(row)]+=1
+                  if len(row)!=len(header):
+                      if len(sample)<4:sample[i]=repr(row)[:350]
+                      continue
+                  if row and row[0]: ids[row[0]]+=1
+                  for col,val in zip(header,row):
+                      if val:nonempty[col]+=1
+              print("WIDTHS",fn,repr(widths))
+              print("EXAMPLE_INVALID",fn,repr(sample))
+              print("ID_DISTINCT",fn,len(ids),"ID_REPEATED_COUNT",sum(x>1 for x in ids.values()))
+              print("NONEMPTY_COUNTS",fn,repr(nonempty))
+              print("EXTRACTION_DATE",fn,re.findall(r"\d{4}[-/]\d\d[-/]\d\d",lines[0])[:4])
+          PY
