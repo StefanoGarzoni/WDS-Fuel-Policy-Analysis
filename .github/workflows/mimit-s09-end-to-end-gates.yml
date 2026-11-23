@@ -1,0 +1,18 @@
+name: MIMIT registry S09 offline entire evidence pipeline regression
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-s09-end-to-end-gates.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_certify_historical_registry_end_to_end.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fail-closed-full-original-source-contract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Ensure end-to-end certificate only issues with complete independent evidence
+        run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p 'test_certify_historical_registry_end_to_end.py' -v
