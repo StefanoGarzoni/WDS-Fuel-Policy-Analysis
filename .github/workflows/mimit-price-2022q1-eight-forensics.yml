@@ -1,0 +1,105 @@
+name: MIMIT genuine original 2022 Q1 eight quarantined price forensics
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-price-2022q1-eight-forensics.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inspect-exact-original-source-lines:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve exact SHA-pinned source quarantine evidence and show ALL original values
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/${GITHUB_REPOSITORY}/actions/runs/45186437500" --jq '{conclusion,head_sha}'
+          mkdir -p /tmp/mimit-real
+          gh run download 45186437500 --repo "$GITHUB_REPOSITORY" --name original-mimit-price-s06-2022-Q1 --dir /tmp/mimit-real
+          python - <<'PY'
+          import gzip,json,hashlib
+          from pathlib import Path
+          from collections import Counter
+          root=Path("/tmp/mimit-real")
+          qa=json.loads((root/"2022_Q1_s06.json").read_text())
+          manifest=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          source=[x for x in manifest["assets"] if (x["year"],x["quarter"],x["kind"])==(2022,1,"prezzi")]
+          assert len(source)==1
+          assert qa["original_archive_sha256"]==source[0]["sha256"]
+          file=root/"2022_Q1_source_exceptions.jsonl.gz"
+          with file.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==qa["source_exceptions_jsonl_gz_sha256"]
+          with gzip.open(file,"rt",encoding="utf-8") as f:
+            rows=[json.loads(line) for line in f if line.strip()]
+          print("ORIGINAL_2022Q1_QUARANTINE_COUNT",len(rows))
+          assert len(rows)==8
+          for row in rows:
+            print("ORIGINAL_2022Q1_SOURCE_EXCEPTION",json.dumps(row,ensure_ascii=False))
+          assert {r["disposition"] for r in rows}=={"out_of_range_original_price"}
+          print("ORIGINAL_PRICE_PATTERNS",json.dumps(dict(Counter(r["original_fields"][2] for r in rows)),ensure_ascii=False))
+          PY
+      - name: Enumerate every 47-quarter original source quarantine before any publication decision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-47
+          gh run download 45186437500 --repo "$GITHUB_REPOSITORY" \
+            --pattern "original-mimit-price-s06-*" --dir /tmp/mimit-47
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          files=list(Path("/tmp/mimit-47").glob("**/*_s06.json"))
+          assert len(files)==47
+          problematic=[];dup=[]
+          for file in files:
+            q=json.loads(file.read_text())
+            n=q["counts"]
+            if n.get("source_rows_quarantined",0):
+              problematic.append({"archive":q["original_archive"],
+                  "source_sha256":q["original_archive_sha256"],
+                  "quarantined":n["source_rows_quarantined"],
+                  "reasons":q["quarantine_classifications"],
+                  "ledger_sha256":q["source_exceptions_jsonl_gz_sha256"]})
+            if n.get("identical_duplicate_source_price_rows",0):
+              dup.append({"archive":q["original_archive"],
+                          "exact_duplicates":n["identical_duplicate_source_price_rows"]})
+          print("ALL_47_ORIGINAL_QUARTERS_SOURCE_QUARANTINES",json.dumps(problematic))
+          print("ALL_47_ORIGINAL_QUARTERS_EXACT_DUPLICATES",json.dumps(dup))
+          print("ALL_47_TOTAL_ORIGINAL_SOURCE_QUARANTINED",sum(x["quarantined"] for x in problematic))
+          PY
+
+      - name: Inspect six genuine 2026-Q1 original nonphysical price records with complete original lineage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-2026
+          gh run download 45186437500 --repo "$GITHUB_REPOSITORY" --name original-mimit-price-s06-2026-Q1 --dir /tmp/mimit-2026
+          python - <<'PY'
+          import json,gzip,hashlib
+          from pathlib import Path
+          path=Path("/tmp/mimit-2026")
+          manifest=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          source=[a for a in manifest["assets"] if (a["year"],a["quarter"],a["kind"])==(2026,1,"prezzi")]
+          assert len(source)==1
+          qa=json.loads((path/"2026_Q1_s06.json").read_text())
+          assert qa["original_archive_sha256"]==source[0]["sha256"]
+          ledger=path/"2026_Q1_source_exceptions.jsonl.gz"
+          with ledger.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==qa["source_exceptions_jsonl_gz_sha256"]
+          with gzip.open(ledger,"rt",encoding="utf-8") as f:
+            rows=[json.loads(row) for row in f if row.strip()]
+          print("ORIGINAL_2026Q1_QUARANTINE_COUNT",len(rows))
+          assert len(rows)==6
+          for r in rows:
+            print("ORIGINAL_2026Q1_SOURCE_EXCEPTION",json.dumps(r,ensure_ascii=False))
+          assert {r["disposition"] for r in rows}=={"out_of_range_original_price"}
+          PY
