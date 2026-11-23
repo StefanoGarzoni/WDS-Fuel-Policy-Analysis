@@ -72,6 +72,13 @@ def real_sql_proof(quality_path,normalized,original_sha,original_url,evidence):
         try:
             cur=con.cursor()
             init(cur,original_sha,original_url)
+            migration=Path(__file__).resolve().parents[2]/"database/schema/025_mimit_price_original_fuel_binary_key.sql"
+            cur.execute(migration.read_text(encoding="utf-8"))
+            cur.execute("""SELECT COUNT(*) FROM sys.key_constraints
+                WHERE parent_object_id=OBJECT_ID(N'wds.station_fuel_prices')
+                AND name=N'PK_wds_station_fuel_prices_source_binary'""")
+            if int(cur.fetchone()[0])!=1:
+                raise ValueError("Official original-case-sensitive fuel identity SQL migration not active")
             con.commit()
             inserted=0
             sql="INSERT INTO "+TABLE+" ("+",".join(SQL_COLUMNS)+") VALUES ("+",".join("?" for _ in SQL_COLUMNS)+")"
@@ -137,6 +144,7 @@ def real_sql_proof(quality_path,normalized,original_sha,original_url,evidence):
                 "SQL_second_load_rows_exactly_verified":second_checked,
                 "SQL_second_load_inserts":second_added,
                 "real_SQL_every_original_record_field_compared":True,
+                "original_fuel_label_binary_SHA256_SQL_primary_key_verified":True,
                 "SQL_source_corruption_detected_and_rolled_back":corruption_found,
                 "real_original_source_days_SQL_verified":len(byday),
                 "mapped_and_unmapped_label_row_counts":types,

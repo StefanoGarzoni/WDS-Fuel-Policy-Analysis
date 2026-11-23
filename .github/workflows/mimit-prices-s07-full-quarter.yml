@@ -1,9 +1,5 @@
 name: MIMIT all original historical prices S07-S08 real SQL full quarter
 on:
-  pull_request:
-    paths:
-      - ".github/workflows/mimit-prices-s07-full-quarter.yml"
-      - "01-data-collection/fuel-market/mimit-station-prices/verify_original_price_sql_quarter.py"
   workflow_dispatch:
 permissions:
   contents: read
