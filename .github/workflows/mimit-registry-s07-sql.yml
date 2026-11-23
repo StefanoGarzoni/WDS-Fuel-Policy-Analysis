@@ -1,0 +1,111 @@
+name: MIMIT historical registry real SQL Server full-quarter proof (pilot)
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-registry-s07-sql.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/load_registry_sqlserver.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-quarter-source-sql:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: "WDS_Integration_Test"
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Fetch and SHA-verify full original 2015 Q1 registry TAR
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download mimit-archivi-2015 --repo "${{ github.repository }}" --pattern mimit_anagrafica_2015_Q1.tar.gz --dir /tmp/mimit
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          a=next(x for x in m["assets"] if x["year"]==2015 and x["quarter"]==1 and x["kind"]=="anagrafica")
+          p=Path("/tmp/mimit")/a["name"]
+          with p.open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+          assert sha==a["sha256"] and p.stat().st_size==a["size_bytes"]
+          Path("/tmp/mimit/source_pin.json").write_text(json.dumps(a))
+          PY
+      - name: Rebuild complete original source quarter S06 without dropping records
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          a=json.loads(Path("/tmp/mimit/source_pin.json").read_text())
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+             "--archive","/tmp/mimit/"+a["name"],"--expected-sha256",a["sha256"],
+             "--out-csv","/tmp/mimit/registry.csv.gz","--qa","/tmp/mimit/source_qa.json",
+             "--quarantine","/tmp/mimit/source_recovery.jsonl.gz"],check=True)
+          PY
+      - name: Install ODBC Driver 18 and Python SQL client
+        run: |
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Launch isolated SQL Server 2022 with masked random password
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-registry-ci --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Create isolated WDS SQL Server database
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;"
+              "DATABASE=master;UID=sa;"
+              f"PWD={os.environ['WDS_DB_PASSWORD']};Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(80):
+              try:
+                  conn=pyodbc.connect(cs,autocommit=True,timeout=3)
+                  conn.execute("CREATE DATABASE WDS_Integration_Test")
+                  conn.close()
+                  print("ISOLATED_SQL_READY");break
+              except pyodbc.Error:
+                  if i==79:raise
+                  time.sleep(3)
+          PY
+      - name: SQL load, exact 1.72m source facts, full reimport and corruption rollback
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          a=json.loads(Path("/tmp/mimit/source_pin.json").read_text())
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/load_registry_sqlserver.py",
+             "--normalized","/tmp/mimit/registry.csv.gz",
+             "--qa","/tmp/mimit/source_qa.json",
+             "--original-source-sha",a["sha256"],"--source-asset-url",a["github_url"],
+             "--evidence","/tmp/mimit/sql_evidence.json"],check=True)
+          PY
+          df -h /
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-original-2015q1-historical-registry-real-sql-proof
+          path: |
+            /tmp/mimit/source_qa.json
+            /tmp/mimit/sql_evidence.json
+          retention-days: 30
+      - name: Diagnose SQL Server on failure
+        if: failure()
+        run: docker logs --tail 80 wds-registry-ci || true
