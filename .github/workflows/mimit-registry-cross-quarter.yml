@@ -1,0 +1,126 @@
+name: MIMIT real-original two-adjacent-quarters in one SQL Server
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-registry-cross-quarter.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/verify_two_quarters_sql.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  same-database-multi-quarter:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 105
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {first_year: 2015, first_quarter: 4, next_year: 2016, next_quarter: 1}
+          - {first_year: 2026, first_quarter: 2, next_year: 2026, next_quarter: 3}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: WDS_Integration_Test
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+      FIRST_YEAR: ${{ matrix.first_year }}
+      FIRST_QUARTER: ${{ matrix.first_quarter }}
+      NEXT_YEAR: ${{ matrix.next_year }}
+      NEXT_QUARTER: ${{ matrix.next_quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Reconstruct both entire original quarters from independent SHA-gated TARs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          for pair in "${FIRST_YEAR}:${FIRST_QUARTER}" "${NEXT_YEAR}:${NEXT_QUARTER}"; do
+            y="${pair%:*}"
+            q="${pair#*:}"
+            gh release download "mimit-archivi-${y}" --repo "${{ github.repository }}" \
+              --pattern "mimit_anagrafica_${y}_Q${q}.tar.gz" --dir /tmp/mimit
+          done
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          m=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          full=json.loads(Path("01-data-collection/fuel-market/mimit-station-registry/processed/2015_2026_full_source_s04_qa.json").read_text())
+          ex={(x["year"],x["quarter"]):x["original_registry_rows"] for x in full["extra_19_quarterly_profiles"]}
+          pairs=[(int(os.environ["FIRST_YEAR"]),int(os.environ["FIRST_QUARTER"])),
+                 (int(os.environ["NEXT_YEAR"]),int(os.environ["NEXT_QUARTER"]))]
+          config=[]
+          for y,q in pairs:
+            a=[x for x in m["assets"] if x["year"]==y and x["quarter"]==q and x["kind"]=="anagrafica"]
+            assert len(a)==1 and (y,q) in ex
+            v=a[0];raw=Path("/tmp/mimit")/v["name"]
+            with raw.open("rb") as fd:sha=hashlib.file_digest(fd,"sha256").hexdigest()
+            assert sha==v["sha256"] and raw.stat().st_size==v["size_bytes"]
+            p=Path("/tmp/mimit")/(str(y)+"_Q"+str(q))
+            p.mkdir()
+            csv=p/"normalized.csv.gz";qa=p/"qa.json"
+            subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+              "--archive",str(raw),"--expected-sha256",sha,
+              "--out-csv",str(csv),"--qa",str(qa),"--quarantine",str(p/"source_anomalies.jsonl.gz")],check=True)
+            verified=json.loads(qa.read_text())
+            assert verified["counts"]["source_rows"]==ex[y,q]
+            assert verified["counts"].get("quarantined_rows",0)==0
+            config.append({"normalized":str(csv),"qa":str(qa),"sha256":sha,
+                           "source_asset_url":v["github_url"]})
+          Path("/tmp/mimit/config.json").write_text(json.dumps(config))
+          PY
+      - name: Install ODBC Driver 18 and Python SQL client
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/msprod.deb
+          sudo dpkg -i /tmp/msprod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          python -m pip install "pyodbc==5.2.0"
+      - name: Launch one isolated SQL Server 2022 with strong masked password
+        shell: bash
+        run: |
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(24))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-mimit-2quarters --publish 1433:1433 \
+            --env ACCEPT_EULA=Y --env "MSSQL_SA_PASSWORD=$PW" mcr.microsoft.com/mssql/server:2022-latest
+      - name: Create independent disposable database
+        run: |
+          python - <<'PY'
+          import os,time,pyodbc
+          cs=("DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;"
+              "DATABASE=master;UID=sa;PWD="+os.environ["WDS_DB_PASSWORD"]+";"
+              "Encrypt=yes;TrustServerCertificate=yes;")
+          for i in range(80):
+              try:
+                  conn=pyodbc.connect(cs,autocommit=True,timeout=3)
+                  conn.execute("CREATE DATABASE WDS_Integration_Test")
+                  conn.close()
+                  print("S08_ADJACENT_QUARTERS_DB_READY");break
+              except pyodbc.Error:
+                  if i==79:raise
+                  time.sleep(3)
+          PY
+      - name: Insert both source quarters into same SQL DB and re-verify every original
+        shell: bash
+        run: |
+          python 01-data-collection/fuel-market/mimit-station-registry/verify_two_quarters_sql.py \
+            --input /tmp/mimit/config.json --evidence /tmp/mimit/cross_quarter_sql_evidence.json
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mimit-multi-quarter-sql-${{ matrix.first_year }}Q${{ matrix.first_quarter }}-${{ matrix.next_year }}Q${{ matrix.next_quarter }}
+          path: /tmp/mimit/cross_quarter_sql_evidence.json
+          retention-days: 90
+      - name: Diagnose SQL Server container on failure
+        if: failure()
+        run: docker logs --tail 80 wds-mimit-2quarters || true
