@@ -1,0 +1,127 @@
+name: MIMIT original full historical price S09 verified SQL composite publisher
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/mimit-price-s09-composite-publish.yml"
+concurrency:
+  group: original-mimit-historical-prices-s09-composite
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: read
+jobs:
+  certify-full-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    env:
+      GH_TOKEN: ${{ github.token }}
+      S05: "45185526933"
+      S06: "45186437500"
+      S06_SHA: "168eb171194635ec77e8707f2a0d1dcce084218b"
+      SQL_ORIGINAL: "45190269813"
+      SQL_ORIGINAL_SHA: "29e631b7fb63820a5ef831fa01636c431753fe4e"
+      SQL_REPAIR1: "45203451590"
+      SQL_REPAIR1_SHA: "6b691eccf09754cc867f91ceb7b92ecca91e862c"
+      SQL_REPAIR2: "45203594473"
+      SQL_REPAIR2_SHA: "c36a0ebcbd402c62a93961a7328862a1e317df62"
+      REGISTRY: "45157622732"
+      DAY_JOIN: "45158443326"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Gate independently successful genuine original S05 S06 registry SQL and real price-registry day joins
+        shell: bash
+        run: |
+          set -euo pipefail
+          for id in "$S05" "$S06" "$REGISTRY" "$DAY_JOIN"; do
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.conclusion')" = success || { echo "::error::Missing genuine original source CI success $id"; exit 1; }
+          done
+          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$S06" --jq '.head_sha')" = "$S06_SHA"
+          for pair in "$SQL_ORIGINAL:$SQL_ORIGINAL_SHA" "$SQL_REPAIR1:$SQL_REPAIR1_SHA" "$SQL_REPAIR2:$SQL_REPAIR2_SHA"; do
+            id="${pair%%:*}"; pin="${pair#*:}"
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.status')" = completed || { echo "::error::Original SQL $id still running"; exit 1; }
+            test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.head_sha')" = "$pin" || { echo "::error::SQL tested code SHA changed $id"; exit 1; }
+            if [ "$id" != "$SQL_ORIGINAL" ]; then
+              test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq '.conclusion')" = success || { echo "::error::Original SQL recovery $id not successful"; exit 1; }
+            fi
+          done
+      - name: Download only published artifacts from successful genuine SQL quarter jobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit/s06
+          gh run download "$S06" --repo "$GITHUB_REPOSITORY" --pattern "original-mimit-price-s06-*" --dir /tmp/mimit/s06
+          for id in "$SQL_ORIGINAL" "$SQL_REPAIR1" "$SQL_REPAIR2"; do
+            mkdir -p "/tmp/mimit/sql-$id"
+            gh run download "$id" --repo "$GITHUB_REPOSITORY" --pattern "mimit-original-price-sql-*" --dir "/tmp/mimit/sql-$id"
+          done
+      - name: Reconcile exactly 47 SHA-consistent genuine original SQL source quarters and exclude failures
+        shell: bash
+        run: |
+          set -euo pipefail
+          DIR=01-data-collection/fuel-market/mimit-station-prices
+          python "$DIR/aggregate_mimit_price_s06.py" --artifact-dir /tmp/mimit/s06 --output /tmp/mimit/real_s06.json
+          python "$DIR/combine_mimit_price_sql_runs.py" --s06-artifacts /tmp/mimit/s06 \
+            --run "$SQL_ORIGINAL" "/tmp/mimit/sql-$SQL_ORIGINAL" \
+            --run "$SQL_REPAIR1" "/tmp/mimit/sql-$SQL_REPAIR1" \
+            --run "$SQL_REPAIR2" "/tmp/mimit/sql-$SQL_REPAIR2" \
+            --out-dir /tmp/mimit/combined --attestation /tmp/mimit/real_sql_run_attestation.json
+          python "$DIR/aggregate_mimit_price_sql_evidence.py" --s06-artifacts /tmp/mimit/s06 \
+            --sql-artifacts /tmp/mimit/combined --output /tmp/mimit/real_47_sql.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          v=json.loads(Path("/tmp/mimit/real_47_sql.json").read_text())
+          n=v["source_totals"]
+          assert v["actual_original_SQL_server_2022_quarters"]==47
+          assert (n["all_original_price_rows"],n["verified_canonical_sql_price_rows"],
+                  n["source_quarantined_price_rows"],n["source_identical_duplicate_price_rows"])==(385935353,385935154,196,3)
+          print("ALL_47_ORIGINAL_PRICE_SQL_VERIFIED",n)
+          PY
+      - name: Issue complete genuine-source S09 certificate and perform fail-closed catalog promotion
+        shell: bash
+        run: |
+          set -euo pipefail
+          DIR=01-data-collection/fuel-market/mimit-station-prices
+          URL="https://github.com/$GITHUB_REPOSITORY/actions/runs"
+          python "$DIR/certify_historical_prices_s09.py" --s06-dir /tmp/mimit/s06 --sql-dir /tmp/mimit/combined \
+            --s05-run "$URL/$S05" --s06-run "$URL/$S06" \
+            --sql47-run "$URL/$GITHUB_RUN_ID" --join-run "$URL/$DAY_JOIN" --registry-run "$URL/$REGISTRY" \
+            --out-dir /tmp/mimit/cert
+          python "$DIR/update_mimit_prices_s09_catalog.py" --repository-root . \
+            --evidence /tmp/mimit/cert/2015_2026_historical_price_s09_evidence.json
+      - name: Commit SHA-verified S09 only to independent review branch, not main
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH="work/mimit-prices-s09-original-47-composite-$GITHUB_RUN_ID"
+          DIR=01-data-collection/fuel-market/mimit-station-prices
+          git switch -c "$BRANCH"
+          cp /tmp/mimit/cert/CERTIFICATION.md "$DIR/CERTIFICATION.md"
+          cp /tmp/mimit/cert/2015_2026_historical_price_s09_evidence.json "$DIR/processed/"
+          cp /tmp/mimit/real_sql_run_attestation.json "$DIR/processed/2015_2026_historical_price_sql_job_provenance.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md 01-data-collection/fuel-market/README.md \
+            01-data-collection/fuel-market/mimit-station-prices/README.md \
+            01-data-collection/fuel-market/mimit-station-prices/DISCREPANCIES.md \
+            01-data-collection/database/README.md 01-data-collection/database/ER.md \
+            "$DIR/CERTIFICATION.md" "$DIR/processed/2015_2026_historical_price_s09_evidence.json" \
+            "$DIR/processed/2015_2026_historical_price_sql_job_provenance.json"
+          git diff --cached --check
+          git commit -m "data(mimit): S09 certify 47 original historical station price SQL quarters"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "Certified S09 branch $BRANCH; requires SUCCESS run and PR merge on main" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: MIMIT-verified-historical-47-original-SQL-S09-certificate
+          path: |
+            /tmp/mimit/cert/CERTIFICATION.md
+            /tmp/mimit/cert/2015_2026_historical_price_s09_evidence.json
+            /tmp/mimit/real_sql_run_attestation.json
+            /tmp/mimit/real_47_sql.json
+          retention-days: 90
