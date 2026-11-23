@@ -12,6 +12,7 @@ class CatalogPromotionGates(unittest.TestCase):
       "source_nonphysical_price_rows_quarantined":14,
       "all_47_original_price_quarters_SQL2022_verified":True,
       "no_persistent_WDS_SQL_database_claimed":True,
+      "verified_original_CI_runs":{"sql47":"https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45212345678"},
       "complete_real_original_SQL_proof":{
         "source_totals":{"all_original_price_rows":385935353,
                          "source_quarantined_price_rows":196,
