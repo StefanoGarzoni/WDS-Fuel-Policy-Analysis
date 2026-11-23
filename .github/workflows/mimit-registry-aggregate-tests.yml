@@ -1,0 +1,18 @@
+name: MIMIT 47-quarter SQL evidence aggregator synthetic regression
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-registry-aggregate-tests.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/aggregate_historical_sql_evidence.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_aggregate_historical_sql_evidence.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrity-contract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p "test_aggregate_historical_sql_evidence.py" -v

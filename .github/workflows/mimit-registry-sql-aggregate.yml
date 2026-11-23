@@ -1,0 +1,34 @@
+name: MIMIT 47-quarter source SQL evidence aggregation
+on:
+  workflow_run:
+    workflows: ["MIMIT historical registry S07-S08 real SQL full 47-quarter proof"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  aggregate-after-real-sql-success:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: ${{ github.event.workflow_run.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Read 47 independent SQL Server proofs and original SHA gates
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit-sql
+          gh run download "$RUN_ID" --repo "${{ github.repository }}" --pattern "mimit-historical-registry-sql-*" --dir /tmp/mimit-sql
+          python 01-data-collection/fuel-market/mimit-station-registry/aggregate_historical_sql_evidence.py \
+            --artifact-directory /tmp/mimit-sql \
+            --run-id "$RUN_ID" \
+            --output /tmp/mimit-sql/2015_2026_all_47_sql_evidence.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimit-global-historical-registry-all-47-real-sql-source-audit
+          path: /tmp/mimit-sql/2015_2026_all_47_sql_evidence.json
+          retention-days: 90
