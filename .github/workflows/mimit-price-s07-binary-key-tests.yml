@@ -1,0 +1,99 @@
+name: MIMIT genuine source-case SQL primary key migration regression
+on:
+  pull_request:
+    paths:
+      - 01-data-collection/database/schema/025_mimit_price_original_fuel_binary_key.sql
+      - .github/workflows/mimit-price-s07-binary-key-tests.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-case-distinct:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      WDS_DB_SERVER: "127.0.0.1,1433"
+      WDS_DB_NAME: WDS_Integration_Test
+      WDS_DB_USER: sa
+      WDS_DB_DRIVER: "ODBC Driver 18 for SQL Server"
+      WDS_DB_ENCRYPT: "yes"
+      WDS_DB_TRUST_SERVER_CERTIFICATE: "yes"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Install SQL Server ODBC
+        run: |
+          set -euo pipefail
+          curl -fsSL https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb -o /tmp/prod.deb
+          sudo dpkg -i /tmp/prod.deb
+          sudo apt-get update -qq
+          sudo env ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc-dev
+          pip install "pyodbc==5.2.0"
+      - name: Start isolated real SQL Server
+        run: |
+          set -euo pipefail
+          PW="$(python - <<'PY'
+          import secrets
+          print("A#9"+secrets.token_urlsafe(22))
+          PY
+          )"
+          echo "::add-mask::$PW"
+          echo "WDS_DB_PASSWORD=$PW" >> "$GITHUB_ENV"
+          docker run -d --name wds-test-binary-price-key -p 1433:1433 \
+            -e ACCEPT_EULA=Y -e "MSSQL_SA_PASSWORD=$PW" \
+            mcr.microsoft.com/mssql/server:2022-latest
+      - name: Test source-case exact equality, original trailing spaces, migration idempotency and duplicate rejection
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,pyodbc,time
+          from pathlib import Path
+          cs="DRIVER={ODBC Driver 18 for SQL Server};SERVER=127.0.0.1,1433;UID=sa;PWD="+os.environ["WDS_DB_PASSWORD"]+";Encrypt=yes;TrustServerCertificate=yes;"
+          for i in range(70):
+            try:
+              con=pyodbc.connect(cs+"DATABASE=master;",autocommit=True,timeout=5)
+              con.execute("CREATE DATABASE WDS_Integration_Test")
+              con.close();break
+            except pyodbc.Error:
+              if i==69:raise
+              time.sleep(3)
+          cn=pyodbc.connect(cs+"DATABASE=WDS_Integration_Test;",autocommit=False,timeout=60)
+          root=Path("01-data-collection/database/schema")
+          cur=cn.cursor()
+          for file in ("001_provenance.sql","007_station_fuel_prices.sql",
+                       "025_mimit_price_original_fuel_binary_key.sql",
+                       "025_mimit_price_original_fuel_binary_key.sql"):
+            cur.execute((root/file).read_text(encoding="utf-8"))
+          cn.commit()
+          cur.execute("""INSERT INTO wds.data_sources (source_id,category,dataset_slug,official_url)
+                       VALUES ('FUEL_MARKET__MIMIT_STATION_PRICES','fuel-market','mimit-station-prices','https://example.invalid/official-source')""")
+          cur.execute("""INSERT INTO wds.source_snapshots(source_id,snapshot_sha256,raw_file_path)
+                       VALUES('FUEL_MARKET__MIMIT_STATION_PRICES',REPLICATE('a',64),'test-original')""")
+          sql="""INSERT INTO wds.station_fuel_prices
+                 (source_id,source_snapshot_sha256,archive_member,snapshot_date,station_id,
+                  source_fuel_label,fuel_type,price_eur_per_unit,price_unit,is_self,price_anomaly)
+                 VALUES('FUEL_MARKET__MIMIT_STATION_PRICES',REPLICATE('a',64),'actual.tar','2015-06-05',30240,
+                        ?,NULL,1.987,NULL,0,0)"""
+          labels=["Benzina speciale","Benzina Speciale","Benzina Speciale "]
+          for label in labels:cur.execute(sql,label)
+          cn.commit()
+          cur.execute("""SELECT source_fuel_label,CONVERT(VARCHAR(64),source_fuel_label_sha256,2)
+            FROM wds.station_fuel_prices ORDER BY CONVERT(VARCHAR(64),source_fuel_label_sha256,2)""")
+          rows=cur.fetchall()
+          assert len(rows)==3
+          assert {row[0] for row in rows}==set(labels)
+          assert len({row[1] for row in rows})==3
+          try:
+            cur.execute(sql,labels[1])
+          except pyodbc.IntegrityError:
+            cn.rollback()
+          else:raise RuntimeError("Exact duplicate original source label was incorrectly permitted")
+          cur.execute("SELECT COUNT(*) FROM wds.station_fuel_prices")
+          assert cur.fetchone()[0]==3
+          print("MIMIT_EXACT_SOURCE_FUEL_BINARY_SQL_PRIMARY_KEY_PASS",rows)
+          cn.close()
+          PY
+      - name: On failure show SQL container diagnostics
+        if: failure()
+        run: docker logs --tail 70 wds-test-binary-price-key || true
