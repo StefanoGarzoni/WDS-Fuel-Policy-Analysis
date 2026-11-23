@@ -1,0 +1,15 @@
+name: WDS GitHub hosted runner allocation single-step diagnosis
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/wds-runner-allocation-probe.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  host-runner-probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Prove runner scheduling is operational before real SQL workflows
+        run: echo "WDS_GITHUB_RUNNER_ASSIGNED_AND_EXECUTING"
