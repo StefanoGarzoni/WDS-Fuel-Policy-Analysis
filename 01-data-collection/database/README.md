@@ -42,6 +42,14 @@ The [Eurostat source certification](../fuel-market/oil-imports-stocks/CERTIFICAT
 - The source unit is Eurostat **`THS_T` = thousand tonnes**, and each original record preserves dataset, geography, petroleum product, partner/stock-flow, source flag and original series. Do not treat stocks as flows, aggregate partner and product totals blindly, or use reference-month data before actual source publication.
 - Integration is certified on **ephemeral SQL Server 2022 CI**, not on an asserted persistent/shared project database. Future source revisions require new immutable original snapshots and recertification.
 
+## MIMIT current daily 2026-11-22 — S09 real-source SQL evidence
+
+[Complete daily original-source certification](../fuel-market/mimit-daily-prices/CERTIFICATION.md) · [successful SQL Server CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110). The two owner-uploaded complete MIMIT current-feed originals internally state **`Estrazione del 2026-11-22`**, have independent immutable SHA-256 hashes, and contain **92,833 source price observations** and **23,977 source active station rows**. [Source QA and full reversible source-repair manifest](../fuel-market/mimit-daily-prices/processed/validation_report.json) document all **115** original unescaped-vendor-pipe station fields and their exact field/text reconstruction, **4** invalid/missing original coordinates, and **126** rounded *derived SQL coordinates* with full original text retained. All 59 original fuel labels are preserved; unverified alternative commercial product mappings are kept NULL.
+
+The current-source S09 executes [007](schema/007_station_fuel_prices.sql) price facts, [008](schema/008_station_registry_snapshots.sql) same-day station metadata and [019](schema/019_mimit_current_daily_join_view.sql) current-source same-day LEFT JOIN. **Every original price (92,833) joins to a station on the exact same 2026-11-22 source date, 0 unmatched**, with original source SHA FKs, full SQL row-by-row equality, 0 new facts on the second import and successful deliberate SQL price alteration/rollback. SQL Server 2022 was **ephemeral in GitHub Actions**, not a permanent/persistent WDS database.
+
+**Scope/provenance restriction:** independent HTTPS source download from MIMIT was blocked by CI network timeouts. Source authenticity is based on the repository owner's manually downloaded official originals plus fully checked uploaded bytes/header/date. **Historical 2015–2026 Q3 MIMIT quarterly datasets are still S04** with synthetic SQL schema tests only; this current-feed S09 certifies **one** reference date, not a historical 1970–2026 series.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -60,6 +68,7 @@ The [Eurostat source certification](../fuel-market/oil-imports-stocks/CERTIFICAT
 | [schema/013_brent_fx_daily_view.sql](schema/013_brent_fx_daily_view.sql) | Brent/USD quotes with exact-date ECB FX LEFT JOIN and NULL when unavailable |
 | [schema/014_brent_monthly_view.sql](schema/014_brent_monthly_view.sql) | Brent observed-day monthly means with 475 real-source months |
 | [schema/008_station_registry_snapshots.sql](schema/008_station_registry_snapshots.sql) | Original MIMIT station identity and daily historical metadata; synthetic CI passed |
+| [schema/019_mimit_current_daily_join_view.sql](schema/019_mimit_current_daily_join_view.sql) | **Real-data verified** source/day/station joined MIMIT live prices and station registry, 92,833 original price facts and 0 unmatched ([CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110)) |
 | [schema/009_station_price_registry_view.sql](schema/009_station_price_registry_view.sql) | Exact-day LEFT JOIN to the registry, retaining unmatched prices |
 | [schema/007_station_fuel_prices.sql](schema/007_station_fuel_prices.sql) | MIMIT station-price schema designed; [SQL contract CI passed](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611) with synthetic rows only, no real deployment |
 | [schema/005_weekly_source_report_date.sql](schema/005_weekly_source_report_date.sql) | Add original weekly report date to shared fact table, nullable for monthly sources |

@@ -1,0 +1,2158 @@
+{
+  "stage": "S06 source-replay verified; SQL stages require real integration",
+  "source_id": "FUEL_MARKET__MIMIT_DAILY_PRICES",
+  "source_extraction_date": "2026-11-22",
+  "original_prices_sha256": "45bf4e59513f52e2cd2faf6e2c2f1cce9ecba7522ab6dd667a2eb4fc4f87664c",
+  "original_registry_sha256": "88aa720926d15ba0734ea67f5efb198c17ab2b3a250da3393b7f9ee90048514e",
+  "origins_user_supplied_original_urls_not_independently_reacquired_in_ci": true,
+  "original_price_rows": 92833,
+  "original_registry_rows": 23977,
+  "published_price_fuel_labels_count": 59,
+  "original_distinct_price_station_ids": 21679,
+  "original_distinct_registry_station_ids": 23977,
+  "same_day_price_station_ids_without_registry": 0,
+  "source_registry_pipe_reconstructions": 115,
+  "unrepairable_registry_source_rows": 0,
+  "registry_coordinates_missing_or_invalid": 4,
+  "source_geo_derived_sql_coordinates_rounded_to_15_decimals": 126,
+  "suspicious_price_rows": 0,
+  "other_original_fuel_names_left_unmapped": {
+    "Blue Super": 1438,
+    "Blue Diesel": 5665,
+    "HVOlution": 2477,
+    "Hi-Q Diesel": 1322,
+    "HiQ Perform+": 648,
+    "HVO": 1434,
+    "Gasolio speciale": 745,
+    "Gasolio Premium": 593,
+    "Supreme Diesel": 1587,
+    "Benzina WR 100": 294,
+    "Benzina Plus 98": 23,
+    "Gasolio Oro Diesel": 50,
+    "Gasolio Gelo": 20,
+    "Gasolio Alpino": 23,
+    "GNL": 200,
+    "HVO100": 104,
+    "Benzina speciale": 383,
+    "Gasolio artico": 121,
+    "Benzina Shell V Power": 96,
+    "Diesel Shell V Power": 196,
+    "Gasolio Artico Igloo": 2,
+    "L-GNC": 140,
+    "Blu Diesel Alpino": 16,
+    "F101": 46,
+    "HVO eco diesel": 8,
+    "Gasolio Energy D": 36,
+    "Benzina Energy 98 ottani": 26,
+    "Excellium Diesel": 78,
+    "Gasolio Artico": 32,
+    "Gasolio HVO": 18,
+    "Diesel HVO": 41,
+    "E-DIESEL": 34,
+    "BCHVO": 26,
+    "Benzina Speciale 98 Ottani": 4,
+    "Gasolio Prestazionale": 6,
+    "Excellium diesel": 10,
+    "Gasolio Ecoplus": 26,
+    "HVO Future": 8,
+    "Gasolio Plus": 6,
+    "F-101": 3,
+    "Verde speciale": 4,
+    "HiQ Perform B100 Ottani": 7,
+    "V-Power": 12,
+    "Gasolio Bio HVO": 29,
+    "S-Diesel": 99,
+    "GP DIESEL": 28,
+    "DieselMax": 138,
+    "REHVO": 47,
+    "Diesel HVO Energy": 6,
+    "HVO Energy Diesel": 4,
+    "HVOvolution": 4,
+    "Benzina 100 ottani": 2,
+    "Benzina 102 Ottani": 1,
+    "V-Power Diesel": 2,
+    "GASOLIO HVO": 1
+  },
+  "original_unescaped_pipe_repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+  "original_registry_unescaped_pipe_repair_source_rows": [
+    {
+      "source_row": 206,
+      "station_id": "40820",
+      "original_source_columns": 12,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 1336,
+      "station_id": "23316",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 1377,
+      "station_id": "56803",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 1381,
+      "station_id": "48333",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 1390,
+      "station_id": "23317",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 4657,
+      "station_id": "35553",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 4658,
+      "station_id": "33029",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 4659,
+      "station_id": "33028",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 4968,
+      "station_id": "37846",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 5693,
+      "station_id": "13922",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 5716,
+      "station_id": "30740",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6374,
+      "station_id": "40626",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6400,
+      "station_id": "41470",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6401,
+      "station_id": "35311",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6402,
+      "station_id": "50981",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6405,
+      "station_id": "57612",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6440,
+      "station_id": "48714",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6493,
+      "station_id": "36274",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6497,
+      "station_id": "50982",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6530,
+      "station_id": "48971",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6546,
+      "station_id": "59004",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 6964,
+      "station_id": "34895",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 7146,
+      "station_id": "36033",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 7177,
+      "station_id": "42417",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 8227,
+      "station_id": "46816",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 8246,
+      "station_id": "51067",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 8558,
+      "station_id": "44591",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 8625,
+      "station_id": "63596",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 8683,
+      "station_id": "63608",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9158,
+      "station_id": "58471",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9182,
+      "station_id": "58467",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9227,
+      "station_id": "48837",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9235,
+      "station_id": "24344",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9340,
+      "station_id": "62631",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9458,
+      "station_id": "57607",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9459,
+      "station_id": "57617",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9460,
+      "station_id": "61802",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9522,
+      "station_id": "53900",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9523,
+      "station_id": "55033",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 9726,
+      "station_id": "19351",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 11658,
+      "station_id": "12515",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 11662,
+      "station_id": "54386",
+      "original_source_columns": 12,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 11965,
+      "station_id": "63440",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 11966,
+      "station_id": "9595",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 12236,
+      "station_id": "58959",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 12305,
+      "station_id": "15723",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 12316,
+      "station_id": "33025",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 12317,
+      "station_id": "33027",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 12460,
+      "station_id": "57526",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 13908,
+      "station_id": "62399",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 13962,
+      "station_id": "51910",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 13993,
+      "station_id": "52051",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 13998,
+      "station_id": "52046",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14026,
+      "station_id": "52042",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14027,
+      "station_id": "52045",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14028,
+      "station_id": "52043",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14035,
+      "station_id": "52050",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14063,
+      "station_id": "52044",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14064,
+      "station_id": "52047",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14065,
+      "station_id": "52048",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14101,
+      "station_id": "52049",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 14180,
+      "station_id": "60707",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 16599,
+      "station_id": "60555",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 16709,
+      "station_id": "32772",
+      "original_source_columns": 12,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 16720,
+      "station_id": "60499",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 16843,
+      "station_id": "62334",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 16917,
+      "station_id": "58019",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17046,
+      "station_id": "50254",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17069,
+      "station_id": "60436",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17089,
+      "station_id": "50252",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17090,
+      "station_id": "59288",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17611,
+      "station_id": "60431",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17612,
+      "station_id": "60294",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17613,
+      "station_id": "60293",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17614,
+      "station_id": "60295",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17615,
+      "station_id": "62315",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17616,
+      "station_id": "61029",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17932,
+      "station_id": "60435",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17933,
+      "station_id": "60434",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17934,
+      "station_id": "62045",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17935,
+      "station_id": "47317",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17936,
+      "station_id": "64040",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17937,
+      "station_id": "50532",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17938,
+      "station_id": "64042",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17939,
+      "station_id": "46649",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17940,
+      "station_id": "45984",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17941,
+      "station_id": "64045",
+      "original_source_columns": 12,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17943,
+      "station_id": "61682",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17944,
+      "station_id": "45978",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17945,
+      "station_id": "64041",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17946,
+      "station_id": "44984",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17947,
+      "station_id": "44935",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17948,
+      "station_id": "48630",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17949,
+      "station_id": "63425",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17950,
+      "station_id": "48878",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17951,
+      "station_id": "53991",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17953,
+      "station_id": "54361",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17954,
+      "station_id": "55760",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17955,
+      "station_id": "55765",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17956,
+      "station_id": "64048",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17957,
+      "station_id": "63640",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17958,
+      "station_id": "63195",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17959,
+      "station_id": "57608",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17960,
+      "station_id": "57616",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17961,
+      "station_id": "64046",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17962,
+      "station_id": "57891",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17964,
+      "station_id": "64047",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 17965,
+      "station_id": "58647",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 18129,
+      "station_id": "60433",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 18197,
+      "station_id": "60432",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 18676,
+      "station_id": "61468",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 18880,
+      "station_id": "63591",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 21026,
+      "station_id": "62516",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 23298,
+      "station_id": "61926",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    },
+    {
+      "source_row": 23299,
+      "station_id": "61636",
+      "original_source_columns": 11,
+      "repair_rule": "EXACT_VENDOR_LITERAL_PIPE_JOIN_v1",
+      "original_10_column_bytes_reversible": true
+    }
+  ],
+  "audit": {
+    "source_kind": "original MIMIT user-acquired CSV files; HTTPS independently inaccessible from CI",
+    "source_urls": {
+      "prices": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+      "registry": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv"
+    },
+    "price_original_sha256": "45bf4e59513f52e2cd2faf6e2c2f1cce9ecba7522ab6dd667a2eb4fc4f87664c",
+    "registry_original_sha256": "88aa720926d15ba0734ea67f5efb198c17ab2b3a250da3393b7f9ee90048514e",
+    "price_extraction_date": "2026-11-22",
+    "registry_extraction_date": "2026-11-22",
+    "date_identical": true,
+    "prices_counts": {
+      "total_record_rows": 92833,
+      "validated_price_rows": 92833
+    },
+    "registry_counts": {
+      "total_logical_record_rows": 23977,
+      "validated_10_field_rows": 23862,
+      "malformed_field_count": 115,
+      "malformed_vendor_marker_count_2": 3,
+      "candidate_deterministic_vendor_pipe_reconstruction": 114,
+      "malformed_width_12": 4,
+      "malformed_vendor_marker_count_1": 112,
+      "malformed_width_11": 111,
+      "missing_or_invalid_lat_long": 4,
+      "requires_individual_manual_source_review": 1
+    },
+    "distinct_price_station_ids": 21679,
+    "distinct_valid_registry_station_ids": 23862,
+    "price_station_ids_missing_valid_registry": 115,
+    "price_value_min": "0.100",
+    "price_value_max": "8.888",
+    "communication_first": "2013-05-23T01:03:09",
+    "communication_last": "2026-11-22T07:58:08",
+    "communication_anomalies": {},
+    "original_fuel_labels": {
+      "BCHVO": 26,
+      "Benzina": 34111,
+      "Benzina 100 ottani": 2,
+      "Benzina 102 Ottani": 1,
+      "Benzina Energy 98 ottani": 26,
+      "Benzina Plus 98": 23,
+      "Benzina Shell V Power": 96,
+      "Benzina Speciale 98 Ottani": 4,
+      "Benzina WR 100": 294,
+      "Benzina speciale": 383,
+      "Blu Diesel Alpino": 16,
+      "Blue Diesel": 5665,
+      "Blue Super": 1438,
+      "Diesel HVO": 41,
+      "Diesel HVO Energy": 6,
+      "Diesel Shell V Power": 196,
+      "DieselMax": 138,
+      "E-DIESEL": 34,
+      "Excellium Diesel": 78,
+      "Excellium diesel": 10,
+      "F-101": 3,
+      "F101": 46,
+      "GASOLIO HVO": 1,
+      "GNL": 200,
+      "GP DIESEL": 28,
+      "GPL": 4720,
+      "Gasolio": 34058,
+      "Gasolio Alpino": 23,
+      "Gasolio Artico": 32,
+      "Gasolio Artico Igloo": 2,
+      "Gasolio Bio HVO": 29,
+      "Gasolio Ecoplus": 26,
+      "Gasolio Energy D": 36,
+      "Gasolio Gelo": 20,
+      "Gasolio HVO": 18,
+      "Gasolio Oro Diesel": 50,
+      "Gasolio Plus": 6,
+      "Gasolio Premium": 593,
+      "Gasolio Prestazionale": 6,
+      "Gasolio artico": 121,
+      "Gasolio speciale": 745,
+      "HVO": 1434,
+      "HVO Energy Diesel": 4,
+      "HVO Future": 8,
+      "HVO eco diesel": 8,
+      "HVO100": 104,
+      "HVOlution": 2477,
+      "HVOvolution": 4,
+      "Hi-Q Diesel": 1322,
+      "HiQ Perform B100 Ottani": 7,
+      "HiQ Perform+": 648,
+      "L-GNC": 140,
+      "Metano": 1575,
+      "REHVO": 47,
+      "S-Diesel": 99,
+      "Supreme Diesel": 1587,
+      "V-Power": 12,
+      "V-Power Diesel": 2,
+      "Verde speciale": 4
+    },
+    "original_fuel_service_count": [
+      {
+        "fuel": "BCHVO",
+        "self": "0",
+        "count": 5
+      },
+      {
+        "fuel": "BCHVO",
+        "self": "1",
+        "count": 21
+      },
+      {
+        "fuel": "Benzina",
+        "self": "0",
+        "count": 13806
+      },
+      {
+        "fuel": "Benzina",
+        "self": "1",
+        "count": 20305
+      },
+      {
+        "fuel": "Benzina 100 ottani",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "Benzina 100 ottani",
+        "self": "1",
+        "count": 1
+      },
+      {
+        "fuel": "Benzina 102 Ottani",
+        "self": "1",
+        "count": 1
+      },
+      {
+        "fuel": "Benzina Energy 98 ottani",
+        "self": "0",
+        "count": 11
+      },
+      {
+        "fuel": "Benzina Energy 98 ottani",
+        "self": "1",
+        "count": 15
+      },
+      {
+        "fuel": "Benzina Plus 98",
+        "self": "0",
+        "count": 10
+      },
+      {
+        "fuel": "Benzina Plus 98",
+        "self": "1",
+        "count": 13
+      },
+      {
+        "fuel": "Benzina Shell V Power",
+        "self": "0",
+        "count": 45
+      },
+      {
+        "fuel": "Benzina Shell V Power",
+        "self": "1",
+        "count": 51
+      },
+      {
+        "fuel": "Benzina Speciale 98 Ottani",
+        "self": "0",
+        "count": 2
+      },
+      {
+        "fuel": "Benzina Speciale 98 Ottani",
+        "self": "1",
+        "count": 2
+      },
+      {
+        "fuel": "Benzina WR 100",
+        "self": "0",
+        "count": 111
+      },
+      {
+        "fuel": "Benzina WR 100",
+        "self": "1",
+        "count": 183
+      },
+      {
+        "fuel": "Benzina speciale",
+        "self": "0",
+        "count": 167
+      },
+      {
+        "fuel": "Benzina speciale",
+        "self": "1",
+        "count": 216
+      },
+      {
+        "fuel": "Blu Diesel Alpino",
+        "self": "0",
+        "count": 8
+      },
+      {
+        "fuel": "Blu Diesel Alpino",
+        "self": "1",
+        "count": 8
+      },
+      {
+        "fuel": "Blue Diesel",
+        "self": "0",
+        "count": 2580
+      },
+      {
+        "fuel": "Blue Diesel",
+        "self": "1",
+        "count": 3085
+      },
+      {
+        "fuel": "Blue Super",
+        "self": "0",
+        "count": 619
+      },
+      {
+        "fuel": "Blue Super",
+        "self": "1",
+        "count": 819
+      },
+      {
+        "fuel": "Diesel HVO",
+        "self": "0",
+        "count": 17
+      },
+      {
+        "fuel": "Diesel HVO",
+        "self": "1",
+        "count": 24
+      },
+      {
+        "fuel": "Diesel HVO Energy",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "Diesel HVO Energy",
+        "self": "1",
+        "count": 5
+      },
+      {
+        "fuel": "Diesel Shell V Power",
+        "self": "0",
+        "count": 93
+      },
+      {
+        "fuel": "Diesel Shell V Power",
+        "self": "1",
+        "count": 103
+      },
+      {
+        "fuel": "DieselMax",
+        "self": "0",
+        "count": 38
+      },
+      {
+        "fuel": "DieselMax",
+        "self": "1",
+        "count": 100
+      },
+      {
+        "fuel": "E-DIESEL",
+        "self": "0",
+        "count": 14
+      },
+      {
+        "fuel": "E-DIESEL",
+        "self": "1",
+        "count": 20
+      },
+      {
+        "fuel": "Excellium Diesel",
+        "self": "0",
+        "count": 38
+      },
+      {
+        "fuel": "Excellium Diesel",
+        "self": "1",
+        "count": 40
+      },
+      {
+        "fuel": "Excellium diesel",
+        "self": "0",
+        "count": 5
+      },
+      {
+        "fuel": "Excellium diesel",
+        "self": "1",
+        "count": 5
+      },
+      {
+        "fuel": "F-101",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "F-101",
+        "self": "1",
+        "count": 2
+      },
+      {
+        "fuel": "F101",
+        "self": "0",
+        "count": 6
+      },
+      {
+        "fuel": "F101",
+        "self": "1",
+        "count": 40
+      },
+      {
+        "fuel": "GASOLIO HVO",
+        "self": "1",
+        "count": 1
+      },
+      {
+        "fuel": "GNL",
+        "self": "0",
+        "count": 177
+      },
+      {
+        "fuel": "GNL",
+        "self": "1",
+        "count": 23
+      },
+      {
+        "fuel": "GP DIESEL",
+        "self": "0",
+        "count": 7
+      },
+      {
+        "fuel": "GP DIESEL",
+        "self": "1",
+        "count": 21
+      },
+      {
+        "fuel": "GPL",
+        "self": "0",
+        "count": 4555
+      },
+      {
+        "fuel": "GPL",
+        "self": "1",
+        "count": 165
+      },
+      {
+        "fuel": "Gasolio",
+        "self": "0",
+        "count": 13763
+      },
+      {
+        "fuel": "Gasolio",
+        "self": "1",
+        "count": 20295
+      },
+      {
+        "fuel": "Gasolio Alpino",
+        "self": "0",
+        "count": 11
+      },
+      {
+        "fuel": "Gasolio Alpino",
+        "self": "1",
+        "count": 12
+      },
+      {
+        "fuel": "Gasolio Artico",
+        "self": "0",
+        "count": 11
+      },
+      {
+        "fuel": "Gasolio Artico",
+        "self": "1",
+        "count": 21
+      },
+      {
+        "fuel": "Gasolio Artico Igloo",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "Gasolio Artico Igloo",
+        "self": "1",
+        "count": 1
+      },
+      {
+        "fuel": "Gasolio Bio HVO",
+        "self": "0",
+        "count": 14
+      },
+      {
+        "fuel": "Gasolio Bio HVO",
+        "self": "1",
+        "count": 15
+      },
+      {
+        "fuel": "Gasolio Ecoplus",
+        "self": "0",
+        "count": 12
+      },
+      {
+        "fuel": "Gasolio Ecoplus",
+        "self": "1",
+        "count": 14
+      },
+      {
+        "fuel": "Gasolio Energy D",
+        "self": "0",
+        "count": 15
+      },
+      {
+        "fuel": "Gasolio Energy D",
+        "self": "1",
+        "count": 21
+      },
+      {
+        "fuel": "Gasolio Gelo",
+        "self": "0",
+        "count": 9
+      },
+      {
+        "fuel": "Gasolio Gelo",
+        "self": "1",
+        "count": 11
+      },
+      {
+        "fuel": "Gasolio HVO",
+        "self": "0",
+        "count": 6
+      },
+      {
+        "fuel": "Gasolio HVO",
+        "self": "1",
+        "count": 12
+      },
+      {
+        "fuel": "Gasolio Oro Diesel",
+        "self": "0",
+        "count": 26
+      },
+      {
+        "fuel": "Gasolio Oro Diesel",
+        "self": "1",
+        "count": 24
+      },
+      {
+        "fuel": "Gasolio Plus",
+        "self": "0",
+        "count": 3
+      },
+      {
+        "fuel": "Gasolio Plus",
+        "self": "1",
+        "count": 3
+      },
+      {
+        "fuel": "Gasolio Premium",
+        "self": "0",
+        "count": 265
+      },
+      {
+        "fuel": "Gasolio Premium",
+        "self": "1",
+        "count": 328
+      },
+      {
+        "fuel": "Gasolio Prestazionale",
+        "self": "0",
+        "count": 3
+      },
+      {
+        "fuel": "Gasolio Prestazionale",
+        "self": "1",
+        "count": 3
+      },
+      {
+        "fuel": "Gasolio artico",
+        "self": "0",
+        "count": 50
+      },
+      {
+        "fuel": "Gasolio artico",
+        "self": "1",
+        "count": 71
+      },
+      {
+        "fuel": "Gasolio speciale",
+        "self": "0",
+        "count": 300
+      },
+      {
+        "fuel": "Gasolio speciale",
+        "self": "1",
+        "count": 445
+      },
+      {
+        "fuel": "HVO",
+        "self": "0",
+        "count": 509
+      },
+      {
+        "fuel": "HVO",
+        "self": "1",
+        "count": 925
+      },
+      {
+        "fuel": "HVO Energy Diesel",
+        "self": "0",
+        "count": 2
+      },
+      {
+        "fuel": "HVO Energy Diesel",
+        "self": "1",
+        "count": 2
+      },
+      {
+        "fuel": "HVO Future",
+        "self": "1",
+        "count": 8
+      },
+      {
+        "fuel": "HVO eco diesel",
+        "self": "0",
+        "count": 4
+      },
+      {
+        "fuel": "HVO eco diesel",
+        "self": "1",
+        "count": 4
+      },
+      {
+        "fuel": "HVO100",
+        "self": "0",
+        "count": 46
+      },
+      {
+        "fuel": "HVO100",
+        "self": "1",
+        "count": 58
+      },
+      {
+        "fuel": "HVOlution",
+        "self": "0",
+        "count": 937
+      },
+      {
+        "fuel": "HVOlution",
+        "self": "1",
+        "count": 1540
+      },
+      {
+        "fuel": "HVOvolution",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "HVOvolution",
+        "self": "1",
+        "count": 3
+      },
+      {
+        "fuel": "Hi-Q Diesel",
+        "self": "0",
+        "count": 626
+      },
+      {
+        "fuel": "Hi-Q Diesel",
+        "self": "1",
+        "count": 696
+      },
+      {
+        "fuel": "HiQ Perform B100 Ottani",
+        "self": "0",
+        "count": 4
+      },
+      {
+        "fuel": "HiQ Perform B100 Ottani",
+        "self": "1",
+        "count": 3
+      },
+      {
+        "fuel": "HiQ Perform+",
+        "self": "0",
+        "count": 319
+      },
+      {
+        "fuel": "HiQ Perform+",
+        "self": "1",
+        "count": 329
+      },
+      {
+        "fuel": "L-GNC",
+        "self": "0",
+        "count": 119
+      },
+      {
+        "fuel": "L-GNC",
+        "self": "1",
+        "count": 21
+      },
+      {
+        "fuel": "Metano",
+        "self": "0",
+        "count": 1472
+      },
+      {
+        "fuel": "Metano",
+        "self": "1",
+        "count": 103
+      },
+      {
+        "fuel": "REHVO",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "REHVO",
+        "self": "1",
+        "count": 46
+      },
+      {
+        "fuel": "S-Diesel",
+        "self": "0",
+        "count": 45
+      },
+      {
+        "fuel": "S-Diesel",
+        "self": "1",
+        "count": 54
+      },
+      {
+        "fuel": "Supreme Diesel",
+        "self": "0",
+        "count": 682
+      },
+      {
+        "fuel": "Supreme Diesel",
+        "self": "1",
+        "count": 905
+      },
+      {
+        "fuel": "V-Power",
+        "self": "0",
+        "count": 6
+      },
+      {
+        "fuel": "V-Power",
+        "self": "1",
+        "count": 6
+      },
+      {
+        "fuel": "V-Power Diesel",
+        "self": "0",
+        "count": 1
+      },
+      {
+        "fuel": "V-Power Diesel",
+        "self": "1",
+        "count": 1
+      },
+      {
+        "fuel": "Verde speciale",
+        "self": "0",
+        "count": 2
+      },
+      {
+        "fuel": "Verde speciale",
+        "self": "1",
+        "count": 2
+      }
+    ],
+    "registry_blank_fields": {
+      "Latitudine": 4,
+      "Longitudine": 4,
+      "Nome Impianto": 16
+    },
+    "malformed_registry_source_samples": [
+      {
+        "logical_row": 206,
+        "fields": 12,
+        "source_station_identifier": "40820",
+        "first_6_fields": [
+          "40820",
+          "STOIL SIMPLE ",
+          " gestori.prezzibenzina.it",
+          "Pompe Bianche",
+          "Stradale",
+          "STOIL SIMPLE "
+        ],
+        "last_4_fields": [
+          "ALESSANDRIA",
+          "AL",
+          "44.91646597782148",
+          "8.701209425926208"
+        ]
+      },
+      {
+        "logical_row": 1336,
+        "fields": 11,
+        "source_station_identifier": "23316",
+        "first_6_fields": [
+          "23316",
+          "SANTORO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "SANTORO PETROLI - FIUMARA ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CARIFE",
+          "AV",
+          "41.01864196825124",
+          "15.180299207568169"
+        ]
+      },
+      {
+        "logical_row": 1377,
+        "fields": 11,
+        "source_station_identifier": "56803",
+        "first_6_fields": [
+          "56803",
+          "SANTORO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "SANTORO PETROLI - GROTTAMINARDA ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "GROTTAMINARDA",
+          "AV",
+          "41.064255847097606",
+          "15.08650149968337"
+        ]
+      },
+      {
+        "logical_row": 1381,
+        "fields": 11,
+        "source_station_identifier": "48333",
+        "first_6_fields": [
+          "48333",
+          "SANTORO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "SANTORO PETROLI - GUARDIA ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "GUARDIA LOMBARDI",
+          "AV",
+          "40.958367990767314",
+          "15.209122840614317"
+        ]
+      },
+      {
+        "logical_row": 1390,
+        "fields": 11,
+        "source_station_identifier": "23317",
+        "first_6_fields": [
+          "23317",
+          "SANTORO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "SANTORO PETROLI - LIONI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "LIONI",
+          "AV",
+          "40.89819441170126",
+          "15.162087678909302"
+        ]
+      },
+      {
+        "logical_row": 4657,
+        "fields": 11,
+        "source_station_identifier": "35553",
+        "first_6_fields": [
+          "35553",
+          "PETROLJ - SOCIETA' A RESPONSABILITA' LIMITATA",
+          "Esso",
+          "Stradale",
+          "PV1 ESSO FABOZZI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "TRENTOLA-DUCENTA",
+          "CE",
+          "40.97784114336101",
+          "14.189696538206462"
+        ]
+      },
+      {
+        "logical_row": 4658,
+        "fields": 11,
+        "source_station_identifier": "33029",
+        "first_6_fields": [
+          "33029",
+          "PETROLJ - SOCIETA' A RESPONSABILITA' LIMITATA",
+          "Esso",
+          "Stradale",
+          "PV2 ESSO FABOZZI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "TRENTOLA-DUCENTA",
+          "CE",
+          "40.978692518259464",
+          "14.19046683989258"
+        ]
+      },
+      {
+        "logical_row": 4659,
+        "fields": 11,
+        "source_station_identifier": "33028",
+        "first_6_fields": [
+          "33028",
+          "PETROLJ - SOCIETA' A RESPONSABILITA' LIMITATA",
+          "Esso",
+          "Stradale",
+          "PV3 ESSO FABOZZI METANO GPL ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "TRENTOLA-DUCENTA",
+          "CE",
+          "40.97343811234559",
+          "14.14590613575433"
+        ]
+      },
+      {
+        "logical_row": 4968,
+        "fields": 11,
+        "source_station_identifier": "37846",
+        "first_6_fields": [
+          "37846",
+          "VENTURA LUIGI GABRIELE",
+          "Pompe Bianche",
+          "Stradale",
+          "VENTURA CARBURANTI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "GELA",
+          "CL",
+          "37.12027223554337",
+          "14.13180224597454"
+        ]
+      },
+      {
+        "logical_row": 5693,
+        "fields": 11,
+        "source_station_identifier": "13922",
+        "first_6_fields": [
+          "13922",
+          "LOIACONO & CO. S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "A1 CARBURANTI - CASTROVILLARI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CASTROVILLARI",
+          "CS",
+          "39.8272167592723",
+          "16.21960759162903"
+        ]
+      },
+      {
+        "logical_row": 5716,
+        "fields": 11,
+        "source_station_identifier": "30740",
+        "first_6_fields": [
+          "30740",
+          "C.F. AUTOGRILL S.R.L.",
+          "Q8",
+          "Stradale",
+          "Q8-ZGAS CORIGLIANO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CORIGLIANO CALABRO",
+          "CS",
+          "39.69139832428801",
+          "16.45321535379559"
+        ]
+      },
+      {
+        "logical_row": 6374,
+        "fields": 11,
+        "source_station_identifier": "40626",
+        "first_6_fields": [
+          "40626",
+          "ENERGICA - AMATO",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - AMATO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "AMATO",
+          "CZ",
+          "38.939448009774125",
+          "16.4613825827837"
+        ]
+      },
+      {
+        "logical_row": 6400,
+        "fields": 11,
+        "source_station_identifier": "41470",
+        "first_6_fields": [
+          "41470",
+          "ENERGICA - FALLUC",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - FALLUC ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CATANZARO",
+          "CZ",
+          "38.878171379430064",
+          "16.60056173801422"
+        ]
+      },
+      {
+        "logical_row": 6401,
+        "fields": 11,
+        "source_station_identifier": "35311",
+        "first_6_fields": [
+          "35311",
+          "ENERGICA - GAGLIANO",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - GAGLIANO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CATANZARO",
+          "CZ",
+          "38.9135316",
+          "16.5703306"
+        ]
+      },
+      {
+        "logical_row": 6402,
+        "fields": 11,
+        "source_station_identifier": "50981",
+        "first_6_fields": [
+          "50981",
+          "ENERGICA - STADIO",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - STADIO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CATANZARO",
+          "CZ",
+          "38.919035564949354",
+          "16.586290481282454"
+        ]
+      },
+      {
+        "logical_row": 6405,
+        "fields": 11,
+        "source_station_identifier": "57612",
+        "first_6_fields": [
+          "57612",
+          "ESSO - EMILIA",
+          "Esso",
+          "Stradale",
+          "ESSO - EMILIA ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "CATANZARO",
+          "CZ",
+          "38.86500543355504",
+          "16.624846877893727"
+        ]
+      },
+      {
+        "logical_row": 6440,
+        "fields": 11,
+        "source_station_identifier": "48714",
+        "first_6_fields": [
+          "48714",
+          "ENERGICA - GIMIGLIANO",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - GIMIGLIANO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "GIMIGLIANO",
+          "CZ",
+          "38.97379747650543",
+          "16.53405131284086"
+        ]
+      },
+      {
+        "logical_row": 6493,
+        "fields": 11,
+        "source_station_identifier": "36274",
+        "first_6_fields": [
+          "36274",
+          "ENERGICA - MAGISANO",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - MAGISANO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "MAGISANO",
+          "CZ",
+          "39.01175258445789",
+          "16.629978048324116"
+        ]
+      },
+      {
+        "logical_row": 6497,
+        "fields": 11,
+        "source_station_identifier": "50982",
+        "first_6_fields": [
+          "50982",
+          "ENERGICA - MARCELLINARA",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - MARCELLINARA ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "MARCELLINARA",
+          "CZ",
+          "38.9219834100778",
+          "16.479359442927585"
+        ]
+      },
+      {
+        "logical_row": 6530,
+        "fields": 11,
+        "source_station_identifier": "48971",
+        "first_6_fields": [
+          "48971",
+          "ESSO - SIMERI CRICHI",
+          "Esso",
+          "Stradale",
+          "ESSO - SIMERI CRICHI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "SIMERI CRICHI",
+          "CZ",
+          "38.86602293132195",
+          "16.685563018750294"
+        ]
+      },
+      {
+        "logical_row": 6546,
+        "fields": 11,
+        "source_station_identifier": "59004",
+        "first_6_fields": [
+          "59004",
+          "ENERGICA - TIRIOLO",
+          "Pompe Bianche",
+          "Stradale",
+          "ENERGICA - TIRIOLO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "TIRIOLO",
+          "CZ",
+          "38.95016035825416",
+          "16.51204079389572"
+        ]
+      },
+      {
+        "logical_row": 6964,
+        "fields": 11,
+        "source_station_identifier": "34895",
+        "first_6_fields": [
+          "34895",
+          "RUBINO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "RUBINO PETROLI AP ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "APRICENA",
+          "FG",
+          "41.78029514967377",
+          "15.439175134393292"
+        ]
+      },
+      {
+        "logical_row": 7146,
+        "fields": 11,
+        "source_station_identifier": "36033",
+        "first_6_fields": [
+          "36033",
+          "RUBINO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "RUBINO PETROLI SP ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "SAN PAOLO DI CIVITATE",
+          "FG",
+          "41.73232250661167",
+          "15.259980261325836"
+        ]
+      },
+      {
+        "logical_row": 7177,
+        "fields": 11,
+        "source_station_identifier": "42417",
+        "first_6_fields": [
+          "42417",
+          "RUBINO PETROLI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "RUBINO PETROLI TO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "TORREMAGGIORE",
+          "FG",
+          "41.6878384411133",
+          "15.300999283790588"
+        ]
+      },
+      {
+        "logical_row": 8227,
+        "fields": 11,
+        "source_station_identifier": "46816",
+        "first_6_fields": [
+          "46816",
+          "Bernardini - Grosseto",
+          "Aquila",
+          "Stradale",
+          "BERNARDINI - GROSSETO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "GROSSETO",
+          "GR",
+          "42.828633213166974",
+          "11.138425469398499"
+        ]
+      },
+      {
+        "logical_row": 8246,
+        "fields": 11,
+        "source_station_identifier": "51067",
+        "first_6_fields": [
+          "51067",
+          "GRIFO CARBURANTI S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "GRIFO CARBURANTI ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "GROSSETO",
+          "GR",
+          "42.74916869923278",
+          "11.11189277041856"
+        ]
+      },
+      {
+        "logical_row": 8558,
+        "fields": 11,
+        "source_station_identifier": "44591",
+        "first_6_fields": [
+          "44591",
+          "GARAGE ROBERTO SRL",
+          "Garage Roberto",
+          "Stradale",
+          "GARAGE ROBERTO - LECCO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "LECCO",
+          "LC",
+          "45.864795292244224",
+          "9.389112889766693"
+        ]
+      },
+      {
+        "logical_row": 8625,
+        "fields": 11,
+        "source_station_identifier": "63596",
+        "first_6_fields": [
+          "63596",
+          "RAOIL S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "RAOIL - ANDRANO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "ANDRANO",
+          "LE",
+          "39.979114293152016",
+          "18.375330041000364"
+        ]
+      },
+      {
+        "logical_row": 8683,
+        "fields": 11,
+        "source_station_identifier": "63608",
+        "first_6_fields": [
+          "63608",
+          "RAOIL S.R.L.",
+          "Pompe Bianche",
+          "Stradale",
+          "RAOIL - COPERTINO ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "COPERTINO",
+          "LE",
+          "40.24308358165508",
+          "18.08149045439756"
+        ]
+      },
+      {
+        "logical_row": 9158,
+        "fields": 11,
+        "source_station_identifier": "58471",
+        "first_6_fields": [
+          "58471",
+          "SMAF SERVICES S.R.L.",
+          "Smaf",
+          "Stradale",
+          "SMAF 1068 - MARCIANA ",
+          " gestori.prezzibenzina.it"
+        ],
+        "last_4_fields": [
+          "MARCIANA",
+          "LI",
+          "42.785514179603716",
+          "10.245681281089793"
+        ]
+      }
+    ],
+    "unresolved_original_rows": [
+      {
+        "row": 16709,
+        "fields": [
+          "32772",
+          "STAROIL - ANZIO",
+          "Pompe Bianche",
+          "Stradale",
+          "STAROIL - ANZIO ",
+          "",
+          " gestori.prezzibenzina.it",
+          "VIA NETTUNENSE KM. 34,750  00042",
+          "ANZIO",
+          "RM",
+          "41.47366181263028",
+          "12.625812292098999"
+        ]
+      }
+    ],
+    "bad_price_source_samples": [],
+    "inference_warning": "Source extraction date represents published 08:00 observation date, not price communication time or download time; source cross-check via independent HTTPS not achieved."
+  },
+  "original_source_data_mutated": false,
+  "source_period_availability_rule": "Single live current 08:00 date (2026-11-22) only; historic 2015–2026 quarterly archives separately S04."
+}

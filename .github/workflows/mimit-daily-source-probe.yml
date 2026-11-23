@@ -1,0 +1,55 @@
+name: MIMIT latest daily original source forensic probe
+on:
+  push:
+    branches: [work/mimit-daily-current-s09]
+    paths: [".github/workflows/mimit-daily-source-probe.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire complete official MIMIT 08-00 price and station registry CSV
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          for file in prezzo_alle_8 anagrafica_impianti_attivi; do
+            curl -fLS --retry 4 --retry-all-errors --retry-delay 2 --connect-timeout 20 --max-time 240 \
+              "https://www.mimit.gov.it/images/exportCSV/$file.csv" -o "/tmp/mimit/$file.csv"
+            test "$(wc -c < "/tmp/mimit/$file.csv")" -ge 100000
+            sha256sum "/tmp/mimit/$file.csv"
+            file "/tmp/mimit/$file.csv"
+          done
+          python - <<'PY'
+          from pathlib import Path
+          from collections import Counter
+          import csv,hashlib
+          for p in Path("/tmp/mimit").glob("*.csv"):
+              data=p.read_bytes()
+              print("SOURCE",p.name,"bytes",len(data),"sha256",hashlib.sha256(data).hexdigest(),"CRLF",data.count(b'\r\n'),"BOM",data[:4],flush=True)
+              for encoding in ('utf-8-sig','latin1'):
+                  try:
+                      text=data.decode(encoding)
+                      print("ENCODING",p.name,encoding)
+                      break
+                  except UnicodeError: continue
+              lines=text.splitlines()
+              print("SOURCE_LINES",p.name,len(lines))
+              print("FIRST_LINES",p.name,[repr(x[:440]) for x in lines[:6]])
+              print("LAST_LINES",p.name,[repr(x[:440]) for x in lines[-3:]])
+              header=lines[1].split("|") if len(lines)>1 else []
+              print("FIELD_COUNT",p.name,len(header),header)
+              errors=Counter();cells=Counter();ids=Counter()
+              for ix,line in enumerate(lines[2:],3):
+                  row=next(csv.reader([line],delimiter="|"))
+                  cells[len(row)]+=1
+                  if len(row)==len(header) and len(row)>0:ids[row[0]]+=1
+                  else:
+                      errors['field_mismatch']+=1
+                      if errors['field_mismatch']<=5:print("BAD_ROW",p.name,ix,repr(line[:400]))
+              print("ROWS",p.name,"widths",dict(cells),"repeated_station_ids",sum(v>1 for v in ids.values()),"unique_stations",len(ids))
+          PY

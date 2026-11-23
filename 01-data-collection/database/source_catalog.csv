@@ -2,7 +2,7 @@ source_id,category,dataset_slug,sql_target,design_status,official_url
 MASE_MONTHLY_FUEL_PRICES,fuel-market,mase-monthly-prices,wds.fuel_prices,ddl_defined,https://sisen.mase.gov.it/dgsaie/prezzi-mensili-carburanti
 FUEL_MARKET__MASE_WEEKLY_PRICES,fuel-market,mase-weekly-prices,wds.fuel_prices,ddl_defined,https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti
 FUEL_MARKET__MIMIT_STATION_PRICES,fuel-market,mimit-station-prices,wds.station_fuel_prices,ddl_defined,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi
-FUEL_MARKET__MIMIT_DAILY_PRICES,fuel-market,mimit-daily-prices,wds.station_fuel_prices,candidate,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+FUEL_MARKET__MIMIT_DAILY_PRICES,fuel-market,mimit-daily-prices,wds.station_fuel_prices + wds.station_registry_snapshots,ddl_defined,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 FUEL_MARKET__MIMIT_STATION_REGISTRY,fuel-market,mimit-station-registry,wds.stations + wds.station_registry_snapshots,ddl_defined,https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 FUEL_MARKET__EU_OIL_BULLETIN,fuel-market,eu-oil-bulletin,wds.eu_oil_bulletin_prices,ddl_defined,https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
 FUEL_MARKET__BRENT_CRUDE,fuel-market,brent-crude,wds.oil_market_prices,ddl_defined,https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
