@@ -66,11 +66,14 @@ def audit(archive,expected_sha,qa_path,ledger):
                 else:
                     key,amount=parsed
                     if key in keys:
-                        if keys[key]!=tuple(row):raise ValueError("Conflicting price station/fuel/mode on "+d)
-                        classification="identical_station_fuel_mode_duplicate"
-                        counts["identical_duplicate_price_rows"]+=1
+                        if keys[key][0]!=tuple(row):
+                            classification="conflicting_original_station_fuel_mode"
+                            counts["conflicting_duplicate_price_rows"]+=1
+                        else:
+                            classification="identical_station_fuel_mode_duplicate"
+                            counts["identical_duplicate_price_rows"]+=1
                     else:
-                        keys[key]=tuple(row)
+                        keys[key]=(tuple(row),rows.line_num)
                         counts["canonical_source_rows"]+=1
                         labels[row[1]]+=1
                         counts["low_price_rows"]+=int(amount<=Decimal("0.010"))
@@ -79,16 +82,20 @@ def audit(archive,expected_sha,qa_path,ledger):
                             "archive_member":member,"tar_entry_index":entry["tar_entry_index"],
                             "day":d,"source_csv_line":rows.line_num,"original_fields":row,
                             "classification":classification}
+                    if classification=="conflicting_original_station_fuel_mode":
+                        record["first_original_fields"]=list(keys[key][0])
+                        record["first_physical_csv_line"]=keys[key][1]
+                        record["requires_manual_source_resolution"]=True
                     output.write(json.dumps(record,ensure_ascii=False)+"\n")
                     if len(examples.setdefault(classification,[]))<2:
                         examples[classification].append({k:v for k,v in record.items() if k!="original_fields"})
       tmp.replace(ledger)
     finally:tmp.unlink(missing_ok=True)
-    if counts["source_rows"]!=counts["canonical_source_rows"]+counts["quarantined_original_rows"]+counts["identical_duplicate_price_rows"]:
+    if counts["source_rows"]!=counts["canonical_source_rows"]+counts["quarantined_original_rows"]+counts["identical_duplicate_price_rows"]+counts["conflicting_duplicate_price_rows"]:
         raise ValueError("Original price source rows not conserved")
     result={"stage":"S05 forensic source classification; historical station prices NOT S09",
       "source_archive":archive.name,"source_archive_sha256":expected_sha,"counts":dict(sorted(counts.items())),
-      "quarantine_classes":dict(sorted(kinds.items())),"distinct_fuel_labels":len(labels),
+      "quarantine_classes":dict(sorted(kinds.items())),"source_conflicts_require_review":bool(counts["conflicting_duplicate_price_rows"]),"distinct_fuel_labels":len(labels),
       "original_fuel_labels":dict(sorted(labels.items())),"source_missing_or_empty_days":bad_days,
       "bounded_examples":examples,"source_exception_ledger_sha256":digest(ledger),"original_archive_mutated":False}
     qa_path.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
