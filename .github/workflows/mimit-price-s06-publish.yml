@@ -5,10 +5,6 @@ on:
       - MIMIT S06 full-original historical all-label price normalization
     types: [completed]
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/mimit-price-s06-publish.yml
 permissions:
   actions: read
   contents: write
