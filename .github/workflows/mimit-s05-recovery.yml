@@ -1,0 +1,111 @@
+name: MIMIT S05 source reversible repair candidate tests
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/mimit-s05-recovery.yml"
+      - "01-data-collection/fuel-market/mimit-station-registry/s05_validate_recovery.py"
+      - "01-data-collection/fuel-market/mimit-station-registry/test_s05_validate_recovery.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: python -m unittest discover -s 01-data-collection/fuel-market/mimit-station-registry -p 'test_s05_validate_recovery.py' -v
+  original:
+    needs: synthetic
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {year: 2015, quarter: 1}
+          - {year: 2015, quarter: 2}
+          - {year: 2015, quarter: 3}
+          - {year: 2015, quarter: 4}
+          - {year: 2016, quarter: 1}
+          - {year: 2016, quarter: 2}
+          - {year: 2016, quarter: 3}
+          - {year: 2016, quarter: 4}
+          - {year: 2017, quarter: 1}
+          - {year: 2017, quarter: 2}
+          - {year: 2017, quarter: 3}
+          - {year: 2017, quarter: 4}
+          - {year: 2018, quarter: 1}
+          - {year: 2018, quarter: 2}
+          - {year: 2018, quarter: 3}
+          - {year: 2018, quarter: 4}
+          - {year: 2019, quarter: 1}
+          - {year: 2019, quarter: 2}
+          - {year: 2019, quarter: 3}
+          - {year: 2019, quarter: 4}
+          - {year: 2020, quarter: 1}
+          - {year: 2020, quarter: 2}
+          - {year: 2020, quarter: 3}
+          - {year: 2020, quarter: 4}
+          - {year: 2021, quarter: 1}
+          - {year: 2021, quarter: 2}
+          - {year: 2021, quarter: 3}
+          - {year: 2021, quarter: 4}
+          - {year: 2022, quarter: 1}
+          - {year: 2022, quarter: 2}
+          - {year: 2022, quarter: 3}
+          - {year: 2022, quarter: 4}
+          - {year: 2023, quarter: 1}
+          - {year: 2023, quarter: 2}
+          - {year: 2023, quarter: 3}
+          - {year: 2023, quarter: 4}
+          - {year: 2024, quarter: 1}
+          - {year: 2024, quarter: 2}
+          - {year: 2024, quarter: 3}
+          - {year: 2024, quarter: 4}
+          - {year: 2025, quarter: 1}
+          - {year: 2025, quarter: 2}
+          - {year: 2025, quarter: 3}
+          - {year: 2025, quarter: 4}
+          - {year: 2026, quarter: 1}
+          - {year: 2026, quarter: 2}
+          - {year: 2026, quarter: 3}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YEAR: ${{ matrix.year }}
+      QUARTER: ${{ matrix.quarter }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Verify and reconcile actual original rows by source quarter
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/mimit
+          gh release download "mimit-archivi-${YEAR}" --repo "${{ github.repository }}" --pattern "mimit_anagrafica_${YEAR}_Q${QUARTER}.tar.gz" --dir /tmp/mimit
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          y,q=int(os.environ["YEAR"]),int(os.environ["QUARTER"])
+          manifest=json.loads(Path("01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json").read_text())
+          matched=[a for a in manifest["assets"] if a["year"]==y and a["quarter"]==q and a["kind"]=="anagrafica"]
+          assert len(matched)==1
+          src=Path("/tmp/mimit")/matched[0]["name"]
+          assert src.stat().st_size==matched[0]["size_bytes"]
+          subprocess.run(["python","01-data-collection/fuel-market/mimit-station-registry/s05_validate_recovery.py",
+            "--archive",str(src),"--expected-sha256",matched[0]["sha256"],
+            "--summary",f"/tmp/mimit/{y}_Q{q}_recover_qa.json",
+            "--ledger",f"/tmp/mimit/{y}_Q{q}_recover_ledger.jsonl.gz"],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mimit-s05-recovery-${{ matrix.year }}-Q${{ matrix.quarter }}
+          path: |
+            /tmp/mimit/*_recover_qa.json
+            /tmp/mimit/*_recover_ledger.jsonl.gz
+          if-no-files-found: warn
+          retention-days: 30
