@@ -95,6 +95,11 @@ def audit():
         r["total_logical_record_rows"]+=1
         if len(row)!=10:
             r["malformed_field_count"]+=1
+            markers=sum(v.strip()=="gestori.prezzibenzina.it" for v in row)
+            r[f"malformed_vendor_marker_count_{markers}"]+=1
+            if markers==len(row)-10:r["candidate_deterministic_vendor_pipe_reconstruction"]+=1
+            else:r["requires_individual_manual_source_review"]+=1
+
             r[f"malformed_width_{len(row)}"]+=1
             if len(malformed)<30:
                 malformed.append({"logical_row":rowi,"fields":len(row),
