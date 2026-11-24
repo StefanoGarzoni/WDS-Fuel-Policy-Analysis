@@ -42,3 +42,7 @@ Source folders document how their own records map into shared SQL entities. Anot
 ## Integration
 
 Assess retail margin proxy relative to CIF MED and ex-tax pump price. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+
+## Shared source acquisition — 2026-11-24
+
+The [CIF MED source collection audit](../refined-wholesale/README.md#source-acquisition-audit--2026-11-24-s02-original-byte-handoff-pending) also collects the MIMIT national component dashboards and supplementary FIGISC reports relevant to this dataset. Do not download the same original files twice or confuse benchmark quotes, gross theoretical distribution margin, refinery margins and actual distributor profits. MIMIT monthly dashboard methodology defines theoretical distribution as net-of-tax pump price minus the refined-product quote. Preserve the explicitly printed reported margin separately from any derived residual; independently verify component arithmetic with the published rounding precision. S02 remains until original source bytes and rights are reviewed, normalization and genuine SQL verification completed.

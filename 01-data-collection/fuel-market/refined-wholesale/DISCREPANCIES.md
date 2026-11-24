@@ -12,3 +12,13 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+## Open source audit (2026-11-24)
+
+| ID | Issue | Required resolution | Status |
+| --- | --- | --- | --- |
+| CIF-SRC-01 | MIMIT indexes contain quarterly reports and monthly dashboards, not a downloadable primary quote feed; cached views differ in newest report vintage. | Freeze both actual live index HTMLs and all relevant linked originals, record exact source URL, bytes, SHA and retrieval time; compare discovered links against indexed coverage. | Open; collector prepared, real bytes pending |
+| CIF-SRC-02 | FIGISC publishes retrospective annual/monthly reports attributed to commercial and public sources; reported scope does not establish full row coverage. | Inspect exact PDF tables and labels, distinguish frequency, market basis and units, document overlaps/coverage. | Open |
+| CIF-RIGHTS-01 | Public access does not prove a right to redistribute third-party commercial quotations. | Review per-document terms and rights; retain private originals; do not publish restricted original documents or commercial feed values without permission. | Open |
+| CIF-EXTRACT-01 | Monthly ministerial charts contain printed rounded component labels; some other charts have unlabeled points. | Capture exact printed values with original page/label/precision; mark unlabeled points unavailable, not fabricated observations. | Open |
+| CIF-UNIT-01 | EUR/litre, EUR/1000 litres, USD/tonne and USD/barrel may coexist. | Normalize equivalent volume units exactly only; no mass/volume or FX conversion without documented source methodology. Preserve original unit. | Open |
