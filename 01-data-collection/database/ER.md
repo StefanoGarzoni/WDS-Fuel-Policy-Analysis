@@ -8,6 +8,8 @@ The `wds` namespace deliberately prevents a name collision with the older `dbo.F
 
 ## Source lineage and defined canonical schema
 
+The station-price diagram represents the final schema after [migration 025](schema/025_mimit_price_original_fuel_binary_key.sql): `source_fuel_label_sha256` is a persisted BINARY(32) computation over the exact original UTF-16 label; `source_fuel_label` is preserved and is not itself a primary-key column. DDL 007 alone is the baseline before that migration.
+
 ```mermaid
 erDiagram
     DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : "has versions"
@@ -73,7 +75,8 @@ erDiagram
         varchar source_id PK,FK
         date snapshot_date PK
         int station_id PK
-        nvarchar source_fuel_label PK
+        nvarchar source_fuel_label
+        binary source_fuel_label_sha256 PK
         bit is_self PK
         char source_snapshot_sha256 FK
         nvarchar archive_member
