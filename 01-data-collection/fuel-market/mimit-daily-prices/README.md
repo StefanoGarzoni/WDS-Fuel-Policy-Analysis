@@ -11,7 +11,7 @@
 - Both complete original-source files internally state **`Estrazione del 2026-11-22`**, encoded UTF-8 with `|` separators. Distinguish source reference time **08:00** from every row's original `dtComu` last-communication time and from file upload/download time.
 - MIMIT HTTP acquisition was unavailable inside GitHub Actions, so the two original files were **downloaded/uploaded manually by the repository owner**. Their exact hashes and every row have been audited; do not misrepresent this as an independently re-fetched original from the ministerial HTTPS endpoint.
 
-**Source vintage boundary:** one **2026-11-22** original daily snapshot; NOT full 1970–2026 or all 2015–2026 days. The separately archived historical MIMIT quarterly price and registry sources (47 quarter pairs, 94 unchanged Release assets through 2026 Q3) remain **S04**. The project's 1970 lower bound applies **only where the provider has actually published observations**. For 2026 Q4, collect daily originals in distinct vintage folders or use the official historical quarterly source once published, without inventing unavailable days.
+**Source vintage boundary:** one **2026-11-22** original daily snapshot; NOT full 1970–2026 or all 2015–2026 days. The separately archived historical MIMIT quarterly price and registry sources (47 quarter pairs, 94 unchanged Release assets through 2026 Q3) are independently **S09**: [historical prices](../mimit-station-prices/CERTIFICATION.md) and [historical registry](../mimit-station-registry/CERTIFICATION.md). The project's 1970 lower bound applies **only where the provider has actually published observations**. For 2026 Q4, collect daily originals in distinct vintage folders or use the official historical quarterly source once published, without inventing unavailable days.
 
 ## Verified original data coverage (complete, no subset)
 
@@ -30,7 +30,7 @@
 | Reimport inserted facts | **0** |
 | Deliberately corrupted SQL price | **Detected and transaction rolled back** |
 
-Unlike the historical normalization that initially selects only `Benzina` and `Gasolio`, this current daily S09 source **preserves every original fuel label and price row**. The canonical `fuel_type` and `price_unit` fields are populated **only** for documented unambiguous standard labels; all other exact commercial labels remain available with NULL derived classification until a validated dictionary is built. Raw data and source text are never altered or silently corrected.
+Like the subsequently certified all-label historical normalization, this current daily S09 source **preserves every original fuel label and price row**. The canonical `fuel_type` and `price_unit` fields are populated **only** for documented unambiguous standard labels; all other exact commercial labels remain available with NULL derived classification until a validated dictionary is built. Raw data and source text are never altered or silently corrected.
 
 ## Raw, processed, QA, tests and schemas
 
