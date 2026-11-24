@@ -1,0 +1,426 @@
+{
+  "stage": "S08 genuine original SHA-verified 47-quarter SQL evidence; S09 remains a separate decision",
+  "github_original_sql_success_quarters": 42,
+  "real_local_sql_2022_success_quarters": 5,
+  "source_immutable_S06_run": 45186437500,
+  "quarters": [
+    {
+      "year": 2015,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "6f00769420454aba9fa601f30d1c8a96ac9cdb453f9c9b2bed36405d14b7d7b3",
+      "sql_proof_sha256": "3d0ba10bbc2ffe47e81cf0e88850be10f73e316309435ac9d393aceac66c7436",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2015,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "106e810aef83794b16c20562f50b4c23a34714a21b83b402b85d882d0f7ff7c4",
+      "sql_proof_sha256": "29a92a820d395c29c41ff5719b4b9e5a2dd50f1c30620ceddbd362d0c522365c",
+      "github_action_run_id": 45203451590,
+      "github_tested_code_commit": "6b691eccf09754cc867f91ceb7b92ecca91e862c"
+    },
+    {
+      "year": 2015,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "361624e7f6d7800c95dee15ac17f208bb2a0394828d6a28ffd2968f32e3d6453",
+      "sql_proof_sha256": "1e008c5954802a34cf2fa3303c1fe157a79db45673174bae35d04b186f2d57d8",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2015,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "cd50727441445092200bb8aa4b75329ee4f021bc661234e8763c48aba652bf4f",
+      "sql_proof_sha256": "a359a8dc87b61abb85f1aef701301cefcf1ae7efb77f258eb91036fab71f8293",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2016,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "7f6637f57c88cf87f799c37073b1ffb7ce1ebaed5dec80e96a02828e6041d22d",
+      "sql_proof_sha256": "41f283361d35312c1c74982ec4fc48499aa06b1cf2f246e7c8bd8acb63b343c0",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2016,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "f9a43f818ef77345f4ce19e83301ef5d013d7b621c3b29a530f519367c366c7b",
+      "sql_proof_sha256": "df02ba64f741483222c165a2d14f61a29c6442e62df6e94e39992d6cd35bb5f9",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2016,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "bc90061b0ceddd9670d703252ea66dd5c822292c1830fd091c4dbae77eae698f",
+      "sql_proof_sha256": "0509cda7cb6ca68b14aa4b22c31fc014d69624c3fae181a1b753347c122c5873",
+      "github_action_run_id": 45203451590,
+      "github_tested_code_commit": "6b691eccf09754cc867f91ceb7b92ecca91e862c"
+    },
+    {
+      "year": 2016,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "fb87b44178712fa510de916dca6f0e2c08f29446628bfdea42c5a6eae6b29ad9",
+      "sql_proof_sha256": "5ddde3d72d5cf981a393317ff88367e55a23d3479a47e7bab9598bc8e519c180",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2017,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "729800c84acee92a8b590006935592eda4e9a52ffea76be6340bd39683f932cd",
+      "sql_proof_sha256": "6dcf271eb6191a535dd730af900cb6b9a849d75464a8e855f0ddbd0ea59134b8",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2017,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "c031f0f1da66b6a8a758e422b8ace6d5427b73a526fe11ea967571a813f231bd",
+      "sql_proof_sha256": "de7fed766ae2400f43fc58d506a747395188b766a593085a772e0e82f4663ecd",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2017,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "acc681a42e8546a8fb1d00f2df6cb837ab38cb097595ece8d4c72bcf48927fc2",
+      "sql_proof_sha256": "24d1551ed6007d0acd61f6449dad2c7667de8b5a611348c40d837fa952fa1bce",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2017,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "102ea5a30e18a4ddb0d01164c30ec08a03b6e73ef03316ddefd321d775cecde9",
+      "sql_proof_sha256": "2bd4b41febc68d883dff12d70d4d11abd0ee09e535d308726bc6f3daf96aaa6b",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2018,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "d293599a2d74c77ed2651bdc7b18519849cc90610da1d60bd601de376e0d4ce7",
+      "sql_proof_sha256": "deb7e4b773478049b428ed680b4929845d53f3b4c739447c5cd1ef521cd5ef53",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2018,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "f3328f79a5085f8e52b43eb91092c1c86af9792f9335f3ed507d40f509285d3e",
+      "sql_proof_sha256": "7859a7d9b534d24e1bfe43e50e4ca2ba07718c48c0050b3b5f53a82c9f732a50",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2018,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "79928f23c6c8a083b6070ad84e2b7eed44751b93114a21ab332c485e86261277",
+      "sql_proof_sha256": "d61218656222156c5a6220e98c09eb180a43cf488d2025b55e8dba828cb8404e",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2018,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "8c15699b39adf8226f5a82c10ac053ef10d436e76e633071558397c057c4961f",
+      "sql_proof_sha256": "d397d8ac6a375ed7876368f91a591469af71aeecee22e2de45ddb555dd4a9733",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2019,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "8e9c208061d507214a0b0887f501a97243467584e6364cc5424f6dea9cafa9d1",
+      "sql_proof_sha256": "8617c4fbb860ac56c8ef053f79c6be6b5329a2e279748cf5d3e058eb15dfa01c",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2019,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "7720aeb34015c092a78d463a8ca8654a3180c9ebfa472c2bca57543ddb6e8da9",
+      "sql_proof_sha256": "c86f6a73c34d94234421b9e48dee737fdd060c85ef2eb394d8a42275743896b1",
+      "github_action_run_id": 45203451590,
+      "github_tested_code_commit": "6b691eccf09754cc867f91ceb7b92ecca91e862c"
+    },
+    {
+      "year": 2019,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "4df4fc13a90835818acff99a5acb95b06562bb7aa972eaeff8ecb07d851d4728",
+      "sql_proof_sha256": "ca6d951de884d92bd02940b39130731c0d3e2467ef7bf6378f1e32b9b601f433",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2019,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "89d739b39f9f083076a187479e189f11a67e4dab936adc774d06296103874979",
+      "sql_proof_sha256": "0cf73e73cc518db9b8b520654fe39151f406009c6aff80ddae63c70807918e32",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2020,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "fce660bb76ac69073c1b1dccdc86701b6521b43571e04cf63c4b0a3007ff9bc3",
+      "sql_proof_sha256": "23d84bc913711d05d7c0e82489ee5e8ef9bce51754dde8c64a37cbb2afda7f3e",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2020,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "858ad6e482482b01bf74dffb5fcf07c3c81a10d408fbf068b0c0cd22bde50fde",
+      "sql_proof_sha256": "4f17676cbbc836317733591287643b2d7c26837064d76b54e95cb2c538e7438c",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2020,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "713f50964f7c1e044cb9bf44c6d4f15c01229efb9797123d449a0f9a19fe9129",
+      "sql_proof_sha256": "b0f95d9666308213f972dd8bb7b7ef1781d86f3e49602c39032ad1c2a074d6d4",
+      "github_action_run_id": 45210145501,
+      "github_tested_code_commit": "760d9b033044e591cd89fbbd789e8db6ce8009e5"
+    },
+    {
+      "year": 2020,
+      "quarter": 4,
+      "origin": "local real SQL Server 2022",
+      "source_qa_sha256": "3f9e54160a682adccb66f24ae05a536a3ffe7d8bbf640781266fa34c6aafa866",
+      "sql_proof_sha256": "6796e9427c8f9a5e50cabe1a5530cddb4e1307f1657d9437e88040d9138095ca",
+      "local_sql_execution_sha256": "3d35308ece0ef1b5f72a26ed89142cef0b6fdb252ffa56a1719fbb71b6c046aa"
+    },
+    {
+      "year": 2021,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "0f94bb7e76630e48922c0664134dd19f9cee4d22bbbbe6665097c805401fd9c9",
+      "sql_proof_sha256": "0479003e4379e6d6e5216f385519f92030cef30830dceeec19c5e0812b4bf181",
+      "github_action_run_id": 45203594473,
+      "github_tested_code_commit": "c36a0ebcbd402c62a93961a7328862a1e317df62"
+    },
+    {
+      "year": 2021,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "2df7b4feef19e247824c8a83a128f8b28010de158672d742066fd5cf94c5fde1",
+      "sql_proof_sha256": "0b5bb2ca4b873fc385027288e6c0541c4660e44bf61e99aad35e73e7fa3d1ce3",
+      "github_action_run_id": 45203594473,
+      "github_tested_code_commit": "c36a0ebcbd402c62a93961a7328862a1e317df62"
+    },
+    {
+      "year": 2021,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "b76ba79415b3dc5ad95e010debf4cb06fb6dcd4e5d9c38ea4e436f08ed24168f",
+      "sql_proof_sha256": "d17ead6618901b1ecda40704fd02db5d8034f856a4a247c73464fb38dd80e0df",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2021,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "7e75d32350991d35bfc07fdfaf8553982631b00b0196fa18d044cf449e611ca8",
+      "sql_proof_sha256": "71e99c3f73ebd827aad10298e9f70537d317df9ec846190a06d6437b39dfe5a8",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2022,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "8c9acdd18a66325dbb5000fe6a9dc3c32085f92a27721322dd58db94aa483bb9",
+      "sql_proof_sha256": "9288a0fe8cbe7d3a3c7c1bb189f548faddb27927010ce8d7120fa2d7e9f7f2b5",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2022,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "dcd34a571396104422e9a34ff969f7d7dd656cc83249575a0f6693f3d7107b30",
+      "sql_proof_sha256": "dfcfeed082fdf5b07a13701e14a5718be889c7a366599831439ca8e7dfebb5d1",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2022,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "f3edd0a34e93d5c0365d5cbd7c2847dbf4a7d5a776bc249d36cdc0243baaf52a",
+      "sql_proof_sha256": "760669462a3f0654311c65d65a65426b94fd7ede8e1e1f2b754bcdf5b57d7df5",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2022,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "e30a93f40e369e7a2eec042996b2eda948ccc2ac1a62d722c9c106c47aa2afce",
+      "sql_proof_sha256": "1443acbc8ddc583514a0287e8bf209c2536171f06c53099878cbe2ff496422d5",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2023,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "53f9d192c224e00d6e05bfcdc74eb4af8e4930a550d36a24d13456a35c664a59",
+      "sql_proof_sha256": "f2467a4b6d6dbeb4fe1019356550489e5b58fafd24dafa877bec401aa305f8ac",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2023,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "cd58e212cdf988787bca3b30366f130a861669697fc167b605783f3975a82e17",
+      "sql_proof_sha256": "29a27b4fb9ef99bd9639051e82c67008f4e5b89c821615ae86771618aa0c01ab",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2023,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "fdfa97634ad4a0226298bca4804dc540a1313fe89956239dac2a6c513046b937",
+      "sql_proof_sha256": "dac22734a71dc08a76aea2af8e432bfa476e3167d14020f0f0123a63ab672991",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2023,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "c66eb1fa4dce51e04441dce2c9ef5e7bdfcacee0fab6a696f6ec31efba9a14f7",
+      "sql_proof_sha256": "9b6ce7d17dbfdc7b992673a652d1975567f7091153c181c84d6c07144f2570cb",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2024,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "e547b46e2c8d0f6afc6cec94fb81aa5e87eaf87a45e217fecf6bc4b970694e8d",
+      "sql_proof_sha256": "5c2f9b267fbd355398fbe3dd7e9499dee12228ca2d8558673ff5564275fec88f",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2024,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "35026086280cff1939eac4479e6b35050a012dd68447475f9dd079e80a6ed7b1",
+      "sql_proof_sha256": "307f21a3f013cac8e16b4024cc7a9ca0a3bef527569cca7a9807fa6262631155",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2024,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "fb9f1b853d5c03f95d11d7365a0f655243bab6bda1af5852209b661994499fea",
+      "sql_proof_sha256": "d23d4706d94650e9d829131761e596eb9824b4f05a0c88580382b80249166012",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2024,
+      "quarter": 4,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "9fe44da11b3596ee8d9d4260d6ebded47cb6bb11c7ec9bfeca2a7b389a110416",
+      "sql_proof_sha256": "2b0e9cb80b210cb7f7af80c8838c4687c823f26973d6e6f035486255df78bc4c",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2025,
+      "quarter": 1,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "92312efa44caea6f9ec54ab310148b5a469aa89a6dc839a14b30f4320d38ed5e",
+      "sql_proof_sha256": "6baf2be90816144ecc51980ea82b86d729ec2a66ad7ecfd7f76f62563d86fe9a",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2025,
+      "quarter": 2,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "785f9be72cc40aaf6ec295077749632d422501a4586ee6bee2ad63adae85127a",
+      "sql_proof_sha256": "7ad057894f270ef7d82db83cdb30a5773de1ab53a826c6262794485384691bda",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2025,
+      "quarter": 3,
+      "origin": "GitHub successful actual SQL job",
+      "source_qa_sha256": "6b7d915f410e424b6075f9746be048d3915c8bade0d5768af54551af1451e4ab",
+      "sql_proof_sha256": "201f996fef0970131d5949a1f7dc39f401efaae10a6f045abb3c800fbf315adc",
+      "github_action_run_id": 45190269813,
+      "github_tested_code_commit": "29e631b7fb63820a5ef831fa01636c431753fe4e"
+    },
+    {
+      "year": 2025,
+      "quarter": 4,
+      "origin": "local real SQL Server 2022",
+      "source_qa_sha256": "3dedd109f2c88945c03fd2397b72fed38bbe16db99df1cf3a0a965d4ba7ec59f",
+      "sql_proof_sha256": "5f499f52178c4c9e77bec7bbd9857ba52012f9f7511f7a8c0ddae8b94f0c91db",
+      "local_sql_execution_sha256": "cd7f66ba315fee34aa1cd26be90404c0a3b3b14750a8fa38f8c58c2446d81a01"
+    },
+    {
+      "year": 2026,
+      "quarter": 1,
+      "origin": "local real SQL Server 2022",
+      "source_qa_sha256": "16423fea2ae5f5a754866c496cd1e948a7eb396ae959417ecf6f8958c88b3e23",
+      "sql_proof_sha256": "92159863348227a65a1a5694e990100096c126bca8bf56bc38016733c81fb71c",
+      "local_sql_execution_sha256": "b73e50730330d6b09f4f5ac8da24f4740407bfb1fbec10ccc9f8b0f99389e025"
+    },
+    {
+      "year": 2026,
+      "quarter": 2,
+      "origin": "local real SQL Server 2022",
+      "source_qa_sha256": "c8d8779bef4c6bdc01c6b0d327ffc3e7e80851b89b9b97cf0e66c0aa98792287",
+      "sql_proof_sha256": "4befcdebbaafcc56d43d06e02d4e88130d47d46126d27f9f669adb9143294c20",
+      "local_sql_execution_sha256": "7b1bb4fe6374f4c75b7ee537276547326ffb54a4b5ebef2ca232699069480043"
+    },
+    {
+      "year": 2026,
+      "quarter": 3,
+      "origin": "local real SQL Server 2022",
+      "source_qa_sha256": "a32ccd0f8eefddc2636ac8a0931c0211877e7470dd9532cb85ef9876509f96b8",
+      "sql_proof_sha256": "0cbf3bbcefbfe2e00eeb94efbd2bc39aa88568fe5c083d6991961b84ad5b3836",
+      "local_sql_execution_sha256": "ca6ade85acd4cbc8bab580cfce93cca36fd74c51653ba354a2f438598938f08c"
+    }
+  ]
+}

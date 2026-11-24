@@ -1,12 +1,12 @@
 # MIMIT historical station prices — offline SQL 2022 evidence handoff
 
-**State:** recovery infrastructure only. Historical station prices are **not S09** until all original source quarters and the independently reviewed real SQL proofs pass, a certificate is produced, and the catalog is updated. This handoff runs **without GitHub Actions** or additional GitHub compute charges.
+**State:** completed and independently reviewed on 2026-11-24; historical station prices are [S09](CERTIFICATION.md) for the certified 47-quarter original source vintage. This document preserves the original recovery procedure for reproducibility. This handoff runs **without GitHub Actions** or additional GitHub compute charges.
 
 ## Existing verified evidence
 
 - SHA-pinned source: all 47 original price quarterly TARs, 2015 Q1–2026 Q3, stored as GitHub Release assets (with 47 historical registry archives). The original S06 ledger on `main` reports 385,935,353 price observations, 196 quarantined exceptions and 3 original identical duplicates.
 - Successful real SQL jobs: 36 quarters from run `45190269813`, three independent label-collision repairs from `45203451590`, two repairs from `45203594473`, and 2020 Q3 from `45210145501` = **42 distinct previously successful quarters**. Failed jobs are not proof.
-- Unproven: **2020 Q4, 2025 Q4, 2026 Q1, 2026 Q2, 2026 Q3**. These five must pass real SQL 2022 before S09.
+- Original recovery targets: **2020 Q4, 2025 Q4, 2026 Q1, 2026 Q2, 2026 Q3**. All five subsequently passed real local SQL Server 2022 Developer checks, covering 42,954,402 canonical observations.
 
 ## Prerequisites on an owner-controlled Windows PC
 
@@ -48,7 +48,7 @@ A nonzero exit indicates **failure**, not a certified source: send the terminal 
 
 After successful completion, the output directory contains `WDS_MIMIT_LOCAL_SQL_PROOFS.zip` (five local reports) and **`WDS_MIMIT_47_ORIGINAL_SQL_S08_HANDOFF.zip`** (all 47 original SQL reports, each source QA, independent S06 reports, full reconciliation, provenance and SHA256SUMS).
 
-**Upload `WDS_MIMIT_47_ORIGINAL_SQL_S08_HANDOFF.zip` to this chat.** I will independently verify all checksums, GitHub run IDs, source/S06 original SHA chains, SQL field/counter proofs, quarantine/duplicate invariants and the offline attestation. Only then do we issue an explicit mixed GitHub/local original-source S09 certificate, update every affected catalog document, and commit/push/merge. The existing S09 publisher workflow expects a completed GitHub run and **must not be reused** for this offline path.
+The owner-supplied ZIP was independently reviewed and is now [retained byte-for-byte](processed/WDS_MIMIT_47_ORIGINAL_SQL_S08_HANDOFF.zip). [Reverification](verify_offline_s09_handoff.py) checks the immutable archive, all 196 file hashes, exact original source ledger, proof fields and local code SHA-256. `--check-github` additionally checks historical successful-job and artifact metadata while available. No hosted Actions execution is required. The old Actions-only S09 publisher is not applicable to this mixed-origin certificate.
 
 ## Security / billing
 
