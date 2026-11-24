@@ -22,3 +22,7 @@
 | CIF-RIGHTS-01 | Public access does not prove a right to redistribute third-party commercial quotations. | University authorization for academic use reported by project owner on 2026-11-24; proceed with collection for the private academic repository, preserving attribution. No independent public redistribution license asserted. | Not a collection blocker |
 | CIF-EXTRACT-01 | Monthly ministerial charts contain printed rounded component labels; some other charts have unlabeled points. | Capture exact printed values with original page/label/precision; mark unlabeled points unavailable, not fabricated observations. | Open |
 | CIF-UNIT-01 | EUR/litre, EUR/1000 litres, USD/tonne and USD/barrel may coexist. | Normalize equivalent volume units exactly only; no mass/volume or FX conversion without documented source methodology. Preserve original unit. | Open |
+
+### First original handoff findings
+
+See [source handoff audit](SOURCE_HANDOFF_AUDIT_20261124.md). CIF-SRC-01: 24 monthly report URLs 404 (Jan 2024–Dec 2025); retrospective month labels cover Jan 2024 onward in successful 2026 reports. CIF-SRC-02: two FIGISC plugin download URLs 500; direct attachment URLs found in the original HTML. CIF-UNIT-01: FIGISC annual table diesel $/LT vs EUR/L heading and matching table on p. 9 requires verification. CIF-EXTRACT-01: all PDFs have native text; graph labels require coordinate alignment, not OCR or inferred plotted values. All remain documented pending final reconciliation.
