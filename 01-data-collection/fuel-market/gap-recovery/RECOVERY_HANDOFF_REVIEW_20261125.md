@@ -40,3 +40,7 @@ The archive holds original and actual final URLs, source/lookup SHA, retrieval t
 - One arithmetic anomaly: petrol Jan 2002, monthly PDF p. 16: industrial price 285.30 EUR/klt, quote 154.96 and gross margin 130.20; residual 0.14 EUR/klt, beyond 0.01 tolerance. Retain all printed values; no silent correction.
 - Exact period inventory, row widths, unique keys, positive quotes, archive and per-PDF hashes checked. Repeated extraction produced byte-identical CSV gzip and QA. Candidate export SHA-256 `9686bb867128f50326f0c4df6dcaa31114ee93bb6725d1e69d01412faad4779a`.
 - Not yet SQL validated. Existing table 026 does not retain original unit independently when the normalized unit differs; use an additive migration and explicitly verified conversion contract before integration. New observations must be reconciled with previously certified outputs and kept distinct where units/precision/methodology differ. The old S09 certificates remain unchanged. Next steps: retain archive, normalize remaining source families, validate all new rows and source lineage in real SQL Server 2022; then certify expanded scopes. No hosted Actions.
+
+## Archive retention follow-up
+
+Owner's SHA-256 check passed, but `gh release create` returned HTTP 504 and `gh release view` reported not found. Live GitHub Release enumeration independently found no matching tag at review time. Retry metadata creation separately from asset upload; verify exact asset size and server SHA-256 before declaring durable retention. See [current status and instructions](README.md#original-archive-retention).

@@ -78,3 +78,7 @@ Fuel prices, oil and product quotations, exchange rates, margins, refinery capac
 **Analysis convention:** Keep price levels distinct from returns, self-service distinct from served prices, and crude distinct from refined products. Normalize quote units and currencies before computing transmission lags.
 
 [Collection workflow and SQL-compatible data contract](../README.md).
+
+## Cross-dataset historical gap recovery
+
+[Gap Recovery / Coverage Extension](gap-recovery/README.md) is a shared work area for recovering inaccessible publications and extending historical coverage. It is not an additional dataset or canonical SQL source, and does not change the 13/13 S09 denominator. The existing frozen certifications remain unchanged. New recovered sources and normalized candidates are tracked there until source-specific verification, SQL integration and additive certification are complete. Final data are routed back to the appropriate dataset, with explicit provenance; no duplicated facts are loaded through this workspace.

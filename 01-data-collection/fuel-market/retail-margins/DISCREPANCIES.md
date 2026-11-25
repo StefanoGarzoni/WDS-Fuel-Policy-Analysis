@@ -23,8 +23,10 @@
 
 ## Historical expansion audit — 2026-11-25
 
-[Shared gap recovery investigation](../refined-wholesale/HISTORICAL_GAP_RECOVERY_20261125.md): additional annual/monthly FIGISC sources and network/service-specific gross versus net-of-biofuel margins require distinct series dimensions. No new original bytes or observations yet; prior frozen S09 scope unchanged.
+[Shared gap recovery investigation](../gap-recovery/HISTORICAL_GAP_RECOVERY_20261125.md): additional annual/monthly FIGISC sources and network/service-specific gross versus net-of-biofuel margins require distinct series dimensions. Historical search plan; subsequent acquisition and candidate observations are tracked in the shared workspace. Prior frozen S09 scope unchanged.
 
 ## Recovered originals and new candidate FIGISC national series — 2026-11-25
 
-[Verified recovery handoff and extraction audit](../refined-wholesale/RECOVERY_HANDOFF_REVIEW_20261125.md): **754 new candidate margin cells**, complete Jan 2000–May 2024 monthly gross margin and 1996–2025 annual industrial residual for both fuels. Industrial residual, theoretical gross margin and network net-of-biofuel margin remain independent. Petrol Jan 2002 original arithmetic residual 0.14 EUR/klt retained without correction. Network statistics and archived MIMIT charts pending normalization. Prior S09 scope unchanged until new archive retention and SQL validation.
+[Verified recovery handoff and extraction audit](../gap-recovery/RECOVERY_HANDOFF_REVIEW_20261125.md): **754 new candidate margin cells**, complete Jan 2000–May 2024 monthly gross margin and 1996–2025 annual industrial residual for both fuels. Industrial residual, theoretical gross margin and network net-of-biofuel margin remain independent. Petrol Jan 2002 original arithmetic residual 0.14 EUR/klt retained without correction. Network statistics and archived MIMIT charts pending normalization. Prior S09 scope unchanged until new archive retention and SQL validation.
+
+[Shared gap-recovery workspace](../gap-recovery/README.md) is the single location for recovery tools, candidate exports, validation evidence, source routing and outstanding gaps. Final recertified dataset outputs will live in their respective source directories; no candidate row is currently part of the certified exports.

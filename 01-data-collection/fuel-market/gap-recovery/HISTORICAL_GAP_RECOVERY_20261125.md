@@ -1,6 +1,6 @@
 # Historical gap recovery investigation — 2026-11-25
 
-**Status: new candidate acquisition pending; existing S09 certificates remain valid for the frozen 2026-11-24 corpus only.** No recovered observations are claimed until original bytes, content, provenance, extraction and SQL checks pass.
+**Historical search plan (before acquisition).** See [current recovery status](README.md); the owner subsequently acquired 145 PDFs. Existing S09 certificates remain valid for the frozen 2026-11-24 corpus only. No recovered observations are claimed until original bytes, content, provenance, extraction and SQL checks pass.
 
 ## Search findings, exact sources and decisions
 
@@ -23,8 +23,8 @@ The local environment could not resolve the alternative MIMIT host (temporary DN
 cd "C:\Users\stefa\OneDrive\Desktop\WDS-Fuel-Policy-Analysis"
 git switch main
 git pull --ff-only
-python 01-data-collection/fuel-market/refined-wholesale/recover_cif_gaps.py --self-test
-python 01-data-collection/fuel-market/refined-wholesale/recover_cif_gaps.py --historical
+python 01-data-collection/fuel-market/gap-recovery/recover_cif_gaps.py --self-test
+python 01-data-collection/fuel-market/gap-recovery/recover_cif_gaps.py --historical
 ```
 
 Output: `$HOME\WDS_CIF_MED_GAP_RECOVERY.zip`. Send even if partial; preserve old archive. Inspect true publication identity and relevant pages, reconcile exact source series/grades/periods, derive separate compatible schema dimensions if needed, re-run actual SQL checks and issue additive snapshot certification only after verification. No Actions.
