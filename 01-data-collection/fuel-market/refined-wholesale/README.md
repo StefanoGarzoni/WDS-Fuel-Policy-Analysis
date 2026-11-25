@@ -112,3 +112,7 @@ python 01-data-collection/fuel-market/refined-wholesale/run_cif_sql_local.py --p
 ```
 
 The runner reads the original ZIP already at `$HOME\\WDS_CIF_MED_SOURCE_HANDOFF.zip`, the committed CSV gzip files, and your existing Docker SQL Server 2022 and ODBC 18 setup. It prints a single `CIF_MED_SQL_PASS` JSON line and saves `$HOME\\WDS_CIF_MED_SQL_EVIDENCE.json`. Completed on 2026-11-25. [Owner SQL evidence](processed/sql_integration_evidence.json) and [independent review](processed/s09_review.json) are retained. No repeat acquisition required for this frozen scope.
+
+## Historical expansion audit — 2026-11-25
+
+[Historical gap recovery investigation](HISTORICAL_GAP_RECOVERY_20261125.md) identifies alternate official MIMIT URLs, additional FIGISC annual and service/network margin releases, and older OPEC/IEA spot price report candidates. New originals not yet acquired; prior frozen S09 scope unchanged. The 1970 horizon remains a research target, not a claim of full source coverage.

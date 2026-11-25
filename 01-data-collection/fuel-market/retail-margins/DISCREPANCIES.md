@@ -20,3 +20,7 @@
 ## Normalization decisions (2026-11-25)
 
 [README review](README.md#normalization-review--2026-11-25): 1,157 original printed margin cells, 427 missing/ambiguous individual chart-label slots (6 monthly, 421 quarterly). Combined monthly coverage has no gaps Jan 2022–Oct 2026 for either fuel. Seven one-cent cross-family differences preserved; no inferred corrections. Earliest glossary subtraction-order inconsistency remains a documented semantic caveat; only published distribution values stored, no recomputation or sign flip. FIGISC service modes and 2024 partial period remain distinct. [Full shared QA](../refined-wholesale/processed/extraction_qa.json). Real isolated SQL passed on 2026-11-25; [S09 certificate](CERTIFICATION.md). Semantic and source-coverage limitations remain documented.
+
+## Historical expansion audit — 2026-11-25
+
+[Shared gap recovery investigation](../refined-wholesale/HISTORICAL_GAP_RECOVERY_20261125.md): additional annual/monthly FIGISC sources and network/service-specific gross versus net-of-biofuel margins require distinct series dimensions. No new original bytes or observations yet; prior frozen S09 scope unchanged.

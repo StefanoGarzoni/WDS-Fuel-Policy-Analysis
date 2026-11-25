@@ -30,3 +30,7 @@ See [source handoff audit](SOURCE_HANDOFF_AUDIT_20261124.md). CIF-SRC-01: 24 mon
 ## Normalization decisions (2026-11-25)
 
 The [README source-content audit](README.md#normalization-review--2026-11-25) is authoritative for actual report scope and handling. CIF-UNIT-01 resolved for the source header by exact 25-row corroboration between FIGISC tables 3 and 4 (diesel original $/LT header retained; canonical EUR/L). CIF-EXTRACT-01: native printed labels only; 436 quarterly quote slots not uniquely validated, union of MIMIT publication families has no month/product gaps 2022-01–2026-10. CIF-SRC-01/02 remain explicit inaccessible vintage gaps. Two cross-family quote discrepancies of EUR 0.01/L retained separately. 2024 annual partial distinguished; 4-market USD/bbl regional quotes not conflated with CIF MED. Original archive retention and real SQL passed on 2026-11-25; [S09 certificate](CERTIFICATION.md). Inaccessible source vintages remain open for future recovery, not fabricated. [QA](processed/extraction_qa.json).
+
+## Historical expansion audit — 2026-11-25
+
+[Historical gap recovery investigation](HISTORICAL_GAP_RECOVERY_20261125.md) identifies alternate official MIMIT URLs, additional FIGISC annual and service/network margin releases, and older OPEC/IEA spot price report candidates. New originals not yet acquired; prior frozen S09 scope unchanged. The 1970 horizon remains a research target, not a claim of full source coverage.
