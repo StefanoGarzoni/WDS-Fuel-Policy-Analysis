@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "review_date": "2026-11-25",
+  "storage": "private Git repository, dedicated unrelated-root archive branch",
+  "branch": "archive/cif-med-gap-recovery-20261125",
+  "commit": "9cdd2804edeac8c4aa2e7a49238c847a6254ae41",
+  "archive_filename": "WDS_CIF_MED_GAP_RECOVERY.zip",
+  "archive_bytes": 228289667,
+  "archive_sha256": "2013a6f03188f42d2a62b604a70cf8e4695ac36c90823f8656c90d7dd72c3375",
+  "manifest_git_blob": "62160490b9fffa7e488d38939ce564310252f26d",
+  "parts": [
+    {
+      "name": "part-001.bin",
+      "bytes": 33554432,
+      "sha256": "6190eb4646b3414b6072b47f5117827e53141f580129c4c99b45f77e698cbebf",
+      "git_blob": "973ee434072f0670f18879a49a634e4ec4b973a4"
+    },
+    {
+      "name": "part-002.bin",
+      "bytes": 33554432,
+      "sha256": "3388110f1df21b4977700c1f0a4d500d5a31fdefd4ab267dbe3a30a3fde6a785",
+      "git_blob": "c4b88b7c9ab450ef65be5a6ce80f392d6a233933"
+    },
+    {
+      "name": "part-003.bin",
+      "bytes": 33554432,
+      "sha256": "203fb72b7e8dbc3b9a05564cdf21da9b206eecddc7bf225b5f8f24291683af4f",
+      "git_blob": "7f15523eec5a5ec3e0b8533196ece210c987bf5b"
+    },
+    {
+      "name": "part-004.bin",
+      "bytes": 33554432,
+      "sha256": "6684e27387b1b48dbb44721aa430dc3fa72fee772bac77be017bbef936ddfa52",
+      "git_blob": "7b4dc1bf936bc0c480767f292c4636e137fe13f9"
+    },
+    {
+      "name": "part-005.bin",
+      "bytes": 33554432,
+      "sha256": "135b6b8abfa88b2c633140458bf4ff6a3fbf4f0973d307b373bbc905201948b4",
+      "git_blob": "cb6819de7a4cabee6266a1d4dd5c8f5edf08a54f"
+    },
+    {
+      "name": "part-006.bin",
+      "bytes": 33554432,
+      "sha256": "542910dbced319525cf9d8d6c49238c3c37008cfd27a818c7eaa1377de1a9a80",
+      "git_blob": "2e5ecceb79681aceff3a2dc95443fb540ce885b3"
+    },
+    {
+      "name": "part-007.bin",
+      "bytes": 26963075,
+      "sha256": "ecbd45a502b27dc87f16952cc279127ec35e4624819af855096a48338e725d0e",
+      "git_blob": "dd9024aaf51f530735a2f26eb69616f9d944c29f"
+    }
+  ],
+  "owner_console": {
+    "self_test_pass": true,
+    "archive_git_pass": true,
+    "fresh_remote_checkout_verified": true,
+    "main_modified": false
+  },
+  "independent_review": {
+    "live_ref_verified": true,
+    "remote_tree_sizes_verified": true,
+    "all_7_original_byte_slice_sha256_equal_remote_manifest": true,
+    "all_7_original_byte_slice_git_blob_ids_equal_remote_tree": true,
+    "original_zip_sha256_recomputed": true,
+    "remote_binary_redownload_by_assistant": false
+  },
+  "release": {
+    "status": "failed; superseded by git archive",
+    "historical_tag": "cif-med-gap-recovery-20261125"
+  },
+  "notes": "Owner actually cloned from GitHub and checked every part and whole reassembly. Reviewer independently recomputed SHA-256 and Git blob IDs from the uploaded original ZIP and matched live remote metadata. Archive branch is deliberately not merged into main; pin commit, not mutable branch name. No new S09 observations certified."
+}
