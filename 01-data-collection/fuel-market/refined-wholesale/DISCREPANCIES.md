@@ -34,3 +34,7 @@ The [README source-content audit](README.md#normalization-review--2026-11-25) is
 ## Historical expansion audit — 2026-11-25
 
 [Historical gap recovery investigation](HISTORICAL_GAP_RECOVERY_20261125.md) identifies alternate official MIMIT URLs, additional FIGISC annual and service/network margin releases, and older OPEC/IEA spot price report candidates. New originals not yet acquired; prior frozen S09 scope unchanged. The 1970 horizon remains a research target, not a claim of full source coverage.
+
+## Recovered originals and new candidate FIGISC national series — 2026-11-25
+
+[Verified recovery handoff and extraction audit](RECOVERY_HANDOFF_REVIEW_20261125.md): 145/161 candidate PDFs, including 22/24 missing MIMIT vintages and both missing FIGISC attachments. **2,262 new candidate wholesale source cells** cover Jan 2000–May 2024 monthly and 1996–2025 full annual periods, with exact source unit/precision and table references. 1997 is present despite 2025 edition cover saying 1998; data rows govern. Prior S09 scope unchanged; retention, remaining families and real SQL validation pending. The source-gap findings above refer to the earlier frozen corpus, not the recovered candidate archive.

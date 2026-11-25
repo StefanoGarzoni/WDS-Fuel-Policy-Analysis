@@ -28,3 +28,7 @@ python 01-data-collection/fuel-market/refined-wholesale/recover_cif_gaps.py --hi
 ```
 
 Output: `$HOME\WDS_CIF_MED_GAP_RECOVERY.zip`. Send even if partial; preserve old archive. Inspect true publication identity and relevant pages, reconcile exact source series/grades/periods, derive separate compatible schema dimensions if needed, re-run actual SQL checks and issue additive snapshot certification only after verification. No Actions.
+
+## Recovery result
+
+[Handoff and first extraction review](RECOVERY_HANDOFF_REVIEW_20261125.md) records the successful owner acquisition, exact missing report candidates, first national FIGISC structured extraction and outstanding steps. This supersedes the earlier acquisition-pending status, not the scope-specific S09 certificates.

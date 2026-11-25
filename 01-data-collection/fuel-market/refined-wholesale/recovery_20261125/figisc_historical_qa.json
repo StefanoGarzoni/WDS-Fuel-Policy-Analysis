@@ -1,0 +1,160 @@
+{
+  "status": "candidate extraction; SQL not certified",
+  "archive_sha256": "2013a6f03188f42d2a62b604a70cf8e4695ac36c90823f8656c90d7dd72c3375",
+  "rows": 3016,
+  "counts": {
+    "margin": 754,
+    "wholesale": 2262
+  },
+  "by_series": {
+    "FIGISC_ANNUAL_INDUSTRIAL_MARGIN": 168,
+    "FIGISC_MONTHLY_GROSS_MARGIN": 586,
+    "FIGISC_ANNUAL_CIF_MED_COMPONENT": 168,
+    "FIGISC_ANNUAL_CIF_MED_DETAILED": 336,
+    "FIGISC_MONTHLY_CIF_MED": 1172,
+    "FIGISC_MONTHLY_CIF_MED_COMPONENT": 586
+  },
+  "coverage": [
+    {
+      "series": "FIGISC_ANNUAL_CIF_MED_COMPONENT",
+      "product": "diesel",
+      "unit": "EUR/L",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_CIF_MED_COMPONENT",
+      "product": "petrol",
+      "unit": "EUR/L",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_CIF_MED_DETAILED",
+      "product": "diesel",
+      "unit": "EUR/L",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_CIF_MED_DETAILED",
+      "product": "diesel",
+      "unit": "USD/t",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_CIF_MED_DETAILED",
+      "product": "petrol",
+      "unit": "EUR/L",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_CIF_MED_DETAILED",
+      "product": "petrol",
+      "unit": "USD/t",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_INDUSTRIAL_MARGIN",
+      "product": "diesel",
+      "unit": "EUR/L",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_ANNUAL_INDUSTRIAL_MARGIN",
+      "product": "petrol",
+      "unit": "EUR/L",
+      "periods": 30,
+      "first": "1996-01-01",
+      "last": "2025-01-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_CIF_MED",
+      "product": "diesel",
+      "unit": "EUR/L",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_CIF_MED",
+      "product": "diesel",
+      "unit": "USD/t",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_CIF_MED",
+      "product": "petrol",
+      "unit": "EUR/L",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_CIF_MED",
+      "product": "petrol",
+      "unit": "USD/t",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_CIF_MED_COMPONENT",
+      "product": "diesel",
+      "unit": "EUR/L",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_CIF_MED_COMPONENT",
+      "product": "petrol",
+      "unit": "EUR/L",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_GROSS_MARGIN",
+      "product": "diesel",
+      "unit": "EUR/L",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    },
+    {
+      "series": "FIGISC_MONTHLY_GROSS_MARGIN",
+      "product": "petrol",
+      "unit": "EUR/L",
+      "periods": 293,
+      "first": "2000-01-01",
+      "last": "2024-05-01"
+    }
+  ],
+  "same_series_conflicts": [],
+  "table_quote_discrepancies": [],
+  "arithmetic_discrepancies": [
+    {
+      "job": "figisc_monthly_2000_2024",
+      "product": "petrol",
+      "period": "gen-02",
+      "page": 16,
+      "industrial_minus_quote_margin_eur_klt": "0.14"
+    }
+  ],
+  "csv_sha256": "759e3916df0124eb18db2413200aa9f829b440b2b93d7f287b4a8f52f0c671f0",
+  "gzip_sha256": "9686bb867128f50326f0c4df6dcaa31114ee93bb6725d1e69d01412faad4779a"
+}
