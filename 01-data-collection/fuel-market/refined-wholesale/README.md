@@ -30,8 +30,8 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `FUEL_MARKET__REFINED_WHOLESALE` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.oil_market_prices` — **Candidate mapping; existing [Brent DDL 012](../../database/schema/012_oil_market_prices.sql) does not yet support certified CIF MED report vintages/frequencies** |
-| Natural record key | source, quote period and refined product |
+| SQL destination | `wds.reported_fuel_market_observations` — [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql), [views 027](../../database/schema/027_reported_fuel_market_views.sql); **real SQL pending** |
+| Natural record key | Immutable PDF hash + page + printed cell locator + series/product/market/service/period/unit; SHA-256 `observation_id`. Separate source series and report vintages retain evidence, rather than overwriting a period. |
 | Data fields | reference period, CIF MED gasoline/diesel benchmark, unit/currency and quotation methodology. |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
@@ -72,3 +72,43 @@ python 01-data-collection/fuel-market/refined-wholesale/collect_cif_med_sources.
 ## First handoff received — 2026-11-24
 
 [Independent source handoff audit](SOURCE_HANDOFF_AUDIT_20261124.md): 38/64 selected PDF downloads, 46/46 checksums, 1,266 text-bearing PDF pages. All 13 quarterly report pairs passed; monthly vintage and FIGISC attachment gaps are documented. S02 retained until acquisition is reconciled and original bytes durably retained.
+
+## Normalization review — 2026-11-25
+
+**Current state:** original ZIP independently verified, S06 normalization and real-source regression passed; formal S02 is retained until durable S03 archive retention and S07/S08 real SQL proof. Neither dataset is certified S09 yet. The full 1970–latest requested acquisition horizon remains bounded by accessible and interpretable original observations, not by a fabricated continuous series.
+
+### Original source name versus actual data, and our decisions
+
+| Source / title | What the frozen publication actually contains | Decision |
+| --- | --- | --- |
+| MIMIT monthly fuel dashboards (10 of 34 original PDFs, 2026-01 to 2026-10) | Native text and monthly stack-chart labels, 10 ppm gasoline/diesel CIF MED in EUR/L (Staffetta Quotidiana via MIMIT/BMTI), plus margin, taxes and pump prices. January 2026 vintage has month labels Jan 2024–Jan 2026. Later rolling windows begin Jan 2025. 24 links for Jan 2024–Dec 2025 returned 404. | Extracted 470 published CIF MED cells; both products have all 34 months Jan 2024–Oct 2026. The missing PDFs are missing publication vintages, not 24 missing observation months. No claim of daily quote history. |
+| MIMIT quarterly reports and national General/North 1 chart supplements (13+13, Q3 2023–Q3 2026) | Quarterly publication frequency, but page 3 of chart supplements has monthly national component labels from Jan 2022. Labels are selectively suppressed to prevent overlap; narrative reports contextualize source/units, may contain selected more precise textual quotes; no exhaustive daily numeric table. | Extracted 578 literal CIF MED cells from chart supplements; 57 petrol and 54 diesel distinct months. Supplement plus monthly dashboards covers all 58 months Jan 2022–Oct 2026 for both products. 436 quarterly quote bar/label slots do not have a uniquely validated printed number; explicitly recorded in QA, not filled using geometry. Scope is the printed structured national series, not every incidental numeric sentence or chart line. Narrative reports retained intact. |
+| FIGISC DINAMICHE FONDAMENTALI MERCATO, title Jan 2000–Jul 2024 | Tables 3 and 4 (PDF pp. 6 and 9) report annual CIF MED (24 full years 2000–2023, Jan–Jul partial 2024), with USD/tonne and EUR/litre values; daily graphs lack individually printed numbers. | 150 source cells, including 50 corroborating EUR/L cells from table 4. 100 distinct product-period-unit groups; duplicates at source-cell level are retained as evidence, not counted as additional periods. 2024 is PARTIAL_Y ending 31 July. No daily digitization or interpolation. |
+| FIGISC MERCATI INTERNAZIONALI 2011–2026 | pp. 9–15 contain monthly gasoline/diesel quote tables for US Gulf, Rotterdam, Mediterranean and Singapore, in USD/barrel: 190 months Jan 2011–Oct 2026. | 1,520 source cells (190 × 2 × 4); keep all markets, separately identified. Mediterranean regional quote is **not asserted to equal** Staffetta/Platts CIF MED 10 ppm EUR/L. No unverified mass/volume conversion, FX equivalence, or cross-market concatenation. |
+| FIGISC medie mensili 2000–2024 and medie annuali 1996–2022 | Article HTML acquired; two attachment-plugin requests returned 500. Direct original attachments identified in HTML; direct and alternate monthly MIMIT paths could not be retrieved by the current environment. | Keep both original URLs and failed acquisition evidence in manifest. No rows fabricated from title or article claims. Missing pre-2000 years and 2000–2010 monthly regional quotes remain documented gaps; monthly CIF MED EUR/L pre-Jan 2022 remains unavailable in the frozen structured corpus. Reopen only if additional originals are actually acquired. |
+
+### Extraction and discrepancy decisions
+
+Native PyMuPDF 1.26.7 text, chart label bounding boxes and PDF vector segment positions. No OCR. For charts, axis tick spacing and segment geometry are used **only to reject mismatched text labels** (tolerance EUR 0.012/L, not a source value calculation); every accepted value is the literal two-decimal printed text. Date labels in monthly dashboards and quarterly chart start/end positions are reconciled against the monthly sequence and bar count. A PDF cell is never reused across measures. FIGISC tables are parsed by original row sequence, period and column headers. Original text, original column label, product, market, unit, calendar period, page, cell location, source URL, SHA and report title remain in each normalized row. No synthetic publication dates (report labels are retained; actual retrieval dates are in original manifest).
+
+FIGISC table 3 has a diesel column header `GASOLIO $/LT`, despite the EUR/L table title. All 25 diesel numbers agree exactly with table 4's explicitly labelled `PLATT’S CIF MED GASOLIO €/LT`; the original incorrect header is kept, canonical unit is EUR/L with this intra-document corroboration. Table 4 corroborates the 25 petrol EUR/L values as well. The 2024 partial period is not treated as a full year. Two genuine monthly-versus-quarterly gasoline differences are preserved: Jan 2026 EUR 0.42/L monthly vs 0.43 quarterly, Apr 2026 EUR 0.71/L monthly vs 0.72 quarterly. They are different publication families, not silent corrections; no disagreements within the same family/series at source precision. Same-series view returns NULL on disagreements. No merged MIMIT/FIGISC continuous quote series is asserted. The related margin discrepancies are documented in the [margin README](../retail-margins/README.md#normalization-review--2026-11-25).
+
+### Reproducibility and outputs
+
+- [Original source manifest](processed/source_manifest.json) (original bytes, successful and failed URLs, HTTP, SHA, size, retrieval metadata). [Extraction QA](processed/extraction_qa.json) includes complete 38-PDF inventory (1,266 pages), all 863 absent/ambiguous chart-label slots across both measures, every coverage group and all nine cross-publication differences.
+- [2,718 normalized quote rows (CSV gzip)](processed/wholesale_observations.csv.gz); [1,157 normalized margin rows (CSV gzip)](../retail-margins/processed/margin_observations.csv.gz). All 3,875 printed source cells retained. 2,080 distinct series-period-product-market-service-unit groups across both measures; observation IDs and original cell locations unique. [Extract code](extract_cif.py), [contract tests](test_cif_pipeline.py) and [local real SQL test](run_cif_sql_local.py). Replayed the entire frozen source twice: all CSV, gzip, manifest and QA files byte-identical; 5/5 tests passed including real archive/exports and negative tamper/duplicate tests. This is not yet a real SQL run.
+- Frozen owner-supplied source ZIP SHA-256 `ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d`. Planned immutable private Release tag `cif-med-original-handoff-20261124`; **not yet uploaded**. The local runner will validate the asset digest and never overwrite mismatched data.
+- Shared report-observation DDL 026 preserves exact original decimal and composite FK, unlike daily Brent DDL 012. Views 027 preserve independent series and exact same-report component joins. Expected 3,875 rows, 2,080 series groups, 1,042 same-report pairs from Python, not actual SQL results. SQL verification repeats import, compares every field, checks source lineage, tests mutation and rollback, and reconciles both views. No persistent WDS DB and no full cross-dataset pump-price identity claimed.
+
+### Owner-side final execution (no hosted Actions)
+
+```powershell
+cd "$HOME\\Desktop\\WDS-Fuel-Policy-Analysis"
+git switch main
+git pull --ff-only
+docker context use desktop-linux
+python -m unittest discover -s 01-data-collection/fuel-market/refined-wholesale -p test_cif_pipeline.py -v
+python 01-data-collection/fuel-market/refined-wholesale/run_cif_sql_local.py --publish-source
+````
+
+The runner reads the original ZIP already at `$HOME\\WDS_CIF_MED_SOURCE_HANDOFF.zip`, the committed CSV gzip files, and your existing Docker SQL Server 2022 and ODBC 18 setup. It prints a single `CIF_MED_SQL_PASS` JSON line and saves `$HOME\\WDS_CIF_MED_SQL_EVIDENCE.json`. Review that real evidence and independently verify the Release asset before S09. No repeat acquisition required for this frozen scope.

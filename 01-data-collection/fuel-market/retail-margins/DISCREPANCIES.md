@@ -16,3 +16,7 @@
 ## Original handoff QA — 2026-11-24
 
 [Shared CIF MED/retail margin acquisition audit](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md). Open: missing monthly report vintages (24 HTTP 404), missing FIGISC attachments (2 HTTP 500), older quarterly glossary subtraction order versus newer stated gross-margin formula, incomplete printed chart labels, and partial-year 2024 FIGISC aggregates. Keep separate source/market/service/period identifiers. No S03 or S09 promotion yet.
+
+## Normalization decisions (2026-11-25)
+
+[README review](README.md#normalization-review--2026-11-25): 1,157 original printed margin cells, 427 missing/ambiguous individual chart-label slots (6 monthly, 421 quarterly). Combined monthly coverage has no gaps Jan 2022–Oct 2026 for either fuel. Seven one-cent cross-family differences preserved; no inferred corrections. Earliest glossary subtraction-order inconsistency remains a documented semantic caveat; only published distribution values stored, no recomputation or sign flip. FIGISC service modes and 2024 partial period remain distinct. [Full shared QA](../refined-wholesale/processed/extraction_qa.json). No SQL execution or S09 claim yet.

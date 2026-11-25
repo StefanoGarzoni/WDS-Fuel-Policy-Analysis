@@ -1,0 +1,29 @@
+{
+  "stage": "S06 extraction evidence; S03 retention and real S07/S08 pending",
+  "date": "2026-11-25",
+  "source_archive_sha256": "ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d",
+  "source_files_sha_verified": 46,
+  "pdf_count": 38,
+  "pdf_pages": 1266,
+  "pymupdf": "1.26.7",
+  "source_rows": {
+    "wholesale": 2718,
+    "margin": 1157
+  },
+  "distinct_series_groups": 2080,
+  "expected_same_report_joins": 1042,
+  "chart_label_slots_not_uniquely_verified": 863,
+  "cross_publication_differences": 9,
+  "within_series_conflicts": 0,
+  "real_source_regression_tests_passed": 5,
+  "replay_byte_identical": [
+    "wholesale_observations.csv",
+    "margin_observations.csv",
+    "wholesale_observations.csv.gz",
+    "margin_observations.csv.gz",
+    "extraction_qa.json",
+    "source_manifest.json"
+  ],
+  "actual_sql_executed": false,
+  "source_release_uploaded": false
+}

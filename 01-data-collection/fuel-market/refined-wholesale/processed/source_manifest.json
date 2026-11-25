@@ -1,0 +1,1230 @@
+{
+  "status": "SOURCE_ACQUISITION_FOR_REVIEW_ONLY",
+  "created_at_utc": "2026-11-24T12:07:35+00:00",
+  "files": [
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-carburanti",
+      "final_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-carburanti",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 24 Nov 2026 12:04:49 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:49+00:00",
+      "size_bytes": 120196,
+      "sha256": "0176ba00d4ee8c0861f483be77723e5c92339395030a12c63b6cd4278c59d9a2",
+      "family": "mimit_monthly",
+      "link_label": "public index snapshot",
+      "relative_path": "raw/mimit_monthly/45c82428e161bfda4146a9ab.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202610_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202610_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 11 Nov 2026 11:46:54 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:51+00:00",
+      "size_bytes": 2088648,
+      "sha256": "dc692e017e249a1aa9e6a5e25482ad7ea5a8aaae3b0ede7a06ec75fdd7f6d9ed",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - ottobre 2026",
+      "relative_path": "raw/mimit_monthly/4a15a3d629a8d9746882b458.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202609_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202609_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 21 Oct 2026 14:33:30 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:52+00:00",
+      "size_bytes": 2138787,
+      "sha256": "309e3472cc9f3e6ea5b0daea1bfd29968e73edeb8eda3172ae32697a354ae652",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - settembre 2026",
+      "relative_path": "raw/mimit_monthly/e5e2cf3366887958c037332b.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202608_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202608_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 24 Sep 2026 09:01:09 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:53+00:00",
+      "size_bytes": 2126639,
+      "sha256": "1b1dcd2ba1a05f06135fed759b1d8a4f2c571ec41dd27bcf8749980b98425303",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - agosto 2026",
+      "relative_path": "raw/mimit_monthly/7c934514428958008a9c02be.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202607_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202607_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 03 Sep 2026 13:17:19 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:55+00:00",
+      "size_bytes": 2126703,
+      "sha256": "3cd3d7aa61aad3fd02d814d26fe0e0472940d3b6103731f73b2d4cf952effaf5",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - luglio 2026",
+      "relative_path": "raw/mimit_monthly/4755030b8bf0de8633401eb0.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202606_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202606_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 15 Jul 2026 14:39:49 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:56+00:00",
+      "size_bytes": 2124889,
+      "sha256": "924f28c8867de24f4da93647bacb60026f542425b2f0e6dc72692829d0f20fd8",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - giugno 2026",
+      "relative_path": "raw/mimit_monthly/d8e2118fa75cfc98352e2d40.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202605_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202605_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 10 Jun 2026 15:45:33 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:57+00:00",
+      "size_bytes": 2140824,
+      "sha256": "114f4e0c8e687ea567c2a9f777fa52ddc6da41f886314dc23cb5618fdf2c76f4",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - maggio 2026",
+      "relative_path": "raw/mimit_monthly/8cd970cfae900fec3d65688e.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202604_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202604_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 15 May 2026 09:00:49 GMT",
+      "retrieved_at_utc": "2026-11-24T12:04:58+00:00",
+      "size_bytes": 2140181,
+      "sha256": "e8006e61076e0e6726f3c08aaa42b39ad18599c5ae3a629ab6207f626b839f21",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - aprile 2026",
+      "relative_path": "raw/mimit_monthly/415032d94eb08e762344828c.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202603_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202603_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 28 Apr 2026 10:08:53 GMT",
+      "retrieved_at_utc": "2026-11-24T12:05:00+00:00",
+      "size_bytes": 2138734,
+      "sha256": "3fd455af139d2adc6bea6089ac94dcbc36a259a1edb35398a7fbceb01c62cb4a",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - marzo 2026",
+      "relative_path": "raw/mimit_monthly/b7c9566dcfec8d6c219bf56d.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202602_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202602_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 01 Apr 2026 09:57:23 GMT",
+      "retrieved_at_utc": "2026-11-24T12:05:01+00:00",
+      "size_bytes": 2137888,
+      "sha256": "0dad1905434a2e5c941fd52c5897276c6f9f4eda7ff601bc023d7f3491dfb8c0",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - febbraio 2026",
+      "relative_path": "raw/mimit_monthly/f7b6f6f99972db28dd8d4b76.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202601_Dashboard_Carburanti.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202601_Dashboard_Carburanti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 12 Feb 2026 09:47:47 GMT",
+      "retrieved_at_utc": "2026-11-24T12:05:02+00:00",
+      "size_bytes": 2337476,
+      "sha256": "e6bd071073d852ccaf17fbc5b669c82dca75917e9c66dcfa61fc2ccd98f7080f",
+      "family": "mimit_monthly",
+      "link_label": "Approfondimento mensile carburanti - gennaio 2026",
+      "relative_path": "raw/mimit_monthly/2fdbc9f671a236f6d8bd119d.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti",
+      "final_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 24 Nov 2026 12:06:35 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:35+00:00",
+      "size_bytes": 130189,
+      "sha256": "ec13407b9afcc62eca954e14e342016d0f9f314bb590effefb8ff369c332d498",
+      "family": "mimit_quarterly",
+      "link_label": "public index snapshot",
+      "relative_path": "raw/mimit_quarterly/390769d15f9682b2374be58e.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Rel_Trim_3T2026_Def.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Rel_Trim_3T2026_Def.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 19 Nov 2026 16:17:12 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:36+00:00",
+      "size_bytes": 464659,
+      "sha256": "165666dc9fde724f0e7bcb3b5822bb758937f0b112e53739564660735128cb1c",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo luglio - settembre 2026",
+      "relative_path": "raw/mimit_quarterly/8f971ed8deae94114ca29fc5.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Tabelle_e_grafici_periodo_luglio_-_settembre_2026_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Tabelle_e_grafici_periodo_luglio_-_settembre_2026_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 19 Nov 2026 16:17:12 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:37+00:00",
+      "size_bytes": 1901657,
+      "sha256": "14853e5cf1b4792aec195c449766b5b35b7b5c114b3c190c7b2730ce7746b66c",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo luglio - settembre 2026 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/66923f2270f299b37432f2ad.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Relazione_trimestrale_periodo_aprile_-_giugno_2026.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Relazione_trimestrale_periodo_aprile_-_giugno_2026.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 01 Sep 2026 10:05:42 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:38+00:00",
+      "size_bytes": 438427,
+      "sha256": "16266bd85452b596428b56107d0d7852cb254eaedc6a44598e46ac2b38ad596e",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo aprile - giugno 2026",
+      "relative_path": "raw/mimit_quarterly/3e0b20128f7d5302bb7e9b6a.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Tabelle_e_grafici_periodo_aprile_-_giugno_2026_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Tabelle_e_grafici_periodo_aprile_-_giugno_2026_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 01 Sep 2026 10:05:42 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:39+00:00",
+      "size_bytes": 1903216,
+      "sha256": "9e369473aa5c965206c14db4defaaa036433d1161106ed68ab95e777b254fb8c",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo aprile - giugno 2026 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/5b7500d28b570de6b6f91fa7.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Relazione_trimestrale_periodo_gennaio_-_marzo_2026.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Relazione_trimestrale_periodo_gennaio_-_marzo_2026.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 20 May 2026 12:58:02 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:39+00:00",
+      "size_bytes": 481372,
+      "sha256": "63eaca4f931d2e1a5c59c34c96a2a557bf30f44a32e848c42a227e7fa4fc7b52",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo gennaio - marzo 2026",
+      "relative_path": "raw/mimit_quarterly/3c87cb7d9e52ea62ae6580af.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2026_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2026_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 20 May 2026 12:58:02 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:42+00:00",
+      "size_bytes": 4169387,
+      "sha256": "cb623c53b8773d44c5cdb096423968e4da2590d745890c189800657f42527717",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo gennaio - marzo 2026 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/c8722dcc1a3ead7dc456e24c.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Relazione_trimestrale_periodo_ottobre_-_dicembre_2025.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Relazione_trimestrale_periodo_ottobre_-_dicembre_2025.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 18 Feb 2026 16:00:04 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:43+00:00",
+      "size_bytes": 478015,
+      "sha256": "5a3f97e0e7df54af29e71943209f15394a004fa723e1c8a6b9f82871bee8e273",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo ottobre - dicembre 2025",
+      "relative_path": "raw/mimit_quarterly/56b8932a2cefd3497def8d5b.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2025_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2025_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 18 Feb 2026 16:00:05 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:48+00:00",
+      "size_bytes": 4135184,
+      "sha256": "cffb05f4ae28d013aad2260bbfad3f39a1ae4a719d70c1c5ee4be26e1f50e0a8",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo ottobre - dicembre 2025 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/5c915b4443c342c7746d5442.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Relazione_trimestrale_periodo_luglio-settembre_2025.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Relazione_trimestrale_periodo_luglio-settembre_2025.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 14 Nov 2025 13:02:33 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:48+00:00",
+      "size_bytes": 332627,
+      "sha256": "ab80bd5ddb83da59a9d1fac8542be57db32a717f3402eaa31d392f74a664cbe6",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo luglio - settembre 2025",
+      "relative_path": "raw/mimit_quarterly/cfdd017e24e5e9fd3de6e964.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2025_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2025_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Fri, 14 Nov 2025 13:02:34 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:50+00:00",
+      "size_bytes": 3429791,
+      "sha256": "c997f33c5333b2aff84a17df53425705bcffa78d4dc7e9107e791de8b27401e2",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo luglio - settembre 2025 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/441d2c394cd77c2b85c77d06.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Relazione_trimestrale_periodo_aprile-giugno_2025.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Relazione_trimestrale_periodo_aprile-giugno_2025.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 13 Aug 2025 14:45:43 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:51+00:00",
+      "size_bytes": 345705,
+      "sha256": "3959b78ae5a67568b9bb698f2af0a9175eed063ad2288ac941edb3e0ac497c9e",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo aprile - giugno 2025",
+      "relative_path": "raw/mimit_quarterly/f176f511f6a3ed20b0b2750c.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Tabelle_e_grafici_periodo_aprile_-_giugno_2025_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Tabelle_e_grafici_periodo_aprile_-_giugno_2025_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Wed, 13 Aug 2025 14:45:43 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:53+00:00",
+      "size_bytes": 4133386,
+      "sha256": "c4a22faa57ac3487a60e651a48bff91ef3f68cdda2d4674b22993f8ec0650e53",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo aprile - giugno 2025 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/ce2a9264b2b780cb5970aecc.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Relazione_trimestrale_periodo_gennaio-marzo_2025.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Relazione_trimestrale_periodo_gennaio-marzo_2025.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 22 May 2025 12:19:47 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:53+00:00",
+      "size_bytes": 348162,
+      "sha256": "dcc110c4392a90ccd015511bcfa0688fedca33b1e8c356faedf4e3b908323ce8",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo gennaio - marzo 2025",
+      "relative_path": "raw/mimit_quarterly/f6c0fb3faa42cc719efb0cb0.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2025_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2025_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 22 May 2025 12:19:47 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:58+00:00",
+      "size_bytes": 3924642,
+      "sha256": "14c0d1107d7806019f1ae0b062548bd05b73e535766bfaa31936ab37aa0ee5d6",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo gennaio - marzo 2025 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/38578304250527c270de999b.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Relazione_trimestrale_periodo_ottobre-dicembre_2024.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Relazione_trimestrale_periodo_ottobre-dicembre_2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 13 Feb 2025 09:37:19 GMT",
+      "retrieved_at_utc": "2026-11-24T12:06:59+00:00",
+      "size_bytes": 803683,
+      "sha256": "33ca3bb03db7efafd2762123d389383991f7d6c6153da934515c93331cf4bc0b",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo ottobre - dicembre 2024",
+      "relative_path": "raw/mimit_quarterly/f0fc4fdfeb560c6fa1799eb3.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2024_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2024_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 13 Feb 2025 09:37:19 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:04+00:00",
+      "size_bytes": 3990085,
+      "sha256": "d4ada60086136e39eb40b43a237481ea8840a7b7b6eadd0e00d486ca5d81c252",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo ottobre - dicembre 2024 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/03665987cebe42949feaa5a2.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Relazione_trimestrale_periodo_luglio-settembre_2024.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Relazione_trimestrale_periodo_luglio-settembre_2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 11 Nov 2024 08:46:40 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:04+00:00",
+      "size_bytes": 367205,
+      "sha256": "b06f4378be6c9879b173ca4ee0724cad6729746ce9faaec8b13623a7a6e5ab76",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo luglio-settembre 2024",
+      "relative_path": "raw/mimit_quarterly/330af9230f41c49cf54bcbc9.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2024_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2024_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 11 Nov 2024 08:46:40 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:09+00:00",
+      "size_bytes": 3815059,
+      "sha256": "e5b8f8d03a16eb24f65b134f234e693cbb4216269d3e8ec87f4d5543a2ead7f7",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo luglio - settembre 2024 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/a011205de2c8becf962e3215.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Relazione_trimestrale_periodo_aprile-giugno_2024.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Relazione_trimestrale_periodo_aprile-giugno_2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 08 Aug 2024 09:13:16 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:09+00:00",
+      "size_bytes": 368424,
+      "sha256": "2544500c1078cc87bbcfb411b10db03efcb7e470a1187e3e5d6d60da09a14c54",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo aprile - giugno 2024",
+      "relative_path": "raw/mimit_quarterly/d8b9f70cf63e0c32a9aface0.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Tabelle_e_grafici_periodo_aprile_-_giugno_2024_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Tabelle_e_grafici_periodo_aprile_-_giugno_2024_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Thu, 08 Aug 2024 09:13:16 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:14+00:00",
+      "size_bytes": 3992652,
+      "sha256": "7fde12de0cb4f8a62a98d9a2f95b88bf03cbdf669e11609f907c0567ce9e114c",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo aprile - giugno 2024 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/fa0298e01983763ff4fe2018.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Rel_Trim_1T2024_Def.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Rel_Trim_1T2024_Def.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 20 May 2024 08:34:08 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:14+00:00",
+      "size_bytes": 339587,
+      "sha256": "a2ea99aa534bc0890cb16cb952d1873d52211242b328e5a85536820f759a319a",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo gennaio - marzo 2024",
+      "relative_path": "raw/mimit_quarterly/84c1c639772a4b6724343997.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2024_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2024_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 20 May 2024 08:34:08 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:17+00:00",
+      "size_bytes": 4102093,
+      "sha256": "78180766b47640368ece3c8d5b60be990585ac8ded6b5761654e01c184c754ac",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo gennaio - marzo 2024 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/40a1cb6c35bf8929d0fe94e4.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Rel_Trimestrale_4T2023.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Rel_Trimestrale_4T2023.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 12 Feb 2024 08:56:19 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:17+00:00",
+      "size_bytes": 631520,
+      "sha256": "ea98d1c2c213776bf1bb06e3d3ebca06cae38a89676d412994b0bae687e88658",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo ottobre - dicembre 2023",
+      "relative_path": "raw/mimit_quarterly/ecfb88469522d6cb16e5f7d9.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Dashboard_Trimestrale_-4T2023_-_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Dashboard_Trimestrale_-4T2023_-_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 13 Feb 2024 14:09:29 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:21+00:00",
+      "size_bytes": 3971301,
+      "sha256": "bc1969efcf92b4d78d1d61c2cefb04d3e2967f12fbc94a0dd817d79ecedfaf93",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo ottobre - dicembre 2023 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/d7b3c8e25bf9b7d34c2dcd4d.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Rel_Trimestrale_3T2023.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Rel_Trimestrale_3T2023.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Mon, 12 Feb 2024 08:56:04 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:22+00:00",
+      "size_bytes": 610851,
+      "sha256": "bcf1c96f26a66c87ea1fd5cf948627540cbb13aad2bf48a63843965dc0f735ab",
+      "family": "mimit_quarterly",
+      "link_label": "Relazione trimestrale periodo luglio - settembre 2023",
+      "relative_path": "raw/mimit_quarterly/e72045c40af93b24882e6bba.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Dashboard_Trimestrale_-3T2023_-_Generale_e_Nord_1.pdf",
+      "final_url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Dashboard_Trimestrale_-3T2023_-_Generale_e_Nord_1.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": "Tue, 13 Feb 2024 13:59:10 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:23+00:00",
+      "size_bytes": 3295014,
+      "sha256": "07a805c177a0369e41d7a8e1645619fab4537636f8b438821850b7de70ea9663",
+      "family": "mimit_quarterly",
+      "link_label": "Tabelle e grafici periodo luglio - settembre 2023 Generale e Nord 1",
+      "relative_path": "raw/mimit_quarterly/ab686e4f91efd9b73fe82c57.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://osservaprezzi.mise.gov.it/strumenti-per-l-utente/note-legali",
+      "final_url": "https://osservaprezzi.mise.gov.it/strumenti-per-l-utente/note-legali",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified": "Tue, 24 Nov 2026 12:07:24 GMT",
+      "retrieved_at_utc": "2026-11-24T12:07:24+00:00",
+      "size_bytes": 118437,
+      "sha256": "55ed049ad320c0e20ce225b6b2a3880892ae7d7713800459629e04ddd92fd9ae",
+      "family": "mimit_legal",
+      "link_label": "public legal notice",
+      "relative_path": "raw/mimit_legal/e7ee824d36e7803fb5c6c091.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://www.figisc.it/blog/2024/06/23/andamento-greggio-raffinati-e-prezzi-italia-mase-dati-mensili-2000-2024/",
+      "final_url": "https://www.figisc.it/blog/2024/06/23/andamento-greggio-raffinati-e-prezzi-italia-mase-dati-mensili-2000-2024/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-11-24T12:07:25+00:00",
+      "size_bytes": 69880,
+      "sha256": "54f566aa8bc265552eeab87e2264c97929030283734bb2e458db5797a4ac28ed",
+      "family": "figisc_monthly_2000_2024",
+      "link_label": "source article",
+      "relative_path": "raw/figisc_monthly_2000_2024/8f3eb7284a9d5bba2c69430c.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://www.figisc.it/blog/2023/01/08/quotazioni-e-prezzi-italia-ministero-medie-annuali-1996-2022/",
+      "final_url": "https://www.figisc.it/blog/2023/01/08/quotazioni-e-prezzi-italia-ministero-medie-annuali-1996-2022/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-11-24T12:07:29+00:00",
+      "size_bytes": 67570,
+      "sha256": "37a0117dc57552178942305aa9403eb9ec3969741f46781f3a14b57e6357b2e1",
+      "family": "figisc_annual_1996_2022",
+      "link_label": "source article",
+      "relative_path": "raw/figisc_annual_1996_2022/767cb122c729763f1bfc391c.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://www.figisc.it/blog/2026/11/15/mercati-internazionali-prezzi-e-raffinazione-gennaio-2011-ottobre-2026/",
+      "final_url": "https://www.figisc.it/blog/2026/11/15/mercati-internazionali-prezzi-e-raffinazione-gennaio-2011-ottobre-2026/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-11-24T12:07:33+00:00",
+      "size_bytes": 75226,
+      "sha256": "167f03d1ff6ba00b60a94188c0927b0d44b0899d45f4eba27d79f377d889c6ea",
+      "family": "figisc_monthly_2011_2026",
+      "link_label": "source article",
+      "relative_path": "raw/figisc_monthly_2011_2026/814f86c0daddf4222058bf68.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://www.figisc.it/wp-content/uploads/2026/11/MERCATI-INTERNAZIONALI-2011-2026.pdf",
+      "final_url": "https://www.figisc.it/wp-content/uploads/2026/11/MERCATI-INTERNAZIONALI-2011-2026.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-11-24T12:07:34+00:00",
+      "size_bytes": 427257,
+      "sha256": "5d56ee709b2cfd112582fd15a6411b7635c0f91c98f3fb48946ef52c70867255",
+      "family": "figisc_monthly_2011_2026",
+      "link_label": "published historical analytical report",
+      "relative_path": "raw/figisc_monthly_2011_2026/e46c425b205fff0dfca3cbee.pdf",
+      "kind": "pdf"
+    },
+    {
+      "requested_url": "https://www.figisc.it/blog/2024/08/13/fondamentali-di-mercato-prezzi-e-fattori-dati-01-01-2000-31-07-2024/",
+      "final_url": "https://www.figisc.it/blog/2024/08/13/fondamentali-di-mercato-prezzi-e-fattori-dati-01-01-2000-31-07-2024/",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-11-24T12:07:35+00:00",
+      "size_bytes": 69642,
+      "sha256": "bae24236e296a2c156ba12cbd017c4e51611068c1562ff441b9b81ba4e7ad042",
+      "family": "figisc_annual_daily_graphs_2000_2024",
+      "link_label": "source article",
+      "relative_path": "raw/figisc_annual_daily_graphs_2000_2024/74458a43342658cb6b72cfb0.html",
+      "kind": "html"
+    },
+    {
+      "requested_url": "https://www.figisc.it/wp-content/uploads/2024/08/DINAMICHE-FONDAMENTALI-MERCATO-E-PREZZI-BENZINA-E-GASOLIO-GEN_2000_LUG_2024.pdf",
+      "final_url": "https://www.figisc.it/wp-content/uploads/2024/08/DINAMICHE-FONDAMENTALI-MERCATO-E-PREZZI-BENZINA-E-GASOLIO-GEN_2000_LUG_2024.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "last_modified": null,
+      "retrieved_at_utc": "2026-11-24T12:07:35+00:00",
+      "size_bytes": 1147927,
+      "sha256": "4ad347c66535363db0d661fa5e83f661eb08757c5c75e104cee5ee0faf4d935c",
+      "family": "figisc_annual_daily_graphs_2000_2024",
+      "link_label": "published historical analytical report",
+      "relative_path": "raw/figisc_annual_daily_graphs_2000_2024/0d91e774ef8be90f44e98547.pdf",
+      "kind": "pdf"
+    }
+  ],
+  "discovered_links": {
+    "mimit_monthly": {
+      "selected": [
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202610_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - ottobre 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202609_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - settembre 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202608_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - agosto 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202607_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - luglio 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202606_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - giugno 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202605_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - maggio 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202604_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - aprile 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202603_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - marzo 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202602_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - febbraio 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202601_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - gennaio 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202512_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - dicembre 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202511_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - novembre 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202510_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - ottobre 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202509_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - settembre 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202508_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - agosto 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202507_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - luglio 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202506_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - giugno 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202505_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - maggio 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202504_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - aprile 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202503_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - marzo 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202502_Dashboard_Carburanti.pdf",
+          "label": "Approfondimento mensile carburanti - febbraio 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Gen_25.pdf",
+          "label": "Approfondimento mensile carburanti - gennaio 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Dic_24.pdf",
+          "label": "Approfondimento mensile carburanti - dicembre 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Nov_24.pdf",
+          "label": "Approfondimento mensile carburanti - novembre 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Ott_24.pdf",
+          "label": "Approfondimento mensile carburanti - ottobre 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Set_24.pdf",
+          "label": "Approfondimento mensile carburanti - settembre 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Ago_24.pdf",
+          "label": "Approfondimento mensile carburanti - agosto 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Lug_24.pdf",
+          "label": "Approfondimento mensile carburanti - luglio 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Giu_24.pdf",
+          "label": "Approfondimento mensile carburanti - giugno 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Mag_24.pdf",
+          "label": "Approfondimento mensile carburanti - maggio 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Apr_24.pdf",
+          "label": "Approfondimento mensile carburanti - aprile 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Mar_24.pdf",
+          "label": "Approfondimento mensile carburanti - marzo 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Feb_24.pdf",
+          "label": "Approfondimento mensile carburanti - febbraio 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Gen_24_ConEstero.pdf",
+          "label": "Approfondimento mensile carburanti - gennaio 2024"
+        }
+      ],
+      "excluded_regional_only": []
+    },
+    "mimit_quarterly": {
+      "selected": [
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Rel_Trim_3T2026_Def.pdf",
+          "label": "Relazione trimestrale periodo luglio - settembre 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Tabelle_e_grafici_periodo_luglio_-_settembre_2026_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2026 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Relazione_trimestrale_periodo_aprile_-_giugno_2026.pdf",
+          "label": "Relazione trimestrale periodo aprile - giugno 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Tabelle_e_grafici_periodo_aprile_-_giugno_2026_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2026 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Relazione_trimestrale_periodo_gennaio_-_marzo_2026.pdf",
+          "label": "Relazione trimestrale periodo gennaio - marzo 2026"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2026_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2026 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Relazione_trimestrale_periodo_ottobre_-_dicembre_2025.pdf",
+          "label": "Relazione trimestrale periodo ottobre - dicembre 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2025_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2025 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Relazione_trimestrale_periodo_luglio-settembre_2025.pdf",
+          "label": "Relazione trimestrale periodo luglio - settembre 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2025_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2025 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Relazione_trimestrale_periodo_aprile-giugno_2025.pdf",
+          "label": "Relazione trimestrale periodo aprile - giugno 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Tabelle_e_grafici_periodo_aprile_-_giugno_2025_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2025 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Relazione_trimestrale_periodo_gennaio-marzo_2025.pdf",
+          "label": "Relazione trimestrale periodo gennaio - marzo 2025"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2025_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2025 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Relazione_trimestrale_periodo_ottobre-dicembre_2024.pdf",
+          "label": "Relazione trimestrale periodo ottobre - dicembre 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2024_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2024 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Relazione_trimestrale_periodo_luglio-settembre_2024.pdf",
+          "label": "Relazione trimestrale periodo luglio-settembre 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2024_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2024 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Relazione_trimestrale_periodo_aprile-giugno_2024.pdf",
+          "label": "Relazione trimestrale periodo aprile - giugno 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Tabelle_e_grafici_periodo_aprile_-_giugno_2024_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2024 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Rel_Trim_1T2024_Def.pdf",
+          "label": "Relazione trimestrale periodo gennaio - marzo 2024"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2024_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2024 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Rel_Trimestrale_4T2023.pdf",
+          "label": "Relazione trimestrale periodo ottobre - dicembre 2023"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Dashboard_Trimestrale_-4T2023_-_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2023 Generale e Nord 1"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Rel_Trimestrale_3T2023.pdf",
+          "label": "Relazione trimestrale periodo luglio - settembre 2023"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Dashboard_Trimestrale_-3T2023_-_Generale_e_Nord_1.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2023 Generale e Nord 1"
+        }
+      ],
+      "excluded_regional_only": [
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Tabelle_e_grafici_periodo_luglio_-_settembre_2026_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2026 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Tabelle_e_grafici_periodo_luglio_-_settembre_2026_Centro.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2026 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20263T/Tabelle_e_grafici_periodo_luglio_-_settembre_2026_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2026 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Tabelle_e_grafici_periodo_aprile_-_giugno_2026_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2026 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Tabelle_e_grafici_periodo_aprile_-_giugno_2026_Centro.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2026 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/relazione_trimestrale_carburanti/20262T/Tabelle_e_grafici_periodo_aprile_-_giugno_2026_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2026 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2026_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2026 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2026_Centro.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2026 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20261T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2026_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2026 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2025_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2025 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2025_Centro.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2025 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2025_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2025 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2025_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2025 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2025_Centro.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2025 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2025_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2025 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Tabelle_e_grafici_periodo_aprile_-_giugno_2025_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2025 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Tabelle_e_grafici_periodo_aprile_-_giugno_2025_Centro.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2025 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_2T/Tabelle_e_grafici_periodo_aprile_-_giugno_2025_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2025 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2025_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2025 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2025_Centro.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2025 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2025_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2025_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2025 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2024_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2024 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2024_Centro.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2024 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_4T/Tabelle_e_grafici_periodo_ottobre_-_dicembre_2024_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2024 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2024_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2024 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2024_Centro.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2024 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_3T/Tabelle_e_grafici_periodo_luglio_-_settembre_2024_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2024 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Tabelle_e_grafici_periodo_aprile_-_giugno_2024_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2024 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Tabelle_e_grafici_periodo_aprile_-_giugno_2024_Centro.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2024 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/20242T/Tabelle_e_grafici_periodo_aprile_-_giugno_2024_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo aprile - giugno 2024 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2024_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2024 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2024_Centro.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2024 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2024_1T/Tabelle_e_grafici_periodo_gennaio_-_marzo_2024_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo gennaio - marzo 2024 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Dashboard_Trimestrale_-4T2023_-_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2023 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Dashboard_Trimestrale_-4T2023_-_Centro.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2023 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_4T/Dashboard_Trimestrale_-4T2023_-_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo ottobre - dicembre 2023 Sud e Isole"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Dashboard_Trimestrale_-3T2023_-_Nord_2.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2023 Nord 2"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Dashboard_Trimestrale_-3T2023_-_Centro.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2023 Centro"
+        },
+        {
+          "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/relazione_trimestrale_carburanti/2023_3T/Dashboard_Trimestrale_-3T2023_-_Sud_e_Isole.pdf",
+          "label": "Tabelle e grafici periodo luglio - settembre 2023 Sud e Isole"
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202512_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - dicembre 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202511_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - novembre 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202510_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - ottobre 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202509_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - settembre 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202508_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - agosto 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202507_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - luglio 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202506_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - giugno 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202505_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - maggio 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202504_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - aprile 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202503_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - marzo 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/202502_Dashboard_Carburanti.pdf",
+      "label": "Approfondimento mensile carburanti - febbraio 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Gen_25.pdf",
+      "label": "Approfondimento mensile carburanti - gennaio 2025",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Dic_24.pdf",
+      "label": "Approfondimento mensile carburanti - dicembre 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Nov_24.pdf",
+      "label": "Approfondimento mensile carburanti - novembre 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Ott_24.pdf",
+      "label": "Approfondimento mensile carburanti - ottobre 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Set_24.pdf",
+      "label": "Approfondimento mensile carburanti - settembre 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Ago_24.pdf",
+      "label": "Approfondimento mensile carburanti - agosto 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Lug_24.pdf",
+      "label": "Approfondimento mensile carburanti - luglio 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Giu_24.pdf",
+      "label": "Approfondimento mensile carburanti - giugno 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Mag_24.pdf",
+      "label": "Approfondimento mensile carburanti - maggio 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Apr_24.pdf",
+      "label": "Approfondimento mensile carburanti - aprile 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Mar_24.pdf",
+      "label": "Approfondimento mensile carburanti - marzo 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Feb_24.pdf",
+      "label": "Approfondimento mensile carburanti - febbraio 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "mimit_monthly",
+      "url": "https://osservaprezzi.mise.gov.it/documenti/Monitoraggi/approfondimenti_mensili_carburanti/Dashboard_Carburanti_Gen_24_ConEstero.pdf",
+      "label": "Approfondimento mensile carburanti - gennaio 2024",
+      "kind": "pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "family": "figisc_monthly_2000_2024",
+      "url": "https://www.figisc.it/wp-content/plugins/download-attachments/includes/download.php?id=38684",
+      "label": "published historical analytical report",
+      "kind": "pdf",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "family": "figisc_annual_1996_2022",
+      "url": "https://www.figisc.it/wp-content/plugins/download-attachments/includes/download.php?id=36338",
+      "label": "published historical analytical report",
+      "kind": "pdf",
+      "error": "HTTP Error 500: Internal Server Error"
+    }
+  ],
+  "scope": "Publicly accessible reports, not a commercial assessment feed. Excluded quarterly regional-only supplements remain indexed. No S03/S09 certification or redistribution permission asserted."
+}

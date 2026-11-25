@@ -13,6 +13,8 @@ The station-price diagram represents the final schema after [migration 025](sche
 ```mermaid
 erDiagram
     DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : "has versions"
+    DATA_SOURCES ||--o{ REPORTED_FUEL_MARKET_OBSERVATIONS : "separate quote and margin sources"
+    SOURCE_SNAPSHOTS ||--o{ REPORTED_FUEL_MARKET_OBSERVATIONS : "immutable original PDF SHA"
     DATA_SOURCES ||--o{ FUEL_PRICES : "identifies source"
     SOURCE_SNAPSHOTS ||--o{ FUEL_PRICES : "sourced from"
     DATA_SOURCES ||--o{ EU_OIL_BULLETIN_PRICES : "identifies EC price history"
@@ -176,6 +178,28 @@ erDiagram
         int original_jsonl_line
         int original_series_cell_index
     }
+    REPORTED_FUEL_MARKET_OBSERVATIONS {
+        char observation_id PK
+        varchar source_id FK
+        char source_snapshot_sha256 FK
+        varchar dataset
+        varchar series
+        varchar product
+        nvarchar market
+        varchar service
+        varchar frequency
+        date period_start
+        date period_end
+        varchar unit
+        decimal value
+        nvarchar original_text
+        nvarchar original_label
+        nvarchar source_path
+        nvarchar source_url
+        nvarchar report_label
+        int pdf_page
+        varchar locator
+    }
     OIL_MARKET_PRICES {
         varchar source_id PK,FK
         char source_snapshot_sha256 FK
@@ -307,9 +331,9 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.v_station_prices_with_registry` | Exact same-day LEFT JOIN; no future metadata imputation | Historical prices S09 + registry S09 | Real-source SQL join tests ([009](schema/009_station_price_registry_view.sql)) | [137,247 original prices on two dates; 133 unmatched preserved](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45158443326); independent full-quarter price and registry S09 does not claim a full-history SQL join |
 | `wds.v_mimit_current_daily_price_registry` | LEFT JOIN exact-day **current** original prices to same-source/same-day station registry; source snapshot SHAs retained | MIMIT daily current 2026-11-22 only | **View 019** ([DDL](schema/019_mimit_current_daily_join_view.sql)) | **92,833 real price/registry source joins; 0 unmatched**, [CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110) |
 | `wds.exchange_rates` / `wds.v_exchange_rates_monthly` | ECB EUR/USD original quote dates, source SHA and no-imputation monthly view | ECB (7,141 real rows) | **DDL defined** ([010](schema/010_exchange_rates.sql), [011](schema/011_exchange_rates_monthly_view.sql)) | **CI verified, ephemeral** ([run #45055698229](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45055698229)); persistent DB not verified |
-| `wds.oil_market_prices` | Source-aware original oil-market quotations; PK source+date+commodity+currency+unit | EIA Brent (**9,132** real source rows); refined wholesale candidate only | **DDL defined** ([012](schema/012_oil_market_prices.sql)) | **Real-data CI verified, ephemeral** ([run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)); no permanent DB |
+| `wds.oil_market_prices` | Source-aware original oil-market quotations; PK source+date+commodity+currency+unit | EIA Brent (**9,132** real source rows); published refined report observations use distinct DDL 026 | **DDL defined** ([012](schema/012_oil_market_prices.sql)) | **Real-data CI verified, ephemeral** ([run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178)); no permanent DB |
 | `wds.v_brent_eur_daily` / `wds.v_brent_monthly` | Same-date ECB LEFT JOIN, and observed-day monthly oil-price aggregates | EIA Brent + ECB + MASE monthly | **View DDL** ([013](schema/013_brent_fx_daily_view.sql), [014](schema/014_brent_monthly_view.sql)) | **Real-data CI verified** (6,642 FX matches, 475 oil months, 740 MASE facts); no permanent DB |
-| `wds.fuel_margins` | Source-defined distributor/retail gross margin measures | MIMIT theoretical margins | Candidate | Not verified |
+| `wds.reported_fuel_market_observations` | Printed original PDF cell; observation ID SHA-256, source+PDF SHA composite FK, separate series/market/product/service/unit/frequency/period | CIF MED and retail margins; 3,875 normalized source cells (2,718 + 1,157) | **DDL defined** ([026](schema/026_reported_fuel_market_observations.sql), [027](schema/027_reported_fuel_market_views.sql)) | Real source extraction and offline preflight passed; real SQL pending, no persistent DB |
 | `wds.oil_supply_nonzero` / `wds.oil_supply_zero_runs` | All source-observed Eurostat monthly nonzero values + losslessly encoded *numeric* original zeros; source/series/month keys and raw SHA FK | Eurostat stocks and imports (**2,938,609 nonzero + 832,628 zero runs**) | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql)) | **Real-data CI verified** ([run #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448)), ephemeral; persistent DB not verified |
 | `wds.oil_supply_month_calendar` / `wds.v_oil_supply_all_observed` | Original source monthly axes and observed-only zero-run expansion reconstructing 32,320,255 authentic numeric source observations | Eurostat monthly stocks/imports | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql), [018](schema/018_eurostat_oil_supply_view.sql)) | **Real source CI verified**, missing cells not imputed |
 | `wds.oil_production_series` / `wds.oil_production` | All **522** EIA original crude+lease-condensate producer/aggregate monthly+annual source series and **117,527** numeric+missing original facts; primary source SHA, series/geography/period keys | EIA production source / provider-defined OPEC and World aggregates (source folder `opec-production`) | **DDL defined** ([020](schema/020_eia_opec_crude_production.sql)) | **Real-data SQL Server CI verified** ([run #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223)); no persistent database |

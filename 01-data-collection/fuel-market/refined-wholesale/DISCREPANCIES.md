@@ -26,3 +26,7 @@
 ### First original handoff findings
 
 See [source handoff audit](SOURCE_HANDOFF_AUDIT_20261124.md). CIF-SRC-01: 24 monthly report URLs 404 (Jan 2024–Dec 2025); retrospective month labels cover Jan 2024 onward in successful 2026 reports. CIF-SRC-02: two FIGISC plugin download URLs 500; direct attachment URLs found in the original HTML. CIF-UNIT-01: FIGISC annual table diesel $/LT vs EUR/L heading and matching table on p. 9 requires verification. CIF-EXTRACT-01: all PDFs have native text; graph labels require coordinate alignment, not OCR or inferred plotted values. All remain documented pending final reconciliation.
+
+## Normalization decisions (2026-11-25)
+
+The [README source-content audit](README.md#normalization-review--2026-11-25) is authoritative for actual report scope and handling. CIF-UNIT-01 resolved for the source header by exact 25-row corroboration between FIGISC tables 3 and 4 (diesel original $/LT header retained; canonical EUR/L). CIF-EXTRACT-01: native printed labels only; 436 quarterly quote slots not uniquely validated, union of MIMIT publication families has no month/product gaps 2022-01–2026-10. CIF-SRC-01/02 remain explicit inaccessible vintage gaps. Two cross-family quote discrepancies of EUR 0.01/L retained separately. 2024 annual partial distinguished; 4-market USD/bbl regional quotes not conflated with CIF MED. Full original archive retention and real SQL pending. [QA](processed/extraction_qa.json).

@@ -60,3 +60,5 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 **Research question → required variables → source discovery → raw snapshots → validation and verified corrections → atomic SQL tables → integrated views → analysis, AI and forecasting → scientific report.**
 
 [Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
+
+**CIF MED / distribution margin (2026-11-25):** [source and normalization review](01-data-collection/fuel-market/refined-wholesale/README.md#normalization-review--2026-11-25) now preserves 3,875 printed observations in two independently identified datasets (2,718 quotes, 1,157 margins). The frozen source bytes have been verified locally but Release retention and real SQL Server 2022 execution remain pending. S09 total stays 11/13.
