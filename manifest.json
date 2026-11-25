@@ -1,0 +1,43 @@
+{
+  "filename": "WDS_CIF_MED_GAP_RECOVERY.zip",
+  "bytes": 228289667,
+  "sha256": "2013a6f03188f42d2a62b604a70cf8e4695ac36c90823f8656c90d7dd72c3375",
+  "chunk_bytes": 33554432,
+  "parts": [
+    {
+      "name": "part-001.bin",
+      "bytes": 33554432,
+      "sha256": "6190eb4646b3414b6072b47f5117827e53141f580129c4c99b45f77e698cbebf"
+    },
+    {
+      "name": "part-002.bin",
+      "bytes": 33554432,
+      "sha256": "3388110f1df21b4977700c1f0a4d500d5a31fdefd4ab267dbe3a30a3fde6a785"
+    },
+    {
+      "name": "part-003.bin",
+      "bytes": 33554432,
+      "sha256": "203fb72b7e8dbc3b9a05564cdf21da9b206eecddc7bf225b5f8f24291683af4f"
+    },
+    {
+      "name": "part-004.bin",
+      "bytes": 33554432,
+      "sha256": "6684e27387b1b48dbb44721aa430dc3fa72fee772bac77be017bbef936ddfa52"
+    },
+    {
+      "name": "part-005.bin",
+      "bytes": 33554432,
+      "sha256": "135b6b8abfa88b2c633140458bf4ff6a3fbf4f0973d307b373bbc905201948b4"
+    },
+    {
+      "name": "part-006.bin",
+      "bytes": 33554432,
+      "sha256": "542910dbced319525cf9d8d6c49238c3c37008cfd27a818c7eaa1377de1a9a80"
+    },
+    {
+      "name": "part-007.bin",
+      "bytes": 26963075,
+      "sha256": "ecbd45a502b27dc87f16952cc279127ec35e4624819af855096a48338e725d0e"
+    }
+  ]
+}
