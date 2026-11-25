@@ -6,7 +6,7 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 
 | Category | Source folders | Data you find beneath it | Research role |
 | --- | ---: | --- | --- |
-| [Fuel Market & Petroleum Prices](fuel-market/README.md) | 13 | MASE/MIMIT pump prices, Brent, EUR/USD, EU prices, refined fuels, margins, refineries, stocks and OPEC | Direct determinants of retail price |
+| [Fuel Market & Petroleum Prices](fuel-market/README.md) | 13 (13 S09, defined source scopes) | MASE/MIMIT pump prices, Brent, EUR/USD, EU prices, refined fuels, margins, refineries, stocks and OPEC | Direct determinants of retail price |
 | [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 9 | Tax rates, Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
 | [Electric Mobility](electric-mobility/README.md) | 10 | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
 | [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
@@ -128,3 +128,7 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 ## Global Database ER & SQL Table Inventory
 
 The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps all 45 dataset folders to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
+
+## Category 1 closure — 2026-11-25
+
+All 13 Fuel Market datasets are S09 for their independently documented frozen source scopes. [Category inventory](fuel-market/README.md) · [CIF MED certificate](fuel-market/refined-wholesale/CERTIFICATION.md) · [retail margin certificate](fuel-market/retail-margins/CERTIFICATION.md). Closure is a data-engineering milestone, not a claim that missing historical publications exist in the database or that a permanent server is deployed. Remaining source-coverage gaps are tracked in each discrepancy register; any newly acquired vintage requires new verification.

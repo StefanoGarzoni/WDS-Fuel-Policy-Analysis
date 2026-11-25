@@ -1,6 +1,6 @@
 # CIF MED / retail margins — original source handoff review (2026-11-24)
 
-Status: partial acquisition independently inspected; neither dataset advances from S02 yet. Original owner-supplied ZIP is held outside Git; the following review is a record of inspection, not a claim that the raw 70 MiB package has been durably published in repository storage.
+Historical inspection at 2026-11-24 (S02 then). Updated status 2026-11-25: original ZIP retained in [private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/cif-med-original-handoff-20261124), both datasets subsequently certified S09 for the frozen structured observations. This original acquisition audit preserves all missing-document findings.
 
 - Handoff created 2026-11-24T12:07:35+00:00; ZIP SHA-256 `ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d`.
 - ZIP CRC verification passed; 46/46 SHA256SUMS entries match; exact member inventory; all 45 source files' sizes and SHA-256 match manifest.
@@ -16,4 +16,4 @@ Status: partial acquisition independently inspected; neither dataset advances fr
 - PDF extraction: native text plus coordinates, layout-aware table parsing and chart label alignment; no OCR presently needed. Missing labels remain missing at source, not estimated from plot height. Preserve vintage, page, period, original unit and reported precision. Independent source records and coverage gaps remain separate.
 - Suggested owner checks: both direct FIGISC attachment URLs above, and alternate MIMIT path prefix /images/documenti/ for Dec 2025 and Jan 2024. Alternate MIMIT paths are hypotheses (not verified downloads). No need to re-download successfully acquired quarterly PDFs.
 
-Open: durable original byte retention in GitHub, remaining-source recovery and historical search back to provider availability within 1970–latest, complete extraction/QA, SQL design and real SQL verification. No new Actions.
+Closed for frozen scope: durable original retention, structured extraction/QA, SQL design and real SQL verification. Open for future expansion: inaccessible source vintages and earlier historical coverage; not assumed absent. No new Actions. [Wholesale certificate](CERTIFICATION.md) · [Margin certificate](../retail-margins/CERTIFICATION.md).

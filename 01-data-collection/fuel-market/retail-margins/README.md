@@ -30,12 +30,12 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `FUEL_MARKET__RETAIL_MARGINS` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.reported_fuel_market_observations` — [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql) and [views 027](../../database/schema/027_reported_fuel_market_views.sql); real SQL pending |
+| SQL destination | `wds.reported_fuel_market_observations` — [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql) and [views 027](../../database/schema/027_reported_fuel_market_views.sql); real SQL Server 2022 verified, S09 for frozen scope |
 | Natural record key | Immutable PDF hash + page + printed cell locator + series/product/market/service/period/unit; SHA-256 observation_id. |
 | Data fields | reference period, fuel type, pump price excluding taxes, wholesale reference, theoretical margin. |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
-| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+| Database state | **Real isolated SQL Server 2022 integration verified; no persistent deployment**; [ER inventory](../../database/ER.md) |
 
 Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
 
@@ -45,9 +45,9 @@ Assess retail margin proxy relative to CIF MED and ex-tax pump price. The integr
 
 ## Shared source acquisition — 2026-11-24
 
-The [CIF MED source collection audit](../refined-wholesale/README.md#source-acquisition-audit--2026-11-24-s02-original-byte-handoff-pending) also collects the MIMIT national component dashboards and supplementary FIGISC reports relevant to this dataset. Do not download the same original files twice or confuse benchmark quotes, gross theoretical distribution margin, refinery margins and actual distributor profits. MIMIT monthly dashboard methodology defines theoretical distribution as net-of-tax pump price minus the refined-product quote. Preserve the explicitly printed reported margin separately from any derived residual; independently verify component arithmetic with the published rounding precision. S02 remains until original source bytes are acquired and verified; normalization and genuine SQL verification are subsequent gates. University authorization for academic use is owner-reported and collection proceeds for the private academic project.
+The [CIF MED source collection audit](../refined-wholesale/README.md#source-acquisition-audit--2026-11-24-s02-original-byte-handoff-pending) also collects the MIMIT national component dashboards and supplementary FIGISC reports relevant to this dataset. Do not download the same original files twice or confuse benchmark quotes, gross theoretical distribution margin, refinery margins and actual distributor profits. MIMIT monthly dashboard methodology defines theoretical distribution as net-of-tax pump price minus the refined-product quote. Preserve the explicitly printed reported margin separately from any derived residual; independently verify component arithmetic with the published rounding precision. Historical acquisition milestone: original bytes and real SQL have since been verified; see the S09 certificate. University authorization for academic use is owner-reported and collection proceeds for the private academic project.
 
-[First shared handoff review (2026-11-24)](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md) confirms all quarterly report pairs, annual FIGISC served/self gross margin tables and retrospective MIMIT monthly chart labels. Distinguish gross distribution from refinery margin and resolve the earlier quarterly glossary subtraction-order discrepancy against reported values. S02 unchanged.
+[First shared handoff review (2026-11-24)](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md) confirms all quarterly report pairs, annual FIGISC served/self gross margin tables and retrospective MIMIT monthly chart labels. Distinguish gross distribution from refinery margin and resolve the earlier quarterly glossary subtraction-order discrepancy against reported values. Historical S02 milestone; superseded by the S09 certificate.
 
 ## Normalization review — 2026-11-25
 
@@ -55,4 +55,4 @@ The [shared source-content audit](../refined-wholesale/README.md#normalization-r
 
 The oldest quarterly glossary reverses the subtraction wording compared to newer documents. We preserve the **reported positive printed distribution component** under its own series and original provenance; do not recalculate it using an inverted definition or assert the glossary error is definitively a mathematical correction. The later definition is ex-tax pump price minus refined quotation. Seven cross-publication one-cent differences are preserved, with dates/products/values in the [shared extraction QA](../refined-wholesale/processed/extraction_qa.json). No arbitrary first-wins; period and service groups remain independent. Missing original publication vintages and pre-2000 annual history are documented, not extrapolated.
 
-[Normalized margin CSV gzip](processed/margin_observations.csv.gz) · [shared extractor and QA](../refined-wholesale/README.md#reproducibility-and-outputs) · [local SQL handoff](../refined-wholesale/README.md#owner-side-final-execution-no-hosted-actions). Shared DDL 026 and views 027 retain independent source IDs. Formal S02 remains pending durable original ZIP retention; S06 extraction validated, S07/S08 real SQL not run. No S09 certificate yet.
+[Normalized margin CSV gzip](processed/margin_observations.csv.gz) · [shared extractor and QA](../refined-wholesale/README.md#reproducibility-and-outputs) · [local SQL handoff](../refined-wholesale/README.md#owner-side-final-execution-no-hosted-actions). Shared DDL 026 and views 027 retain independent source IDs. **S09 for the frozen structured printed corpus:** [certificate](CERTIFICATION.md), [shared real SQL proof](../refined-wholesale/processed/sql_integration_evidence.json), [independent review](../refined-wholesale/processed/s09_review.json). Original archive retained in [private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/cif-med-original-handoff-20261124). No persistent DB.

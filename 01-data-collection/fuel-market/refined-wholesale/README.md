@@ -30,12 +30,12 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `FUEL_MARKET__REFINED_WHOLESALE` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.reported_fuel_market_observations` — [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql), [views 027](../../database/schema/027_reported_fuel_market_views.sql); **real SQL pending** |
+| SQL destination | `wds.reported_fuel_market_observations` — [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql), [views 027](../../database/schema/027_reported_fuel_market_views.sql); **real SQL Server 2022 verified, S09 for frozen scope** |
 | Natural record key | Immutable PDF hash + page + printed cell locator + series/product/market/service/period/unit; SHA-256 `observation_id`. Separate source series and report vintages retain evidence, rather than overwriting a period. |
 | Data fields | reference period, CIF MED gasoline/diesel benchmark, unit/currency and quotation methodology. |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 
-| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+| Database state | **Real isolated SQL Server 2022 integration verified; no persistent deployment**; [ER inventory](../../database/ER.md) |
 
 Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
 
@@ -61,7 +61,7 @@ python -m unittest discover -s 01-data-collection/fuel-market/refined-wholesale 
 python 01-data-collection/fuel-market/refined-wholesale/collect_cif_med_sources.py
 ```
 
-`$HOME\WDS_CIF_MED_SOURCE_HANDOFF.zip` includes original HTTP bodies, exact URLs/final URLs, retrieval times, size, hashes, both live index pages and selected public reports, legal notice, supplementary FIGISC publications and explicit failures. Regional-only quarterly supplements are indexed but not downloaded because the two targeted datasets are national/benchmark measures. A failed download yields a partial ZIP and nonzero exit, never S03. Existing output is not overwritten. The original bytes could not be retrieved in the current assistant environment (network DNS failure and download failure); actual local source acquisition remains pending. The collector passed five synthetic/contract-only offline unit tests and Python compilation; they do not validate genuine reports.
+`$HOME\WDS_CIF_MED_SOURCE_HANDOFF.zip` includes original HTTP bodies, exact URLs/final URLs, retrieval times, size, hashes, both live index pages and selected public reports, legal notice, supplementary FIGISC publications and explicit failures. Regional-only quarterly supplements are indexed but not downloaded because the two targeted datasets are national/benchmark measures. A failed download yields a partial ZIP and nonzero exit, never S03. Existing output is not overwritten. The original bytes could not be retrieved in the current assistant environment (network DNS failure and download failure); the initial owner-side source acquisition later completed for the frozen partial corpus described below. The collector passed five synthetic/contract-only offline unit tests and Python compilation; they do not validate genuine reports.
 
 ### Subsequent certification gates
 
@@ -71,11 +71,11 @@ python 01-data-collection/fuel-market/refined-wholesale/collect_cif_med_sources.
 
 ## First handoff received — 2026-11-24
 
-[Independent source handoff audit](SOURCE_HANDOFF_AUDIT_20261124.md): 38/64 selected PDF downloads, 46/46 checksums, 1,266 text-bearing PDF pages. All 13 quarterly report pairs passed; monthly vintage and FIGISC attachment gaps are documented. S02 retained until acquisition is reconciled and original bytes durably retained.
+[Independent source handoff audit](SOURCE_HANDOFF_AUDIT_20261124.md): 38/64 selected PDF downloads, 46/46 checksums, 1,266 text-bearing PDF pages. All 13 quarterly report pairs passed; monthly vintage and FIGISC attachment gaps are documented. Historical S02 milestone; source retention and real SQL subsequently verified.
 
 ## Normalization review — 2026-11-25
 
-**Current state:** original ZIP independently verified, S06 normalization and real-source regression passed; formal S02 is retained until durable S03 archive retention and S07/S08 real SQL proof. Neither dataset is certified S09 yet. The full 1970–latest requested acquisition horizon remains bounded by accessible and interpretable original observations, not by a fabricated continuous series.
+**Current state: S09 · Analysis Ready for the frozen structured printed observations.** [Certificate](CERTIFICATION.md). Source ZIP retained in a private Release, S06 regression passed, and real local SQL Server 2022 S07/S08 verified. Missing source vintages and coverage gaps remain documented. The full 1970–latest requested acquisition horizon remains bounded by accessible and interpretable original observations, not by a fabricated continuous series.
 
 ### Original source name versus actual data, and our decisions
 
@@ -96,19 +96,19 @@ FIGISC table 3 has a diesel column header `GASOLIO $/LT`, despite the EUR/L tabl
 ### Reproducibility and outputs
 
 - [Original source manifest](processed/source_manifest.json) (original bytes, successful and failed URLs, HTTP, SHA, size, retrieval metadata). [Extraction QA](processed/extraction_qa.json) includes complete 38-PDF inventory (1,266 pages), all 863 absent/ambiguous chart-label slots across both measures, every coverage group and all nine cross-publication differences.
-- [2,718 normalized quote rows (CSV gzip)](processed/wholesale_observations.csv.gz); [1,157 normalized margin rows (CSV gzip)](../retail-margins/processed/margin_observations.csv.gz). All 3,875 printed source cells retained. 2,080 distinct series-period-product-market-service-unit groups across both measures; observation IDs and original cell locations unique. [Extract code](extract_cif.py), [contract tests](test_cif_pipeline.py) and [local real SQL test](run_cif_sql_local.py). Replayed the entire frozen source twice: all CSV, gzip, manifest and QA files byte-identical; 5/5 tests passed including real archive/exports and negative tamper/duplicate tests. This is not yet a real SQL run.
-- Frozen owner-supplied source ZIP SHA-256 `ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d`. Planned immutable private Release tag `cif-med-original-handoff-20261124`; **not yet uploaded**. The local runner will validate the asset digest and never overwrite mismatched data.
-- Shared report-observation DDL 026 preserves exact original decimal and composite FK, unlike daily Brent DDL 012. Views 027 preserve independent series and exact same-report component joins. Expected 3,875 rows, 2,080 series groups, 1,042 same-report pairs from Python, not actual SQL results. SQL verification repeats import, compares every field, checks source lineage, tests mutation and rollback, and reconciles both views. No persistent WDS DB and no full cross-dataset pump-price identity claimed.
+- [2,718 normalized quote rows (CSV gzip)](processed/wholesale_observations.csv.gz); [1,157 normalized margin rows (CSV gzip)](../retail-margins/processed/margin_observations.csv.gz). All 3,875 printed source cells retained. 2,080 distinct series-period-product-market-service-unit groups across both measures; observation IDs and original cell locations unique. [Extract code](extract_cif.py), [contract tests](test_cif_pipeline.py) and [local real SQL test](run_cif_sql_local.py). Replayed the entire frozen source twice: all CSV, gzip, manifest and QA files byte-identical; 5/5 tests passed including real archive/exports and negative tamper/duplicate tests. The subsequent real SQL execution passed on 2026-11-25; see [SQL evidence](processed/sql_integration_evidence.json).
+- Frozen owner-supplied source ZIP SHA-256 `ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d`. [Immutable private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/cif-med-original-handoff-20261124) tag `cif-med-original-handoff-20261124`; asset 791124570, 72,479,652 bytes; independently matched live SHA-256 and size. The runner refuses to overwrite mismatched data.
+- Shared report-observation DDL 026 preserves exact original decimal and composite FK, unlike daily Brent DDL 012. Views 027 preserve independent series and exact same-report component joins. Real SQL verified 3,875 rows, 2,080 series groups and 1,042 same-report pairs exactly against Python; repeated import 0 new rows, all fields compared twice, lineage and rollback passed. No persistent WDS DB and no full cross-dataset pump-price identity claimed.
 
 ### Owner-side final execution (no hosted Actions)
 
 ```powershell
-cd "$HOME\\Desktop\\WDS-Fuel-Policy-Analysis"
+cd "C:\Users\stefa\OneDrive\Desktop\WDS-Fuel-Policy-Analysis"
 git switch main
 git pull --ff-only
 docker context use desktop-linux
 python -m unittest discover -s 01-data-collection/fuel-market/refined-wholesale -p test_cif_pipeline.py -v
 python 01-data-collection/fuel-market/refined-wholesale/run_cif_sql_local.py --publish-source
-````
+```
 
-The runner reads the original ZIP already at `$HOME\\WDS_CIF_MED_SOURCE_HANDOFF.zip`, the committed CSV gzip files, and your existing Docker SQL Server 2022 and ODBC 18 setup. It prints a single `CIF_MED_SQL_PASS` JSON line and saves `$HOME\\WDS_CIF_MED_SQL_EVIDENCE.json`. Review that real evidence and independently verify the Release asset before S09. No repeat acquisition required for this frozen scope.
+The runner reads the original ZIP already at `$HOME\\WDS_CIF_MED_SOURCE_HANDOFF.zip`, the committed CSV gzip files, and your existing Docker SQL Server 2022 and ODBC 18 setup. It prints a single `CIF_MED_SQL_PASS` JSON line and saves `$HOME\\WDS_CIF_MED_SQL_EVIDENCE.json`. Completed on 2026-11-25. [Owner SQL evidence](processed/sql_integration_evidence.json) and [independent review](processed/s09_review.json) are retained. No repeat acquisition required for this frozen scope.

@@ -1,0 +1,37 @@
+{
+  "review_date": "2026-11-25",
+  "source": "Owner-supplied terminal CIF_MED_SQL_PASS JSON, transcribed verbatim as structured values, not a separately uploaded JSON file; execution not independently rerun.",
+  "tested_commit": "8dfbf79546562f0fb35267516417f228748c9b05",
+  "release": {
+    "tag": "cif-med-original-handoff-20261124",
+    "release_id": 457968409,
+    "asset_id": 791124570,
+    "release_target_verified": true,
+    "asset_name_size_digest_state_url_verified_against_live_github": true
+  },
+  "original_handoff_review": {
+    "checksums_verified": 46,
+    "source_files": 45,
+    "pdf_files": 38,
+    "html_files": 7,
+    "pdf_pages": 1266,
+    "missing_selected_pdfs": 26,
+    "archive_sha256": "ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d"
+  },
+  "committed_export_gzip_sha256_independently_recomputed": true,
+  "committed_ddl_sha256_independently_recomputed_with_windows_crlf": true,
+  "git_blobs": {
+    "001_provenance.sql": "0920446f1e0674812a7310d8033e1db436c5d79a",
+    "026_reported_fuel_market_observations.sql": "7257bcc9b8b3be4078945dab7c437a110b87a62e",
+    "027_reported_fuel_market_views.sql": "0b6bca89d403bd0671240b77b6dc11c4abbfc34d",
+    "wholesale_observations.csv.gz": "c00098284e0fa754ffda382e5aa0437692751115",
+    "margin_observations.csv.gz": "21e2d20d8100dabf8ad7f8dbf36c0215e38e5947"
+  },
+  "owner_reported_contract_tests_passed": 5,
+  "extraction_regression_evidence": "processed/extraction_regression_evidence.json",
+  "sql_evidence": "processed/sql_integration_evidence.json",
+  "scope": "Frozen structured printed observations from acquired report corpus; neither all historical publications nor all numeric text, not a primary commercial quote feed. 24 missing MIMIT monthly publication vintages and two missing FIGISC attachments; no imputation. No persistent DB.",
+  "independent_sql_rerun": false,
+  "independent_release_asset_redownload": false,
+  "new_github_actions": false
+}
