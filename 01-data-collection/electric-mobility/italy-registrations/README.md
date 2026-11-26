@@ -29,6 +29,8 @@ Base archive `WDS_UNRAE_20261126_153548.zip`: SHA-256 `d20d4cb0ffca45762469e94d1
 
 [recover_unrae.py](recover_unrae.py) retries failed article URLs with Unicode path encoding, adds official January–September 2026 article references and the 2023 annual report PDF, archives a separate recovery bundle, and references existing PDF hashes instead of duplicating their bytes. Originals remain local; no redistribution authorization established.
 
+First recovery ZIP verified: SHA-256 `bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a`, 31 manifest references, 8 new unique PDFs. Seven monthly publication hints recovered (2012-12–2013-04, 2026-01 and 2026-09); 2023 annual report also recovered. Current document-level coverage 160/167 months. [recover_unrae_mobile_pdfs.py](recover_unrae_mobile_pdfs.py) retries the seven remaining official mobile PDF paths via the main and apex hosts, based on the frozen recovery manifest. Main-host success not yet verified.
+
 ## Candidate data model
 
 Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`. Preserve original report SHA, printed row/column and publication date, vehicle scope, powertrain hierarchy, period and metric (month, YTD, annual, count, share, YoY). Keep original and prior-year/revised observations distinct; do not convert annual totals into monthly facts. Reuse `wds.ev_registrations` only for compatible facts after S04 profiling; other printed measures may need a source-specific evidence table. [ER](../../database/ER.md) · [source catalog](../../database/source_catalog.csv).
