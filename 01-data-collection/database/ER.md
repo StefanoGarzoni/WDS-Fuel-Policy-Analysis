@@ -422,3 +422,38 @@ At **S04**, add/adjust the logical entity and source mapping. At **S07**, create
 ### Reported CIF MED and gross distribution margins — S09 (2026-11-25)
 
 [Wholesale certification](../fuel-market/refined-wholesale/CERTIFICATION.md) · [Margin certification](../fuel-market/retail-margins/CERTIFICATION.md). The 026 table and 027 views have now been executed and independently reconciled against the expected Python results in owner-run disposable SQL Server 2022. All 3,875 structured original cells are source-vintage-aware, with separate source IDs, exact PDF lineage and published decimal text. The daily Brent table 012 is unchanged. `ddl_defined` in the central source catalog denotes the versioned physical definition, not a permanent database deployment. Missing report vintages and source semantics remain documented in the respective READMEs.
+
+## Additive fuel-market historical recovery — DDL 028/029 (2026-11-26)
+
+[028](schema/028_reported_fuel_market_recovery.sql) defines `wds.reported_fuel_market_recovery_observations`: 26 columns, original printed number/unit and normalized value, exact PDF/ZIP provenance, page/cell key, publication vintage, market, service, network, measure and delivery basis, product, frequency and period. The PK is `observation_id`, unique physical cell is (source_snapshot_sha256, pdf_page, locator), and the composite FK to `wds.source_snapshots` preserves both existing source IDs. The certified 026 table is unchanged. `source_catalog.csv` retains the existing primary target for the two IDs; this table is their documented additive target, not another catalog source.
+
+[029](schema/029_reported_fuel_market_recovery_views.sql): `wds.v_fuel_market_all_reported` combines base and recovery with explicit corpus, `wds.v_fuel_market_all_series` retains evidence count and range with NULL agreed value on conflict, and `wds.v_recovery_report_components` joins only compatible same-PDF period/product/service/network/unit and designated series pairs. FOB, CIF and incompatible margin definitions stay separate. No unverified vintage overrides or unit guesses.
+
+Offline recovery preflight: 10,147 original cells, 153 snapshots, 4,582 semantic groups, 36 conflicting groups, 2,348 pairs. [Proof](../fuel-market/gap-recovery/recovery_20261125/recovery_sql_preflight.json). Combined target: 14,022 observations and 202 source-ID/PDF snapshots. [Owner-run real SQL runner](../fuel-market/gap-recovery/run_gap_sql_local.py) prepared but not yet executed. Base 026/027 real SQL certification remains intact; no persistent deployment or additive S09 claim.
+
+```mermaid
+erDiagram
+    DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : identifies
+    SOURCE_SNAPSHOTS ||--o{ REPORTED_FUEL_MARKET_OBSERVATIONS : original_base
+    SOURCE_SNAPSHOTS ||--o{ REPORTED_FUEL_MARKET_RECOVERY_OBSERVATIONS : original_recovery
+    REPORTED_FUEL_MARKET_RECOVERY_OBSERVATIONS {
+        char observation_id PK
+        varchar source_id FK
+        char source_snapshot_sha256 FK
+        char source_archive_sha256
+        varchar series
+        varchar product
+        nvarchar market
+        varchar service
+        nvarchar network
+        nvarchar measure_basis
+        nvarchar delivery_basis
+        date period_start
+        date period_end
+        varchar original_unit
+        varchar unit
+        decimal value
+        int pdf_page
+        nvarchar locator
+    }
+```

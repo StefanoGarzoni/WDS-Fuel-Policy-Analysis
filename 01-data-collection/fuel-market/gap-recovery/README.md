@@ -4,7 +4,7 @@
 
 ## Purpose and scope
 
-Shared Category 1 workspace for finding inaccessible publications, extending source coverage toward 1970–latest, preserving originals, extracting structured observations, validating provenance and resolving discrepancies. This is organized like a dataset folder but is **not a fourteenth dataset, a new source ID, or an independent SQL table**. The 13 existing S09 certificates retain their frozen scope. Candidate observations here are not certified facts and must not be double-loaded.
+Shared Category 1 workspace for finding inaccessible publications, extending source coverage toward 1970–latest, preserving originals, extracting structured observations, validating provenance and resolving discrepancies. This is organized like a dataset folder but is **not a fourteenth dataset or a new source ID**. The 13 existing S09 certificates retain their frozen scope. Candidate observations here are not certified facts and must not be double-loaded.
 
 ## Recovery campaign: CIF MED / retail margins — 2026-11-25
 
@@ -12,12 +12,12 @@ The previous certification had 24 unavailable MIMIT monthly report vintages and 
 
 | Family | PDFs acquired / attempted | What was recovered | Intended destination / status |
 | --- | ---: | --- | --- |
-| MIMIT | 22/24 | Archived original monthly dashboards, 2024–2025 | [refined-wholesale](../refined-wholesale/README.md) and [retail-margins](../retail-margins/README.md); chart extraction and reconciliation pending |
+| MIMIT | 22/24 | Archived original monthly dashboards, 2024–2025 | [refined-wholesale](../refined-wholesale/README.md) and [retail-margins](../retail-margins/README.md); 3,188 printed cells extracted; real SQL pending |
 | FIGISC national | 4/4 | Monthly Jan 2000–May 2024; annual 1996–2025, across four editions | 2,262 quote cells + 754 margin cells normalized in the candidate export; final SQL validation pending |
-| FIGISC network | 3/3 | Network/service-specific margins, 2015–2025 and monthly subperiods | [retail-margins](../retail-margins/README.md); preserve separate gross/net-of-biofuel basis, brand/network and service dimensions; extraction pending |
-| IEA | 11/22 | Annual report bundles 2001–2011, Mediterranean spot quotations | [refined-wholesale](../refined-wholesale/README.md), separate benchmark series if validated; FOB, grade and currency/unit not equivalent to CIF MED; extraction pending |
-| OPEC | 105/108 | Monthly reports 2003–2011, older regional spot grades | [refined-wholesale](../refined-wholesale/README.md), separately identified grades/markets if validated; extraction pending |
-| Total | 145/161 | 24 of 26 previously missing Italian PDFs recovered; new international historical candidates | 3,016 candidate structured cells so far, not yet additional S09 rows |
+| FIGISC network | 3/3 | Network/service-specific margins, 2015–2025 and monthly subperiods | [retail-margins](../retail-margins/README.md); preserve separate gross/net-of-biofuel basis, brand/network and service dimensions; 2,304 printed cells extracted, real SQL pending |
+| IEA | 11/22 | Annual report bundles 2001–2011, Mediterranean spot quotations | [refined-wholesale](../refined-wholesale/README.md), separate benchmark series if validated; FOB, grade and currency/unit not equivalent to CIF MED; 1,091 cells extracted, real SQL pending |
+| OPEC | 105/108 | Monthly reports 2003–2011, older regional spot grades | [refined-wholesale](../refined-wholesale/README.md), separately identified grades/markets; 548 cells extracted, real SQL pending |
+| Total | 145/161 | 24 of 26 previously missing Italian PDFs recovered; new international historical candidates | 10,147 candidate structured cells, not yet additional S09 rows |
 
 All 189 archive checksums matched; 145 distinct PDFs, 18 HTML and 25 JSON lookup records, 13,940 PDF pages (64 without extractable text). The actual contents, original titles, URLs, discrepancy decisions, period coverage and extraction status are documented in the detailed audit rather than inferred from filenames.
 
@@ -44,7 +44,7 @@ All 189 archive checksums matched; 145 distinct PDFs, 18 HTML and 25 JSON lookup
 
 Source-specific processed exports and final certification belong in the existing `refined-wholesale/` and `retail-margins/` directories. Shared acquisition, originals manifest, candidate extraction, QA and recovery run evidence stay here. Keep source URLs, SHA-256, page/cell locator, original units, period, vintage and semantic dimensions in every observation. Distinguish exact recovered vintages from compatible supplementary series and non-equivalent benchmarks. Do not substitute FOB for CIF, blend service/brand categories, fill missing values from chart geometry or claim exhaustive historical coverage.
 
-The existing schema 026 needs additive provenance/unit and semantic dimensions for expanded sources; update the global ER and source mapping when that schema is actually implemented. Final steps: remaining extraction, reconciliation against the frozen base (no duplicates or silent conflicts), real SQL Server 2022 checks and separate additive source certification. No hosted Actions. No database deployment or new certification claimed in this organizational change.
+DDL 028/029 now specify the additive recovery storage and views. Extraction and recovery-only offline preflight are complete; final steps: combined original-source preflight, real SQL Server 2022 checks and separate additive source certification. No hosted Actions. No database deployment or new certification claimed in this organizational change.
 
 ## Alternative original archive retention (2026-11-25)
 
@@ -55,3 +55,11 @@ The owner encountered HTTP 504, HTTP 500 with and without an existing tag, and a
 ## Recovered corpus extraction — 2026-11-26
 
 [Extraction completion and discrepancies](EXTRACTION_COMPLETION_20261126.md): 10,147 candidate original printed cells (5,495 quotes + 4,652 margins), including 3,016 prior national FIGISC cells and 7,131 newly extracted MIMIT/network/IEA/OPEC cells. 127 contributing PDFs, 153 source-ID/PDF snapshots; double replay identical; 0 layout errors. 182 nonapplicable/unverified records and 36 conflicting groups retained in QA. No new S09 yet. Real SQL integration and final source routing remain pending.
+
+## Additive SQL integration — prepared 2026-11-26
+
+The offline source preflight passed for **10,147 recovered original cells**, 153 source-ID/PDF snapshots, 4,582 semantic groups, 36 conflicting groups and 2,348 exact same-report quote/margin pairs. All 189 archive checksums and the three candidate-export hashes passed; no PDF SHA overlaps the frozen base archive. See [offline evidence](recovery_20261125/recovery_sql_preflight.json). This is not real SQL execution.
+
+[DDL 028](../../database/schema/028_reported_fuel_market_recovery.sql) adds `wds.reported_fuel_market_recovery_observations` without editing the certified 026 table; [DDL 029](../../database/schema/029_reported_fuel_market_recovery_views.sql) defines the unified original observation, exact semantic-group and same-report component views. Preserve original units, archive and PDF hashes, page/locator, network, basis, delivery and publication vintage. An agreed value exists only when all comparable originals agree; conflicts remain visible. Original base unit is NULL in the unified projection where it was not independently recorded. No persistent database is deployed.
+
+[Local runner](run_gap_sql_local.py) revalidates both original ZIPs and all processed exports, creates an isolated SQL Server 2022 Developer container, checks all 14,022 rows (3,875 frozen + 10,147 recovery), 202 snapshots, exact group/join views, twice-imported full fields, zero second-load inserts and mutation rollback; writes `WDS_CIF_GAP_SQL_EVIDENCE.json` in the owner's home. Actual execution and independent review remain required before additive S09 and final source-specific routing. No GitHub Actions.
