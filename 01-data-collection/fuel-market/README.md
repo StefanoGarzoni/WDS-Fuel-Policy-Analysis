@@ -1,24 +1,8 @@
-# Fuel Market & Petroleum Prices
+# Category 1 — Fuel Market & Petroleum Prices
 
-Pump prices and their market determinants: crude, refined products, exchange rates, distribution, refineries and supply.
+[Project](../../README.md) → [Phase 01](../README.md) → Category 1
 
-**Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Fuel Market & Petroleum Prices** → individual datasets.
-
-## Collection horizon (project-wide)
-
-**Collect and process every period available from each primary source from 1 January 1970 through the most recent official published observation as of acquisition**; 2019–2025 remains only the main scientific comparison. If a dataset begins after 1970 (e.g., the ECB EUR reference rate starts in 1999 or historical MIMIT station archives begin in 2015), document that original-source boundary and do not invent older values. If a provider publishes additional dates, acquire a new immutable snapshot and re-run the relevant S03–S09 gates. Historical source rows earlier than 1970 need not be artificially discarded. An S09 claim applies only to the separately documented certified original-source vintage and scope.
-
-**Verified category closure (2026-11-25): 13 of 13 datasets at S09 for their documented frozen source scopes.** MASE monthly, MASE weekly, ECB EUR/USD, [Brent EIA](brent-crude/CERTIFICATION.md), [EU Weekly Oil Bulletin](eu-oil-bulletin/CERTIFICATION.md), [Eurostat Oil Imports & Stocks](oil-imports-stocks/CERTIFICATION.md), [EIA OPEC/global production](opec-production/CERTIFICATION.md), [UNSD national refinery capacity](refinery-capacity/CERTIFICATION.md) [MIMIT current daily source, 2026-11-22 only](mimit-daily-prices/CERTIFICATION.md) and [MIMIT historical station registry 2015–2026 Q3](mimit-station-registry/CERTIFICATION.md), plus [MIMIT historical station prices 2015–2026 Q3](mimit-station-prices/CERTIFICATION.md), plus [published CIF MED/refined quotations](refined-wholesale/CERTIFICATION.md) and [published gross distribution margins](retail-margins/CERTIFICATION.md) are certified for their documented original-source snapshots and observed periods. The last two datasets share an immutable original ZIP and real local SQL Server 2022 proof (2,718 quotes + 1,157 margins, 2,080 series groups, 1,042 same-report joins), while keeping independent source IDs. Their inaccessible historical report vintages, label gaps and distinct series methodologies remain documented; no claim of complete 1970–2026 coverage or a raw daily commercial feed. Brent S09 is supported by [real SQL run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178).
-
-The European Commission price workbook's [real-data SQL certification #45064897959](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959) verified 288,711 original prices (including flagged anomalies), 30,754 FX-reference cells, 63,530 road-fuel analytical groups and 2,122 joined Italian MASE weekly facts. The additional fiscal/consumption workbook sheets are retained original and are **not claimed S09** by the weekly-price source certification.
-
-Eurostat monthly [oil stocks/imports S09 certification](oil-imports-stocks/CERTIFICATION.md) covers the complete two-source original `nrg_stk_oilm` and `nrg_ti_oilm` history with **32,320,255** numerical observations (including **29,381,646** true numeric zeros, not missing); **448** aligned original MASE Italian import-month facts and **328** stock-month facts were validated in [real SQL Server 2022 CI #45068798448](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45068798448). The 25,355,795 original missing cells were not imputed and 1,840 negative / 193,469 provisional values were preserved; repeated SQL load added zero facts. All actual original dates were processed, with provider-limited start years 2008/2013 under the 1970 acquisition rule.
-
-The [MIMIT current daily S09 certification](mimit-daily-prices/CERTIFICATION.md) verifies **92,833** unmodified-source price rows and **23,977** matching same-day active station records from the owner-uploaded original files internally dated 2026-11-22, **all 115 unescaped-pipe registry records recovered with exact reversible rules**, **0** unmatched prices, second SQL import **0** added facts, and rollback success in [real-data SQL CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110). Automated MIMIT HTTPS re-download was blocked; original-source provenance is owner-supplied and explicitly qualified. This S09 includes **only one daily source vintage**; both the historical station prices and the historical station registry are independently **S09** for 47 original quarters, SQL-verified over 94,609,790 station-day facts.
-
-The [EIA OPEC/global crude+condensate production certification](opec-production/CERTIFICATION.md) covers the primary government archive's full original production history (1973–2026 July monthly; 1973–2025 annual), **522** original series and **117,527** source observations, including **35,718 genuine numeric zeros** and **8,461 retained original `--` missing markers**. [Real SQL Server CI #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223) compared every source fact, verified **696** original same-period OPEC-vs-World aggregates, zero duplicate reimports and source mutation rollback. **This is EIA-estimated crude *including lease condensate*; it is not an original OPEC crude-only report or production quota dataset.** The OPEC portal's original tabular reports were not bulk-acquired.
-
-The [UNSD first-party national refinery capacity source S09 certificate](refinery-capacity/CERTIFICATION.md) covers **4,045 authentic 1990–2024 annual country/area source facts** (146 original area names; **685** original `Estimate` flags, **10** genuine source zeros). The **latest year 2024 is incomplete (27 areas)**. The original UNdata ZIP and CSV member SHA hashes were pinned; [real SQL Server 2022 run #45148800831](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45148800831) compared all 4,045 exact values/footnotes, verified **3,898** genuine consecutive-year derived changes, zero duplicate reinserts and transaction rollback. **This S09 does not certify Concawe's individual refinery sites, map, biorefinery counts or unrelated EV charging workbook.**
+**Status (2026-11-26): 13/13 datasets S09.** Each certificate applies to its own acquired source scope. [Project acquisition horizon](../README.md#temporal-acquisition-and-certification-policy-updated-2026-11-22): 1970–latest published data where available; study window 2019–2025. No imputed history or persistent SQL deployment.
 
 ## Dataset directories
 
@@ -26,8 +10,8 @@ Every row opens a dataset README with its **official source link, contents, fiel
 
 | Dataset directory | External source | Data / use | Grain | Status | SQL target |
 | --- | --- | --- | --- | --- | --- |
-| [`mase-monthly-prices/`](./mase-monthly-prices/README.md) | [MASE national monthly pump prices](https://sisen.mase.gov.it/dgsaie/prezzi-mensili-carburanti) | Price, VAT, excise and ex-tax components; primary Italy price target. | Monthly; 1996–2026 | S09 · Analysis Ready | `wds.fuel_prices` (DDL) |
-| [`mase-weekly-prices/`](./mase-weekly-prices/README.md) | [MASE national weekly pump prices](https://sisen.mase.gov.it/dgsaie/open-data) | Weekly Italy fuel-price forecasting and validation of monthly averages. | Weekly; historical | S09 · Analysis Ready | `wds.fuel_prices` (DDL) |
+| [`mase-monthly-prices/`](./mase-monthly-prices/README.md) | [MASE national monthly pump prices](https://sisen.mase.gov.it/dgsaie/prezzi-mensili-carburanti) | 740 normalized petrol/diesel rows, VAT, excise and ex-tax components. | Monthly; 1996-01–2026-10 | S09 · Analysis Ready | `wds.fuel_prices` (real SQL verified) |
+| [`mase-weekly-prices/`](./mase-weekly-prices/README.md) | [MASE national weekly pump prices](https://sisen.mase.gov.it/dgsaie/open-data) | 2,206 normalized petrol/diesel rows, 1,103 observed reference weeks; gaps retained. | Reporting dates 2005-01-03–2026-11-16 | S09 · Analysis Ready | `wds.fuel_prices` (real SQL verified) |
 | [`mimit-station-prices/`](./mimit-station-prices/README.md) | [MIMIT historical station prices S09](mimit-station-prices/CERTIFICATION.md) | 385,935,154 source-canonical SQL-verified facts; 196 quarantined observations, 3 identical duplicates; all original labels preserved. | Daily; 2015 Q1–2026 Q3 | **S09 · Analysis Ready** | `wds.station_fuel_prices` (42 historical CI + 5 local real SQL Server 2022 quarters) |
 | [`mimit-daily-prices/`](./mimit-daily-prices/README.md) | [MIMIT current daily fuel prices and active stations](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti) | 2026-11-22 manually obtained original pair; 92,833 prices, 23,977 stations, all 115 original delimiter defects reversibly recovered; 0 same-day unmatched prices, 59 unchanged product labels. **Single-day certification only**; the historical price and registry datasets are separately S09 for their 47 original quarters. | Current daily vintage **2026-11-22** (not historical coverage) | S09 · Analysis Ready **for this snapshot** | `wds.station_fuel_prices` + `wds.station_registry_snapshots` (real SQL CI) |
 | [`mimit-station-registry/`](./mimit-station-registry/README.md) | [MIMIT historical station registry](mimit-station-registry/CERTIFICATION.md) | 94,610,645 original station-day rows → **94,609,790 SQL-verified unique rows**; 30,008 original-field repairs, 855 identical original duplicates, no original values imputed. | Daily snapshots; source-available 2015 Q1–2026 Q3 | **S09 · Analysis Ready** | `wds.stations` + `wds.station_registry_snapshots` (47-quarter real SQL Server verification) |
@@ -42,47 +26,14 @@ Every row opens a dataset README with its **official source link, contents, fiel
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
-## What each child directory contains
-
-- **`README.md`** — source, scientific role, data schema, files and transformations.
-- **`DISCREPANCIES.md`** — anomaly evidence, independent checks and accepted corrections.
-- **Source-specific artifacts:** `raw/` archives originals; `processed/` holds SQL-compatible exports and QA reports; scripts implement collection, validation and database loading.
-
 ## Historical MIMIT source profiling — full 2019–2025 study period
 
-**Both historical MIMIT datasets are independently S09.** [Historical prices certificate](mimit-station-prices/CERTIFICATION.md) and [historical registry certificate](mimit-station-registry/CERTIFICATION.md) cover all 47 original quarterly archives each. The 94 immutable originals remain in [GitHub Releases](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases); the [2019–2025 source QA](mimit-station-registry/processed/2019_2025_research_window_source_QA.json) is separately preserved. 385,935,154 canonical original price facts in 47 source quarters (2015 Q1–2026 Q3); 42 historical successful GitHub SQL jobs and five owner-executed local SQL Server 2022 Developer tests, 196 source-anchored quarantined observations and three identical original duplicates. No permanent WDS database deployment or full-history SQL join is claimed.
-
-| Year | Parseable price observations | Parseable station-day registry rows | Same-day joined prices | Missing-match price rows | Days with usable prices |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [2019](mimit-station-registry/processed/2019_source_year_summary.json) | 34,787,377 | 8,316,189 | 34,758,291 | 29,086 | 363/365 |
-| [2020](mimit-station-registry/processed/2020_source_year_summary.json) | 36,175,861 | 8,608,524 | 36,044,707 | 131,154 | 364/366 |
-| [2021](mimit-station-registry/processed/2021_source_year_summary.json) | 33,630,533 | 8,022,446 | 33,518,820 | 111,713 | 363/365 |
-| [2022](mimit-station-registry/processed/2022_source_year_summary.json) | 33,670,099 | 7,952,814 | 33,519,530 | 150,569 | 363/365 |
-| [2023](mimit-station-registry/processed/2023_source_year_summary.json) | 33,947,543 | 8,208,065 | 33,797,587 | 149,956 | 365/365 |
-| [2024](mimit-station-registry/processed/2024_source_year_summary.json) | 33,980,867 | 8,505,345 | 33,902,049 | 78,818 | 366/366 |
-| [2025](mimit-station-registry/processed/2025_source_year_summary.json) | 33,701,401 | 8,814,850 | 33,646,143 | 55,258 | 364/365 |
-| **Total** | **239,893,681** | **58,428,233** | **239,187,127** | **706,554** | **2,548/2,557** |
-
-**Important quality distinctions:** The raw originals contain six further unparseable price CSV lines and **12,928 malformed anagrafica lines**; these are **not included** among parseable observations. Nine dates have no usable price observations, including original metadata-only CSVs and entirely missing daily members; see the [day-by-day ledger](mimit-station-registry/processed/2019_2025_research_window_source_QA.json). Corrupted lines, unescaped semicolons in addresses and original TAR duplicates remain traceable in the corresponding dataset `DISCREPANCIES.md` files.
-
-**The historical MIMIT station registry has been fully SQL-verified over 47 original quarters** with 94,609,790 canonical station-day facts in isolated SQL Server 2022 CI databases. [Verifiable SQL run](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45157622732). The 2015–2026 Q3 **historical station-price observations are a separate S09 dataset**, verified by 47 original SQL quarter proofs; targeted authentic source-day price-to-registry SQL join tests remain separate. No permanent WDS database has been populated.
-
-## Shared SQL destinations
-
-The **SQL target** column groups compatible source observations into reusable tables; it does not mean that a database table has been deployed. Every row retains its stable `source_id` and raw snapshot fingerprint when loaded. **DDL** = schema written, **logical** = entity/key designed, **candidate** = preliminary destination. See the [ER diagram and table inventory](../database/ER.md) and [source registry](../database/source_catalog.csv).
-
-## Relationship to other categories
-
-Fuel prices, oil and product quotations, exchange rates, margins, refinery capacity and inventories.
-
-**Analysis convention:** Keep price levels distinct from returns, self-service distinct from served prices, and crude distinct from refined products. Normalize quote units and currencies before computing transmission lags.
-
-[Collection workflow and SQL-compatible data contract](../README.md).
+47 original quarters per historical feed, 94 original archives in [Releases manifest](mimit-station-prices/manifest/github_release_assets.json). 385,935,154 certified price facts and 94,609,790 unique station-day facts; separate certificates: [prices](mimit-station-prices/CERTIFICATION.md), [registry](mimit-station-registry/CERTIFICATION.md). Research-window source reconciliation: [2019–2025 QA](mimit-station-registry/processed/2019_2025_research_window_source_QA.json); not a full-history SQL join proof.
 
 ## Cross-dataset historical gap recovery
 
-[Gap Recovery / Coverage Extension](gap-recovery/README.md) is a shared work area for recovering inaccessible publications and extending historical coverage. It is not an additional dataset or canonical SQL source, and does not change the 13/13 S09 denominator. The existing frozen certifications remain unchanged. New recovered sources and normalized candidates are tracked there until source-specific verification, SQL integration and additive certification are complete. Final data are routed back to the appropriate dataset, with explicit provenance; no duplicated facts are loaded through this workspace.
+[Gap Recovery](gap-recovery/README.md): 145 recovered PDFs, 10,147 additional certified source cells (5,495 wholesale, 4,652 margin); 14,022 total. Real SQL proof, original archives, conflicts and exclusions linked in the workspace. 16 failed acquisition candidates remain; 182 exclusion records and 36 conflicting groups preserved. This is not a fourteenth dataset.
 
-**Recovery update (2026-11-26):** 10,147 recovered certified cells (5,495 wholesale, 4,652 margin), independently checked against the pinned originals. The [recovery workspace](gap-recovery/README.md) contains the full acquisition, extraction, conflict and offline preflight evidence. DDL 028/029 is additive to the frozen 026/027 schema; real local SQL integration for 14,022 combined observations passed. The 13 existing S09 certificates are unchanged; no new dataset or permanent database deployment.
+## Shared SQL destinations
 
-**Final recovery status:** [additive S09 review](gap-recovery/README.md#final-additive-s09-review--2026-11-26) passed. Both archives and all source evidence retained, final exports in original dataset directories. 16 failed acquisition candidates and 182 exclusions remain documented; 36 conflicting groups kept distinct. No additional dataset, no persistent SQL deployment.
+[Database architecture](../database/README.md) · [ER and table registry](../database/ER.md) · [Source catalog](../database/source_catalog.csv). The table lists verified SQL contracts, not a deployed shared database. Keep source vintage, product, unit, service, frequency and quote basis explicit. See each dataset's certificate and discrepancy register for exact counts, proof and limits.

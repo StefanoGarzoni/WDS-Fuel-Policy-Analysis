@@ -1,5 +1,7 @@
 # Historical recovery — original handoff and first structured extraction (2026-11-25)
 
+**Historical evidence document.** Statements of pending work refer to the dated checkpoint. Current status: additive S09 passed on 2026-11-26; [current recovery overview](README.md) and [final SQL review](README.md#final-additive-s09-review--2026-11-26) govern.
+
 **Milestone: recovery archive integrity verified, four FIGISC national documents normalized as candidate data.** Existing 13/13 S09 certificates apply only to previously frozen scopes; these new candidates have not been integrated or recertified.
 
 ## Acquired archive

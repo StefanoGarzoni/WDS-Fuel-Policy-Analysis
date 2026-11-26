@@ -1,5 +1,7 @@
 # Recovery extraction completion — 2026-11-26
 
+**Historical evidence document.** Statements of pending work refer to the dated checkpoint. Current status: additive S09 passed on 2026-11-26; [current recovery overview](README.md) and [final SQL review](README.md#final-additive-s09-review--2026-11-26) govern.
+
 Status: reproducible structured printed-cell extraction of the recovered corpus complete for the defined scope. Additive S09 subsequently passed; see final review below. Base certificates unchanged.
 
 ## Evidence and counts
@@ -35,8 +37,5 @@ The offline source preflight passed for **10,147 recovered original cells**, 153
 
 [Local runner](run_gap_sql_local.py) revalidates both original ZIPs and all processed exports, creates an isolated SQL Server 2022 Developer container, checks all 14,022 rows (3,875 frozen + 10,147 recovery), 202 snapshots, exact group/join views, twice-imported full fields, zero second-load inserts and mutation rollback; writes `WDS_CIF_GAP_SQL_EVIDENCE.json` in the owner's home. Actual execution and independent review completed. No GitHub Actions.
 
-## Final additive S09 review — 2026-11-26
 
-**S09 PASS for the defined recovered structured-cell scope.** Owner real SQL Server 2022 Developer 16.0.4325.4 executed 001/026/027/028/029 at `9a839e0a87e1ea36d610b03b65a669db33bc6cc3`; 3,875 base + 10,147 recovery rows, zero new rows on second loads, full-field equality twice, 14,022 lineage matches, 202 snapshots, 6,566 combined semantic groups (36 conflicts), 2,348 recovery same-report pairs, unified full-field view and mutation rollback all passed. The earlier collation error is resolved on the real engine. Independent review matched all five DDL SHA-256 values using Windows CRLF, all three recovery export compressed/raw hashes and live Git blob IDs, archive provenance and source preflight; the SQL run itself was owner-executed. [SQL evidence](recovery_20261125/sql_integration_evidence.json) · [independent review](recovery_20261125/s09_review.json).
-
-Final source-specific 26-column exports: [5,495 wholesale](../refined-wholesale/processed/wholesale_recovery_observations.csv.gz), [4,652 margin](../retail-margins/processed/margin_recovery_observations.csv.gz), derived without changing IDs or values by [route_recovery_exports.py](route_recovery_exports.py), with repeat byte-identical output and all-field verification. The three original extraction files remain frozen evidence/runner inputs; **do not load them in addition to the routed files**. The base exports remain untouched. [Wholesale S09](../refined-wholesale/CERTIFICATION.md) · [Margin S09](../retail-margins/CERTIFICATION.md). No persistent DB, new Actions or new dataset ID. Remaining 16 failed acquisition candidates and 182 exclusions remain documented; no claim of exhaustive history.
+[Final additive S09 review](README.md#final-additive-s09-review--2026-11-26) — completed.

@@ -1,6 +1,6 @@
 # Discrepancy Register — mimit-station-registry
 
-**Audit scope (2026-11-23):** All 47 original registry quarters from 2015-Q1 through 2026-Q3 are S04-profiled and have passed S05/S06 original-source validation. The original 94 price/anagrafica TARs remain unchanged and SHA-256-pinned. Across the registry: 94,610,645 source rows; 30,008 source-field anomalies recovered; 855 exact 2015 duplicates retained in originals and deduplicated in canonical keys; zero unresolvable lines. Missing source dates, imperfect coordinates and unmatched price observations remain documented.
+**Current audit: S09 for all 47 original registry quarters (2015-Q1–2026-Q3).** S04–S06 profiling preceded real SQL certification; see [certificate](CERTIFICATION.md). The original 94 price/anagrafica TARs remain unchanged and SHA-256-pinned. Across the registry: 94,610,645 source rows; 30,008 source-field anomalies recovered; 855 exact 2015 duplicates retained in originals and deduplicated in canonical keys; zero unresolvable lines. Missing source dates, imperfect coordinates and unmatched price observations remain documented.
 
 | Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@
 - **2015 duplicates:** 440 exact same-day station copies in 2015-Q1 and 415 in Q2; both original occurrences are preserved, with only exact copies omitted from the canonical SQL key.
 - **2026 delimiter recovery:** 16,984 original 2026 Q2/Q3 field-width anomalies (including the 28 original BENZINA.IT manager-token cases) were reconstructed through exact-source field joining; no quarantine remains in the final full-source validation.
 - **SQL field width:** real original Gestore values reach 8,630 characters, so schema migration 024 widens this SQL Server field to NVARCHAR(MAX) without truncation.
-- **SQL proof:** the full-original 2015-Q1 SQL Server integration passed 1,720,343 exact row comparisons, zero inserts on the second import and a deliberate corruption/rollback check. All 47 original registry quarters are now SQL-certified on isolated SQL Server 2022 instances; historical prices remain separately S04.
+- **SQL proof:** the full-original 2015-Q1 SQL Server integration passed 1,720,343 exact row comparisons, zero inserts on the second import and a deliberate corruption/rollback check. All 47 original registry quarters are now SQL-certified on isolated SQL Server 2022 instances; historical prices are now separately [S09](../mimit-station-prices/CERTIFICATION.md).
 
 ## Final original-source registry certification (2026-11-23)
 

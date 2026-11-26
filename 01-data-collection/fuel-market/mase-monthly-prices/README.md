@@ -46,14 +46,14 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `MASE_MONTHLY_FUEL_PRICES` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.fuel_prices` — **DDL defined; deployment not verified** |
+| SQL destination | `wds.fuel_prices` — **DDL executed and real SQL verified in CI** |
 | Natural record key | source, country, month, fuel type/grade, service mode |
 | Data fields | year, month, product code, total price, VAT, excise, net/industrial component (source values ×1,000). |
 | Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
 | CSV-to-SQL mapping | `processed/fuel_prices_monthly_all.csv` → `wds.fuel_prices`: `date → period_start`, `product_code → source_product_code`, `fuel_grade = source_defined`; other same-named normalized fields are preserved |
 | Snapshot reference | `source_snapshot_sha256` comes from `processed/validation_report.json.source_sha256` (SHA-256 `272950f39020a0a9894a7786c3300d7eaaf4316b77bfbc75a20b4e42c370ddc0`) |
 | Separate loader | `load_to_sqlserver.py` targets a differently shaped `dbo.FuelPrices` table in original units; it is not a canonical `wds.fuel_prices` importer |
-| Database state | **No executed canonical SQL deployment verified**; [ER inventory](../../database/ER.md) |
+| Database state | **Isolated SQL execution verified; no persistent shared deployment**; [ER inventory](../../database/ER.md) |
 
 Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
 

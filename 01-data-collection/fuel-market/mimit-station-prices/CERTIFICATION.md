@@ -66,4 +66,4 @@ Add `--check-github` to independently recheck the historical run, job and artifa
 - Source vintages are not silently expanded. The 1970 acquisition floor applies only where original observations exist. 2026 Q4 is not part of this certified vintage.
 - Original TARs, normalizers, exact hashes, source reports and real SQL evidence allow reproducing the normalized full-source exports. Large normalized CSVs are not all committed to Git; no permanent database deployment is claimed.
 
-**Lifecycle: S09 for this original source vintage.** Category 1: 11/13 datasets S09; CIF MED refined wholesale quotations and theoretical retail distribution margins remain S02.
+**Lifecycle: S09 for this original source vintage.** Current category status is maintained in the [parent inventory](../README.md), not in this dated source certificate.

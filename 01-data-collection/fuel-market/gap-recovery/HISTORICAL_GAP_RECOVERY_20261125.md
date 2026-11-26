@@ -1,5 +1,7 @@
 # Historical gap recovery investigation — 2026-11-25
 
+**Historical evidence document.** Statements of pending work refer to the dated checkpoint. Current status: additive S09 passed on 2026-11-26; [current recovery overview](README.md) and [final SQL review](README.md#final-additive-s09-review--2026-11-26) govern.
+
 **Historical search plan (before acquisition).** See [current recovery status](README.md); the owner subsequently acquired 145 PDFs. Existing S09 certificates remain valid for the frozen 2026-11-24 corpus only. No recovered observations are claimed until original bytes, content, provenance, extraction and SQL checks pass.
 
 ## Search findings, exact sources and decisions

@@ -1,5 +1,7 @@
 # MIMIT / FIGISC published gross distribution margins — S09 · Analysis Ready
 
+**Current certification (2026-11-26): S09, 5,809 original cells (1,157 base + 4,652 recovered).** The dated base proof below remains valid; see [additive recovery](#additive-recovery-certification--2026-11-26).
+
 **Certified 2026-11-25** for the 1,157 source-anchored structured printed gross distribution margin observations in the frozen 2026-11-24 MIMIT and FIGISC corpus. Source ID `FUEL_MARKET__RETAIL_MARGINS`. Not actual distributor net profit, refinery margin or crack spread.
 
 ## Coverage and observation conservation
@@ -29,7 +31,7 @@ S09 is a **source-vintage and measure-specific certification**, not a claim that
 
 SQL destination: `wds.reported_fuel_market_observations`, [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql) and [views 027](../../database/schema/027_reported_fuel_market_views.sql). Separate source ID; exact same-report join is validated, not an asserted full cross-source or national pump-price identity.
 
-**Lifecycle: S09 for the defined frozen scope.**
+**Base lifecycle: S09 for the original frozen scope; extended below.**
 
 ## Additive recovery certification — 2026-11-26
 

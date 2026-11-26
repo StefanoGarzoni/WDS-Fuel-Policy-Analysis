@@ -1,5 +1,7 @@
 # CIF MED / published refined-product quotations — S09 · Analysis Ready
 
+**Current certification (2026-11-26): S09, 8,213 original cells (2,718 base + 5,495 recovered).** The dated base proof below remains valid; see [additive recovery](#additive-recovery-certification--2026-11-26).
+
 **Certified 2026-11-25** for the 2,718 source-anchored structured printed quotation observations in the frozen 2026-11-24 MIMIT and FIGISC corpus. Source ID `FUEL_MARKET__REFINED_WHOLESALE`. Not a raw daily commercial quotation feed.
 
 ## Coverage and observation conservation
@@ -30,7 +32,7 @@ S09 is a **source-vintage and measure-specific certification**, not a claim that
 
 SQL destination: `wds.reported_fuel_market_observations`, [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql) and [views 027](../../database/schema/027_reported_fuel_market_views.sql). View groups agree only within a series (NULL on conflict); same-report component joins use PDF hash, calendar period, product, service, unit and report family. No full-history pump-price identity asserted.
 
-**Lifecycle: S09 for the defined frozen scope.**
+**Base lifecycle: S09 for the original frozen scope; extended below.**
 
 ## Additive recovery certification — 2026-11-26
 

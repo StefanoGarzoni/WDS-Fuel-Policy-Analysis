@@ -1,76 +1,56 @@
-# MIMIT theoretical gross distribution margin
+# Retail distribution margins
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Fuel Market & Petroleum Prices](../README.md) · **retail-margins**
+[Project](../../../README.md) → [Phase 01](../../README.md) → [Category 1](../README.md)
+
+**S09 · Analysis Ready (2026-11-26): 5,809 original source cells.** [Certificate](CERTIFICATION.md) · [Discrepancies](DISCREPANCIES.md). Source ID: `FUEL_MARKET__RETAIL_MARGINS`.
 
 ## Source and purpose
 
-- **Official source:** [MIMIT theoretical gross distribution margin](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti)
-- **Original temporal grain:** Quarterly reports
-- **Role in the study:** Assess retail margin proxy relative to CIF MED and ex-tax pump price.
+Distribution cost/margin proxies, not actual distributor net profit or refinery crack spread. Separate theoretical gross distribution margin, industrial residual, and margins net of biofuel costs.
 
-## What this directory contains
+| Publisher / actual contents | Certified coverage | Cells |
+| --- | --- | ---: |
+| [MIMIT quarterly](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti) and FIGISC base | MIMIT Jan 2022–Oct 2026; FIGISC served/self annual 2000–2023 + partial 2024 | 1,157 |
+| [FIGISC national historical reports](https://www.figisc.it/blog/2024/06/23/andamento-greggio-raffinati-e-prezzi-italia-mase-dati-mensili-2000-2024/) | Gross margin monthly Jan 2000–May 2024; annual industrial residual 1996–2025 | 754 |
+| [MIMIT monthly dashboards](https://garanteprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-carburanti) | 22 recovered vintages, Jan 2022–Dec 2025 | 1,594 |
+| [FIGISC network statistics](https://www.figisc.it/blog/2026/01/11/statistiche-margini-lordi-di-rete-gennaio-dicembre-2025-storico-2015-2025/) | 2015–2025 annual, monthly/partial 2024 and 2025, product/service/network/brand | 2,304 |
+| Total | Source cells, not unique time periods | 5,809 |
 
-| File / folder | Contents |
+## Files and coverage decisions
+
+| File | Role |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [Base export](processed/margin_observations.csv.gz) | 1,157 certified base cells |
+| [Recovery export](processed/margin_recovery_observations.csv.gz) | 4,652 certified recovery cells, 26 SQL columns |
+| [Original base Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/cif-med-original-handoff-20261124) | Shared immutable original PDFs |
+| [Recovery archive](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/tree/9cdd2804edeac8c4aa2e7a49238c847a6254ae41) | Exact original ZIP in seven verified Git parts |
+| [Recovery workspace](../gap-recovery/README.md) | Shared acquisition, validation, code and evidence |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
-
-## Data fields and processing
-
-**Core fields:** reference period, fuel type, pump price excluding taxes, wholesale reference, theoretical margin.
-
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
-
-**Quality checks:** Check the stated formula, compare wholesale and net retail price units, and do not confuse gross margin with net profit. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+Early quarterly glossary reverses subtraction wording: preserve positive printed component, do not silently recalculate. FIGISC Jan 2002 petrol arithmetic residual 0.14 EUR/klt remains flagged. Brand/service dimensions, partial years and publication vintages remain distinct. No pre-2000 monthly or pre-1996 annual equivalent Italian series established. [Detailed decisions](DISCREPANCIES.md).
 
 ## SQL mapping & provenance
 
-| Property | Mapping |
+| Contract | Mapping |
 | --- | --- |
-| Source ID | `FUEL_MARKET__RETAIL_MARGINS` — [central source catalog](../../database/source_catalog.csv) |
-| SQL destination | `wds.reported_fuel_market_observations` — [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql) and [views 027](../../database/schema/027_reported_fuel_market_views.sql); real SQL Server 2022 verified, S09 for frozen scope |
-| Natural record key | Immutable PDF hash + page + printed cell locator + series/product/market/service/period/unit; SHA-256 observation_id. |
-| Data fields | reference period, fuel type, pump price excluding taxes, wholesale reference, theoretical margin. |
-| Lineage | Record `source_id` and original `source_snapshot_sha256`; the composite key refers to `wds.source_snapshots` |
+| Base | [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql), [views 027](../../database/schema/027_reported_fuel_market_views.sql) |
+| Recovery | [DDL 028](../../database/schema/028_reported_fuel_market_recovery.sql), [views 029](../../database/schema/029_reported_fuel_market_recovery_views.sql) |
+| Key and lineage | SHA-256 observation ID; original PDF, page, cell locator and source ID; composite FK to `wds.source_snapshots` |
+| Semantic dimensions | Series, product, market, service, period/frequency, original label/value, unit; recovery also preserves original unit, archive hash, network, basis, delivery basis and vintage |
+| Integration | Exact EUR/klt → EUR/L only; no inferred FX/density conversion, no arbitrary first-wins across vintages |
+| Database | Real isolated SQL Server 2022 verified, no permanent deployment; [ER](../../database/ER.md) |
 
-| Database state | **Real isolated SQL Server 2022 integration verified; no persistent deployment**; [ER inventory](../../database/ER.md) |
-
-Source folders document how their own records map into shared SQL entities. Another source can target the same table without sharing its `source_id` or raw snapshot identity.
-
-## Integration
-
-Assess retail margin proxy relative to CIF MED and ex-tax pump price. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
-
-## Shared source acquisition — 2026-11-24
-
-The [CIF MED source collection audit](../refined-wholesale/README.md#source-acquisition-audit--2026-11-24-s02-original-byte-handoff-pending) also collects the MIMIT national component dashboards and supplementary FIGISC reports relevant to this dataset. Do not download the same original files twice or confuse benchmark quotes, gross theoretical distribution margin, refinery margins and actual distributor profits. MIMIT monthly dashboard methodology defines theoretical distribution as net-of-tax pump price minus the refined-product quote. Preserve the explicitly printed reported margin separately from any derived residual; independently verify component arithmetic with the published rounding precision. Historical acquisition milestone: original bytes and real SQL have since been verified; see the S09 certificate. University authorization for academic use is owner-reported and collection proceeds for the private academic project.
-
-[First shared handoff review (2026-11-24)](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md) confirms all quarterly report pairs, annual FIGISC served/self gross margin tables and retrospective MIMIT monthly chart labels. Distinguish gross distribution from refinery margin and resolve the earlier quarterly glossary subtraction-order discrepancy against reported values. Historical S02 milestone; superseded by the S09 certificate.
+Load base and recovery once each. The recovery workspace's intermediate exports are evidence/runner inputs, not additional facts. Unified series view returns NULL agreed value for conflicting comparable observations.
 
 ## Normalization review — 2026-11-25
 
-The [shared source-content audit](../refined-wholesale/README.md#normalization-review--2026-11-25) explains title/actual-content differences and source gaps. **1,157 original printed gross distribution margin cells**: 464 monthly MIMIT labels (34 months Jan 2024–Oct 2026, both fuels), 593 quarterly supplement monthly labels (57 petrol months and 56 diesel months Jan 2022–Sep 2026), 100 annual FIGISC service-specific labels (24 full years 2000–2023 + partial Jan–Jul 2024; 2 fuels × 2 service modes). Combined MIMIT publications cover all 58 monthly periods Jan 2022–Oct 2026 for both products. 6 monthly and 421 quarterly margin label slots are absent or not uniquely validated in individual publications. No estimated chart heights or missing observation imputation. The FIGISC annual service-mode margin is not the MIMIT unspecified-mode theoretical margin, refinery crack spread or net profit.
+Base original scope: [source audit](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md), [original manifest](../refined-wholesale/processed/source_manifest.json), [QA](../refined-wholesale/processed/extraction_qa.json), [base SQL proof](../refined-wholesale/processed/sql_integration_evidence.json). Printed source cells only; unlabeled or ambiguous chart points are excluded, not estimated.
 
-The oldest quarterly glossary reverses the subtraction wording compared to newer documents. We preserve the **reported positive printed distribution component** under its own series and original provenance; do not recalculate it using an inverted definition or assert the glossary error is definitively a mathematical correction. The later definition is ex-tax pump price minus refined quotation. Seven cross-publication one-cent differences are preserved, with dates/products/values in the [shared extraction QA](../refined-wholesale/processed/extraction_qa.json). No arbitrary first-wins; period and service groups remain independent. Missing original publication vintages and pre-2000 annual history are documented, not extrapolated.
+## Reproducibility and outputs
 
-[Normalized margin CSV gzip](processed/margin_observations.csv.gz) · [shared extractor and QA](../refined-wholesale/README.md#reproducibility-and-outputs) · [local SQL handoff](../refined-wholesale/README.md#owner-side-final-execution-no-hosted-actions). Shared DDL 026 and views 027 retain independent source IDs. **S09 for the frozen structured printed corpus:** [certificate](CERTIFICATION.md), [shared real SQL proof](../refined-wholesale/processed/sql_integration_evidence.json), [independent review](../refined-wholesale/processed/s09_review.json). Original archive retained in [private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/cif-med-original-handoff-20261124). No persistent DB.
+[Base extractor](../refined-wholesale/extract_cif.py) · [tests](../refined-wholesale/test_cif_pipeline.py) · [recovery extraction, routing and QA](../gap-recovery/README.md).
 
-## Historical expansion audit — 2026-11-25
+### Owner-side final execution (no hosted Actions)
 
-[Shared gap recovery investigation](../gap-recovery/HISTORICAL_GAP_RECOVERY_20261125.md): additional annual/monthly FIGISC sources and network/service-specific gross versus net-of-biofuel margins require distinct series dimensions. Historical search plan; subsequent acquisition and candidate observations are tracked in the shared workspace. Prior frozen S09 scope unchanged.
+[Base SQL runner](../refined-wholesale/run_cif_sql_local.py) and [combined SQL runner](../gap-recovery/run_gap_sql_local.py) were executed successfully. See [combined proof](../gap-recovery/recovery_20261125/sql_integration_evidence.json) and [independent review](../gap-recovery/recovery_20261125/s09_review.json). No new hosted Actions required.
 
-## Recovered originals and new candidate FIGISC national series — 2026-11-25
-
-[Verified recovery handoff and extraction audit](../gap-recovery/RECOVERY_HANDOFF_REVIEW_20261125.md): **754 new candidate margin cells**, complete Jan 2000–May 2024 monthly gross margin and 1996–2025 annual industrial residual for both fuels. Industrial residual, theoretical gross margin and network net-of-biofuel margin remain independent. Petrol Jan 2002 original arithmetic residual 0.14 EUR/klt retained without correction. Network statistics and archived MIMIT charts normalized and SQL verified. Prior S09 scope preserved; additive scope now certified.
-
-[Shared gap-recovery workspace](../gap-recovery/README.md) is the single location for recovery tools, candidate exports, validation evidence, source routing and outstanding gaps. Final recertified dataset outputs will live in their respective source directories; no candidate row is currently part of the certified exports.
-
-## Additive historical recovery — 2026-11-26
-
-The [shared recovery workspace](../gap-recovery/README.md) independently extracted **4,652 margin original cells**. The [completion audit](../gap-recovery/EXTRACTION_COMPLETION_20261126.md) documents real source titles, report vintage and coverage, unit conversions, conflicts, excluded cells and unresolved acquisition gaps. The base S09 certificate is unchanged; total 5,809 original cells is now certified for the frozen base plus additive recovery scopes. [DDL 028](../../database/schema/028_reported_fuel_market_recovery.sql) adds a separate recovery observation table under the existing source ID, and [DDL 029](../../database/schema/029_reported_fuel_market_recovery_views.sql) supplies unified views. No duplicate load of candidate exports, no synthetic dates or substituted benchmarks. Final source-specific routing and additive certification completed.
-
-## Final recovery certification — 2026-11-26
-
-**S09: 5,809 original source cells** (base plus 4,652 recovered). [Final recovery export](processed/margin_recovery_observations.csv.gz) has all 26 recovery table columns and is the sole source-specific recovery load input; the earlier workspace inputs are evidence only for this purpose. [Additive certificate](CERTIFICATION.md#additive-recovery-certification--2026-11-26) · [shared evidence](../gap-recovery/README.md#final-additive-s09-review--2026-11-26). Base exports unchanged. Published values and conflicts retained, not deduplicated by period or made into an artificial continuous series. No persistent DB.
+[Previous detailed documentation](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/blob/06ed63609abdd705f6b49390b2ffd18dbede77ae/01-data-collection/fuel-market/retail-margins/README.md) (historical states; not current status).

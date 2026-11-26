@@ -7,8 +7,8 @@ FUEL_MARKET__MIMIT_STATION_REGISTRY,fuel-market,mimit-station-registry,wds.stati
 FUEL_MARKET__EU_OIL_BULLETIN,fuel-market,eu-oil-bulletin,wds.eu_oil_bulletin_prices,ddl_defined,https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
 FUEL_MARKET__BRENT_CRUDE,fuel-market,brent-crude,wds.oil_market_prices,ddl_defined,https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls
 FUEL_MARKET__ECB_FX,fuel-market,ecb-fx,wds.exchange_rates,ddl_defined,https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
-FUEL_MARKET__REFINED_WHOLESALE,fuel-market,refined-wholesale,wds.reported_fuel_market_observations,ddl_defined,https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti
-FUEL_MARKET__RETAIL_MARGINS,fuel-market,retail-margins,wds.reported_fuel_market_observations,ddl_defined,https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti
+FUEL_MARKET__REFINED_WHOLESALE,fuel-market,refined-wholesale,wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations,ddl_defined,https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti
+FUEL_MARKET__RETAIL_MARGINS,fuel-market,retail-margins,wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations,ddl_defined,https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti
 FUEL_MARKET__REFINERY_CAPACITY,fuel-market,refinery-capacity,wds.refinery_capacity,ddl_defined,https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131
 FUEL_MARKET__OIL_IMPORTS_STOCKS,fuel-market,oil-imports-stocks,wds.oil_supply_nonzero + wds.oil_supply_zero_runs,ddl_defined,https://ec.europa.eu/eurostat/databrowser/product/view/nrg_stk_oilm
 FUEL_MARKET__OPEC_PRODUCTION,fuel-market,opec-production,wds.oil_production + wds.oil_production_series,ddl_defined,https://www.eia.gov/opendata/bulk/INTL.zip

@@ -22,7 +22,7 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 - **Every source:** acquire, profile, validate, normalize, integrate and certify **all of its original available history** in this horizon, regardless of whether dates fall inside the 2019–2025 main research comparison. Do not limit SQL facts or QA to that scientific subset.
 - **Versioned snapshots:** an original downloaded snapshot has a fixed SHA-256 and acquisition date. As newer dates become available, store new immutable snapshots; compare revised historic values and re-certify before publishing new source versions.
 - **Source-specific exceptions:** e.g., original ECB EUR/USD reference fixings only begin in 1999, MIMIT station archives begin in 2015, MASE weekly sample begins in 2005. These are legitimate source-limited coverages, not invented missing rows.
-- **S09 rule:** requires verified original-source dates, full available source scope for that snapshot, published QA, exact SQL load/reconciliation, cross-source checks and a versioned certification. A raw data archive or an ephemeral synthetic schema test is insufficient.
+- **S09 rule:** requires verified original-source dates, the explicitly documented acquired and validated scope, published QA, exact SQL load/reconciliation, cross-source checks and a versioned certification. Unavailable publications and excluded observations remain explicit; S09 does not certify unacquired history. A raw data archive or an ephemeral synthetic schema test is insufficient.
 
 ## Standard dataset lifecycle
 
@@ -98,7 +98,7 @@ Only applicable data/code directories and files are maintained for each source; 
 
 **Design at S04; deploy at S07.** A source folder is an acquisition unit, not necessarily a physical SQL table. The [database architecture](database/README.md) owns the shared schema, while each dataset README records its source-to-SQL field mapping. The ER inventory distinguishes **DDL defined**, **logical draft**, **candidate table** and **verified DB deployment**.
 
-- **Reusable facts:** MASE monthly, MASE weekly and the comparable EU weekly bulletin are mapped to `wds.fuel_prices`; period grain and source stay explicit. Station-level MIMIT reports map to `wds.station_fuel_prices` rather than losing station identity.
+- **Reusable facts:** MASE monthly and weekly share `wds.fuel_prices`; the EU Weekly Oil Bulletin uses `wds.eu_oil_bulletin_prices`. Period grain and source stay explicit. Station-level MIMIT reports map to `wds.station_fuel_prices` rather than losing station identity.
 - **Stable lineage:** Every dataset owns a repository-wide `source_id` from [source_catalog.csv](database/source_catalog.csv). Physical rows also reference `(source_id, source_snapshot_sha256)`, linking to the exact immutable input file in `wds.source_snapshots`.
 - **Shared source registry:** `wds.data_sources` maps the identifier to its category, dataset folder and provider URL. Natural/primary keys include source + geography + period + frequency + product/entity qualifiers.
 - **Compatibility:** Type and unit conversions belong in source-specific ETL, not in ad hoc joins; the source README documents CSV-to-table column mappings. Table definitions and versioned changes belong in `database/schema/`.
@@ -129,8 +129,6 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 
 The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps all 45 dataset folders to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
 
-## Category 1 closure — 2026-11-25
+## Category 1 closure — 2026-11-26
 
-All 13 Fuel Market datasets are S09 for their independently documented frozen source scopes. [Category inventory](fuel-market/README.md) · [CIF MED certificate](fuel-market/refined-wholesale/CERTIFICATION.md) · [retail margin certificate](fuel-market/retail-margins/CERTIFICATION.md). Closure is a data-engineering milestone, not a claim that missing historical publications exist in the database or that a permanent server is deployed. Remaining source-coverage gaps are tracked in each discrepancy register; any newly acquired vintage requires new verification.
-
-**Historical coverage extension S09 (2026-11-26):** [shared Category 1 recovery workspace](fuel-market/gap-recovery/README.md), 10,147 additional source cells verified in real local SQL Server 2022; 14,022 combined original cells across wholesale/margins. Source-specific additive certificates; category remains 13/13. Remaining acquisition gaps documented.
+13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; next work here is [Category 3 · Electric Mobility](electric-mobility/README.md). No permanent database deployment or complete 1970–present coverage is claimed.
