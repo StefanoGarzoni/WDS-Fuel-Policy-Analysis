@@ -347,7 +347,9 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
 | `wds.ev_registrations` / `wds.vehicle_fleet` | New registrations versus circulating vehicles | Ember, UNRAE, ACI, IEA | Candidate | Not verified |
-| `wds.charging_infrastructure` / `wds.electricity_prices` / `wds.charging_tariffs` / `wds.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
+| `wds.charging_infrastructure` / `wds.charging_tariffs` / `wds.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
+| `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
+| `wds.v_household_electricity_eur_kwh` | Modern consumption bands, EUR/kWh including taxes, numeric values, from 2007-S2; original vintage retained | Eurostat household prices | [031](schema/031_electricity_prices_view.sql), real SQL verified | 7,805 rows; 444 retrospective MASE monthly-price pairs tested against certified CSV in temporary table |
 | `wds.fuel_demand` / `wds.macro_controls` / `wds.transport_activity` / `wds.tourism_activity` | Consumption and contextual variables | MASE, ISTAT, Eurostat, MIT | Candidate | Not verified |
 | `wds.news_events` / `wds.market_events` | Published events and market decisions | GDELT, press, sanctions, OPEC | Candidate | Not verified |
 
@@ -465,3 +467,34 @@ erDiagram
 ### Final recovery integration proof — 2026-11-26
 
 **Real SQL Server 2022 Developer 16.0.4325.4 passed** at tested commit `9a839e0a87e1ea36d610b03b65a669db33bc6cc3`. DDL 028/029 executed with the corrected matching binary unit collations. 3,875 base and 10,147 additive original cells, 0 duplicate reimports, 14,022 complete field/lineage matches, 202 snapshots, 6,566 groups (36 conflicts, agreed value NULL), 2,348 recovery same-report pairs and mutation rollback verified. [Owner SQL proof](../fuel-market/gap-recovery/recovery_20261125/sql_integration_evidence.json) · [independent review](../fuel-market/gap-recovery/recovery_20261125/s09_review.json). Source-specific final exports match the recovery preflight fields exactly; [wholesale](../fuel-market/refined-wholesale/CERTIFICATION.md) and [margins](../fuel-market/retail-margins/CERTIFICATION.md) now S09 for both scopes. No persistent deployment. Source catalog records both the base 026 and additive 028 physical targets.
+
+
+## Category 3 — Eurostat household electricity prices (2026-11-26)
+
+[Dataset certificate](../electric-mobility/electricity-prices/CERTIFICATION.md) · [SQL evidence](../electric-mobility/electricity-prices/processed/sql_integration_evidence.json).
+
+```mermaid
+erDiagram
+    DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : source
+    SOURCE_SNAPSHOTS ||--o{ ELECTRICITY_PRICES : original_vintage
+    ELECTRICITY_PRICES {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 PK,FK
+        varchar frequency PK
+        varchar siec PK
+        varchar consumption PK
+        varchar unit PK
+        varchar tax PK
+        varchar currency PK
+        varchar geo PK
+        char period PK
+        date period_start
+        varchar original_cell
+        varchar flag
+        decimal value
+        int source_row
+        int source_column
+    }
+```
+
+Unique physical cell: (source_id, source_snapshot_sha256, source_row, source_column). All dimensions are source codes; 43 geography codes include aggregates. No imputation; legacy standard-consumer codes are not modern bands. MASE comparison uses the certified 740-row CSV in a temporary SQL table (not a full canonical-table deployment). Select the source vintage explicitly; same-semester comparisons are retrospective, not valid as publication-time forecasting features. Canonical migrations 030/031 are byte-identical to the source-local DDL used in the recorded test. No persistent database.

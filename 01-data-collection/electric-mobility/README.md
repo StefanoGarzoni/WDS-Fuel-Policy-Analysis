@@ -2,6 +2,8 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
+**Status (2026-11-26): 1/10 S09; 9/10 S02.**
+
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
 ## Dataset directories
@@ -16,7 +18,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | [`charging-infrastructure/`](./charging-infrastructure/README.md) | [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) | Public charging points and installed power, fast vs slow. | Time coverage varies | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | Regional and city-level EV charging distribution, coverage and spatial measures. | Annual/report snapshots | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`eurostat-charging/`](./eurostat-charging/README.md) | [Eurostat annual charging infrastructure](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) | Comparable EU national public recharging points/pools and power output. | Annual; 2019–2025 | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
-| [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat household electricity tariffs](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | Relative running-cost comparison for EV versus internal combustion. | Half-yearly | S02 · Catalogued | `wds.electricity_prices` (candidate) |
+| [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat `nrg_pc_204`](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | 83,925 numeric prices; 155,160 explicit missing cells; all original dimensions/flags retained. | Half-yearly; 1985-S1–2026-S1 | **S09 · Analysis Ready** ([certificate](electricity-prices/CERTIFICATION.md)) | `wds.electricity_prices` (real SQL Server 2022 verified) |
 | [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | Current public charging prices and fee differences. | Monthly reports (since 2025) | S02 · Catalogued | `wds.charging_tariffs` (candidate) |
 | [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | EV sales/stock, charging rollout, energy and oil displacement estimates. | Annual, indicators vary | S02 · Catalogued | `wds.ev_registrations + wds.vehicle_fleet` (candidate) |
 | [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | EV versus ICE purchase cost, model availability and battery-cost trends. | Annual/selected markets | S02 · Catalogued | `wds.vehicle_prices` (candidate) |

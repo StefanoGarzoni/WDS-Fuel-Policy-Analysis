@@ -8,7 +8,7 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 | --- | ---: | --- | --- |
 | [Fuel Market & Petroleum Prices](fuel-market/README.md) | 13 (13 S09, defined source scopes) | MASE/MIMIT pump prices, Brent, EUR/USD, EU prices, refined fuels, margins, refineries, stocks and OPEC | Direct determinants of retail price |
 | [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 9 | Tax rates, Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
-| [Electric Mobility](electric-mobility/README.md) | 10 | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
+| [Electric Mobility](electric-mobility/README.md) | 10 (1 S09) | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
 | [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
 | [Events, News & Geopolitics](events-and-news/README.md) | 6 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
 | **Total** | **45** | Each dataset has its own description and error register | |
@@ -131,4 +131,4 @@ The continuously maintained [database ER diagram and table registry](database/ER
 
 ## Category 1 closure — 2026-11-26
 
-13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; next work here is [Category 3 · Electric Mobility](electric-mobility/README.md). No permanent database deployment or complete 1970–present coverage is claimed.
+13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; [Category 3 · Electric Mobility](electric-mobility/README.md) is now in progress (1/10 S09). No permanent database deployment or complete 1970–present coverage is claimed.

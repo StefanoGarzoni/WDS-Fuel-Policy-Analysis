@@ -1,0 +1,32 @@
+{
+  "status": "S09",
+  "review_date": "2026-11-26",
+  "candidate_commit": "af6076850aa988df923aeb3656f75602deafb1e6",
+  "tested_base": "f9d39d1db790b8354481892eafbc5fbc03582762",
+  "source_sha256": "ae6f67aaaeac9351f325baa363b2ea030641ee928a2aad0b9f726629630c0ec3",
+  "handoff_zip_sha256": "393a631fbe3f237278de42d89d06ec5ea3ab41f15b127c7b0a6c3685814cdb00",
+  "verified_candidate_blob_ids": {
+    "electricity_prices.sql": "f1c9c0d8c249abaad066e0871ed479e55f0b90b0",
+    "electricity_prices_view.sql": "dd0bc178730e9826a729cf1a80ec615c73474eb0",
+    "prepare_electricity.py": "5d260e3edaad2b30f875bfa61e991706058dcf7e",
+    "run_electricity_sql_local.py": "4e5d7283515eea063664c3d66d415a147b7942c9",
+    "processed/electricity_prices_all.csv.gz": "de86eb464be12efc66aff46ea80f4bcf187a1166",
+    "processed/source_quality.json": "bcf857d3b7b210d42647665f3e0ea9da8e04a246",
+    "raw/nrg_pc_204_2026-11-26.tsv.gz": "4e0668d2d1066b0dc9ef92f673810ec866d78ca4"
+  },
+  "owner_sql_evidence_blob": "f4c3083080a739751b469e89df573867a2ee90fb",
+  "independent_normalization_replay": true,
+  "independent_raw_to_csv_cells": 239085,
+  "independent_view_rows": 7805,
+  "independent_italy_semesters": 37,
+  "csv_sha256": "0c019834e236980214afce3e56cc8965f04f39ba6dfafc0500d8c7288b229ee5",
+  "gzip_sha256": "ec931d47e7271f3a36c3293393992623be61469c5080ef29940910c5c6625578",
+  "sql_evidence_reviewed": true,
+  "sql_reexecuted_by_reviewer": false,
+  "owner_sql_first_load": 239085,
+  "owner_sql_second_load": 0,
+  "owner_sql_mase_pairs": 444,
+  "canonical_ddl_byte_identical_to_tested_local": true,
+  "scope": "full frozen nrg_pc_204 only; legacy annex not separately reconciled",
+  "persistent_database": false
+}

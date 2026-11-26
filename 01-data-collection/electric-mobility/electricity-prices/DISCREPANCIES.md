@@ -1,11 +1,14 @@
 # Discrepancy Register — electricity-prices
 
-**Audit status: pending original acquisition.** The following are source-scope checks, not confirmed raw-data defects.
+**Reviewed 2026-11-26.** No source-value corrections; all original cells conserved.
 
-| ID | Issue / risk | Evidence / decision | Status |
-| --- | --- | --- | --- |
-| ELEC-001 | Historic methodology and consumption codes | [Eurostat methodology](https://ec.europa.eu/eurostat/cache/metadata/en/nrg_prc_e_sims.htm): method changes from 2007-S2. Keep old standard-consumer tariffs separate from new consumption bands. | Verify on raw data |
-| ELEC-002 | Historical coverage / companion dataset overlap | [nrg_pc_204](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) browser reports pre-2007 periods. Check original `nrg_pc_204` and historical `nrg_pc_204_h` availability; do not silently double-count or discard genuine series. | Open |
-| ELEC-003 | Missing cells, flags, currencies, tax treatments and units | Preserve exact original tokens and full dimensions; profile before defining physical schema. No correction without evidence. | Open |
+| ID | Finding | Decision |
+| --- | --- | --- |
+| ELEC-001 | Historical standard-consumer codes and methodology change in 2007 | Preserve original codes; analytical view restricted to modern bands and 2007-S2 onward. [Metadata](https://ec.europa.eu/eurostat/cache/metadata/en/nrg_prc_e_sims.htm) |
+| ELEC-002 | 1985-S1–2026-S1, 77 period columns; earlier years have only S1; no full country coverage implied | All original columns retained, no pre-source imputation. [October 2026 navigation change](https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_NRG_20260917.pdf) no longer lists `nrg_pc_204_h` in the new tree. Former file/metadata annex not independently reconciled; S09 scope is the acquired `nrg_pc_204` snapshot only. |
+| ELEC-003 | 155,160 explicit missing cells; EUR/NAC/PPS and I_TAX/X_TAX/X_VAT differ | Preserve original token, nullable numeric, dimensions and flags; no conversion to zero or currency equivalence. |
+| ELEC-004 | 102 negative numeric cells (NL 96, CZ 6); no zero values | Retain exact observations; no invented explanation at cell level. Eurostat [price statistics](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Electricity_price_statistics) discuss subsidies and tax effects. |
+| ELEC-005 | Flags p=1,310, e=1,185, d=135 | Preserve all flags; analysis must respect provisional, estimated and definition-difference markers. |
+| ELEC-006 | Historical first-publication times unknown | No retrospective same-semester join used as a prospective feature without publication-vintage evidence. |
 
-Apply the [Phase 01 verification and correction policy](../../README.md). Raw files remain immutable.
+[Full QA](processed/source_quality.json) · [Certificate](CERTIFICATION.md).

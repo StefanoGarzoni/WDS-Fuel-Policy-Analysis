@@ -2,35 +2,45 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**Status: S02 · Catalogued.** Original acquisition and SQL verification pending.
+**S09 · Analysis Ready** for the full acquired Eurostat `nrg_pc_204` snapshot dated 2026-11-26. [Certificate](CERTIFICATION.md) · [Discrepancies](DISCREPANCIES.md).
 
 ## Source and scope
 
-- [Eurostat nrg_pc_204](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) — half-yearly household electricity prices.
-- [Full original compressed TSV](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_204?format=TSV&compressed=true) · [SDMX download instructions](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started/sdmx2.1).
-- [Official electricity price methodology](https://ec.europa.eu/eurostat/cache/metadata/en/nrg_prc_e_sims.htm) — methodology changes from 2007-S2; earlier standard-consumer tariffs are not equivalent to later consumption-band prices.
-- Provider browser inspected 2026-11-26 reports 1985-S1–2026-S1 overall coverage; this is **metadata, not verified raw coverage**. Check the historical companion `nrg_pc_204_h` for additional or overlapping original series before fixing the acquisition scope.
-- Acquire all available geographies, periods, units, currencies, tax bases and consumption codes. No study-window filter. Household tariffs are a proxy for domestic EV charging costs, not public charging tariffs or vehicle-specific actual costs.
+[Official dataset](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) · [Unfiltered original TSV API](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_204?format=TSV&compressed=true) · [Methodology](https://ec.europa.eu/eurostat/cache/metadata/en/nrg_prc_e_sims.htm).
 
-## Candidate SQL contract
-
-| Property | Mapping |
+| Property | Verified scope |
 | --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__ELECTRICITY_PRICES` ([registry](../../database/source_catalog.csv)) |
-| Destination | `wds.electricity_prices` — candidate, subject to actual S04 profiling |
-| Grain | Source dataset / snapshot × complete original series dimensions × half-year |
-| Dimensions to preserve | Frequency, energy product, consumption band, tax treatment, unit, currency, geography; confirm against original header |
-| Values | Original cell token and status flags; nullable exact numeric value; no missing-to-zero conversion |
-| Lineage | Original dataset code, SHA-256, source row/period; observation and publication/retrieval times distinguished |
-| SQL state | Not verified; [ER registry](../../database/ER.md) |
+| Period | 1985-S1–2026-S1; 77 published period columns |
+| Geography | 43 original codes, including aggregates |
+| Series | 3,105 distinct keys |
+| Cells | 239,085: 83,925 numeric + 155,160 missing |
+| Dimensions | Frequency, SIEC product, consumption band, unit, tax, currency, geography, semester |
+| Source ID | `ELECTRIC_MOBILITY__ELECTRICITY_PRICES` |
+| SQL | `wds.electricity_prices` + `wds.v_household_electricity_eur_kwh`; real SQL Server 2022 verified |
 
-Never combine EUR, national currencies and PPS as equivalent prices. Preserve historic methodology boundaries, aggregate geographies and original codes; only compatible observations may enter comparisons. Do not use a snapshot's retrieval date as an observed historical first-release date.
+All available original snapshot cells retained. Historical standard-consumer tariffs are not interchangeable with modern bands. Household prices are a domestic charging-cost proxy, not actual EV/public charging tariffs. No first-publication timestamps available.
 
-## Files and next gate
+## Artifacts
 
-- [Discrepancy register](DISCREPANCIES.md) — source scope and methodology checks pending.
-- S03: acquire full unfiltered provider files unchanged, retain timestamps, URLs and SHA-256; verify gzip integrity and actual headers.
-- S04–S06: profile full source, reconcile historical overlap, retain flags and missingness, normalize and test deterministically.
-- S07–S09: real SQL Server load, exact reconciliation, repeat import, join and rollback tests, certificate and catalog/ER update.
+| File | Purpose |
+| --- | --- |
+| [raw snapshot](raw/nrg_pc_204_2026-11-26.tsv.gz) | Immutable owner-acquired provider file |
+| [normalized CSV](processed/electricity_prices_all.csv.gz) | Full original cell census, source coordinates, exact flags and nullable value |
+| [source QA](processed/source_quality.json) | Coverage, dimensions, counts and hashes |
+| [SQL evidence](processed/sql_integration_evidence.json) / [review](processed/s09_review.json) | Actual execution and independent reconciliation |
+| [prepare_electricity.py](prepare_electricity.py) | Deterministic normalization and replay |
+| [run_electricity_sql_local.py](run_electricity_sql_local.py) | Disposable SQL Server integration and MASE join test |
+| [DDL 030](../../database/schema/030_electricity_prices.sql) / [view 031](../../database/schema/031_electricity_prices_view.sql) | Canonical schema; byte-identical tested local copies [table](electricity_prices.sql) and [view](electricity_prices_view.sql) retained for reproduction |
 
-No raw or processed artifact is claimed until acquired and verified.
+## SQL and analytical use
+
+PK: source ID, snapshot SHA, full original series dimensions and period; unique original cell coordinates. Snapshot FK to `wds.source_snapshots`. Keep currency (EUR/NAC/PPS), tax basis, consumption band and vintage explicit. The modern view contains 7,805 numeric EUR/kWh tax-inclusive facts from 2007-S2, no historical code conversion.
+
+Real SQL verified all 239,085 fields/rows and 444 retrospective MASE month-to-semester comparisons (certified MASE CSV loaded to a temporary table). No forecasting-time availability inferred; no permanent database.
+
+Reproduce from repository root:
+```powershell
+python 01-data-collection/electric-mobility/electricity-prices/prepare_electricity.py
+python 01-data-collection/electric-mobility/electricity-prices/run_electricity_sql_local.py
+```
+SQL test requires Linux Docker, ODBC 18 and pyodbc; it creates and removes an isolated SQL Server 2022 Developer container. See [ER](../../database/ER.md) and [source registry](../../database/source_catalog.csv).

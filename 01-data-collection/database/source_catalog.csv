@@ -27,7 +27,7 @@ ELECTRIC_MOBILITY__ACI_FLEET,electric-mobility,aci-fleet,wds.vehicle_fleet,candi
 ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE,electric-mobility,charging-infrastructure,wds.charging_infrastructure,candidate,https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure
 ELECTRIC_MOBILITY__MOTUS_E_CHARGING,electric-mobility,motus-e-charging,wds.charging_infrastructure,candidate,https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/
 ELECTRIC_MOBILITY__EUROSTAT_CHARGING,electric-mobility,eurostat-charging,wds.charging_infrastructure,candidate,https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev
-ELECTRIC_MOBILITY__ELECTRICITY_PRICES,electric-mobility,electricity-prices,wds.electricity_prices,candidate,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
+ELECTRIC_MOBILITY__ELECTRICITY_PRICES,electric-mobility,electricity-prices,wds.electricity_prices,ddl_defined,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
 ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS,electric-mobility,public-charging-costs,wds.charging_tariffs,candidate,https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture
 ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS,electric-mobility,global-ev-trends,wds.ev_registrations + wds.vehicle_fleet,candidate,https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer
 ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,electric-mobility,vehicle-affordability,wds.vehicle_prices,candidate,https://www.iea.org/reports/global-ev-outlook-2026
