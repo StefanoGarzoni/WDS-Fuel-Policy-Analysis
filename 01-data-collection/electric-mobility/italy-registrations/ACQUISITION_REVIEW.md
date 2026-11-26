@@ -1,6 +1,6 @@
 # UNRAE acquisition review — 2026-11-26
 
-**S03 in progress.** Base archive verified, no final coverage claim.
+**S03 verified for indexed scope; earlier discovery open.** Chronological acquisition history follows.
 
 | Check | Result |
 | --- | --- |
@@ -25,3 +25,9 @@ Recovery URLs identified from official UNRAE pages; network fetch from reviewer 
 - Remaining seven PDFs: February–August 2026, exact attachments found in official mobile pages but all returned HTTP 404. Main/apex host alternatives preserve the full path. Reviewer curl to main host failed DNS, so alternative success must be verified by owner.
 - Four attachmentless notices: 4484 links to acquired Book 2018 (4483); 5862 links to acquired annual summary 2021 (5861); 5424 links to acquired May 2021 structure (5419); 7215 links to the 2023 summary announcement (6789), and the direct 2023 Annual Report PDF was recovered. No additional monthly gap attributable to these four pages.
 - [Targeted host retry](recover_unrae_mobile_pdfs.py) accepts only the frozen first recovery and its exact seven failed attachment records; preserves original and attempted URLs and publishes a separate local ZIP. No live test or completion claim yet.
+
+## Recovery round 2 and indexed scope closure
+
+Final archive SHA-256 `3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27`, CRC PASS, all seven references match size and SHA-256. Across three frozen archives: 207 distinct PDFs, 3,701 pages, 444/444 manifest references verified. All 167 indexed monthly publication hints (December 2012–October 2026) contain a detectable powertrain table. This closes the indexed document gap, not all historical availability. [Profiling review](PROFILING_REVIEW.md).
+
+A directly indexed [April 2011 report](https://unrae.it/files/apr11_strut_merc.pdf) shows earlier monthly publications exist. The legacy filename probe covers 35 candidate months, maximum three guessed paths per month, with pacing, original hashes and explicit failures. Its local self-test passed; actual network execution pending. Negative probes are not evidence that no reports exist. Earlier annual totals are identified in the 2025 statistical summary (1928–2025, 1943–1945 collectively missing).

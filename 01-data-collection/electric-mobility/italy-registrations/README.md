@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S02 · Catalogued (2026-11-26).** S03 acquisition in progress: frozen base archive received and verified; targeted recovery and rights review pending.
+**S03 · Acquired (indexed monthly scope); S04 profiling in progress (2026-11-26).** Earlier legacy discovery and rights review pending; no S06/S09 claim.
 
 ## Sources and scope
 
@@ -11,7 +11,7 @@
 | [Historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) | Related monthly market structure publications, listed from December 2012; archive advertised 2000–2025 |
 | [Monthly registrations](https://www.unrae.it/dati-statistici/immatricolazioni/tag/2026) | Latest passenger-car market structure, through October 2026 |
 | [Annual summaries](https://www.unrae.it/pubblicazioni/sintesi-statistica) / [historical list](https://www.unrae.it/dati-statistici/dati-storici) | Annual powertrain tables, identified from 2000 |
-| [2013 Book](https://unrae.it/files/Book_UNRAE_2013_1.pdf) / [2025 Book](https://unrae.it/files/Book_UNRAE_2025_69a1881ec0b09.pdf) | Annual total market history identified from 1978; earlier availability remains open |
+| [2013 Book](https://unrae.it/files/Book_UNRAE_2013_1.pdf) / [2025 Book](https://unrae.it/files/Book_UNRAE_2025_69a1881ec0b09.pdf) | Annual total passenger-car market from 1928 in the 2025 statistical summary; 1943–1945 collectively missing. |
 
 All available original relevant periods and publication vintages; not just 2019–2025. Actual coverage awaits PDF profiling. No bulk machine-readable UNRAE archive verified. Public access is not an open redistribution license: review terms and permissions before publishing originals/derivatives.
 
@@ -29,7 +29,11 @@ Base archive `WDS_UNRAE_20261126_153548.zip`: SHA-256 `d20d4cb0ffca45762469e94d1
 
 [recover_unrae.py](recover_unrae.py) retries failed article URLs with Unicode path encoding, adds official January–September 2026 article references and the 2023 annual report PDF, archives a separate recovery bundle, and references existing PDF hashes instead of duplicating their bytes. Originals remain local; no redistribution authorization established.
 
-First recovery ZIP verified: SHA-256 `bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a`, 31 manifest references, 8 new unique PDFs. Seven monthly publication hints recovered (2012-12–2013-04, 2026-01 and 2026-09); 2023 annual report also recovered. Current document-level coverage 160/167 months. [recover_unrae_mobile_pdfs.py](recover_unrae_mobile_pdfs.py) retries the seven remaining official mobile PDF paths via the main and apex hosts, based on the frozen recovery manifest. Main-host success not yet verified.
+First recovery ZIP verified: SHA-256 `bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a`, 31 manifest references, 8 new unique PDFs. Seven monthly publication hints recovered (2012-12–2013-04, 2026-01 and 2026-09); 2023 annual report also recovered. Document-level coverage after first recovery was 160/167 months. [recover_unrae_mobile_pdfs.py](recover_unrae_mobile_pdfs.py) retries the seven remaining official mobile PDF paths via the main and apex hosts, based on the frozen recovery manifest. Main-host retry succeeded for all seven.
+
+Final recovery SHA-256 `3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27`: 7 new PDFs; all three archives verified, 207 distinct PDFs, 3,701 pages, 444 manifest references. All 167 indexed monthly publication hints (2012-12–2026-10) have a powertrain section. [Profiling review](PROFILING_REVIEW.md) records preliminary monthly and annual extraction and Ember reconciliation.
+
+An [April 2011 official PDF](https://unrae.it/files/apr11_strut_merc.pdf) exists outside the indexed interval. [Legacy probe](recover_unrae_legacy.py) tests bounded filename candidates for 2010-01–2012-11; no earlier exhaustive coverage claim. The reviewer cannot fetch original PDFs (DNS). Keep downloaded originals local pending reuse-rights review.
 
 ## Candidate data model
 

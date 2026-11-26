@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-11-26): 2/10 S09; 8/10 S02.**
+**Status (2026-11-26): 2/10 S09; 1/10 S03 (S04 in progress); 7/10 S02.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -13,7 +13,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | Dataset directory | External source | Data / use | Grain | Status | SQL target |
 | --- | --- | --- | --- | --- | --- |
 | [`ev-registrations/`](./ev-registrations/README.md) | [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/) | 47,014 sales/registration rows and 61 latest-area modelled fleet-impact estimates; 59 countries/economies + EU and World. | Monthly/quarterly, 2005–2026; varies by area | **S09 · Analysis Ready** ([certificate](ev-registrations/CERTIFICATION.md)) | `wds.ev_registrations` + `wds.ev_fleet_impact` (real SQL Server 2022 verified) |
-| [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | Italy registrations by powertrain and total market denominator. | Monthly | S02 · Catalogued | `wds.ev_registrations` (Ember verified; UNRAE mapping candidate) |
+| [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | Italy registrations by powertrain and total market denominator. | Monthly / annual | S03 · Indexed acquisition verified; S04 in progress | `wds.ev_registrations` (Ember verified; UNRAE mapping candidate) |
 | [`aci-fleet/`](./aci-fleet/README.md) | [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | EV fleet stock and vehicle emission classes by geography. | Annual / province | S02 · Catalogued | `wds.vehicle_fleet` (candidate) |
 | [`charging-infrastructure/`](./charging-infrastructure/README.md) | [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) | Public charging points and installed power, fast vs slow. | Time coverage varies | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | Regional and city-level EV charging distribution, coverage and spatial measures. | Annual/report snapshots | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
