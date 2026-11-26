@@ -1,0 +1,5 @@
+raw/** -text
+processed/*.gz -text
+*.sql text eol=lf
+*.py text eol=lf
+processed/*.json text eol=lf

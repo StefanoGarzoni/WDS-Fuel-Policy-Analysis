@@ -2,35 +2,27 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S02 · Catalogued.** Full original acquisition pending; no raw or SQL evidence claimed.
+**S06 candidate (2026-11-26).** Source and normalization QA passed; real SQL execution and independent S09 review pending at handoff.
 
-## Source and acquisition scope
+## Scope
 
-- [Official dataset and CSV downloads](https://ember-energy.org/data/monthly-ev-sales-data/) · [tracker and CC BY 4.0 terms](https://ember-energy.org/data/ev-sales-tracker/) · [provider methodology (October 2026)](https://storage.googleapis.com/emb-prod-bkt-publicdata/public-downloads/transport/outputs/ember_ev_sales_methodology.pdf).
-- Dataset page checked 2026-11-26, last updated 2026-11-24: 56 countries plus EU and World; starts vary between 2005 and 2024. The methodology describes 57 countries plus aggregates and quarterly exceptions. Actual file coverage must be profiled.
-- Preserve all available periods, areas, drivetrains, flags, measures and grouping columns, not just 2019–2025 or IT/DE/FR/ES. Record provider vintage and raw SHA-256; do not infer historical first-release timestamps.
+[Official source](https://ember-energy.org/data/monthly-ev-sales-data/); cite Monthly EV sales data, Ember, CC BY 4.0. Original files received from project owner; exact bytes pinned. All published rows retained: 47,014 sales/registration rows, 61 fleet-impact estimates, 59 countries/economies plus EU and World, 2005-01–2026-10. Country ranges differ; Canada and South Africa quarterly (388 rows), source date at first day of last month of quarter, derived period_start at quarter start. 46,626 monthly rows. No fabricated pre-source values.
 
-| Original artifact | Scope |
+| Artifact | Purpose |
 | --- | --- |
-| `monthly_ev_sales.csv` | Full registrations/sales series and published derived metrics |
-| `monthly_ev_fleet_impact.csv` | Companion latest-period estimates of EV fleet, electricity demand and oil displacement; retain separately from sales |
-| `ember_ev_sales_methodology.pdf` | Source definitions, national-provider notes, coverage and model assumptions |
+| [Original sales](raw/monthly_ev_sales.csv) | 24 source columns |
+| [Original impact](raw/monthly_ev_fleet_impact.csv) | 9 source columns; model estimates at latest date per area |
+| [Methodology](raw/ember_ev_sales_methodology.pdf) | Definitions, source-specific limitations, assumptions and CC BY 4.0 |
+| [Sales export](processed/ev_registrations_all.csv.gz) / [impact export](processed/ev_fleet_impact_all.csv.gz) | SQL-compatible typed fields, full source rows and provenance |
+| [QA](processed/source_quality.json) / [discrepancies](DISCREPANCIES.md) | Coverage, exact checks, external UNRAE comparison and caveats |
+| [Parser](prepare_ember.py) / [SQL runner](run_ember_sql_local.py) | Deterministic replay and disposable SQL Server integration |
 
-The companion file is part of this source acquisition, not an additional catalogued dataset or certified historical fleet series. Its normalized destination is subject to profiling.
+## SQL contract (candidate DDL)
 
-## Candidate SQL contract
+Source ID `ELECTRIC_MOBILITY__EV_REGISTRATIONS`; FK `(source_id,source_snapshot_sha256)` to `wds.source_snapshots`. Original CSV row number retained. Original strings and exact numeric tokens remain in raw files; blank numeric/boolean values become NULL, published zeros retained. Sales grain: source vintage × area/type × frequency × date × drivetrain. [Sales DDL](ev_registrations.sql) uses `wds.ev_registrations`; [impact DDL](ev_fleet_impact.sql) uses `wds.ev_fleet_impact`, separate from observed fleet stocks. [View](ev_registrations_view.sql) joins EV and All drivetrains for the same monthly vintage, never sums aggregate with components. UNRAE/IEA may reuse compatible sales facts after separate semantic design, not by forcing Ember-specific columns/definitions.
 
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__EV_REGISTRATIONS` ([registry](../../database/source_catalog.csv)) |
-| Sales target | `wds.ev_registrations` (candidate; shared with UNRAE/IEA only where semantics match) |
-| Proposed identity | Source + snapshot + original area code/type + frequency + observation period + vehicle scope + drivetrain + measure definition |
-| Measures | Counts, shares, YoY, YTD, rolling measures; preserve reported precision, nulls and original field identity |
-| Companion estimates | Separate fact grain and units; never merge current fleet stock with new registration flows |
-| Deployment | Not verified; [ER](../../database/ER.md) |
+The 61 fleet estimates are latest-area snapshots, not a historical panel. Oil units are thousand barrels crude oil equivalent/year, value USD million/year, electricity GWh/year. World is modelled; EU may carry forward small markets. Sales scope differs by country. No first-release timestamps; retrospective MASE join only. See original methodology section 9 and discrepancy register.
 
-Keep provider aggregate categories and individual drivetrains distinct. Do not mix monthly and quarterly data, add region totals to members, or treat reported zeros as independently observed zeros. World sales and fleet-impact estimates must remain distinguishable from national observed data.
+## Reproduction
 
-## Next gate
-
-Acquire original CSVs and PDF from provider; verify headers, dates, source hashes and licensing; profile actual geographic/frequency coverage and national measurement exceptions. Compare aggregate identities and reported shares at source precision; reconcile with independent national releases. Then design physical SQL, normalize, execute real SQL Server 2022 and certify the documented acquired scope. See [discrepancies](DISCREPANCIES.md).
+From repository root, `python 01-data-collection/electric-mobility/ev-registrations/prepare_ember.py`, then `python 01-data-collection/electric-mobility/ev-registrations/run_ember_sql_local.py` (Linux Docker, ODBC 18, pyodbc). Real SQL proof will be recorded in processed/sql_integration_evidence.json. No permanent database or hosted CI.

@@ -1,0 +1,58 @@
+{
+  "created_at_utc": "2026-11-26T12:31:58.377289+00:00",
+  "ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "ev_fleet_impact.sql": "d923aaad325377f7a66ecf170a944e7d241ae3f467b692062671561ce8eaee94",
+    "ev_registrations.sql": "1eee2dacf68bf5b5a1f9401f655b780bc74d43ab1d79db906dbf5b196df3d9e9",
+    "ev_registrations_view.sql": "9b55cafb506f96af042134d2dc46fa3fccc4a8a5365528d69229b750ae681e75"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "exports": {
+    "ev_fleet_impact_all.csv.gz": {
+      "csv_sha256": "dc948b24ea3106b0165e1f0af98a01cb0b2e060457b729d4c484a0da7d056c63",
+      "gzip_sha256": "c3c2899bf7f660f7029df69d916e73c45e31ba1214c22ea39a9ed1a9a3b657ad",
+      "rows": 61
+    },
+    "ev_registrations_all.csv.gz": {
+      "csv_sha256": "3aec88e2ae76b769c83b87dda67d2fa6f50dcc37579fa763d54d44e7044a0d7a",
+      "gzip_sha256": "3d124fcecf250eddc64d9784e031a43ad2c6db7ecd8122070d3d8ef9ddc5d303",
+      "rows": 47014
+    }
+  },
+  "fleet_latest_date_matches": 61,
+  "git_base_commit": "88dcb9c34df93bbcb4b776bf1cc389a3567c11c6",
+  "join_is_retrospective_not_forecasting": true,
+  "mase_monthly_input_rows": 740,
+  "mase_source_csv_sha256": "2ee56b6032567a65d3535fef7a7ad0bfc2409c11d9d74d9939b364b2728714dd",
+  "persistent_database": false,
+  "same_month_mase_pairs": 188,
+  "script_sha256": {
+    "prepare_ember.py": "5bedf146b89eddc67f1d425787dcb2bd4fb9d7f8da9c19d775b7858ca69441b2",
+    "run_ember_sql_local.py": "dfa9c132f3a5258c95237647b4a8f2c9e10b50472a12a7bd46c0a323d61ed602"
+  },
+  "source_sha256": {
+    "ember_ev_sales_methodology.pdf": "529973b02b488b19812f16c8942d25713fdedb6fe3ab804e99e2156610433827",
+    "monthly_ev_fleet_impact.csv": "1c790f2b3330643666e91ca981a38d15e3151149a79e8d1a8d027bbabb686ac5",
+    "monthly_ev_sales.csv": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2"
+  },
+  "sql_server_edition": "Developer Edition (64-bit)",
+  "sql_server_version": "16.0.4325.4",
+  "stage": "real SQL integration evidence; independent S09 review pending",
+  "tables": {
+    "wds.ev_fleet_impact": {
+      "all_fields_verified_twice": true,
+      "first_load": 61,
+      "lineage_rows": 61,
+      "mutation_detected_and_rolled_back": true,
+      "second_load": 0
+    },
+    "wds.ev_registrations": {
+      "all_fields_verified_twice": true,
+      "first_load": 47014,
+      "lineage_rows": 47014,
+      "mutation_detected_and_rolled_back": true,
+      "second_load": 0
+    }
+  },
+  "view_rows": 6355
+}

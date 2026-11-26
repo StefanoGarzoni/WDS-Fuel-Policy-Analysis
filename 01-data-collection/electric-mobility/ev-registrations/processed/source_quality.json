@@ -1,0 +1,711 @@
+{
+  "area_period_groups": 6407,
+  "areas": 61,
+  "arithmetic": {
+    "Registrations": {
+      "ev_checks": 6355,
+      "share_checks": 46620,
+      "total_checks": 6355
+    },
+    "Rolling 12-month registrations": {
+      "ev_checks": 5749,
+      "share_checks": 42185,
+      "total_checks": 5749
+    },
+    "Rolling 3-month registrations": {
+      "ev_checks": 6287,
+      "share_checks": 46132,
+      "total_checks": 6287
+    },
+    "Year-to-date registrations": {
+      "ev_checks": 6407,
+      "share_checks": 47014,
+      "total_checks": 6407
+    }
+  },
+  "blank_membership_rows": 1018,
+  "corrections": 0,
+  "countries_economies": 59,
+  "coverage": {
+    "Albania": [
+      "2019-01-01",
+      "2026-10-01"
+    ],
+    "Australia": [
+      "2020-07-01",
+      "2026-10-01"
+    ],
+    "Austria": [
+      "2018-01-01",
+      "2026-10-01"
+    ],
+    "Belgium": [
+      "2013-01-01",
+      "2026-10-01"
+    ],
+    "Brazil": [
+      "2012-01-01",
+      "2026-07-01"
+    ],
+    "Bulgaria": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Canada": [
+      "2017-03-01",
+      "2026-06-01"
+    ],
+    "Chile": [
+      "2024-01-01",
+      "2026-09-01"
+    ],
+    "China": [
+      "2012-01-01",
+      "2026-10-01"
+    ],
+    "Colombia": [
+      "2019-01-01",
+      "2026-10-01"
+    ],
+    "Croatia": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Cyprus": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Czechia": [
+      "2015-01-01",
+      "2026-10-01"
+    ],
+    "Denmark": [
+      "2015-01-01",
+      "2026-10-01"
+    ],
+    "EU": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Ecuador": [
+      "2021-04-01",
+      "2026-10-01"
+    ],
+    "Estonia": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Finland": [
+      "2016-01-01",
+      "2026-10-01"
+    ],
+    "France": [
+      "2015-01-01",
+      "2026-10-01"
+    ],
+    "Germany": [
+      "2017-01-01",
+      "2026-10-01"
+    ],
+    "Greece": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Hong Kong (SAR of China)": [
+      "2016-05-01",
+      "2026-08-01"
+    ],
+    "Hungary": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Iceland": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "India": [
+      "2020-01-01",
+      "2026-10-01"
+    ],
+    "Indonesia": [
+      "2010-01-01",
+      "2026-10-01"
+    ],
+    "Ireland": [
+      "2007-01-01",
+      "2026-10-01"
+    ],
+    "Israel": [
+      "2018-01-01",
+      "2026-10-01"
+    ],
+    "Italy": [
+      "2019-01-01",
+      "2026-10-01"
+    ],
+    "Japan": [
+      "2018-01-01",
+      "2026-10-01"
+    ],
+    "Latvia": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Lithuania": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Luxembourg": [
+      "2010-01-01",
+      "2026-10-01"
+    ],
+    "Malaysia": [
+      "2015-01-01",
+      "2026-10-01"
+    ],
+    "Malta": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Mexico": [
+      "2016-01-01",
+      "2026-09-01"
+    ],
+    "Nepal": [
+      "2020-07-01",
+      "2026-10-01"
+    ],
+    "Netherlands": [
+      "2018-01-01",
+      "2026-10-01"
+    ],
+    "New Zealand": [
+      "2024-01-01",
+      "2026-10-01"
+    ],
+    "Norway": [
+      "2005-01-01",
+      "2026-10-01"
+    ],
+    "Peru": [
+      "2019-01-01",
+      "2026-10-01"
+    ],
+    "Poland": [
+      "2018-01-01",
+      "2026-10-01"
+    ],
+    "Portugal": [
+      "2019-01-01",
+      "2026-10-01"
+    ],
+    "Romania": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Singapore": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Slovakia": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Slovenia": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "South Africa": [
+      "2023-03-01",
+      "2026-06-01"
+    ],
+    "South Korea": [
+      "2017-01-01",
+      "2026-09-01"
+    ],
+    "Spain": [
+      "2015-01-01",
+      "2026-10-01"
+    ],
+    "Sweden": [
+      "2006-01-01",
+      "2026-10-01"
+    ],
+    "Switzerland": [
+      "2005-01-01",
+      "2026-10-01"
+    ],
+    "Taiwan (China)": [
+      "2012-01-01",
+      "2026-06-01"
+    ],
+    "Thailand": [
+      "2018-01-01",
+      "2026-09-01"
+    ],
+    "T\u00fcrkiye": [
+      "2020-01-01",
+      "2026-08-01"
+    ],
+    "Ukraine": [
+      "2013-01-01",
+      "2026-08-01"
+    ],
+    "United Kingdom": [
+      "2018-06-01",
+      "2026-10-01"
+    ],
+    "United States": [
+      "2011-01-01",
+      "2026-10-01"
+    ],
+    "Uruguay": [
+      "2023-01-01",
+      "2026-10-01"
+    ],
+    "Viet Nam": [
+      "2023-01-01",
+      "2026-09-01"
+    ],
+    "World": [
+      "2016-01-01",
+      "2026-10-01"
+    ]
+  },
+  "exports": {
+    "ev_fleet_impact_all.csv.gz": {
+      "csv_sha256": "dc948b24ea3106b0165e1f0af98a01cb0b2e060457b729d4c484a0da7d056c63",
+      "gzip_sha256": "c3c2899bf7f660f7029df69d916e73c45e31ba1214c22ea39a9ed1a9a3b657ad",
+      "rows": 61
+    },
+    "ev_registrations_all.csv.gz": {
+      "csv_sha256": "3aec88e2ae76b769c83b87dda67d2fa6f50dcc37579fa763d54d44e7044a0d7a",
+      "gzip_sha256": "3d124fcecf250eddc64d9784e031a43ad2c6db7ecd8122070d3d8ef9ddc5d303",
+      "rows": 47014
+    }
+  },
+  "first_publication_times": "unknown",
+  "fleet_money_rounding": [
+    {
+      "area": "Albania",
+      "delta_musd": "-0.0183",
+      "rounding_bound_musd": "0.05569575"
+    },
+    {
+      "area": "Australia",
+      "delta_musd": "0.043011",
+      "rounding_bound_musd": "0.08398525"
+    },
+    {
+      "area": "Austria",
+      "delta_musd": "0.048012",
+      "rounding_bound_musd": "0.06697975"
+    },
+    {
+      "area": "Belgium",
+      "delta_musd": "-0.025635",
+      "rounding_bound_musd": "0.07853825"
+    },
+    {
+      "area": "Brazil",
+      "delta_musd": "0.016405",
+      "rounding_bound_musd": "0.06731825"
+    },
+    {
+      "area": "Bulgaria",
+      "delta_musd": "-0.010534",
+      "rounding_bound_musd": "0.05598275"
+    },
+    {
+      "area": "Canada",
+      "delta_musd": "0.054118",
+      "rounding_bound_musd": "0.09639675"
+    },
+    {
+      "area": "Chile",
+      "delta_musd": "-0.016985",
+      "rounding_bound_musd": "0.05596325"
+    },
+    {
+      "area": "China",
+      "delta_musd": "0.491968",
+      "rounding_bound_musd": "1.61322175"
+    },
+    {
+      "area": "Colombia",
+      "delta_musd": "0.009067",
+      "rounding_bound_musd": "0.05867725"
+    },
+    {
+      "area": "Croatia",
+      "delta_musd": "-0.023012",
+      "rounding_bound_musd": "0.05561175"
+    },
+    {
+      "area": "Cyprus",
+      "delta_musd": "0.038868",
+      "rounding_bound_musd": "0.05527175"
+    },
+    {
+      "area": "Czechia",
+      "delta_musd": "0.019439",
+      "rounding_bound_musd": "0.05763125"
+    },
+    {
+      "area": "Denmark",
+      "delta_musd": "0.028218",
+      "rounding_bound_musd": "0.08884675"
+    },
+    {
+      "area": "EU",
+      "delta_musd": "0.09686",
+      "rounding_bound_musd": "0.40231575"
+    },
+    {
+      "area": "Ecuador",
+      "delta_musd": "-0.040302",
+      "rounding_bound_musd": "0.05570675"
+    },
+    {
+      "area": "Estonia",
+      "delta_musd": "0.043742",
+      "rounding_bound_musd": "0.05546475"
+    },
+    {
+      "area": "Finland",
+      "delta_musd": "-0.002129",
+      "rounding_bound_musd": "0.06225525"
+    },
+    {
+      "area": "France",
+      "delta_musd": "0.010402",
+      "rounding_bound_musd": "0.11883475"
+    },
+    {
+      "area": "Germany",
+      "delta_musd": "0.059911",
+      "rounding_bound_musd": "0.14103525"
+    },
+    {
+      "area": "Greece",
+      "delta_musd": "0.014279",
+      "rounding_bound_musd": "0.05601125"
+    },
+    {
+      "area": "Hong Kong (SAR of China)",
+      "delta_musd": "-0.022192",
+      "rounding_bound_musd": "0.06110175"
+    },
+    {
+      "area": "Hungary",
+      "delta_musd": "0.025709",
+      "rounding_bound_musd": "0.05814625"
+    },
+    {
+      "area": "Iceland",
+      "delta_musd": "0.051389",
+      "rounding_bound_musd": "0.05690625"
+    },
+    {
+      "area": "India",
+      "delta_musd": "-0.039085",
+      "rounding_bound_musd": "0.07751325"
+    },
+    {
+      "area": "Indonesia",
+      "delta_musd": "-0.046742",
+      "rounding_bound_musd": "0.07112675"
+    },
+    {
+      "area": "Ireland",
+      "delta_musd": "0.001206",
+      "rounding_bound_musd": "0.06141275"
+    },
+    {
+      "area": "Israel",
+      "delta_musd": "0.054744",
+      "rounding_bound_musd": "0.06595375"
+    },
+    {
+      "area": "Italy",
+      "delta_musd": "-0.034007",
+      "rounding_bound_musd": "0.06858425"
+    },
+    {
+      "area": "Japan",
+      "delta_musd": "0.032804",
+      "rounding_bound_musd": "0.06662375"
+    },
+    {
+      "area": "Latvia",
+      "delta_musd": "-0.015408",
+      "rounding_bound_musd": "0.05578975"
+    },
+    {
+      "area": "Lithuania",
+      "delta_musd": "-0.022707",
+      "rounding_bound_musd": "0.05643425"
+    },
+    {
+      "area": "Luxembourg",
+      "delta_musd": "-0.01132",
+      "rounding_bound_musd": "0.05730575"
+    },
+    {
+      "area": "Malaysia",
+      "delta_musd": "-0.041202",
+      "rounding_bound_musd": "0.06065675"
+    },
+    {
+      "area": "Malta",
+      "delta_musd": "0.016361",
+      "rounding_bound_musd": "0.05556025"
+    },
+    {
+      "area": "Mexico",
+      "delta_musd": "0.010082",
+      "rounding_bound_musd": "0.06059475"
+    },
+    {
+      "area": "Nepal",
+      "delta_musd": "0.041946",
+      "rounding_bound_musd": "0.05734275"
+    },
+    {
+      "area": "Netherlands",
+      "delta_musd": "-0.032381",
+      "rounding_bound_musd": "0.08264125"
+    },
+    {
+      "area": "New Zealand",
+      "delta_musd": "-0.026442",
+      "rounding_bound_musd": "0.05947675"
+    },
+    {
+      "area": "Norway",
+      "delta_musd": "0.044031",
+      "rounding_bound_musd": "0.08837525"
+    },
+    {
+      "area": "Peru",
+      "delta_musd": "-0.013569",
+      "rounding_bound_musd": "0.05517525"
+    },
+    {
+      "area": "Poland",
+      "delta_musd": "-0.048163",
+      "rounding_bound_musd": "0.05844225"
+    },
+    {
+      "area": "Portugal",
+      "delta_musd": "0.037697",
+      "rounding_bound_musd": "0.06621225"
+    },
+    {
+      "area": "Romania",
+      "delta_musd": "0.040226",
+      "rounding_bound_musd": "0.05680275"
+    },
+    {
+      "area": "Singapore",
+      "delta_musd": "0.039378",
+      "rounding_bound_musd": "0.05746675"
+    },
+    {
+      "area": "Slovakia",
+      "delta_musd": "0.000729",
+      "rounding_bound_musd": "0.05553625"
+    },
+    {
+      "area": "Slovenia",
+      "delta_musd": "0.02518",
+      "rounding_bound_musd": "0.05655575"
+    },
+    {
+      "area": "South Africa",
+      "delta_musd": "-0.004064",
+      "rounding_bound_musd": "0.05539775"
+    },
+    {
+      "area": "South Korea",
+      "delta_musd": "-0.028726",
+      "rounding_bound_musd": "0.09003875"
+    },
+    {
+      "area": "Spain",
+      "delta_musd": "0.046526",
+      "rounding_bound_musd": "0.07215275"
+    },
+    {
+      "area": "Sweden",
+      "delta_musd": "0.053092",
+      "rounding_bound_musd": "0.07903975"
+    },
+    {
+      "area": "Switzerland",
+      "delta_musd": "0.037964",
+      "rounding_bound_musd": "0.06824375"
+    },
+    {
+      "area": "Taiwan (China)",
+      "delta_musd": "0.03904",
+      "rounding_bound_musd": "0.06032575"
+    },
+    {
+      "area": "Thailand",
+      "delta_musd": "0.031052",
+      "rounding_bound_musd": "0.08025975"
+    },
+    {
+      "area": "T\u00fcrkiye",
+      "delta_musd": "-0.039243",
+      "rounding_bound_musd": "0.06938225"
+    },
+    {
+      "area": "Ukraine",
+      "delta_musd": "0.041027",
+      "rounding_bound_musd": "0.06289725"
+    },
+    {
+      "area": "United Kingdom",
+      "delta_musd": "0.07481",
+      "rounding_bound_musd": "0.14859075"
+    },
+    {
+      "area": "United States",
+      "delta_musd": "0.086409",
+      "rounding_bound_musd": "0.37429625"
+    },
+    {
+      "area": "Uruguay",
+      "delta_musd": "0.046434",
+      "rounding_bound_musd": "0.05665875"
+    },
+    {
+      "area": "Viet Nam",
+      "delta_musd": "0.010474",
+      "rounding_bound_musd": "0.07443875"
+    },
+    {
+      "area": "World",
+      "delta_musd": "0.913882",
+      "rounding_bound_musd": "2.73969475"
+    }
+  ],
+  "fleet_rows": 61,
+  "frequency_counts": {
+    "Monthly": 46626,
+    "Quarterly": 388
+  },
+  "license": "CC BY 4.0",
+  "monthly_window_checks": {
+    "Rolling 12-month registrations": 41839,
+    "Rolling 3-month registrations": 45744,
+    "Year-to-date registrations": 46384
+  },
+  "numeric_columns": {
+    "Registrations": {
+      "missing": 388,
+      "nonmissing": 46626,
+      "zero": 3512
+    },
+    "Registrations YoY change": {
+      "missing": 5584,
+      "nonmissing": 41430,
+      "zero": 2664
+    },
+    "Registrations YoY change (%)": {
+      "missing": 8834,
+      "nonmissing": 38180,
+      "zero": 210
+    },
+    "Rolling 12-month registrations": {
+      "missing": 4829,
+      "nonmissing": 42185,
+      "zero": 1911
+    },
+    "Rolling 12-month share of registrations (%)": {
+      "missing": 4829,
+      "nonmissing": 42185,
+      "zero": 2734
+    },
+    "Rolling 3-month registrations": {
+      "missing": 882,
+      "nonmissing": 46132,
+      "zero": 2774
+    },
+    "Rolling 3-month share of registrations (%)": {
+      "missing": 882,
+      "nonmissing": 46132,
+      "zero": 3429
+    },
+    "Share of registrations (%)": {
+      "missing": 394,
+      "nonmissing": 46620,
+      "zero": 3866
+    },
+    "Year-to-date registrations": {
+      "missing": 0,
+      "nonmissing": 47014,
+      "zero": 2612
+    },
+    "Year-to-date share of registrations (%)": {
+      "missing": 0,
+      "nonmissing": 47014,
+      "zero": 3444
+    }
+  },
+  "regions": 2,
+  "sales_rows": 47014,
+  "source_received_date": "2026-11-26",
+  "source_sha256": {
+    "ember_ev_sales_methodology.pdf": "529973b02b488b19812f16c8942d25713fdedb6fe3ab804e99e2156610433827",
+    "monthly_ev_fleet_impact.csv": "1c790f2b3330643666e91ca981a38d15e3151149a79e8d1a8d027bbabb686ac5",
+    "monthly_ev_sales.csv": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2"
+  },
+  "source_url": "https://ember-energy.org/data/monthly-ev-sales-data/",
+  "unrae_comparison": {
+    "All drivetrains": {
+      "ember_month": 133715,
+      "ember_ytd": 1415068,
+      "unrae_month": 133715,
+      "unrae_ytd": 1416389,
+      "ytd_delta": -1321
+    },
+    "Battery electric": {
+      "ember_month": 8122,
+      "ember_ytd": 110350,
+      "unrae_month": 8122,
+      "unrae_ytd": 110379,
+      "ytd_delta": -29
+    },
+    "Electric vehicle (BEV+PHEV)": {
+      "ember_month": 25130,
+      "ember_ytd": 252941,
+      "unrae_month": 25130,
+      "unrae_ytd": 249890,
+      "ytd_delta": 3051
+    },
+    "Plug-in hybrid": {
+      "ember_month": 17008,
+      "ember_ytd": 142591,
+      "unrae_month": 17008,
+      "unrae_ytd": 139511,
+      "ytd_delta": 3080
+    }
+  },
+  "unrae_url": "https://www.unrae.it/files/mercatoit_6ae8c2c8ed6cf.pdf",
+  "yoy": {
+    "count_checks": 41430,
+    "pct_checks": 38180
+  },
+  "yoy_discrepancies": [],
+  "zero_denominator_groups": [
+    {
+      "area": "Peru",
+      "date": "2020-04-01",
+      "issue": "zero denominator; preserve published blanks or values",
+      "metric": "Registrations"
+    }
+  ]
+}
