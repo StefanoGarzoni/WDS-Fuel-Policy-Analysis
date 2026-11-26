@@ -1,0 +1,55 @@
+{
+  "archive_sha256": "2013a6f03188f42d2a62b604a70cf8e4695ac36c90823f8656c90d7dd72c3375",
+  "pymupdf": "1.26.7",
+  "total": 7131,
+  "counts": {
+    "margin": 3898,
+    "wholesale": 3233
+  },
+  "series": {
+    "MIMIT_MONTHLY_THEORETICAL_MARGIN": 1594,
+    "IEA_MED_FOB_SPOT": 979,
+    "FIGISC_NETWORK_ANNUAL_BRAND_TABLE": 1024,
+    "MIMIT_MONTHLY_CIF_MED": 1594,
+    "FIGISC_NETWORK_ANNUAL_MARGIN": 512,
+    "FIGISC_NETWORK_MONTHLY_TABLE": 768,
+    "OPEC_MED_REFINED_SPOT": 548,
+    "IEA_MED_FOB_SUMMARY": 112
+  },
+  "exports": {
+    "wholesale": {
+      "rows": 3233,
+      "csv_sha256": "269507da12d2805f67590b1384133985965a78786b583834b0fd95b286ce0208",
+      "gzip_sha256": "71a49a78884ff2e5c3eb9a903d5a242804535f8a1908363f8ca2ee40878d2fe9"
+    },
+    "margin": {
+      "rows": 3898,
+      "csv_sha256": "526150343567fe494509a4a65e578ee0f6349ebc9f6d14c6cff8921f2d00e0e9",
+      "gzip_sha256": "c3303b109707d26b891ef23c2a159fc26a624530262289327500cd87249523a7"
+    }
+  },
+  "replay_byte_identical": [
+    "recovered_wholesale.csv.gz",
+    "recovered_margin.csv.gz",
+    "recovered_qa.json",
+    "recovered_observations.csv.gz"
+  ],
+  "layout_errors": 0,
+  "unverified_slots": 182,
+  "same_series_conflicts": 36,
+  "recovery_total": 10147,
+  "recovery_dataset_counts": {
+    "margin": 4652,
+    "wholesale": 5495
+  },
+  "recovery_source_snapshots": 153,
+  "source_cell_unique": true,
+  "document_status": {
+    "parsed": 123,
+    "not acquired": 16,
+    "no validated target rows": 18
+  },
+  "qa_gzip_sha256": "b9086626eb78caefe632e107c3701d11c556401453f0fbb9034b781b43abe9bd",
+  "national_gzip_sha256": "9686bb867128f50326f0c4df6dcaa31114ee93bb6725d1e69d01412faad4779a",
+  "actual_sql_executed": false
+}
