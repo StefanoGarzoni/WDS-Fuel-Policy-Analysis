@@ -21,7 +21,7 @@ POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS,policies-and-incentives,ev-tax-benefits
 POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS,policies-and-incentives,eu-co2-standards,wds.policy_events,candidate,https://eur-lex.europa.eu/eli/reg/2019/631/oj
 POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES,policies-and-incentives,afir-charging-mandates,wds.policy_events,candidate,https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng
 POLICIES_AND_INCENTIVES__CHARGING_GRANTS,policies-and-incentives,charging-grants,wds.incentive_programs,candidate,https://www.mimit.gov.it/it/incentivi
-ELECTRIC_MOBILITY__EV_REGISTRATIONS,electric-mobility,ev-registrations,wds.ev_registrations,candidate,https://ember-energy.org/data/monthly-ev-sales-data/
+ELECTRIC_MOBILITY__EV_REGISTRATIONS,electric-mobility,ev-registrations,wds.ev_registrations + wds.ev_fleet_impact,ddl_defined,https://ember-energy.org/data/monthly-ev-sales-data/
 ELECTRIC_MOBILITY__ITALY_REGISTRATIONS,electric-mobility,italy-registrations,wds.ev_registrations,candidate,https://www.unrae.it/dati-statistici/immatricolazioni
 ELECTRIC_MOBILITY__ACI_FLEET,electric-mobility,aci-fleet,wds.vehicle_fleet,candidate,https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/
 ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE,electric-mobility,charging-infrastructure,wds.charging_infrastructure,candidate,https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure

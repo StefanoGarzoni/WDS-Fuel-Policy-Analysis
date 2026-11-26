@@ -1,6 +1,6 @@
 # Discrepancy Register — ev-registrations
 
-**S06 review, 2026-11-26.** No original values modified. [QA](processed/source_quality.json) · [methodology](raw/ember_ev_sales_methodology.pdf).
+**S09 review, 2026-11-26.** No original values modified. [QA](processed/source_quality.json) · [methodology](raw/ember_ev_sales_methodology.pdf).
 
 | ID | Finding | Decision |
 | --- | --- | --- |
@@ -15,3 +15,5 @@
 | EV-009 | Quarterly source dates denote final month of quarter, monthly metrics blank | Preserve original date and derive true quarter start; no monthly disaggregation. |
 
 Source estimates are not certified as physical measurements. External comparison limited to reviewed UNRAE report, not all national source files. PDF screenshot service was unavailable; comparison used extracted table text.
+
+[Certification and SQL gate results](CERTIFICATION.md). EV-008 remains a documented cross-source discrepancy, not an unresolved ingestion error.

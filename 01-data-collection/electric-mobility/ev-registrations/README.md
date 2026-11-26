@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S06 candidate (2026-11-26).** Source and normalization QA passed; real SQL execution and independent S09 review pending at handoff.
+**S09 · Analysis Ready (2026-11-26)** for the complete acquired Ember sales and latest-area impact snapshot. [Certification](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [independent review](processed/s09_review.json).
 
 ## Scope
 
@@ -17,12 +17,14 @@
 | [QA](processed/source_quality.json) / [discrepancies](DISCREPANCIES.md) | Coverage, exact checks, external UNRAE comparison and caveats |
 | [Parser](prepare_ember.py) / [SQL runner](run_ember_sql_local.py) | Deterministic replay and disposable SQL Server integration |
 
-## SQL contract (candidate DDL)
+## SQL contract (real SQL Server 2022 verified)
 
 Source ID `ELECTRIC_MOBILITY__EV_REGISTRATIONS`; FK `(source_id,source_snapshot_sha256)` to `wds.source_snapshots`. Original CSV row number retained. Original strings and exact numeric tokens remain in raw files; blank numeric/boolean values become NULL, published zeros retained. Sales grain: source vintage × area/type × frequency × date × drivetrain. [Sales DDL](ev_registrations.sql) uses `wds.ev_registrations`; [impact DDL](ev_fleet_impact.sql) uses `wds.ev_fleet_impact`, separate from observed fleet stocks. [View](ev_registrations_view.sql) joins EV and All drivetrains for the same monthly vintage, never sums aggregate with components. UNRAE/IEA may reuse compatible sales facts after separate semantic design, not by forcing Ember-specific columns/definitions.
 
 The 61 fleet estimates are latest-area snapshots, not a historical panel. Oil units are thousand barrels crude oil equivalent/year, value USD million/year, electricity GWh/year. World is modelled; EU may carry forward small markets. Sales scope differs by country. No first-release timestamps; retrospective MASE join only. See original methodology section 9 and discrepancy register.
 
+Canonical [032 sales](../../database/schema/032_ev_registrations.sql), [033 impact](../../database/schema/033_ev_fleet_impact.sql) and [034 view](../../database/schema/034_ev_registrations_view.sql) are byte-identical copies of the source-local DDL tested on SQL Server. 47,075 rows verified twice; second loads zero; 6,355 view rows, 61 latest-date links, 188 retrospective MASE pairs and rollback passed. [ER](../../database/ER.md) · [source catalog](../../database/source_catalog.csv).
+
 ## Reproduction
 
-From repository root, `python 01-data-collection/electric-mobility/ev-registrations/prepare_ember.py`, then `python 01-data-collection/electric-mobility/ev-registrations/run_ember_sql_local.py` (Linux Docker, ODBC 18, pyodbc). Real SQL proof will be recorded in processed/sql_integration_evidence.json. No permanent database or hosted CI.
+From repository root, `python 01-data-collection/electric-mobility/ev-registrations/prepare_ember.py`, then `python 01-data-collection/electric-mobility/ev-registrations/run_ember_sql_local.py` (Linux Docker, ODBC 18, pyodbc). Real SQL proof is recorded in [processed/sql_integration_evidence.json](processed/sql_integration_evidence.json). No permanent database or hosted CI.

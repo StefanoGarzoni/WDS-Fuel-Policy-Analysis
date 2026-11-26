@@ -34,6 +34,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | [schema/026_reported_fuel_market_observations.sql](schema/026_reported_fuel_market_observations.sql) / [027 views](schema/027_reported_fuel_market_views.sql) | Base published quote/margin cells (3,875), real SQL verified |
 | [schema/028_reported_fuel_market_recovery.sql](schema/028_reported_fuel_market_recovery.sql) / [029 views](schema/029_reported_fuel_market_recovery_views.sql) | Additive recovery (10,147), unified views over 14,022 cells, real SQL verified |
 | [schema/030_electricity_prices.sql](schema/030_electricity_prices.sql) / [031 view](schema/031_electricity_prices_view.sql) | Eurostat household electricity: 239,085 original cells and 7,805 modern tax-inclusive EUR/kWh view facts, real SQL verified; [certificate](../electric-mobility/electricity-prices/CERTIFICATION.md) |
+| [schema/032_ev_registrations.sql](schema/032_ev_registrations.sql) / [033 fleet impact](schema/033_ev_fleet_impact.sql) / [034 view](schema/034_ev_registrations_view.sql) | Ember: 47,014 sales/registration rows, 61 latest-area modelled impact rows, 6,355 monthly EV-share facts, real SQL verified; [certificate](../electric-mobility/ev-registrations/CERTIFICATION.md) |
 
 **All canonical tables are in schema `wds`** to avoid case-insensitive collisions with old `dbo.FuelPrices` and `dbo.Refineries`. **DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
 

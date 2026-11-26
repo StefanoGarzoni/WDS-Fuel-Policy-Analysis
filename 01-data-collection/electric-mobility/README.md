@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-11-26): 1/10 S09; 9/10 S02.**
+**Status (2026-11-26): 2/10 S09; 8/10 S02.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -12,15 +12,15 @@ Every row opens a dataset README with its **official source link, contents, fiel
 
 | Dataset directory | External source | Data / use | Grain | Status | SQL target |
 | --- | --- | --- | --- | --- | --- |
-| [`ev-registrations/`](./ev-registrations/README.md) | [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/) | BEV/PHEV sales and sales share as market adoption indicator. | Monthly; country coverage varies | S02 · Catalogued | `wds.ev_registrations` (candidate) |
-| [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | Italy registrations by powertrain and total market denominator. | Monthly | S02 · Catalogued | `wds.ev_registrations` (candidate) |
+| [`ev-registrations/`](./ev-registrations/README.md) | [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/) | 47,014 sales/registration rows and 61 latest-area modelled fleet-impact estimates; 59 countries/economies + EU and World. | Monthly/quarterly, 2005–2026; varies by area | **S09 · Analysis Ready** ([certificate](ev-registrations/CERTIFICATION.md)) | `wds.ev_registrations` + `wds.ev_fleet_impact` (real SQL Server 2022 verified) |
+| [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | Italy registrations by powertrain and total market denominator. | Monthly | S02 · Catalogued | `wds.ev_registrations` (Ember verified; UNRAE mapping candidate) |
 | [`aci-fleet/`](./aci-fleet/README.md) | [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | EV fleet stock and vehicle emission classes by geography. | Annual / province | S02 · Catalogued | `wds.vehicle_fleet` (candidate) |
 | [`charging-infrastructure/`](./charging-infrastructure/README.md) | [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) | Public charging points and installed power, fast vs slow. | Time coverage varies | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | Regional and city-level EV charging distribution, coverage and spatial measures. | Annual/report snapshots | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`eurostat-charging/`](./eurostat-charging/README.md) | [Eurostat annual charging infrastructure](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) | Comparable EU national public recharging points/pools and power output. | Annual; 2019–2025 | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat `nrg_pc_204`](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | 83,925 numeric prices; 155,160 explicit missing cells; all original dimensions/flags retained. | Half-yearly; 1985-S1–2026-S1 | **S09 · Analysis Ready** ([certificate](electricity-prices/CERTIFICATION.md)) | `wds.electricity_prices` (real SQL Server 2022 verified) |
 | [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | Current public charging prices and fee differences. | Monthly reports (since 2025) | S02 · Catalogued | `wds.charging_tariffs` (candidate) |
-| [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | EV sales/stock, charging rollout, energy and oil displacement estimates. | Annual, indicators vary | S02 · Catalogued | `wds.ev_registrations + wds.vehicle_fleet` (candidate) |
+| [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | EV sales/stock, charging rollout, energy and oil displacement estimates. | Annual, indicators vary | S02 · Catalogued | `wds.ev_registrations` (Ember verified; IEA mapping candidate) + `wds.vehicle_fleet` (candidate) |
 | [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | EV versus ICE purchase cost, model availability and battery-cost trends. | Annual/selected markets | S02 · Catalogued | `wds.vehicle_prices` (candidate) |
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.

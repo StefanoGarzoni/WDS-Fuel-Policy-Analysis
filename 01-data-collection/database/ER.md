@@ -346,7 +346,10 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.v_eia_opec_world_production` | Same-frequency original EIA provider-defined OPEC and World series, ratio only on numeric same-period observations | EIA OPEC/global production (not original OPEC crude-only/quotas) | **View DDL** ([021](schema/021_eia_opec_crude_production_view.sql)) | **696 real-data same-period OPEC/World matches**, SQL CI verified |
 | `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
-| `wds.ev_registrations` / `wds.vehicle_fleet` | New registrations versus circulating vehicles | Ember, UNRAE, ACI, IEA | Candidate | Not verified |
+| `wds.ev_registrations` | Source vintage × area/type × frequency × source date × drivetrain; source-defined counts, shares, windows and group flags | Ember (UNRAE/IEA mappings candidate) | [032](schema/032_ev_registrations.sql), real SQL verified for Ember | 47,014 rows; full-field equality, zero reimports |
+| `wds.ev_fleet_impact` | Latest-area modelled fleet and annualized energy/oil displacement estimates, separate from observed stock | Ember | [033](schema/033_ev_fleet_impact.sql), real SQL verified | 61 original rows; all reference dates reconciled |
+| `wds.v_ember_monthly_ev_share` | Exact vintage/area/month pairing of EV aggregate and all-drivetrain denominator | Ember | [034](schema/034_ev_registrations_view.sql), real SQL verified | 6,355 view rows, 188 retrospective MASE CSV matches |
+| `wds.vehicle_fleet` | Observed circulating vehicle stock; not Ember's modelled impact snapshot | ACI, IEA | Candidate | Not verified |
 | `wds.charging_infrastructure` / `wds.charging_tariffs` / `wds.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
 | `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
 | `wds.v_household_electricity_eur_kwh` | Modern consumption bands, EUR/kWh including taxes, numeric values, from 2007-S2; original vintage retained | Eurostat household prices | [031](schema/031_electricity_prices_view.sql), real SQL verified | 7,805 rows; 444 retrospective MASE monthly-price pairs tested against certified CSV in temporary table |
@@ -498,3 +501,49 @@ erDiagram
 ```
 
 Unique physical cell: (source_id, source_snapshot_sha256, source_row, source_column). All dimensions are source codes; 43 geography codes include aggregates. No imputation; legacy standard-consumer codes are not modern bands. MASE comparison uses the certified 740-row CSV in a temporary SQL table (not a full canonical-table deployment). Select the source vintage explicitly; same-semester comparisons are retrospective, not valid as publication-time forecasting features. Canonical migrations 030/031 are byte-identical to the source-local DDL used in the recorded test. No persistent database.
+
+
+## Category 3 — Ember EV registrations and fleet impact (2026-11-26)
+
+[Certificate](../electric-mobility/ev-registrations/CERTIFICATION.md) · [SQL evidence](../electric-mobility/ev-registrations/processed/sql_integration_evidence.json).
+
+```mermaid
+erDiagram
+    DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : source
+    SOURCE_SNAPSHOTS ||--o{ EV_REGISTRATIONS : sales_vintage
+    SOURCE_SNAPSHOTS ||--o{ EV_FLEET_IMPACT : estimate_vintage
+    EV_REGISTRATIONS {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 PK,FK
+        nvarchar area PK
+        varchar area_type PK
+        varchar frequency PK
+        date source_date PK
+        nvarchar drivetrain PK
+        int source_row
+        varchar iso3
+        date period_start
+        bit is_aggregate
+        bigint registrations
+        decimal share_pct
+        bigint ytd_registrations
+        bigint rolling3_registrations
+        bigint rolling12_registrations
+    }
+    EV_FLEET_IMPACT {
+        varchar source_id PK,FK
+        char source_snapshot_sha256 PK,FK
+        nvarchar area PK
+        varchar area_type PK
+        date latest_date PK
+        int source_row
+        varchar iso3
+        bigint fleet_vehicles
+        decimal electricity_gwh_year
+        decimal oil_kboe_year
+        decimal oil_value_musd_year
+        decimal brent_usd_bbl
+    }
+```
+
+Unique original row in each table: (source_id, source_snapshot_sha256, source_row). Both FKs are composite. Remaining sales columns (YoY, shares and regional membership flags) are defined in 032. The two fact tables have distinct original snapshot hashes; latest-date validation uses the explicitly paired sales and impact vintages, not an unrestricted cross-vintage join. Quarterly source dates denote the last month, with derived quarter start; no monthly disaggregation. World is modelled; EU may carry forward small markets. Use source-specific scope and drivetrain definitions; future providers need separate semantic validation before sharing the table. The view and 188 MASE comparisons are retrospective (MASE certified CSV in temporary SQL table). Canonical migrations 032–034 are byte-identical copies of the tested source-local DDL; no persistent deployment.

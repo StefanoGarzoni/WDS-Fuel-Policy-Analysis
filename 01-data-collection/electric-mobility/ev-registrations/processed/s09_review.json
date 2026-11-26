@@ -1,0 +1,74 @@
+{
+  "status": "S09",
+  "review_date": "2026-11-26",
+  "candidate_commit": "af00a739bfb314d6b37030b4ddfb8fc159dfe8c5",
+  "tested_base": "88dcb9c34df93bbcb4b776bf1cc389a3567c11c6",
+  "handoff_sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7",
+  "handoff_zip_crc_pass": true,
+  "verified_candidate_blobs": {
+    ".gitattributes": "9901f8bbf4e61dd3d2f9e02d30339f01e905cfa6",
+    "DISCREPANCIES.md": "8c6e0d7cfef545f9381de3af2f4bb38a4a50f699",
+    "README.md": "a064acf6ccf454a259b1b6c8527629c562548f30",
+    "ev_fleet_impact.sql": "9614490da15d0650e30a0b58cc9b0be93741aca1",
+    "ev_registrations.sql": "b3a0cba47a1a90cf921cecd02381150b60797f71",
+    "ev_registrations_view.sql": "f8fbf4e5b462a426c513ef2ccf8e5a5dda76f411",
+    "prepare_ember.py": "0abbbe01fba13c4d10dd9072d66e09e071f3a549",
+    "processed/ev_fleet_impact_all.csv.gz": "f017a62b370f2d896227ae2a174c813af1813b41",
+    "processed/ev_registrations_all.csv.gz": "ac2e035a515a39b347fbe2239bdd159f96ae92af",
+    "processed/source_quality.json": "62f48ea2f02216706b1586142102c9160304ef08",
+    "raw/ember_ev_sales_methodology.pdf": "8a63a70bfeb96f883f84dcfd090b1f918d30ca28",
+    "raw/monthly_ev_fleet_impact.csv": "322a9c3e4ddb2baba1d3aa2f987c1faf9de97788",
+    "raw/monthly_ev_sales.csv": "b6e803032c574c8ddffd40e2cfdf10fd4d6cf58c",
+    "run_ember_sql_local.py": "1f1740c9fbbbfe4561f82c457af38fc5252f6844"
+  },
+  "owner_sql_evidence_blob": "84aaecb260484e7d0aa31799cb08605f99c9b903",
+  "original_uploads_match": true,
+  "source_sha256": {
+    "ember_ev_sales_methodology.pdf": "529973b02b488b19812f16c8942d25713fdedb6fe3ab804e99e2156610433827",
+    "monthly_ev_fleet_impact.csv": "1c790f2b3330643666e91ca981a38d15e3151149a79e8d1a8d027bbabb686ac5",
+    "monthly_ev_sales.csv": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2"
+  },
+  "independent_parser_replay": true,
+  "independent_source_fields": {
+    "sales_rows": 47014,
+    "sales_columns": 24,
+    "fleet_rows": 61,
+    "fleet_columns": 9
+  },
+  "exports": {
+    "ev_fleet_impact_all.csv.gz": {
+      "csv_sha256": "dc948b24ea3106b0165e1f0af98a01cb0b2e060457b729d4c484a0da7d056c63",
+      "gzip_sha256": "c3c2899bf7f660f7029df69d916e73c45e31ba1214c22ea39a9ed1a9a3b657ad",
+      "rows": 61
+    },
+    "ev_registrations_all.csv.gz": {
+      "csv_sha256": "3aec88e2ae76b769c83b87dda67d2fa6f50dcc37579fa763d54d44e7044a0d7a",
+      "gzip_sha256": "3d124fcecf250eddc64d9784e031a43ad2c6db7ecd8122070d3d8ef9ddc5d303",
+      "rows": 47014
+    }
+  },
+  "owner_sql_evidence_reviewed": true,
+  "sql_reexecuted_by_reviewer": false,
+  "tables": {
+    "wds.ev_fleet_impact": {
+      "all_fields_verified_twice": true,
+      "first_load": 61,
+      "lineage_rows": 61,
+      "mutation_detected_and_rolled_back": true,
+      "second_load": 0
+    },
+    "wds.ev_registrations": {
+      "all_fields_verified_twice": true,
+      "first_load": 47014,
+      "lineage_rows": 47014,
+      "mutation_detected_and_rolled_back": true,
+      "second_load": 0
+    }
+  },
+  "view_rows": 6355,
+  "fleet_latest_date_matches": 61,
+  "same_month_mase_pairs": 188,
+  "canonical_ddl_byte_identical": true,
+  "external_unrae_cumulative_discrepancy_open": true,
+  "persistent_database": false
+}
