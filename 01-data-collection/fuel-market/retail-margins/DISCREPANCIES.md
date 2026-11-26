@@ -30,3 +30,7 @@
 [Verified recovery handoff and extraction audit](../gap-recovery/RECOVERY_HANDOFF_REVIEW_20261125.md): **754 new candidate margin cells**, complete Jan 2000–May 2024 monthly gross margin and 1996–2025 annual industrial residual for both fuels. Industrial residual, theoretical gross margin and network net-of-biofuel margin remain independent. Petrol Jan 2002 original arithmetic residual 0.14 EUR/klt retained without correction. Network statistics and archived MIMIT charts pending normalization. Prior S09 scope unchanged until new archive retention and SQL validation.
 
 [Shared gap-recovery workspace](../gap-recovery/README.md) is the single location for recovery tools, candidate exports, validation evidence, source routing and outstanding gaps. Final recertified dataset outputs will live in their respective source directories; no candidate row is currently part of the certified exports.
+
+## Historical recovery final status — 2026-11-26
+
+[Shared recovery discrepancy register](../gap-recovery/DISCREPANCIES.md) and [final additive S09 review](../gap-recovery/README.md#final-additive-s09-review--2026-11-26) document recovered sources, still unavailable reports, semantic mismatches, exclusions and retained conflicts. The expanded original-cell scope passed real SQL Server 2022 and is certified; earlier gap descriptions refer to the frozen base corpus. No interpolation, inferred equivalence or unverified correction. See [certificate](CERTIFICATION.md#additive-recovery-certification--2026-11-26).

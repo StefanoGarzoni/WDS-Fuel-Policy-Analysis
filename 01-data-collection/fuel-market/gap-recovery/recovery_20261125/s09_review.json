@@ -1,0 +1,38 @@
+{
+  "status": "S09 additive scope reviewed",
+  "date": "2026-11-26",
+  "tested_commit": "9a839e0a87e1ea36d610b03b65a669db33bc6cc3",
+  "owner_sql_evidence": "sql_integration_evidence.json",
+  "evidence_origin": "Owner terminal GAP_SQL_PASS JSON, transcribed as supplied; actual SQL execution on owner's PC, not independently rerun.",
+  "independent_checks": {
+    "live_main_and_archive_ref_verified": true,
+    "base_release_digest_verified": true,
+    "base_archive_sha256_recomputed": true,
+    "recovery_archive_sha256_and_189_checksums_recomputed": true,
+    "recovery_export_gzip_and_csv_hashes_recomputed_and_git_blob_ids_matched": true,
+    "base_export_hashes_match_prior_certification": true,
+    "all_five_ddl_hashes_recomputed_from_git_crlf": true,
+    "recovery_preflight_replayed": true,
+    "routed_exports_replayed_byte_identically": true,
+    "routed_all_fields_match_preflight": true
+  },
+  "routed_exports": {
+    "wholesale": {
+      "rows": 5495,
+      "csv_sha256": "89f16fee0eedbc22605dc9fda7f34472b9178773afd16e8ade62c13777ea55f7",
+      "gzip_sha256": "3f193c8e786a650563d9a189941c130b7c4ec7295d39d8a142751478647e667f",
+      "git_blob": "c877e49ad32c82fa1f1dfa8587cbd2eb9b14e6f3"
+    },
+    "margin": {
+      "rows": 4652,
+      "csv_sha256": "87acfa69fa484f786a3cbcc7bf62f711d7ec02e565b5b430d0effe93c6d1ff97",
+      "gzip_sha256": "7a0c68b5ab9ed7942d0acc83fa64692f3cf21ea7a0c99cbdcb3cf794fba9e484",
+      "git_blob": "d72c3a19adf7248220e6b5f20eedcd00d867a68e"
+    }
+  },
+  "base_rows": 3875,
+  "recovery_rows": 10147,
+  "combined_rows": 14022,
+  "remaining_source_gaps": 16,
+  "scope": "Frozen base and recovery original reports; no claim of full 1970 history, no daily/weekly price reconstruction or equivalent CIF/FOB splice. 36 conflicting semantic groups and 182 exclusion records preserved. No permanent SQL deployment."
+}

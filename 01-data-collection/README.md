@@ -132,3 +132,5 @@ The continuously maintained [database ER diagram and table registry](database/ER
 ## Category 1 closure — 2026-11-25
 
 All 13 Fuel Market datasets are S09 for their independently documented frozen source scopes. [Category inventory](fuel-market/README.md) · [CIF MED certificate](fuel-market/refined-wholesale/CERTIFICATION.md) · [retail margin certificate](fuel-market/retail-margins/CERTIFICATION.md). Closure is a data-engineering milestone, not a claim that missing historical publications exist in the database or that a permanent server is deployed. Remaining source-coverage gaps are tracked in each discrepancy register; any newly acquired vintage requires new verification.
+
+**Historical coverage extension S09 (2026-11-26):** [shared Category 1 recovery workspace](fuel-market/gap-recovery/README.md), 10,147 additional source cells verified in real local SQL Server 2022; 14,022 combined original cells across wholesale/margins. Source-specific additive certificates; category remains 13/13. Remaining acquisition gaps documented.

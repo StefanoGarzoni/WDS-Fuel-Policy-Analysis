@@ -1,0 +1,71 @@
+{
+  "stage": "real SQL integration evidence; independent S09 review pending",
+  "created_at_utc": "2026-11-26T09:40:12+00:00",
+  "git_commit": "9a839e0a87e1ea36d610b03b65a669db33bc6cc3",
+  "archive_commit": "9cdd2804edeac8c4aa2e7a49238c847a6254ae41",
+  "recovery_archive_sha256": "2013a6f03188f42d2a62b604a70cf8e4695ac36c90823f8656c90d7dd72c3375",
+  "base_archive_sha256": "ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d",
+  "recovery_exports": {
+    "figisc_historical_observations.csv.gz": {
+      "rows": 3016,
+      "gzip_sha256": "9686bb867128f50326f0c4df6dcaa31114ee93bb6725d1e69d01412faad4779a",
+      "csv_sha256": "759e3916df0124eb18db2413200aa9f829b440b2b93d7f287b4a8f52f0c671f0"
+    },
+    "recovered_wholesale.csv.gz": {
+      "rows": 3233,
+      "gzip_sha256": "71a49a78884ff2e5c3eb9a903d5a242804535f8a1908363f8ca2ee40878d2fe9",
+      "csv_sha256": "269507da12d2805f67590b1384133985965a78786b583834b0fd95b286ce0208"
+    },
+    "recovered_margin.csv.gz": {
+      "rows": 3898,
+      "gzip_sha256": "c3303b109707d26b891ef23c2a159fc26a624530262289327500cd87249523a7",
+      "csv_sha256": "526150343567fe494509a4a65e578ee0f6349ebc9f6d14c6cff8921f2d00e0e9"
+    }
+  },
+  "base_exports": {
+    "wholesale": {
+      "rows": 2718,
+      "csv_sha256": "4f79950430b464e5816cfdef88857523766425d4a97a4b9d4e20662b55c17ce2",
+      "gzip_sha256": "9d05468e11aeb8faadda7baae9f03b2e8c80c9ca8e82eb8af5b6793c1195a8b3"
+    },
+    "margin": {
+      "rows": 1157,
+      "csv_sha256": "a231894fb397de413fe675aa2f57c201cf978ee4ebecdcb1ef410089fbe1b244",
+      "gzip_sha256": "f7c754b894c7fba2566ce981eb21f0cb51b89df447d3c322b21d7b4107b06948"
+    }
+  },
+  "sql": {
+    "sql_server_version": "16.0.4325.4",
+    "sql_server_edition": "Developer Edition (64-bit)",
+    "sql_server_major_version": 16,
+    "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+    "tables": {
+      "wds.reported_fuel_market_observations": {
+        "first_load": 3875,
+        "second_load": 0,
+        "all_fields_verified_twice": true
+      },
+      "wds.reported_fuel_market_recovery_observations": {
+        "first_load": 10147,
+        "second_load": 0,
+        "all_fields_verified_twice": true
+      }
+    },
+    "combined_rows": 14022,
+    "source_lineage_rows": 14022,
+    "source_snapshots": 202,
+    "series_groups": 6566,
+    "conflicting_groups": 36,
+    "same_report_recovery_pairs": 2348,
+    "unified_view_all_fields": true,
+    "mutation_detected_and_rolled_back": true,
+    "ddl_sha256": {
+      "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+      "026_reported_fuel_market_observations.sql": "226f23edbff091bff224de0a4a5d1c5de1701d0d80bc46c5788d843062d61b9b",
+      "027_reported_fuel_market_views.sql": "ada98122e088249eaf86ea6811c60c06fe527edbe7ca6ed7c608aef6992e459d",
+      "028_reported_fuel_market_recovery.sql": "3a06e831a3701c04bca4771c14d9b21ec293e4023d97150df3f1cfa7a17682b1",
+      "029_reported_fuel_market_recovery_views.sql": "5af77a7470ff4ac1e39a64b6b9e9270fc39231d8d1d15158b4d13cff864d890e"
+    },
+    "persistent_database": false
+  }
+}

@@ -31,3 +31,11 @@ S09 is a **source-vintage and measure-specific certification**, not a claim that
 SQL destination: `wds.reported_fuel_market_observations`, [DDL 026](../../database/schema/026_reported_fuel_market_observations.sql) and [views 027](../../database/schema/027_reported_fuel_market_views.sql). View groups agree only within a series (NULL on conflict); same-report component joins use PDF hash, calendar period, product, service, unit and report family. No full-history pump-price identity asserted.
 
 **Lifecycle: S09 for the defined frozen scope.**
+
+## Additive recovery certification — 2026-11-26
+
+**S09 for 5,495 additional source cells; 8,213 certified original cells across both frozen corpora.** The preceding certificate remains the original base proof.
+
+2,262 FIGISC national, 1,594 MIMIT, 1,091 IEA and 548 OPEC. Annual Italian CIF MED 1996–2025, monthly FIGISC Jan 2000–May 2024 and MIMIT Jan 2022–Oct 2026; IEA/OPEC are separately identified spot benchmarks, not a CIF MED extension.
+
+[Recovery archive](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/tree/9cdd2804edeac8c4aa2e7a49238c847a6254ae41) retained in pinned Git branch; [owner real SQL evidence](../gap-recovery/recovery_20261125/sql_integration_evidence.json) at tested commit `9a839e0a87e1ea36d610b03b65a669db33bc6cc3`; [independent review](../gap-recovery/recovery_20261125/s09_review.json). All 14,022 combined rows, 202 snapshots, 6,566 exact groups, 36 conflicting groups, 2,348 recovery pairs, duplicate reimport and rollback checks passed. SQL executed by owner, not independently rerun. [Final 26-column recovery export](processed/wholesale_recovery_observations.csv.gz) independently reproduced byte-identically, all fields match verified recovery preflight; SHA-256 `3f193c8e786a650563d9a189941c130b7c4ec7295d39d8a142751478647e667f`. Keep base and recovery separate, load only one representation of recovery. [DDL 028](../../database/schema/028_reported_fuel_market_recovery.sql) and [views 029](../../database/schema/029_reported_fuel_market_recovery_views.sql). [Scope and discrepancies](../gap-recovery/EXTRACTION_COMPLETION_20261126.md). 16 unsuccessful acquisition candidates, 182 exclusions and earlier uncovered years remain documented; this is not a claim of complete 1970–2026 coverage or actual permanent SQL deployment.

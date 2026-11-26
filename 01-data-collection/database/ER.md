@@ -429,7 +429,7 @@ At **S04**, add/adjust the logical entity and source mapping. At **S07**, create
 
 [029](schema/029_reported_fuel_market_recovery_views.sql): `wds.v_fuel_market_all_reported` combines base and recovery with explicit corpus, `wds.v_fuel_market_all_series` retains evidence count and range with NULL agreed value on conflict, and `wds.v_recovery_report_components` joins only compatible same-PDF period/product/service/network/unit and designated series pairs. FOB, CIF and incompatible margin definitions stay separate. No unverified vintage overrides or unit guesses.
 
-Offline recovery preflight: 10,147 original cells, 153 snapshots, 4,582 semantic groups, 36 conflicting groups, 2,348 pairs. [Proof](../fuel-market/gap-recovery/recovery_20261125/recovery_sql_preflight.json). Combined target: 14,022 observations and 202 source-ID/PDF snapshots. [Owner-run real SQL runner](../fuel-market/gap-recovery/run_gap_sql_local.py) prepared but not yet executed. Base 026/027 real SQL certification remains intact; no persistent deployment or additive S09 claim.
+Offline recovery preflight: 10,147 original cells, 153 snapshots, 4,582 semantic groups, 36 conflicting groups, 2,348 pairs. [Proof](../fuel-market/gap-recovery/recovery_20261125/recovery_sql_preflight.json). Combined real SQL result: 14,022 observations and 202 source-ID/PDF snapshots. [Owner-run real SQL runner](../fuel-market/gap-recovery/run_gap_sql_local.py) executed successfully on the owner's PC. Base 026/027 real SQL certification remains intact; no persistent deployment; additive S09 passed.
 
 ```mermaid
 erDiagram
@@ -457,3 +457,7 @@ erDiagram
         nvarchar locator
     }
 ```
+
+### Final recovery integration proof — 2026-11-26
+
+**Real SQL Server 2022 Developer 16.0.4325.4 passed** at tested commit `9a839e0a87e1ea36d610b03b65a669db33bc6cc3`. DDL 028/029 executed with the corrected matching binary unit collations. 3,875 base and 10,147 additive original cells, 0 duplicate reimports, 14,022 complete field/lineage matches, 202 snapshots, 6,566 groups (36 conflicts, agreed value NULL), 2,348 recovery same-report pairs and mutation rollback verified. [Owner SQL proof](../fuel-market/gap-recovery/recovery_20261125/sql_integration_evidence.json) · [independent review](../fuel-market/gap-recovery/recovery_20261125/s09_review.json). Source-specific final exports match the recovery preflight fields exactly; [wholesale](../fuel-market/refined-wholesale/CERTIFICATION.md) and [margins](../fuel-market/retail-margins/CERTIFICATION.md) now S09 for both scopes. No persistent deployment. Source catalog retains the primary 026 target with additive 028/029 mapping documented here.
