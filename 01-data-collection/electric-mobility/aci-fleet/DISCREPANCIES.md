@@ -1,16 +1,18 @@
 # Discrepancy register — aci-fleet
 
-**S02 discovery; source profiling pending.** No verified data corrections.
+**S03 indexed acquisition verified; S04 preliminary checks.** No source corrections applied.
 
-| ID | Risk / known methodological issue | Decision |
+| ID | Risk / observed issue | Decision |
 | --- | --- | --- |
-| ACI-001 | Indexed Autoritratto starts 2002; older references exist, Annuario historical coverage may be intermittent | Census actual sheet/year/dimension coverage and pursue [gap recovery](gap-recovery/README.md). |
-| ACI-002 | PRA administrative year-end stock excludes deregistered, recorded stolen/lost and confiscated vehicles; not measured road use | Preserve stock definition and compare only compatible denominators. |
-| ACI-003 | Euro 5/6 subclasses from 2024 | Preserve original category labels and hierarchy, map only verified equivalence. |
-| ACI-004 | New user-based stock in edition 2026 differs from owner-based geography | Explicit population/geography basis; no double counting. |
-| ACI-005 | Annual edition labels, observations, revised aggregates and overlapping publications differ | Preserve vintage and dates; exact source reconciliation before corrections. |
-| ACI-006 | RAR/XLS/ODS/XLSX and potentially different table layouts, null/zero conventions | Verify member integrity, sheet structure, physical cell provenance and source totals. |
-| ACI-007 | Open Data section CC BY 4.0; separate historical/publication rights to verify | Preserve license evidence and attribution per source. |
-| ACI-008 | Direct binary download unavailable to reviewer | Owner acquisition helper; no source-file QA or coverage claim before receipt. |
+| ACI-001 | Indexed stock 2002–2025; 2006 note has national passenger-car fuel detail 1997–2006 | Profile earlier publications; [gap recovery](gap-recovery/README.md). |
+| ACI-002 | Administrative year-end PRA stock differs from observed road use | Keep stock definition and compatible denominators. |
+| ACI-003 | Euro 5/6 subclasses from 2024; fuel classification evolves | Retain source labels; do not split combined electric/hybrid (2013–2018) or generic hybrid into BEV/PHEV/HEV without evidence. |
+| ACI-004 | 2025 user-based stock differs from owner-based geography | Separate basis and no double counting. |
+| ACI-005 | Release years vs observation years; revisions/overlapping tables | Preserve original vintages and publication evidence. |
+| ACI-006 | Seven old Annuario XLS and one ancillary ANFIA XLS failed FreeXL; nine national fuel-row totals unavailable through that reader | Alternate XLS reader before declaring missing; no formula recalculation silently substituted. |
+| ACI-007 | Open Data CC BY 4.0; ACI transparency metadata states CC BY 3.0 for Autoritratto | Archive metadata and record applicability/attribution per publication. |
+| ACI-008 | Binary acquisition blocked in reviewer environment | Indexed owner archive verified: 232/232 attachments. Targeted historical recovery remains open. |
+| ACI-009 | 2006 methodological note, p.7 table 3: 2002, 2003, 2004 printed totals below component sums by 9,302, 8,373, 8,553 respectively (exact ALTRO values) | Preserve source totals and flag; compare other editions, no silent replacement. |
+| ACI-010 | Trailers/semitrailers under 3.5t excluded since 2009 | Preserve break in definition; no assumption that stock changes equal net flows. |
 
-[Definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).
+[OPV definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).

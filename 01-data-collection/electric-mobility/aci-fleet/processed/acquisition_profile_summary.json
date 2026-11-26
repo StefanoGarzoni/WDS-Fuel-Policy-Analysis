@@ -1,0 +1,69 @@
+{
+  "stage": "S03 indexed acquisition verified; S04 preliminary profile",
+  "archive_name": "WDS_ACI_20261126_205553.zip",
+  "archive_sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+  "archive_crc_pass": true,
+  "zip_members": 237,
+  "manifest_references_verified": 236,
+  "indexes": 4,
+  "attachments": 232,
+  "unique_attachment_sha256": 232,
+  "download_failures": 0,
+  "attachments_by_extension": {
+    "zip": 85,
+    "pdf": 83,
+    "xlsx": 36,
+    "xls": 24,
+    "rar": 4
+  },
+  "archive_member_inventory": {
+    "members": 350,
+    "unique_sha256": 350,
+    "extensions": {
+      "ods": 108,
+      "pdf": 28,
+      "xls": 148,
+      "xlsx": 58,
+      "zip": 6,
+      "doc": 2
+    },
+    "max_nested_depth": 2,
+    "failures": 0
+  },
+  "selected_preliminary_sheet_profile": {
+    "attachment_roots": 59,
+    "members_or_standalone": 222,
+    "unique_sha256": 222,
+    "xls_xlsx_workbooks_attempted": 96,
+    "workbooks_opened": 88,
+    "workbook_reader_errors": 8,
+    "xls_sheet_samples": 1520,
+    "xlsx_sheet_samples": 1340,
+    "ods_sheet_names": 1919,
+    "sheet_count": 4779,
+    "core_stock_sheets": 2398,
+    "user_stock_sheets": 73,
+    "nested_ods_archives_pending": 6,
+    "limitations": "sample first 10 rows only; FreeXL does not expose all formula values; ODS sheet names only; not full sheet or cell census"
+  },
+  "national_category_fuel_tables": {
+    "owner_annualities": 24,
+    "period": "2002–2025",
+    "numeric_component_rows_for_passenger_cars": 24,
+    "printed_total_read_and_matches": 15,
+    "total_not_exposed_by_reader": 9
+  },
+  "historical_note": {
+    "sha256": "0ce10848b31dfdb1242a9820c61f652529fb734ac90916222e4e9145911da7d7",
+    "page": 7,
+    "table": 3,
+    "period": "1997–2006",
+    "total_residuals": {
+      "2002": -9302,
+      "2003": -8373,
+      "2004": -8553
+    }
+  },
+  "normalized": false,
+  "sql_verified": false
+}
