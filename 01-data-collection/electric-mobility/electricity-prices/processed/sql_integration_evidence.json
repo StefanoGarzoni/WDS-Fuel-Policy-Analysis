@@ -1,0 +1,31 @@
+{
+  "all_fields_verified_twice": true,
+  "created_at_utc": "2026-11-26T11:46:52.009443+00:00",
+  "csv_sha256": "0c019834e236980214afce3e56cc8965f04f39ba6dfafc0500d8c7288b229ee5",
+  "ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "electricity_prices.sql": "ff1ef175a152074ee591759c297d69d57a2bf1f0f04872fdf522cb7b780e57e7",
+    "electricity_prices_view.sql": "6a0d248d7f800dd68300c9c17ea7a306bbecbff8c9b604f45b88af16ea30e72d"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "first_load": 239085,
+  "git_base_commit": "f9d39d1db790b8354481892eafbc5fbc03582762",
+  "gzip_sha256": "ec931d47e7271f3a36c3293393992623be61469c5080ef29940910c5c6625578",
+  "join_is_retrospective_not_forecasting": true,
+  "lineage_rows": 239085,
+  "mase_monthly_input_rows": 740,
+  "mase_source_csv_sha256": "2ee56b6032567a65d3535fef7a7ad0bfc2409c11d9d74d9939b364b2728714dd",
+  "mutation_detected_and_rolled_back": true,
+  "persistent_database": false,
+  "same_semester_mase_pairs": 444,
+  "script_sha256": {
+    "prepare_electricity.py": "15faaa5a5e1b1211983606f502ec782bc0e56571baf5d1bb14bf62206e519902",
+    "run_electricity_sql_local.py": "6068d31ff6177afbd03aa94d60fa2ddf4e23989d093f8cee54c527aae83f5937"
+  },
+  "second_load": 0,
+  "source_sha256": "ae6f67aaaeac9351f325baa363b2ea030641ee928a2aad0b9f726629630c0ec3",
+  "sql_server_edition": "Developer Edition (64-bit)",
+  "sql_server_version": "16.0.4325.4",
+  "stage": "real SQL integration evidence; independent S09 review pending",
+  "view_rows": 7805
+}
