@@ -8,7 +8,7 @@ EXEC(N'CREATE OR ALTER VIEW wds.v_fuel_market_all_reported AS
  CAST(CASE WHEN series LIKE ''MIMIT_%_CIF_MED'' THEN N''CIF MED 10ppm'' WHEN series LIKE ''MIMIT_%_THEORETICAL_MARGIN'' THEN N''gross theoretical distribution'' ELSE N''not_specified'' END AS NVARCHAR(200)) COLLATE Latin1_General_100_BIN2 AS measure_basis,
  CAST(CASE WHEN series LIKE ''MIMIT_%_CIF_MED'' THEN N''CIF'' WHEN dataset=''margin'' THEN N''not_applicable'' ELSE N''not_specified'' END AS NVARCHAR(100)) COLLATE Latin1_General_100_BIN2 AS delivery_basis,
  frequency COLLATE Latin1_General_100_BIN2 AS frequency,period_start,period_end,unit COLLATE Latin1_General_100_BIN2 AS unit,value,
- CAST(NULL AS VARCHAR(24)) AS original_unit,original_text,original_label,source_path,source_url,report_label,report_label AS publication_vintage,pdf_page,CAST(locator AS NVARCHAR(150)) AS locator,
+ CAST(NULL AS VARCHAR(24)) COLLATE Latin1_General_100_BIN2 AS original_unit,original_text,original_label,source_path,source_url,report_label,report_label AS publication_vintage,pdf_page,CAST(locator AS NVARCHAR(150)) AS locator,
  CAST(''base'' AS VARCHAR(12)) AS corpus FROM wds.reported_fuel_market_observations
  UNION ALL
  SELECT observation_id,source_id,source_snapshot_sha256,source_archive_sha256,dataset,series,product,market,service,network,measure_basis,delivery_basis,frequency,period_start,period_end,unit,value,original_unit,original_text,original_label,source_path,source_url,report_label,publication_vintage,pdf_page,locator,CAST(''recovery'' AS VARCHAR(12)) FROM wds.reported_fuel_market_recovery_observations;');

@@ -87,7 +87,14 @@ def run_sql(root,base,base_meta,base_cols,new,meta):
     time.sleep(2)
   require(admin is not None,'SQL readiness timeout');major,version,edition=admin.cursor().execute("SELECT CONVERT(int,SERVERPROPERTY('ProductMajorVersion')),CONVERT(nvarchar(100),SERVERPROPERTY('ProductVersion')),CONVERT(nvarchar(100),SERVERPROPERTY('Edition'))").fetchone();require(major==16 and 'Developer' in edition,'Expected SQL Server 2022 Developer');admin.cursor().execute('CREATE DATABASE WDS_GAP_TEST');admin.cursor().execute('ALTER DATABASE WDS_GAP_TEST SET RECOVERY SIMPLE');admin.close();admin=None
   conn=connect('WDS_GAP_TEST',False);cur=conn.cursor();cur.execute('SET NOCOUNT OFF')
-  for n in NAMES:cur.execute((root/DDL/n).read_text(encoding='utf8'))
+  for n in NAMES:
+   print('Applying DDL: '+n,flush=True)
+   try:cur.execute((root/DDL/n).read_text(encoding='utf8'))
+   except pyodbc.Error as exc:raise RuntimeError('DDL failed: '+n+' — '+str(exc)) from exc
+  # Check the exact collation contract, not a database-wide collation workaround.
+  units=dict(cur.execute("SELECT name,collation_name FROM sys.columns WHERE object_id=OBJECT_ID(N'wds.reported_fuel_market_recovery_observations') AND name IN ('unit','original_unit')").fetchall())
+  require(units=={'unit':'Latin1_General_100_BIN2','original_unit':'Latin1_General_100_BIN2'},'Recovery unit collation mismatch')
+  print('DDL PASS: recovery units use matching binary collation',flush=True)
   for ds,sid in SIDS.items():cur.execute('INSERT INTO wds.data_sources(source_id,category,dataset_slug,official_url) VALUES (?,?,?,?)',sid,'fuel-market','refined-wholesale' if ds=='wholesale' else 'retail-margins','https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti')
   snaps={(r['source_id'],r['source_snapshot_sha256']) for r in base+new};require(len(snaps)==202,'Unexpected combined snapshot count');allmeta={**base_meta,**meta}
   for sid,h in sorted(snaps):

@@ -20,7 +20,7 @@ BEGIN
   period_end DATE NOT NULL,
   unit VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL,
   value DECIMAL(19,6) NOT NULL,
-  original_unit VARCHAR(24) NOT NULL,
+  original_unit VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL,
   original_text NVARCHAR(40) NOT NULL,
   original_label NVARCHAR(200) NOT NULL,
   source_path NVARCHAR(500) NOT NULL,
@@ -33,7 +33,7 @@ BEGIN
   CONSTRAINT UQ_wds_recovery_cell UNIQUE(source_snapshot_sha256,pdf_page,locator),
   CONSTRAINT CK_wds_recovery_source CHECK ((source_id='FUEL_MARKET__REFINED_WHOLESALE' AND dataset='wholesale' AND value>0) OR (source_id='FUEL_MARKET__RETAIL_MARGINS' AND dataset='margin' AND value>=0)),
   CONSTRAINT CK_wds_recovery_product CHECK(product IN ('petrol','diesel','gasoil')),
-  CONSTRAINT CK_wds_recovery_unit CHECK(unit IN ('EUR/L','USD/t','USD/bbl') AND (original_unit=unit OR (original_unit='EUR/klt' AND unit='EUR/L'))),
+  CONSTRAINT CK_wds_recovery_unit CHECK(unit IN ('EUR/L','USD/t','USD/bbl') AND (original_unit COLLATE Latin1_General_100_BIN2=unit COLLATE Latin1_General_100_BIN2 OR (original_unit='EUR/klt' AND unit='EUR/L'))),
   CONSTRAINT CK_wds_recovery_frequency CHECK(frequency IN ('M','Y','Q','PARTIAL_Y')),
   CONSTRAINT CK_wds_recovery_period CHECK(period_start<=period_end AND pdf_page>0),
   CONSTRAINT CK_wds_recovery_hashes CHECK(LEN(observation_id)=64 AND observation_id COLLATE Latin1_General_100_BIN2 NOT LIKE '%[^0-9a-f]%' AND LEN(source_archive_sha256)=64 AND source_archive_sha256 COLLATE Latin1_General_100_BIN2 NOT LIKE '%[^0-9a-f]%')
