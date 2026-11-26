@@ -1,43 +1,36 @@
 # Ember monthly EV sales
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **ev-registrations**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S02 · Catalogued.** Full original acquisition pending; no raw or SQL evidence claimed.
 
-- **Official source:** [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/)
-- **Original temporal grain:** Monthly; country coverage varies
-- **Role in the study:** BEV/PHEV sales and sales share as market adoption indicator.
+## Source and acquisition scope
 
-## What this directory contains
+- [Official dataset and CSV downloads](https://ember-energy.org/data/monthly-ev-sales-data/) · [tracker and CC BY 4.0 terms](https://ember-energy.org/data/ev-sales-tracker/) · [provider methodology (October 2026)](https://storage.googleapis.com/emb-prod-bkt-publicdata/public-downloads/transport/outputs/ember_ev_sales_methodology.pdf).
+- Dataset page checked 2026-11-26, last updated 2026-11-24: 56 countries plus EU and World; starts vary between 2005 and 2024. The methodology describes 57 countries plus aggregates and quarterly exceptions. Actual file coverage must be profiled.
+- Preserve all available periods, areas, drivetrains, flags, measures and grouping columns, not just 2019–2025 or IT/DE/FR/ES. Record provider vintage and raw SHA-256; do not infer historical first-release timestamps.
 
-| File / folder | Contents |
+| Original artifact | Scope |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| `monthly_ev_sales.csv` | Full registrations/sales series and published derived metrics |
+| `monthly_ev_fleet_impact.csv` | Companion latest-period estimates of EV fleet, electricity demand and oil displacement; retain separately from sales |
+| `ember_ev_sales_methodology.pdf` | Source definitions, national-provider notes, coverage and model assumptions |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+The companion file is part of this source acquisition, not an additional catalogued dataset or certified historical fleet series. Its normalized destination is subject to profiling.
 
-## Data fields and processing
-
-**Core fields:** country, month, BEV/PHEV powertrain, registrations and total registrations.
-
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
-
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
-
-## SQL mapping & provenance
+## Candidate SQL contract
 
 | Property | Mapping |
 | --- | --- |
 | Source ID | `ELECTRIC_MOBILITY__EV_REGISTRATIONS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.ev_registrations` — **candidate**, subject to S04 profiling |
-| Natural record key | source, country, month and powertrain |
-| Proposed fields | country, month, BEV/PHEV powertrain, registrations and total registrations. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+| Sales target | `wds.ev_registrations` (candidate; shared with UNRAE/IEA only where semantics match) |
+| Proposed identity | Source + snapshot + original area code/type + frequency + observation period + vehicle scope + drivetrain + measure definition |
+| Measures | Counts, shares, YoY, YTD, rolling measures; preserve reported precision, nulls and original field identity |
+| Companion estimates | Separate fact grain and units; never merge current fleet stock with new registration flows |
+| Deployment | Not verified; [ER](../../database/ER.md) |
 
-Different sources may share this table while retaining their original metric definitions and source IDs.
+Keep provider aggregate categories and individual drivetrains distinct. Do not mix monthly and quarterly data, add region totals to members, or treat reported zeros as independently observed zeros. World sales and fleet-impact estimates must remain distinguishable from national observed data.
 
-## Integration
+## Next gate
 
-BEV/PHEV sales and sales share as market adoption indicator. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+Acquire original CSVs and PDF from provider; verify headers, dates, source hashes and licensing; profile actual geographic/frequency coverage and national measurement exceptions. Compare aggregate identities and reported shares at source precision; reconcile with independent national releases. Then design physical SQL, normalize, execute real SQL Server 2022 and certify the documented acquired scope. See [discrepancies](DISCREPANCIES.md).
