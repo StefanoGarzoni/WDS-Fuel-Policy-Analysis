@@ -1,0 +1,52 @@
+-- Source-native report cells; no overwrite of vintage, scope, or printed token.
+IF OBJECT_ID(N'wds.unrae_report_snapshots',N'U') IS NULL
+CREATE TABLE wds.unrae_report_snapshots (
+ source_id VARCHAR(64) NOT NULL,
+ snapshot_sha256 CHAR(64) NOT NULL,
+ archive_sha256 CHAR(64) NOT NULL,
+ archive_name NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ member_path NVARCHAR(160) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ url NVARCHAR(1000) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ published_date DATE NULL,
+ retrieved_at VARCHAR(40) COLLATE Latin1_General_100_BIN2 NULL,
+ publication_date_status VARCHAR(40) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ CONSTRAINT PK_wds_unrae_report_snapshots PRIMARY KEY(source_id,snapshot_sha256),
+ CONSTRAINT FK_wds_unrae_report_snapshots FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256),
+ CONSTRAINT CK_wds_unrae_publication_date CHECK((publication_date_status='official_article_unique' AND published_date IS NOT NULL) OR (publication_date_status IN ('not_verified','conflicting_article_dates') AND published_date IS NULL)),
+ CONSTRAINT CK_wds_unrae_archive_sha CHECK(LEN(archive_sha256)=64 AND archive_sha256 COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%')
+);
+IF OBJECT_ID(N'wds.unrae_registration_observations',N'U') IS NULL
+CREATE TABLE wds.unrae_registration_observations (
+ source_id VARCHAR(64) NOT NULL,
+ source_snapshot_sha256 CHAR(64) NOT NULL,
+ cell_id CHAR(64) NOT NULL,
+ family VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ page INT NOT NULL,
+ table_key VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ row_no INT NOT NULL,
+ column_no INT NOT NULL,
+ geo CHAR(2) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ market_scope VARCHAR(40) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ source_heading NVARCHAR(255) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ label NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ role VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ parent_label NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NULL,
+ metric VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ period_start DATE NOT NULL,
+ period_end DATE NOT NULL,
+ report_month DATE NULL,
+ report_year INT NOT NULL,
+ comparison_year INT NULL,
+ original_token NVARCHAR(64) COLLATE Latin1_General_100_BIN2 NULL,
+ cell_state VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL,
+ value DECIMAL(19,4) NULL,
+ bbox VARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL,
+ quality_flag VARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL,
+ CONSTRAINT PK_wds_unrae_registration_observations PRIMARY KEY(source_id,cell_id),
+ CONSTRAINT UQ_wds_unrae_physical_cell UNIQUE(source_id,source_snapshot_sha256,page,table_key,row_no,column_no),
+ CONSTRAINT FK_wds_unrae_observation_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256),
+ CONSTRAINT CK_wds_unrae_cell CHECK(page>=1 AND row_no>=1 AND column_no>=1 AND geo='IT' AND period_start<=period_end),
+ CONSTRAINT CK_wds_unrae_cell_state CHECK((cell_state='numeric' AND value IS NOT NULL AND original_token IS NOT NULL AND bbox IS NOT NULL) OR (cell_state='blank' AND value IS NULL AND original_token IS NULL AND bbox IS NULL) OR (cell_state IN ('dash','source_error') AND value IS NULL AND original_token IS NOT NULL AND bbox IS NOT NULL)),
+ CONSTRAINT CK_wds_unrae_count CHECK(metric NOT LIKE '%[_]count' OR value IS NULL OR (value>=0 AND value=FLOOR(value))),
+ CONSTRAINT CK_wds_unrae_report_month CHECK((family IN ('indexed','legacy') AND report_month IS NOT NULL AND DAY(report_month)=1 AND YEAR(report_month)=report_year) OR (family IN ('annual','historical') AND report_month IS NULL))
+);

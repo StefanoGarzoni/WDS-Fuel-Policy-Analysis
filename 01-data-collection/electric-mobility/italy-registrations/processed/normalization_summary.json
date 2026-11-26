@@ -1,0 +1,96 @@
+{
+  "archive_pdf_pages": 3715,
+  "archive_unique_pdfs": 221,
+  "archives": {
+    "WDS_UNRAE_20261126_153548.zip": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+    "WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27",
+    "WDS_UNRAE_LEGACY_20261126_162522.zip": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1",
+    "WDS_UNRAE_RECOVERY_20261126_160507.zip": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a"
+  },
+  "checks": {
+    "annual_share_no_counterpart": 80,
+    "annual_share_pct_mismatch": 3822,
+    "change_pct_mismatch": 7163,
+    "historical_share_pct_mismatch": 468,
+    "market_total_complete": 1092,
+    "market_total_partial": 26,
+    "share_pct_mismatch": 14760
+  },
+  "corrections": 0,
+  "ember_expected_exact_matches": 40,
+  "exception_counts": {
+    "annual_share_pct_mismatch": 31,
+    "change_pct_mismatch": 20,
+    "market_total_residual": 6,
+    "share_pct_mismatch": 222
+  },
+  "exports": {
+    "unrae_cells.csv": {
+      "rows": 50755,
+      "sha256": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8"
+    },
+    "unrae_snapshots.csv": {
+      "rows": 199,
+      "sha256": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f"
+    }
+  },
+  "historical_revision_groups": 70,
+  "legacy_missing_publications": 21,
+  "legacy_probe": {
+    "months_probed": 35,
+    "observed_months_including_comparisons": 25,
+    "publications_recovered": 14,
+    "unresolved": 21
+  },
+  "physical_review": {
+    "by_family": {
+      "annual": 8830,
+      "historical": 4130,
+      "indexed": 36675,
+      "legacy": 1120
+    },
+    "cells": 50755,
+    "checks": {
+      "blank_positions": 744,
+      "dash": 469,
+      "numeric": 49541,
+      "source_error": 1
+    },
+    "distinct_pdf_pages": 326,
+    "nonblank_token_matches": 50011,
+    "physical_word_reuse": 0,
+    "scope": "token and coordinate equality, not proof of all-table completeness or semantic label harmonization",
+    "unique_pdf_snapshots_used": 199
+  },
+  "publication_date_status": {
+    "not_verified": 22,
+    "official_article_unique": 177
+  },
+  "quality_flags": {
+    "annual_share_pct_mismatch": 31,
+    "change_pct_mismatch": 20,
+    "market_total_residual": 6,
+    "share_denominator_or_numerator_missing": 80,
+    "share_pct_mismatch": 222,
+    "source_error": 1,
+    "source_provisional": 26
+  },
+  "replay_same_csv_hashes": true,
+  "scope_counts": {
+    "annual_summary_as_reported": 8830,
+    "ex_rental": 14890,
+    "historical_market_as_reported": 4130,
+    "legacy_printed_market": 1120,
+    "whole_market_as_reported": 21785
+  },
+  "source_data_redistribution": "not authorized; local research copy only",
+  "source_scope": "frozen indexed monthly and bounded legacy reports, 18 annual summary and 18 historical tables; not exhaustive of all UNRAE publications",
+  "sql_server_executed": false,
+  "state_counts": {
+    "blank": 744,
+    "dash": 469,
+    "numeric": 49541,
+    "source_error": 1
+  },
+  "view_expected_rows": 464
+}
