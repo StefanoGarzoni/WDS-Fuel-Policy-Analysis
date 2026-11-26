@@ -1,43 +1,30 @@
 # UNRAE Italian registration reports
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **italy-registrations**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S02 · Catalogued (2026-11-26).** Acquisition runner prepared; original PDF census and rights review pending.
 
-- **Official source:** [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni)
-- **Original temporal grain:** Monthly
-- **Role in the study:** Italy registrations by powertrain and total market denominator.
+## Sources and scope
 
-## What this directory contains
-
-| File / folder | Contents |
+| Source | Intended scope |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [Historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) | Related monthly market structure publications, listed from December 2012; archive advertised 2000–2025 |
+| [Monthly registrations](https://www.unrae.it/dati-statistici/immatricolazioni/tag/2026) | Latest passenger-car market structure, through October 2026 |
+| [Annual summaries](https://www.unrae.it/pubblicazioni/sintesi-statistica) / [historical list](https://www.unrae.it/dati-statistici/dati-storici) | Annual powertrain tables, identified from 2000 |
+| [2013 Book](https://unrae.it/files/Book_UNRAE_2013_1.pdf) / [2025 Book](https://unrae.it/files/Book_UNRAE_2025_69a1881ec0b09.pdf) | Annual total market history identified from 1978; earlier availability remains open |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+All available original relevant periods and publication vintages; not just 2019–2025. Actual coverage awaits PDF profiling. No bulk machine-readable UNRAE archive verified. Public access is not an open redistribution license: review terms and permissions before publishing originals/derivatives.
 
-## Data fields and processing
+## Acquisition
 
-**Core fields:** Italy registration month, powertrain, unit count and total market.
+[acquire_unrae.py](acquire_unrae.py) discovers targeted article links from official indexes, downloads PDF attachments and retains HTML, URL, retrieval time, SHA-256, failures and month hints in a single ZIP. PDF hashes deduplicate physical files, not publication identities. It is an acquisition helper, not proof of complete coverage or normalization. Run outside Git:
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+```powershell
+python 01-data-collection/electric-mobility/italy-registrations/acquire_unrae.py --out "$HOME/Downloads/WDS_UNRAE_originals"
+```
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+## Candidate data model
 
-## SQL mapping & provenance
+Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`. Preserve original report SHA, printed row/column and publication date, vehicle scope, powertrain hierarchy, period and metric (month, YTD, annual, count, share, YoY). Keep original and prior-year/revised observations distinct; do not convert annual totals into monthly facts. Reuse `wds.ev_registrations` only for compatible facts after S04 profiling; other printed measures may need a source-specific evidence table. [ER](../../database/ER.md) · [source catalog](../../database/source_catalog.csv).
 
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.ev_registrations` — **candidate**, subject to S04 profiling |
-| Natural record key | source, Italy, month and powertrain |
-| Proposed fields | Italy registration month, powertrain, unit count and total market. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Different sources may share this table while retaining their original metric definitions and source IDs.
-
-## Integration
-
-Italy registrations by powertrain and total market denominator. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+Cross-check monthly and annual totals, reported shares, rounding and revisions, including [Ember Italy October 2026 discrepancy](../ev-registrations/DISCREPANCIES.md). No SQL evidence or deployment claimed. [Discrepancies](DISCREPANCIES.md).
