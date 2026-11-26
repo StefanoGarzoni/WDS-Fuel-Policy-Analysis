@@ -1,14 +1,11 @@
 # Discrepancy Register — electricity-prices
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+**Audit status: pending original acquisition.** The following are source-scope checks, not confirmed raw-data defects.
 
-| Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| ID | Issue / risk | Evidence / decision | Status |
+| --- | --- | --- | --- |
+| ELEC-001 | Historic methodology and consumption codes | [Eurostat methodology](https://ec.europa.eu/eurostat/cache/metadata/en/nrg_prc_e_sims.htm): method changes from 2007-S2. Keep old standard-consumer tariffs separate from new consumption bands. | Verify on raw data |
+| ELEC-002 | Historical coverage / companion dataset overlap | [nrg_pc_204](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) browser reports pre-2007 periods. Check original `nrg_pc_204` and historical `nrg_pc_204_h` availability; do not silently double-count or discard genuine series. | Open |
+| ELEC-003 | Missing cells, flags, currencies, tax treatments and units | Preserve exact original tokens and full dimensions; profile before defining physical schema. No correction without evidence. | Open |
 
-## Resolution protocol
-1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
-2. Distinguish **suspected** from **independently verified**; link dated primary evidence and record exact affected key and original value.
-3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
-4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
-5. Confirm the fix with a new quality report and regression test.
+Apply the [Phase 01 verification and correction policy](../../README.md). Raw files remain immutable.
