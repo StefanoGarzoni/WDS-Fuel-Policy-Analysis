@@ -35,3 +35,5 @@ A directly indexed [April 2011 report](https://unrae.it/files/apr11_strut_merc.p
 ## Bounded legacy probe
 
 Archive `WDS_UNRAE_LEGACY_20261126_162522.zip`, SHA-256 `0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1`; CRC and 14 PDF hashes/sizes verified. 83 attempts, 35 month hints, 14 valid single-page reports with correct printed month, 21 unresolved. 2009 comparison columns extend observations before the first recovered 2010 publication. Do not interpret unsuccessful filename probes as proof of missing publications. Total frozen corpus: 221 PDFs, 3,715 pages; selected extraction uses 199 PDFs, 326 pages. [Normalization review](NORMALIZATION_REVIEW.md).
+
+[Final gap and scope review](gap-recovery/README.md) distinguishes original publication gaps from missing observation months and records the excluded complementary PDFs. [S09 certificate](CERTIFICATION.md) covers the selected national tables only.

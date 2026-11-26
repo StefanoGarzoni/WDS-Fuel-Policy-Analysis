@@ -2,52 +2,32 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S05 source checks complete for the selected frozen corpus; S06 candidate locally reproduced (2026-11-26).** SQL execution, repository integration, historical scope/redistribution review and S09 pending.
+**S09 · Analysis Ready (2026-11-26), defined national-registration table scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
 
-## Sources and scope
+## Sources and coverage
 
-| Source | Intended scope |
+| Series | Frozen coverage |
 | --- | --- |
-| [Historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) | Related monthly market structure publications, listed from December 2012; archive advertised 2000–2025 |
-| [Monthly registrations](https://www.unrae.it/dati-statistici/immatricolazioni/tag/2026) | Latest passenger-car market structure, through October 2026 |
-| [Annual summaries](https://www.unrae.it/pubblicazioni/sintesi-statistica) / [historical list](https://www.unrae.it/dati-statistici/dati-storici) | Annual powertrain tables, identified from 2000 |
-| [2013 Book](https://unrae.it/files/Book_UNRAE_2013_1.pdf) / [2025 Book](https://unrae.it/files/Book_UNRAE_2025_69a1881ec0b09.pdf) | Annual total passenger-car market from 1928 in the 2025 statistical summary; 1943–1945 collectively missing. |
+| [Monthly market structure](https://www.unrae.it/dati-statistici/immatricolazioni) | 167 consecutive report months 2012-12–2026-10; 14 additional legacy reports, comparisons from 2009-03 |
+| [Annual summaries](https://www.unrae.it/pubblicazioni/sintesi-statistica) | 18 vintages, national monthly totals and annual powertrain counts/shares 2000–2025 |
+| Historical national market tables | 18 vintages, 1928–2025; grouped missing interval 1943–1945 |
 
-Preserve relevant original periods and publication vintages, not just 2019–2025. Frozen scope: 167 consecutive indexed monthly publications (2012-12–2026-10), 14 additional legacy reports (25 observation-month hints including comparison years), 18 annual-summary tables and 18 historical-market tables. No bulk machine-readable UNRAE archive verified. Public access is not an open redistribution license: review terms and permissions before publishing originals/derivatives.
+[Official historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) · [Acquisition history](ACQUISITION_REVIEW.md). Four owner-acquired original ZIPs (221 PDFs, 3,715 pages) pinned by SHA-256; 199 PDFs/326 pages contribute selected tables. 22 unused PDFs screened and classified as complementary; not a certificate of all UNRAE tables. Nine pre-index powertrain observation months remain missing in 2010–2012; publication dates unknown for 22 used PDFs. [Scope, limitations and recovery](gap-recovery/README.md).
 
-## Acquisition
+## Reproduction and files
 
-[acquire_unrae.py](acquire_unrae.py) discovers targeted article links from official indexes, downloads PDF attachments and retains HTML, URL, retrieval time, SHA-256, failures and month hints in a single ZIP. PDF hashes deduplicate physical files, not publication identities. It is an acquisition helper, not proof of complete coverage or normalization. Run outside Git:
-
-```powershell
-python 01-data-collection/electric-mobility/italy-registrations/acquire_unrae.py --out "$HOME/Downloads/WDS_UNRAE_originals"
-```
-
-## Acquisition evidence and recovery
-
-Base archive `WDS_UNRAE_20261126_153548.zip`: SHA-256 `d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f`; ZIP CRC and all 406 manifest references verified. 192 unique PDFs, 3,547 pages; 153/167 monthly publication hints have an acquired document with a detectable powertrain section. This is not a completed cell census. [Acquisition review](ACQUISITION_REVIEW.md).
-
-[recover_unrae.py](recover_unrae.py) retries failed article URLs with Unicode path encoding, adds official January–September 2026 article references and the 2023 annual report PDF, archives a separate recovery bundle, and references existing PDF hashes instead of duplicating their bytes. Originals remain local; no redistribution authorization established.
-
-First recovery ZIP verified: SHA-256 `bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a`, 31 manifest references, 8 new unique PDFs. Seven monthly publication hints recovered (2012-12–2013-04, 2026-01 and 2026-09); 2023 annual report also recovered. Document-level coverage after first recovery was 160/167 months. [recover_unrae_mobile_pdfs.py](recover_unrae_mobile_pdfs.py) retries the seven remaining official mobile PDF paths via the main and apex hosts, based on the frozen recovery manifest. Main-host retry succeeded for all seven.
-
-Final recovery SHA-256 `3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27`: 7 new PDFs; all three archives verified, 207 distinct PDFs, 3,701 pages, 444 manifest references. All 167 indexed monthly publication hints (2012-12–2026-10) have a powertrain section. [Profiling review](PROFILING_REVIEW.md) records preliminary monthly and annual extraction and Ember reconciliation.
-
-An [April 2011 official PDF](https://unrae.it/files/apr11_strut_merc.pdf) exists outside the indexed interval. [Legacy probe](recover_unrae_legacy.py) tests bounded filename candidates for 2010-01–2012-11; no earlier exhaustive coverage claim. The reviewer cannot fetch original PDFs (DNS). Keep downloaded originals local pending reuse-rights review.
-
-Legacy archive SHA-256 `0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1`: 14 verified single-page monthly reports; 21/35 filename-probed publication months unresolved, no absence claim. Across four archives: 221 PDFs, 3,715 pages. [Acquisition review](ACQUISITION_REVIEW.md).
-
-## Normalization and candidate SQL
-
-| Artifact / property | Status |
+| Artifact | Purpose |
 | --- | --- |
-| Source cells | 50,755: 49,541 numeric; 469 dashes; 744 blanks; 1 printed source error |
-| Provenance | 199 PDFs used, 326 pages; exact physical token checks 50,011; 177 verified article publication dates, 22 unknown |
-| Local exports | `unrae_cells.csv`, `unrae_snapshots.csv`; both reproduced with identical SHA-256 |
-| Source ID | `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS` |
-| Candidate tables | `wds.unrae_report_snapshots`, `wds.unrae_registration_observations` |
-| Candidate view | `wds.v_unrae_monthly_ev_counts` (464 expected source-aware rows; 40 exact Jan–Oct 2026 Ember matches) |
+| [acquire_unrae.py](acquire_unrae.py) / [recovery workspace](gap-recovery/README.md) | Original download, immutable manifests, targeted gaps |
+| [prepare_unrae.py](prepare_unrae.py) | Orchestrates [monthly profile](profile_unrae.py), [cells](unrae_cells.py), [annual](unrae_annual.py), [legacy](legacy_profile.py), [historical](historical_profile.py), [physical QA](check_source_cells.py); writes local CSVs |
+| [run_unrae_sql_local.py](run_unrae_sql_local.py) / [requirements](requirements-unrae.txt) | Real SQL Server 2022 loader, replay and integration tests |
+| [Normalization summary](processed/normalization_summary.json) / [SQL proof](processed/sql_integration_evidence.json) / [independent review](processed/s09_review.json) | Versioned aggregate evidence and export hashes |
+| [Discrepancies](DISCREPANCIES.md) / [normalization review](NORMALIZATION_REVIEW.md) | Source anomalies and exact decisions |
 
-Source-native long cells retain PDF/page/table/row/column, original token, nullable exact numeric, dates and comparison period, scope, parent/category hierarchy and quality flag. An explicit view projects only verified compatible labels for cross-provider analysis. Do not force PDF cells or revised YTD into Ember's wide table or collapse vintages. [ER](../../database/ER.md) · [source catalog](../../database/source_catalog.csv).
+From repository root, use Python 3.11 virtual environment and requirements; run `python 01-data-collection/electric-mobility/italy-registrations/run_unrae_sql_local.py --archives <base.zip> <recovery.zip> <final-recovery.zip> <legacy.zip> --out <new-local-directory>`. Archive names/order and hashes in [gap-recovery](gap-recovery/README.md). Docker Linux context, SQL Server 2022 Developer and ODBC 18 required for real SQL; `--preflight-only` for Python, `--use-normalized` for verified previous replay. Keep output outside Git. No open redistribution license established; originals and complete exports retained as local research copies, not committed. Code and aggregate evidence are versioned. No persistent deployment.
 
-[Normalization review](NORMALIZATION_REVIEW.md) records hashes, limitations and planned real SQL test. No source PDFs or complete derived CSVs committed while redistribution permission remains unverified; local originals and replay are required. The code-only handoff is not yet in the repository. No permanent database or S09 claim.
+## SQL and interpretation
+
+Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` and `wds.source_snapshots` reused. [035 source cells and report metadata](../../database/schema/035_unrae_registration_observations.sql), [036 exact-label view](../../database/schema/036_unrae_registration_views.sql), [ER](../../database/ER.md), [registry](../../database/source_catalog.csv).
+
+50,755 printed cell positions (49,541 numeric, 469 dash, 744 blank, 1 source error), 199 PDF metadata rows. Grain preserves PDF/page/table/row/column, metric, scope, time, original tokens and quality flags; no arbitrary correction, no collapsing revisions or overlapping categories. 464 view rows: restricted exact-label mapping only, not all earlier BEV/PHEV observations. 40 monthly Ember matches and 80 MASE retrospective pairs (certified CSVs in temporary SQL tables). Use report publication date for as-of analysis; unknown dates are not valid prospective evidence. Use compatible denominators and explicit vintage selection. Additional Book chart values, channel/model/territorial tables and other provider publications outside the selected national tables are not certified.

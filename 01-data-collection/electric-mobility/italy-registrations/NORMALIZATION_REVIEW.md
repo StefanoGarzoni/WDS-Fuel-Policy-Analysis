@@ -1,6 +1,6 @@
 # UNRAE selected-corpus normalization review — 2026-11-26
 
-**S06 local candidate.** Source checks and two extraction/normalization replays passed; real SQL and repository code integration pending.
+**Historical S06 checkpoint (superseded by [S09 certificate](CERTIFICATION.md)).** Source checks and two extraction/normalization replays passed; real SQL and repository code integration pending.
 
 | Family | Cells |
 | --- | ---: |
@@ -33,3 +33,5 @@ All four archive hashes pinned in [acquisition review](ACQUISITION_REVIEW.md). 5
 | unrae_snapshots.csv | 199 | `87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f` |
 
 Both hashes identical after second extraction and normalization replay. PyMuPDF 1.26.7. Code-only local handoff `WDS_UNRAE_S06_SQL_HANDOFF.zip`, SHA-256 `08430afc2dbed823897bdf43c8ac8701802282ade660e7fee9e4f62344e51955`. No raw or complete derived CSV included. Python preflight passed 50,755 cells / 199 snapshots / 464 expected view rows / 40 exact 2026 Ember matches. Candidate DDL preserves physical cell grain; compatible view restricts source labels. Real SQL Server 2022 test requires owner local Docker/ODBC 18 and the four original archives. Planned full-field equality, zero reimports, lineage, view equality, 2026 Ember and MASE comparisons, mutation rollback. Original archives and exports remain local pending reuse rights; no new CI or persistent DB. The code and aggregate evidence may be staged on a separate work branch after real SQL execution. No S09 claimed.
+
+R1 real SQL test subsequently passed; independent replay matched both frozen export hashes. See [certificate](CERTIFICATION.md) and [gap recovery](gap-recovery/README.md). The prior pending-test statements describe the historical checkpoint.

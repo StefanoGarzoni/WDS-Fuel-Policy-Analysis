@@ -1,0 +1,69 @@
+{
+  "status": "S09_defined_national_table_scope",
+  "review_date": "2026-11-26",
+  "candidate_commit": "4723e20f94ccbcec73030b629d939c3a98c57b0a",
+  "tested_base": "46c93c34e145afc729346f693e2577277bc8575b",
+  "owner_sql_evidence_blob": "c552cf93a04362e8711c65726360c02ad410718d",
+  "local_replay_hash_match": true,
+  "verified_exports": {
+    "unrae_cells.csv": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8",
+    "unrae_snapshots.csv": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f"
+  },
+  "archive_sha256": {
+    "WDS_UNRAE_20261126_153548.zip": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+    "WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27",
+    "WDS_UNRAE_LEGACY_20261126_162522.zip": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1",
+    "WDS_UNRAE_RECOVERY_20261126_160507.zip": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a"
+  },
+  "verified_script_sha256": {
+    "check_source_cells.py": "9f2c76413071f35da4ef061cc9ff8e2bfc142b9ccb887501a789901e11f3c085",
+    "historical_profile.py": "382a08ae690b8efd3c05fef1bcf8d14595ec48c1fc7786b6e94ef9814728b2d0",
+    "legacy_profile.py": "42297e59bf17b2d4d71c164ab4ade4e2998d8f59a9e3c3603eba889ee189ea97",
+    "prepare_unrae.py": "5c8e8cf81fa3a3312aad5b0de2c590dc7f1b1ee31614861e9cf81eb401d7db70",
+    "profile_unrae.py": "8efc4089bf530bc8bd14acc6daa99b3216c2a6140a59d6126989c99355bb7ad0",
+    "run_unrae_sql_local.py": "a187fd3f65257d96792b90bf1248c5a6adde2f909de43b66e4141ce669118892",
+    "unrae_annual.py": "e65e5f6b2d2adc98c26614bdbb3c400ed88553ac07437e26a6e1b6c53d62ed98",
+    "unrae_cells.py": "1fe16c663efcc02fbdcc01122a40fed57f1310e00ad14965ad929b7258e92e50"
+  },
+  "verified_ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "unrae_registration_observations.sql": "ef2289d8d6f7bd9a85b7860560fdc3e646e40a51e29ab6fd590780e39ad84a1a",
+    "unrae_registration_views.sql": "4e870c380c98cd1f8596c48e1e0b6306b3b85f09c602165b730a9f21dae3eff9"
+  },
+  "local_handoff_git_blob_match": true,
+  "canonical_ddl_byte_identical": true,
+  "owner_real_sql_reviewed": true,
+  "reviewer_sql_reexecuted": false,
+  "sql": {
+    "tables": {
+      "wds.unrae_registration_observations": {
+        "all_fields_verified_twice": true,
+        "first_load": 50755,
+        "second_load": 0
+      },
+      "wds.unrae_report_snapshots": {
+        "all_fields_verified_twice": true,
+        "first_load": 199,
+        "second_load": 0
+      }
+    },
+    "lineage_rows": 50755,
+    "view_rows": 464,
+    "ember_matches": 40,
+    "mase_pairs": 80,
+    "mutation_rollback": true
+  },
+  "scope": {
+    "acquired_pdfs": 221,
+    "used_pdfs": 199,
+    "unused_pdfs_screened": 22,
+    "unused_pages": 1178,
+    "selected_pages": 326,
+    "unresolved_publications": 21,
+    "unresolved_observation_months": 9,
+    "unknown_publication_dates": 22,
+    "supplementary_tables_certified": false,
+    "open_redistribution_license_verified": false
+  },
+  "persistent_database": false
+}

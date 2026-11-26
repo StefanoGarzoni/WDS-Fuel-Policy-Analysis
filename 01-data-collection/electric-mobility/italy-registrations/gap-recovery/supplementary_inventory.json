@@ -1,0 +1,53 @@
+{
+  "review_date": "2026-11-26",
+  "scope": "attachment filename and PDF text screening; charts and all additional table values not verified",
+  "acquired_pdfs": 221,
+  "used_pdfs": 199,
+  "unused_pdfs": 22,
+  "unused_pages": 1178,
+  "groups": {
+    "press": [
+      "91cead0d0783",
+      "a3c53c4e76dc",
+      "eac6f7b8801e",
+      "d4a72683fa67"
+    ],
+    "book": [
+      "60375892913b",
+      "806f142d1615",
+      "a839b295b19f",
+      "025111bcc26b",
+      "b36000046741",
+      "227b92e9d048",
+      "dd513b6349c8",
+      "c2287c2acb35",
+      "90416d2175bc",
+      "ee4241fe7d2e",
+      "ecd32674ed02",
+      "cf624f91f1c2",
+      "1c68bb732098",
+      "06fe8d535622",
+      "f9fb31918baa",
+      "fecbc8610fa2"
+    ],
+    "finance": [
+      "8a19f7d5cdd5"
+    ],
+    "combined_october_2026": [
+      "6dca7b668f65"
+    ]
+  },
+  "remaining_observation_months_2010_2012": [
+    "2010-01",
+    "2010-02",
+    "2010-06",
+    "2010-08",
+    "2010-09",
+    "2011-01",
+    "2011-07",
+    "2011-09",
+    "2011-11"
+  ],
+  "unresolved_publication_hints": 21,
+  "certified_scope": "selected national registration tables only"
+}

@@ -1,0 +1,23 @@
+# UNRAE historical gap recovery
+
+[Dataset](../README.md) · [Acquisition history](../ACQUISITION_REVIEW.md) · [Certificate](../CERTIFICATION.md).
+
+| Archive (local research copy, exact order for replay) | SHA-256 |
+| --- | --- |
+| `WDS_UNRAE_20261126_153548.zip` | `d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f` |
+| `WDS_UNRAE_RECOVERY_20261126_160507.zip` | `bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a` |
+| `WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip` | `3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27` |
+| `WDS_UNRAE_LEGACY_20261126_162522.zip` | `0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1` |
+
+## Recovery decisions
+
+- [Round 1](../recover_unrae.py): 5 Unicode URL failures, 2 2026 months and 2023 annual summary recovered.
+- [Round 2](../recover_unrae_mobile_pdfs.py): all 7 remaining mobile PDF paths recovered via official main host. 167/167 indexed months with tables.
+- [Legacy probe](../recover_unrae_legacy.py): 83 attempts, 14/35 reports recovered. 21 publication hints unresolved; no proof of nonexistence. Comparison columns and indexed reports provide numeric observations for 26/35 months in Jan 2010–Nov 2012. Nine actual powertrain observation gaps: 2010-01, 2010-02, 2010-06, 2010-08, 2010-09, 2011-01, 2011-07, 2011-09, 2011-11. A further targeted web search for early missing reports found no new verified original URL. Annual summaries supply national total monthly counts from 2000, not powertrain-specific monthly counts. Earlier periods remain unverified; 1943–1945 grouped historical missing interval preserved.
+- Scripts stay at their original source-directory paths so existing imports and replay commands remain valid; this workspace links them rather than duplicating code.
+
+## Remaining source scope
+
+22 unused PDFs (1,178 pages) screened by attachment filename and PDF text. See [inventory](supplementary_inventory.json) for hashes (unique 12-character prefixes within this corpus) and document families. Sixteen Book PDFs include overlapping annual series and additional charts/breakdowns (some image-only pages); four press reports contain context and selected counts; one finance release is outside national registration count scope; one combined October 2026 report contains market tables and model rankings, with the monthly totals already reconciled to the separately selected table. Not proof of exact duplicates or exhaustive extraction. Supplemental revisions/charts, finance, channel/model/geography, other vehicles, and undiscovered pre-index originals remain an extension, not S09-certified facts. Do not add graph-read values as exact observations without separate provenance and validation. No extra original URL confirmed for the nine gaps during final review.
+
+Originals and complete derived CSVs remain local because open reuse/redistribution terms have not been established; retain the four immutable ZIPs outside Downloads for repeatability. This workspace does not count as an additional dataset.

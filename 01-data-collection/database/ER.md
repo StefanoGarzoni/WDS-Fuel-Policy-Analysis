@@ -349,8 +349,8 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.ev_registrations` | Source vintage × area/type × frequency × source date × drivetrain; source-defined counts, shares, windows and group flags | Ember (IEA mapping candidate; UNRAE projected separately) | [032](schema/032_ev_registrations.sql), real SQL verified for Ember | 47,014 rows; full-field equality, zero reimports |
 | `wds.ev_fleet_impact` | Latest-area modelled fleet and annualized energy/oil displacement estimates, separate from observed stock | Ember | [033](schema/033_ev_fleet_impact.sql), real SQL verified | 61 original rows; all reference dates reconciled |
 | `wds.v_ember_monthly_ev_share` | Exact vintage/area/month pairing of EV aggregate and all-drivetrain denominator | Ember | [034](schema/034_ev_registrations_view.sql), real SQL verified | 6,355 view rows, 188 retrospective MASE CSV matches |
-| `wds.unrae_registration_observations` + `wds.unrae_report_snapshots` | Printed source cells by PDF vintage, page/table/row/column, metric, scope and period; original token, value, quality flags | UNRAE | Candidate DDL in local S06 handoff, real SQL pending | 50,755 cells / 199 source PDFs reproduced locally; [review](../electric-mobility/italy-registrations/NORMALIZATION_REVIEW.md) |
-| `wds.v_unrae_monthly_ev_counts` | Source-aware compatible current-month BEV/PHEV/EV/market totals, no vintage collapse | UNRAE | Candidate view | 464 expected rows; 40 2026 Ember exact matches in Python preflight |
+| `wds.unrae_registration_observations` + `wds.unrae_report_snapshots` | Printed source cells by PDF vintage, page/table/row/column, metric, scope and period; original token, nullable value, quality flags | UNRAE | [035](schema/035_unrae_registration_observations.sql), real SQL Server 2022 verified | 50,755 cells / 199 source PDFs; full-field equality twice; [certificate](../electric-mobility/italy-registrations/CERTIFICATION.md) |
+| `wds.v_unrae_monthly_ev_counts` | Restricted exact-label projection of compatible current-month counts; no vintage collapse; not complete historical coverage | UNRAE | [036](schema/036_unrae_registration_views.sql), real SQL verified | 464 rows; 40 Ember and 80 MASE retrospective 2026 matches using certified CSVs in temporary SQL tables |
 | `wds.vehicle_fleet` | Observed circulating vehicle stock; not Ember's modelled impact snapshot | ACI, IEA | Candidate | Not verified |
 | `wds.charging_infrastructure` / `wds.charging_tariffs` / `wds.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
 | `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
@@ -549,3 +549,48 @@ erDiagram
 ```
 
 Unique original row in each table: (source_id, source_snapshot_sha256, source_row). Both FKs are composite. Remaining sales columns (YoY, shares and regional membership flags) are defined in 032. The two fact tables have distinct original snapshot hashes; latest-date validation uses the explicitly paired sales and impact vintages, not an unrestricted cross-vintage join. Quarterly source dates denote the last month, with derived quarter start; no monthly disaggregation. World is modelled; EU may carry forward small markets. Use source-specific scope and drivetrain definitions; future providers need separate semantic validation before sharing the table. The view and 188 MASE comparisons are retrospective (MASE certified CSV in temporary SQL table). Canonical migrations 032–034 are byte-identical copies of the tested source-local DDL; no persistent deployment.
+
+
+## Category 3 — UNRAE national registration tables (2026-11-26)
+
+[Certificate](../electric-mobility/italy-registrations/CERTIFICATION.md) · [Scope and gaps](../electric-mobility/italy-registrations/gap-recovery/README.md).
+
+```mermaid
+erDiagram
+    DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : source
+    SOURCE_SNAPSHOTS ||--o| UNRAE_REPORT_SNAPSHOTS : report_metadata
+    UNRAE_REPORT_SNAPSHOTS ||--o{ UNRAE_REGISTRATION_OBSERVATIONS : printed_cells
+    UNRAE_REPORT_SNAPSHOTS {
+        varchar source_id PK,FK
+        char snapshot_sha256 PK,FK
+        char archive_sha256
+        nvarchar archive_name
+        nvarchar member_path
+        nvarchar url
+        date published_date
+        varchar publication_date_status
+    }
+    UNRAE_REGISTRATION_OBSERVATIONS {
+        varchar source_id PK,FK
+        char cell_id PK
+        char source_snapshot_sha256 FK
+        int page
+        varchar table_key
+        int row_no
+        int column_no
+        char geo
+        varchar market_scope
+        nvarchar label
+        varchar role
+        nvarchar parent_label
+        varchar metric
+        date period_start
+        date period_end
+        nvarchar original_token
+        varchar cell_state
+        decimal value
+        varchar quality_flag
+    }
+```
+
+Composite FKs preserve source/snapshot identity; unique physical key (source_id, source_snapshot_sha256, page, table_key, row_no, column_no). Remaining columns in 035. Reuses common provenance instead of forcing report-cell/YTD/revision grain into Ember's wide registration table. View 036 projects exact compatible labels with binary collation; BEV and EV aggregate exact-label rows begin 2020-07, PHEV 2018-02. Earlier raw labels remain in observations and need semantic mapping before wider analysis. Retrospective joins only; 22 publication dates remain unknown. Canonical 035–036 are byte-identical to tested source-local DDL; no permanent deployment.
