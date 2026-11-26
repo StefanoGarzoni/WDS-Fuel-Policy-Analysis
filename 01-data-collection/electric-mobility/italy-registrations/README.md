@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S02 · Catalogued (2026-11-26).** Acquisition runner prepared; original PDF census and rights review pending.
+**S02 · Catalogued (2026-11-26).** S03 acquisition in progress: frozen base archive received and verified; targeted recovery and rights review pending.
 
 ## Sources and scope
 
@@ -22,6 +22,12 @@ All available original relevant periods and publication vintages; not just 2019�
 ```powershell
 python 01-data-collection/electric-mobility/italy-registrations/acquire_unrae.py --out "$HOME/Downloads/WDS_UNRAE_originals"
 ```
+
+## Acquisition evidence and recovery
+
+Base archive `WDS_UNRAE_20261126_153548.zip`: SHA-256 `d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f`; ZIP CRC and all 406 manifest references verified. 192 unique PDFs, 3,547 pages; 153/167 monthly publication hints have an acquired document with a detectable powertrain section. This is not a completed cell census. [Acquisition review](ACQUISITION_REVIEW.md).
+
+[recover_unrae.py](recover_unrae.py) retries failed article URLs with Unicode path encoding, adds official January–September 2026 article references and the 2023 annual report PDF, archives a separate recovery bundle, and references existing PDF hashes instead of duplicating their bytes. Originals remain local; no redistribution authorization established.
 
 ## Candidate data model
 
