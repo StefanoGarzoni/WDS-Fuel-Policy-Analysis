@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S03 · Acquired (indexed monthly scope); S04 profiling in progress (2026-11-26).** Earlier legacy discovery and rights review pending; no S06/S09 claim.
+**S05 source checks complete for the selected frozen corpus; S06 candidate locally reproduced (2026-11-26).** SQL execution, repository integration, historical scope/redistribution review and S09 pending.
 
 ## Sources and scope
 
@@ -13,7 +13,7 @@
 | [Annual summaries](https://www.unrae.it/pubblicazioni/sintesi-statistica) / [historical list](https://www.unrae.it/dati-statistici/dati-storici) | Annual powertrain tables, identified from 2000 |
 | [2013 Book](https://unrae.it/files/Book_UNRAE_2013_1.pdf) / [2025 Book](https://unrae.it/files/Book_UNRAE_2025_69a1881ec0b09.pdf) | Annual total passenger-car market from 1928 in the 2025 statistical summary; 1943–1945 collectively missing. |
 
-All available original relevant periods and publication vintages; not just 2019–2025. Actual coverage awaits PDF profiling. No bulk machine-readable UNRAE archive verified. Public access is not an open redistribution license: review terms and permissions before publishing originals/derivatives.
+Preserve relevant original periods and publication vintages, not just 2019–2025. Frozen scope: 167 consecutive indexed monthly publications (2012-12–2026-10), 14 additional legacy reports (25 observation-month hints including comparison years), 18 annual-summary tables and 18 historical-market tables. No bulk machine-readable UNRAE archive verified. Public access is not an open redistribution license: review terms and permissions before publishing originals/derivatives.
 
 ## Acquisition
 
@@ -35,8 +35,19 @@ Final recovery SHA-256 `3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d
 
 An [April 2011 official PDF](https://unrae.it/files/apr11_strut_merc.pdf) exists outside the indexed interval. [Legacy probe](recover_unrae_legacy.py) tests bounded filename candidates for 2010-01–2012-11; no earlier exhaustive coverage claim. The reviewer cannot fetch original PDFs (DNS). Keep downloaded originals local pending reuse-rights review.
 
-## Candidate data model
+Legacy archive SHA-256 `0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1`: 14 verified single-page monthly reports; 21/35 filename-probed publication months unresolved, no absence claim. Across four archives: 221 PDFs, 3,715 pages. [Acquisition review](ACQUISITION_REVIEW.md).
 
-Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`. Preserve original report SHA, printed row/column and publication date, vehicle scope, powertrain hierarchy, period and metric (month, YTD, annual, count, share, YoY). Keep original and prior-year/revised observations distinct; do not convert annual totals into monthly facts. Reuse `wds.ev_registrations` only for compatible facts after S04 profiling; other printed measures may need a source-specific evidence table. [ER](../../database/ER.md) · [source catalog](../../database/source_catalog.csv).
+## Normalization and candidate SQL
 
-Cross-check monthly and annual totals, reported shares, rounding and revisions, including [Ember Italy October 2026 discrepancy](../ev-registrations/DISCREPANCIES.md). No SQL evidence or deployment claimed. [Discrepancies](DISCREPANCIES.md).
+| Artifact / property | Status |
+| --- | --- |
+| Source cells | 50,755: 49,541 numeric; 469 dashes; 744 blanks; 1 printed source error |
+| Provenance | 199 PDFs used, 326 pages; exact physical token checks 50,011; 177 verified article publication dates, 22 unknown |
+| Local exports | `unrae_cells.csv`, `unrae_snapshots.csv`; both reproduced with identical SHA-256 |
+| Source ID | `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS` |
+| Candidate tables | `wds.unrae_report_snapshots`, `wds.unrae_registration_observations` |
+| Candidate view | `wds.v_unrae_monthly_ev_counts` (464 expected source-aware rows; 40 exact Jan–Oct 2026 Ember matches) |
+
+Source-native long cells retain PDF/page/table/row/column, original token, nullable exact numeric, dates and comparison period, scope, parent/category hierarchy and quality flag. An explicit view projects only verified compatible labels for cross-provider analysis. Do not force PDF cells or revised YTD into Ember's wide table or collapse vintages. [ER](../../database/ER.md) · [source catalog](../../database/source_catalog.csv).
+
+[Normalization review](NORMALIZATION_REVIEW.md) records hashes, limitations and planned real SQL test. No source PDFs or complete derived CSVs committed while redistribution permission remains unverified; local originals and replay are required. The code-only handoff is not yet in the repository. No permanent database or S09 claim.

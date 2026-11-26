@@ -17,3 +17,5 @@
 Source estimates are not certified as physical measurements. External comparison limited to reviewed UNRAE report, not all national source files. PDF screenshot service was unavailable; comparison used extracted table text.
 
 [Certification and SQL gate results](CERTIFICATION.md). EV-008 remains a documented cross-source discrepancy, not an unresolved ingestion error.
+
+**EV-008 follow-up (2026-11-26):** [UNRAE profiling/normalization review](../italy-registrations/NORMALIZATION_REVIEW.md) confirms 40/40 January–October 2026 monthly counts agree; Ember cumulatives equal the sum of original monthly releases, whereas UNRAE's current YTD figures differ following revisions. Administrative origin unknown; retain both vintages, no source-value correction.

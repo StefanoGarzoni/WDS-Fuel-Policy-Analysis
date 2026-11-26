@@ -1,6 +1,6 @@
 # UNRAE profiling review — 2026-11-26
 
-**S04 in progress.** Candidate extraction, not certified normalized output.
+**Historical S04 checkpoint.** Superseded for selected-corpus normalization by [NORMALIZATION_REVIEW.md](NORMALIZATION_REVIEW.md); original profiling results retained below.
 
 ## Indexed monthly corpus
 
@@ -33,3 +33,5 @@ Jan–Oct 2026: all 40 monthly counts match (BEV, PHEV, EV aggregate, total mark
 Local preliminary scripts and QA reports archived as `WDS_UNRAE_S04_WORKING.zip`, SHA-256 `e4f72bf1498592944067b5b7449d929ece4655e3b55875d6cbf01faa9a51fa9f`. Package contains replay scripts and QA, no original PDFs or complete extracted tables. Local Python replay of monthly and annual extraction passed. Repository publication of final extraction code, schema, normalized facts and reproducible SQL evidence pending. Originals remain local pending rights review. No persistent database; no SQL test executed.
 
 Next: [legacy probe](recover_unrae_legacy.py), source-cell review, historical series extraction, source-specific evidence fact design and compatible analytical views.
+
+Follow-up: [Normalization review](NORMALIZATION_REVIEW.md) records completed legacy and historical extraction, exact token review and reproduced local exports; SQL gate remains pending.

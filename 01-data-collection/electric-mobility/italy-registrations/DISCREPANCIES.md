@@ -1,6 +1,6 @@
 # Discrepancy Register — italy-registrations
 
-**Indexed S03 verified; S04 extraction review and earlier legacy discovery open.**
+**S05 checks complete for the selected frozen corpus; S06 candidate replayed locally.** Historical coverage, source interpretation and redistribution limits remain explicit.
 
 | ID | Risk / observed discrepancy | Decision |
 | --- | --- | --- |
@@ -11,8 +11,9 @@
 | UNRAE-003 | Powertrain definitions and nested categories evolve | Retain printed categories, distinguish parent from child and map only verified definitions. |
 | UNRAE-004 | Ember October 2026 monthly values match UNRAE; Jan–Oct cumulative differences remain | [Ember EV-008](../ev-registrations/DISCREPANCIES.md); 40/40 monthly counts agree (Jan–Oct, BEV/PHEV/EV/total); Ember YTD equals sum of original monthly counts; UNRAE revises YTD. Administrative cause not established; preserve both. |
 | UNRAE-005 | PDF extraction/layout, missing cells and rounding | Validate printed cell provenance, table structure and arithmetic; no guessed values. |
-| UNRAE-009 | 222 share and 4 YoY rounding discrepancies in candidate monthly extraction; one printed #DIV/0!; blanks and dashes | Review original cells and precision, retain source tokens; no invented replacements. [Profiling review](PROFILING_REVIEW.md). |
-| UNRAE-010 | April 2011 report outside main historical index | Bounded [legacy probe](recover_unrae_legacy.py); missing earlier documents remain unknown, no fabricated data. |
+| UNRAE-009 | 222 monthly share, 20 monthly change and 31 annual share arithmetic exceptions; 6 one-unit legacy market-total residuals; 80 shares without usable counterpart; one printed #DIV/0! | Preserve exact reported tokens, flag each affected cell (no correction). Use count-based metrics and explicit vintage/denominator choices when deriving shares. [Normalization review](NORMALIZATION_REVIEW.md). |
+| UNRAE-010 | Legacy probe: 14/35 original monthly publications recovered, 21 not located; February 2012 reverses current/prior column order | All 14 printed headings and geometry verified; year-order-aware parser, no guessed values. Prior-year columns provide observations for 25 distinct months from 2009-03. Unsuccessful probes do not establish nonexistence. |
+| UNRAE-011 | Historical annual tables contain revisions (70 core year/metric groups with more than one numeric value); 1943–1945 printed as one missing interval; source publication dates unknown for 22 used PDFs | Preserve all 18 vintage tables and grouped missing interval, not three invented observations. Do not infer publication dates or prospective availability. |
 | UNRAE-006 | Public documents carry copyright; reuse rights not yet verified | Retain research copies locally; review permissions before repository distribution. |
 
 [Official historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) · [Phase 01 policy](../../README.md).
