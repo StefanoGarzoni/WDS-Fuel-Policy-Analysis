@@ -1,43 +1,25 @@
 # ACI Italian vehicle fleet
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **aci-fleet**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S02 · Catalogued (2026-11-26).** Official indexes reviewed, acquisition runner prepared and locally self-tested; binary source acquisition pending.
 
-- **Official source:** [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/)
-- **Original temporal grain:** Annual / province
-- **Role in the study:** EV fleet stock and vehicle emission classes by geography.
-
-## What this directory contains
-
-| File / folder | Contents |
+| Source | Discovery scope |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) | 24 stock archives indexed (reference years 2002–2025), latest user-based stock separately; first registrations, deregistrations and methodological notes for reconciliation |
+| [Annuario Statistico](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/annuario-statistico/) | 20 chapter-3 spreadsheet editions (2007–2026), supporting chapters 2 and 4 and methodological notes; release year differs from observation year |
+| [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | Seven recent archives each of Annuario and Autoritratto; explicit CC BY 4.0 for this section |
+| [Open Parco Veicoli](https://opv.aci.it/WEBDMCircolante/) | Interactive stock tables from 2015; [definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) archived; no cube export yet |
+| [Historical recovery](gap-recovery/README.md) | Earlier official ACI series to locate, ISPRA candidate for cross-check |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+Index counts are discovery baselines, not a verified year-by-variable census. No claim of exhaustive 1970–present coverage.
 
-## Data fields and processing
+## Acquisition
 
-**Core fields:** year, region/province, fuel type/Euro class and registered vehicle stock.
+[acquire_aci.py](acquire_aci.py) saves official HTML and original attachments by SHA-256, with URL, retrieval date, HTTP metadata, content checks, failures and discovery count comparison. ZIP/XLSX/ODS CRC verified; RAR/OLE/PDF signatures are preliminary (full member/workbook checks after acquisition). Source originals stay immutable. Python 3.11+ standard library only. Run outside Git: `python 01-data-collection/electric-mobility/aci-fleet/acquire_aci.py --out <new-local-directory>`. The reviewer cannot fetch binaries (DNS and alternate download failure); owner acquisition required. Live index parser not yet tested. See [discrepancies](DISCREPANCIES.md).
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+## Candidate integration
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+Source ID `ELECTRIC_MOBILITY__ACI_FLEET`; reuse `wds.vehicle_fleet` (existing logical candidate) and common provenance; [ER](../../database/ER.md), [source catalog](../../database/source_catalog.csv). Stock at 31 December from PRA, not observed road usage or registration flows. Preserve source vintage, observation date, territory level/code/label, category, original drivetrain and Euro classes, tabulation dimensions (age, technical classes), ownership/user basis, measure/unit and physical sheet/cell identity. Separate overlapping totals and marginal tables; never invent joint distributions. Scope and DDL await S04 profiling; no SQL run or deployment.
 
-## SQL mapping & provenance
-
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__ACI_FLEET` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.vehicle_fleet` — **candidate**, subject to S04 profiling |
-| Natural record key | source, territory, year and fuel/emissions class |
-| Proposed fields | year, region/province, fuel type/Euro class and registered vehicle stock. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Different sources may share this table while retaining their original metric definitions and source IDs.
-
-## Integration
-
-EV fleet stock and vehicle emission classes by geography. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+Use first registrations/deregistrations as supporting flow evidence, not interchangeable with stock or UNRAE new-car counts. Separate original stock from Ember modelled estimates. Historical source recovery and full licensing review before publication.

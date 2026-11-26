@@ -1,14 +1,16 @@
-# Discrepancy Register — aci-fleet
+# Discrepancy register — aci-fleet
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+**S02 discovery; source profiling pending.** No verified data corrections.
 
-| Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| ID | Risk / known methodological issue | Decision |
+| --- | --- | --- |
+| ACI-001 | Indexed Autoritratto starts 2002; older references exist, Annuario historical coverage may be intermittent | Census actual sheet/year/dimension coverage and pursue [gap recovery](gap-recovery/README.md). |
+| ACI-002 | PRA administrative year-end stock excludes deregistered, recorded stolen/lost and confiscated vehicles; not measured road use | Preserve stock definition and compare only compatible denominators. |
+| ACI-003 | Euro 5/6 subclasses from 2024 | Preserve original category labels and hierarchy, map only verified equivalence. |
+| ACI-004 | New user-based stock in edition 2026 differs from owner-based geography | Explicit population/geography basis; no double counting. |
+| ACI-005 | Annual edition labels, observations, revised aggregates and overlapping publications differ | Preserve vintage and dates; exact source reconciliation before corrections. |
+| ACI-006 | RAR/XLS/ODS/XLSX and potentially different table layouts, null/zero conventions | Verify member integrity, sheet structure, physical cell provenance and source totals. |
+| ACI-007 | Open Data section CC BY 4.0; separate historical/publication rights to verify | Preserve license evidence and attribution per source. |
+| ACI-008 | Direct binary download unavailable to reviewer | Owner acquisition helper; no source-file QA or coverage claim before receipt. |
 
-## Resolution protocol
-1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
-2. Distinguish **suspected** from **independently verified**; link dated primary evidence and record exact affected key and original value.
-3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
-4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
-5. Confirm the fix with a new quality report and regression test.
+[Definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).
