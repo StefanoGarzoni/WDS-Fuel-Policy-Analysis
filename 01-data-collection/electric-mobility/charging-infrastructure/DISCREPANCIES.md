@@ -1,6 +1,6 @@
 # Discrepancy register — charging-infrastructure
 
-**S02 discovery; no data-level QA yet.**
+**S03 partial acquisition; preliminary source inspection only.**
 
 | ID | Known risk / evidence | Decision |
 | --- | --- | --- |
@@ -14,5 +14,9 @@
 | EAFO-008 | AFIR tracker mixes fleet and infrastructure reference periods and target values | Preserve actual/target and separate time basis. |
 
 | EAFO-009 | First owner capture stopped before navigation: Playwright 1.65.2 AttributeError on builtin response callback | R1 normal Python callback with stable identity for registration/removal; original failure reproduced and synthetic event lifecycle tested with local Chromium/Playwright 1.57.0. Live owner rerun pending; no original capture claimed. |
+
+| EAFO-010 | R1: 22 page navigation HTTP 429 errors, many empty rendered charts; 250/303 declared CSV URLs not acquired | Recover only missing official URLs serially, respect Retry-After, stop on persistent rate limit. Empty chart is not zero or source absence. |
+| EAFO-011 | Original CSV labels contain mojibake (e.g. â‰¤); runtime labels render ≤ | Preserve byte-exact original; validate reversible label decoding, not silent value changes. |
+| EAFO-012 | Latest Q4 2026/annual 2026 points may be partial; target page cites different fleet and infrastructure dates | Preserve precise reference labels and metadata. No completed-year inference. |
 
 [Infrastructure](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) · [FAQ](https://alternative-fuels-observatory.ec.europa.eu/general-information/frequently-asked-questions) · [HDV announcement](https://alternative-fuels-observatory.ec.europa.eu/general-information/news/new-public-hdv-recharging-infrastructure-data-now-live-eafo).

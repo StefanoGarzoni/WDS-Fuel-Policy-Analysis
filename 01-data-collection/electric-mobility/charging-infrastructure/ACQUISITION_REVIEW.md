@@ -1,0 +1,3 @@
+# EAFO acquisition review — 2026-11-27
+
+R1 archive `WDS_EAFO_20261127_140004.zip`, SHA-256 `3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56`, 2,191,137 bytes. CRC PASS, 221/221 manifest reference hash/size matches. Chrome fallback succeeded. 35/57 pages captured; 21/34 infrastructure pages; 22 navigation failures with HTTP 429; 40 reported failures including missing target links and Edge launch fallback. 220 rendered charts, 58 nonempty, 2,352 runtime points. 57 original HTTP data responses, 53 match 303 declared CSV URLs, four additional map files. Matched CSVs contain 864 data rows, 2,342 value positions, 449 blanks. Metadata PDF captured. Empty charts not evidence of absent data. [R2 recovery](gap-recovery/README.md).
