@@ -18,3 +18,9 @@ National fuel coverage extends to 1997 via an original ACI methodological note a
 ## 2026-11-27 historical recovery
 
 Recovery ZIP SHA-256 `412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1`: CRC PASS, 4/4 manifest attachments verified. Historical workbook SHA-256 `e77a067949048c422e4492dc3402eaeeb1e52c49a35823ac2f41deca6377dead`; metadata and catalogue acquired. Offline xlrd 2.0.2 wheel hash pinned and verified. Both historical stock sheets extracted (11,880 positions). Eight Annuario XLS editions 2007–2014, 233 sheets, now readable. Scoped national fuel matrices and Annuario regional counts extracted (17,907 positions). See [checkpoint](processed/historical_recovery_summary.json). Full technical/territorial stock scope not yet extracted.
+
+## Early comparison and territorial review — 2026-11-27
+
+`WDS_ACI_EARLY_COMPARISON_20261127_093221.zip`: SHA-256 `9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5`, CRC PASS; ISTAT PDF SHA-256 `035985f419d9383f2298d023a6763ce22b625ffe82e5b74f156c3f7bff0b0041`, 7,564,122 bytes / 99 PDF pages, manifest verified. MIT request failed TLS certificate verification. [Gap review](gap-recovery/README.md).
+
+[Territorial profile summary](processed/territorial_profile_summary.json): 134 standard-layout and five legacy COPERT sheets extracted; 476,242 numeric-containing rows, 5,342,085 selected value positions. This is a source-coordinate intermediate, not exhaustive sheet census or a final normalized fact table. Exact physical headings and source values retained; semantic row hierarchy and independent read-back QA still pending.

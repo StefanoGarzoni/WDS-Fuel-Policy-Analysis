@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-27",
+  "stage": "S04 source-coordinate intermediate; not final ETL",
+  "base_sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+  "early_comparison": {
+    "archive": "WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+    "sha256": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5",
+    "crc_pass": true,
+    "successful_manifest_references_verified": 1,
+    "failed_downloads": 1,
+    "mit_error": "CERTIFICATE_VERIFY_FAILED",
+    "istat": {
+      "pdf_sha256": "035985f419d9383f2298d023a6763ce22b625ffe82e5b74f156c3f7bff0b0041",
+      "bytes": 7564122,
+      "pdf_pages": 99,
+      "printed_page": 276,
+      "pdf_page": 90,
+      "table": "14.4",
+      "annual_rows": 56,
+      "decade_rows": 6,
+      "cells": 558,
+      "numeric": 548,
+      "dash": 10,
+      "checks": 124,
+      "residuals": [
+        {
+          "period": "1932",
+          "metric": "overall",
+          "delta": 11
+        },
+        {
+          "period": "1972",
+          "metric": "subtotal",
+          "delta": 1000
+        },
+        {
+          "period": "1976",
+          "metric": "overall",
+          "delta": -1000
+        },
+        {
+          "period": "1976",
+          "metric": "subtotal",
+          "delta": 1000
+        }
+      ],
+      "csv_sha256": "1458da1254b31aebd526126ae31acf65d0102b15a18f8f3f73b1d55d79fb3a11",
+      "basis": "tax_paid_as_reported",
+      "manual_visual_transcription": true,
+      "pra_gaps_closed": 0
+    }
+  },
+  "territorial": {
+    "sheets": 134,
+    "rows": 467950,
+    "numeric": 4093612,
+    "dash": 40569,
+    "blank": 1137144,
+    "row_sum_checks": 467950,
+    "partial_checks": 430507,
+    "residuals": [
+      {
+        "year": 2017,
+        "sheet": "AV per Area",
+        "row": 4,
+        "printed": 915945,
+        "components": 916003,
+        "delta": -58
+      }
+    ],
+    "national_total_candidates_matched": 133,
+    "national_candidate_unresolved": "2007 owner AV per regione",
+    "sha256": "6da1679c3f7eb81260f5bfa7a5d78bba3548a0dcf61d10ffbe2f1105030f94a4"
+  },
+  "legacy_copert": {
+    "sheets": 5,
+    "rows": 8292,
+    "numeric": 48082,
+    "dash": 4093,
+    "blank": 18585,
+    "row_sum_checks": 8292,
+    "partial_checks": 4489,
+    "residuals": [],
+    "sha256": "08e4965c3317b2755163e2d95577ba0f0615defe51317995c695bb8175f5f94e"
+  },
+  "combined": {
+    "sheets": 139,
+    "rows": 476242,
+    "cells": 5342085,
+    "numeric": 4141694,
+    "dash": 44662,
+    "blank": 1155729,
+    "row_sum_checks": 476242,
+    "partial_checks": 434996,
+    "residuals": 1
+  },
+  "limitations": [
+    "Source-coordinate extraction of numeric-containing rows, not proof of complete semantic cell census",
+    "2002 block hierarchy, historical geography and 2003 national pivot must be handled explicitly",
+    "Other vehicle COPERT, age/technical matrices, models, Annuario additional tables, ODS parity, independent replay pending",
+    "No SQL verification; source rights and separate ISTAT lineage pending"
+  ]
+}

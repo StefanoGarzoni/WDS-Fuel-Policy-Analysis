@@ -19,6 +19,11 @@
 | ACI-012 | Annuario 2008 TABIII05 B11: Liguria 1990 other fuels -48,827; other editions disagree | Preserve negative source value with negative_count state; exclude from valid stock analysis, no replacement. |
 | ACI-013 | Autoritratto 2023 national ALTRE total missing in XLSX and ODS; row residual 606,774 | Preserve blank. Component sum 606,774 is a separate derived candidate, not original. |
 | ACI-014 | Annuario 2008 TABIII03–06 absolute year 2007 vs index 2006; TABIII07 in 2010–2012 has narrower index years | Extract absolute count columns using their own headers; record index differences, indices outside current scope. |
-| ACI-015 | Six gaps in 1970–1977 historical workbook | ISTAT tax-paid vehicle series located; different population definition, do not silently splice PRA stock. |
+| ACI-015 | Six gaps in 1970–1977 historical workbook | ISTAT tax-paid vehicle series acquired; all six years present, different population definition; do not splice PRA stock. |
+
+| ACI-016 | COPERT 2017 AV per Area row 4, North-West petrol 1401–2000 cc: printed total 915,945; component sum 916,003 | Preserve original values and flag residual -58; compare alternative tables before any correction. |
+| ACI-017 | ISTAT table 14.4: four residuals after visual transcription review (1932 overall +11, 1972 subtotal +1000, 1976 overall -1000 and subtotal +1000) | Preserve source values, no inference of corrected counts; overall arithmetic pattern includes trailers through 1950 and excludes them from 1951; this is an observed reconciliation pattern, not a confirmed methodology change. |
+| ACI-018 | Pre-2005 COPERT layouts, 2003 only national pivot, 2007 regional national-total candidate not found by exact label; early municipal labels not always unique | Retain physical source rows and heading context, do not assign unverified territory keys, separate aggregate/detail and owner/user basis. |
+| ACI-019 | MIT original PDF failed certificate verification in owner downloader | Preserve error, never disable TLS checks; official online table used as comparison only, no claimed frozen original or extracted data. |
 
 [OPV definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).
