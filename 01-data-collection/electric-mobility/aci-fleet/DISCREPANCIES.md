@@ -9,10 +9,16 @@
 | ACI-003 | Euro 5/6 subclasses from 2024; fuel classification evolves | Retain source labels; do not split combined electric/hybrid (2013–2018) or generic hybrid into BEV/PHEV/HEV without evidence. |
 | ACI-004 | 2025 user-based stock differs from owner-based geography | Separate basis and no double counting. |
 | ACI-005 | Release years vs observation years; revisions/overlapping tables | Preserve original vintages and publication evidence. |
-| ACI-006 | Seven old Annuario XLS and one ancillary ANFIA XLS failed FreeXL; nine national fuel-row totals unavailable through that reader | Alternate XLS reader before declaring missing; no formula recalculation silently substituted. |
-| ACI-007 | Open Data CC BY 4.0; ACI transparency metadata states CC BY 3.0 for Autoritratto | Archive metadata and record applicability/attribution per publication. |
-| ACI-008 | Binary acquisition blocked in reviewer environment | Indexed owner archive verified: 232/232 attachments. Targeted historical recovery remains open. |
-| ACI-009 | 2006 methodological note, p.7 table 3: 2002, 2003, 2004 printed totals below component sums by 9,302, 8,373, 8,553 respectively (exact ALTRO values) | Preserve source totals and flag; compare other editions, no silent replacement. |
+| ACI-006 | Seven old Annuario XLS and one ancillary ANFIA XLS failed FreeXL; nine national fuel-row totals unavailable through that reader | xlrd opens all eight historical Annuario chapter-3 editions; national fuel tables extracted; ancillary ANFIA not yet retested. No formula recalculation substituted. |
+| ACI-007 | Open Data CC BY 4.0; ACI transparency metadata states CC BY 3.0 for Autoritratto and Annuario | Archive metadata and record applicability/attribution per publication. |
+| ACI-008 | Binary acquisition blocked in reviewer environment | Indexed owner archive verified: 232/232 attachments. Historical recovery archive verified 4/4; external comparison PDFs still pending. |
+| ACI-009 | 2006 methodological note, p.7 table 3: 2002, 2003, 2004 printed totals below component sums by 9,302, 8,373, 8,553 respectively (exact ALTRO values) | Owner matrices and historical national totals agree; MIT CNIT 2004 table II.1.2 independently corroborates 33,706,153 / 34,310,446 / 33,973,147. Preserve discordant note totals, prefer reconciled matrix totals for national counts. |
 | ACI-010 | Trailers/semitrailers under 3.5t excluded since 2009 | Preserve break in definition; no assumption that stock changes equal net flows. |
+
+| ACI-011 | Historical workbook: six territorial residuals in Friuli Venezia Giulia in 1927, 1933, 1938 | Source note includes Fiume, Pola and Zara in regional totals; retain historical boundaries and residuals. |
+| ACI-012 | Annuario 2008 TABIII05 B11: Liguria 1990 other fuels -48,827; other editions disagree | Preserve negative source value with negative_count state; exclude from valid stock analysis, no replacement. |
+| ACI-013 | Autoritratto 2023 national ALTRE total missing in XLSX and ODS; row residual 606,774 | Preserve blank. Component sum 606,774 is a separate derived candidate, not original. |
+| ACI-014 | Annuario 2008 TABIII03–06 absolute year 2007 vs index 2006; TABIII07 in 2010–2012 has narrower index years | Extract absolute count columns using their own headers; record index differences, indices outside current scope. |
+| ACI-015 | Six gaps in 1970–1977 historical workbook | ISTAT tax-paid vehicle series located; different population definition, do not silently splice PRA stock. |
 
 [OPV definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).

@@ -14,3 +14,7 @@
 Preliminary scripts [aci_profile.py](aci_profile.py) and [aci_inventory.py](aci_inventory.py) were run locally on Linux. First 10 rows only; ODS names only. Nested ODS archive data, seven historical Annuario XLS readers and one ancillary ANFIA XLS need further profiling. No complete observation census. All 232 original attachments remain local, with exact manifest and checksums; upload/redistribution review pending.
 
 National fuel coverage extends to 1997 via an original ACI methodological note already acquired, not an inferred time series. See [historical recovery](gap-recovery/README.md) and [discrepancies](DISCREPANCIES.md).
+
+## 2026-11-27 historical recovery
+
+Recovery ZIP SHA-256 `412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1`: CRC PASS, 4/4 manifest attachments verified. Historical workbook SHA-256 `e77a067949048c422e4492dc3402eaeeb1e52c49a35823ac2f41deca6377dead`; metadata and catalogue acquired. Offline xlrd 2.0.2 wheel hash pinned and verified. Both historical stock sheets extracted (11,880 positions). Eight Annuario XLS editions 2007–2014, 233 sheets, now readable. Scoped national fuel matrices and Annuario regional counts extracted (17,907 positions). See [checkpoint](processed/historical_recovery_summary.json). Full technical/territorial stock scope not yet extracted.

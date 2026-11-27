@@ -1,0 +1,56 @@
+{
+  "stage": "S04 partial extraction; not final normalization or SQL certification",
+  "date": "2026-11-27",
+  "base_sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+  "recovery": {
+    "archive": "WDS_ACI_HISTORICAL_20261127_091626.zip",
+    "sha256": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1",
+    "crc_pass": true,
+    "manifest_references_verified": 4
+  },
+  "historical": {
+    "cells": 11880,
+    "numeric": 10705,
+    "blank": 1175,
+    "year_count": 45,
+    "first_year": 1921,
+    "last_year": 2011,
+    "continuous_from": 1978,
+    "missing_1970_2011": [
+      1970,
+      1972,
+      1973,
+      1974,
+      1976,
+      1977
+    ],
+    "territorial_checks": 1890,
+    "partial_checks": 665,
+    "residuals": 6,
+    "csv_sha256": "b7bf1b2b58e4b52c774f4d34623a565c97b7a3285f1de0c326806fa8ae6da887"
+  },
+  "core": {
+    "cells": 17907,
+    "owner_national": 2162,
+    "annuario_regional": 15745,
+    "numeric": 17586,
+    "negative_count": 1,
+    "blank": 260,
+    "whitespace": 49,
+    "dash": 11,
+    "checks": 1179,
+    "partial_checks": 275,
+    "residuals": 1,
+    "index_header_differences": 7,
+    "csv_sha256": "a12f1ab8dcdfffbee9b248623758cf893046ea5219dab000845788a259644f48"
+  },
+  "early_annuario": {
+    "editions_opened": 8,
+    "sheets": 233,
+    "reader": "xlrd 2.0.2"
+  },
+  "cross_check": {
+    "national_total_2002_2011_exact_matches": 10
+  },
+  "sql_verified": false
+}
