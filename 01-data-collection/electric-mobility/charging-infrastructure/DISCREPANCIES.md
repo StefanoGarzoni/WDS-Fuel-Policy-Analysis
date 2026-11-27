@@ -1,14 +1,16 @@
-# Discrepancy Register — charging-infrastructure
+# Discrepancy register — charging-infrastructure
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+**S02 discovery; no data-level QA yet.**
 
-| Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| ID | Known risk / evidence | Decision |
+| --- | --- | --- |
+| EAFO-001 | Legacy estimated point counts through 2019 versus AFIR series from 2020 | Preserve methodology; do not splice without a documented bridge. |
+| EAFO-002 | Point, connector, station and pool are different units; AC/DC power classes differ | Retain source units and exact bounds; do not infer power totals from nominal classes. |
+| EAFO-003 | Historical graphs, current comparisons, EU aggregates and overlapping breakdowns may repeat observations | Preserve chart/vintage identity; resolve duplicates only after source reconciliation. |
+| EAFO-004 | HDV subset has location eligibility criterion (at least one point with theoretical output >=350 kW), shared LDV/HDV categories; historical HDV series not initially envisaged | Separate scope; no additive or historical assumption. |
+| EAFO-005 | Reference dates vary by page, country and dataset; webpage update label is not an observation period | Capture exact titles, reference text, source retrieval timestamp and revision; no automatic latest-month assumption. |
+| EAFO-006 | Eco-Movement and other third-party inputs; reuse rights unverified | Capture legal metadata and attribution; no blanket CC BY assertion for chart data. |
+| EAFO-007 | Browser-rendered charts; reviewer DNS failure and alternate binary fetch failure | Owner capture helper; live parser and chart availability pending. |
+| EAFO-008 | AFIR tracker mixes fleet and infrastructure reference periods and target values | Preserve actual/target and separate time basis. |
 
-## Resolution protocol
-1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
-2. Distinguish **suspected** from **independently verified**; link dated primary evidence and record exact affected key and original value.
-3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
-4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
-5. Confirm the fix with a new quality report and regression test.
+[Infrastructure](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) · [FAQ](https://alternative-fuels-observatory.ec.europa.eu/general-information/frequently-asked-questions) · [HDV announcement](https://alternative-fuels-observatory.ec.europa.eu/general-information/news/new-public-hdv-recharging-infrastructure-data-now-live-eafo).

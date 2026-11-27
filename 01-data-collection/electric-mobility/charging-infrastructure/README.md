@@ -1,43 +1,25 @@
-# EAFO charging point inventory
+# EAFO charging infrastructure
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **charging-infrastructure**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S02 · Catalogued (2026-11-27); S03 acquisition pending.** Official chart families and country index reviewed; browser acquisition helper self-tested locally, live site execution unverified.
 
-- **Official source:** [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure)
-- **Original temporal grain:** Time coverage varies
-- **Role in the study:** Public charging points and installed power, fast vs slow.
-
-## What this directory contains
-
-| File / folder | Contents |
+| Source | Discovery scope |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [Road country index](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road) | 33 individual countries (EU27 + six) and two aggregates; no inferred data coverage |
+| [Italy infrastructure](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) / [EU27](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/european-union-eu27/infrastructure) | Legacy estimated recharging points and growth through 2019; AFIR AC/DC points, growth and power classes from 2020; current HDV subset; H2/CNG/LNG/LPG and vehicle-to-point ratios |
+| [Country comparison](https://alternative-fuels-observatory.ec.europa.eu/node/40) / [extended comparison](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/eu27-uk-norway-iceland-switzerland-turkey-liechtenstein) | Cross-sectional indicators, overlapping series to reconcile |
+| [AFIR target tracker](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/target-tracker) | Actual vs required public power output; reference periods for fleet and infrastructure differ; policy targets distinct from observations |
+| [Metadata](https://alternative-fuels-observatory.ec.europa.eu/system/files/documents/2025-03/Annex%20III%20for%20MOVE%20-%20EAFO_v2%20250117.pdf) / [FAQ](https://alternative-fuels-observatory.ec.europa.eu/general-information/frequently-asked-questions) | AF infrastructure available from 2012 according to metadata (January 2025); actual per-series coverage pending |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+## Acquisition
 
-## Data fields and processing
+[acquire_eafo.py](acquire_eafo.py) captures official page HTML, rendered DOM, publicly returned same-site data responses, default chart runtime (Highcharts when exposed), native chart CSV strings when supported, series options/points, axis categories, tables and controls. Distinguish original HTTP response bytes from browser-native exports and reviewer-generated runtime JSON. Preserve both; no claim that runtime JSON is the underlying provider database. SHA-256 content-addressed objects, manifest and ZIP CRC verification. Explicit errors and missing chart/target links. No login, disabled TLS checks, or undocumented backend API assumptions.
 
-**Core fields:** country/region, period, public charging point count, power class and available power.
+Python 3.11+ with Playwright; installed Edge or Chrome preferred, fallback Playwright Chromium. Run `python acquire_eafo.py --out <new-local-directory>` outside Git. Optional `--only italy germany france spain` limits country acquisition; default all. Local fixture self-test and Python compile passed. Direct HTTPS in reviewer environment failed DNS; alternate download failed. Browser live-site behaviour, chart engine availability, all filters and complete time coverage remain unverified. Capture default graph state first; inventory controls and pursue missing frequency/period exports in [gap recovery](gap-recovery/README.md). No source files or normalized data acquired yet.
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+## Candidate integration
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+Source ID `ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE`; reuse logical `wds.charging_infrastructure` for EAFO, Motus-E and Eurostat where semantics compatible, plus common provenance. [ER](../../database/ER.md) · [source registry](../../database/source_catalog.csv). Candidate grain: source/snapshot, chart or series, geography, reference period/frequency, infrastructure type, access/scope, current type, power class, measure/unit, methodology and original cell identity. Keep points, connectors, stations/pools and power measures distinct; preserve nulls, published totals and aggregate geography separately. No inferred monthly values from quarters, no sum across overlapping AC/DC/HDV aggregates. DDL after profiling. Compare with vehicle stock and registrations only at compatible dates/geographies; no causal or prospective claim.
 
-## SQL mapping & provenance
-
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.charging_infrastructure` — **candidate**, subject to S04 profiling |
-| Natural record key | source, country/region, period and charging category |
-| Proposed fields | country/region, period, public charging point count, power class and available power. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Different sources may share this table while retaining their original metric definitions and source IDs.
-
-## Integration
-
-Public charging points and installed power, fast vs slow. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+[Discrepancies](DISCREPANCIES.md). Reuse rights for third-party EAFO data not yet established; retain originals locally pending review.
