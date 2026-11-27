@@ -24,3 +24,7 @@ Recovery ZIP SHA-256 `412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfa
 `WDS_ACI_EARLY_COMPARISON_20261127_093221.zip`: SHA-256 `9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5`, CRC PASS; ISTAT PDF SHA-256 `035985f419d9383f2298d023a6763ce22b625ffe82e5b74f156c3f7bff0b0041`, 7,564,122 bytes / 99 PDF pages, manifest verified. MIT request failed TLS certificate verification. [Gap review](gap-recovery/README.md).
 
 [Territorial profile summary](processed/territorial_profile_summary.json): 134 standard-layout and five legacy COPERT sheets extracted; 476,242 numeric-containing rows, 5,342,085 selected value positions. This is a source-coordinate intermediate, not exhaustive sheet census or a final normalized fact table. Exact physical headings and source values retained; semantic row hierarchy and independent read-back QA still pending.
+
+## Frozen normalization
+
+Full selected-workbook inventory and source-coordinate QA completed; [normalization review](NORMALIZATION_REVIEW.md) and [manifest](processed/sql_candidate_manifest.json). The previous profiling counts are historical checkpoints, not additive. SQL pending.

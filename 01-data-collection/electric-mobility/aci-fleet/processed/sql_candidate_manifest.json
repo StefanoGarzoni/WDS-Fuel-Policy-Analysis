@@ -1,0 +1,31 @@
+{
+  "stage": "S06 frozen SQL candidate",
+  "archives": {
+    "WDS_ACI_EARLY_COMPARISON_20261127_093221.zip": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5",
+    "WDS_ACI_HISTORICAL_20261127_091626.zip": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1",
+    "WDS_ACI_20261126_205553.zip": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e"
+  },
+  "exports": {
+    "aci_matrix_rows.csv.gz": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+    "aci_sheets.csv": "6a79adf0346c2cba5ed494f370ea2b1e5e3a7cf69688ff541da531d9e00c01dd",
+    "aci_snapshots_final.csv": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e",
+    "aci_source_rows.csv.gz": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+    "aci_vehicle_fleet_final.csv": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b"
+  },
+  "runner_files": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "037_aci_vehicle_fleet.sql": "e918f9c03292ccb0b3599d0490f07ae3aa4f841556ba1ca5fdc9b2924d8ef26b",
+    "038_aci_vehicle_fleet_views.sql": "8338cc88e33dc35e1cbfd43afde9d878d73f82c692d8b5dbe3aeb7ff11dc3fbf",
+    "run_aci_sql_local.py": "9e41cbd65279e89350c0eae98ef26fbe1d733c6bb5b0a89a62e37907c8c86df0"
+  },
+  "ember_sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+  "counts": {
+    "sheets": 3969,
+    "snapshots": 63,
+    "facts": 30485,
+    "source_rows": 4194257,
+    "source_cells": 26801148,
+    "matrix_rows": 3135931,
+    "matrix_cells": 15576021
+  }
+}

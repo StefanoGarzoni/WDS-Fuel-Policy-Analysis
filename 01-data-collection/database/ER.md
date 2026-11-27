@@ -351,7 +351,10 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.v_ember_monthly_ev_share` | Exact vintage/area/month pairing of EV aggregate and all-drivetrain denominator | Ember | [034](schema/034_ev_registrations_view.sql), real SQL verified | 6,355 view rows, 188 retrospective MASE CSV matches |
 | `wds.unrae_registration_observations` + `wds.unrae_report_snapshots` | Printed source cells by PDF vintage, page/table/row/column, metric, scope and period; original token, nullable value, quality flags | UNRAE | [035](schema/035_unrae_registration_observations.sql), real SQL Server 2022 verified | 50,755 cells / 199 source PDFs; full-field equality twice; [certificate](../electric-mobility/italy-registrations/CERTIFICATION.md) |
 | `wds.v_unrae_monthly_ev_counts` | Restricted exact-label projection of compatible current-month counts; no vintage collapse; not complete historical coverage | UNRAE | [036](schema/036_unrae_registration_views.sql), real SQL verified | 464 rows; 40 Ember and 80 MASE retrospective 2026 matches using certified CSVs in temporary SQL tables |
-| `wds.vehicle_fleet` | Observed circulating vehicle stock; not Ember's modelled impact snapshot | ACI, IEA | Candidate | Not verified |
+| `wds.vehicle_fleet` | Typed stock/count or explicitly separate comparison metric by source vintage/physical cell, period, territory, class, fuel and basis | ACI, ISTAT comparison; future IEA | [037](schema/037_aci_vehicle_fleet.sql), DDL defined | 30,485 frozen candidate positions; real SQL pending |
+| `wds.aci_snapshot_metadata` + `wds.aci_source_sheets` + `wds.aci_source_rows` | Attachment provenance → workbook member/sheet → physical row with JSON cells and hash | ACI | [037](schema/037_aci_vehicle_fleet.sql), DDL defined | 63 metadata rows (including note/ISTAT), 3,969 sheets, 4,194,257 source rows |
+| `wds.aci_stock_matrix_rows` | Count matrix by source sheet/row, typed measures and original header/context JSON | ACI | [037](schema/037_aci_vehicle_fleet.sql), DDL defined | 3,135,931 rows / 15,576,021 positions; local readback passed |
+| `wds.v_aci_source_cells` / `wds.v_aci_fleet_matrix_cells` / `wds.v_aci_national_passenger_stock` | Physical cells, source-native counts and exact mapped national passenger-stock facts respectively; overlapping layers | ACI | [038](schema/038_aci_vehicle_fleet_views.sql), real SQL pending | No implicit cross-vintage aggregation |
 | `wds.charging_infrastructure` / `wds.charging_tariffs` / `wds.vehicle_prices` | Charging capacity and vehicle/running-cost economics | EAFO, Motus-E, Eurostat, MIMIT, IEA | Candidate | Not verified |
 | `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
 | `wds.v_household_electricity_eur_kwh` | Modern consumption bands, EUR/kWh including taxes, numeric values, from 2007-S2; original vintage retained | Eurostat household prices | [031](schema/031_electricity_prices_view.sql), real SQL verified | 7,805 rows; 444 retrospective MASE monthly-price pairs tested against certified CSV in temporary table |
@@ -594,3 +597,18 @@ erDiagram
 ```
 
 Composite FKs preserve source/snapshot identity; unique physical key (source_id, source_snapshot_sha256, page, table_key, row_no, column_no). Remaining columns in 035. Reuses common provenance instead of forcing report-cell/YTD/revision grain into Ember's wide registration table. View 036 projects exact compatible labels with binary collation; BEV and EV aggregate exact-label rows begin 2020-07, PHEV 2018-02. Earlier raw labels remain in observations and need semantic mapping before wider analysis. Retrospective joins only; 22 publication dates remain unknown. Canonical 035–036 are byte-identical to tested source-local DDL; no permanent deployment.
+
+## ACI fleet candidate (S06)
+
+```mermaid
+erDiagram
+    DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : source
+    SOURCE_SNAPSHOTS ||--o| ACI_SNAPSHOT_METADATA : attachment
+    SOURCE_SNAPSHOTS ||--o{ ACI_SOURCE_SHEETS : workbook_sheets
+    ACI_SOURCE_SHEETS ||--o{ ACI_SOURCE_ROWS : printed_rows
+    ACI_SOURCE_ROWS ||--o| ACI_STOCK_MATRIX_ROWS : typed_matrix
+    SOURCE_SNAPSHOTS ||--o{ VEHICLE_FLEET : fact_vintage
+    ACI_SOURCE_ROWS o|--o{ VEHICLE_FLEET : optional_workbook_lineage
+```
+
+Composite source/snapshot and sheet/row FKs; generic fleet fact PK (source_id, fact_id), explicit period and population basis. Historical note/ISTAT facts have nullable sheet FK and explicit source locator. All columns and constraints in [037](schema/037_aci_vehicle_fleet.sql). No deployment or S09 until real SQL evidence.

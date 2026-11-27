@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-11-26): 3/10 S09 (defined source scopes); 1/10 S03 (S04 in progress); 6/10 S02.**
+**Status (2026-11-27): 3/10 S09 (defined source scopes); 1/10 S06 (SQL pending); 6/10 S02.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -14,7 +14,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | --- | --- | --- | --- | --- | --- |
 | [`ev-registrations/`](./ev-registrations/README.md) | [Ember monthly EV sales](https://ember-energy.org/data/monthly-ev-sales-data/) | 47,014 sales/registration rows and 61 latest-area modelled fleet-impact estimates; 59 countries/economies + EU and World. | Monthly/quarterly, 2005–2026; varies by area | **S09 · Analysis Ready** ([certificate](ev-registrations/CERTIFICATION.md)) | `wds.ev_registrations` + `wds.ev_fleet_impact` (real SQL Server 2022 verified) |
 | [`italy-registrations/`](./italy-registrations/README.md) | [UNRAE Italian registration reports](https://www.unrae.it/dati-statistici/immatricolazioni) | 50,755 selected source cells; 167 indexed months, legacy comparisons from 2009, annual totals from 1928. | Monthly / annual, vintage-specific | **S09 · Analysis Ready (defined national-table scope)** ([certificate](italy-registrations/CERTIFICATION.md), [gaps](italy-registrations/gap-recovery/README.md)) | `wds.unrae_registration_observations` + `wds.unrae_report_snapshots`; real SQL verified |
-| [`aci-fleet/`](./aci-fleet/README.md) | [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | 24 annual owner-based stock archives (2002–2025), user-based 2025, historical fuel detail from 1997; full census pending. | Annual / national to municipal | S03 · Indexed acquisition verified; S04 in progress | `wds.vehicle_fleet` (candidate) |
+| [`aci-fleet/`](./aci-fleet/README.md) | [ACI Italian vehicle fleet](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/) | 24 annual owner-based stock archives (2002–2025), user-based 2025; 30,485 typed core positions and 15,576,021 source-native matrix positions; historical stock from 1921. | Annual / national to municipal | S06 · Frozen candidate; real SQL pending | `wds.vehicle_fleet` + ACI source-native tables (DDL defined) |
 | [`charging-infrastructure/`](./charging-infrastructure/README.md) | [EAFO charging point inventory](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) | Public charging points and installed power, fast vs slow. | Time coverage varies | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | Regional and city-level EV charging distribution, coverage and spatial measures. | Annual/report snapshots | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
 | [`eurostat-charging/`](./eurostat-charging/README.md) | [Eurostat annual charging infrastructure](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) | Comparable EU national public recharging points/pools and power output. | Annual; 2019–2025 | S02 · Catalogued | `wds.charging_infrastructure` (candidate) |
