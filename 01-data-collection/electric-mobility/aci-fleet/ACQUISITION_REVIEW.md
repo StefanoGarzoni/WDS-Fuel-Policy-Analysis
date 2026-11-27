@@ -28,3 +28,5 @@ Recovery ZIP SHA-256 `412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfa
 ## Frozen normalization
 
 Full selected-workbook inventory and source-coordinate QA completed; [normalization review](NORMALIZATION_REVIEW.md) and [manifest](processed/sql_candidate_manifest.json). The previous profiling counts are historical checkpoints, not additive. SQL pending.
+
+Final [S09 review](processed/s09_review.json) independently verified the frozen archive/export hashes again, ZIP part CRCs, delivery and repository code correspondence, and real owner SQL proof. See [certificate](CERTIFICATION.md) for the defined scope and remaining limitations.

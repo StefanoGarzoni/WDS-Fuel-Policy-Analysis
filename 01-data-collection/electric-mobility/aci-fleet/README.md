@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S06 · Frozen normalized candidate (2026-11-27); real SQL Server test and S09 review pending.** [QA and test contract](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md).
+**S09 · Analysis Ready (2026-11-27), defined stock scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md).
 
 | Source | Scope |
 | --- | --- |
@@ -25,8 +25,14 @@ Source-native matrices preserve coordinates, count headers, context, exact token
 
 ## Reproducibility and SQL
 
-[Acquisition](acquire_aci.py), [source review](ACQUISITION_REVIEW.md), [frozen hashes](processed/sql_candidate_manifest.json), [normalization review](NORMALIZATION_REVIEW.md). Original ZIPs and full exports are local research copies; preserve bytes and attribution. ACI metadata CC BY 3.0 and Open Data CC BY 4.0, historical/third-party rights reviewed separately. Large binary transfer split into seven verified parts; candidate source scripts and detailed QA accompany the final test, then merge into main after reviewing its evidence.
+[Acquisition](acquire_aci.py), [source review](ACQUISITION_REVIEW.md), [frozen hashes](processed/sql_candidate_manifest.json), [normalization review](NORMALIZATION_REVIEW.md). Original ZIPs and full exports are local research copies; preserve bytes and attribution. ACI metadata CC BY 3.0 and Open Data CC BY 4.0, historical/third-party rights reviewed separately. Seven-part frozen delivery verified and reassembled independently; complete scripts and QA versioned here. Keep the three originals and the five frozen exports outside temporary Downloads; [hash manifest](processed/sql_candidate_manifest.json) identifies their exact bytes.
 
-[037](../../database/schema/037_aci_vehicle_fleet.sql) / [038](../../database/schema/038_aci_vehicle_fleet_views.sql), [ER](../../database/ER.md), [source catalog](../../database/source_catalog.csv). Reuse generic `wds.vehicle_fleet` and shared provenance; separate ACI source archive and count-matrix layer. Stock at 31 December, not new registrations or road use. Observation and edition years retained; verified publication dates not available for this corpus, retrospective use only. No permanent DB or SQL execution claimed.
+[037](../../database/schema/037_aci_vehicle_fleet.sql) / [038](../../database/schema/038_aci_vehicle_fleet_views.sql), [ER](../../database/ER.md), [source catalog](../../database/source_catalog.csv). Reuse generic `wds.vehicle_fleet` and shared provenance; separate ACI source archive and count-matrix layer. Stock at 31 December, not new registrations or road use. Observation and edition years retained; verified publication dates not available for this corpus, retrospective use only. Real SQL Server 2022 integration passed for all six load tables; no permanent DB deployment.
 
 Acquired flow-support files, non-stock international tables, interactive OPV export, image-only 2005 note and additional semantic mappings are outside the current normalized stock scope; no exhaustive claim for all acquired attachments. Earlier source gaps remain documented.
+
+## Replay and loading
+
+- [replay_aci.py](replay_aci.py): Linux Python 3.11+, xlrd 2.0.2, libarchive.so.13; `python replay_aci.py --archives <base.zip> <historical.zip> <early.zip> --out <new-directory>` from this folder. Original archive names and order matter. Produces `<new-directory>/data`; exact frozen export hash check. Full second original extraction not run; use the retained frozen exports for the tested loading path.
+- [stage_aci_sql_runner.py](stage_aci_sql_runner.py): `python stage_aci_sql_runner.py --out <new-runner-directory>`. Recreates the exact tested assets from Git, including CRLF on 001 if necessary (verified hash only, no canonical SQL changes).
+- [run_aci_sql_local.py](run_aci_sql_local.py): `python <new-runner-directory>/run_aci_sql_local.py --data <data-directory> --archives <base.zip> <historical.zip> <early.zip> --evidence <new-proof.json>`; Docker Linux, ODBC 18 and pyodbc required. `--preflight-only` skips SQL. The real test creates and removes its own SQL Server 2022 container. See [review](processed/s09_review.json).

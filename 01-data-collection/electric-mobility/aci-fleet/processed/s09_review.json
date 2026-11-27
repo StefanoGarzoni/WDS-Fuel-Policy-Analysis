@@ -1,0 +1,103 @@
+{
+  "status": "S09_defined_stock_scope",
+  "review_date": "2026-11-27",
+  "candidate_commit": "bf46a2b242fac7b4c68c96bc5fab7d2556c70ad6",
+  "tested_base_commit": "5c51ae44a5da56bad74faadb2e58667dab87b679",
+  "owner_proof_git_blob": "113bf451ab705d6c90612151613be2807f1310bc",
+  "owner_sql_reviewed": true,
+  "reviewer_sql_reexecuted": false,
+  "owner_sql_pass": {
+    "wds.source_snapshots": {
+      "first_load": 63,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.aci_snapshot_metadata": {
+      "first_load": 63,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.aci_source_sheets": {
+      "first_load": 3969,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.aci_source_rows": {
+      "first_load": 4194257,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.aci_stock_matrix_rows": {
+      "first_load": 3135931,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.vehicle_fleet": {
+      "first_load": 30485,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    }
+  },
+  "checks": {
+    "source_cells": 26801148,
+    "matrix_cells": 15576021,
+    "fact_lineage": 30485,
+    "sheet_lineage_mismatch": 0,
+    "source_row_payload_mismatch": 0,
+    "matrix_counts_mismatch": 0,
+    "overlapping_historical_owner_totals": 10,
+    "ember_annual_stock_flow_pairs": 7,
+    "negative_mutation_rejected_and_rolled_back": true
+  },
+  "archive_sha256": {
+    "WDS_ACI_20261126_205553.zip": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+    "WDS_ACI_HISTORICAL_20261127_091626.zip": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1",
+    "WDS_ACI_EARLY_COMPARISON_20261127_093221.zip": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5"
+  },
+  "export_sha256": {
+    "aci_matrix_rows.csv.gz": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+    "aci_sheets.csv": "6a79adf0346c2cba5ed494f370ea2b1e5e3a7cf69688ff541da531d9e00c01dd",
+    "aci_snapshots_final.csv": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e",
+    "aci_source_rows.csv.gz": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+    "aci_vehicle_fleet_final.csv": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b"
+  },
+  "runner_sha256": "9e41cbd65279e89350c0eae98ef26fbe1d733c6bb5b0a89a62e37907c8c86df0",
+  "ddl_sha256_tested": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "037_aci_vehicle_fleet.sql": "e918f9c03292ccb0b3599d0490f07ae3aa4f841556ba1ca5fdc9b2924d8ef26b",
+    "038_aci_vehicle_fleet_views.sql": "8338cc88e33dc35e1cbfd43afde9d878d73f82c692d8b5dbe3aeb7ff11dc3fbf"
+  },
+  "canonical_001_sha256": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+  "canonical_001_equivalence": "CRLF to LF only; Git blob 0920446f1e0674812a7310d8033e1db436c5d79a",
+  "canonical_037_038_exact": true,
+  "seven_part_crc_pass": true,
+  "reviewer_reassembled_five_exports_hash_match": true,
+  "reviewer_original_archive_hashes_match": true,
+  "reviewer_preflight_pass": true,
+  "reviewer_staged_runner_preflight_pass": true,
+  "delivery_pipeline_git_blob_match": true,
+  "full_second_original_extraction_replay": false,
+  "scope": {
+    "workbooks": 124,
+    "sheets": 3969,
+    "matrix_sheets": 2405,
+    "core_positions": 30485,
+    "source_rows": 4194257,
+    "source_cells": 26801148,
+    "matrix_rows": 3135931,
+    "matrix_positions": 15576021,
+    "snapshots": 63,
+    "pra_missing_years": [
+      1970,
+      1972,
+      1973,
+      1974,
+      1976,
+      1977
+    ],
+    "publication_dates_verified": false,
+    "all_source_cells_semantically_harmonized": false,
+    "external_archives_local": true
+  },
+  "persistent_database": false
+}

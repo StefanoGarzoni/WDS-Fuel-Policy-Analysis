@@ -1,6 +1,6 @@
 # Discrepancy register — aci-fleet
 
-**S06 frozen normalization candidate; real SQL pending.** No source corrections applied.
+**S09 defined stock scope; retained source anomalies and limitations.** No source corrections applied.
 
 | ID | Risk / observed issue | Decision |
 | --- | --- | --- |
@@ -28,5 +28,8 @@
 | ACI-021 | 890 national fuel cells matched across 2019–2025 ODS and XLS/XLSX; 12 whitespace versus blank in 2020 | Preserve formats separately; zero numeric discrepancies. |
 | ACI-022 | AV Euro4 2004 is first-registration flow; auxiliary side-by-side tables, historic geo/technical headings and non-count values can overlap | Raw stage retains all selected sheets; do not classify as stock facts without verified semantics. |
 | ACI-023 | 2004 DOC and 2006 PDF note totals repeat 2002–2004 residuals | Six original flagged positions; 140 transcribed note cells. 2005 image-only note not extracted. |
+
+| ACI-024 | First owner SQL attempt lacked one local original ZIP; PowerShell continued to the code-only push | Restored exact original bytes; wrapped test stopped on failure and emitted separate real SQL proof. Final SQL test PASS, no earlier false pass accepted. |
+| ACI-025 | Tested 001 provenance SQL uses CRLF, Git canonical uses LF | Same text after line-ending normalization; stager accepts only exact frozen SHA-256. Canonical DDL unchanged. |
 
 [OPV definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).
