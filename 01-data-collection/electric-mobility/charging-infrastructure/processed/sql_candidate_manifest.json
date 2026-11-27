@@ -1,0 +1,96 @@
+{
+  "status": "S06 frozen candidate; real SQL pending",
+  "archives": {
+    "WDS_EAFO_20261127_140004.zip": "3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56",
+    "WDS_EAFO_RECOVERY_20261127_140923.zip": "c4566b34e3beae72eb6f0b852b2f40edd478a15e54e743094f22d3616cc082e4"
+  },
+  "references_verified": 666,
+  "infra_areas": 34,
+  "member_targets": 27,
+  "declared_urls": 491,
+  "declared_acquired": 466,
+  "extra_map_csv": 4,
+  "missing_urls": [
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/croatia/eu_27_hdv.csv?token=1795702507",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/cyprus/eu_27_hdv.csv?token=1795682805",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/greece/eu_27_hdv.csv?token=1795702501",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/hungary/eu_27_hdv.csv?token=1795698245",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/iceland/eu_27_hdv.csv?token=1795611663",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/ireland/eu_27_hdv.csv?token=1795702514",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/latvia/eu_27_hdv.csv?token=1795702516",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/liechtenstein/eu_27_hdv.csv?token=1795506634",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/malta/eu_27_hdv.csv?token=1795702483",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/norway/eu_27_hdv.csv?token=1795755115",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_hdv_infrastructure.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_hydrogen_infrastructure.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_hydrogen_vehicles_per_station.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_natural_gas_infrastructure.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_natural_gas_vehicles_per_station.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_recharging_stations.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_overview_of_af_buses_m2_m3.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_overview_of_af_trucks_n2_n3.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1795726719",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/portugal/eu_27_hdv.csv?token=1795770399",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/switzerland/eu_27_hdv.csv?token=1795686626",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/turkey/eu_27_hdv.csv?token=1795696755",
+    "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/united-kingdom/eu_27_hdv.csv?token=1795787622"
+  ],
+  "missing_target_candidates": [
+    "european-union-eu27"
+  ],
+  "documents": 470,
+  "snapshots": 436,
+  "observations": 11583,
+  "infrastructure_positions": 10527,
+  "companion_positions": 1056,
+  "states": {
+    "positive": 8401,
+    "zero": 244,
+    "negative": 221,
+    "blank": 2717
+  },
+  "physical_readback": 11583,
+  "label_repairs": 328,
+  "checks": {
+    "qoq_checks": 1790,
+    "qoq_matches": 1790,
+    "afir_yoy_checks": 1584,
+    "afir_yoy_matches": 17,
+    "yoy_checks": 206,
+    "yoy_matches": 206,
+    "class_total_checks": 476,
+    "class_total_matches": 398,
+    "class_total_partial": 78,
+    "eu_checks": 34,
+    "eu_matches": 33,
+    "eu_partial": 30
+  },
+  "residuals": [
+    [
+      "european-union-eu27",
+      "recharging_points_old",
+      "2019",
+      1,
+      "-25075"
+    ]
+  ],
+  "exports": {
+    "eafo_documents.csv": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52",
+    "eafo_observations.csv": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d"
+  },
+  "runner_files": {
+    "normalize_eafo.py": "1b4afcc8d31d74915eedd7d2f2a7bc0b382debe9112bc911dc2aea401283a072",
+    "run_eafo_sql_local.py": "4355e3a3bf97a947922535e27b67049fc1216748690e14f74f9b67164596385c",
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "039_charging_infrastructure.sql": "ee13c56c9d9b21921186e6d31f07611bef4675a95933894fb9f7239dbc6bff3f",
+    "040_charging_infrastructure_views.sql": "cc72433bdb4c50bc7d648b9f8a972092231c9156b11259dddd460c6a2368478e"
+  },
+  "ember_sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+  "local_replay_byte_identical": true,
+  "local_preflight_pass": true,
+  "sql_verified": false,
+  "expected_quarterly_view_rows": 952,
+  "expected_ember_annual_pairs": 6
+}
