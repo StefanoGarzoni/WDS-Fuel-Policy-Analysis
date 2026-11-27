@@ -13,4 +13,6 @@
 | EAFO-007 | Browser-rendered charts; reviewer DNS failure and alternate binary fetch failure | Owner capture helper; live parser and chart availability pending. |
 | EAFO-008 | AFIR tracker mixes fleet and infrastructure reference periods and target values | Preserve actual/target and separate time basis. |
 
+| EAFO-009 | First owner capture stopped before navigation: Playwright 1.65.2 AttributeError on builtin response callback | R1 normal Python callback with stable identity for registration/removal; original failure reproduced and synthetic event lifecycle tested with local Chromium/Playwright 1.57.0. Live owner rerun pending; no original capture claimed. |
+
 [Infrastructure](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) · [FAQ](https://alternative-fuels-observatory.ec.europa.eu/general-information/frequently-asked-questions) · [HDV announcement](https://alternative-fuels-observatory.ec.europa.eu/general-information/news/new-public-hdv-recharging-infrastructure-data-now-live-eafo).

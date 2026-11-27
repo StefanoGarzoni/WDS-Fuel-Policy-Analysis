@@ -79,7 +79,13 @@ def self_test():
  print('SELF_TEST_PASS',flush=True)
 
 def capture(page,url,key,store,failures,settle):
- responses=[];page.on('response',responses.append);result={'key':key,'url':url,'charts':0,'csv':0,'tables':0,'frames':0,'links':[]};
+ responses=[]
+ # Playwright caches its wrapper on the callable; builtin list.append cannot
+ # accept that attribute. Use the same Python function for on/remove_listener.
+ def on_response(response):
+  responses.append(response)
+ page.on('response',on_response)
+ result={'key':key,'url':url,'charts':0,'csv':0,'tables':0,'frames':0,'links':[]};
  def fail(stage,e):failures.append({'key':key,'url':url,'stage':stage,'error':str(e)});print('WARNING',key,stage,str(e)[:220],flush=True)
  try:
   r=page.goto(url,wait_until='domcontentloaded',timeout=60000)
@@ -113,7 +119,7 @@ def capture(page,url,key,store,failures,settle):
   if key.startswith(('infra:','target:','comparison:')) and result['charts']==0 and result['tables']==0:fail('no_chart_or_table','runtime not identified; inspect HTML/network and retry')
   result['status']='captured'
  except Exception as e:fail('page',e);result['status']='failed'
- finally:page.remove_listener('response',responses.append)
+ finally:page.remove_listener('response',on_response)
  print('PAGE',key,result['status'],'charts',result['charts'],'csv',result['csv'],'tables',result['tables'],flush=True)
  return result
 
