@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "matrix_rows": 3135931,
+    "matrix_cells": 15576021,
+    "matrix_rows_matched": 3135931,
+    "matrix_cells_matched": 15576021
+  },
+  "source_export_sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+  "matrix_export_sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+  "scope": "numeric tokens, dash and whitespace compared by source coordinates; integer numeric representation normalized, original cell types remain in full source stage; not semantic harmonization"
+}

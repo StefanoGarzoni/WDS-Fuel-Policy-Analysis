@@ -1,0 +1,291 @@
+{
+  "stage": "reviewed source-native matrix rows, not harmonized dimensions",
+  "rows": 3135931,
+  "positions": 15576021,
+  "numeric_positions": 11338211,
+  "sheets": 2405,
+  "repaired_or_added_sheets": 1191,
+  "stats": {
+    "rows": 3135931,
+    "family_territorial": 467950,
+    "positions": 15576021,
+    "numeric_positions": 11338211,
+    "sum_checks": 1345553,
+    "partial_checks": 1193249,
+    "residuals": 37,
+    "family_legacy_copert": 8292,
+    "family_copert_other": 777626,
+    "family_fts_model": 1786811,
+    "family_technical_matrix": 72001,
+    "family_legacy_copert_other": 23251
+  },
+  "residuals": [
+    {
+      "sheet_id": "0e9c4215c2bcaa11d75e99c63ba0a0fda948f8fdcfcb5cf5bec18c4d52c4a23c",
+      "row": 4,
+      "delta": -58,
+      "sheet": "AV per Area",
+      "year": 2017
+    },
+    {
+      "sheet_id": "3d1744f96fd9c931032f9b48bda25bcbf05300011b9bfbca9f07ecca1e455353",
+      "row": 3,
+      "delta": -42,
+      "sheet": "AS Area specialità",
+      "year": 2004
+    },
+    {
+      "sheet_id": "3d1744f96fd9c931032f9b48bda25bcbf05300011b9bfbca9f07ecca1e455353",
+      "row": 4,
+      "delta": -8,
+      "sheet": "AS Area specialità",
+      "year": 2004
+    },
+    {
+      "sheet_id": "3d1744f96fd9c931032f9b48bda25bcbf05300011b9bfbca9f07ecca1e455353",
+      "row": 7,
+      "delta": -40,
+      "sheet": "AS Area specialità",
+      "year": 2004
+    },
+    {
+      "sheet_id": "3d1744f96fd9c931032f9b48bda25bcbf05300011b9bfbca9f07ecca1e455353",
+      "row": 8,
+      "delta": 90,
+      "sheet": "AS Area specialità",
+      "year": 2004
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 3,
+      "delta": -9,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 4,
+      "delta": -32,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 5,
+      "delta": -67,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 6,
+      "delta": -171,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 7,
+      "delta": -12,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 9,
+      "delta": -1,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 10,
+      "delta": -6,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 11,
+      "delta": -4,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 12,
+      "delta": -12,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 13,
+      "delta": -1,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 15,
+      "delta": -1,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 17,
+      "delta": -33,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 20,
+      "delta": -1,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 21,
+      "delta": -14,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 22,
+      "delta": -2,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 25,
+      "delta": -1,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "6cf5a00efc14925f6177324029afbabbc17aff013ec3484815a676fe481b0d25",
+      "row": 29,
+      "delta": -367,
+      "sheet": "AB Fabbrica posti",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 3,
+      "delta": -191873,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 5,
+      "delta": -1,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 6,
+      "delta": -3168,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 7,
+      "delta": -2481,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 8,
+      "delta": -40,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 12,
+      "delta": -1,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 13,
+      "delta": -5,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 14,
+      "delta": -818,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 16,
+      "delta": -33,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 18,
+      "delta": -1,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 19,
+      "delta": -411,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "7c444ef9b17ffb5150571b4995d0a248f8e49267b3b9bb236b6b1d616b190dbb",
+      "row": 27,
+      "delta": -206,
+      "sheet": "MM MS Fabbrica anno",
+      "year": 2014
+    },
+    {
+      "sheet_id": "1cd48ed67c8802f72e8e6e2a0e95a10c42c0b5f778cc5f3e6faf7b78fb109e3e",
+      "row": 28,
+      "delta": -1624328,
+      "sheet": "MC Fabbrica cilindrata",
+      "year": 2016
+    },
+    {
+      "sheet_id": "1cd48ed67c8802f72e8e6e2a0e95a10c42c0b5f778cc5f3e6faf7b78fb109e3e",
+      "row": 29,
+      "delta": -1624328,
+      "sheet": "MC Fabbrica cilindrata",
+      "year": 2016
+    },
+    {
+      "sheet_id": "8c750dd46824cddcd141cee2d8093cdae1467974430457010b02aa814fbbb6c3",
+      "row": 12,
+      "delta": 606774,
+      "sheet": "Categoria alimentazione",
+      "year": 2023
+    }
+  ],
+  "unmapped_count_headers": [
+    {
+      "year": 2004,
+      "sheet": "AV Euro4",
+      "reason": "first-registration flow, not stock"
+    }
+  ],
+  "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58"
+}

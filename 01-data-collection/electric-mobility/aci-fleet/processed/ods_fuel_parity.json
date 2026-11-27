@@ -1,0 +1,241 @@
+[
+  {
+    "year": 2019,
+    "owner": "Parco veicoli 2019/Parco veicoli 2019.xlsx",
+    "ods": "Autoritratto 2019 OD/Autoritratto 2019 OD/Autoritratto2019_Parco veicolare.zip!/Parco_veicolare_2019.ods",
+    "common": 100,
+    "exact": 100,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": []
+  },
+  {
+    "year": 2020,
+    "owner": "Autoritratto2020_Parco veicolare/Parco_veicolare_2020.xlsx",
+    "ods": "Autoritratto OD/Autoritratto2020_Parco veicolare OD/Parco_veicolare_2020.ods",
+    "common": 110,
+    "exact": 98,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": [
+      {
+        "key": [
+          "MOTOCARRI E QUADRICICLI TRASPORTO MERCI",
+          "IBRIDO GASOLIO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "MOTOCARRI E QUADRICICLI TRASPORTO MERCI",
+          "METANO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "MOTOCICLI",
+          "IBRIDO GASOLIO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "MOTOVEICOLI E QUADRICICLI SPECIALI / SPECIFICI",
+          "BENZINA E METANO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "MOTOVEICOLI E QUADRICICLI SPECIALI / SPECIFICI",
+          "IBRIDO GASOLIO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "MOTOVEICOLI E QUADRICICLI SPECIALI / SPECIFICI",
+          "METANO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "NON DEFINITO",
+          "ALTRE"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "NON DEFINITO",
+          "BENZINA E GAS LIQUIDO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "NON DEFINITO",
+          "ELETTRICITA"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "NON DEFINITO",
+          "IBRIDO BENZINA"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "NON DEFINITO",
+          "IBRIDO GASOLIO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      },
+      {
+        "key": [
+          "NON DEFINITO",
+          "METANO"
+        ],
+        "owner": [
+          null,
+          "whitespace"
+        ],
+        "ods": [
+          null,
+          "blank"
+        ]
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "owner": "Autoritratto2021_Parco veicolare/Parco_veicolare_2021.xlsx",
+    "ods": "Autoritratto 2021 Open data/Autoritratto2021_Parco veicolare OD/Parco_veicolare_2021.ods",
+    "common": 120,
+    "exact": 120,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": []
+  },
+  {
+    "year": 2022,
+    "owner": "Autoritratto2022_Parco veicolare/Parco_veicolare_2022.xlsx",
+    "ods": "Autoritratto 2022 OD/Consistenza Parco veicoli 2022/Parco_veicolare_2022.ods",
+    "common": 120,
+    "exact": 120,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": []
+  },
+  {
+    "year": 2023,
+    "owner": "Autoritratto2023_Parco veicolare/Parco_veicolare_2023.xlsx",
+    "ods": "Autoritratto 2023 OD/Consistenza parco veicoli 2023 ODS/Parco_veicolare_2023.ods",
+    "common": 130,
+    "exact": 130,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": []
+  },
+  {
+    "year": 2024,
+    "owner": "Autoritratto2024_Parco_veicolare/Parco_veicolare_2024.xlsx",
+    "ods": "Autoritratto 2024 OD/Parco veicoli 2024 OD.zip!/Parco veicoli 2024/Parco_veicolare_2024.ods",
+    "common": 150,
+    "exact": 150,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": []
+  },
+  {
+    "year": 2025,
+    "owner": "Parco_veicolare_2025.xlsx",
+    "ods": "Autoritratto 2025 - OD/Open data/Parco veicoli OD 2025/Parco_veicolare_2025.ods",
+    "common": 160,
+    "exact": 160,
+    "only_owner": [],
+    "only_ods": [],
+    "differences": []
+  }
+]

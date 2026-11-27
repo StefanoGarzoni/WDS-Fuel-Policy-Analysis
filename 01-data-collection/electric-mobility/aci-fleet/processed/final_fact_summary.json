@@ -1,0 +1,53 @@
+{
+  "facts": 30485,
+  "snapshots": 63,
+  "source_counts": {
+    "ELECTRIC_MOBILITY__ACI_FLEET": 29927,
+    "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON": 558
+  },
+  "state_counts": {
+    "numeric": 28978,
+    "blank": 1436,
+    "dash": 21,
+    "whitespace": 49,
+    "negative_count": 1
+  },
+  "note_cells": 140,
+  "note_residuals": [
+    {
+      "snapshot": "1472fc3f340230871ef2bcc023e897b2d076c9d79128e08e081d574296db0a36",
+      "year": 2002,
+      "delta": -9302
+    },
+    {
+      "snapshot": "1472fc3f340230871ef2bcc023e897b2d076c9d79128e08e081d574296db0a36",
+      "year": 2003,
+      "delta": -8373
+    },
+    {
+      "snapshot": "1472fc3f340230871ef2bcc023e897b2d076c9d79128e08e081d574296db0a36",
+      "year": 2004,
+      "delta": -8553
+    },
+    {
+      "snapshot": "0ce10848b31dfdb1242a9820c61f652529fb734ac90916222e4e9145911da7d7",
+      "year": 2002,
+      "delta": -9302
+    },
+    {
+      "snapshot": "0ce10848b31dfdb1242a9820c61f652529fb734ac90916222e4e9145911da7d7",
+      "year": 2003,
+      "delta": -8373
+    },
+    {
+      "snapshot": "0ce10848b31dfdb1242a9820c61f652529fb734ac90916222e4e9145911da7d7",
+      "year": 2004,
+      "delta": -8553
+    }
+  ],
+  "limits": "note table values transcribed from 2004 DOC text and 2006 PDF; original DOC formatting and 2005 image-only table retained outside normalized facts",
+  "hashes": {
+    "aci_vehicle_fleet_final.csv": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b",
+    "aci_snapshots_final.csv": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e"
+  }
+}
