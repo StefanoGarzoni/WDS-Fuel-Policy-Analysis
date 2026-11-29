@@ -15,3 +15,5 @@ Owner log: SELF_TEST_PASS; first annual landing downloaded (266,108 bytes); pars
 ## R2 — verified recovery and selected extraction
 
 `WDS_MOTUS_RECOVERY_20261129_160229.zip` SHA-256 `f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea`: 58/58 references (2 XLSX, 56 PNG), zero failures, CRC and hashes PASS; 32 new distinct objects. Combined 359 references / 326 distinct hashes (12 workbook, 101 image, 9 PDF). 127 image occurrences, identical bytes across months retained as aliases rather than additional observations. Both original archives verified twice during full normalization. See [normalization](NORMALIZATION_REVIEW.md).
+
+Final S09 review: both original ZIPs, 359 references and all five normalized exports reverified in full replay. No further web retrieval or rights review claimed. [Certificate](CERTIFICATION.md).

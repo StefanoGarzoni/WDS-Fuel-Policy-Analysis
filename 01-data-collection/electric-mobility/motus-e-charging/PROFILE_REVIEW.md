@@ -23,3 +23,5 @@ Source workbook physical key SHA + sheet + cell. Original OOXML type, style, val
 ## Consolidated R2 and selected report profile
 
 R2: 50 additional raw workbook cells (three formulas), 28 mapped numeric positions. Overall 1,207 raw cells, 792 mapped workbook positions. Explicit month labels and Excel serial dates converted to reference months, original header tokens retained. All 101 distinct images visually screened for relevant chart content; selected explicit table and headline/power/motorway/macroarea labels transcribed, no map-color inference. Nine PDFs retained, selected numeric report text/tables/figures mapped; no exhaustive PDF transcription. 631 additional positions, 77 arithmetic/rounding checks, five retained residuals. [S06 normalization](NORMALIZATION_REVIEW.md).
+
+Final replay reproduced all five profile hashes and all five normalized CSV hashes; SQL proof passed. Visual transcriptions remain selected and single-pass; see [certificate](CERTIFICATION.md).

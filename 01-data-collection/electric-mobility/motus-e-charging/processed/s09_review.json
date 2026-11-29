@@ -1,0 +1,82 @@
+{
+  "status": "S09_selected_quantitative_scope",
+  "review_date": "2026-11-29",
+  "tested_base_commit": "61dcd944566b56be92d3179cb55b719bdb503b9d",
+  "owner_candidate_commit": "10651a7d0bc0cd236e793cc596cbb9c773a89ee6",
+  "owner_proof_git_blob": "cc9d3222c3c82a01c5e5c75fff48689eb4473b23",
+  "owner_proof_sha256": "7780b450df1bb948390fe8c4b24b3af11c25eb8d21baea534f13feed4a19e5f0",
+  "owner_sql_pass": true,
+  "reviewer_sql_reexecuted": false,
+  "owner_tables": {
+    "wds.source_snapshots": {
+      "first_load": 326,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.charging_source_documents": {
+      "first_load": 192,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.charging_infrastructure": {
+      "first_load": 1657,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.motus_workbook_cells": {
+      "first_load": 1207,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    }
+  },
+  "checks": {
+    "exact_view_positions": 1657,
+    "native_exact_numeric_positions": 762,
+    "annual_cross_source_pairs": 6,
+    "negative_mutation_rejected_and_rolled_back": true
+  },
+  "archives": {
+    "WDS_MOTUS_20261129_151412.zip": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+    "WDS_MOTUS_RECOVERY_20261129_160229.zip": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea"
+  },
+  "reviewer_full_original_replay": true,
+  "reviewer_manifest_byte_identical": true,
+  "reviewer_preflight_pass": true,
+  "reviewer_handoff_sha256": "db74556d612909a0c2b90cd3182526117fa5f30040b8f124e7573860fb415dec",
+  "reviewer_export_hashes_match": true,
+  "reviewer_profile_hashes_match": true,
+  "git_python_hashes_match": 6,
+  "git_profile_hashes_match": 4,
+  "canonical_ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "039_charging_infrastructure.sql": "ee13c56c9d9b21921186e6d31f07611bef4675a95933894fb9f7239dbc6bff3f",
+    "041_motus_workbook_native.sql": "939a001df172ea4ec5644c40041e8edc3fe88c9d1ea3f075aca11b0cc63fb9c7"
+  },
+  "owner_ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "039_charging_infrastructure.sql": "dbf5fe7aca1e5953da66c68ba8c97f8c01962d0bbb9f6e2cbcf3d01231350c61",
+    "041_motus_workbook_native.sql": "9a25c630418cdc2d41ce0d9f1464af147e3429492dbddb673afd7ee2365cc78b"
+  },
+  "all_ddl_crlf_equivalent": true,
+  "eafo_reference": {
+    "archive": "WDS_EAFO_RECOVERY_20261127_140923.zip",
+    "object_path": "objects/c0/c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+    "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+    "reviewer_verified": true
+  },
+  "ember_sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+  "scope": {
+    "references": 359,
+    "snapshots": 326,
+    "documents": 192,
+    "mapped_positions": 1657,
+    "raw_workbook_cells": 1207,
+    "manual_visual_positions": 306,
+    "independent_double_transcription": false,
+    "publication_dates_verified_for_all_blocks": false,
+    "full_pdf_semantic_mapping": false,
+    "paid_2023_full_report_acquired": false,
+    "simultaneous_full_cross_source_sql_load": false
+  },
+  "persistent_database": false
+}

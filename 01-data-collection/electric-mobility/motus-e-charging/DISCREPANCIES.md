@@ -1,6 +1,6 @@
 # Discrepancy register — Motus-E charging
 
-**S06 frozen candidate; real SQL pending.**
+**S09 selected quantitative scope; source discrepancies retained.**
 
 | ID | Evidence / risk | Decision |
 | --- | --- | --- |
@@ -11,9 +11,9 @@
 | MOTUS-005 | [September 2026 market article](https://www.motus-e.org/analisi-di-mercato/settembre-2026-auto-elettriche-il-mercato-italiano-tiene-ma-leuropa-accelera-ed-e-sempre-piu-lontana/) heading June 2026 and current 84,564 points, embedded historical total 64,391 and March growth label | Separate page blocks and exact reference labels; no monthly assignment from article title. |
 | MOTUS-006 | Power classes change across editions; unknown power and rounded percentages occur; 2022 infographic explicitly identifies 302 unknown-power points | Keep bounds, unknown classes, exact count and share distinction. |
 | MOTUS-007 | [Fifth edition](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiaquinta-edizione/) offers public summary and infographic, full report for purchase; [2023 summary](https://www.motus-e.org/wp-content/uploads/2024/04/Motus-E.-Le-infrastrutture-di-ricarica-a-uso-pubblico-in-Italia-2023-executive-summary.pdf) introduces restricted-access installations in separate analysis | Public scope only; no restricted access or mixing of populations. |
-| MOTUS-008 | Reviewer DNS failure, some web PDF previews too large or screenshot cache miss | Owner acquire exact public originals; all extraction/QA pending. |
+| MOTUS-008 | Reviewer DNS failure, some web PDF previews too large or screenshot cache miss | Owner acquire exact public originals; R1/R2 acquired and selected extraction/QA completed. |
 | MOTUS-009 | Report, infographic and market update may repeat or revise data; rights not established | Keep separate publication vintages; no blanket redistribution assertion. |
-| MOTUS-010 | Owner first run: first landing acquired, then HTMLParser TypeError from valueless image alt/title attributes | R1 normalizes absent/None attributes to empty strings, rejects malformed URLs, adds eight regression fixtures and partial error checkpoint; parser fixtures PASS locally, live R1 pending. R1 rerun completed, verified ZIP acquired. |
+| MOTUS-010 | Owner first run: first landing acquired, then HTMLParser TypeError from valueless image alt/title attributes | R1 normalizes absent/None attributes to empty strings, rejects malformed URLs, adds eight regression fixtures and partial error checkpoint; parser fixtures PASS locally, R1 rerun completed, verified ZIP acquired. |
 | MOTUS-011 | XLSX source: 129 mapped nonintegral count tokens, including decimal estimates and floating-point representation; 34 cached formula cells, two external formula references | Preserve exact source tokens and formulas; 31/31 component totals agree within 1e-8 (26 exact). No formula recalculation; 117 explicit shared-decimal projections, exact native values and raw tokens retained. |
 | MOTUS-012 | September 2021 XLSX revision: sheet Settembre B21 Veneto 2,286 to 2,283, B22 national 24,797 to 24,794; power-class values also revised | Keep both distinct hashes, preserve all six alias occurrences for duplicate files across corpus. No silent overwrite. |
 | MOTUS-013 | Explicit HTML summary heading conflicts: 2022-12 locations 14,048/15,048; 2023-09 points 47,228/50,678, stations 26,029/26,997, locations 17,154/17,537; 2025-03 points 65,992/67,561, stations 34,464/35,316 | Flag all six period/metric conflicts; reconcile with dated PDFs/figures; no automatic latest-page preference. |
@@ -27,3 +27,5 @@
 | MOTUS-021 | 2024 city table has nine rows despite top-ten text; 2025 public-point activation basis not completely uniform | Retain printed rows only; flag unresolved basis. |
 | MOTUS-022 | 2021 annual PDF p9 station count 13,233 versus 13,223 in other vintages; 2024 historical graphic 2020 total 19,342 vs 19,324 in original 2020 report | Keep source observations separate; historical 2024 chart not mapped in candidate, no automatic substitution. |
 | MOTUS-023 | Shared decimal(20,4) cannot represent every workbook numeric token | Exact mapped workbook decimal(38,20) and raw JSON in 041, flagged 117 rounded shared projections; use exact view for analysis. |
+| MOTUS-024 | Windows DDL bytes use CRLF, Git LF | All three owner hashes match exact CRLF representation; canonical LF hashes pinned and verified. No DDL changes. |
+| MOTUS-025 | Annual comparison yields different Motus-E installed and EAFO AFIR point counts in every tested year | SQL verifies six joined rows and exact original values, not equal provider definitions/counts. Keep separately labelled series and Ember registration flows. |

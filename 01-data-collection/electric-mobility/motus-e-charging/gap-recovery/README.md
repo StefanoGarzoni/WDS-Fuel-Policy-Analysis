@@ -13,3 +13,5 @@ After acquisition: verify manifest and source signatures; enumerate annual/quart
 ## R2 result and remaining boundaries
 
 All targeted linked assets recovered. Two prior 404s remain; forecast study outside selected historical scope. Fifth-edition full 2023 report/paywalled XLS not acquired. Public 2023 summary includes only selected explicit regional counts; no estimate from color map. Original figures, additional city/province tables and ancillary PDF/prose statistics retained in the two ZIPs; not all are semantically mapped in S06 candidate. No new original downloads required for this defined scope; revisit missing coverage only with verified new source evidence. [Normalization](../NORMALIZATION_REVIEW.md).
+
+**S09 closure:** [certificate](../CERTIFICATION.md) covers the acquired selected quantitative subset. Historical publication-date gaps, full paid 2023 report, unmapped material and non-comparable scopes remain explicit. No second source retrieval claimed.

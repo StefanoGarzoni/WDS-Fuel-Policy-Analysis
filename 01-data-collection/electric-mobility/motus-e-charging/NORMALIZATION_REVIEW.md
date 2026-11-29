@@ -1,6 +1,6 @@
 # Motus-E normalization review — 2026-11-29
 
-**S06 local PASS; real SQL pending.**
+**S06 historical checkpoint; S07–S09 subsequently passed.**
 
 | Check | Result |
 | --- | --- |
@@ -17,4 +17,8 @@
 | Reproducibility | Two complete original-to-export runs identical; frozen preflight PASS |
 | SQL expected | 326 snapshots, 192 documents, 1,657 infrastructure and 1,207 raw workbook cells (3,382 rows); 1,657 exact-view positions and six 2020–2025 Motus/EAFO/Ember annual comparisons |
 
-Source images manually reviewed, selected printed numeric labels transcribed once; not independent double transcription. Regional 2024/25 and power table 2024 checked against embedded PDF text and rendered table; city table text retained as printed (2024 has nine rows despite top-ten framing). 2023 map colors not converted into exact counts. Earlier image table reference labels inferred only from matching national totals, explicitly flagged, not used for strict time-aligned analysis. HTML conflicts retained, not resolved by assumed article dates. Installed versus active and differing provider scopes remain distinct. No unverified publication dates assigned. [Frozen manifest](processed/sql_candidate_manifest.json). Pipeline and detailed QA in the verified owner handoff; pending branch integration after real SQL.
+Source images manually reviewed, selected printed numeric labels transcribed once; not independent double transcription. Regional 2024/25 and power table 2024 checked against embedded PDF text and rendered table; city table text retained as printed (2024 has nine rows despite top-ten framing). 2023 map colors not converted into exact counts. Earlier image table reference labels inferred only from matching national totals, explicitly flagged, not used for strict time-aligned analysis. HTML conflicts retained, not resolved by assumed article dates. Installed versus active and differing provider scopes remain distinct. No unverified publication dates assigned. [Frozen manifest](processed/sql_candidate_manifest.json). Pipeline and detailed QA now versioned. Owner SQL test subsequently passed.
+
+## Final review
+
+Owner SQL proof at candidate commit: 3,382 rows exact twice, 0 second imports, 1,657 exact-view positions, 762 native numeric values, six annual cross-source rows and constraint rollback PASS. Reviewer re-executed the full pipeline from both original ZIPs, reproduced the five export and five profile hashes and byte-identical tested manifest, reran the preflight on the handoff, and matched six Python and four published profile hashes against Git; all three DDL hashes match the owner CRLF and canonical LF bytes. EAFO reference CSV independently verified against its frozen original recovery archive. No independent second SQL run or independent double visual transcription. [Review](processed/s09_review.json).
