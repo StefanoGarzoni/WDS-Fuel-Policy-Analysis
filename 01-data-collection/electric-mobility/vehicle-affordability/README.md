@@ -41,3 +41,7 @@ Different sources may share this table while retaining their original metric def
 ## Integration
 
 EV versus ICE purchase cost, model availability and battery-cost trends. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+
+## Acquired companion inputs (not yet certified)
+
+The [IEA Global EV Trends certificate](../global-ev-trends/CERTIFICATION.md) pins the local original 2026 workbook and API archives. They contain 26,007 CSV price rows and 22,582 workbook price rows (3,425 API-only price-sales keys), excluded from the trend SQL table. The 2020 price series is absent in both formats. Reuse these originals and their hashes for affordability profiling, without duplicating trend facts; additional price sources and historical recovery remain to be assessed. Status remains S02 until the affordability-specific pipeline is evidenced.

@@ -1,0 +1,83 @@
+{
+  "stage": "S09 independent publication review",
+  "review_date": "2026-11-29",
+  "candidate_commit": "ca04a0a8ec593b3ec04197359d188fe5769b6d34",
+  "parent_main": "daf694a7a13b162be1102c40492299500925dbd1",
+  "changed_candidate_files": 13,
+  "handoff_sha256": "ace9ede1de8d13e69e23041ccdad1df165a365b0ce862ef1553534bd147adce6",
+  "handoff_checksum_entries_verified": 12,
+  "frozen_candidate_git_blobs_verified": 12,
+  "contract_sha256": "ba9e4faf02d468e4ba2e1e783499e2e46cac5858414ebfdcf65f68b58a404c2d",
+  "original_input_sha256": {
+    "EV data by country 2026.xlsx": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+    "GEVO2026 Policy Explorer.pdf": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510",
+    "WDS_IEA_EV_20261129_185436_013878.zip": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7",
+    "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip": "2c4b1378a7427cc6dc9f60393f1dc1db288594f5d9742bca26806e4d24ab787c"
+  },
+  "independent_replay": {
+    "pymupdf_version": "1.26.7",
+    "positions": 60285,
+    "canonical_keys": 26778,
+    "legacy_positions": 6699,
+    "legacy_component_checks": 710,
+    "legacy_outside_rounding": 0,
+    "legacy_overlap_pairs": 579,
+    "legacy_unequal_printed": 310,
+    "export_hashes_verified": 5,
+    "preflight_pass": true
+  },
+  "exports": {
+    "analytical_quality.json": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009",
+    "iea_observations.csv": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9",
+    "iea_snapshots.csv": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c",
+    "manifest.json": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2",
+    "source_quality.json": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc"
+  },
+  "sql_evidence_git_blob": "43799041cc9ae663f282b0b81979b536ea30b633",
+  "ddl_normalized_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "043_iea_ev_observations.sql": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad"
+  },
+  "runner_sha256": "78dd2726de6dd5dc253bf1108e31786145ed35ae5ed1ef15c381501573be0ef8",
+  "reference_git_blob": "f1cd420fde86d20a3a3f02db0a07cc887d68cf0e",
+  "sql_review": {
+    "owner_execution": true,
+    "independent_second_sql_execution": false,
+    "server_version": "16.0.4325.4",
+    "rows_verified_twice": 60291,
+    "second_pass_inserts": 0,
+    "views": {
+      "wds.v_iea_ev_2026_canonical": 26778,
+      "wds.v_iea_ev_historical": 25512,
+      "wds.v_iea_ev_legacy": 3615,
+      "wds.v_iea_ev_projections": 1261
+    },
+    "checks": {
+      "cross_source_pairs": 2,
+      "legacy_numeric_pre2010": 335,
+      "negative_mutation_rejected_and_rolled_back": true,
+      "share_out_of_range_flags": 5
+    },
+    "annual_comparison": [
+      {
+        "eafo_afir_points": 58189,
+        "ember_bev_registrations": 65982,
+        "eurostat_points": 51347,
+        "iea_bev_sales": "66000.00000000000000000000000",
+        "motus_installed": 64391,
+        "year": 2024
+      },
+      {
+        "eafo_afir_points": 70039,
+        "ember_bev_registrations": 94973,
+        "eurostat_points": 66501,
+        "iea_bev_sales": "95000.00000000000000000000000",
+        "motus_installed": 73047,
+        "year": 2025
+      }
+    ],
+    "persistent_database": false
+  },
+  "scope": "2026 trend CSV/XLSX plus full 2016 tables 6–13 and 2020 A.1–A.15; price and policy originals reserved, other vintages/report chart data and monthly products excluded.",
+  "source_corrections": []
+}

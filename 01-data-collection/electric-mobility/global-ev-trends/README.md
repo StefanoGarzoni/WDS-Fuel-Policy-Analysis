@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S06 candidate — real SQL evidence and S09 publication review pending.**
+**S09 · Analysis Ready (defined 2026 trend and legacy annex scope).** [Certificate](CERTIFICATION.md).
 
 ## Scope
 
@@ -14,7 +14,7 @@
 | 2026 workbook v2 (2026-05-26) | 49,375 physical rows; 26,793 trend rows |
 | 2016 report, tables 6–13 | 1,584 cells, 858 numeric, 2005–2015 |
 | 2020 report, annex A.1–A.15 | 5,115 cells, 2,757 numeric, 2005–2019 |
-| SQL candidate | 6 snapshots; 60,285 native positions (57,201 numeric, 3,084 blank) |
+| Verified SQL scope | 6 snapshots; 60,285 native positions (57,201 numeric, 3,084 blank) |
 | Canonical 2026 workbook view | 26,778 distinct keys (25,517 historical, 640 STEPS, 621 CPS) |
 
 Price-only parameters (26,007 CSV / 22,582 workbook rows) retained in complete local originals for `vehicle-affordability`; Policy Explorer PDF retained for Category 2, not a trend fact. Workbook example/pivot sheets are not additional observations. Historical oil displacement, electricity demand and battery deployment include estimates; historical category is not proof of direct measurement. Projection scenarios only 2035 in acquired edition.
@@ -22,9 +22,9 @@ Price-only parameters (26,007 CSV / 22,582 workbook rows) retained in complete l
 ## Pipeline and SQL
 
 - [Acquisition](acquire_iea_global_ev.py), [recovery](recover_iea_global_ev.py), [normalizer](normalize_iea.py), [PDF annex parser](extract_legacy.py), [analytical QA](qa_iea.py), [local SQL test](run_iea_sql_local.py).
-- Source ID `ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS`; proposed additive [DDL 043](../../database/schema/043_iea_ev_observations.sql) `wds.iea_ev_observations`. Key `(source_id, source_snapshot_sha256, locator)` with native row/column/page/table coordinates. Exact DECIMAL(38,23) and source token; legacy printed units and vintages separate; workbook aggregate label checked against its formula lookup. Shared provenance 001 reused; no incompatible insertion into Ember/ACI tables.
+- Source ID `ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS`; additive [DDL 043](../../database/schema/043_iea_ev_observations.sql) `wds.iea_ev_observations`. Key `(source_id, source_snapshot_sha256, locator)` with native row/column/page/table coordinates. Exact DECIMAL(38,23) and source token; legacy printed units and vintages separate; workbook aggregate label checked against its formula lookup. Shared provenance 001 reused; no incompatible insertion into Ember/ACI tables.
 - `v_iea_ev_2026_canonical` deduplicates only identical workbook rows within snapshot; `v_iea_ev_historical` excludes five out-of-range shares; `v_iea_ev_projections` keeps scenarios apart; `v_iea_ev_legacy` retains numeric legacy cells with source edition/units. Never sum source formats, aggregate and component geographies, or vintages. For each projection/model-based measure retain source-defined scenario and methodology.
-- [Manifest](processed/sql_candidate_manifest.json) · [Summary QA](processed/qa_summary.json) · [Discrepancies](DISCREPANCIES.md). Full originals, exports and detailed QA stay local; keep both ZIPs, XLSX and Policy Explorer unchanged. IEA license applicability differs by product/third-party inputs; no blanket redistribution asserted.
+- [Manifest](processed/sql_candidate_manifest.json) · [Summary QA](processed/qa_summary.json) · [SQL evidence](processed/sql_integration_evidence.json) · [Independent review](processed/s09_review.json) · [Discrepancies](DISCREPANCIES.md). Full originals, exports and detailed QA stay local; keep both ZIPs, XLSX and Policy Explorer unchanged. IEA license applicability differs by product/third-party inputs; no blanket redistribution asserted.
 
 ## Replay
 

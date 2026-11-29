@@ -1,6 +1,6 @@
 # Discrepancy Register — IEA Global EV Trends
 
-Frozen November 2026 owner acquisition; S06 candidate. No corrections applied. Full exact-key details and checks in local `source_quality.json` and `analytical_quality.json`, pinned by [manifest](processed/sql_candidate_manifest.json).
+Frozen November 2026 owner acquisition; S09 review complete for the defined trend scope. No corrections applied. Full exact-key details and checks in local `source_quality.json` and `analytical_quality.json`, pinned by [manifest](processed/sql_candidate_manifest.json).
 
 | ID | Finding | Decision |
 | --- | --- | --- |
