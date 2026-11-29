@@ -1,0 +1,1181 @@
+{
+  "version": 1,
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "scope": "Category 3 preservation inventory; historic certification unchanged; external paths relative to owner vault; all original archive bytes required, missing derived exports require replay; handoff packages retain execution history and auxiliary files.",
+  "datasets": {
+    "aci-fleet": {
+      "stage": "S09",
+      "evidence": [
+        "processed/sql_candidate_manifest.json",
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+          "sha256": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_ACI_HISTORICAL_20261127_091626.zip",
+          "sha256": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_ACI_20261126_205553.zip",
+          "sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+          "kind": "original"
+        },
+        {
+          "name": "aci_matrix_rows.csv.gz",
+          "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+          "kind": "derived"
+        },
+        {
+          "name": "aci_sheets.csv",
+          "sha256": "6a79adf0346c2cba5ed494f370ea2b1e5e3a7cf69688ff541da531d9e00c01dd",
+          "kind": "derived"
+        },
+        {
+          "name": "aci_snapshots_final.csv",
+          "sha256": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e",
+          "kind": "derived"
+        },
+        {
+          "name": "aci_source_rows.csv.gz",
+          "sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+          "kind": "derived"
+        },
+        {
+          "name": "aci_vehicle_fleet_final.csv",
+          "sha256": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b",
+          "kind": "derived"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "8d060ae4043cccc203bc432be524f21c18ec7ce2",
+          "bytes": 54
+        },
+        {
+          "path": "aci_inventory.py",
+          "blob": "9eecd7d09e5e96439da155bef0a9ba1ddc06a563",
+          "bytes": 1122
+        },
+        {
+          "path": "aci_profile.py",
+          "blob": "feb191986b064579b8ce25934c29cfe596eae66c",
+          "bytes": 5783
+        },
+        {
+          "path": "acquire_aci.py",
+          "blob": "af7bf2f5ec2a2b93d5a7e8f6fe462ee2d352e11f",
+          "bytes": 11800
+        },
+        {
+          "path": "build_aci_sql_exports.py",
+          "blob": "ba9bce942e9de5f66ddcb9e99004e8cd548d18bb",
+          "bytes": 12302
+        },
+        {
+          "path": "check_aci_ods.py",
+          "blob": "0358a9d88543bd03683368cfa9834aa87893b974",
+          "bytes": 2440
+        },
+        {
+          "path": "finish_aci_exports.py",
+          "blob": "efd99c151846fe42015a0f053bd6f75c72f0de9e",
+          "bytes": 5009
+        },
+        {
+          "path": "gap-recovery/profile_istat_tax.py",
+          "blob": "defc8b07fd9028bde5d0d7eb2d09cbd3b23e4664",
+          "bytes": 7053
+        },
+        {
+          "path": "gap-recovery/recover_aci_early_comparison.py",
+          "blob": "bbd4babe8b4eb36d4ac0e9e0b8a2a43c69dd833b",
+          "bytes": 2367
+        },
+        {
+          "path": "gap-recovery/recover_aci_historical.py",
+          "blob": "bf6e8d88a2c8f66adcd8238dbf956921ecd24cf4",
+          "bytes": 3882
+        },
+        {
+          "path": "prepare_aci_full.py",
+          "blob": "b72249b371ee8df4717144b735d716964cfad6a3",
+          "bytes": 8889
+        },
+        {
+          "path": "processed/aci_export_qa.json",
+          "blob": "e331e0ee42f4edc0f74803d9a6b59f8ae5b3349b",
+          "bytes": 365244
+        },
+        {
+          "path": "processed/acquisition_profile_summary.json",
+          "blob": "974b9b00fc841759755c1bfff04ab93b7d3d09d7",
+          "bytes": 1905
+        },
+        {
+          "path": "processed/final_fact_summary.json",
+          "blob": "ff7fa481bb6a4713037b13f09f791a2a7013b0aa",
+          "bytes": 1563
+        },
+        {
+          "path": "processed/historical_recovery_summary.json",
+          "blob": "21036691d4d3c061de3ad899c0c5b0509013c505",
+          "bytes": 1450
+        },
+        {
+          "path": "processed/matrix_final_qa.json",
+          "blob": "86409c5848d677ff05104e878f14a820ac0889b5",
+          "bytes": 7956
+        },
+        {
+          "path": "processed/matrix_physical_readback.json",
+          "blob": "cdaf8ce6d855865e2e0d43b67507721ec2807e4f",
+          "bytes": 542
+        },
+        {
+          "path": "processed/ods_fuel_parity.json",
+          "blob": "f78462794e5390a8e1c8c569c1cc8b71af2a0a34",
+          "bytes": 4939
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "cf54cc69bcd845442cd2a24721a36a1e0a5a9af3",
+          "bytes": 3895
+        },
+        {
+          "path": "processed/source_row_summary.json",
+          "blob": "2db4b2f6f058ee4684d7d820c075c12b4a57f752",
+          "bytes": 51576
+        },
+        {
+          "path": "processed/sql_candidate_manifest.json",
+          "blob": "1eb548f4f4c349e958510236d7bd9533dd6640f1",
+          "bytes": 1609
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "113bf451ab705d6c90612151613be2807f1310bc",
+          "bytes": 2860
+        },
+        {
+          "path": "processed/territorial_profile_summary.json",
+          "blob": "f1dceb16c91dcdda53e4baa61d8fa96956746a20",
+          "bytes": 3010
+        },
+        {
+          "path": "profile_core_fuels.py",
+          "blob": "31c670f66e4a1d7a93ffe0339d41698e5eba000b",
+          "bytes": 7177
+        },
+        {
+          "path": "profile_legacy_copert.py",
+          "blob": "1f8bb3940504401e2889f1fd52301b6b26cc361a",
+          "bytes": 3745
+        },
+        {
+          "path": "profile_recovered.py",
+          "blob": "59173ccb14f495d22f6ee5944d1051ddd5bcc416",
+          "bytes": 5193
+        },
+        {
+          "path": "profile_territorial.py",
+          "blob": "791446a3607be0571edfcd40f899bd2beb8dfbd6",
+          "bytes": 4493
+        },
+        {
+          "path": "read_core.py",
+          "blob": "4b27ec25d7ad3875a880b2febc98f31d34074f99",
+          "bytes": 4152
+        },
+        {
+          "path": "repair_aci_matrices.py",
+          "blob": "76cac3b4838d5a2631b7c92400978eac373bdff7",
+          "bytes": 7036
+        },
+        {
+          "path": "replay_aci.py",
+          "blob": "2a4366c16afeeef41f22516cdea636f935863ec3",
+          "bytes": 2287
+        },
+        {
+          "path": "run_aci_sql_local.py",
+          "blob": "92cb64e8fb73b135ea415bc60a686e50e735d4f7",
+          "bytes": 16150
+        },
+        {
+          "path": "stage_aci_sql_runner.py",
+          "blob": "d6a1f872dd2dc303ac5c7cdc4b117f084c0c8eac",
+          "bytes": 1807
+        },
+        {
+          "path": "verify_aci_exports.py",
+          "blob": "21e01fe1fe142e8c571a47a0146b36d0130a1a96",
+          "bytes": 3318
+        }
+      ],
+      "shared_inputs": []
+    },
+    "charging-infrastructure": {
+      "stage": "S09",
+      "evidence": [
+        "processed/sql_candidate_manifest.json",
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_EAFO_20261127_140004.zip",
+          "sha256": "3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_EAFO_RECOVERY_20261127_140923.zip",
+          "sha256": "c4566b34e3beae72eb6f0b852b2f40edd478a15e54e743094f22d3616cc082e4",
+          "kind": "original"
+        },
+        {
+          "name": "eafo_documents.csv",
+          "sha256": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52",
+          "kind": "derived"
+        },
+        {
+          "name": "eafo_observations.csv",
+          "sha256": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d",
+          "kind": "derived"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "648dc4b844f17bdf399e79b52f4f16bfd87a0be4",
+          "bytes": 36
+        },
+        {
+          "path": "acquire_eafo.py",
+          "blob": "4bdc38e1e2a7889e662cd1a3b5b906cbd01c97f6",
+          "bytes": 11123
+        },
+        {
+          "path": "gap-recovery/recover_eafo_csv.py",
+          "blob": "187cc06f2f8636264ad67916d6ace3b9ff36c0dc",
+          "bytes": 10320
+        },
+        {
+          "path": "normalize_eafo.py",
+          "blob": "38b31c6a0b14b4b03417777ba669490ada9acbf5",
+          "bytes": 11466
+        },
+        {
+          "path": "processed/acquisition_r1_summary.json",
+          "blob": "49ef61798adc1c0e50ca142538f17387cbe5b971",
+          "bytes": 943
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "b19846b31c48084a791b37e5c348f446c665015e",
+          "bytes": 2252
+        },
+        {
+          "path": "processed/sql_candidate_manifest.json",
+          "blob": "a2723578d57e5224093de01ecaf8a3d843b8199d",
+          "bytes": 5781
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "ce3629c52be7ee0cf31af96afb161c2dd33ba19f",
+          "bytes": 1930
+        },
+        {
+          "path": "run_eafo_sql_local.py",
+          "blob": "7f5244ded5c36923a27d2c5b039b4fa7af14004f",
+          "bytes": 11278
+        }
+      ],
+      "shared_inputs": []
+    },
+    "electricity-prices": {
+      "stage": "S09",
+      "evidence": [
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "electricity-handoff.zip",
+          "sha256": "393a631fbe3f237278de42d89d06ec5ea3ab41f15b127c7b0a6c3685814cdb00",
+          "kind": "handoff",
+          "pattern": "*ELECTRIC*HANDOFF*.zip"
+        }
+      ],
+      "git": [
+        {
+          "path": "electricity_prices.sql",
+          "blob": "f1c9c0d8c249abaad066e0871ed479e55f0b90b0",
+          "bytes": 1856
+        },
+        {
+          "path": "electricity_prices_view.sql",
+          "blob": "dd0bc178730e9826a729cf1a80ec615c73474eb0",
+          "bytes": 440
+        },
+        {
+          "path": "prepare_electricity.py",
+          "blob": "5d260e3edaad2b30f875bfa61e991706058dcf7e",
+          "bytes": 4249
+        },
+        {
+          "path": "processed/electricity_prices_all.csv.gz",
+          "blob": "de86eb464be12efc66aff46ea80f4bcf187a1166",
+          "bytes": 2088026,
+          "sha256": "ec931d47e7271f3a36c3293393992623be61469c5080ef29940910c5c6625578"
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "e2f83b98bb8d6b8ace688b31f9efd40c2c9e14b7",
+          "bytes": 1696
+        },
+        {
+          "path": "processed/source_quality.json",
+          "blob": "bcf857d3b7b210d42647665f3e0ea9da8e04a246",
+          "bytes": 4048
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "f4c3083080a739751b469e89df573867a2ee90fb",
+          "bytes": 1608
+        },
+        {
+          "path": "raw/nrg_pc_204_2026-11-26.tsv.gz",
+          "blob": "4e0668d2d1066b0dc9ef92f673810ec866d78ca4",
+          "bytes": 189008,
+          "sha256": "ae6f67aaaeac9351f325baa363b2ea030641ee928a2aad0b9f726629630c0ec3"
+        },
+        {
+          "path": "run_electricity_sql_local.py",
+          "blob": "4e5d7283515eea063664c3d66d415a147b7942c9",
+          "bytes": 9421
+        }
+      ],
+      "shared_inputs": []
+    },
+    "eurostat-charging": {
+      "stage": "S09",
+      "evidence": [
+        "processed/sql_candidate_manifest.json",
+        "processed/s09_review.json",
+        "processed/tsv_recovery.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip",
+          "sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_EUROSTAT_CHARGING_S06_SQL_HANDOFF.zip",
+          "sha256": "1e32ea402a63315f5f36ce231069ba8e84d45f7a47c283393cdad2934d9fa14e",
+          "kind": "handoff"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "824dac7208edfb1d82e603ab63d66b094f43ef55",
+          "bytes": 81
+        },
+        {
+          "path": "acquire_eurostat_charging.py",
+          "blob": "f98ec8f9e9189b5fade43f5d1aa0666166c80e2f",
+          "bytes": 6185,
+          "sha256": "0dfce7e30194e4cf122166066cf296424a36ff1a29ab72d02d701f2fe6c8c0ea"
+        },
+        {
+          "path": "normalize_eurostat.py",
+          "blob": "25d2824238ac4316f2c81bd573d0f11dec367aac",
+          "bytes": 7475,
+          "sha256": "548ec11e02d1fd8c1d4226737c7abf554aaa849d4c59e92b6d68727f7b379836"
+        },
+        {
+          "path": "processed/eurostat_charging_all.csv",
+          "blob": "d908d0e632e9e270cc8ff5ea708e48ce8bba83ee",
+          "bytes": 713341,
+          "sha256": "b2c6b3b643a3288df830553155b8f06ae12de6dfd149563be1d43946b4241c20"
+        },
+        {
+          "path": "processed/reconciliation.json",
+          "blob": "e14e3f548df941f86d5721890e72ee8e396e04b0",
+          "bytes": 67187,
+          "sha256": "0c1392f94d7c39fb944608c4323866a1eb64c43e7b780a9889cc9d39f77ab5c8"
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "ed34245117511a419e7c22e90c4be93d329095f6",
+          "bytes": 2033
+        },
+        {
+          "path": "processed/source_quality.json",
+          "blob": "4d3c67020d7f6ae9daf07c5ba08287bc80db86d8",
+          "bytes": 37026,
+          "sha256": "83873bda487eab6f201817f841bf3c25e617990ad26ed09495b8574803ab28e0"
+        },
+        {
+          "path": "processed/sql_candidate_manifest.json",
+          "blob": "e3163e0aa324f95e45d1bd4f3bfb0db5d5fe7413",
+          "bytes": 1262
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "f1cd420fde86d20a3a3f02db0a07cc887d68cf0e",
+          "bytes": 1758
+        },
+        {
+          "path": "processed/tsv_recovery.json",
+          "blob": "5d0fa3dcc7131ba99030980e178259808a188978",
+          "bytes": 1398
+        },
+        {
+          "path": "raw/acquisition_manifest.json",
+          "blob": "de96009ba66356c795bf0c8a6ce99109f6ccc6db",
+          "bytes": 4331,
+          "sha256": "504f98d811d628883fad4e1c9608c879c1e3ea57e409ecd548e4efcc18bec090"
+        },
+        {
+          "path": "raw/recovery/road_if_rchev.tsv.gz",
+          "blob": "7d6764a858c26298ed7c05fe9e4e02e5fd5af4ef",
+          "bytes": 2175,
+          "sha256": "0bb1d4a27d4c7a249a0bdf3e24f24f946e04cbf057aa2850a234eca990dbe2a2"
+        },
+        {
+          "path": "raw/recovery/road_if_rchevpow.tsv.gz",
+          "blob": "a8199f832657ddbf4b59bdd86ce624bff52e7bca",
+          "bytes": 4058,
+          "sha256": "f921bb26c9048a5e904e86b254866689259ed02cc3a1edae06c52d8ec877395e"
+        },
+        {
+          "path": "raw/road_if_rchev.json",
+          "blob": "67c0ca412d9d22249b61eabcf51fece36d5fd07c",
+          "bytes": 10180,
+          "sha256": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b"
+        },
+        {
+          "path": "raw/road_if_rchevpow.json",
+          "blob": "fa71cfb1ac04fb2c32626df3aba67cad16a5c7b3",
+          "bytes": 18466,
+          "sha256": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc"
+        },
+        {
+          "path": "recover_tsv.py",
+          "blob": "6ac848a6d4b5eadcfd3c97d0cf23fe3b821a6dd2",
+          "bytes": 2834,
+          "sha256": "189600ca102df9a8ebd27dde0f396ea1e747ca29a3d89adaee1f42df608a057d"
+        },
+        {
+          "path": "run_eurostat_sql_local.py",
+          "blob": "2e71dfc9c44a206d32ba13a0835fab7bcb66516e",
+          "bytes": 12431,
+          "sha256": "5a2eb36f4137194af605371e52331c6966425ceada027023cb47a5f7f97ccf13"
+        }
+      ],
+      "shared_inputs": []
+    },
+    "ev-registrations": {
+      "stage": "S09",
+      "evidence": [
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "ember-handoff.zip",
+          "sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7",
+          "kind": "handoff",
+          "pattern": "*EMBER*HANDOFF*.zip"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "9901f8bbf4e61dd3d2f9e02d30339f01e905cfa6",
+          "bytes": 98
+        },
+        {
+          "path": "ev_fleet_impact.sql",
+          "blob": "9614490da15d0650e30a0b58cc9b0be93741aca1",
+          "bytes": 1248
+        },
+        {
+          "path": "ev_registrations.sql",
+          "blob": "b3a0cba47a1a90cf921cecd02381150b60797f71",
+          "bytes": 2467
+        },
+        {
+          "path": "ev_registrations_view.sql",
+          "blob": "f8fbf4e5b462a426c513ef2ccf8e5a5dda76f411",
+          "bytes": 653
+        },
+        {
+          "path": "prepare_ember.py",
+          "blob": "0abbbe01fba13c4d10dd9072d66e09e071f3a549",
+          "bytes": 9768
+        },
+        {
+          "path": "processed/ev_fleet_impact_all.csv.gz",
+          "blob": "f017a62b370f2d896227ae2a174c813af1813b41",
+          "bytes": 2000,
+          "sha256": "c3c2899bf7f660f7029df69d916e73c45e31ba1214c22ea39a9ed1a9a3b657ad"
+        },
+        {
+          "path": "processed/ev_registrations_all.csv.gz",
+          "blob": "ac2e035a515a39b347fbe2239bdd159f96ae92af",
+          "bytes": 1486432,
+          "sha256": "3d124fcecf250eddc64d9784e031a43ad2c6db7ecd8122070d3d8ef9ddc5d303"
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "1c0aa1a0115975aa185d71d0c6d948ecde8ee775",
+          "bytes": 3215
+        },
+        {
+          "path": "processed/source_quality.json",
+          "blob": "62f48ea2f02216706b1586142102c9160304ef08",
+          "bytes": 15024
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "84aaecb260484e7d0aa31799cb08605f99c9b903",
+          "bytes": 2561
+        },
+        {
+          "path": "raw/ember_ev_sales_methodology.pdf",
+          "blob": "8a63a70bfeb96f883f84dcfd090b1f918d30ca28",
+          "bytes": 46911,
+          "sha256": "529973b02b488b19812f16c8942d25713fdedb6fe3ab804e99e2156610433827"
+        },
+        {
+          "path": "raw/monthly_ev_fleet_impact.csv",
+          "blob": "322a9c3e4ddb2baba1d3aa2f987c1faf9de97788",
+          "bytes": 4811,
+          "sha256": "1c790f2b3330643666e91ca981a38d15e3151149a79e8d1a8d027bbabb686ac5"
+        },
+        {
+          "path": "raw/monthly_ev_sales.csv",
+          "blob": "b6e803032c574c8ddffd40e2cfdf10fd4d6cf58c",
+          "bytes": 7730567,
+          "sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2"
+        },
+        {
+          "path": "run_ember_sql_local.py",
+          "blob": "1f1740c9fbbbfe4561f82c457af38fc5252f6844",
+          "bytes": 9833
+        }
+      ],
+      "shared_inputs": []
+    },
+    "global-ev-trends": {
+      "stage": "S09",
+      "evidence": [
+        "processed/sql_candidate_manifest.json",
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "EV data by country 2026.xlsx",
+          "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+          "kind": "original"
+        },
+        {
+          "name": "GEVO2026 Policy Explorer.pdf",
+          "sha256": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_IEA_EV_20261129_185436_013878.zip",
+          "sha256": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip",
+          "sha256": "2c4b1378a7427cc6dc9f60393f1dc1db288594f5d9742bca26806e4d24ab787c",
+          "kind": "original"
+        },
+        {
+          "name": "analytical_quality.json",
+          "sha256": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009",
+          "kind": "derived"
+        },
+        {
+          "name": "iea_observations.csv",
+          "sha256": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9",
+          "kind": "derived"
+        },
+        {
+          "name": "iea_snapshots.csv",
+          "sha256": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c",
+          "kind": "derived"
+        },
+        {
+          "name": "manifest.json",
+          "sha256": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2",
+          "kind": "derived"
+        },
+        {
+          "name": "source_quality.json",
+          "sha256": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc",
+          "kind": "derived"
+        },
+        {
+          "name": "WDS_IEA_EV_S06_SQL_HANDOFF.zip",
+          "sha256": "ace9ede1de8d13e69e23041ccdad1df165a365b0ce862ef1553534bd147adce6",
+          "kind": "handoff"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "8f32df5646be4d9c5e0471ef3f5e7b9f7f68b832",
+          "bytes": 53
+        },
+        {
+          "path": "acquire_iea_global_ev.py",
+          "blob": "17791bbd31d3447e80dcdd5971d11d9f79225cc0",
+          "bytes": 5994
+        },
+        {
+          "path": "extract_legacy.py",
+          "blob": "fc3c9a4ea3202f8322206404a581b29bb32c6ee2",
+          "bytes": 2198
+        },
+        {
+          "path": "normalize_iea.py",
+          "blob": "3960e8bd69b0c062fe7502f166cdc794a7ff56a2",
+          "bytes": 11737
+        },
+        {
+          "path": "processed/qa_summary.json",
+          "blob": "16065413c0e5f88a54752426c54f8c49078c7b75",
+          "bytes": 17854
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "865dde3f19b50d047e6bde30a7f6769c94cd050b",
+          "bytes": 3602
+        },
+        {
+          "path": "processed/sql_candidate_manifest.json",
+          "blob": "0fe51aba21af7cd8d9e350ea5645f4b851ef3ab1",
+          "bytes": 1225
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "43799041cc9ae663f282b0b81979b536ea30b633",
+          "bytes": 2338
+        },
+        {
+          "path": "qa_iea.py",
+          "blob": "f983dfa153cb2d8f72ec85f4f919759669cafe1e",
+          "bytes": 3603
+        },
+        {
+          "path": "recover_iea_global_ev.py",
+          "blob": "4c826da065b4098816a5ce3321ff8c205918c527",
+          "bytes": 3989
+        },
+        {
+          "path": "run_iea_sql_local.py",
+          "blob": "e01ba2803015a7e5d5174370cfa50822b64d7140",
+          "bytes": 10706
+        }
+      ],
+      "shared_inputs": []
+    },
+    "italy-registrations": {
+      "stage": "S09",
+      "evidence": [
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_UNRAE_20261126_153548.zip",
+          "sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip",
+          "sha256": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_UNRAE_LEGACY_20261126_162522.zip",
+          "sha256": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_UNRAE_RECOVERY_20261126_160507.zip",
+          "sha256": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a",
+          "kind": "original"
+        },
+        {
+          "name": "unrae_cells.csv",
+          "sha256": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8",
+          "kind": "derived"
+        },
+        {
+          "name": "unrae_snapshots.csv",
+          "sha256": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f",
+          "kind": "derived"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "9b637d46bfbc9b5e13ccb921879f860993209e48",
+          "bytes": 54
+        },
+        {
+          "path": "acquire_unrae.py",
+          "blob": "00bd72ce4b23577a8a01edce21597d160109a7ec",
+          "bytes": 12802
+        },
+        {
+          "path": "check_source_cells.py",
+          "blob": "ee0b17654ff52f2ec50ba0db0ce26554cbd1c031",
+          "bytes": 2911
+        },
+        {
+          "path": "gap-recovery/supplementary_inventory.json",
+          "blob": "63cdd9133e1fc8a1b7f67beb1bad385508d2ca8b",
+          "bytes": 1126
+        },
+        {
+          "path": "historical_profile.py",
+          "blob": "322f70a37f6bf4fb4024a17b5539192d30cdd79d",
+          "bytes": 5989
+        },
+        {
+          "path": "legacy_profile.py",
+          "blob": "b0f3f4999dc0627fe3df5d019ca6b0cd306410df",
+          "bytes": 5501
+        },
+        {
+          "path": "prepare_unrae.py",
+          "blob": "b3b0575fc7d0106ad7ce190805d1459c711694af",
+          "bytes": 14811
+        },
+        {
+          "path": "processed/normalization_summary.json",
+          "blob": "85eb38ece4756879cbf183b9ee6130c6d0edb510",
+          "bytes": 3069
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "4e4b9c2149d5eb0c227b96c54008a0fb36117c59",
+          "bytes": 3132
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "c552cf93a04362e8711c65726360c02ad410718d",
+          "bytes": 2989
+        },
+        {
+          "path": "profile_unrae.py",
+          "blob": "2274fd6b9a23e3ccdf34aeab24b36d02247c3428",
+          "bytes": 7448
+        },
+        {
+          "path": "recover_unrae.py",
+          "blob": "994e12173cc7019bf8805960319a2476ded3e88f",
+          "bytes": 8140
+        },
+        {
+          "path": "recover_unrae_legacy.py",
+          "blob": "deb16bf14c8a7aaecfbadc3bfc90aa96bfe8bcf1",
+          "bytes": 3724
+        },
+        {
+          "path": "recover_unrae_mobile_pdfs.py",
+          "blob": "b55ea324d8b609e3cbad6c64babd0dfc2abf3cbb",
+          "bytes": 4800
+        },
+        {
+          "path": "requirements-unrae.txt",
+          "blob": "5476f58876e4e07ddb77ade40d8d98b81a53aa70",
+          "bytes": 23
+        },
+        {
+          "path": "run_unrae_sql_local.py",
+          "blob": "0a9f7098b060a3749914d117e7f15d2f6cc66402",
+          "bytes": 15310
+        },
+        {
+          "path": "unrae_annual.py",
+          "blob": "92e45dca76a01705ea5128795826716d491bef28",
+          "bytes": 5082
+        },
+        {
+          "path": "unrae_cells.py",
+          "blob": "c1b12c9a46d1ca882be4b88d03a02b6d63d6844f",
+          "bytes": 7456
+        },
+        {
+          "path": "unrae_registration_observations.sql",
+          "blob": "b70b20b25924f6cdcbb5e0b22cb0a4d7495480d4",
+          "bytes": 3700
+        },
+        {
+          "path": "unrae_registration_views.sql",
+          "blob": "748d347f1a0307dd8c28d1983dbde28e173f68d9",
+          "bytes": 1193
+        }
+      ],
+      "shared_inputs": []
+    },
+    "motus-e-charging": {
+      "stage": "S09",
+      "evidence": [
+        "processed/sql_candidate_manifest.json",
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_MOTUS_20261129_151412.zip",
+          "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_MOTUS_RECOVERY_20261129_160229.zip",
+          "sha256": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea",
+          "kind": "original"
+        },
+        {
+          "name": "motus_annual_headlines.csv",
+          "sha256": "88a00fbf8805fc819458f2e64807d6f76b44f1b188159d729944aabf2881e716",
+          "kind": "derived"
+        },
+        {
+          "name": "motus_documents.csv",
+          "sha256": "9c6eb1d4712ad280810ae868a86a3e27cd9347d6d146cd2f771b746929338eda",
+          "kind": "derived"
+        },
+        {
+          "name": "motus_observations.csv",
+          "sha256": "814d63d1bb7c1db923b8b8d173dc6be28fabb0fabb46d6d1f32d8e99389260d6",
+          "kind": "derived"
+        },
+        {
+          "name": "motus_snapshots.csv",
+          "sha256": "13fc93a479a44ea4786e535723009cec234f4719cc7097287c472cf6ece09a6a",
+          "kind": "derived"
+        },
+        {
+          "name": "motus_workbook_cells.csv",
+          "sha256": "252d3bafe7ff2f77b6eb3696478d870725a31ae24bae4ece522acbb145740684",
+          "kind": "derived"
+        },
+        {
+          "name": "profiles/html/html_profile.json",
+          "sha256": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a",
+          "kind": "derived"
+        },
+        {
+          "name": "profiles/r2/object_inventory.json",
+          "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+          "kind": "derived"
+        },
+        {
+          "name": "profiles/r2/r2_profile.json",
+          "sha256": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e",
+          "kind": "derived"
+        },
+        {
+          "name": "profiles/visual/visual_review.json",
+          "sha256": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9",
+          "kind": "derived"
+        },
+        {
+          "name": "profiles/wb/workbook_profile.json",
+          "sha256": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f",
+          "kind": "derived"
+        },
+        {
+          "name": "manifest.json",
+          "sha256": "2a5c66e206b11aa71dcf9a05b707fbf7f438860a88936f2d15dfc8c736dbb632",
+          "kind": "derived"
+        },
+        {
+          "name": "eafo_italy_recharging_points_afir.csv",
+          "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+          "kind": "derived"
+        },
+        {
+          "name": "WDS_MOTUS_S06_SQL_HANDOFF.zip",
+          "sha256": "db74556d612909a0c2b90cd3182526117fa5f30040b8f124e7573860fb415dec",
+          "kind": "handoff"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "a9b794a09860d50efa79e170ee75b7ae80536063",
+          "bytes": 54
+        },
+        {
+          "path": "acquire_motus.py",
+          "blob": "2dcf5ea42e2a7bf2aa5473894a58efd68713369c",
+          "bytes": 12688
+        },
+        {
+          "path": "gap-recovery/recover_motus_assets.py",
+          "blob": "70ed15b1c18e8fa25ac5bc330c698ca60b31a9fc",
+          "bytes": 4551
+        },
+        {
+          "path": "normalize_motus.py",
+          "blob": "0bf2733485a45adac3e957fa65883eda23d76a33",
+          "bytes": 9141
+        },
+        {
+          "path": "processed/acquisition_r1_summary.json",
+          "blob": "f66efc23536f728ff1bc06646fca8733685de14a",
+          "bytes": 2482
+        },
+        {
+          "path": "processed/html_profile.json",
+          "blob": "e1eef093f87de53b51afe5693cfa5d51a00de461",
+          "bytes": 1625
+        },
+        {
+          "path": "processed/r2_profile.json",
+          "blob": "adeb0beb5131fb3f1b7d7f1db5d25d2264b6e17b",
+          "bytes": 659
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "ea29ce4b3fe0730e9f9bb0a388952ffcb86ab37a",
+          "bytes": 3350
+        },
+        {
+          "path": "processed/sql_candidate_manifest.json",
+          "blob": "1b7c96982cad8ad4b3266b2c895bd217872d8f26",
+          "bytes": 3020
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "cc9d3222c3c82a01c5e5c75fff48689eb4473b23",
+          "bytes": 3646
+        },
+        {
+          "path": "processed/visual_review.json",
+          "blob": "ec312f0d682aeeaf5370701d06dc373945bbe7b1",
+          "bytes": 17661
+        },
+        {
+          "path": "processed/workbook_profile.json",
+          "blob": "0b012d35581538ca355816df7ee11d04d738c739",
+          "bytes": 4733
+        },
+        {
+          "path": "profile_motus_html.py",
+          "blob": "9e844909cf6782409ed4bcc579c6c59b3169a9bb",
+          "bytes": 4490
+        },
+        {
+          "path": "profile_motus_workbooks.py",
+          "blob": "c98fb8eaff380f0d4d851b2dd740f80cbb15f868",
+          "bytes": 7766
+        },
+        {
+          "path": "profile_r2.py",
+          "blob": "e604476d7ba3036c4fb4c51b71757d32ad397b5c",
+          "bytes": 4559
+        },
+        {
+          "path": "requirements-replay.txt",
+          "blob": "7efa770480ba25edf30d449977783d2efd7d2a3f",
+          "bytes": 39
+        },
+        {
+          "path": "run_motus_sql_local.py",
+          "blob": "0f9e3052b7109f881a342c5511930eb0f227c838",
+          "bytes": 13148
+        },
+        {
+          "path": "source_seeds.json",
+          "blob": "f08e39620fd1cec35398226dfa042e60ee1cb579",
+          "bytes": 7509
+        },
+        {
+          "path": "visual_review.py",
+          "blob": "0f21b18d22ef22e7443cbbd18b8cffec83e405f6",
+          "bytes": 16340
+        }
+      ],
+      "shared_inputs": [
+        {
+          "dataset": "charging-infrastructure",
+          "name": "WDS_EAFO_RECOVERY_20261127_140923.zip",
+          "member": "objects/c0/c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+          "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e"
+        },
+        {
+          "dataset": "ev-registrations",
+          "git_path": "raw/monthly_ev_sales.csv",
+          "sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2"
+        }
+      ]
+    },
+    "public-charging-costs": {
+      "stage": "S09",
+      "evidence": [
+        "processed/sql_candidate_manifest.json",
+        "processed/s09_review.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_MIMIT_CHARGING_20261129_193707_038402.zip",
+          "sha256": "b5bb98d073236f738c098f8e527aae6a146f5f6df7f6a67e1866f7f2792e2004",
+          "kind": "original"
+        },
+        {
+          "name": "WDS_MIMIT_CHARGING_RECOVERY_20261129_194246_246875.zip",
+          "sha256": "e7de6175eb65ecb2354f5f3ea257631bd742d34eaa5ce0e9ed492030a92d51a5",
+          "kind": "original"
+        },
+        {
+          "name": "mimit_observations.csv",
+          "sha256": "7b940bcf8bb517ecfe0ab794ddcdf86e400346cd42e2069a6d5f13d6f868a1a7",
+          "kind": "derived"
+        },
+        {
+          "name": "mimit_report_metadata.csv",
+          "sha256": "ebba849cb22846cb76d8aa320f2d6468e7e0b0a6b1c5fd35940991466811ce24",
+          "kind": "derived"
+        },
+        {
+          "name": "mimit_snapshots.csv",
+          "sha256": "ef6e585a614cd5ee0aac09b5d855a6ea5cfec2d107de02d4d20435ebed88e253",
+          "kind": "derived"
+        },
+        {
+          "name": "qa_summary.json",
+          "sha256": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5",
+          "kind": "derived"
+        },
+        {
+          "name": "source_inventory.json",
+          "sha256": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68",
+          "kind": "derived"
+        },
+        {
+          "name": "WDS_MIMIT_CHARGING_S06_SQL_HANDOFF_R1.zip",
+          "sha256": "7b1b3c6273f26586072e8788e68015a7d9f6e529b298fb76e6bcfc7621df017f",
+          "kind": "handoff"
+        },
+        {
+          "name": "WDS_MIMIT_CHARGING_S06_SQL_HANDOFF.zip",
+          "sha256": "d8d4f05f19f65d0d8350126a33b5d5616dca60a9bcf6649867fd9a84bcc2e1d1",
+          "kind": "superseded_handoff"
+        }
+      ],
+      "git": [
+        {
+          "path": ".gitattributes",
+          "blob": "8f32df5646be4d9c5e0471ef3f5e7b9f7f68b832",
+          "bytes": 53
+        },
+        {
+          "path": "acquire_mimit_charging.py",
+          "blob": "403923d8af4cb1b49cf618990e22116ed459e730",
+          "bytes": 9775
+        },
+        {
+          "path": "normalize_mimit.py",
+          "blob": "3be9867d66db9f6e168e18fa95a0b111a41e45e8",
+          "bytes": 18993
+        },
+        {
+          "path": "processed/qa_summary.json",
+          "blob": "484f8204263bad1543245188d4926923534a3c80",
+          "bytes": 14145
+        },
+        {
+          "path": "processed/s09_review.json",
+          "blob": "564148b1d505cefcd6b41dd39a042a87aeeba98e",
+          "bytes": 3083
+        },
+        {
+          "path": "processed/source_inventory.json",
+          "blob": "fe45069c44a050507766eff31153f570cd0e2ecc",
+          "bytes": 133638
+        },
+        {
+          "path": "processed/sql_candidate_manifest.json",
+          "blob": "98d28aa1131c210a2043f9c31e13cbf925397756",
+          "bytes": 1160
+        },
+        {
+          "path": "processed/sql_integration_evidence.json",
+          "blob": "2acbc3f0e46d8fadd48b83d548a7c3f62fdbd2d1",
+          "bytes": 10139
+        },
+        {
+          "path": "recover_mimit_charging.py",
+          "blob": "3d28c0ada7dbfb86b20bf444393db5b93de3ac31",
+          "bytes": 5948
+        },
+        {
+          "path": "run_mimit_sql_local.py",
+          "blob": "29807004c973ea62ef3c785ba263b5bb5a1c05c1",
+          "bytes": 14374
+        }
+      ],
+      "shared_inputs": []
+    },
+    "vehicle-affordability": {
+      "stage": "S03",
+      "evidence": [
+        "processed/acquisition_checkpoint.json"
+      ],
+      "external": [
+        {
+          "name": "WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+          "sha256": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8",
+          "kind": "original"
+        },
+        {
+          "name": "chart_inventory.json",
+          "sha256": "056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5",
+          "kind": "derived"
+        }
+      ],
+      "git": [
+        {
+          "path": "acquire_iea_affordability.py",
+          "blob": "9d035f77faa1ca670ca8678c1dd50544d23a868c",
+          "bytes": 11838
+        },
+        {
+          "path": "processed/acquisition_checkpoint.json",
+          "blob": "4887db7d8e6936eabad54043bc4d463faf8406e4",
+          "bytes": 956
+        },
+        {
+          "path": "profile_iea_affordability_charts.py",
+          "blob": "68f05ed379fa5a6120d9f5dcd8241a5b5ac0ea9a",
+          "bytes": 4960
+        }
+      ],
+      "shared_inputs": [
+        {
+          "dataset": "global-ev-trends",
+          "names": [
+            "EV data by country 2026.xlsx",
+            "WDS_IEA_EV_20261129_185436_013878.zip",
+            "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip"
+          ]
+        }
+      ]
+    }
+  }
+}

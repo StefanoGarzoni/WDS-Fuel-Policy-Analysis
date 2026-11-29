@@ -37,3 +37,6 @@ python run_iea_sql_local.py --data "$HOME\Downloads\WDS_IEA_REPLAY" --contract p
 ```
 
 The real runner additionally requires `--repo`, `--ddl`, `--evidence`; it creates and removes a disposable SQL Server. Comparisons use frozen previously certified Eurostat/EAFO/Motus/Ember reference evidence, not simultaneous full-source load. No inferred first-publication timestamps or permanent deployment. Historical chart/body values outside the two complete statistical annexes, other annual editions and separate monthly 2026 products are not certified by this scope.
+
+**Archive and replay preservation:** [Category storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `global-ev-trends`). Resolve original/derived files by exact SHA-256 in Git or the external dataset vault. Owner-vault verification pending; existing scope/status unchanged.
+Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.

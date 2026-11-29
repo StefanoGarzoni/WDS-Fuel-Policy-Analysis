@@ -64,3 +64,5 @@ Replay from the dataset folder:
 ```powershell
 python profile_iea_affordability_charts.py --archive "$HOME\Downloads\WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip" --output "$HOME\Downloads\WDS_IEA_AFF_CHART_PROFILE"
 ```
+
+**Archive and replay preservation:** [Category storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `vehicle-affordability`). Resolve original/derived files by exact SHA-256 in Git or the external dataset vault. Owner-vault verification pending; existing scope/status unchanged.

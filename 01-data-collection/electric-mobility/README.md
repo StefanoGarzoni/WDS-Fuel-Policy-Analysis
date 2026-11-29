@@ -56,3 +56,7 @@ After the remaining dataset (IEA vehicle affordability, currently S03), review t
 Retain separate immutable editions, distinguish unavailable vs unextracted vs failed acquisition, and recertify only additional verified scopes. See each certificate and discrepancy register.
 
 [Governance and reproducibility audit checkpoint](GOVERNANCE_AUDIT.md) — intermediate documentation, durable archive locations, schema reuse, replay code and ER consistency must be checked before category closure.
+
+## Preservation checkpoint
+
+[Archive and replay storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json) · [Local preservation tool](archive_category3.py). Owner-vault verification pending; no certification scope changed. Complete preservation alignment before further gap recovery; final category audit remains mandatory.

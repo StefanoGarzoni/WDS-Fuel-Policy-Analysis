@@ -28,3 +28,5 @@ Canonical [032 sales](../../database/schema/032_ev_registrations.sql), [033 impa
 ## Reproduction
 
 From repository root, `python 01-data-collection/electric-mobility/ev-registrations/prepare_ember.py`, then `python 01-data-collection/electric-mobility/ev-registrations/run_ember_sql_local.py` (Linux Docker, ODBC 18, pyodbc). Real SQL proof is recorded in [processed/sql_integration_evidence.json](processed/sql_integration_evidence.json). No permanent database or hosted CI.
+
+**Archive and replay preservation:** [Category storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `ev-registrations`). Resolve original/derived files by exact SHA-256 in Git or the external dataset vault. Owner-vault verification pending; existing scope/status unchanged.

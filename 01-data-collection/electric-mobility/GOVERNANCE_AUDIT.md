@@ -19,3 +19,7 @@ Audit of main at [86fccc9](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Ana
 4. Do not label the category closed until recovery and final governance audit are complete; no claim that every unavailable publication can be recovered.
 
 [Category](README.md) · [Phase contract](../README.md) · [Database](../database/README.md) · [ER](../database/ER.md).
+
+## Preservation alignment — checkpoint
+
+[Archive contract](ARCHIVE.md) and [inventory](archive_inventory.json) now pin 145 dataset Git files, 19 external originals, 32 derived/replay artifacts and seven historical handoffs. Three exact historic orchestration wrappers are now versioned under their dataset `replay/history/`. Eight originals and four handoffs rehashed by reviewer; synthetic preservation tests passed. Owner archive scan, unclassified/multipart delivery reconciliation, second backup and integrated replay audit remain open. No change to S09 status or SQL schema. Sequence: preservation alignment, affordability completion, category gap recovery, final audit of all data/code/schema/documentation, then next category.

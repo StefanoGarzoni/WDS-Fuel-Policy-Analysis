@@ -44,3 +44,5 @@ python 01-data-collection/electric-mobility/electricity-prices/prepare_electrici
 python 01-data-collection/electric-mobility/electricity-prices/run_electricity_sql_local.py
 ```
 SQL test requires Linux Docker, ODBC 18 and pyodbc; it creates and removes an isolated SQL Server 2022 Developer container. See [ER](../../database/ER.md) and [source registry](../../database/source_catalog.csv).
+
+**Archive and replay preservation:** [Category storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `electricity-prices`). Resolve original/derived files by exact SHA-256 in Git or the external dataset vault. Owner-vault verification pending; existing scope/status unchanged.

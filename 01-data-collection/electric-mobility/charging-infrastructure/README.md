@@ -27,3 +27,5 @@ SQL: [039](../../database/schema/039_charging_infrastructure.sql) / [040](../../
 ## Reproduce
 
 From this directory: `python normalize_eafo.py --archives <R1.zip> <R2.zip> --out <new-directory>`. The real SQL runner also requires `--schema ../../database/schema --ember ../ev-registrations/raw/monthly_ev_sales.csv --evidence <new-proof.json>` and the same `--archives` and `--out` arguments. Keep the original ZIPs in durable project storage. Script and SQL hashes are pinned; SQL LF/CRLF equivalence is checked by the runner. [Independent review](processed/s09_review.json).
+
+**Archive and replay preservation:** [Category storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `charging-infrastructure`). Resolve original/derived files by exact SHA-256 in Git or the external dataset vault. Owner-vault verification pending; existing scope/status unchanged.
