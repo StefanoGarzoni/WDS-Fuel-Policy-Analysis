@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S06 candidate — real SQL verification and final S09 review pending.** Frozen national JSON-stat scope, acquired 2026-11-29.
+**S09 · Analysis Ready (frozen national source scope).** [Certificate](CERTIFICATION.md). Frozen national JSON-stat scope, acquired 2026-11-29.
 
 ## Scope
 
@@ -21,7 +21,7 @@ Annual end-of-year stock, 2019–2025; source collection began in 2019. Dataset-
 - [Normalizer](normalize_eurostat.py), [all positions](processed/eurostat_charging_all.csv), [QA](processed/source_quality.json), [reconciliation](processed/reconciliation.json), [candidate manifest](processed/sql_candidate_manifest.json).
 - [Discrepancies](DISCREPANCIES.md), [optional TSV recovery](recover_tsv.py), [SQL runner](run_eurostat_sql_local.py), [DDL 042](../../database/schema/042_eurostat_charging.sql).
 
-Run `python normalize_eurostat.py` from this directory. Full SQL replay uses the original ZIP, canonical schema directory and certified Motus-E SQL evidence as explicit arguments; see runner `--help`. No permanent database. The initial TSV requests failed HTTP 400; unfiltered JSON-stat is the canonical frozen source. Alternate TSV retrieval is separately recorded and never changes the frozen input.
+Run `python normalize_eurostat.py` from this directory. Full SQL replay uses the original ZIP, canonical schema directory and certified Motus-E SQL evidence as explicit arguments; see runner `--help`. No permanent database. The initial TSV requests failed HTTP 400; both alternate official compressed TSVs were subsequently acquired and independently reconciled with the frozen JSON-stat (488 + 1,181 numeric/flagged keys, zero differences). [TSV totals](raw/recovery/road_if_rchev.tsv.gz) · [TSV power classes](raw/recovery/road_if_rchevpow.tsv.gz) · [Recovery evidence](processed/tsv_recovery.json). JSON-stat remains the canonical SQL input. [SQL evidence](processed/sql_integration_evidence.json) · [Independent review](processed/s09_review.json).
 
 ## SQL and analytical use
 

@@ -1,10 +1,10 @@
 # Discrepancy Register — Eurostat charging
 
-Frozen unfiltered JSON-stat snapshots acquired 2026-11-29; SQL review pending. Exact keys and residuals in [source QA](processed/source_quality.json) and [reconciliation](processed/reconciliation.json). **No source values corrected.**
+Frozen unfiltered JSON-stat snapshots acquired 2026-11-29; SQL and S09 review complete for the frozen national scope. Exact keys and residuals in [source QA](processed/source_quality.json) and [reconciliation](processed/reconciliation.json). **No source values corrected.**
 
 | ID | Finding | Disposition |
 | --- | --- | --- |
-| EC-01 | TSV HTTP 400 for both initial requests | Canonical JSON-stat retained; optional alternate-format recovery separate; no replacement of frozen inputs |
+| EC-01 | TSV HTTP 400 for both initial requests | Resolved: both alternate official TSVs acquired and independently matched (1,669 numeric/flagged keys; zero differences); canonical JSON-stat retained |
 | EC-02 | 2,603 absent numeric positions, including 2 CH flagged `m`; 129 genuine zeros | Retain every cube position; no zero imputation; distinguish flagged missing and absent |
 | EC-03 | 128 `i` values; 2 `b` values | Preserve flags; methodology notes EAFO imputation; not independent corroboration in every case |
 | EC-04 | 22 fractional NR positions, all CH (3 + 19) | Preserve exact decimals; no rounding; flag via QA |

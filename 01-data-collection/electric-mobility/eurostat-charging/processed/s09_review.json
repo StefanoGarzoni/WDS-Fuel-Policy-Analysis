@@ -1,0 +1,52 @@
+{
+  "stage": "S09 independent publication review",
+  "review_date": "2026-11-29",
+  "candidate_commit": "0e86ab17986b7f13125a0d2a11c9358c30317a2e",
+  "parent_main": "dd85a445914b738d9b188d8285bb320f6cc7416e",
+  "changed_candidate_files": 19,
+  "archive_sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1",
+  "handoff_sha256": "1e32ea402a63315f5f36ce231069ba8e84d45f7a47c283393cdad2934d9fa14e",
+  "candidate_manifest_sha256": "c20f57bc68277eaeb2507877168a7b22c6a25c11bc2b20d4b968bfcc7453a8a4",
+  "independent_original_replay": {
+    "positions": 4270,
+    "numeric": 1667,
+    "reconciliation_pairs": 479,
+    "mismatches": 28,
+    "manifest_file_hashes_verified": 10,
+    "git_blob_matches": 10,
+    "ddl_042_hash_and_blob_match": true
+  },
+  "independent_tsv_readback": [
+    {
+      "dataset": "road_if_rchev",
+      "sha256": "0bb1d4a27d4c7a249a0bdf3e24f24f946e04cbf057aa2850a234eca990dbe2a2",
+      "git_blob": "7d6764a858c26298ed7c05fe9e4e02e5fd5af4ef",
+      "numeric_or_flagged_keys": 488,
+      "differences": 0
+    },
+    {
+      "dataset": "road_if_rchevpow",
+      "sha256": "f921bb26c9048a5e904e86b254866689259ed02cc3a1edae06c52d8ec877395e",
+      "git_blob": "a8199f832657ddbf4b59bdd86ce624bff52e7bca",
+      "numeric_or_flagged_keys": 1181,
+      "differences": 0
+    }
+  ],
+  "sql_evidence_git_blob": "f1cd420fde86d20a3a3f02db0a07cc887d68cf0e",
+  "sql_evidence_review": {
+    "owner_execution": true,
+    "independent_second_sql_execution": false,
+    "server_version": "16.0.4325.4",
+    "rows_verified_twice": 4272,
+    "second_pass_inserts": 0,
+    "view_positions": 316,
+    "reconciliation_pairs": 479,
+    "residuals_preserved": 28,
+    "cross_source_pairs": 2,
+    "negative_mutation_rollback": true,
+    "motus_reference_git_blob": "cc9d3222c3c82a01c5e5c75fff48689eb4473b23",
+    "persistent_database": false
+  },
+  "source_corrections": [],
+  "scope": "Frozen national JSON-stat 2019–2025; matched alternate TSVs; no claim of complete numeric coverage or first-publication dates."
+}
