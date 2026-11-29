@@ -1,0 +1,98 @@
+{
+  "stage": "real SQL evidence; S09 review pending",
+  "server_version": "16.0.4325.4",
+  "server_edition": "Developer Edition (64-bit)",
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "tables": {
+    "wds.source_snapshots": {
+      "first_load": 326,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.charging_source_documents": {
+      "first_load": 192,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.charging_infrastructure": {
+      "first_load": 1657,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.motus_workbook_cells": {
+      "first_load": 1207,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    }
+  },
+  "checks": {
+    "exact_view_positions": 1657,
+    "native_exact_numeric_positions": 762,
+    "annual_cross_source_pairs": 6,
+    "negative_mutation_rejected_and_rolled_back": true
+  },
+  "annual_comparison": [
+    {
+      "year": 2020,
+      "motus_installed": 19324,
+      "eafo_afir_points": 11564,
+      "ember_bev_registrations": 32471
+    },
+    {
+      "year": 2021,
+      "motus_installed": 26024,
+      "eafo_afir_points": 21365,
+      "ember_bev_registrations": 67484
+    },
+    {
+      "year": 2022,
+      "motus_installed": 36772,
+      "eafo_afir_points": 30855,
+      "ember_bev_registrations": 49537
+    },
+    {
+      "year": 2023,
+      "motus_installed": 50678,
+      "eafo_afir_points": 41113,
+      "ember_bev_registrations": 66664
+    },
+    {
+      "year": 2024,
+      "motus_installed": 64391,
+      "eafo_afir_points": 58189,
+      "ember_bev_registrations": 65982
+    },
+    {
+      "year": 2025,
+      "motus_installed": 73047,
+      "eafo_afir_points": 70039,
+      "ember_bev_registrations": 94973
+    }
+  ],
+  "archives": {
+    "WDS_MOTUS_20261129_151412.zip": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+    "WDS_MOTUS_RECOVERY_20261129_160229.zip": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea"
+  },
+  "exports": {
+    "motus_annual_headlines.csv": "88a00fbf8805fc819458f2e64807d6f76b44f1b188159d729944aabf2881e716",
+    "motus_documents.csv": "9c6eb1d4712ad280810ae868a86a3e27cd9347d6d146cd2f771b746929338eda",
+    "motus_observations.csv": "814d63d1bb7c1db923b8b8d173dc6be28fabb0fabb46d6d1f32d8e99389260d6",
+    "motus_snapshots.csv": "13fc93a479a44ea4786e535723009cec234f4719cc7097287c472cf6ece09a6a",
+    "motus_workbook_cells.csv": "252d3bafe7ff2f77b6eb3696478d870725a31ae24bae4ece522acbb145740684"
+  },
+  "ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "039_charging_infrastructure.sql": "dbf5fe7aca1e5953da66c68ba8c97f8c01962d0bbb9f6e2cbcf3d01231350c61",
+    "041_motus_workbook_native.sql": "9a25c630418cdc2d41ce0d9f1464af147e3429492dbddb673afd7ee2365cc78b"
+  },
+  "ddl_normalized_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "039_charging_infrastructure.sql": "ee13c56c9d9b21921186e6d31f07611bef4675a95933894fb9f7239dbc6bff3f",
+    "041_motus_workbook_native.sql": "939a001df172ea4ec5644c40041e8edc3fe88c9d1ea3f075aca11b0cc63fb9c7"
+  },
+  "runner_sha256": "ce3a31697a343f8f6a9154b24074ed140e2b1b611528ba09c4cb216da5692d01",
+  "manifest_sha256": "2a5c66e206b11aa71dcf9a05b707fbf7f438860a88936f2d15dfc8c736dbb632",
+  "eafo_reference_sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+  "ember_sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+  "persistent_database": false
+}

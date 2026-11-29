@@ -1,0 +1,91 @@
+{
+  "articles": 142,
+  "main_found": 142,
+  "article_publication_candidates": 142,
+  "charging_blocks": 85,
+  "articles_with_charging_blocks": 85,
+  "positions": 234,
+  "explicit_period_positions": 204,
+  "undated_positions": 30,
+  "distinct_periods": [
+    "2020-09",
+    "2020-12",
+    "2021-03",
+    "2021-06",
+    "2021-09",
+    "2021-12",
+    "2022-03",
+    "2022-06",
+    "2022-09",
+    "2022-12",
+    "2023-03",
+    "2023-06",
+    "2023-09",
+    "2023-12",
+    "2024-03",
+    "2024-06",
+    "2024-09",
+    "2024-12",
+    "2025-03",
+    "2025-06",
+    "2025-09",
+    "2025-12",
+    "2026-03",
+    "2026-06",
+    "2026-09"
+  ],
+  "conflicting_dated_values": [
+    {
+      "period": "2022-12",
+      "metric": "public_locations",
+      "values": [
+        14048,
+        15048
+      ]
+    },
+    {
+      "period": "2023-09",
+      "metric": "installed_public_points",
+      "values": [
+        47228,
+        50678
+      ]
+    },
+    {
+      "period": "2023-09",
+      "metric": "installed_public_stations",
+      "values": [
+        26029,
+        26997
+      ]
+    },
+    {
+      "period": "2023-09",
+      "metric": "public_locations",
+      "values": [
+        17154,
+        17537
+      ]
+    },
+    {
+      "period": "2025-03",
+      "metric": "installed_public_points",
+      "values": [
+        65992,
+        67561
+      ]
+    },
+    {
+      "period": "2025-03",
+      "metric": "installed_public_stations",
+      "values": [
+        34464,
+        35316
+      ]
+    }
+  ],
+  "skipped": [],
+  "hashes": {
+    "html_summary_positions.csv": "cb52f7b609b673554ffce0beecbabaa3ec6c4a899cdcda9a9a465df97c824cb0"
+  }
+}

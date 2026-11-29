@@ -1,0 +1,677 @@
+{
+  "positions": 631,
+  "source_objects": 27,
+  "sections": 85,
+  "methods": {
+    "pdf_text_verified": 46,
+    "manual_visual": 306,
+    "pdf_table_text_visual_verified": 184,
+    "pdf_table_text_verified": 95
+  },
+  "checks": [
+    {
+      "check": "regional_map_sum",
+      "period": "2022-12",
+      "reported": 36772,
+      "calculated": 36772,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Installato AC",
+      "reported": 50353,
+      "calculated": 50353,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Attivato AC",
+      "reported": 44464,
+      "calculated": 44464,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Installato DC",
+      "reported": 14038,
+      "calculated": 14038,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Attivato DC",
+      "reported": 9629,
+      "calculated": 9629,
+      "residual": 0
+    },
+    {
+      "check": "regional_printed_totals_vs_headline",
+      "period": "2024-12",
+      "label": "installed",
+      "reported": 64391,
+      "calculated": 64391,
+      "residual": 0
+    },
+    {
+      "check": "regional_printed_totals_vs_headline",
+      "period": "2024-12",
+      "label": "active",
+      "reported": 54093,
+      "calculated": 54093,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Installato AC",
+      "reported": 53621,
+      "calculated": 53621,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Attivato AC",
+      "reported": 47657,
+      "calculated": 47657,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Installato DC",
+      "reported": 19427,
+      "calculated": 19427,
+      "residual": 0
+    },
+    {
+      "check": "regional_column_sum",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Attivato DC",
+      "reported": 14489,
+      "calculated": 14489,
+      "residual": 0
+    },
+    {
+      "check": "regional_printed_totals_vs_headline",
+      "period": "2025-12",
+      "label": "installed",
+      "reported": 73047,
+      "calculated": 73048,
+      "residual": -1
+    },
+    {
+      "check": "regional_printed_totals_vs_headline",
+      "period": "2025-12",
+      "label": "active",
+      "reported": 62145,
+      "calculated": 62146,
+      "residual": -1
+    },
+    {
+      "check": "power_class_sum",
+      "period": "2024-12",
+      "label": "installed",
+      "reported": 64391,
+      "calculated": 64391,
+      "residual": 0
+    },
+    {
+      "check": "power_class_sum",
+      "period": "2024-12",
+      "label": "active",
+      "reported": 54093,
+      "calculated": 54093,
+      "residual": 0
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Roma per_1000",
+      "reported": "1.2",
+      "calculated": "1.223886879398650229856714533",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Roma per_km2",
+      "reported": "2.4",
+      "calculated": "2.421911421911421911421911422",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Milano per_1000",
+      "reported": "1.1",
+      "calculated": "1.114462458934048499814123583",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Milano per_km2",
+      "reported": "7.7",
+      "calculated": "7.692307692307692307692307692",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Napoli per_1000",
+      "reported": "1.2",
+      "calculated": "1.229467396714783474365355898",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Napoli per_km2",
+      "reported": "10.6",
+      "calculated": "10.55555555555555555555555556",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Torino per_1000",
+      "reported": "1.2",
+      "calculated": "1.220438178912076443809570038",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Torino per_km2",
+      "reported": "8.1",
+      "calculated": "8.123076923076923076923076923",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Palermo per_1000",
+      "reported": "0.3",
+      "calculated": "0.2723081538089649086529920404",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Palermo per_km2",
+      "reported": "1.2",
+      "calculated": "1.16875",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Genova per_1000",
+      "reported": "1.1",
+      "calculated": "1.087977034508861933420393343",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Genova per_km2",
+      "reported": "2.8",
+      "calculated": "2.766666666666666666666666667",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Bologna per_1000",
+      "reported": "1.1",
+      "calculated": "1.072149174202690070767233182",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Bologna per_km2",
+      "reported": "2.8",
+      "calculated": "2.822695035460992907801418440",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Firenze per_1000",
+      "reported": "1.6",
+      "calculated": "1.550048017791855508567384968",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Firenze per_km2",
+      "reported": "5.4",
+      "calculated": "5.411764705882352941176470588",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Bari per_1000",
+      "reported": "0.4",
+      "calculated": "0.4233379247595819695954911352",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "c6b20bed788d",
+      "period": "2024-12",
+      "label": "Bari per_km2",
+      "reported": "1.2",
+      "calculated": "1.155172413793103448275862069",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Roma per_1000",
+      "reported": "1.45",
+      "calculated": "1.446416160833613357269160463",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Roma per_km2",
+      "reported": "3.09",
+      "calculated": "3.086448525527485162052142569",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Milano per_1000",
+      "reported": "2.47",
+      "calculated": "2.471263778668490398316465280",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Milano per_km2",
+      "reported": "18.58",
+      "calculated": "18.58070909491301475445937018",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Napoli per_1000",
+      "reported": "2.50",
+      "calculated": "2.504914671187320753388565400",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Napoli per_km2",
+      "reported": "19.51",
+      "calculated": "19.50822481151473612063056888",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Torino per_1000",
+      "reported": "1.42",
+      "calculated": "1.421713181965222528000600097",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Torino per_km2",
+      "reported": "9.32",
+      "calculated": "9.322880639458919375912689263",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Palermo per_1000",
+      "reported": "0.37",
+      "calculated": "0.3674289359035332030100541918",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Palermo per_km2",
+      "reported": "1.44",
+      "calculated": "1.442397752107399313143927568",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Genova per_1000",
+      "reported": "1.44",
+      "calculated": "1.437739327754928378953339952",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Genova per_km2",
+      "reported": "3.38",
+      "calculated": "3.380575239683201333889120467",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Bologna per_1000",
+      "reported": "0.98",
+      "calculated": "0.9765449787390010534382841515",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Bologna per_km2",
+      "reported": "2.71",
+      "calculated": "2.707311873800895331485823918",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Firenze per_1000",
+      "reported": "1.21",
+      "calculated": "1.208166876321864502840712736",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Firenze per_km2",
+      "reported": "4.28",
+      "calculated": "4.275092936802973977695167286",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Bari per_1000",
+      "reported": "0.78",
+      "calculated": "0.7757313246641399989234748964",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Bari per_km2",
+      "reported": "2.11",
+      "calculated": "2.113344259466919692918140257",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Catania per_1000",
+      "reported": "1.05",
+      "calculated": "1.050145275688298093634039469",
+      "within_display_rounding": true
+    },
+    {
+      "check": "city_density_rounding",
+      "source": "5aaba67c57a7",
+      "period": "2025-12",
+      "label": "Catania per_km2",
+      "reported": "1.71",
+      "calculated": "1.709261686325906509392747925",
+      "within_display_rounding": true
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2019-09",
+      "label": "stations",
+      "reported": 5246,
+      "calculated": 5246,
+      "residual": 0
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2019-09",
+      "label": "points",
+      "reported": 10647,
+      "calculated": 10647,
+      "residual": 0
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2020-01/02",
+      "label": "stations",
+      "reported": 7203,
+      "calculated": 7202,
+      "residual": 1
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2020-01/02",
+      "label": "points",
+      "reported": 13721,
+      "calculated": 13724,
+      "residual": -3
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2020-05",
+      "label": "stations",
+      "reported": 7462,
+      "calculated": 7462,
+      "residual": 0
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2020-05",
+      "label": "points",
+      "reported": 14302,
+      "calculated": 14302,
+      "residual": 0
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2021-03",
+      "label": "stations",
+      "reported": 10531,
+      "calculated": 10535,
+      "residual": -4
+    },
+    {
+      "check": "early_visual_regional_sum",
+      "period": "2021-03",
+      "label": "points",
+      "reported": 20757,
+      "calculated": 20757,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2022-12",
+      "source": "3f99c5acb217",
+      "reported": 36772,
+      "calculated": 36772,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2023-06",
+      "source": "7372be13d395",
+      "reported": 45210,
+      "calculated": 45210,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2023-09",
+      "source": "386643651aae",
+      "reported": 47228,
+      "calculated": 47228,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2023-12",
+      "source": "da9b0c9fec4a",
+      "reported": 50678,
+      "calculated": 50678,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2024-03",
+      "source": "b5fc2318f94e",
+      "reported": 54164,
+      "calculated": 54164,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2024-06",
+      "source": "b93fd2a89c95",
+      "reported": 56992,
+      "calculated": 56992,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2024-09",
+      "source": "1ba12905aa06",
+      "reported": 60339,
+      "calculated": 60339,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2024-12",
+      "source": "35386a7f7a31",
+      "reported": 64391,
+      "calculated": 64391,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2025-03",
+      "source": "563f120dbe54",
+      "reported": 65992,
+      "calculated": 65992,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2025-03",
+      "source": "3b31c155611e",
+      "reported": 65992,
+      "calculated": 65992,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2025-06",
+      "source": "807f6654671e",
+      "reported": 67561,
+      "calculated": 67561,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2025-09",
+      "source": "b14273c2a3e6",
+      "reported": 70272,
+      "calculated": 70272,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2025-12",
+      "source": "bcdfe7040257",
+      "reported": 73047,
+      "calculated": 73047,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2026-03",
+      "source": "f22a972540a4",
+      "reported": 78253,
+      "calculated": 78253,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2026-06",
+      "source": "b5d1f880896e",
+      "reported": 84564,
+      "calculated": 84564,
+      "residual": 0
+    },
+    {
+      "check": "infographic_power_sum",
+      "period": "2026-09",
+      "source": "ff057f8f4126",
+      "reported": 88368,
+      "calculated": 88368,
+      "residual": 0
+    }
+  ],
+  "hashes": {
+    "visual_observations.csv": "f48931c14f036da6b771ea7f39ba056edd57da0c7533a12045661573b669bd0a"
+  }
+}

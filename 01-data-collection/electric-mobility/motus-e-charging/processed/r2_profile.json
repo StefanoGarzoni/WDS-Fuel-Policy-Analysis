@@ -1,0 +1,24 @@
+{
+  "references": 359,
+  "unique_objects": 326,
+  "unique_xlsx": 12,
+  "unique_images": 101,
+  "unique_pdf": 9,
+  "recovery_workbook_cells": 50,
+  "recovery_workbook_positions": 28,
+  "periods": [
+    "2019-09",
+    "2020-02",
+    "2020-05",
+    "2020-09",
+    "2020-12",
+    "2021-03",
+    "2021-06"
+  ],
+  "formula_cells": 3,
+  "hashes": {
+    "recovery_workbook_cells.jsonl": "366bfb420ea3c8c582387f60b54b4c3e518e91d3952b8ca1881818b861797758",
+    "recovery_workbook_observations.csv": "d5937d920cb35cc94c2d3e8c126aaaa2bbbec24493711176aadef008425d0b46",
+    "object_inventory.json": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868"
+  }
+}
