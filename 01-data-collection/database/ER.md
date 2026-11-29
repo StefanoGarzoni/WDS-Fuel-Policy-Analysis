@@ -355,10 +355,10 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.aci_snapshot_metadata` + `wds.aci_source_sheets` + `wds.aci_source_rows` | Attachment provenance → workbook member/sheet → physical row with JSON cells and hash | ACI | [037](schema/037_aci_vehicle_fleet.sql), real SQL verified | 63 metadata rows (including note/ISTAT), 3,969 sheets, 4,194,257 source rows |
 | `wds.aci_stock_matrix_rows` | Count matrix by source sheet/row, typed measures and original header/context JSON | ACI | [037](schema/037_aci_vehicle_fleet.sql), real SQL verified | 3,135,931 rows / 15,576,021 positions; physical readback and SQL field equality passed |
 | `wds.v_aci_source_cells` / `wds.v_aci_fleet_matrix_cells` / `wds.v_aci_national_passenger_stock` | Physical cells, source-native counts and exact mapped national passenger-stock facts respectively; overlapping layers | ACI | [038](schema/038_aci_vehicle_fleet_views.sql), real SQL verified | No implicit cross-vintage aggregation |
-| `wds.charging_source_documents` | Source/snapshot → original URL and byte-hash occurrence | EAFO; future Motus-E/Eurostat | [039](schema/039_charging_infrastructure.sql), DDL defined | 470 EAFO occurrences, 436 snapshot hashes; SQL pending |
-| `wds.charging_infrastructure` | Geography, source period, metric, unit, regime, original cell; no implicit cross-vintage aggregation | EAFO; future Motus-E/Eurostat | [039](schema/039_charging_infrastructure.sql), DDL defined | 10,527 typed positions, SQL pending |
-| `wds.eafo_companion_observations` | Fleet and registration cross-section source cells; separate from infrastructure | EAFO | [039](schema/039_charging_infrastructure.sql), DDL defined | 1,056 positions, SQL pending |
-| `wds.v_eafo_quarterly_public_points` | AC/DC total only when both numeric, per document/geography/quarter | EAFO | [040](schema/040_charging_infrastructure_views.sql), DDL defined | 952 expected rows; SQL pending |
+| `wds.charging_source_documents` | Source/snapshot → original URL and byte-hash occurrence | EAFO; future Motus-E/Eurostat | [039](schema/039_charging_infrastructure.sql), real SQL verified | 470 EAFO occurrences, 436 snapshot hashes; real SQL verified |
+| `wds.charging_infrastructure` | Geography, source period, metric, unit, regime, original cell; no implicit cross-vintage aggregation | EAFO; future Motus-E/Eurostat | [039](schema/039_charging_infrastructure.sql), real SQL verified | 10,527 typed positions; real SQL verified |
+| `wds.eafo_companion_observations` | Fleet and registration cross-section source cells; separate from infrastructure | EAFO | [039](schema/039_charging_infrastructure.sql), real SQL verified | 1,056 positions; real SQL verified |
+| `wds.v_eafo_quarterly_public_points` | AC/DC total only when both numeric, per document/geography/quarter | EAFO | [040](schema/040_charging_infrastructure_views.sql), real SQL verified | 952 rows verified; NULL total if either component missing |
 | `wds.charging_tariffs` / `wds.vehicle_prices` | Charging tariffs and vehicle/running-cost economics | MIMIT, IEA | Candidate | Not verified |
 | `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
 | `wds.v_household_electricity_eur_kwh` | Modern consumption bands, EUR/kWh including taxes, numeric values, from 2007-S2; original vintage retained | Eurostat household prices | [031](schema/031_electricity_prices_view.sql), real SQL verified | 7,805 rows; 444 retrospective MASE monthly-price pairs tested against certified CSV in temporary table |
@@ -617,7 +617,7 @@ erDiagram
 
 Composite source/snapshot and sheet/row FKs; generic fleet fact PK (source_id, fact_id), explicit period and population basis. Historical note/ISTAT facts have nullable sheet FK and explicit source locator. All columns and constraints in [037](schema/037_aci_vehicle_fleet.sql). [Real SQL evidence](../electric-mobility/aci-fleet/processed/sql_integration_evidence.json): all fields verified twice, 0 second-pass inserts, 26,801,148 source and 15,576,021 matrix view positions, 30,485 fact lineage matches, 24 owner annual national totals, 10 historical overlaps, seven Ember stock/flow pairs. Reference periods verified for mapped facts; release dates not verified. No permanent deployment or complete semantic mapping of all source-native cells.
 
-## EAFO charging candidate (S06)
+## EAFO charging — S09 defined CSV scope (2026-11-29)
 
 ```mermaid
 erDiagram
@@ -628,3 +628,5 @@ erDiagram
 ```
 
 Composite source/document/snapshot FK, physical CSV row and column PK. [QA](../electric-mobility/charging-infrastructure/NORMALIZATION_REVIEW.md). Shared structure is source-native; Motus-E/Eurostat semantic mapping still candidate. No permanent database.
+
+[EAFO certificate](../electric-mobility/charging-infrastructure/CERTIFICATION.md) · [real SQL evidence](../electric-mobility/charging-infrastructure/processed/sql_integration_evidence.json). SQL Server 2022: 436 snapshots, 470 documents, 10,527 infrastructure and 1,056 companion cells; exact field equality on both imports, zero second-pass inserts; 952 quarterly view rows and six retrospective Italian Q4/Ember BEV registration pairs; invalid negative rejected and rollback passed. Reference periods are source labels, latest quarter partial; no inferred publication dates or permanent database. Motus-E/Eurostat mappings remain to be verified.

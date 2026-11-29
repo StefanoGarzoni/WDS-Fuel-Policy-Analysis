@@ -1,0 +1,53 @@
+{
+  "status": "S09_defined_csv_scope",
+  "review_date": "2026-11-29",
+  "tested_commit": "8c87935596c3fee7286b13aeba731ad2cbfcc0b6",
+  "proof_origin": "owner supplied terminal EAFO_SQL_PASS JSON and ALL_STEPS_PASS; reproduced verbatim in versioned JSON fields",
+  "terminal_attachment_sha256": "35de1462ec35bfe0d4188542a07e818af951e9ae4ebeb53240552ad4942aac7a",
+  "terminal_attachment_bytes": 11460,
+  "owner_sql_pass": true,
+  "reviewer_sql_reexecuted": false,
+  "archives_rehashed": true,
+  "manifest_crc_and_references_verified": 666,
+  "independent_csv_occurrences": 470,
+  "independent_unique_snapshot_hashes": 436,
+  "independent_value_positions": 11583,
+  "independent_value_states": {
+    "positive": 8401,
+    "zero": 244,
+    "negative": 221,
+    "blank": 2717
+  },
+  "per_family_counts_match_owner": true,
+  "local_ember_hash_verified": true,
+  "export_hashes_match_owner_and_frozen_manifest": true,
+  "python_hashes_exact": true,
+  "canonical_ddl_lf_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "039_charging_infrastructure.sql": "ee13c56c9d9b21921186e6d31f07611bef4675a95933894fb9f7239dbc6bff3f",
+    "040_charging_infrastructure_views.sql": "cc72433bdb4c50bc7d648b9f8a972092231c9156b11259dddd460c6a2368478e"
+  },
+  "tested_ddl_crlf_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "039_charging_infrastructure.sql": "dbf5fe7aca1e5953da66c68ba8c97f8c01962d0bbb9f6e2cbcf3d01231350c61",
+    "040_charging_infrastructure_views.sql": "fb1faaae68ca2c07690652f623bbb5ca1b63ac4f661904e70368496b55a99ced"
+  },
+  "all_tested_ddl_crlf_hashes_match": true,
+  "prior_full_normalization_replays_byte_identical": true,
+  "reviewer_new_source_download": false,
+  "scope": {
+    "areas": 34,
+    "member_targets": 27,
+    "missing_declared_urls": 25,
+    "legacy_blank": 33,
+    "quarterly_blank": 44,
+    "annual_ac_blank": 52,
+    "annual_dc_blank": 81,
+    "reference_periods_source_labelled": true,
+    "publication_dates_verified": false,
+    "monthly_history_acquired": false,
+    "target_power_scale_verified": false,
+    "undated_comparisons_excluded_from_time_aligned_analysis": true
+  },
+  "persistent_database": false
+}

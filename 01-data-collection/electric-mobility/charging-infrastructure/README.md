@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S06 · Frozen normalized candidate (2026-11-27); real SQL pending.** [Acquisition](ACQUISITION_REVIEW.md) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
+**S09 · Analysis Ready (2026-11-29), defined CSV scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json). [Acquisition](ACQUISITION_REVIEW.md) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
 | Source / family | Coverage |
 | --- | --- |
@@ -22,4 +22,8 @@ SQL: [039](../../database/schema/039_charging_infrastructure.sql) / [040](../../
 
 ## Limits
 
-25 original URLs returned 404 twice; EU27 tracker page had no CSV config. No inference of zero. Monthly historical CSV and independently verified release dates not acquired; current 2026 Q4 is partial, not final December. Comparison/map dates require review. All 27 Target kW values are preserved but scale is unresolved, excluded from actual power analysis. No permanent DB or real SQL verification yet.
+25 original URLs returned 404 twice; EU27 tracker page had no CSV config. No inference of zero. Monthly historical CSV and independently verified release dates not acquired; current 2026 Q4 is partial, not final December. Comparison/map dates require review. All 27 Target kW values are preserved but scale is unresolved, excluded from actual power analysis. Real SQL Server 2022 integration passed; no permanent DB. Coverage refers to files and labelled periods, not every numeric cell: legacy 33 blanks / 272 positions; quarterly 44 / 1,904; annual AC 52 / 714 and DC 81 / 952. Undated comparisons and unverified target scales are outside time-aligned analytical use.
+
+## Reproduce
+
+From this directory: `python normalize_eafo.py --archives <R1.zip> <R2.zip> --out <new-directory>`. The real SQL runner also requires `--schema ../../database/schema --ember ../ev-registrations/raw/monthly_ev_sales.csv --evidence <new-proof.json>` and the same `--archives` and `--out` arguments. Keep the original ZIPs in durable project storage. Script and SQL hashes are pinned; SQL LF/CRLF equivalence is checked by the runner. [Independent review](processed/s09_review.json).

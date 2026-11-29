@@ -1,0 +1,49 @@
+{
+  "stage": "real SQL evidence; S09 review pending",
+  "server_version": "16.0.4325.4",
+  "server_edition": "Developer Edition (64-bit)",
+  "tables": {
+    "wds.source_snapshots": {
+      "first_load": 436,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.charging_source_documents": {
+      "first_load": 470,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.charging_infrastructure": {
+      "first_load": 10527,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    },
+    "wds.eafo_companion_observations": {
+      "first_load": 1056,
+      "second_load": 0,
+      "exact_all_fields_verified_twice": true
+    }
+  },
+  "checks": {
+    "quarterly_view_rows": 952,
+    "ember_annual_pairs": 6,
+    "negative_mutation_rejected_and_rolled_back": true
+  },
+  "exports": {
+    "eafo_documents.csv": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52",
+    "eafo_observations.csv": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d"
+  },
+  "archives": {
+    "WDS_EAFO_20261127_140004.zip": "3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56",
+    "WDS_EAFO_RECOVERY_20261127_140923.zip": "c4566b34e3beae72eb6f0b852b2f40edd478a15e54e743094f22d3616cc082e4"
+  },
+  "ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "039_charging_infrastructure.sql": "dbf5fe7aca1e5953da66c68ba8c97f8c01962d0bbb9f6e2cbcf3d01231350c61",
+    "040_charging_infrastructure_views.sql": "fb1faaae68ca2c07690652f623bbb5ca1b63ac4f661904e70368496b55a99ced"
+  },
+  "runner_sha256": "4355e3a3bf97a947922535e27b67049fc1216748690e14f74f9b67164596385c",
+  "normalizer_sha256": "1b4afcc8d31d74915eedd7d2f2a7bc0b382debe9112bc911dc2aea401283a072",
+  "ember_sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+  "persistent_database": false
+}
