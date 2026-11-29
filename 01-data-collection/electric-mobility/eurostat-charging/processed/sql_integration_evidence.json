@@ -1,0 +1,50 @@
+{
+  "annual_comparison": [
+    {
+      "eafo_afir_points": 58189,
+      "ember_bev_registrations": 65982,
+      "eurostat_points": "51347.000000000000",
+      "motus_installed": 64391,
+      "year": 2024
+    },
+    {
+      "eafo_afir_points": 70039,
+      "ember_bev_registrations": 94973,
+      "eurostat_points": "66501.000000000000",
+      "motus_installed": 73047,
+      "year": 2025
+    }
+  ],
+  "archive_sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1",
+  "candidate_manifest_sha256": "c20f57bc68277eaeb2507877168a7b22c6a25c11bc2b20d4b968bfcc7453a8a4",
+  "checks": {
+    "annual_cross_source_pairs": 2,
+    "exact_view_positions": 316,
+    "negative_mutation_rejected_and_rolled_back": true,
+    "reconciliation_mismatches_preserved": 28,
+    "reconciliation_pairs": 479
+  },
+  "ddl_normalized_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "042_eurostat_charging.sql": "7c0c0f762ac79cc12c92749f01680f491692f38f59c5801092a4e6a85cefbbc4"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "motus_evidence_git_blob": "cc9d3222c3c82a01c5e5c75fff48689eb4473b23",
+  "persistent_database": false,
+  "runner_sha256": "5a2eb36f4137194af605371e52331c6966425ceada027023cb47a5f7f97ccf13",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real SQL evidence; S09 review pending",
+  "tables": {
+    "wds.eurostat_charging_observations": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 4270,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 2,
+      "second_load": 0
+    }
+  }
+}

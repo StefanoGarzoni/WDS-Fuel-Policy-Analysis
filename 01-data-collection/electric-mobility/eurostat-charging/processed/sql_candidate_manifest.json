@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1",
+  "files": {
+    "acquire_eurostat_charging.py": "0dfce7e30194e4cf122166066cf296424a36ff1a29ab72d02d701f2fe6c8c0ea",
+    "normalize_eurostat.py": "548ec11e02d1fd8c1d4226737c7abf554aaa849d4c59e92b6d68727f7b379836",
+    "processed/eurostat_charging_all.csv": "b2c6b3b643a3288df830553155b8f06ae12de6dfd149563be1d43946b4241c20",
+    "processed/reconciliation.json": "0c1392f94d7c39fb944608c4323866a1eb64c43e7b780a9889cc9d39f77ab5c8",
+    "processed/source_quality.json": "83873bda487eab6f201817f841bf3c25e617990ad26ed09495b8574803ab28e0",
+    "raw/acquisition_manifest.json": "504f98d811d628883fad4e1c9608c879c1e3ea57e409ecd548e4efcc18bec090",
+    "raw/road_if_rchev.json": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b",
+    "raw/road_if_rchevpow.json": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc",
+    "recover_tsv.py": "189600ca102df9a8ebd27dde0f396ea1e747ca29a3d89adaee1f42df608a057d",
+    "run_eurostat_sql_local.py": "5a2eb36f4137194af605371e52331c6966425ceada027023cb47a5f7f97ccf13"
+  },
+  "schema_042_sha256": "7c0c0f762ac79cc12c92749f01680f491692f38f59c5801092a4e6a85cefbbc4",
+  "stage": "S06 candidate; real SQL pending"
+}

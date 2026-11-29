@@ -1,0 +1,32 @@
+[
+  {
+    "bytes": 2175,
+    "dataset": "road_if_rchev",
+    "difference_count": 0,
+    "final_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/road_if_rchev?format=TSV&compressed=true",
+    "first_20_differences": [],
+    "http_status": 200,
+    "numeric_or_flagged_keys": 488,
+    "path": "raw/recovery/road_if_rchev.tsv.gz",
+    "retrieved_utc": "2026-11-29T17:35:40.005960+00:00",
+    "scope": "alternate format only; not used by frozen SQL",
+    "sha256": "0bb1d4a27d4c7a249a0bdf3e24f24f946e04cbf057aa2850a234eca990dbe2a2",
+    "status": "MATCH",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/road_if_rchev?format=TSV&compressed=true"
+  },
+  {
+    "bytes": 4058,
+    "dataset": "road_if_rchevpow",
+    "difference_count": 0,
+    "final_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/road_if_rchevpow?format=TSV&compressed=true",
+    "first_20_differences": [],
+    "http_status": 200,
+    "numeric_or_flagged_keys": 1181,
+    "path": "raw/recovery/road_if_rchevpow.tsv.gz",
+    "retrieved_utc": "2026-11-29T17:35:40.238099+00:00",
+    "scope": "alternate format only; not used by frozen SQL",
+    "sha256": "f921bb26c9048a5e904e86b254866689259ed02cc3a1edae06c52d8ec877395e",
+    "status": "MATCH",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/road_if_rchevpow?format=TSV&compressed=true"
+  }
+]

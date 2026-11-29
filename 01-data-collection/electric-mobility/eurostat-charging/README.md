@@ -1,43 +1,30 @@
 # Eurostat annual charging infrastructure
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **eurostat-charging**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S06 candidate — real SQL verification and final S09 review pending.** Frozen national JSON-stat scope, acquired 2026-11-29.
 
-- **Official source:** [Eurostat annual charging infrastructure](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev)
-- **Original temporal grain:** Annual; 2019–2025
-- **Role in the study:** Comparable EU national public recharging points/pools and power output.
+## Scope
 
-## What this directory contains
+[road_if_rchev](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) · [road_if_rchevpow](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchevpow) · [Methodology](https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm) · [Reuse terms](https://ec.europa.eu/eurostat/help/copyright-notice).
 
-| File / folder | Contents |
-| --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| Original table | Geography codes | Positions | Numeric | No value |
+| --- | ---: | ---: | ---: | ---: |
+| `road_if_rchev` | 35 | 1,960 | 486 | 1,474 |
+| `road_if_rchevpow` | 33 | 2,310 | 1,181 | 1,129 |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+Annual end-of-year stock, 2019–2025; source collection began in 2019. Dataset-level updates 2026-10-28 and 2026-10-27, not first-publication dates for individual years. All original dimensions, codes, labels, sparse positions and flags preserved. Pools, stations, points, power and current classes remain distinct. Missing positions include non-applicable combinations, not zeros. Italy point totals available only in 2024–2025. No cross-provider backfill.
 
-## Data fields and processing
+## Artifacts and replay
 
-**Core fields:** country, year, charging stations/points or charging-power indicator and definition.
+- [Original JSON-stat totals](raw/road_if_rchev.json), [power classes](raw/road_if_rchevpow.json), [acquisition manifest](raw/acquisition_manifest.json). Source archive (including original methodology, copyright notice and acquisition script) retained locally: `WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip`, SHA-256 `cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1`.
+- [Normalizer](normalize_eurostat.py), [all positions](processed/eurostat_charging_all.csv), [QA](processed/source_quality.json), [reconciliation](processed/reconciliation.json), [candidate manifest](processed/sql_candidate_manifest.json).
+- [Discrepancies](DISCREPANCIES.md), [optional TSV recovery](recover_tsv.py), [SQL runner](run_eurostat_sql_local.py), [DDL 042](../../database/schema/042_eurostat_charging.sql).
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+Run `python normalize_eurostat.py` from this directory. Full SQL replay uses the original ZIP, canonical schema directory and certified Motus-E SQL evidence as explicit arguments; see runner `--help`. No permanent database. The initial TSV requests failed HTTP 400; unfiltered JSON-stat is the canonical frozen source. Alternate TSV retrieval is separately recorded and never changes the frozen input.
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+## SQL and analytical use
 
-## SQL mapping & provenance
+Source ID `ELECTRIC_MOBILITY__EUROSTAT_CHARGING`; `wds.eurostat_charging_observations` links to `wds.source_snapshots` and retains full native keys, flat index, original token, flag and nullable DECIMAL(38,12). Existing EAFO/Motus tables are unchanged because their physical-document schema cannot represent flagged missing cells natively. `wds.v_eurostat_charging_annual_points` exposes both source tables without aggregation or deduplication across tables; select one dataset code per series. Dataset-level publication timestamp remains in raw JSON; `published_at` is NULL to avoid implying first availability. SQL test compares the two Eurostat cubes and joins two Italian years against certified Motus-E/EAFO/Ember comparison values (temporary reference table, not a full multi-source load).
 
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__EUROSTAT_CHARGING` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.charging_infrastructure` — **candidate**, subject to S04 profiling |
-| Natural record key | source, country, year and charging indicator |
-| Proposed fields | country, year, charging stations/points or charging-power indicator and definition. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Different sources may share this table while retaining their original metric definitions and source IDs.
-
-## Integration
-
-Comparable EU national public recharging points/pools and power output. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+Source: Eurostat, acquired 2026-11-29. Normalized data and QA are project transformations, not official Eurostat outputs; Eurostat is not responsible for transformations. Original source files unchanged. Regional experimental statistics and other providers are different scopes; no claims of their coverage or equivalence.

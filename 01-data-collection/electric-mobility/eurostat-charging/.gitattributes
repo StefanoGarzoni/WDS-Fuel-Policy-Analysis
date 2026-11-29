@@ -1,0 +1,4 @@
+* text eol=lf
+raw/** -text
+processed/** -text
+acquire_eurostat_charging.py -text

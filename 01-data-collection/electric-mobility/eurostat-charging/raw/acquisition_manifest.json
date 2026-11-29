@@ -1,0 +1,137 @@
+{
+  "scope": [
+    "road_if_rchev",
+    "road_if_rchevpow"
+  ],
+  "unfiltered": true,
+  "records": [
+    {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchev?lang=EN",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchev?lang=EN",
+      "http_status": 200,
+      "retrieved_utc": "2026-11-29T16:01:49.455977+00:00",
+      "content_type": "application/json",
+      "content_encoding": null,
+      "last_modified": null,
+      "etag": null,
+      "bytes": 10180,
+      "sha256": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b",
+      "preflight": {
+        "dimensions": [
+          "freq",
+          "tra_infr",
+          "time",
+          "geo",
+          "unit"
+        ],
+        "sizes": [
+          1,
+          4,
+          7,
+          35,
+          2
+        ],
+        "years": [
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "positions": 1960,
+        "numeric_entries": 486,
+        "updated": "2026-10-28T23:00:00+0100"
+      },
+      "path": "raw/road_if_rchev.json",
+      "required": true
+    },
+    {
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchevpow?lang=EN",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchevpow?lang=EN",
+      "http_status": 200,
+      "retrieved_utc": "2026-11-29T16:01:53.230868+00:00",
+      "content_type": "application/json",
+      "content_encoding": null,
+      "last_modified": null,
+      "etag": null,
+      "bytes": 18466,
+      "sha256": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc",
+      "preflight": {
+        "dimensions": [
+          "freq",
+          "power",
+          "time",
+          "geo",
+          "unit"
+        ],
+        "sizes": [
+          1,
+          10,
+          7,
+          33,
+          1
+        ],
+        "years": [
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "positions": 2310,
+        "numeric_entries": 1181,
+        "updated": "2026-10-27T23:00:00+0100"
+      },
+      "path": "raw/road_if_rchevpow.json",
+      "required": true
+    },
+    {
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm",
+      "final_url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm",
+      "http_status": 200,
+      "retrieved_utc": "2026-11-29T16:01:57.003879+00:00",
+      "content_type": "text/html",
+      "content_encoding": null,
+      "last_modified": "Mon, 16 Nov 2026 12:46:01 GMT",
+      "etag": "\"2f141-660642928a5fd:dtagent10343260715123811bMYz:dtagent10343260715123811bMYz\"",
+      "bytes": 193323,
+      "sha256": "a47a0628e87655b61b2dbefa6a272fac1347e92ad208ae53af5ed0d6eb049e63",
+      "preflight": {},
+      "path": "metadata/road_if_esms.html",
+      "required": true
+    },
+    {
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "final_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "http_status": 200,
+      "retrieved_utc": "2026-11-29T16:01:57.291681+00:00",
+      "content_type": "text/html;charset=UTF-8",
+      "content_encoding": null,
+      "last_modified": null,
+      "etag": null,
+      "bytes": 177919,
+      "sha256": "5284bb4574f3c18a13799d0f469fc6b97eb8309de829afe9f70e5f60c8f39436",
+      "preflight": {},
+      "path": "metadata/copyright.html",
+      "required": false
+    }
+  ],
+  "failures": [
+    {
+      "path": "raw/road_if_rchev.tsv",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ROAD_IF_RCHEV?format=TSV&returnData=ALL&lang=en",
+      "required": true,
+      "error": "Acquisition failed: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ROAD_IF_RCHEV?format=TSV&returnData=ALL&lang=en"
+    },
+    {
+      "path": "raw/road_if_rchevpow.tsv",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ROAD_IF_RCHEVPOW?format=TSV&returnData=ALL&lang=en",
+      "required": true,
+      "error": "Acquisition failed: https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/ROAD_IF_RCHEVPOW?format=TSV&returnData=ALL&lang=en"
+    }
+  ]
+}

@@ -1,14 +1,18 @@
-# Discrepancy Register — eurostat-charging
+# Discrepancy Register — Eurostat charging
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+Frozen unfiltered JSON-stat snapshots acquired 2026-11-29; SQL review pending. Exact keys and residuals in [source QA](processed/source_quality.json) and [reconciliation](processed/reconciliation.json). **No source values corrected.**
 
-| Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| ID | Finding | Disposition |
+| --- | --- | --- |
+| EC-01 | TSV HTTP 400 for both initial requests | Canonical JSON-stat retained; optional alternate-format recovery separate; no replacement of frozen inputs |
+| EC-02 | 2,603 absent numeric positions, including 2 CH flagged `m`; 129 genuine zeros | Retain every cube position; no zero imputation; distinguish flagged missing and absent |
+| EC-03 | 128 `i` values; 2 `b` values | Preserve flags; methodology notes EAFO imputation; not independent corroboration in every case |
+| EC-04 | 22 fractional NR positions, all CH (3 + 19) | Preserve exact decimals; no rounding; flag via QA |
+| EC-05 | 20 TOTAL/AC+DC, 4 AC/class, 4 DC/class residuals | Retain reported totals and subcategories independently; exclude affected decompositions from additive analysis unless resolved |
+| EC-06 | 158/158 comparable totals across both Eurostat tables identical | Duplicate analytical series, not two independent observations |
+| EC-07 | Italy only 2024–2025 point totals; AC >22 kW rises from 737 to 18,457 | Preserve original classifications; no inferred correction or backfill |
+| EC-08 | Different counts from Motus-E and EAFO (2024/2025) | Compare as separate definitions/vintages; no overwrite or forced agreement |
+| EC-09 | No pre-2019 national source period; first-publication dates absent | Official methodology establishes 2019 collection start; no fabricated history or forecasting-time availability |
+| EC-10 | Original power category labels have ambiguous boundary wording | Preserve provider codes and labels; no reinterpretation of thresholds; consult AFIR definitions separately |
 
-## Resolution protocol
-1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
-2. Distinguish **suspected** from **independently verified**; link dated primary evidence and record exact affected key and original value.
-3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
-4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
-5. Confirm the fix with a new quality report and regression test.
+The official [methodology](https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm) documents voluntary collection, imputation, comparability and potential confusion between pools/stations/points/connectors. No exact-key independent correction evidence has been established. The regional statistics under development use a separate methodology and are not used to fill national series.
