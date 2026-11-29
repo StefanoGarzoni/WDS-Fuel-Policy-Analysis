@@ -1,43 +1,29 @@
 # Motus-E territorial charging reports
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **motus-e-charging**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S02 · Catalogued (2026-11-29); S03 acquisition pending.** [Source inventory](source_seeds.json) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
-- **Official source:** [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/)
-- **Original temporal grain:** Annual/report snapshots
-- **Role in the study:** Regional and city-level EV charging distribution, coverage and spatial measures.
+## Sources and scope
 
-## What this directory contains
+Seven official annual report landing pages, first observation September 2019; latest identified quarterly observation September 2026 (published October 26 / November 2, 2026). Six public full-report links and fifth-edition public executive summary; public infographics for editions IV–VII. Full fifth edition and purchased quarterly XLS/report products explicitly outside public acquisition; do not bypass access restrictions.
 
-| File / folder | Contents |
+| Family | Intended extraction |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| National and regional stock | Installed public-access points, stations, pools/location, access/activation, regional distributions |
+| Quarterly updates | Exact reference date and publication date, totals, additions and revisions |
+| Power and motorway | Source-specific AC/DC and power classes, motorway points and service-area coverage |
+| Territorial detail | City/province/region, coverage radii and density where numerical data actually published |
+| Comparative data | Country, denominator, underlying source and vintage; separate from Motus-E primary observations |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+Installed counts can include not-yet-operational points; do not automatically equate with EAFO. Pre-2019 Motus-E primary history not identified. Early observations irregular; no manufactured quarterly values. Publication dates in seed inventory are landing-page dates, not automatically observation dates.
 
-## Data fields and processing
+## Acquisition
 
-**Core fields:** report date, region/municipality, public point count and charger power grouping.
-
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
-
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
-
-## SQL mapping & provenance
-
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__MOTUS_E_CHARGING` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.charging_infrastructure` — **candidate**, subject to S04 profiling |
-| Natural record key | source, report period, territory and power class |
-| Proposed fields | report date, region/municipality, public point count and charger power grouping. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Different sources may share this table while retaining their original metric definitions and source IDs.
+[acquire_motus.py](acquire_motus.py) downloads publicly linked source bytes from [seeds](source_seeds.json), checks basic file signatures, follows explicitly linked relevant public assets, discovers additional quarterly/market pages through bounded public sitemap/archive probes. Serial requests, 429 cooldown and Retry-After; HTTPS verification enabled, no login, reserved area or purchases. Original byte SHA-256, requested/final URL, retrieval UTC, parent URL, manifest and ZIP CRC. Python 3.11+ standard library only. Run `python acquire_motus.py --out <new-directory>`; fixture self-test is executed before downloads. Live run and fixture execution pending. Reviewer direct HTTPS failed DNS; web discovery provides document links and selected previews, not immutable binaries. Sitemap endpoints are probes, not verified complete indexes; limits and failures remain explicit.
 
 ## Integration
 
-Regional and city-level EV charging distribution, coverage and spatial measures. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+Source ID `ELECTRIC_MOBILITY__MOTUS_E_CHARGING`. Reuse [039](../../database/schema/039_charging_infrastructure.sql) document provenance and infrastructure facts if compatible. EAFO implementation is real SQL verified; Motus-E PDF page/table/figure locators and non-CSV grain require profiling before mapping. Preserve original source token, publication and reference periods, geography, metric, unit, activation basis and vintage. No global schema change before source inspection. [ER](../../database/ER.md) · [registry](../../database/source_catalog.csv).
+
+No original archive acquired, normalized data, real SQL test or redistribution permission claimed yet.
