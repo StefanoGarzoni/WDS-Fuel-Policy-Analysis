@@ -1,43 +1,39 @@
-# IEA Global EV Data Explorer
+# IEA Global EV Trends
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **global-ev-trends**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S06 candidate — real SQL evidence and S09 publication review pending.**
 
-- **Official source:** [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer)
-- **Original temporal grain:** Annual, indicators vary
-- **Role in the study:** EV sales/stock, charging rollout, energy and oil displacement estimates.
+## Scope
 
-## What this directory contains
+[Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) · [2026 workbook](https://www.iea.org/data-and-statistics/data-product/global-ev-outlook-2026) · [Report](https://www.iea.org/reports/global-ev-outlook-2026).
 
-| File / folder | Contents |
+| Layer | Coverage |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| 2026 CSV (history + two scenarios) | 52,800 physical rows; 26,793 trend rows |
+| 2026 workbook v2 (2026-05-26) | 49,375 physical rows; 26,793 trend rows |
+| 2016 report, tables 6–13 | 1,584 cells, 858 numeric, 2005–2015 |
+| 2020 report, annex A.1–A.15 | 5,115 cells, 2,757 numeric, 2005–2019 |
+| SQL candidate | 6 snapshots; 60,285 native positions (57,201 numeric, 3,084 blank) |
+| Canonical 2026 workbook view | 26,778 distinct keys (25,517 historical, 640 STEPS, 621 CPS) |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+Price-only parameters (26,007 CSV / 22,582 workbook rows) retained in complete local originals for `vehicle-affordability`; Policy Explorer PDF retained for Category 2, not a trend fact. Workbook example/pivot sheets are not additional observations. Historical oil displacement, electricity demand and battery deployment include estimates; historical category is not proof of direct measurement. Projection scenarios only 2035 in acquired edition.
 
-## Data fields and processing
+## Pipeline and SQL
 
-**Core fields:** country, year, sales/stock, charging indicators and modeled oil displacement.
+- [Acquisition](acquire_iea_global_ev.py), [recovery](recover_iea_global_ev.py), [normalizer](normalize_iea.py), [PDF annex parser](extract_legacy.py), [analytical QA](qa_iea.py), [local SQL test](run_iea_sql_local.py).
+- Source ID `ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS`; proposed additive [DDL 043](../../database/schema/043_iea_ev_observations.sql) `wds.iea_ev_observations`. Key `(source_id, source_snapshot_sha256, locator)` with native row/column/page/table coordinates. Exact DECIMAL(38,23) and source token; legacy printed units and vintages separate; workbook aggregate label checked against its formula lookup. Shared provenance 001 reused; no incompatible insertion into Ember/ACI tables.
+- `v_iea_ev_2026_canonical` deduplicates only identical workbook rows within snapshot; `v_iea_ev_historical` excludes five out-of-range shares; `v_iea_ev_projections` keeps scenarios apart; `v_iea_ev_legacy` retains numeric legacy cells with source edition/units. Never sum source formats, aggregate and component geographies, or vintages. For each projection/model-based measure retain source-defined scenario and methodology.
+- [Manifest](processed/sql_candidate_manifest.json) · [Summary QA](processed/qa_summary.json) · [Discrepancies](DISCREPANCIES.md). Full originals, exports and detailed QA stay local; keep both ZIPs, XLSX and Policy Explorer unchanged. IEA license applicability differs by product/third-party inputs; no blanket redistribution asserted.
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+## Replay
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+Python 3.11, PyMuPDF 1.26.7, Docker Linux, SQL Server 2022 Developer, ODBC 18 and pyodbc. From this directory (adjust paths):
 
-## SQL mapping & provenance
+```powershell
+python normalize_iea.py --inputs "$HOME\Downloads" --output "$HOME\Downloads\WDS_IEA_REPLAY"
+python qa_iea.py "$HOME\Downloads\WDS_IEA_REPLAY"
+python run_iea_sql_local.py --data "$HOME\Downloads\WDS_IEA_REPLAY" --contract processed/sql_candidate_manifest.json --preflight-only
+```
 
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.ev_registrations + wds.vehicle_fleet` — **candidate**, subject to S04 profiling |
-| Natural record key | source, country, year, measurement and vehicle type |
-| Proposed fields | country, year, sales/stock, charging indicators and modeled oil displacement. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-This source may populate **two separate facts** (registration flows versus fleet stock), with each emitted record and target documented at S04.
-
-## Integration
-
-EV sales/stock, charging rollout, energy and oil displacement estimates. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+The real runner additionally requires `--repo`, `--ddl`, `--evidence`; it creates and removes a disposable SQL Server. Comparisons use frozen previously certified Eurostat/EAFO/Motus/Ember reference evidence, not simultaneous full-source load. No inferred first-publication timestamps or permanent deployment. Historical chart/body values outside the two complete statistical annexes, other annual editions and separate monthly 2026 products are not certified by this scope.

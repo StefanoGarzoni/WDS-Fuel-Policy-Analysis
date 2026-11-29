@@ -1,0 +1,21 @@
+{
+  "ddl_043_sha256": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad",
+  "exports": {
+    "analytical_quality.json": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009",
+    "iea_observations.csv": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9",
+    "iea_snapshots.csv": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c",
+    "manifest.json": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2",
+    "source_quality.json": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc"
+  },
+  "facts": 60285,
+  "input_sha256": {
+    "EV data by country 2026.xlsx": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+    "GEVO2026 Policy Explorer.pdf": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510",
+    "WDS_IEA_EV_20261129_185436_013878.zip": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7",
+    "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip": "2c4b1378a7427cc6dc9f60393f1dc1db288594f5d9742bca26806e4d24ab787c"
+  },
+  "pymupdf_version": "1.26.7",
+  "reference_git_blob": "f1cd420fde86d20a3a3f02db0a07cc887d68cf0e",
+  "snapshots": 6,
+  "stage": "S06 candidate; SQL pending"
+}

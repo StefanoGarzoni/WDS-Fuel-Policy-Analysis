@@ -1,14 +1,15 @@
-# Discrepancy Register — global-ev-trends
+# Discrepancy Register — IEA Global EV Trends
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+Frozen November 2026 owner acquisition; S06 candidate. No corrections applied. Full exact-key details and checks in local `source_quality.json` and `analytical_quality.json`, pinned by [manifest](processed/sql_candidate_manifest.json).
 
-| Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
-
-## Resolution protocol
-1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
-2. Distinguish **suspected** from **independently verified**; link dated primary evidence and record exact affected key and original value.
-3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
-4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
-5. Confirm the fix with a new quality report and regression test.
+| ID | Finding | Decision |
+| --- | --- | --- |
+| IEA-01 | Initial unfiltered and category-only requests failed; explicit years recover historical and both 2035 scenarios | Preserve original successful API responses, probes and errors. No response for 1970–2009, 2026 historical, 2026–2034 projections in targeted API probes. |
+| IEA-02 | 49,360 common keys; 43,006 exact numeric, 6,354 unequal decimal representations but identical Float32; 3,425 API-only price-sales keys | Retain exact native tokens, workbook canonical for trend analysis; no numerical repair. |
+| IEA-03 | 15 identical UAE duplicate keys in both formats (2021–2025, three charging metrics) | Keep physical occurrences; deduplicate analytically by full key within workbook snapshot. |
+| IEA-04 | Five UAE van EV sales shares 200, 280, 310, 290, 210 percent (2021–2025), both formats | Retain exact source values and flag `share_out_of_range`; exclude from valid historical view. |
+| IEA-05 | 2020 price series absent in both formats; separate 2020 API request exactly matches 1,960 historical rows | No imputation; investigate in affordability scope. |
+| IEA-06 | Legacy 6,699 cells incl. 3,084 blanks; 335 numeric pre-2010; 710 complete component checks, 240 nonzero residuals all within displayed rounding | Keep blanks and native units; 579 overlapping country comparisons, 310 unequal printed values; preserve separate editions and definitions. |
+| IEA-07 | 2026 workbook notes specify two significant figures, version 2 and revisions | Do not treat rounded values as exact national counts. First release dates unknown. |
+| IEA-08 | IEA vs Ember/EAFO/Motus/Eurostat differences; provider dependencies and charging class definitions | Compare only explicitly scoped indicators; no forced agreement, no aggregate double counting. |
+| IEA-09 | Policy PDF and prices outside trend fact scope; report bodies/other editions/monthly 2026 not fully surveyed | Keep originals local; separate recovery scopes and category ownership. No complete historical or redistribution-rights claim. |

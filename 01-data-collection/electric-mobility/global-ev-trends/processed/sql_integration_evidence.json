@@ -1,0 +1,63 @@
+{
+  "annual_comparison": [
+    {
+      "eafo_afir_points": 58189,
+      "ember_bev_registrations": 65982,
+      "eurostat_points": 51347,
+      "iea_bev_sales": "66000.00000000000000000000000",
+      "motus_installed": 64391,
+      "year": 2024
+    },
+    {
+      "eafo_afir_points": 70039,
+      "ember_bev_registrations": 94973,
+      "eurostat_points": 66501,
+      "iea_bev_sales": "95000.00000000000000000000000",
+      "motus_installed": 73047,
+      "year": 2025
+    }
+  ],
+  "checks": {
+    "cross_source_pairs": 2,
+    "legacy_numeric_pre2010": 335,
+    "negative_mutation_rejected_and_rolled_back": true,
+    "share_out_of_range_flags": 5
+  },
+  "contract_sha256": "ba9e4faf02d468e4ba2e1e783499e2e46cac5858414ebfdcf65f68b58a404c2d",
+  "ddl_normalized_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "043_iea_ev_observations.sql": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "exports": {
+    "analytical_quality.json": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009",
+    "iea_observations.csv": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9",
+    "iea_snapshots.csv": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c",
+    "manifest.json": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2",
+    "source_quality.json": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc"
+  },
+  "persistent_database": false,
+  "reference_git_blob": "f1cd420fde86d20a3a3f02db0a07cc887d68cf0e",
+  "runner_sha256": "78dd2726de6dd5dc253bf1108e31786145ed35ae5ed1ef15c381501573be0ef8",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real SQL evidence; S09 review pending",
+  "tables": {
+    "wds.iea_ev_observations": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 60285,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 6,
+      "second_load": 0
+    }
+  },
+  "views": {
+    "wds.v_iea_ev_2026_canonical": 26778,
+    "wds.v_iea_ev_historical": 25512,
+    "wds.v_iea_ev_legacy": 3615,
+    "wds.v_iea_ev_projections": 1261
+  }
+}
