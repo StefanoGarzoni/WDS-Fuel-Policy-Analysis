@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-11-29): 8/10 S09 (defined source scopes); 2/10 S02.**
+**Status (2026-11-29): 9/10 S09 (defined source scopes); 1/10 S02.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -19,7 +19,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | [`motus-e-charging/`](./motus-e-charging/README.md) | [Motus-E territorial charging reports](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/) | 359 original references; 1,657 selected positions + 1,207 raw workbook cells; public 2023 summary only. | Irregular from 2019-09; quarterly labels 2020-09–2026-09; selected regional and city tables | **S09 · Analysis Ready (selected quantitative scope)** ([certificate](motus-e-charging/CERTIFICATION.md), [gaps](motus-e-charging/gap-recovery/README.md)) | `wds.charging_infrastructure` + `wds.motus_workbook_cells` (real SQL verified) |
 | [`eurostat-charging/`](./eurostat-charging/README.md) | [Eurostat national charging](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev) + [power classes](https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchevpow) | 4,270 native positions, 1,667 numeric; both original TSVs reconciled; Italy point totals 2024–2025. | Annual, 2019–2025 | **S09 · Analysis Ready (frozen national scope)** ([certificate](eurostat-charging/CERTIFICATION.md)) | `wds.eurostat_charging_observations` (real SQL verified) |
 | [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat `nrg_pc_204`](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | 83,925 numeric prices; 155,160 explicit missing cells; all original dimensions/flags retained. | Half-yearly; 1985-S1–2026-S1 | **S09 · Analysis Ready** ([certificate](electricity-prices/CERTIFICATION.md)) | `wds.electricity_prices` (real SQL Server 2022 verified) |
-| [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | Current public charging prices and fee differences. | Monthly reports (since 2025) | S02 · Catalogued | `wds.charging_tariffs` (candidate) |
+| [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | 14 indexed reports (9 live, 5 archived); 4,143 selected observations, exact and approximate readings separate. | Monthly, 2024-11–2026-09; report vintages 2025-08–2026-09 | **S09 · Analysis Ready (selected extraction scope)** ([certificate](public-charging-costs/CERTIFICATION.md)) | `wds.mimit_charging_reports` + `wds.mimit_charging_observations` (real SQL verified) |
 | [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | 60,285 native positions; EV sales/stock, charging, energy and oil displacement; 23 historical annex tables. | Annual, legacy 2005–2019; 2026 edition 2010–2025 + scenarios 2035 | **S09 · Analysis Ready (defined trend scope)** ([certificate](global-ev-trends/CERTIFICATION.md)) | `wds.iea_ev_observations` (real SQL verified) |
 | [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | EV versus ICE purchase cost, model availability and battery-cost trends. | Annual/selected markets | S02 · Catalogued | `wds.vehicle_prices` (candidate) |
 
@@ -45,11 +45,11 @@ EV registrations, fleet stocks, charging points and capacity, electricity tariff
 
 ## Residual acquisition and extraction recovery (planned)
 
-After the two remaining S02 datasets (MIMIT public charging costs and IEA vehicle affordability), review the recorded gaps before category closure. S09 remains scoped to each certified version, not a completeness claim.
+After the remaining S02 dataset (IEA vehicle affordability), review the recorded gaps before category closure. S09 remains scoped to each certified version, not a completeness claim.
 
 | Priority | Scope |
 | --- | --- |
-| High | EAFO: 25 declared CSV URLs with repeated 404; check official chart endpoints. UNRAE: 21 unresolved legacy hints, nine missing months, 22 unused PDFs. Motus-E: two 404s, public-only 2023 summary and selective PDF/figure mapping. |
+| High | EAFO: 25 declared CSV URLs with repeated 404; check official chart endpoints. UNRAE: 21 unresolved legacy hints, nine missing months, 22 unused PDFs. Motus-E: two 404s, public-only 2023 summary and selective PDF/figure mapping. MIMIT charging: 36 intermediate raster price charts and four raster cost charts, plus non-indexed releases and machine-readable sources. |
 | Medium | Eurostat household prices: historic annex equivalence; ACI: six missing PRA years and excluded stock material; Eurostat charging: missing national observations and separate regional statistics. |
 | Additional | IEA: older editions beyond 2016/2020, separate 2026 monthly products and source-native report chart data where pertinent. Ember: verify remaining provider-specific gaps. |
 

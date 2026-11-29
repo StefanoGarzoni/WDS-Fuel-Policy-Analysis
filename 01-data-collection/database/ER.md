@@ -365,7 +365,10 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.v_eurostat_charging_annual_points` | Numeric annual point totals by original dataset code and geography; no cross-table sum | Eurostat national charging | [042](schema/042_eurostat_charging.sql), real SQL verified | 316 positions; 158 matched totals across cubes; select one dataset per series |
 | `wds.iea_ev_observations` | Source/snapshot/physical locator; edition, native region/category/parameter/mode/powertrain/year/unit, original value and DECIMAL(38,23), PDF coordinates | IEA Global EV Trends | [043](schema/043_iea_ev_observations.sql), real SQL verified | 60,285 positions, 57,201 numeric and 3,084 blank |
 | `wds.v_iea_ev_2026_canonical` / `wds.v_iea_ev_historical` / `wds.v_iea_ev_projections` / `wds.v_iea_ev_legacy` | Workbook per-snapshot deduplication, valid historical subset, separated scenarios and original legacy numeric cells | IEA Global EV Trends | [043](schema/043_iea_ev_observations.sql), real SQL verified | 26,778 / 25,512 / 1,261 / 3,615 respectively; views overlap, not additive |
-| `wds.charging_tariffs` / `wds.vehicle_prices` | Charging tariffs and vehicle/running-cost economics | MIMIT, IEA | Candidate | Not verified |
+| `wds.mimit_charging_reports` | Source/snapshot, report month, live or archived acquisition, archive hash, URLs, capture and unverified PDF creation timestamps | MIMIT | [044](schema/044_mimit_charging.sql), real SQL verified | 14 report metadata rows |
+| `wds.mimit_charging_observations` | Source/snapshot/physical locator, report and observation month, metric, class, group, basis, unit, value and token, method, working allowance and coordinates | MIMIT | [044](schema/044_mimit_charging.sql), real SQL verified | 4,143 selected facts; 330 printed values/labels, 3,813 estimates |
+| `wds.v_mimit_charging_exact_prices` / `wds.v_mimit_charging_estimates` / `wds.v_mimit_charging_headlines` / `wds.v_mimit_charging_survey` | Latest exact and estimated series plus vintage-specific headlines and survey facts | MIMIT | [044](schema/044_mimit_charging.sql), real SQL verified | 166 / 667 / 70 / 74; overlapping views, not additive |
+| `wds.vehicle_prices` | Vehicle/running-cost economics | IEA | Candidate | Not verified |
 | `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
 | `wds.v_household_electricity_eur_kwh` | Modern consumption bands, EUR/kWh including taxes, numeric values, from 2007-S2; original vintage retained | Eurostat household prices | [031](schema/031_electricity_prices_view.sql), real SQL verified | 7,805 rows; 444 retrospective MASE monthly-price pairs tested against certified CSV in temporary table |
 | `wds.fuel_demand` / `wds.macro_controls` / `wds.transport_activity` / `wds.tourism_activity` | Consumption and contextual variables | MASE, ISTAT, Eurostat, MIT | Candidate | Not verified |
@@ -660,3 +663,14 @@ erDiagram
 ```
 
 Additive DDL 043 reuses provenance 001; IEA native decimal observations are not forced into Ember registrations or ACI stock. Six snapshots, 60,285 positions, exact all-field comparison on both imports, zero second inserts. 23 legacy tables include 335 numeric pre-2010 positions. Modern canonical workbook view deduplicates 15 identical keys; historical view excludes five out-of-range shares; scenario and legacy views retain their own definitions. Two retrospective Italy comparisons use certified Eurostat/EAFO/Motus/Ember reference values, not a simultaneous full-source join. No permanent database or first-publication guarantee. [Certificate](../electric-mobility/global-ev-trends/CERTIFICATION.md) · [SQL evidence](../electric-mobility/global-ev-trends/processed/sql_integration_evidence.json).
+
+## MIMIT public charging — S09 (2026-11-29)
+
+```mermaid
+erDiagram
+ DATA_SOURCES ||--o{ SOURCE_SNAPSHOTS : source
+ SOURCE_SNAPSHOTS ||--o| MIMIT_CHARGING_REPORTS : report
+ MIMIT_CHARGING_REPORTS ||--o{ MIMIT_CHARGING_OBSERVATIONS : physical_locator
+```
+
+Additive DDL 044, 14 snapshots, 14 report rows and 4,143 physical facts. Exact and approximate readings retain separate method/allowance fields; 23 observation months, 14 vintages. R1 aligns temporary MASE keys to canonical binary collation; no schema or data change. Full field equality twice, zero second inserts and 46 retrospective MASE comparisons, not a full combined database load. [Certificate](../electric-mobility/public-charging-costs/CERTIFICATION.md) · [SQL evidence](../electric-mobility/public-charging-costs/processed/sql_integration_evidence.json). No inferred first publication or permanent deployment.

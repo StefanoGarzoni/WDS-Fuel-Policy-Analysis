@@ -1,0 +1,64 @@
+{
+  "stage": "S09 independent publication review",
+  "review_date": "2026-11-29",
+  "candidate_commit": "2ed485c0f6ce9158f8d1e9612fd774670f329019",
+  "parent_main": "418703c4a717eb4bf71744f43145c98da7579c44",
+  "changed_candidate_files": 12,
+  "handoff_r1_sha256": "7b1b3c6273f26586072e8788e68015a7d9f6e529b298fb76e6bcfc7621df017f",
+  "handoff_checksum_entries_verified": 12,
+  "frozen_candidate_git_blobs_verified": 11,
+  "contract_sha256": "68b0ee019352e67869c178989c53e8f104ba7c180fc191c6764cd3c314c1ed9f",
+  "original_input_sha256": {
+    "WDS_MIMIT_CHARGING_20261129_193707_038402.zip": "b5bb98d073236f738c098f8e527aae6a146f5f6df7f6a67e1866f7f2792e2004",
+    "WDS_MIMIT_CHARGING_RECOVERY_20261129_194246_246875.zip": "e7de6175eb65ecb2354f5f3ea257631bd742d34eaa5ce0e9ed492030a92d51a5"
+  },
+  "independent_replay": {
+    "pymupdf_version": "1.26.7",
+    "reports": 14,
+    "observations": 4143,
+    "export_hashes_verified": 5,
+    "preflight_pass": true
+  },
+  "exports": {
+    "mimit_observations.csv": "7b940bcf8bb517ecfe0ab794ddcdf86e400346cd42e2069a6d5f13d6f868a1a7",
+    "mimit_report_metadata.csv": "ebba849cb22846cb76d8aa320f2d6468e7e0b0a6b1c5fd35940991466811ce24",
+    "mimit_snapshots.csv": "ef6e585a614cd5ee0aac09b5d855a6ea5cfec2d107de02d4d20435ebed88e253",
+    "qa_summary.json": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5",
+    "source_inventory.json": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68"
+  },
+  "sql_evidence_git_blob": "2acbc3f0e46d8fadd48b83d548a7c3f62fdbd2d1",
+  "ddl_normalized_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "044_mimit_charging.sql": "94c83712c3b2732f6c00a2c133530b0876d3e423286f461f59245362701d52f3"
+  },
+  "runner_sha256": "585259676e089d24f1ec9060364311a8f036d5e7f771806b8acd79ed8a156cae",
+  "reference_git_blob": "0bba4a43ce576f79089c01663062ef964eb9dd72",
+  "sql_review": {
+    "owner_execution": true,
+    "independent_second_sql_execution": false,
+    "server_version": "16.0.4325.4",
+    "rows_verified_twice": 4171,
+    "second_pass_inserts": 0,
+    "views": {
+      "wds.v_mimit_charging_estimates": 667,
+      "wds.v_mimit_charging_exact_prices": 166,
+      "wds.v_mimit_charging_headlines": 70,
+      "wds.v_mimit_charging_survey": 74
+    },
+    "checks": {
+      "geometry_outside_tolerance": 0,
+      "mase_cross_source_pairs": 46,
+      "negative_mutation_rejected_and_rolled_back": true,
+      "pun_replica_failures": 0,
+      "pun_replica_groups": 227,
+      "raster_extrema_failures": 0,
+      "raster_extrema_groups": 186,
+      "same_edition_geometry_pairs": 84
+    },
+    "reference_prices_and_ratios_independently_verified": 46,
+    "persistent_database": false
+  },
+  "r1_fix": "Temporary MASE keys explicitly collated Latin1_General_100_BIN2; no DDL or export change.",
+  "scope": "Selected extraction of 14 indexed reports, including five archived captures; 36 price and four cost raster charts pending; no independent retranscription or archived/live byte equality claim.",
+  "source_corrections": []
+}

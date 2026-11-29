@@ -41,6 +41,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | [schema/041_motus_workbook_native.sql](schema/041_motus_workbook_native.sql) | Motus-E native workbook coordinates and exact numeric view; 1,657 mapped positions / 1,207 raw cells, real SQL Server 2022 verified; [certificate](../electric-mobility/motus-e-charging/CERTIFICATION.md) |
 | [schema/042_eurostat_charging.sql](schema/042_eurostat_charging.sql) | Eurostat native annual charging cubes, 4,270 positions and 316 source-preserving numeric point totals; real SQL Server 2022 verified; [certificate](../electric-mobility/eurostat-charging/CERTIFICATION.md) |
 | [schema/043_iea_ev_observations.sql](schema/043_iea_ev_observations.sql) | IEA native 2026 CSV/XLSX trend facts and legacy PDF annex cells; 60,285 positions, four source-aware views; real SQL Server 2022 verified; [certificate](../electric-mobility/global-ev-trends/CERTIFICATION.md) |
+| [schema/044_mimit_charging.sql](schema/044_mimit_charging.sql) | MIMIT charging report provenance and selected physical observations; 14 reports, 4,143 facts and four views; real SQL Server 2022 verified with R1 runner; [certificate](../electric-mobility/public-charging-costs/CERTIFICATION.md) |
 
 **All canonical tables are in schema `wds`** to avoid case-insensitive collisions with old `dbo.FuelPrices` and `dbo.Refineries`. **DDL in Git is a design artifact, not evidence of deployment.** A physical SQL table is considered deployed only after a database execution and schema check are recorded.
 

@@ -1,6 +1,6 @@
 # MIMIT public charging price reports
 
-**S06 candidate — real SQL verification and S09 review pending.**
+**S09 · Analysis Ready (selected extraction scope).** [Certificate](CERTIFICATION.md).
 
 [Category](../README.md) · [Official archive](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) · [Discrepancies](DISCREPANCIES.md)
 
@@ -12,7 +12,7 @@
 
 ## Pipeline and data contract
 
-`acquire_mimit_charging.py` → `recover_mimit_charging.py` → `normalize_mimit.py` → `run_mimit_sql_local.py`. PyMuPDF 1.26.7. [Manifest](processed/sql_candidate_manifest.json) · [QA](processed/qa_summary.json) · [Source inventory](processed/source_inventory.json).
+`acquire_mimit_charging.py` → `recover_mimit_charging.py` → `normalize_mimit.py` → `run_mimit_sql_local.py`. PyMuPDF 1.26.7. [Manifest](processed/sql_candidate_manifest.json) · [QA](processed/qa_summary.json) · [Source inventory](processed/source_inventory.json) · [SQL evidence](processed/sql_integration_evidence.json) · [Independent review](processed/s09_review.json).
 
 - Provenance: common `wds.source_snapshots`, `wds.mimit_charging_reports` (live/capture, original URL, archive, timestamps). Native `wds.mimit_charging_observations` stores physical locator, report and observation month, metric, class, operator group, tariff basis, unit, source token, decimal value, method, working digitization allowance and source coordinates. Italy only; survey groups overlap, not additive.
 - [DDL 044](../../database/schema/044_mimit_charging.sql) provides exact-price (166), approximate-series (667), headline (70) and survey (74) views. Latest available edition per semantic key, printed text preferred to image label in same vintage. Exact-price and approximate views overlap; do not sum. PUN replicated in three chart series, not three independent observations.
