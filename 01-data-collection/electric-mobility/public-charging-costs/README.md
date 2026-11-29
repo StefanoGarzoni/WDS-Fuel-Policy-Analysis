@@ -1,43 +1,30 @@
 # MIMIT public charging price reports
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **public-charging-costs**
+**S06 candidate — real SQL verification and S09 review pending.**
 
-## Source and purpose
+[Category](../README.md) · [Official archive](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) · [Discrepancies](DISCREPANCIES.md)
 
-- **Official source:** [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture)
-- **Original temporal grain:** Monthly reports (since 2025)
-- **Role in the study:** Current public charging prices and fee differences.
+## Scope
 
-## What this directory contains
+- 14/14 indexed monthly reports, August 2025–September 2026, 126 pages; observations November 2024–September 2026. Nine live PDFs; five Wayback captures of official URLs (identity against current server unverified). Original archive hashes and capture timestamps retained.
+- 4,143 physical observations: 144 printed-text, 186 manually transcribed printed labels, 3,441 vector estimates, 372 raster estimates. Printed sample coverage may itself be approximate. No inferred first-publication dates, interpolation or source corrections.
+- Pages 2 and 8: printed survey and headline values, all 14 reports. Pages 6 and 7: complete vector curves/bars, all 14 reports. Page 9: ten vector vintages. Pages 3–5: printed means and visually estimated min/max in August 2025 and September 2026 vintages (union covers 23 calendar months). Other raster vintages remain unextracted.
 
-| File / folder | Contents |
-| --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+## Pipeline and data contract
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+`acquire_mimit_charging.py` → `recover_mimit_charging.py` → `normalize_mimit.py` → `run_mimit_sql_local.py`. PyMuPDF 1.26.7. [Manifest](processed/sql_candidate_manifest.json) · [QA](processed/qa_summary.json) · [Source inventory](processed/source_inventory.json).
 
-## Data fields and processing
+- Provenance: common `wds.source_snapshots`, `wds.mimit_charging_reports` (live/capture, original URL, archive, timestamps). Native `wds.mimit_charging_observations` stores physical locator, report and observation month, metric, class, operator group, tariff basis, unit, source token, decimal value, method, working digitization allowance and source coordinates. Italy only; survey groups overlap, not additive.
+- [DDL 044](../../database/schema/044_mimit_charging.sql) provides exact-price (166), approximate-series (667), headline (70) and survey (74) views. Latest available edition per semantic key, printed text preferred to image label in same vintage. Exact-price and approximate views overlap; do not sum. PUN replicated in three chart series, not three independent observations.
+- Approximate readings are not official exact values; allowances (EUR/kWh: vector price 0.003, vector stddev 0.001, raster extrema 0.02; EUR/100km: 0.05) are operational, not confidence intervals or empirically guaranteed error bounds. Cost per 100km divided by MASE self-service retail price yields a retrospective implied-consumption comparison, not an observed vehicle efficiency or proof of source equality.
 
-**Core fields:** month, AC/DC/fast charging class, EUR/kWh and tariff methodology.
+## Replay
 
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
+Keep both original archives locally (see manifest). From this directory, with the same Python environment:
 
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
+```powershell
+python normalize_mimit.py --inputs "$HOME\Downloads" --output "$HOME\Downloads\WDS_MIMIT_REPLAY"
+python run_mimit_sql_local.py --data "$HOME\Downloads\WDS_MIMIT_REPLAY" --contract processed/sql_candidate_manifest.json --preflight-only
+```
 
-## SQL mapping & provenance
-
-| Property | Mapping |
-| --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.charging_tariffs` — **candidate**, subject to S04 profiling |
-| Natural record key | source, month, charging-power/tariff class |
-| Proposed fields | month, AC/DC/fast charging class, EUR/kWh and tariff methodology. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Different sources may share this table while retaining their original metric definitions and source IDs.
-
-## Integration
-
-Current public charging prices and fee differences. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+Real runner requires `--repo`, `--ddl`, `--evidence`; creates disposable SQL Server 2022 Developer, no persistent deployment. Full original/derived files stay local pending redistribution review. Subsequent category recovery must address 12 intermediate raster editions (36 charts), four raster cost charts, and newly available original reports or machine-readable sources.

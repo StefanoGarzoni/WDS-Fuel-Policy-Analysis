@@ -1,0 +1,652 @@
+{
+  "archive_members_verified": 22,
+  "by_method": {
+    "printed_image_label": 186,
+    "printed_text": 144,
+    "raster_estimate": 372,
+    "vector_estimate": 3441
+  },
+  "by_page": {
+    "2": 74,
+    "3": 186,
+    "4": 186,
+    "5": 186,
+    "6": 1362,
+    "7": 1344,
+    "8": 70,
+    "9": 735
+  },
+  "exact_cross_edition_differences": [],
+  "exact_latest_keys": 166,
+  "excluded_raster_pages": [
+    {
+      "page": 9,
+      "reason": "cost series present in image; other vintages cover same calendar months",
+      "report_month": "202605",
+      "status": "raster_not_digitized"
+    },
+    {
+      "page": 9,
+      "reason": "cost series present in image; other vintages cover same calendar months",
+      "report_month": "202606",
+      "status": "raster_not_digitized"
+    },
+    {
+      "page": 9,
+      "reason": "cost series present in image; other vintages cover same calendar months",
+      "report_month": "202607",
+      "status": "raster_not_digitized"
+    },
+    {
+      "page": 9,
+      "reason": "cost series present in image; other vintages cover same calendar months",
+      "report_month": "202608",
+      "status": "raster_not_digitized"
+    }
+  ],
+  "facts": 4143,
+  "limitations": [
+    "Pages 3–5 all 14 reports are raster. Printed mean labels transcribed for August 2025 and September 2026 only; Min/max curves visually estimated for those same two editions; remaining 12 editions pending.",
+    "Four page 9 raster vintages not digitized; calendar coverage retained by vector vintages.",
+    "Uncertainty values are working digitization allowances, not statistical confidence intervals.",
+    "No release date inferred from PDF creation or archive capture.",
+    "No interpolation or source corrections."
+  ],
+  "page8_vector_checks": [
+    {
+      "chart": "AC",
+      "difference": "0.002",
+      "metric": "pun_chart",
+      "month": "202508",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202508",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202508",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.005",
+      "metric": "mean_price",
+      "month": "202508",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202508",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.004",
+      "metric": "mean_price",
+      "month": "202508",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202509",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202509",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202509",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202509",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.000",
+      "metric": "pun_chart",
+      "month": "202509",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202509",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202510",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.000",
+      "metric": "mean_price",
+      "month": "202510",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202510",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202510",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.000",
+      "metric": "pun_chart",
+      "month": "202510",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202510",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202511",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202511",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202511",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.005",
+      "metric": "mean_price",
+      "month": "202511",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202511",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.006",
+      "metric": "mean_price",
+      "month": "202511",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202512",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202512",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202512",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.000",
+      "metric": "mean_price",
+      "month": "202512",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202512",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202512",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202601",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.007",
+      "metric": "mean_price",
+      "month": "202601",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "pun_chart",
+      "month": "202601",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202601",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.002",
+      "metric": "pun_chart",
+      "month": "202601",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202601",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202602",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.005",
+      "metric": "mean_price",
+      "month": "202602",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202602",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202602",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202602",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.006",
+      "metric": "mean_price",
+      "month": "202602",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202603",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.004",
+      "metric": "mean_price",
+      "month": "202603",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202603",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202603",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.004",
+      "metric": "pun_chart",
+      "month": "202603",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.005",
+      "metric": "mean_price",
+      "month": "202603",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202604",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202604",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "pun_chart",
+      "month": "202604",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.000",
+      "metric": "mean_price",
+      "month": "202604",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202604",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.006",
+      "metric": "mean_price",
+      "month": "202604",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202605",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202605",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202605",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202605",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.001",
+      "metric": "pun_chart",
+      "month": "202605",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202605",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202606",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.000",
+      "metric": "mean_price",
+      "month": "202606",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "pun_chart",
+      "month": "202606",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202606",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202606",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.004",
+      "metric": "mean_price",
+      "month": "202606",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202607",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202607",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202607",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.005",
+      "metric": "mean_price",
+      "month": "202607",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202607",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202607",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.000",
+      "metric": "pun_chart",
+      "month": "202608",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.000",
+      "metric": "mean_price",
+      "month": "202608",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.000",
+      "metric": "pun_chart",
+      "month": "202608",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.006",
+      "metric": "mean_price",
+      "month": "202608",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.000",
+      "metric": "pun_chart",
+      "month": "202608",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202608",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202609",
+      "within_0_008": true
+    },
+    {
+      "chart": "AC",
+      "difference": "0.003",
+      "metric": "mean_price",
+      "month": "202609",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.002",
+      "metric": "pun_chart",
+      "month": "202609",
+      "within_0_008": true
+    },
+    {
+      "chart": "DC",
+      "difference": "0.001",
+      "metric": "mean_price",
+      "month": "202609",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.003",
+      "metric": "pun_chart",
+      "month": "202609",
+      "within_0_008": true
+    },
+    {
+      "chart": "HPC",
+      "difference": "0.002",
+      "metric": "mean_price",
+      "month": "202609",
+      "within_0_008": true
+    }
+  ],
+  "page8_vector_over_tolerance": 0,
+  "pages": 126,
+  "pun_replica_over_tolerance": [],
+  "pun_replica_pairs": 227,
+  "raster_extrema_checks": 186,
+  "raster_extrema_outside_allowance": [],
+  "reports": 14
+}
