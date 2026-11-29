@@ -59,4 +59,4 @@ Retain separate immutable editions, distinguish unavailable vs unextracted vs fa
 
 ## Preservation checkpoint
 
-[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). Local staging completed in part (42 copied, 10 not found); remote artifact publication pending. The existing dataset structure and certification scopes are unchanged. Complete publication/recovery before further gap recovery; final category audit remains mandatory.
+[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). Remote publication reviewed: 49/58 pinned additional artifacts available, nine missing. See [review](archive_publication_review.json). The existing dataset structure and certification scopes are unchanged. Complete publication/recovery before further gap recovery; final category audit remains mandatory.

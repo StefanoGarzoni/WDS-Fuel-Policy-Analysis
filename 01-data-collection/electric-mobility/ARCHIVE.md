@@ -2,7 +2,7 @@
 
 [Category](README.md) · [Governance audit](GOVERNANCE_AUDIT.md) · [Frozen inventory](archive_inventory.json)
 
-**Status:** GitHub-first storage contract restored; publication of missing artifacts pending. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
+**Status:** GitHub-first storage contract restored; first publication reviewed (49/58 pinned artifacts available), nine missing. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
 
 ## Storage contract
 
@@ -18,12 +18,12 @@ No local-only dependency is acceptable for closure except an explicitly document
 
 ## Reconciliation checkpoint
 
-Owner run of the previous read-only preservation tool (report SHA-256 `1e81d4c0730c2e60cfa47ea9d47acb8dd6c9e953626ac34f91cdbb19dbc18f89`): 145 pinned Git files + 6 equivalent artifacts verified in Git, 42 external artifacts copied and rehashed, 10 not found, zero Git or scan errors. Terminal evidence only; report bytes not yet independently reviewed. The inventory contains 19 external originals, 32 derived/replay entries and 7 historical handoffs. Eleven other ZIP names require classification. No upload is inferred from a local copy.
+Historical staging run of the previous read-only preservation tool (report SHA-256 `1e81d4c0730c2e60cfa47ea9d47acb8dd6c9e953626ac34f91cdbb19dbc18f89`): 145 pinned Git files + 6 equivalent artifacts verified in Git, 42 external artifacts copied and rehashed, 10 not found, zero Git or scan errors. Terminal evidence only; report bytes not yet independently reviewed. The inventory contains 19 external originals, 32 derived/replay entries and 7 historical handoffs. Eleven other ZIP names require classification. Subsequent publication recovered the affordability chart inventory; see the reviewed checkpoint below.
 
 | Open | Count | Action |
 | --- | ---: | --- |
 | UNRAE original archives | 4 | Recover exact frozen bytes from owner files/other approved copies |
-| Derived exports and profiles | 4 | Recover or deterministically replay; verify pinned hashes |
+| Derived exports and profiles (UNRAE 2, Motus-E 1) | 3 | Recover or deterministically replay; verify pinned hashes |
 | Historical handoffs | 2 | Locate exact packages; preserve historical code from Git where available |
 
 ## Publication gates
@@ -47,3 +47,10 @@ The following wrappers were recovered byte-exact from verified handoffs and stor
 Use each dataset's current documented replay instructions instead. R0 and R1 packages remain separate to preserve the actual SQL runner difference.
 
 Historical certification statements about local storage describe earlier evidence, not the target contract; update current dataset README and certificates after publication is verified.
+
+
+## Publication review — 2026-11-29
+
+[Owner candidate](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/3436f405a2d50cb589127e99cc2159e2e7b7d817) · [Original owner report](archive_publication_checkpoint.json) · [Review](archive_publication_review.json). All 58 frozen entry identities match the original inventory; 39 new Git paths match the candidate manifest blob IDs and byte counts; six existing paths match the pinned Git tree; four Release assets match ID, tag, name, size and GitHub SHA-256 digest. Total newly published bytes: 1,147,547,813. This is a manifest/remote identity review, not a new independent download and SHA-256 of every Git blob.
+
+Nine open: four UNRAE original ZIPs, two UNRAE CSV exports, two historical handoffs (Ember and electricity), one Motus-E object inventory. Eleven ACI delivery ZIP names (seven numbered parts plus filename duplicates) require classification. No new SQL certification or complete GitHub-only replay claim. Restricted source access remains subject to provider terms; keep the repository private.

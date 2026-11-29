@@ -27,3 +27,8 @@ Audit of main at [86fccc9](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Ana
 ## Storage-policy correction
 
 Owner requires GitHub as authoritative archive, with the original folder logic retained. Local staging is not the final store. Owner terminal scan: 151 Git-verified entries, 42 copied, 10 missing, zero integrity/scan failures. Publication and independent retrieval verification remain pending. See [storage contract](ARCHIVE.md); recover missing materials before closure. No SQL or certification changes.
+
+
+## Publication review
+
+Owner candidate `3436f405a2d50cb589127e99cc2159e2e7b7d817`: 39 new Git artifacts, six existing, four Release assets with matching remote SHA-256, nine missing. All dataset README files link their new manifests. Eleven ACI package names remain to classify. [Review](archive_publication_review.json). Independent clean retrieval/replay and rights checks remain open. No change to SQL or S09 scope.

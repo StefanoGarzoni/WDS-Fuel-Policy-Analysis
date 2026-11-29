@@ -1,0 +1,23 @@
+{
+  "review_date": "2026-11-29",
+  "candidate_commit": "3436f405a2d50cb589127e99cc2159e2e7b7d817",
+  "inventory_entries": 58,
+  "git_new_blob_and_size_matches": 39,
+  "git_existing_pinned_blob_matches": 6,
+  "release_asset_digest_matches": 4,
+  "available": 49,
+  "missing": 9,
+  "originals_available": 15,
+  "originals_required": 19,
+  "newly_published_bytes": 1147547813,
+  "missing_by_dataset": {
+    "italy-registrations": 6,
+    "electricity-prices": 1,
+    "ev-registrations": 1,
+    "motus-e-charging": 1
+  },
+  "unclassified_zip_names": 11,
+  "independent_all_git_sha256_retrieval": false,
+  "sql_scope_changed": false,
+  "complete_replay": false
+}

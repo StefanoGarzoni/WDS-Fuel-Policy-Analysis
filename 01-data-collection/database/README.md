@@ -85,3 +85,8 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 ## Additive fuel-market historical recovery — DDL 028/029 (2026-11-26)
 
 [028](schema/028_reported_fuel_market_recovery.sql) stores 10,147 additional source cells, original unit and semantic dimensions; [029](schema/029_reported_fuel_market_recovery_views.sql) supplies unified observations, semantic groups and same-report pairs. Base 026/027 unchanged. [ER](ER.md) and [catalog](source_catalog.csv) specify both destinations. 14,022 rows, 202 snapshots, 6,566 groups, 36 conflicts and 2,348 recovery pairs passed real SQL on the owner's PC. [Independent review](../fuel-market/gap-recovery/recovery_20261125/s09_review.json). No permanent deployment. Prior detailed architecture narrative remains in [the historical revision](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/blob/06ed63609abdd705f6b49390b2ffd18dbede77ae/01-data-collection/database/README.md).
+
+
+## Integrated database build and restore
+
+[Build/restore contract](BUILD_RESTORE.md) · [Schema initializer](initialize_schema.py). The bootstrap candidate is offline-tested; real unified SQL build, source-scoped adapters, integrated checks and backup/restore remain pending. No downloadable database yet.
