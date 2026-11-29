@@ -29,5 +29,5 @@ python run_mimit_sql_local.py --data "$HOME\Downloads\WDS_MIMIT_REPLAY" --contra
 
 Real runner requires `--repo`, `--ddl`, `--evidence`; creates disposable SQL Server 2022 Developer, no persistent deployment. Full original/derived files stay local pending redistribution review. Subsequent category recovery must address 12 intermediate raster editions (36 charts), four raster cost charts, and newly available original reports or machine-readable sources.
 
-**Archive and replay preservation:** [Category storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `public-charging-costs`). Resolve original/derived files by exact SHA-256 in Git or the external dataset vault. Owner-vault verification pending; existing scope/status unchanged.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `public-charging-costs`). All artifacts must be retrievable from this repository (dataset paths or indexed GitHub Release assets). Local copies are staging/backup only; publication reconciliation pending. Existing certification scope unchanged.
 Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.

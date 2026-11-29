@@ -1,54 +1,38 @@
-# Category 3 preservation and replay archive
+# Category 3 artifact preservation
 
-[Category](README.md) · [Governance audit](GOVERNANCE_AUDIT.md) · [Machine-readable inventory](archive_inventory.json)
+[Category](README.md) · [Governance audit](GOVERNANCE_AUDIT.md) · [Frozen inventory](archive_inventory.json)
 
-**Status:** inventory and preservation tool prepared; owner vault population and availability verification pending. Existing S09 scopes unchanged. Inventory pins [92000bd](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/92000bd86a450a01d6c7b0e02723cbb4b6419905); subsequent changes require a new inventory checkpoint.
+**Status:** GitHub-first storage contract restored; publication of missing artifacts pending. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
 
 ## Storage contract
 
-| Location | Material |
+| Existing location | Material |
 | --- | --- |
-| Dataset directory in Git | Versioned acquisition, recovery, profiling, normalization, QA, loaders, documentation and permitted raw/processed artifacts |
-| Central database/schema | Canonical SQL migrations and ER/source registry; never duplicate active DDL |
-| External vault / dataset / raw | Immutable originals not distributed in Git; exact archive/member references and SHA-256 |
-| External vault / dataset / processed | Frozen derived exports and replay materials |
-| External vault / dataset / handoff | Exact historical delivery packages, including superseded attempts |
-| Dataset replay/history in Git | Recovered historic orchestration code; archival only, never run automatically |
+| Dataset `raw/` | Immutable original files and dated snapshots |
+| Dataset `processed/` | Derived exports, QA, evidence and manifests |
+| Dataset code / `replay/history/` | Acquisition, validation, cleaning, loading, dependencies, historic or unused project scripts (archival, not automatically executed) |
+| Central database/schema | Canonical SQL migrations, ER and source catalog |
+| GitHub Releases (same private repository) | Large immutable original, derived and delivery assets; dataset-local manifest records tag, asset ID, size, SHA-256, logical destination and multipart order if needed |
 
-The external vault must be outside the repository and temporary Downloads. A local copy is not an independent backup: retain a second access-controlled copy on a separate approved storage device or service, with matching hashes. Preserve licensing, attribution and access restrictions. Do not publish external original data merely because an archive is locally available.
+No local-only dependency is acceptable for closure except an explicitly documented source-rights/access blocker. Respect source-specific terms; private visibility alone does not establish redistribution rights. The existing local copy is a staging cache and optional backup. No new dataset hierarchy is required. Do not delete originals or replace frozen bytes.
 
-## Inventory checkpoint
+## Reconciliation checkpoint
 
-| Dataset | Original files outside Git | Derived/replay | Pinned handoffs | Git files |
-| --- | ---: | ---: | ---: | ---: |
-| [aci-fleet](aci-fleet/README.md) | 3 | 5 | 0 | 33 |
-| [charging-infrastructure](charging-infrastructure/README.md) | 2 | 2 | 0 | 9 |
-| [electricity-prices](electricity-prices/README.md) | 0 | 0 | 1 | 9 |
-| [eurostat-charging](eurostat-charging/README.md) | 1 | 0 | 1 | 17 |
-| [ev-registrations](ev-registrations/README.md) | 0 | 0 | 1 | 14 |
-| [global-ev-trends](global-ev-trends/README.md) | 4 | 5 | 1 | 11 |
-| [italy-registrations](italy-registrations/README.md) | 4 | 2 | 0 | 20 |
-| [motus-e-charging](motus-e-charging/README.md) | 2 | 12 | 1 | 19 |
-| [public-charging-costs](public-charging-costs/README.md) | 2 | 5 | 2 | 10 |
-| [vehicle-affordability](vehicle-affordability/README.md) | 1 | 1 | 0 | 3 |
-| Total | 19 | 32 | 7 | 145 |
+Owner run of the previous read-only preservation tool (report SHA-256 `1e81d4c0730c2e60cfa47ea9d47acb8dd6c9e953626ac34f91cdbb19dbc18f89`): 145 pinned Git files + 6 equivalent artifacts verified in Git, 42 external artifacts copied and rehashed, 10 not found, zero Git or scan errors. Terminal evidence only; report bytes not yet independently reviewed. The inventory contains 19 external originals, 32 derived/replay entries and 7 historical handoffs. Eleven other ZIP names require classification. No upload is inferred from a local copy.
 
-Counts are pinned artifact entries, not distinct observations or proof of a complete archive. Some derived files may already be present in Git or reproducible from another immutable artifact. Shared input references are recorded rather than duplicated (IEA source archives; EAFO/Ember reference inputs used by Motus-E). Member-level shared-input and full replay validation remain part of final review. Unknown earlier delivery-package names and ACI multipart exports must be reconciled against the owner's inventory; do not guess their identity.
+| Open | Count | Action |
+| --- | ---: | --- |
+| UNRAE original archives | 4 | Recover exact frozen bytes from owner files/other approved copies |
+| Derived exports and profiles | 4 | Recover or deterministically replay; verify pinned hashes |
+| Historical handoffs | 2 | Locate exact packages; preserve historical code from Git where available |
 
-## Preservation procedure
+## Publication gates
 
-1. Fetch main and run [archive_category3.py](archive_category3.py) using the local repository, a stable vault, and explicit search directories containing prior downloads/exports. It reads Git objects at the pinned commit, verifies Git blob identity, length and any recorded SHA-256; matches external artifacts by name and exact SHA-256; copies without overwriting or moving originals; verifies copied bytes.
-2. Keep the generated JSON audit report in the vault. Resolve `NOT_FOUND`, `HASH_MISMATCH`, `DESTINATION_MISMATCH`, `COPY_FAILED` and `GIT_FAILED` explicitly. Missing originals require retrieval of the exact frozen bytes; missing derived files require verified replay or extraction from pinned packages. Do not silently substitute newer data.
-3. Classify unlisted relevant ZIP names and auxiliary/historical code, reconcile multipart and embedded artifacts, then verify the second backup. Record aggregate evidence and paths relative to the vault in Git; no private absolute paths or restricted data uploads.
-4. After preservation, complete affordability, perform category gap recovery and audit all code, manifests, database migrations, views, dependencies and documentation. New inputs and exports require updated inventories. Do not equate preservation with analytical certification.
+1. Publish the verified available artifacts to existing dataset paths or same-repository Releases, without overwrites or duplicates. Verify bytes remotely; commit dataset manifests and references. GitHub Releases follow the established MIMIT category-1 approach.
+2. Recover the missing frozen artifacts and classify additional relevant packages/scripts. Preserve originals and exact derived outputs; do not substitute a newer snapshot for a missing old one.
+3. Verify all paths, release assets, hashes, shared references and replay from GitHub only. Update dataset/parent documentation, then complete affordability, gap recovery and integrated audit. No closure until every required artifact is retrievable or an explicit lawful-access exception is resolved or documented.
 
-Example (PowerShell, adjust locations):
-```powershell
-git fetch origin main
-python archive_category3.py --repo "<repository>" --vault "$HOME\WDS-Research-Archive\electric-mobility" --search "$HOME\Downloads"
-```
-
-Use the exact script from the repository or its SHA-256-verified copy: `61bcc0d899fe898d2978a1ddfcdbb83b926efe8d4c103f646ef4b3929de65f41`. Python 3.11 standard library and Git; no Docker, network retrieval, checkout or database mutation performed by the script.
+The previous `archive_category3.py` is retained only as a historical/local staging and integrity helper; it does not publish files and is not the storage policy.
 
 ## Historical orchestration recovered
 
@@ -62,8 +46,4 @@ The following wrappers were recovered byte-exact from verified handoffs and stor
 
 Use each dataset's current documented replay instructions instead. R0 and R1 packages remain separate to preserve the actual SQL runner difference.
 
-## Verified so far
-
-- Inventory derived from existing frozen manifests/reviews and full Git tree; 145 dataset-specific non-Markdown Git files pinned by blob and length. Central DDL and cross-category dependencies remain versioned and will undergo the final integrated audit.
-- Eight external originals and four handoffs available to reviewer matched their exact SHA-256. Remaining owner files not independently accessible in this session.
-- Preservation script: Python compilation and synthetic local Git fixture pass (copy, rerun, pinned binary data, matching historical package, missing input, wrong hash, non-overwrite of a conflicting destination and unchanged Git). This is not a real owner-vault run.
+Historical certification statements about local storage describe earlier evidence, not the target contract; update current dataset README and certificates after publication is verified.

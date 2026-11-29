@@ -7,7 +7,7 @@ Audit of main at [86fccc9](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Ana
 | Dataset README / discrepancy register | 10/10 each | Keep every evidence-backed stage and gap current. |
 | Certificates and dataset-specific processing code | 9/9 certified datasets | Retain exact acquisition, recovery, profiling, normalization and test code, including required handoff orchestration/configuration and dependencies. |
 | Parent status and schema inventory | 9/10 S09; 44 numbered migrations; category, phase, root, ER and registry reflect certified state | Update atomically whenever status or schema changes. |
-| Source files in Git `raw/` | 3/9 certified datasets (Ember, Eurostat electricity, Eurostat charging); six retain originals locally | Verify durable access-controlled archive location, immutable hashes and replay paths. Publish permitted originals/exports in dataset-specific locations; keep restricted/large inputs outside Git with retrievable reference and rights rationale. A hash alone is not storage. |
+| Source files in Git `raw/` | 3/9 certified datasets (Ember, Eurostat electricity, Eurostat charging); six retain originals locally | Publish all permitted artifacts in dataset-specific Git paths or immutable assets in the same private GitHub repository (Releases for large files). Verify retrievability and hashes. Local-only storage is not the closure target; source-rights blockers must be explicit. A hash alone is not storage. |
 | Replay and evidence | S09 certificates and QA exist; not every local handoff or auxiliary script inventoried | Check all code/assets against manifests; record excluded, superseded and unused code separately, with reason and no accidental execution. |
 | Schema reuse | Shared provenance 001; shared EAFO/Motus 039 and ACI/ISTAT 037; source-native facts for incompatible grains/semantics | Record reuse decision against existing DDL before proposing new tables; validate scope isolation, full keys, units, missing values and cross-source joins. |
 
@@ -23,3 +23,7 @@ Audit of main at [86fccc9](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Ana
 ## Preservation alignment — checkpoint
 
 [Archive contract](ARCHIVE.md) and [inventory](archive_inventory.json) now pin 145 dataset Git files, 19 external originals, 32 derived/replay artifacts and seven historical handoffs. Three exact historic orchestration wrappers are now versioned under their dataset `replay/history/`. Eight originals and four handoffs rehashed by reviewer; synthetic preservation tests passed. Owner archive scan, unclassified/multipart delivery reconciliation, second backup and integrated replay audit remain open. No change to S09 status or SQL schema. Sequence: preservation alignment, affordability completion, category gap recovery, final audit of all data/code/schema/documentation, then next category.
+
+## Storage-policy correction
+
+Owner requires GitHub as authoritative archive, with the original folder logic retained. Local staging is not the final store. Owner terminal scan: 151 Git-verified entries, 42 copied, 10 missing, zero integrity/scan failures. Publication and independent retrieval verification remain pending. See [storage contract](ARCHIVE.md); recover missing materials before closure. No SQL or certification changes.

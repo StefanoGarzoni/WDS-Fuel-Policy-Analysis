@@ -59,4 +59,4 @@ Retain separate immutable editions, distinguish unavailable vs unextracted vs fa
 
 ## Preservation checkpoint
 
-[Archive and replay storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json) · [Local preservation tool](archive_category3.py). Owner-vault verification pending; no certification scope changed. Complete preservation alignment before further gap recovery; final category audit remains mandatory.
+[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). Local staging completed in part (42 copied, 10 not found); remote artifact publication pending. The existing dataset structure and certification scopes are unchanged. Complete publication/recovery before further gap recovery; final category audit remains mandatory.
