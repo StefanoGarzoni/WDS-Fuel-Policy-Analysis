@@ -2,29 +2,27 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S03 · Verified initial acquisition; S04 profiling and targeted gap recovery in progress (2026-11-29).** [Acquisition](ACQUISITION_REVIEW.md) · [Source inventory](source_seeds.json) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
+**S06 · Frozen normalized candidate (2026-11-29); real SQL and S09 review pending.** [Acquisition](ACQUISITION_REVIEW.md) · [Profile](PROFILE_REVIEW.md) · [Normalization](NORMALIZATION_REVIEW.md) · [Gaps](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
-| Source family | Acquired |
+## Scope and outputs
+
+| Source family | Acquired / mapped |
 | --- | --- |
-| Annual reports I–VII | 7 landing pages and 7 PDFs (V public executive summary) |
-| Additional PDFs | Q2 2024 market supplement and condominium guide |
-| Workbooks | 16 URL occurrences / 10 distinct byte hashes, 20 sheets; 9 reference months 2020-05–2022-06 |
-| Articles | 142; 85 explicit charging summary blocks |
-| Images | 71; figures and ancillary illustrations |
-| Discovery | 45 archive pages, 10 sitemaps, robots.txt |
+| Original archives | 359 references, 326 byte-distinct objects; all 58 R2 URLs recovered |
+| Workbooks | 18 occurrences, 12 distinct workbooks, 22 sheets; 1,207 populated/formula cells; 792 mapped positions |
+| HTML | 142 articles, 85 charging blocks; 234 summary positions (204 dated, 30 undated) |
+| PDFs | 9 documents, 249 pages retained; 345 selected numerical positions, including annual report headlines, 2022 regional map, 2023 public-summary selected regional/city values, 2024/25 regional AC/DC installation/activation and city tables, 2024 power table and selected motorway counts |
+| Figures | 127 image occurrences, 101 distinct images; 286 selected explicit numeric positions from early regional tables and 16 national infographic versions; no color-derived estimates |
+| Total | 1,657 mapped positions (1,627 numeric, 30 blank); 192 source documents/sections; 326 snapshots |
 
-301/301 references verified, 294 distinct byte hashes. [Frozen initial evidence](processed/acquisition_r1_summary.json). Two 404 PDFs and 58 additional linked assets pending review/recovery; four article URL aliases without trailing slash are already represented.
+Reference periods: earliest September 2019; irregular early dates; explicit HTML quarterly labels from September 2020 to September 2026. Full regional workbook coverage May 2020–June 2022 at the available reference months; selected early images, 2022 map and 2024/25 regional tables supplement this. 2023 public summary has only selected printed regional counts. Publication dates not verified for historical blocks; no prospective availability claim.
 
-## Intermediate profile
+## SQL
 
-- [Workbook profiler](profile_motus_workbooks.py): 1,157 populated/formula cells (34 formula cells; 2 with external references), 764 selected measure positions including 520 regional positions and 30 explicit missing positions. Original XML numeric tokens, formula caches and coordinates kept; no recalculation. 129 nonintegral count tokens, including floating-point artifacts; do not round.
-- [HTML profiler](profile_motus_html.py): 234 national summary positions, 204 dated by their own headings, 30 unresolved periods; 25 quarterly headings from 2020-09 to 2026-09. Six conflicting period/metric combinations retained. JSON-LD publication candidates are not verified historical block release dates.
-- Both profiles replayed byte-identically. Nine PDFs opened, 249 pages, 244 pages with extractable text; numerical PDF/figure extraction still pending. See [profile](PROFILE_REVIEW.md).
+Source ID `ELECTRIC_MOBILITY__MOTUS_E_CHARGING`; reuse [039](../../database/schema/039_charging_infrastructure.sql), extend with [041](../../database/schema/041_motus_workbook_native.sql) for exact workbook values. Canonical decimal(20,4) unchanged; 117 workbook projections flagged where four decimals differ from source. Exact original tokens and decimal(38,20) native mapped values retained; analytical view `wds.v_motus_charging_observations_exact` exposes 1,657 positions. Document key source + snapshot + section; sheet cell, HTML heading/measure, PDF page/section or figure coordinates retained; section-relative coordinates for curated figures. Do not sum vintages, location/station/point counts, installed/active counts or overlapping scope. [ER](../../database/ER.md).
 
-Python 3.11+ standard library for XLSX profile and gap recovery; HTML profile also uses beautifulsoup4==4.14.3. Inputs/exports remain local pending reuse-rights review.
+[Candidate manifest](processed/sql_candidate_manifest.json) pins both originals, five CSV exports, pipeline scripts and DDL. Two complete local replays byte-identical and frozen preflight PASS. Handoff ZIP SHA-256 `db74556d612909a0c2b90cd3182526117fa5f30040b8f124e7573860fb415dec` (156,691 bytes) contains the reviewed pipeline, QA and exports. New scripts/QA will enter the candidate branch through the owner real-SQL handoff; this main checkpoint stores the contract and DDL, not a real SQL proof. Replay Python 3.13 reviewer, beautifulsoup4 4.14.3 and PyMuPDF 1.26.7; Windows replay not yet tested. SQL runner uses Python 3.11+, pyodbc, ODBC 18 and Linux Docker; no persistent DB.
 
-## Integration
+## Limits
 
-Source ID `ELECTRIC_MOBILITY__MOTUS_E_CHARGING`; reuse [039](../../database/schema/039_charging_infrastructure.sql) where compatible. EAFO DDL verified; Motus-E requires source-specific sheet/page/block and publication-vintage lineage, exact numeric tokens beyond decimal(20,4), and explicit installed/active scope. Schema extension decision after all original figures and workbooks are profiled. Separate locations, stations, points, private access, motorway and comparative figures. No total across overlapping vintages or unverified active/installed equivalence. [ER](../../database/ER.md) · [registry](../../database/source_catalog.csv).
-
-Public fifth-edition summary only; paid full report and paid XLS excluded. No complete historical coverage, final normalized export, SQL execution or redistribution permission claimed.
+All original files retained; scope is selected quantitative tables/figures and mapped workbook/HTML positions, not a full transcription of every page, province table, figure or prose statistic. Paid 2023 full report and paid XLS excluded. Two known 404 links remain (alternate first report acquired, 2030 forecast not acquired). Ambiguous early dates, 30 undated HTML positions, source revisions, rounded shares, unmatched counts and partial territorial coverage flagged; no inferred values. Originals and complete exports local, no blanket redistribution permission.

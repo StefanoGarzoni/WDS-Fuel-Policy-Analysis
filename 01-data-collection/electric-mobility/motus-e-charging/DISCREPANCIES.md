@@ -1,6 +1,6 @@
 # Discrepancy register — Motus-E charging
 
-**S03 initial originals verified; S04 profiling in progress.**
+**S06 frozen candidate; real SQL pending.**
 
 | ID | Evidence / risk | Decision |
 | --- | --- | --- |
@@ -14,9 +14,16 @@
 | MOTUS-008 | Reviewer DNS failure, some web PDF previews too large or screenshot cache miss | Owner acquire exact public originals; all extraction/QA pending. |
 | MOTUS-009 | Report, infographic and market update may repeat or revise data; rights not established | Keep separate publication vintages; no blanket redistribution assertion. |
 | MOTUS-010 | Owner first run: first landing acquired, then HTMLParser TypeError from valueless image alt/title attributes | R1 normalizes absent/None attributes to empty strings, rejects malformed URLs, adds eight regression fixtures and partial error checkpoint; parser fixtures PASS locally, live R1 pending. R1 rerun completed, verified ZIP acquired. |
-| MOTUS-011 | XLSX source: 129 mapped nonintegral count tokens, including decimal estimates and floating-point representation; 34 cached formula cells, two external formula references | Preserve exact source tokens and formulas; 31/31 component totals agree within 1e-8 (26 exact). No rounding or formula recalculation. |
+| MOTUS-011 | XLSX source: 129 mapped nonintegral count tokens, including decimal estimates and floating-point representation; 34 cached formula cells, two external formula references | Preserve exact source tokens and formulas; 31/31 component totals agree within 1e-8 (26 exact). No formula recalculation; 117 explicit shared-decimal projections, exact native values and raw tokens retained. |
 | MOTUS-012 | September 2021 XLSX revision: sheet Settembre B21 Veneto 2,286 to 2,283, B22 national 24,797 to 24,794; power-class values also revised | Keep both distinct hashes, preserve all six alias occurrences for duplicate files across corpus. No silent overwrite. |
 | MOTUS-013 | Explicit HTML summary heading conflicts: 2022-12 locations 14,048/15,048; 2023-09 points 47,228/50,678, stations 26,029/26,997, locations 17,154/17,537; 2025-03 points 65,992/67,561, stations 34,464/35,316 | Flag all six period/metric conflicts; reconcile with dated PDFs/figures; no automatic latest-page preference. |
 | MOTUS-014 | 30 HTML summary positions have no period in heading; 142 JSON-LD article date candidates do not date embedded blocks | Preserve unresolved period; do not assign article-title dates to infrastructure figures. |
-| MOTUS-015 | Report VII PDF p9: 73,047 installed / 62,145 active / 38,854 stations / 24,187 locations at 2025-12-31 | Separate metrics and population basis; printed 14.9% inactive is rounded. PDF figure extraction pending. |
-| MOTUS-016 | Initial downloader omitted 58 explicit attachments (data-orig-src and historical XLSX names), 2 PDF 404s and 4 URL aliases | Targeted recovery, offline plan verified; 404s remain documented. |
+| MOTUS-015 | Report VII PDF p9: 73,047 installed / 62,145 active / 38,854 stations / 24,187 locations at 2025-12-31 | Separate metrics and population basis; printed 14.9% inactive is rounded. Selected PDF figures mapped, additional non-core content retained raw. |
+| MOTUS-016 | Initial downloader omitted 58 explicit attachments (data-orig-src and historical XLSX names), 2 PDF 404s and 4 URL aliases | R2 58/58 acquired and verified; 404s remain documented. |
+| MOTUS-017 | R2 historical workbooks and byte-identical images reused across months | Keep aliases and date provenance; historical worksheet serials interpreted as reference months, not exact day. |
+| MOTUS-018 | Early regional image sums: Jan/Feb 2020 printed national 7,203 stations / 13,721 points vs regional sum 7,202 / 13,724; March 2021 station sum 10,535 vs headline 10,531 | Retain all original counts and period inference flags. |
+| MOTUS-019 | 2025 PDF p23 printed AC/DC regional national totals sum to 73,048 installed and 62,146 active, p9 headlines 73,047 and 62,145 | Both as printed, residual -1 each; do not silently reconcile. |
+| MOTUS-020 | Infographic power class differences 302,173,313 in Dec 2022, Jun/Sep 2023 | Footnotes explicitly state unspecified power; include separate unknown class. All 16 selected infographic sums then agree. |
+| MOTUS-021 | 2024 city table has nine rows despite top-ten text; 2025 public-point activation basis not completely uniform | Retain printed rows only; flag unresolved basis. |
+| MOTUS-022 | 2021 annual PDF p9 station count 13,233 versus 13,223 in other vintages; 2024 historical graphic 2020 total 19,342 vs 19,324 in original 2020 report | Keep source observations separate; historical 2024 chart not mapped in candidate, no automatic substitution. |
+| MOTUS-023 | Shared decimal(20,4) cannot represent every workbook numeric token | Exact mapped workbook decimal(38,20) and raw JSON in 041, flagged 117 rounded shared projections; use exact view for analysis. |
