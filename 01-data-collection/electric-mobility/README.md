@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-11-29): 9/10 S09 (defined source scopes); 1/10 S02.**
+**Status (2026-11-29): 9/10 S09 (defined source scopes); 1/10 S03.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -21,7 +21,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat `nrg_pc_204`](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | 83,925 numeric prices; 155,160 explicit missing cells; all original dimensions/flags retained. | Half-yearly; 1985-S1–2026-S1 | **S09 · Analysis Ready** ([certificate](electricity-prices/CERTIFICATION.md)) | `wds.electricity_prices` (real SQL Server 2022 verified) |
 | [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | 14 indexed reports (9 live, 5 archived); 4,143 selected observations, exact and approximate readings separate. | Monthly, 2024-11–2026-09; report vintages 2025-08–2026-09 | **S09 · Analysis Ready (selected extraction scope)** ([certificate](public-charging-costs/CERTIFICATION.md)) | `wds.mimit_charging_reports` + `wds.mimit_charging_observations` (real SQL verified) |
 | [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | 60,285 native positions; EV sales/stock, charging, energy and oil displacement; 23 historical annex tables. | Annual, legacy 2005–2019; 2026 edition 2010–2025 + scenarios 2035 | **S09 · Analysis Ready (defined trend scope)** ([certificate](global-ev-trends/CERTIFICATION.md)) | `wds.iea_ev_observations` (real SQL verified) |
-| [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | EV versus ICE purchase cost, model availability and battery-cost trends. | Annual/selected markets | S02 · Catalogued | `wds.vehicle_prices` (candidate) |
+| [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | 26,007 API / 22,582 XLSX price rows reserved from trend scope; 33 companion chart pages with embedded data. | Annual/selected markets; companion chart grains vary | S03 · Acquired (profiling in progress) | Reuse of `wds.iea_ev_observations` under evaluation; native chart facts separate if needed |
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
@@ -45,7 +45,7 @@ EV registrations, fleet stocks, charging points and capacity, electricity tariff
 
 ## Residual acquisition and extraction recovery (planned)
 
-After the remaining S02 dataset (IEA vehicle affordability), review the recorded gaps before category closure. S09 remains scoped to each certified version, not a completeness claim.
+After the remaining dataset (IEA vehicle affordability, currently S03), review the recorded gaps before category closure. S09 remains scoped to each certified version, not a completeness claim.
 
 | Priority | Scope |
 | --- | --- |
@@ -54,3 +54,5 @@ After the remaining S02 dataset (IEA vehicle affordability), review the recorded
 | Additional | IEA: older editions beyond 2016/2020, separate 2026 monthly products and source-native report chart data where pertinent. Ember: verify remaining provider-specific gaps. |
 
 Retain separate immutable editions, distinguish unavailable vs unextracted vs failed acquisition, and recertify only additional verified scopes. See each certificate and discrepancy register.
+
+[Governance and reproducibility audit checkpoint](GOVERNANCE_AUDIT.md) — intermediate documentation, durable archive locations, schema reuse, replay code and ER consistency must be checked before category closure.

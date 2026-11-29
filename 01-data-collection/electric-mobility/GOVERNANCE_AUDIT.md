@@ -1,0 +1,21 @@
+# Category 3 governance — interim checkpoint (2026-11-29)
+
+Audit of main at [86fccc9](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/86fccc9d80383d16456fefd06e1380fe5ee770f2), before the affordability S03 publication. This is an inventory check, not a full replay of all nine certificates.
+
+| Control | Verified state | Closure requirement |
+| --- | --- | --- |
+| Dataset README / discrepancy register | 10/10 each | Keep every evidence-backed stage and gap current. |
+| Certificates and dataset-specific processing code | 9/9 certified datasets | Retain exact acquisition, recovery, profiling, normalization and test code, including required handoff orchestration/configuration and dependencies. |
+| Parent status and schema inventory | 9/10 S09; 44 numbered migrations; category, phase, root, ER and registry reflect certified state | Update atomically whenever status or schema changes. |
+| Source files in Git `raw/` | 3/9 certified datasets (Ember, Eurostat electricity, Eurostat charging); six retain originals locally | Verify durable access-controlled archive location, immutable hashes and replay paths. Publish permitted originals/exports in dataset-specific locations; keep restricted/large inputs outside Git with retrievable reference and rights rationale. A hash alone is not storage. |
+| Replay and evidence | S09 certificates and QA exist; not every local handoff or auxiliary script inventoried | Check all code/assets against manifests; record excluded, superseded and unused code separately, with reason and no accidental execution. |
+| Schema reuse | Shared provenance 001; shared EAFO/Motus 039 and ACI/ISTAT 037; source-native facts for incompatible grains/semantics | Record reuse decision against existing DDL before proposing new tables; validate scope isolation, full keys, units, missing values and cross-source joins. |
+
+## Action gates
+
+1. Publish evidence-backed intermediate documentation and code checkpoints rather than waiting exclusively for S09.
+2. At the end of affordability, perform the planned category gap recovery and verify each dataset inventory, original/derived archive accessibility, code and dependencies, links, registry, SQL migrations and ER. Maintain traceable excluded observations and explicitly distinguish unavailable publications from unprocessed data.
+3. Reuse IEA native annual table 043 if compatible; keep trend and price source IDs/views isolated and test existing certified counts. Companion chart data require native representation for axes and signed/compound values.
+4. Do not label the category closed until recovery and final governance audit are complete; no claim that every unavailable publication can be recovered.
+
+[Category](README.md) · [Phase contract](../README.md) · [Database](../database/README.md) · [ER](../database/ER.md).

@@ -1,0 +1,23 @@
+{
+  "stage": "S03 acquired; S04 semantic profiling pending",
+  "date": "2026-11-29",
+  "archive": "WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+  "archive_sha256": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8",
+  "crc_pass": true,
+  "manifest_objects_verified": 49,
+  "metadata_pages": 12,
+  "pdf_reports": 4,
+  "primary_charts": 33,
+  "direct_csv_downloads": 0,
+  "embedded_csv_matrices": 29,
+  "options_only_charts": 4,
+  "mixed_representations": 1,
+  "csv_value_positions": 1431,
+  "options_points": 78,
+  "offline_replay_byte_identical": true,
+  "chart_inventory_sha256": "056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5",
+  "acquisition_script_sha256": "a28b819d596d0e965ad8d0015a56f57947c63bfdd67abf11169b561ab38e320d",
+  "profiler_sha256": "3d20bc35cf708d263191b1d9548872b35c86713b29eed7232d5406d0e010594f",
+  "raw_storage": "local owner archive; durable storage audit pending",
+  "sql_verified": false
+}
