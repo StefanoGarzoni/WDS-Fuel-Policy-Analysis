@@ -2,28 +2,29 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S02 · Catalogued (2026-11-29); S03 acquisition pending.** [Source inventory](source_seeds.json) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
+**S03 · Verified initial acquisition; S04 profiling and targeted gap recovery in progress (2026-11-29).** [Acquisition](ACQUISITION_REVIEW.md) · [Source inventory](source_seeds.json) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
-## Sources and scope
-
-Seven official annual report landing pages, first observation September 2019; latest identified quarterly observation September 2026 (published October 26 / November 2, 2026). Six public full-report links and fifth-edition public executive summary; public infographics for editions IV–VII. Full fifth edition and purchased quarterly XLS/report products explicitly outside public acquisition; do not bypass access restrictions.
-
-| Family | Intended extraction |
+| Source family | Acquired |
 | --- | --- |
-| National and regional stock | Installed public-access points, stations, pools/location, access/activation, regional distributions |
-| Quarterly updates | Exact reference date and publication date, totals, additions and revisions |
-| Power and motorway | Source-specific AC/DC and power classes, motorway points and service-area coverage |
-| Territorial detail | City/province/region, coverage radii and density where numerical data actually published |
-| Comparative data | Country, denominator, underlying source and vintage; separate from Motus-E primary observations |
+| Annual reports I–VII | 7 landing pages and 7 PDFs (V public executive summary) |
+| Additional PDFs | Q2 2024 market supplement and condominium guide |
+| Workbooks | 16 URL occurrences / 10 distinct byte hashes, 20 sheets; 9 reference months 2020-05–2022-06 |
+| Articles | 142; 85 explicit charging summary blocks |
+| Images | 71; figures and ancillary illustrations |
+| Discovery | 45 archive pages, 10 sitemaps, robots.txt |
 
-Installed counts can include not-yet-operational points; do not automatically equate with EAFO. Pre-2019 Motus-E primary history not identified. Early observations irregular; no manufactured quarterly values. Publication dates in seed inventory are landing-page dates, not automatically observation dates.
+301/301 references verified, 294 distinct byte hashes. [Frozen initial evidence](processed/acquisition_r1_summary.json). Two 404 PDFs and 58 additional linked assets pending review/recovery; four article URL aliases without trailing slash are already represented.
 
-## Acquisition
+## Intermediate profile
 
-[acquire_motus.py](acquire_motus.py) downloads publicly linked source bytes from [seeds](source_seeds.json), checks basic file signatures, follows explicitly linked relevant public assets, discovers additional quarterly/market pages through bounded public sitemap/archive probes. Serial requests, 429 cooldown and Retry-After; HTTPS verification enabled, no login, reserved area or purchases. Original byte SHA-256, requested/final URL, retrieval UTC, parent URL, manifest and ZIP CRC. Python 3.11+ standard library only. Run `python acquire_motus.py --out <new-directory>`; fixture self-test is executed before downloads. Owner first run passed self-test and downloaded the first landing page (266,108 bytes), then stopped on a valueless HTML attribute. R1 fixes nullable anchor/image metadata and malformed URLs; eight isolated parser regression fixtures passed locally. R1 adds a partial ZIP checkpoint on unexpected discovery exceptions and retains nonzero exit status. Full live rerun and checkpoint execution pending. Reviewer direct HTTPS failed DNS; web discovery provides document links and selected previews, not immutable binaries. Sitemap endpoints are probes, not verified complete indexes; limits and failures remain explicit.
+- [Workbook profiler](profile_motus_workbooks.py): 1,157 populated/formula cells (34 formula cells; 2 with external references), 764 selected measure positions including 520 regional positions and 30 explicit missing positions. Original XML numeric tokens, formula caches and coordinates kept; no recalculation. 129 nonintegral count tokens, including floating-point artifacts; do not round.
+- [HTML profiler](profile_motus_html.py): 234 national summary positions, 204 dated by their own headings, 30 unresolved periods; 25 quarterly headings from 2020-09 to 2026-09. Six conflicting period/metric combinations retained. JSON-LD publication candidates are not verified historical block release dates.
+- Both profiles replayed byte-identically. Nine PDFs opened, 249 pages, 244 pages with extractable text; numerical PDF/figure extraction still pending. See [profile](PROFILE_REVIEW.md).
+
+Python 3.11+ standard library for XLSX profile and gap recovery; HTML profile also uses beautifulsoup4==4.14.3. Inputs/exports remain local pending reuse-rights review.
 
 ## Integration
 
-Source ID `ELECTRIC_MOBILITY__MOTUS_E_CHARGING`. Reuse [039](../../database/schema/039_charging_infrastructure.sql) document provenance and infrastructure facts if compatible. EAFO implementation is real SQL verified; Motus-E PDF page/table/figure locators and non-CSV grain require profiling before mapping. Preserve original source token, publication and reference periods, geography, metric, unit, activation basis and vintage. No global schema change before source inspection. [ER](../../database/ER.md) · [registry](../../database/source_catalog.csv).
+Source ID `ELECTRIC_MOBILITY__MOTUS_E_CHARGING`; reuse [039](../../database/schema/039_charging_infrastructure.sql) where compatible. EAFO DDL verified; Motus-E requires source-specific sheet/page/block and publication-vintage lineage, exact numeric tokens beyond decimal(20,4), and explicit installed/active scope. Schema extension decision after all original figures and workbooks are profiled. Separate locations, stations, points, private access, motorway and comparative figures. No total across overlapping vintages or unverified active/installed equivalence. [ER](../../database/ER.md) · [registry](../../database/source_catalog.csv).
 
-No original archive acquired, normalized data, real SQL test or redistribution permission claimed yet.
+Public fifth-edition summary only; paid full report and paid XLS excluded. No complete historical coverage, final normalized export, SQL execution or redistribution permission claimed.

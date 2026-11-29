@@ -1,6 +1,6 @@
 # Discrepancy register — Motus-E charging
 
-**S02 discovery; source preview findings only, immutable-file verification pending.**
+**S03 initial originals verified; S04 profiling in progress.**
 
 | ID | Evidence / risk | Decision |
 | --- | --- | --- |
@@ -13,4 +13,10 @@
 | MOTUS-007 | [Fifth edition](https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiaquinta-edizione/) offers public summary and infographic, full report for purchase; [2023 summary](https://www.motus-e.org/wp-content/uploads/2024/04/Motus-E.-Le-infrastrutture-di-ricarica-a-uso-pubblico-in-Italia-2023-executive-summary.pdf) introduces restricted-access installations in separate analysis | Public scope only; no restricted access or mixing of populations. |
 | MOTUS-008 | Reviewer DNS failure, some web PDF previews too large or screenshot cache miss | Owner acquire exact public originals; all extraction/QA pending. |
 | MOTUS-009 | Report, infographic and market update may repeat or revise data; rights not established | Keep separate publication vintages; no blanket redistribution assertion. |
-| MOTUS-010 | Owner first run: first landing acquired, then HTMLParser TypeError from valueless image alt/title attributes | R1 normalizes absent/None attributes to empty strings, rejects malformed URLs, adds eight regression fixtures and partial error checkpoint; parser fixtures PASS locally, live R1 pending. No verified ZIP from failed run. |
+| MOTUS-010 | Owner first run: first landing acquired, then HTMLParser TypeError from valueless image alt/title attributes | R1 normalizes absent/None attributes to empty strings, rejects malformed URLs, adds eight regression fixtures and partial error checkpoint; parser fixtures PASS locally, live R1 pending. R1 rerun completed, verified ZIP acquired. |
+| MOTUS-011 | XLSX source: 129 mapped nonintegral count tokens, including decimal estimates and floating-point representation; 34 cached formula cells, two external formula references | Preserve exact source tokens and formulas; 31/31 component totals agree within 1e-8 (26 exact). No rounding or formula recalculation. |
+| MOTUS-012 | September 2021 XLSX revision: sheet Settembre B21 Veneto 2,286 to 2,283, B22 national 24,797 to 24,794; power-class values also revised | Keep both distinct hashes, preserve all six alias occurrences for duplicate files across corpus. No silent overwrite. |
+| MOTUS-013 | Explicit HTML summary heading conflicts: 2022-12 locations 14,048/15,048; 2023-09 points 47,228/50,678, stations 26,029/26,997, locations 17,154/17,537; 2025-03 points 65,992/67,561, stations 34,464/35,316 | Flag all six period/metric conflicts; reconcile with dated PDFs/figures; no automatic latest-page preference. |
+| MOTUS-014 | 30 HTML summary positions have no period in heading; 142 JSON-LD article date candidates do not date embedded blocks | Preserve unresolved period; do not assign article-title dates to infrastructure figures. |
+| MOTUS-015 | Report VII PDF p9: 73,047 installed / 62,145 active / 38,854 stations / 24,187 locations at 2025-12-31 | Separate metrics and population basis; printed 14.9% inactive is rounded. PDF figure extraction pending. |
+| MOTUS-016 | Initial downloader omitted 58 explicit attachments (data-orig-src and historical XLSX names), 2 PDF 404s and 4 URL aliases | Targeted recovery, offline plan verified; 404s remain documented. |

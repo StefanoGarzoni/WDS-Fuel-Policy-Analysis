@@ -7,3 +7,7 @@ Preliminary national reference counts (not normalized observations): September 2
 ## Owner attempt 1 / R1 correction — 2026-11-29
 
 Owner log: SELF_TEST_PASS; first annual landing downloaded (266,108 bytes); parser failed before first PDF because valueless HTML attributes are None. No final ZIP or manifest received. R1 corrects anchor title and image alt/title, handles malformed URL parsing, and preserves collected objects in a partial ZIP on unexpected discovery errors with nonzero exit. Eight isolated parser fixtures executed locally: 8/8 PASS. Full patched downloader and checkpoint path not yet tested against live website. S03 pending; no verified acquisition claimed.
+
+## R1 successful capture (2026-11-29)
+
+`WDS_MOTUS_20261129_151412.zip` (183,213,452 bytes), SHA-256 `a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76`: archive CRC PASS, 301/301 reference SHA/size PASS, 294 unique objects. 7 annual landings, 142 articles, 45 indexes, 10 sitemaps, robots.txt, 96 assets (9 PDF, 16 XLSX, 71 images). All 12 seed assets acquired. Two explicit 404s: obsolete March 2020 report link (alternative acquired) and 2030 scenario report. Four unacquired article URLs differ only by trailing slash from captured URLs. Initial scanner missed lazy-loaded chart images and historical workbook links. Offline R2 plan verified 58 additional URLs (56 PNG, 2 XLSX), from actual captured HTML. No repeated full download. [Profile](PROFILE_REVIEW.md) · [R2](gap-recovery/README.md).

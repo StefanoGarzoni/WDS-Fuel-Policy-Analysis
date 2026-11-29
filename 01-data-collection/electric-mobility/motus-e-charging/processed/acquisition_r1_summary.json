@@ -1,0 +1,109 @@
+{
+  "stage": "S03_verified_initial_S04_in_progress",
+  "archive": "WDS_MOTUS_20261129_151412.zip",
+  "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+  "bytes": 183213452,
+  "crc_pass": true,
+  "manifest_refs_verified": 301,
+  "unique_objects": 294,
+  "annual_landings": 7,
+  "articles": 142,
+  "indexes": 45,
+  "sitemaps": 10,
+  "robots": 1,
+  "assets": {
+    "pdf": 9,
+    "xlsx": 16,
+    "png": 50,
+    "jpg": 21
+  },
+  "pdf_pages": 249,
+  "pdf_text_pages": 244,
+  "pdf_404s": 2,
+  "article_trailing_slash_aliases": 4,
+  "additional_recovery_plan": {
+    "xlsx": 2,
+    "png": 56
+  },
+  "workbooks": {
+    "unique": 10,
+    "sheets": 20,
+    "raw_cells": 1157,
+    "formula_cells": 34,
+    "external_formula_cells": 2,
+    "mapped_positions": 764,
+    "regional_positions": 520,
+    "blank_positions": 30,
+    "noninteger_count_positions": 129,
+    "sum_checks": 31,
+    "sum_checks_exact": 26,
+    "sum_checks_within_1e_8": 31,
+    "september_2021_differences": [
+      {
+        "cell": "Settembre!B21",
+        "first": "2286",
+        "second": "2283"
+      },
+      {
+        "cell": "Settembre!B22",
+        "first": "24797",
+        "second": "24794"
+      }
+    ]
+  },
+  "html": {
+    "positions": 234,
+    "explicit_period_positions": 204,
+    "undated_positions": 30,
+    "charging_blocks": 85,
+    "distinct_quarter_labels": 25,
+    "first": "2020-09",
+    "last": "2026-09",
+    "conflicts": [
+      [
+        "2022-12",
+        "public_locations",
+        14048,
+        15048
+      ],
+      [
+        "2023-09",
+        "installed_public_points",
+        47228,
+        50678
+      ],
+      [
+        "2023-09",
+        "installed_public_stations",
+        26029,
+        26997
+      ],
+      [
+        "2023-09",
+        "public_locations",
+        17154,
+        17537
+      ],
+      [
+        "2025-03",
+        "installed_public_points",
+        65992,
+        67561
+      ],
+      [
+        "2025-03",
+        "installed_public_stations",
+        34464,
+        35316
+      ]
+    ],
+    "publication_candidates": 142
+  },
+  "intermediate_export_sha256": {
+    "workbook_cells.jsonl": "634419df1334510f0f652ede9b2dbd6e0ed7003174269bf86a277886c23835d0",
+    "workbook_observations.csv": "ce62f306a7581df2b7a05b67e6f7915303bc8e72e43c9a481841c99409df02d2",
+    "html_summary_positions.csv": "cb52f7b609b673554ffce0beecbabaa3ec6c4a899cdcda9a9a465df97c824cb0"
+  },
+  "intermediate_replay_byte_identical": true,
+  "sql_verified": false
+}
