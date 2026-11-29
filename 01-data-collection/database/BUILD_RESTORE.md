@@ -1,0 +1,43 @@
+# Integrated database reconstruction — implementation checkpoint
+
+**Status:** schema bootstrap candidate, offline fixture tested; real SQL execution, source loading, integrated validation and backup/restore pending. No database deployment or backup is claimed. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
+
+## Required release contract
+
+The private project GitHub repository is the authoritative archive. A database release must be reproducible from a clean checkout plus SHA-256-verified Release assets. Neither a local Downloads directory nor prior test containers may be required.
+
+| Gate | Required evidence |
+| --- | --- |
+| B01 Artifact availability | Exact original and derived inputs, code/dependencies and manifest per dataset, all retrievable from GitHub; explicit source-rights blockers. |
+| B02 Schema bootstrap | Ordered canonical migrations on a fresh SQL Server 2022 database; commit, blob and SHA-256 per migration; actual object inventory and trusted constraints. |
+| B03 Unified loading | Source-scoped transactional adapters, exact source identities and snapshot metadata; no independent disposable test instance per loader. |
+| B04 Integrated validation | All certified source scopes coexist, expected counts and exact readback or proven lossless equivalence, no duplicate natural keys, trusted foreign keys, repeated import inserts zero; real cross-source joins with units/grain/vintages preserved. |
+| B05 Backup | SQL Server native full backup WITH CHECKSUM, frozen commit and data manifest, size, SHA-256 and documented chunk order if required; private GitHub Release assets with verified retrieval. |
+| B06 Independent restore | Download from GitHub alone, reconstruct backup bytes, RESTORE VERIFYONLY and actual RESTORE into a separate new database; repeat integrity, counts, lineage and analytical checks. |
+
+The first release includes the certified scopes of categories 1 and 3 and only independently verified inputs from the colleague's category 2; missing/uncertified datasets are explicitly listed, not silently omitted. Future category releases extend the same contract. A schema-only build and a backup verification-only run are not complete releases.
+
+## First component
+
+[initialize_schema.py](initialize_schema.py) reads canonical migration bytes directly from a specified Git commit, verifies their Git object hashes, checks contiguous migration order and emits a plan with SHA-256 per migration. Default execution is read-only planning. An explicit `--apply` can initialize a uniquely named new `WDS_build_*` database on SQL Server 2022, using an environment-provided admin connection targeting master. It refuses existing databases; applies migration batches transactionally; checks shared provenance and foreign-key trust. A failed initialization can leave an empty new database for diagnosis; no automatic deletion.
+
+```powershell
+python initialize_schema.py --repo <repo> --ref <commit> --evidence <new-plan.json>
+```
+
+Schema-only apply is not yet real-SQL tested. The SQLCMD splitter supports the current standalone GO convention, not arbitrary SQLCMD or all T-SQL grammar. Before applying, test the full canonical sequence on disposable SQL Server 2022; check object definitions, CHECK constraints, seed data and migration semantics. Never use this candidate to modify an existing database.
+
+Offline fixture: immutable Git ref independent of working-copy edits, ordered migration and batch counts, rejection of explicit database-switch/repeat/SQLCMD directives and unsafe database names. Python compilation passed. No real database connection attempted.
+
+## Loader adaptation
+
+Existing source runners remain the certification evidence, not necessarily production importers. In particular, IEA, ACI, EAFO, Ember and MIMIT historical local test runners start disposable SQL Server containers and later remove them. Some read back whole tables; the combined database requires source/snapshot-scoped verification and shared source registration, without changing the certified values. MASE monthly and Eurostat oil loaders already expose apply/check paths against configured SQL connections; review their table scope, seed and schema-install behavior before reuse. Evaluate every remaining loader in the same manner.
+
+Do not bypass certified input pins or normalize missing data into zeros. Stream large historical datasets; measure actual disk capacity, transaction-log space, backup compression and row counts rather than estimating them from overlapping views. Existing migrations and source IDs remain canonical. New compatibility changes must be additive, documented in ER/source catalog and regression tested.
+
+## Integration sequence
+
+1. Finish the in-flight Category 3 GitHub artifact publication and recover missing pinned files. Do not change the pinned main while the owner's transfer is running.
+2. Finish Vehicle Affordability and category gap recovery, then audit the complete artifact inventory and docs.
+3. Merge reviewed bootstrap, adapt and test loaders, run combined build and source reconciliation on owner infrastructure.
+4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.
