@@ -10,10 +10,13 @@ BLOCK=('area-riservata','acquista','carrello','checkout','my-account','login','w
 def sha(b):return hashlib.sha256(b).hexdigest()
 def utc():return dt.datetime.now(dt.timezone.utc).isoformat()
 def valid(u):
- p=urllib.parse.urlsplit(u)
- return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and not any(x in p.path.lower() for x in BLOCK)
+ try:
+  p=urllib.parse.urlsplit(u)
+  return p.scheme=='https' and p.hostname in HOSTS and not p.username and not p.password and not any(x in p.path.lower() for x in BLOCK)
+ except (ValueError,TypeError):return False
 def resolve(base,u):
- return urllib.parse.urldefrag(urllib.parse.urljoin(base,u))[0]
+ try:return urllib.parse.urldefrag(urllib.parse.urljoin(base,u))[0]
+ except (ValueError,TypeError):return ''
 def article(u):
  p=urllib.parse.urlsplit(u).path
  return bool(re.fullmatch(r'/analisi-di-mercato/[^/]+/?',p)) and not re.search(r'/page/?$',p)
@@ -30,16 +33,16 @@ class Links(html.parser.HTMLParser):
   super().__init__(convert_charrefs=True);self.base=base;self.links=[];self.a=None
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
-  if tag=='a' and a.get('href'):self.a=[resolve(self.base,a['href']),a.get('title','')]
+  if tag=='a' and a.get('href'):self.a=[resolve(self.base,a['href']),a.get('title') or '']
   elif tag=='img':
    for k in ('src','data-src','data-lazy-src'):
-    if a.get(k):self.links.append((resolve(self.base,a[k]),a.get('alt','')+' '+a.get('title','')))
+    if a.get(k):self.links.append((resolve(self.base,a[k]),(a.get('alt') or '')+' '+(a.get('title') or '')))
  def handle_data(self,t):
   if self.a is not None:self.a[1]+=' '+t
  def handle_endtag(self,tag):
   if tag=='a' and self.a is not None:self.links.append(tuple(self.a));self.a=None
 def links(b,u):
- p=Links(u);p.feed(b.decode('utf8',errors='replace'));return [(v,t) for v,t in p.links if valid(v)]
+ p=Links(u);p.feed(b.decode('utf8',errors='replace'));p.close();return [(v,t) for v,t in p.links if valid(v)]
 def xml_links(b):
  root=ET.fromstring(b);kind=root.tag.rsplit('}',1)[-1]
  if kind not in ('sitemapindex','urlset'):raise ValueError('not sitemap')
@@ -96,13 +99,26 @@ def self_test():
  assert check_asset('https://www.motus-e.org/wp-content/uploads/a.pdf',b'%PDF-1.4\n%%EOF')
  assert not check_asset('https://www.motus-e.org/wp-content/uploads/a.pdf',b'<html>login</html>')
  assert xml_links(b'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.motus-e.org/analisi-di-mercato/test/</loc></url></urlset>')[0]=='urlset'
+ # Real-world HTML permits valueless attributes; regression for the owner crash.
+ fixtures=[
+  (b'<img src="/wp-content/uploads/a.png" alt title="ricarica" />',1,'ricarica'),
+  (b'<img src="/wp-content/uploads/a.png" alt="ricarica" title />',1,'ricarica'),
+  (b'<img src="/wp-content/uploads/a.png" alt title />',1,''),
+  (b'<a href="/wp-content/uploads/a.pdf" title>Scarica ricarica</a>',1,'Scarica ricarica'),
+  (b'<img src alt title /><a href title>empty</a>',0,''),
+  (b'<a href="https://[invalid">bad</a><a href="/wp-content/uploads/a.pdf">good</a>',1,'good'),
+  (b'<a href="https://www.motus-e.org.evil.test/a.pdf">bad</a><a href="/area-riservata/a.pdf">bad</a>',0,''),
+  (b'<img data-src="/wp-content/uploads/a.png" alt title /><img data-lazy-src="/wp-content/uploads/b.png" alt="ricarica" title />',2,'ricarica')]
+ for b,n,t in fixtures:
+  found=links(b,base);assert len(found)==n and (not t or any(t in x[1] for x in found))
+ print('PARSER_REGRESSION_PASS',len(fixtures),flush=True)
  print('SELF_TEST_PASS',flush=True)
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--out',type=Path);ap.add_argument('--delay',type=float,default=4);ap.add_argument('--self-test',action='store_true');ap.add_argument('--max-articles',type=int,default=180);a=ap.parse_args();self_test()
  if a.self_test:return
  if not a.out or a.delay<3 or a.max_articles<1:ap.error('--out required; delay >=3; positive max-articles')
  seed=json.loads((HERE/'source_seeds.json').read_text(encoding='utf8'));root=a.out.resolve();root.mkdir(parents=True,exist_ok=False)
- refs=[];fail=[];seen={};f=Fetch(a.delay);sitemaps=set();discovered=set();pending_assets={};stopped=False
+ refs=[];fail=[];seen={};f=Fetch(a.delay);sitemaps=set();discovered=set();pending_assets={};stopped=False;unexpected=None
  def get(u,kind,parent=None):
   if u in seen:return seen[u]
   try:
@@ -165,6 +181,10 @@ def main():
   for u,parent in sorted(pending_assets.items()):get(u,'asset',parent)
  except (StopRate,KeyboardInterrupt) as e:
   stopped=True;fail.append(dict(kind='stop',error=str(e)));print('ACQUISITION_STOP',str(e),flush=True)
+ except Exception as e:
+  # Preserve all successful responses even when the discovery code fails.
+  import traceback
+  unexpected=traceback.format_exc();stopped=True;fail.append(dict(kind='unexpected_error',error=str(e),traceback=unexpected));print('ACQUISITION_ERROR',str(e),flush=True)
  summary=dict(references=len(refs),unique_objects=len({r['sha256'] for r in refs}),annual_landings=sum(r['kind']=='landing' for r in refs),assets=sum(r['kind']=='asset' for r in refs),articles=sum(r['kind']=='article' for r in refs),discovered_articles=len(discovered),unacquired_discovered_articles=sorted(discovered-set(seen)),unacquired_linked_assets=sorted(set(pending_assets)-set(seen)),failures=len(fail),stopped=stopped)
  m=dict(scope='public annual reports and published market/charging updates; paid content excluded',finished_utc=utc(),seed_sha256=sha((HERE/'source_seeds.json').read_bytes()),references=refs,failures=fail,summary=summary,discovery_sitemap_cap=30,additional_article_cap=a.max_articles)
  (root/'manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
@@ -178,4 +198,7 @@ def main():
    b=z.read(rec['path']);assert sha(b)==rec['sha256'] and len(b)==rec['bytes']
  with bundle.open('rb') as stream:digest=hashlib.file_digest(stream,'sha256').hexdigest()
  print('MOTUS_ACQUISITION_RESULT',json.dumps(summary,ensure_ascii=False),flush=True);print('ZIP',bundle,flush=True);print('SHA256',digest,flush=True);print('ACQUISITION_REVIEW_REQUIRED',flush=True)
+ if unexpected:
+  print(unexpected,flush=True)
+  raise SystemExit(1)
 if __name__=='__main__':main()
