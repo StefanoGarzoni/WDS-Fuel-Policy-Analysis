@@ -1,0 +1,30 @@
+{
+  "artifacts": [
+    {
+      "bytes": 77380,
+      "git_blob": "910a3ff9b52db35d704f6521f4ac05fb162679ce",
+      "git_path": "01-data-collection/electric-mobility/eurostat-charging/raw/WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip",
+      "name": "WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip",
+      "sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 78335,
+      "git_blob": "fc5406117280f44dafe38af2580b7705021af30b",
+      "git_path": "01-data-collection/electric-mobility/eurostat-charging/replay/history/handoffs/WDS_EUROSTAT_CHARGING_S06_SQL_HANDOFF.zip",
+      "kind": "handoff",
+      "logical_path": "replay/history/handoffs/WDS_EUROSTAT_CHARGING_S06_SQL_HANDOFF.zip",
+      "name": "WDS_EUROSTAT_CHARGING_S06_SQL_HANDOFF.zip",
+      "sha256": "1e32ea402a63315f5f36ce231069ba8e84d45f7a47c283393cdad2934d9fa14e",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "dataset": "eurostat-charging",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

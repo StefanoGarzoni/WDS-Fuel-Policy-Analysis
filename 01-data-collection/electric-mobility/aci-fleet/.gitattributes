@@ -1,3 +1,9 @@
 *.py text eol=lf
 *.json text eol=lf
 *.sql text eol=lf
+# Immutable artifact bytes (archive publication)
+"/raw/WDS_ACI_EARLY_COMPARISON_20261127_093221.zip" -text -filter -working-tree-encoding
+"/raw/WDS_ACI_HISTORICAL_20261127_091626.zip" -text -filter -working-tree-encoding
+"/processed/aci_sheets.csv" -text -filter -working-tree-encoding
+"/processed/aci_snapshots_final.csv" -text -filter -working-tree-encoding
+"/processed/aci_vehicle_fleet_final.csv" -text -filter -working-tree-encoding

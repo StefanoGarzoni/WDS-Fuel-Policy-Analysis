@@ -1,0 +1,24 @@
+{
+  "base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "status": "candidate_pending_remote_review",
+  "summary": {
+    "GIT_STAGED": 39,
+    "GIT_VERIFIED": 6,
+    "NOT_FOUND": 9,
+    "RELEASE_VERIFIED": 4
+  },
+  "unclassified_project_zip_names": [
+    "WDS_ACI_SQL_PART_01 (1).zip",
+    "WDS_ACI_SQL_PART_01.zip",
+    "WDS_ACI_SQL_PART_02 (1).zip",
+    "WDS_ACI_SQL_PART_02 (2).zip",
+    "WDS_ACI_SQL_PART_02.zip",
+    "WDS_ACI_SQL_PART_03 (1).zip",
+    "WDS_ACI_SQL_PART_03.zip",
+    "WDS_ACI_SQL_PART_04.zip",
+    "WDS_ACI_SQL_PART_05.zip",
+    "WDS_ACI_SQL_PART_06.zip",
+    "WDS_ACI_SQL_PART_07.zip"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "artifacts": [
+    {
+      "assets": [
+        {
+          "asset_id": 809858251,
+          "bytes": 183213452,
+          "name": "a047561053e94895a1ae-WDS_MOTUS_20261129_151412.zip",
+          "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+          "tag": "electric-mobility-motus-e-charging-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-motus-e-charging-archive-20261129/a047561053e94895a1ae-WDS_MOTUS_20261129_151412.zip",
+          "verification": "github_sha256_digest"
+        }
+      ],
+      "bytes": 183213452,
+      "kind": "original",
+      "logical_path": "raw/WDS_MOTUS_20261129_151412.zip",
+      "name": "WDS_MOTUS_20261129_151412.zip",
+      "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+      "status": "RELEASE_VERIFIED"
+    },
+    {
+      "bytes": 4526748,
+      "git_blob": "5fcabab31b09b9774708f681e570525232f2e725",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/raw/WDS_MOTUS_RECOVERY_20261129_160229.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_MOTUS_RECOVERY_20261129_160229.zip",
+      "name": "WDS_MOTUS_RECOVERY_20261129_160229.zip",
+      "sha256": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 623,
+      "git_blob": "6705a144193d80f8d645c20a2c8071c0133137c1",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_annual_headlines.csv",
+      "kind": "derived",
+      "logical_path": "processed/motus_annual_headlines.csv",
+      "name": "motus_annual_headlines.csv",
+      "sha256": "88a00fbf8805fc819458f2e64807d6f76b44f1b188159d729944aabf2881e716",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 114327,
+      "git_blob": "e01d3a27709af1ae142189eff8f279d410fcda0d",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_documents.csv",
+      "kind": "derived",
+      "logical_path": "processed/motus_documents.csv",
+      "name": "motus_documents.csv",
+      "sha256": "9c6eb1d4712ad280810ae868a86a3e27cd9347d6d146cd2f771b746929338eda",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 610794,
+      "git_blob": "c537ee84e0141b0f8f6759ed3b51a6f8b4a8b631",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_observations.csv",
+      "kind": "derived",
+      "logical_path": "processed/motus_observations.csv",
+      "name": "motus_observations.csv",
+      "sha256": "814d63d1bb7c1db923b8b8d173dc6be28fabb0fabb46d6d1f32d8e99389260d6",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 74682,
+      "git_blob": "28ba895bf5a036f230f64fcebe8b583147044bfd",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_snapshots.csv",
+      "kind": "derived",
+      "logical_path": "processed/motus_snapshots.csv",
+      "name": "motus_snapshots.csv",
+      "sha256": "13fc93a479a44ea4786e535723009cec234f4719cc7097287c472cf6ece09a6a",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 575257,
+      "git_blob": "6b0e111f94e675524e108b55598b6a108f930d86",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_workbook_cells.csv",
+      "kind": "derived",
+      "logical_path": "processed/motus_workbook_cells.csv",
+      "name": "motus_workbook_cells.csv",
+      "sha256": "252d3bafe7ff2f77b6eb3696478d870725a31ae24bae4ece522acbb145740684",
+      "status": "GIT_STAGED"
+    },
+    {
+      "git_paths": [
+        "01-data-collection/electric-mobility/motus-e-charging/processed/html_profile.json"
+      ],
+      "kind": "derived",
+      "logical_path": "processed/profiles/html/html_profile.json",
+      "name": "profiles/html/html_profile.json",
+      "sha256": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a",
+      "status": "GIT_VERIFIED"
+    },
+    {
+      "kind": "derived",
+      "logical_path": "processed/profiles/r2/object_inventory.json",
+      "name": "profiles/r2/object_inventory.json",
+      "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+      "status": "NOT_FOUND"
+    },
+    {
+      "git_paths": [
+        "01-data-collection/electric-mobility/motus-e-charging/processed/r2_profile.json"
+      ],
+      "kind": "derived",
+      "logical_path": "processed/profiles/r2/r2_profile.json",
+      "name": "profiles/r2/r2_profile.json",
+      "sha256": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e",
+      "status": "GIT_VERIFIED"
+    },
+    {
+      "git_paths": [
+        "01-data-collection/electric-mobility/motus-e-charging/processed/visual_review.json"
+      ],
+      "kind": "derived",
+      "logical_path": "processed/profiles/visual/visual_review.json",
+      "name": "profiles/visual/visual_review.json",
+      "sha256": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9",
+      "status": "GIT_VERIFIED"
+    },
+    {
+      "git_paths": [
+        "01-data-collection/electric-mobility/motus-e-charging/processed/workbook_profile.json"
+      ],
+      "kind": "derived",
+      "logical_path": "processed/profiles/wb/workbook_profile.json",
+      "name": "profiles/wb/workbook_profile.json",
+      "sha256": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f",
+      "status": "GIT_VERIFIED"
+    },
+    {
+      "bytes": 1731,
+      "git_blob": "cdafa7e798202ea555cb61c25cd77eb8376327f5",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/manifest.json",
+      "kind": "derived",
+      "logical_path": "processed/manifest.json",
+      "name": "manifest.json",
+      "sha256": "2a5c66e206b11aa71dcf9a05b707fbf7f438860a88936f2d15dfc8c736dbb632",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 603,
+      "git_blob": "8df01179a385907bc3fea9f33b71a2bafe8fb4d2",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/eafo_italy_recharging_points_afir.csv",
+      "kind": "derived",
+      "logical_path": "processed/eafo_italy_recharging_points_afir.csv",
+      "name": "eafo_italy_recharging_points_afir.csv",
+      "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 156691,
+      "git_blob": "0b05829679c3074bb5e251252f6cb6f9edcc79a2",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/replay/history/handoffs/WDS_MOTUS_S06_SQL_HANDOFF.zip",
+      "kind": "handoff",
+      "logical_path": "replay/history/handoffs/WDS_MOTUS_S06_SQL_HANDOFF.zip",
+      "name": "WDS_MOTUS_S06_SQL_HANDOFF.zip",
+      "sha256": "db74556d612909a0c2b90cd3182526117fa5f30040b8f124e7573860fb415dec",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "dataset": "motus-e-charging",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": [
+    {
+      "dataset": "charging-infrastructure",
+      "member": "objects/c0/c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+      "name": "WDS_EAFO_RECOVERY_20261127_140923.zip",
+      "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e"
+    },
+    {
+      "dataset": "ev-registrations",
+      "git_path": "raw/monthly_ev_sales.csv",
+      "sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2"
+    }
+  ]
+}

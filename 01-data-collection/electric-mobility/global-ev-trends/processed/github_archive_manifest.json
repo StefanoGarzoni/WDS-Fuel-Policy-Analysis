@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2508031,
+      "git_blob": "f5ebe2fe8d0bf16b5f1d5797ee452850d6d57fe0",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/raw/EV data by country 2026.xlsx",
+      "kind": "original",
+      "logical_path": "raw/EV data by country 2026.xlsx",
+      "name": "EV data by country 2026.xlsx",
+      "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 1921067,
+      "git_blob": "fb77cd41ee5aa37702c48af21d85c6dd891858d6",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/raw/GEVO2026 Policy Explorer.pdf",
+      "kind": "original",
+      "logical_path": "raw/GEVO2026 Policy Explorer.pdf",
+      "name": "GEVO2026 Policy Explorer.pdf",
+      "sha256": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 488858,
+      "git_blob": "d7ea7c74f07df8b05082ba6e8616124561d6f4d3",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/raw/WDS_IEA_EV_20261129_185436_013878.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_IEA_EV_20261129_185436_013878.zip",
+      "name": "WDS_IEA_EV_20261129_185436_013878.zip",
+      "sha256": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 8914016,
+      "git_blob": "9a6e03f4e11ec6a93e7edbf1ccb156501c336e2b",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/raw/WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip",
+      "name": "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip",
+      "sha256": "2c4b1378a7427cc6dc9f60393f1dc1db288594f5d9742bca26806e4d24ab787c",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 318616,
+      "git_blob": "202c004b119eb19d1330ffa8bd3e45dbed3090f5",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/processed/analytical_quality.json",
+      "kind": "derived",
+      "logical_path": "processed/analytical_quality.json",
+      "name": "analytical_quality.json",
+      "sha256": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 14231218,
+      "git_blob": "f2ebbd5d376ae9ae66b3737ccedf5d62241eee45",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/processed/iea_observations.csv",
+      "kind": "derived",
+      "logical_path": "processed/iea_observations.csv",
+      "name": "iea_observations.csv",
+      "sha256": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 945,
+      "git_blob": "244bf1c5068f2dceacfbccab5e8bac146ad9dd5e",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/processed/iea_snapshots.csv",
+      "kind": "derived",
+      "logical_path": "processed/iea_snapshots.csv",
+      "name": "iea_snapshots.csv",
+      "sha256": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 850,
+      "git_blob": "2745acabd23f3af358b521b689d51c13a6c9b846",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/processed/manifest.json",
+      "kind": "derived",
+      "logical_path": "processed/manifest.json",
+      "name": "manifest.json",
+      "sha256": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 14670,
+      "git_blob": "f942bf0ad73b36b89678baccdc073a144fad913e",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/processed/source_quality.json",
+      "kind": "derived",
+      "logical_path": "processed/source_quality.json",
+      "name": "source_quality.json",
+      "sha256": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 28858,
+      "git_blob": "26cdb3590cdc4f4c3b48e06dca7f726306949167",
+      "git_path": "01-data-collection/electric-mobility/global-ev-trends/replay/history/handoffs/WDS_IEA_EV_S06_SQL_HANDOFF.zip",
+      "kind": "handoff",
+      "logical_path": "replay/history/handoffs/WDS_IEA_EV_S06_SQL_HANDOFF.zip",
+      "name": "WDS_IEA_EV_S06_SQL_HANDOFF.zip",
+      "sha256": "ace9ede1de8d13e69e23041ccdad1df165a365b0ce862ef1553534bd147adce6",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "dataset": "global-ev-trends",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

@@ -1,0 +1,517 @@
+{
+  "2020_exact_multiset_rows": 1960,
+  "api_distinct_keys": 52785,
+  "api_rows": 52800,
+  "canonical_categories": {
+    "Historical": 25517,
+    "Projection-CPS": 621,
+    "Projection-STEPS": 640
+  },
+  "canonical_parameters": [
+    "Average capacity per EV",
+    "Average capacity per EVSE",
+    "Battery deployment",
+    "EV charging points",
+    "EV sales",
+    "EV sales share",
+    "EV stock",
+    "EV stock share",
+    "Electric LDVs per charging point",
+    "Electricity demand",
+    "Oil displacement Mlge",
+    "Oil displacement, Mbd"
+  ],
+  "canonical_regions": 71,
+  "duplicate_keys": [
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EVSE",
+      "EV",
+      "EV",
+      "2021",
+      "kW/EVSE"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Electric LDVs per charging point",
+      "EV",
+      "EV",
+      "2021",
+      "vehicles"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EV",
+      "EV",
+      "EV",
+      "2021",
+      "kW/EV"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EV",
+      "EV",
+      "EV",
+      "2022",
+      "kW/EV"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Electric LDVs per charging point",
+      "EV",
+      "EV",
+      "2022",
+      "vehicles"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EVSE",
+      "EV",
+      "EV",
+      "2022",
+      "kW/EVSE"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EVSE",
+      "EV",
+      "EV",
+      "2023",
+      "kW/EVSE"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Electric LDVs per charging point",
+      "EV",
+      "EV",
+      "2023",
+      "vehicles"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EV",
+      "EV",
+      "EV",
+      "2023",
+      "kW/EV"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EV",
+      "EV",
+      "EV",
+      "2024",
+      "kW/EV"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Electric LDVs per charging point",
+      "EV",
+      "EV",
+      "2024",
+      "vehicles"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EVSE",
+      "EV",
+      "EV",
+      "2024",
+      "kW/EVSE"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EVSE",
+      "EV",
+      "EV",
+      "2025",
+      "kW/EVSE"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Electric LDVs per charging point",
+      "EV",
+      "EV",
+      "2025",
+      "vehicles"
+    ],
+    [
+      "United Arab Emirates",
+      "Historical",
+      "Average capacity per EV",
+      "EV",
+      "EV",
+      "2025",
+      "kW/EV"
+    ]
+  ],
+  "exact_numeric_keys": 43006,
+  "float32_equivalent_nonidentical": 6354,
+  "float32_mismatches": 0,
+  "identical_duplicate_keys": 15,
+  "legacy_by_table": {
+    "2016:10": {
+      "numeric": 78,
+      "numeric_pre2010": 0,
+      "positions": 198
+    },
+    "2016:11": {
+      "numeric": 97,
+      "numeric_pre2010": 5,
+      "positions": 198
+    },
+    "2016:12": {
+      "numeric": 100,
+      "numeric_pre2010": 6,
+      "positions": 198
+    },
+    "2016:13": {
+      "numeric": 99,
+      "numeric_pre2010": 7,
+      "positions": 198
+    },
+    "2016:6": {
+      "numeric": 140,
+      "numeric_pre2010": 37,
+      "positions": 198
+    },
+    "2016:7": {
+      "numeric": 140,
+      "numeric_pre2010": 37,
+      "positions": 198
+    },
+    "2016:8": {
+      "numeric": 82,
+      "numeric_pre2010": 0,
+      "positions": 198
+    },
+    "2016:9": {
+      "numeric": 122,
+      "numeric_pre2010": 20,
+      "positions": 198
+    },
+    "2020:A.1": {
+      "numeric": 261,
+      "numeric_pre2010": 43,
+      "positions": 345
+    },
+    "2020:A.10": {
+      "numeric": 170,
+      "numeric_pre2010": 30,
+      "positions": 345
+    },
+    "2020:A.11": {
+      "numeric": 142,
+      "numeric_pre2010": 16,
+      "positions": 345
+    },
+    "2020:A.12": {
+      "numeric": 116,
+      "numeric_pre2010": 1,
+      "positions": 330
+    },
+    "2020:A.13": {
+      "numeric": 167,
+      "numeric_pre2010": 6,
+      "positions": 345
+    },
+    "2020:A.14": {
+      "numeric": 161,
+      "numeric_pre2010": 6,
+      "positions": 345
+    },
+    "2020:A.15": {
+      "numeric": 152,
+      "numeric_pre2010": 0,
+      "positions": 345
+    },
+    "2020:A.2": {
+      "numeric": 263,
+      "numeric_pre2010": 45,
+      "positions": 345
+    },
+    "2020:A.3": {
+      "numeric": 180,
+      "numeric_pre2010": 1,
+      "positions": 345
+    },
+    "2020:A.4": {
+      "numeric": 255,
+      "numeric_pre2010": 35,
+      "positions": 345
+    },
+    "2020:A.5": {
+      "numeric": 255,
+      "numeric_pre2010": 35,
+      "positions": 345
+    },
+    "2020:A.6": {
+      "numeric": 181,
+      "numeric_pre2010": 1,
+      "positions": 345
+    },
+    "2020:A.7": {
+      "numeric": 164,
+      "numeric_pre2010": 2,
+      "positions": 330
+    },
+    "2020:A.8": {
+      "numeric": 163,
+      "numeric_pre2010": 2,
+      "positions": 330
+    },
+    "2020:A.9": {
+      "numeric": 127,
+      "numeric_pre2010": 0,
+      "positions": 330
+    }
+  },
+  "legacy_numeric": 3615,
+  "legacy_numeric_pre2010": 335,
+  "legacy_positions": 6699,
+  "originals": {
+    "262065f0d3d285d280dae1e68b19a31a10f6b7142e2189c05de4506d3afe0635": {
+      "bytes": 2972681,
+      "format": "PDF",
+      "path": "raw/legacy/GEVO_2016.pdf",
+      "published_at": "",
+      "retrieved_at": "2026-11-29T18:09:11",
+      "sha256": "262065f0d3d285d280dae1e68b19a31a10f6b7142e2189c05de4506d3afe0635"
+    },
+    "2b5665494f099909427d6001c77a1ca7be7a35aeac1b2ed5b6e5dbb45ba1897a": {
+      "bytes": 45324,
+      "format": "CSV",
+      "path": "raw/Projection-CPS_2035.csv",
+      "published_at": "",
+      "retrieved_at": "2026-11-29T18:09:09",
+      "sha256": "2b5665494f099909427d6001c77a1ca7be7a35aeac1b2ed5b6e5dbb45ba1897a"
+    },
+    "43de47975d08de9458832cccc8574ebbb0bf7a9282636c9c07a242b03608e49b": {
+      "bytes": 3505319,
+      "format": "CSV",
+      "path": "raw/historical_2010_2025.csv",
+      "published_at": "",
+      "retrieved_at": "2026-11-29T17:55:38",
+      "sha256": "43de47975d08de9458832cccc8574ebbb0bf7a9282636c9c07a242b03608e49b"
+    },
+    "988f358e0ef10b50e87becc0572be5cb25ad364059d25f285f8385a9ac82490a": {
+      "bytes": 6751479,
+      "format": "PDF",
+      "path": "raw/legacy/GEVO_2020.pdf",
+      "published_at": "",
+      "retrieved_at": "2026-11-29T18:09:12",
+      "sha256": "988f358e0ef10b50e87becc0572be5cb25ad364059d25f285f8385a9ac82490a"
+    },
+    "af841621083d7a4434905731e4ed4a13a54e036bb9158555346bcb516498e1d7": {
+      "bytes": 47673,
+      "format": "CSV",
+      "path": "raw/Projection-STEPS_2035.csv",
+      "published_at": "",
+      "retrieved_at": "2026-11-29T18:09:09",
+      "sha256": "af841621083d7a4434905731e4ed4a13a54e036bb9158555346bcb516498e1d7"
+    },
+    "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a": {
+      "bytes": 2508031,
+      "format": "XLSX",
+      "path": "EV data by country 2026.xlsx",
+      "published_at": "",
+      "retrieved_at": "",
+      "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a"
+    }
+  },
+  "policy_pdf_retained_not_ingested": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510",
+  "price_rows_api_excluded": 26007,
+  "price_rows_xlsx_excluded": 22582,
+  "price_scope": "Preserve both complete originals locally; process price parameters in vehicle-affordability dataset. No assumed unit for empty unit labels.",
+  "probes": [
+    {
+      "path": "raw/all_unfiltered.csv",
+      "status": "FAILED",
+      "url": "https://api.iea.org/electric-vehicles?csv=true"
+    },
+    {
+      "path": "raw/historical_unfiltered.csv",
+      "status": "FAILED",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&csv=true"
+    },
+    {
+      "bytes": 3505319,
+      "http_status": 200,
+      "path": "raw/historical_2010_2025.csv",
+      "sha256": "43de47975d08de9458832cccc8574ebbb0bf7a9282636c9c07a242b03608e49b",
+      "status": "OK",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025&csv=true"
+    },
+    {
+      "path": "raw/historical_1970_2009.csv",
+      "status": "FAILED",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=1970,1971,1972,1973,1974,1975,1976,1977,1978,1979,1980,1981,1982,1983,1984,1985,1986,1987,1988,1989,1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009&csv=true"
+    },
+    {
+      "path": "raw/historical_2026.csv",
+      "status": "FAILED",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=2026&csv=true"
+    },
+    {
+      "path": "raw/projection_steps.csv",
+      "status": "FAILED",
+      "url": "https://api.iea.org/electric-vehicles?category=Projection-STEPS&csv=true"
+    },
+    {
+      "path": "raw/projection_cps.csv",
+      "status": "FAILED",
+      "url": "https://api.iea.org/electric-vehicles?category=Projection-CPS&csv=true"
+    },
+    {
+      "bytes": 240282,
+      "http_status": 200,
+      "path": "metadata/explorer.html",
+      "sha256": "bf10986ebe5ebf9694a4332967a14f3afc4caf118ec5cb8268f86b3bfdef1e4c",
+      "status": "OK",
+      "url": "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer"
+    },
+    {
+      "bytes": 249979,
+      "http_status": 200,
+      "path": "metadata/product_2026.html",
+      "sha256": "46fd36b8e81632ec38e7cfc2b5ba3ac194e516d3bddf7cda6acada96dbd5af1f",
+      "status": "OK",
+      "url": "https://www.iea.org/data-and-statistics/data-product/global-ev-outlook-2026"
+    },
+    {
+      "bytes": 299357,
+      "http_status": 200,
+      "path": "metadata/report_2026.html",
+      "sha256": "242e6b0e535dd31e59464030970c6f15e61a3d321a1f5c4223ff359f3a0af502",
+      "status": "OK",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2026"
+    },
+    {
+      "bytes": 231232,
+      "http_status": 200,
+      "path": "metadata/terms.html",
+      "sha256": "f4265fb9f09d4a396b74d420365d4a37a9168fbd6c990f0a1df67af1c1efcd91",
+      "status": "OK",
+      "url": "https://www.iea.org/terms"
+    },
+    {
+      "bytes": 47673,
+      "http_status": 200,
+      "path": "raw/Projection-STEPS_2035.csv",
+      "sha256": "af841621083d7a4434905731e4ed4a13a54e036bb9158555346bcb516498e1d7",
+      "status": "OK",
+      "url": "https://api.iea.org/electric-vehicles?category=Projection-STEPS&year=2035&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/Projection-STEPS_other_years.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Projection-STEPS&year=2026,2027,2028,2029,2030,2031,2032,2033,2034&csv=true"
+    },
+    {
+      "bytes": 45324,
+      "http_status": 200,
+      "path": "raw/Projection-CPS_2035.csv",
+      "sha256": "2b5665494f099909427d6001c77a1ca7be7a35aeac1b2ed5b6e5dbb45ba1897a",
+      "status": "OK",
+      "url": "https://api.iea.org/electric-vehicles?category=Projection-CPS&year=2035&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/Projection-CPS_other_years.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Projection-CPS&year=2026,2027,2028,2029,2030,2031,2032,2033,2034&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/historical_1970_1979.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=1970,1971,1972,1973,1974,1975,1976,1977,1978,1979&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/historical_1980_1989.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=1980,1981,1982,1983,1984,1985,1986,1987,1988,1989&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/historical_1990_1999.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=1990,1991,1992,1993,1994,1995,1996,1997,1998,1999&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/historical_2000_2009.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=2000,2001,2002,2003,2004,2005,2006,2007,2008,2009&csv=true"
+    },
+    {
+      "bytes": 0,
+      "http_status": 200,
+      "path": "raw/historical_2026.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "EMPTY_RESPONSE",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=2026&csv=true"
+    },
+    {
+      "bytes": 135247,
+      "http_status": 200,
+      "path": "raw/historical_2020.csv",
+      "sha256": "7c76c6a2541ee48a2d14466664208717eb2be113d171dc1f7230a99967e85f89",
+      "status": "OK",
+      "url": "https://api.iea.org/electric-vehicles?category=Historical&year=2020&csv=true"
+    },
+    {
+      "bytes": 2972681,
+      "http_status": 200,
+      "path": "raw/legacy/GEVO_2016.pdf",
+      "sha256": "262065f0d3d285d280dae1e68b19a31a10f6b7142e2189c05de4506d3afe0635",
+      "status": "OK",
+      "url": "https://iea.blob.core.windows.net/assets/c6fb4849-c171-407e-91de-43d0532c7df9/Global_EV_Outlook_2016.pdf"
+    },
+    {
+      "bytes": 6751479,
+      "http_status": 200,
+      "path": "raw/legacy/GEVO_2020.pdf",
+      "sha256": "988f358e0ef10b50e87becc0572be5cb25ad364059d25f285f8385a9ac82490a",
+      "status": "OK",
+      "url": "https://www.iea.org/files/af46e012-18c2-44d6-becd-bad21fa844fd/Global_EV_Outlook_2020.pdf"
+    }
+  ],
+  "shared_keys": 49360,
+  "trend_positions_by_format": {
+    "CSV": 26793,
+    "PDF": 6699,
+    "XLSX": 26793
+  },
+  "workbook_distinct_keys": 49360,
+  "workbook_rows": 49375,
+  "workbook_version_date": "2026-05-26"
+}

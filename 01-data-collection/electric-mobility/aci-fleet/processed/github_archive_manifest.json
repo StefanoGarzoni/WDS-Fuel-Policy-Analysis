@@ -1,0 +1,117 @@
+{
+  "artifacts": [
+    {
+      "bytes": 7525790,
+      "git_blob": "019acec0ee5b100cba8992458714cca66e0a7a46",
+      "git_path": "01-data-collection/electric-mobility/aci-fleet/raw/WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+      "name": "WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+      "sha256": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 575682,
+      "git_blob": "641621b9c380bfb15fb18528127466cfdfd6912b",
+      "git_path": "01-data-collection/electric-mobility/aci-fleet/raw/WDS_ACI_HISTORICAL_20261127_091626.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_ACI_HISTORICAL_20261127_091626.zip",
+      "name": "WDS_ACI_HISTORICAL_20261127_091626.zip",
+      "sha256": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1",
+      "status": "GIT_STAGED"
+    },
+    {
+      "assets": [
+        {
+          "asset_id": 809824622,
+          "bytes": 270334689,
+          "name": "89ece425a56aa7e5d3bd-WDS_ACI_20261126_205553.zip",
+          "sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+          "tag": "electric-mobility-aci-fleet-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/89ece425a56aa7e5d3bd-WDS_ACI_20261126_205553.zip",
+          "verification": "github_sha256_digest"
+        }
+      ],
+      "bytes": 270334689,
+      "kind": "original",
+      "logical_path": "raw/WDS_ACI_20261126_205553.zip",
+      "name": "WDS_ACI_20261126_205553.zip",
+      "sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+      "status": "RELEASE_VERIFIED"
+    },
+    {
+      "assets": [
+        {
+          "asset_id": 809836670,
+          "bytes": 269957387,
+          "name": "6e52aa7c54ea61f3fbe2-aci_matrix_rows.csv.gz",
+          "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+          "tag": "electric-mobility-aci-fleet-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/6e52aa7c54ea61f3fbe2-aci_matrix_rows.csv.gz",
+          "verification": "github_sha256_digest"
+        }
+      ],
+      "bytes": 269957387,
+      "kind": "derived",
+      "logical_path": "processed/aci_matrix_rows.csv.gz",
+      "name": "aci_matrix_rows.csv.gz",
+      "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+      "status": "RELEASE_VERIFIED"
+    },
+    {
+      "bytes": 1376380,
+      "git_blob": "14d290c15de5ce6d2f915d6014cd89f6c98b044c",
+      "git_path": "01-data-collection/electric-mobility/aci-fleet/processed/aci_sheets.csv",
+      "kind": "derived",
+      "logical_path": "processed/aci_sheets.csv",
+      "name": "aci_sheets.csv",
+      "sha256": "6a79adf0346c2cba5ed494f370ea2b1e5e3a7cf69688ff541da531d9e00c01dd",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 22789,
+      "git_blob": "35769eec8627b23e0757e2c80097feff12c98c30",
+      "git_path": "01-data-collection/electric-mobility/aci-fleet/processed/aci_snapshots_final.csv",
+      "kind": "derived",
+      "logical_path": "processed/aci_snapshots_final.csv",
+      "name": "aci_snapshots_final.csv",
+      "sha256": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e",
+      "status": "GIT_STAGED"
+    },
+    {
+      "assets": [
+        {
+          "asset_id": 809846226,
+          "bytes": 310433522,
+          "name": "e47bbc80dccbd0196839-aci_source_rows.csv.gz",
+          "sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+          "tag": "electric-mobility-aci-fleet-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/e47bbc80dccbd0196839-aci_source_rows.csv.gz",
+          "verification": "github_sha256_digest"
+        }
+      ],
+      "bytes": 310433522,
+      "kind": "derived",
+      "logical_path": "processed/aci_source_rows.csv.gz",
+      "name": "aci_source_rows.csv.gz",
+      "sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+      "status": "RELEASE_VERIFIED"
+    },
+    {
+      "bytes": 11004687,
+      "git_blob": "a876f772e5681fa5d20741dc563da0836f03dbf0",
+      "git_path": "01-data-collection/electric-mobility/aci-fleet/processed/aci_vehicle_fleet_final.csv",
+      "kind": "derived",
+      "logical_path": "processed/aci_vehicle_fleet_final.csv",
+      "name": "aci_vehicle_fleet_final.csv",
+      "sha256": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "dataset": "aci-fleet",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

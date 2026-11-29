@@ -1,0 +1,39 @@
+{
+  "artifacts": [
+    {
+      "bytes": 41019596,
+      "git_blob": "14106b55b79dd7af1ea375cf4d3f832aad1cd580",
+      "git_path": "01-data-collection/electric-mobility/vehicle-affordability/raw/WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+      "name": "WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+      "sha256": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 32955,
+      "git_blob": "4ad8cad7c5e704d9a9cbfa80363724e1d3f04ad6",
+      "git_path": "01-data-collection/electric-mobility/vehicle-affordability/processed/chart_inventory.json",
+      "kind": "derived",
+      "logical_path": "processed/chart_inventory.json",
+      "name": "chart_inventory.json",
+      "sha256": "056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "dataset": "vehicle-affordability",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": [
+    {
+      "dataset": "global-ev-trends",
+      "names": [
+        "EV data by country 2026.xlsx",
+        "WDS_IEA_EV_20261129_185436_013878.zip",
+        "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip"
+      ]
+    }
+  ]
+}

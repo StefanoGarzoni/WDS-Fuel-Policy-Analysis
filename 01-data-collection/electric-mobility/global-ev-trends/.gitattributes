@@ -1,3 +1,14 @@
 *.py text eol=lf
 *.json text eol=lf
 *.md text eol=lf
+# Immutable artifact bytes (archive publication)
+"/raw/EV data by country 2026.xlsx" -text -filter -working-tree-encoding
+"/raw/GEVO2026 Policy Explorer.pdf" -text -filter -working-tree-encoding
+"/raw/WDS_IEA_EV_20261129_185436_013878.zip" -text -filter -working-tree-encoding
+"/raw/WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip" -text -filter -working-tree-encoding
+"/processed/analytical_quality.json" -text -filter -working-tree-encoding
+"/processed/iea_observations.csv" -text -filter -working-tree-encoding
+"/processed/iea_snapshots.csv" -text -filter -working-tree-encoding
+"/processed/manifest.json" -text -filter -working-tree-encoding
+"/processed/source_quality.json" -text -filter -working-tree-encoding
+"/replay/history/handoffs/WDS_IEA_EV_S06_SQL_HANDOFF.zip" -text -filter -working-tree-encoding

@@ -1,0 +1,52 @@
+{
+  "artifacts": [
+    {
+      "kind": "original",
+      "logical_path": "raw/WDS_UNRAE_20261126_153548.zip",
+      "name": "WDS_UNRAE_20261126_153548.zip",
+      "sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+      "status": "NOT_FOUND"
+    },
+    {
+      "kind": "original",
+      "logical_path": "raw/WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip",
+      "name": "WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip",
+      "sha256": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27",
+      "status": "NOT_FOUND"
+    },
+    {
+      "kind": "original",
+      "logical_path": "raw/WDS_UNRAE_LEGACY_20261126_162522.zip",
+      "name": "WDS_UNRAE_LEGACY_20261126_162522.zip",
+      "sha256": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1",
+      "status": "NOT_FOUND"
+    },
+    {
+      "kind": "original",
+      "logical_path": "raw/WDS_UNRAE_RECOVERY_20261126_160507.zip",
+      "name": "WDS_UNRAE_RECOVERY_20261126_160507.zip",
+      "sha256": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a",
+      "status": "NOT_FOUND"
+    },
+    {
+      "kind": "derived",
+      "logical_path": "processed/unrae_cells.csv",
+      "name": "unrae_cells.csv",
+      "sha256": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8",
+      "status": "NOT_FOUND"
+    },
+    {
+      "kind": "derived",
+      "logical_path": "processed/unrae_snapshots.csv",
+      "name": "unrae_snapshots.csv",
+      "sha256": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f",
+      "status": "NOT_FOUND"
+    }
+  ],
+  "dataset": "italy-registrations",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

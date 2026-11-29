@@ -1,0 +1,50 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2191137,
+      "git_blob": "aa533d4f3d2785774464b11dcbb8ff611ab90af1",
+      "git_path": "01-data-collection/electric-mobility/charging-infrastructure/raw/WDS_EAFO_20261127_140004.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_EAFO_20261127_140004.zip",
+      "name": "WDS_EAFO_20261127_140004.zip",
+      "sha256": "3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 622057,
+      "git_blob": "186d456f7c550a0c3a014c9373e25a32d718736c",
+      "git_path": "01-data-collection/electric-mobility/charging-infrastructure/raw/WDS_EAFO_RECOVERY_20261127_140923.zip",
+      "kind": "original",
+      "logical_path": "raw/WDS_EAFO_RECOVERY_20261127_140923.zip",
+      "name": "WDS_EAFO_RECOVERY_20261127_140923.zip",
+      "sha256": "c4566b34e3beae72eb6f0b852b2f40edd478a15e54e743094f22d3616cc082e4",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 347307,
+      "git_blob": "3e2bc01968dcb6f7b192207e8042c38b28897300",
+      "git_path": "01-data-collection/electric-mobility/charging-infrastructure/processed/eafo_documents.csv",
+      "kind": "derived",
+      "logical_path": "processed/eafo_documents.csv",
+      "name": "eafo_documents.csv",
+      "sha256": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52",
+      "status": "GIT_STAGED"
+    },
+    {
+      "bytes": 3704936,
+      "git_blob": "25da5797e55c82b1e437f81bd89a0ff891149086",
+      "git_path": "01-data-collection/electric-mobility/charging-infrastructure/processed/eafo_observations.csv",
+      "kind": "derived",
+      "logical_path": "processed/eafo_observations.csv",
+      "name": "eafo_observations.csv",
+      "sha256": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "dataset": "charging-infrastructure",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

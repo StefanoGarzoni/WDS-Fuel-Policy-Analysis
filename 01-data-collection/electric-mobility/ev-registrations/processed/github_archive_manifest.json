@@ -1,0 +1,18 @@
+{
+  "artifacts": [
+    {
+      "kind": "handoff",
+      "logical_path": "replay/history/handoffs/ember-handoff.zip",
+      "name": "ember-handoff.zip",
+      "pattern": "*EMBER*HANDOFF*.zip",
+      "sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7",
+      "status": "NOT_FOUND"
+    }
+  ],
+  "dataset": "ev-registrations",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

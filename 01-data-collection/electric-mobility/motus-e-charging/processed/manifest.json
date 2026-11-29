@@ -1,0 +1,37 @@
+{
+  "stage": "S06 candidate; real SQL pending",
+  "archives": {
+    "WDS_MOTUS_20261129_151412.zip": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+    "WDS_MOTUS_RECOVERY_20261129_160229.zip": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea"
+  },
+  "references": 359,
+  "snapshots": 326,
+  "documents": 192,
+  "facts": 1657,
+  "by_family": {
+    "motus_workbook": 792,
+    "motus_html": 234,
+    "motus_pdf": 345,
+    "motus_image": 286
+  },
+  "numeric": 1627,
+  "blank": 30,
+  "workbook_raw_cells": 1207,
+  "exact_workbook_numeric": 762,
+  "shared_decimal4_projections": 117,
+  "selected_annual_headlines": 7,
+  "export_sha256": {
+    "motus_annual_headlines.csv": "88a00fbf8805fc819458f2e64807d6f76b44f1b188159d729944aabf2881e716",
+    "motus_documents.csv": "9c6eb1d4712ad280810ae868a86a3e27cd9347d6d146cd2f771b746929338eda",
+    "motus_observations.csv": "814d63d1bb7c1db923b8b8d173dc6be28fabb0fabb46d6d1f32d8e99389260d6",
+    "motus_snapshots.csv": "13fc93a479a44ea4786e535723009cec234f4719cc7097287c472cf6ece09a6a",
+    "motus_workbook_cells.csv": "252d3bafe7ff2f77b6eb3696478d870725a31ae24bae4ece522acbb145740684"
+  },
+  "profile_sha256": {
+    "profiles/html/html_profile.json": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a",
+    "profiles/r2/object_inventory.json": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+    "profiles/r2/r2_profile.json": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e",
+    "profiles/visual/visual_review.json": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9",
+    "profiles/wb/workbook_profile.json": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f"
+  }
+}

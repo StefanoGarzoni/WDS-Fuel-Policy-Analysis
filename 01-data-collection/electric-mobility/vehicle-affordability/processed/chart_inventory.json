@@ -1,0 +1,674 @@
+{
+  "archive_sha256": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8",
+  "charts": [
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024",
+      "csv_rows": 31,
+      "csv_sha256": "4936c730f8247d2cf6186d75ea07701e33a53c30d1d0d3d5a623d0b4c0d6c632",
+      "csv_value_positions": 90,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "5979a57120f83b07af4bd1312cb5dd2b4fe8e81da18e29f1c826d7edfe751eda",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "f50c07da2fd635e1204cca27ce9b625b2ab4aca83c70be2746cd1f446417eff1",
+      "path": "raw/chart_pages/average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024.html",
+      "unit_label": "",
+      "url": "https://www.iea.org/data-and-statistics/charts/average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025",
+      "csv_rows": 7,
+      "csv_sha256": "c529ca3143b4dee57b14f0cd11c67e89beaf491c79a5fc2da94235684fc5fc8a",
+      "csv_value_positions": 18,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "fec6887b135d4094fc5e137a92de5d5eedd91fef9f238bd14a34ca0f0865c6d3",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "81d33c5601be9c71d955b49486aa34e6fd4cf990c3bfbb9cf7761ab4e5bd6b36",
+      "path": "raw/chart_pages/average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025.html",
+      "unit_label": "Index (Average 2025 = 100)",
+      "url": "https://www.iea.org/data-and-statistics/charts/average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "average-battery-pack-price-per-watt-hour-index-by-region-2020-2025",
+      "csv_rows": 7,
+      "csv_sha256": "700d25be2d9deea6da7880eea46fe55111ed3be3d3455a6e443d4917f75b528d",
+      "csv_value_positions": 18,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "2ddd3de9c1894fb645ada00d2b5827fe237afa72a1779e952e4cd3917a47b365",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "12d94d7fa4ec27f7bb097e85fc6ea24f53f2ff6485b00ef96ed3de7d4ab8de90",
+      "path": "raw/chart_pages/average-battery-pack-price-per-watt-hour-index-by-region-2020-2025.html",
+      "unit_label": "Index (Average 2025 = 100)",
+      "url": "https://www.iea.org/data-and-statistics/charts/average-battery-pack-price-per-watt-hour-index-by-region-2020-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023",
+      "csv_rows": 7,
+      "csv_sha256": "43014dda2638e0f2d530cb5d8f67e9055d58d94c7ade38e9b11237d0367ded87",
+      "csv_value_positions": 36,
+      "csv_widths": [
+        7
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "9ce2a235d4a33f52e05725b01bd776faa186712b7ba7beb6d5c5e2dc9fc2db0d",
+      "options_points": 0,
+      "options_series": 6,
+      "options_sha256": "fc662cb78c741a229744b94d3e48a38c9474a691c93b6a24cf4e2e21ebc28117",
+      "path": "raw/chart_pages/average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023.html",
+      "unit_label": "",
+      "url": "https://www.iea.org/data-and-statistics/charts/average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025",
+      "csv_rows": 6,
+      "csv_sha256": "323748212669a9d5ff82de45f3a12f9cf9a65e462f2c072e34e30eb2cafef2e9",
+      "csv_value_positions": 20,
+      "csv_widths": [
+        5
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "9a1b5d6fecaa90ba3132e03bbd2b935a948cab7bddf4593ed903cb87018df0ab",
+      "options_points": 0,
+      "options_series": 4,
+      "options_sha256": "3f130933513110af7403519d8ed98b491ea6a2f1f1a99e093c397c25645345cb",
+      "path": "raw/chart_pages/average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025",
+      "csv_rows": 4,
+      "csv_sha256": "f59665f2126c8aa326392ef7e4f0ef880e7332b429e7b3db79ae15bb2e0e891c",
+      "csv_value_positions": 9,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "74ac2c9e6bfe64558a25a0a39b05b72aa0bb513691564b9615d5e5431de93680",
+      "options_points": 0,
+      "options_series": 4,
+      "options_sha256": "02a820e94558432caeee3c608c6fbc9b84edf0ef3bcb1aecc8e03e1e3f7d5ca0",
+      "path": "raw/chart_pages/average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024",
+      "csv_rows": 10,
+      "csv_sha256": "770a2b2014523951f9745c7c6088104525f317be8f23cf133a3da6da41ec8b80",
+      "csv_value_positions": 36,
+      "csv_widths": [
+        5
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "43eb239413889b6b12630e0712756d5a0ba9450ce3009915cf6238080dd19afa",
+      "options_points": 0,
+      "options_series": 4,
+      "options_sha256": "ee976520945a1722c91a561992ebf2b194d84bbdab9a6ed3871fa16926e9c268",
+      "path": "raw/chart_pages/battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025",
+      "csv_rows": 10,
+      "csv_sha256": "62ca58d07dba50e96261d9fd9f2bc276908e1671eff1ace1905bcd2b2ebb9cc5",
+      "csv_value_positions": 45,
+      "csv_widths": [
+        6
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "6418e8b28bfcf79c78275a3c995c3576c291d84793df4968494487dcfd6bc386",
+      "options_points": 0,
+      "options_series": 5,
+      "options_sha256": "1cbdacd8d08fe1bfa0ae5da5841c8f0dc21717c4f30ebdb5afc14c397bffb436",
+      "path": "raw/chart_pages/battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025-2.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025-2"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023",
+      "csv_rows": 7,
+      "csv_sha256": "f5feeb31b4df980319f05057ed12fe86f996b1b072def2384e55643e7c0f31e5",
+      "csv_value_positions": 18,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "f655a4b653aa927488633e149f6890a9978510044a5d44d132b0e3098a6de940",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "62ecbfebb2ef4752c809e3e508bf3184618c218d8c7334ec9452498d4fb7730d",
+      "path": "raw/chart_pages/battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "car-model-availability-by-powertrain-2020-2029",
+      "csv_rows": 11,
+      "csv_sha256": "7e85e745015e6091c77e5b999b8e3f6022a25c774f5acab034c2650a682bbd68",
+      "csv_value_positions": 30,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "10bfd21830896af0e89aa074de48c2366e7b559d6b97c60ed471b798a00cf5ba",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "7fcfb96a3711a84b8eaa661e4a9a35b84160be0de38bb44a80c5b1eeab8a14d5",
+      "path": "raw/chart_pages/car-model-availability-by-powertrain-2020-2029.html",
+      "unit_label": "Number of models",
+      "url": "https://www.iea.org/data-and-statistics/charts/car-model-availability-by-powertrain-2020-2029"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "consumer-and-government-spending-on-electric-cars-2015-2020",
+      "csv_rows": 7,
+      "csv_sha256": "19c862c6fc773971c6492177759393c44a24cdd8cd7d14d9dd545ffa60591324",
+      "csv_value_positions": 18,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "2247dc7694c3889bdc6e12579381089661d19eeeee85ae6b11e96caee734cdc2",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "c90694327a1dd3795ff8c5ed617fbfd696b5d81e706e7d7f295d5e7114cb322d",
+      "path": "raw/chart_pages/consumer-and-government-spending-on-electric-cars-2015-2020.html",
+      "unit_label": "billion USD",
+      "url": "https://www.iea.org/data-and-statistics/charts/consumer-and-government-spending-on-electric-cars-2015-2020"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "consumer-and-government-spending-on-electric-cars-2016-2021",
+      "csv_rows": 7,
+      "csv_sha256": "3bba3a3b77b75475011cb661b43c91dacb87b7fedb14c92d585fe1b501a35f33",
+      "csv_value_positions": 18,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "05416e34628d6e12292adc529aa5e1a4fdf7978a4bf9a3e82e60ead6cbebc559",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "0dadb403b69230fcd8e0bb3d5163e2b32139788e4608719595f1ff197837fca2",
+      "path": "raw/chart_pages/consumer-and-government-spending-on-electric-cars-2016-2021.html",
+      "unit_label": "Billion USD (2021)",
+      "url": "https://www.iea.org/data-and-statistics/charts/consumer-and-government-spending-on-electric-cars-2016-2021"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024",
+      "csv_rows": 8,
+      "csv_sha256": "78214fbe3800fbacabffba827413a396d45f03a5464c2c046689736b6b9d5466",
+      "csv_value_positions": 49,
+      "csv_widths": [
+        8
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "0",
+      "embedded_csv_matrix": true,
+      "html_sha256": "3ca18a8338b444f38dca0948997fb118f052be268bde97e563f282fc74b0d2b7",
+      "options_points": 0,
+      "options_series": 7,
+      "options_sha256": "2bb27c7c2d4f4c956f151f8ea2b7f9efe5210f2779d55d32af933dec5ab1ce7a",
+      "path": "raw/chart_pages/difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "electric-car-models-available-by-region-2020",
+      "csv_rows": 16,
+      "csv_sha256": "55098a157af83759a8b4d31556452f5c2258b1147658e95f2e3a1a77b3fc318d",
+      "csv_value_positions": 30,
+      "csv_widths": [
+        3
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "66d7a036fb5dfd1eb9c463f305bf9042d75107254a3eceb17ce3cfc30b98de41",
+      "options_points": 0,
+      "options_series": 0,
+      "options_sha256": "2fcd6373ae535e704374792b1eda3f56f419f263d133a2f5bac60d631fdaddbe",
+      "path": "raw/chart_pages/electric-car-models-available-by-region-2020.html",
+      "unit_label": "models",
+      "url": "https://www.iea.org/data-and-statistics/charts/electric-car-models-available-by-region-2020"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "electric-car-models-available-globally-and-average-range-2015-2020",
+      "csv_rows": 7,
+      "csv_sha256": "356d820aefcad2f88f7977bec432410074c66906007d1a3ec7785e4ccd5258dd",
+      "csv_value_positions": 24,
+      "csv_widths": [
+        5
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "0930ff787e5edbfcb16746c5e96d64be7db29e39e85b03bae0b807bbe510926c",
+      "options_points": 0,
+      "options_series": 4,
+      "options_sha256": "aa211797853f4b4b558e1543bf61056120829703947e852137265052b2bb84d5",
+      "path": "raw/chart_pages/electric-car-models-available-globally-and-average-range-2015-2020-2.html",
+      "unit_label": "models",
+      "url": "https://www.iea.org/data-and-statistics/charts/electric-car-models-available-globally-and-average-range-2015-2020-2"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021",
+      "csv_rows": 6,
+      "csv_sha256": "a98bcc22aa0c110157c85332725e9222c73178a686f2e4efa9c21d12b91cf6ea",
+      "csv_value_positions": 10,
+      "csv_widths": [
+        3
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "0",
+      "embedded_csv_matrix": true,
+      "html_sha256": "962257365cfa8fa6ab0f433feef744407a088697d6d51f6b886e78b846b794ef",
+      "options_points": 0,
+      "options_series": 0,
+      "options_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "raw/chart_pages/electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021.html",
+      "unit_label": "available models",
+      "url": "https://www.iea.org/data-and-statistics/charts/electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024",
+      "csv_rows": 13,
+      "csv_sha256": "4e7551909fafa160cd493d422ca1755d0868e056a002454cfba674f8aed9c097",
+      "csv_value_positions": 84,
+      "csv_widths": [
+        8
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "a8948171d6d339b41ee7cae4ddcb07a9d03d234b2c7db61d076d2eaac8aea199",
+      "options_points": 0,
+      "options_series": 7,
+      "options_sha256": "840c5782cd463afe5613b87837bbc492aa3b8bbc4272f567dc1886b902e8167d",
+      "path": "raw/chart_pages/electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025",
+      "csv_rows": 6,
+      "csv_sha256": "226f8347cf7894afb9d6c7a2f4873dab7e1ed7fd185361b3d1a50855d6f2cc53",
+      "csv_value_positions": 15,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "b76658dfb17164b7216857746c3266ed9dd3729b12806c8081167a81040267ea",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "0b1e58eacc58d889f2ad59addf7b1b0edc593e3df1b5b222c56725bc982338a2",
+      "path": "raw/chart_pages/electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025.html",
+      "unit_label": "Km",
+      "url": "https://www.iea.org/data-and-statistics/charts/electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "government-spending-on-electric-cars-by-type-2016-2021",
+      "csv_rows": 19,
+      "csv_sha256": "3053fb4c6bbe56c5bde5b7bc51a6cf523859551795f92fa6fff7c5e58d81730f",
+      "csv_value_positions": 36,
+      "csv_widths": [
+        3,
+        4
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "92327f200bfdb5549acc4aa66737b52cc03517cf292a82f7476c04f5c35d50ff",
+      "options_points": 20,
+      "options_series": 3,
+      "options_sha256": "7dbb43144002f0122342d9120a368159213f6470a827d22b1612cc1c1daa2062",
+      "path": "raw/chart_pages/government-spending-on-electric-cars-by-type-2016-2021.html",
+      "unit_label": "Thousand USD (2021)",
+      "url": "https://www.iea.org/data-and-statistics/charts/government-spending-on-electric-cars-by-type-2016-2021"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturers-headquarters-2025",
+      "csv_rows": 7,
+      "csv_sha256": "f2172b08134d71426b32e8054391ffce5ab36ddab5a75c798c097531bb3f7df0",
+      "csv_value_positions": 78,
+      "csv_widths": [
+        14
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "3181e66f0135d4cddeb794ab760ede91e7fcf5d3f37d27bae366189935e42008",
+      "options_points": 0,
+      "options_series": 13,
+      "options_sha256": "20d78c58043b6fd351509aa2336a8139b0df994cd482b6525a329a30892c3890",
+      "path": "raw/chart_pages/installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturer-s-headquarters-2025.html",
+      "unit_label": "GWh/year",
+      "url": "https://www.iea.org/data-and-statistics/charts/installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturer-s-headquarters-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "lithium-ion-battery-deployment-by-application-2015-2025",
+      "csv_rows": 12,
+      "csv_sha256": "a312b54293737a6d43feb143212e56aa8bea81b1696c89cc638e345181a316e5",
+      "csv_value_positions": 55,
+      "csv_widths": [
+        6
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "b6a4a48c42442dbae4972fe3260113a3415bdda6db05d26b067f713de6714568",
+      "options_points": 0,
+      "options_series": 0,
+      "options_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "raw/chart_pages/lithium-ion-battery-deployment-by-application-2015-2025.html",
+      "unit_label": "GWh",
+      "url": "https://www.iea.org/data-and-statistics/charts/lithium-ion-battery-deployment-by-application-2015-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY NC 4.0",
+      "chart_id": "number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028",
+      "csv_rows": 13,
+      "csv_sha256": "595e6680fc249f52f2021664817f9364df65bdfe7a7cad92f8eaedb60f6f2b51",
+      "csv_value_positions": 60,
+      "csv_widths": [
+        6
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "9a1960a5537a7927846919739e238e3dbf64c22a999b0b4a203df2cb2ae9ba1f",
+      "options_points": 0,
+      "options_series": 0,
+      "options_sha256": "97768b1393e9980b62c7126618d49916164c4551087b4175b70d17f2674fe954",
+      "path": "raw/chart_pages/number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "number-of-available-electric-car-models-and-driving-range-by-type-2015-2021",
+      "csv_rows": 8,
+      "csv_sha256": "12533af9ba42f2c82ce62096d990992bc3b61b45ba4027ec72e037e42965f886",
+      "csv_value_positions": 28,
+      "csv_widths": [
+        5
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "4f51be53185e160bc0abcc7af8c0572b3308c4674fe0368b0e31152200b5f27a",
+      "options_points": 0,
+      "options_series": 4,
+      "options_sha256": "7f1980eeafb2a5b418d5a611e338f73b581f25d6bed541a4f04cb38d744c2122",
+      "path": "raw/chart_pages/number-of-available-electric-car-models-and-driving-range-by-type-2015-2021.html",
+      "unit_label": "",
+      "url": "https://www.iea.org/data-and-statistics/charts/number-of-available-electric-car-models-and-driving-range-by-type-2015-2021"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "number-of-available-electric-car-models-by-type-and-region-2021",
+      "csv_rows": 16,
+      "csv_sha256": "d3b0d52e24c0bcc3ef825665326eca376ecd3d636749365559d23e0e71c45998",
+      "csv_value_positions": 45,
+      "csv_widths": [
+        4
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "6ad2807f9dc9e5e34e3f1fd5658d4b112034156fe4dedea1fb78ee10f0205039",
+      "options_points": 0,
+      "options_series": 3,
+      "options_sha256": "2d0e3b8c7a40a2f77e233c5b94c95e12cf4bf2b13ac43ee6dc1a919f9512055a",
+      "path": "raw/chart_pages/number-of-available-electric-car-models-by-type-and-region-2021.html",
+      "unit_label": "",
+      "url": "https://www.iea.org/data-and-statistics/charts/number-of-available-electric-car-models-by-type-and-region-2021"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022",
+      "csv_rows": 1,
+      "csv_sha256": "265fda17a34611b1533d8a281ff680dc5791b0ce0a11c25b35e11c8e75685509",
+      "csv_value_positions": 0,
+      "csv_widths": [
+        1
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "0",
+      "embedded_csv_matrix": false,
+      "html_sha256": "b34c11fc918616bdf1c0dd455b5fb093dc41444c1cfd3e6bad25a6f060970104",
+      "options_points": 6,
+      "options_series": 3,
+      "options_sha256": "27fee06f7bf9924bb21fe58a26e59ef11e92802656f27cd1cafd43fcd4bcf664",
+      "path": "raw/chart_pages/price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022.html",
+      "unit_label": "USD (2021)",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022",
+      "csv_rows": 1,
+      "csv_sha256": "265fda17a34611b1533d8a281ff680dc5791b0ce0a11c25b35e11c8e75685509",
+      "csv_value_positions": 0,
+      "csv_widths": [
+        1
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "0",
+      "embedded_csv_matrix": false,
+      "html_sha256": "71ed4b4afea5d8311480dee639b9953e25505e7b5211a39368242b023c0f0215",
+      "options_points": 6,
+      "options_series": 3,
+      "options_sha256": "cf1ae621bf7162e63b7cf97ae11fdde73cda71253e801404fa3f9a8016d7f2c5",
+      "path": "raw/chart_pages/price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022.html",
+      "unit_label": "USD (2021)",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022",
+      "csv_rows": 1,
+      "csv_sha256": "265fda17a34611b1533d8a281ff680dc5791b0ce0a11c25b35e11c8e75685509",
+      "csv_value_positions": 0,
+      "csv_widths": [
+        1
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "0",
+      "embedded_csv_matrix": false,
+      "html_sha256": "b01bc10f4d37854f0d6b7c05ec855e5b77d5c21c3d418d36101d293be11a7fdc",
+      "options_points": 6,
+      "options_series": 3,
+      "options_sha256": "105a1756931a6809c09912a62b033fb03f5bfeff9f27e06d83a90075c0e09a90",
+      "path": "raw/chart_pages/price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022.html",
+      "unit_label": "USD (2021)",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022",
+      "csv_rows": 1,
+      "csv_sha256": "d03502c43d74a30b936740a9517dc4ea2b2ad7168caa0a774cefe793ce0b33e7",
+      "csv_value_positions": 0,
+      "csv_widths": [
+        2
+      ],
+      "delimiter": ",",
+      "download_csv_flag": "0",
+      "embedded_csv_matrix": false,
+      "html_sha256": "f567ec5280d9cd4ecc8771a208895d53bc2e23f0aafa0193060f2bd3326e7ec1",
+      "options_points": 40,
+      "options_series": 20,
+      "options_sha256": "080db8c1c35f57f82f0926cd81a50da658eaa9acfe9ac0f217222fb8bb2aa2b6",
+      "path": "raw/chart_pages/price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024",
+      "csv_rows": 38,
+      "csv_sha256": "8abbdaeb290e0b7a4233ee343be4ada59f01ce50729c504f4b80c6b795f1dda4",
+      "csv_value_positions": 222,
+      "csv_widths": [
+        7
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "7edd0a25b4d256d1d1d2afebd0a08cb30b7450875e8b328bf869db35c04de7bc",
+      "options_points": 0,
+      "options_series": 6,
+      "options_sha256": "d2dab70c5c00f6ed40ed9cc3564a1120ebc40830f61987c05ebe8e9bc92c9ca3",
+      "path": "raw/chart_pages/price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024.html",
+      "unit_label": "Index: Jan 2017=100",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025",
+      "csv_rows": 43,
+      "csv_sha256": "87f406733a8493d360c99a8aa5978495ff05985cb57e9680e57d9ab16ee664af",
+      "csv_value_positions": 210,
+      "csv_widths": [
+        6
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "bb9eb1e410da18860e1c9143be9084b4e69d014b43afb81b2f709fffa70c600e",
+      "options_points": 0,
+      "options_series": 5,
+      "options_sha256": "f18ed288e02dccd0bcdd152642d9746fb2a43cbca8d882d86aa6a0457c8c4b93",
+      "path": "raw/chart_pages/price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025.html",
+      "unit_label": "Index: Jan 2017=100",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026",
+      "csv_rows": 13,
+      "csv_sha256": "7e2ae1a7b85e11f8d29aa2dd7fe47db32f9c1aa01bf7773089e5d9938388206d",
+      "csv_value_positions": 72,
+      "csv_widths": [
+        7
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "09f504b82bb290afa05c6cad12f902b57f558c614fbea4778bb610aad0470249",
+      "options_points": 0,
+      "options_series": 6,
+      "options_sha256": "16d27d97b06209534f7c8b1e712be267fe1377f6a3f5ff1d1f529f6a408c0a6f",
+      "path": "raw/chart_pages/price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024",
+      "csv_rows": 7,
+      "csv_sha256": "ddb099554b3195ccee8e3892d4e6c6fa3421fa024ce59c0cc08bed8f898028e0",
+      "csv_value_positions": 12,
+      "csv_widths": [
+        3
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "4f95134281403f315e8229fa6c76aebb4bb386be094d52b835bd9d01be48dd24",
+      "options_points": 0,
+      "options_series": 2,
+      "options_sha256": "ed32413e7136c7a4638f48cfe31a8979a551d8456e0d3badf29f42a463f3fc4c",
+      "path": "raw/chart_pages/share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024"
+    },
+    {
+      "chart_credit": "IEA. Licence: CC BY 4.0",
+      "chart_id": "share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025",
+      "csv_rows": 10,
+      "csv_sha256": "6c79438e0e41a7c172277a9077fcaf572a5062248a30cfd520500ffe838818ba",
+      "csv_value_positions": 45,
+      "csv_widths": [
+        6
+      ],
+      "delimiter": ";",
+      "download_csv_flag": "1",
+      "embedded_csv_matrix": true,
+      "html_sha256": "a4e3ee1092f4ee6885e43d8a74951a4db79c9614c2e62d6a4157ba64c9db0bc2",
+      "options_points": 0,
+      "options_series": 5,
+      "options_sha256": "4e02a1b9bb368cef09974b7690deb4614d7be1fdd9c699f87921dea1465159b3",
+      "path": "raw/chart_pages/share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025.html",
+      "unit_label": "%",
+      "url": "https://www.iea.org/data-and-statistics/charts/share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025"
+    }
+  ],
+  "csv_matrices": 29,
+  "csv_value_positions": 1431,
+  "limitations": "Native data inventory only; units, axes, categories, duplicate labels, ragged rows, projections and non-comparable source scopes require semantic QA.",
+  "manifest_objects_verified": 49,
+  "mixed_representations": 1,
+  "options_only": 4,
+  "options_points": 78,
+  "primary_charts": 33
+}

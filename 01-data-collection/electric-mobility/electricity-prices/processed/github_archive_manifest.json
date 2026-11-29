@@ -1,0 +1,18 @@
+{
+  "artifacts": [
+    {
+      "kind": "handoff",
+      "logical_path": "replay/history/handoffs/electricity-handoff.zip",
+      "name": "electricity-handoff.zip",
+      "pattern": "*ELECTRIC*HANDOFF*.zip",
+      "sha256": "393a631fbe3f237278de42d89d06ec5ea3ab41f15b127c7b0a6c3685814cdb00",
+      "status": "NOT_FOUND"
+    }
+  ],
+  "dataset": "electricity-prices",
+  "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
+  "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
+  "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
+  "shared_inputs": []
+}

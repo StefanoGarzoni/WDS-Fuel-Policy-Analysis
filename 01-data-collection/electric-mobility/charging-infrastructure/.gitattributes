@@ -1,2 +1,7 @@
 *.py text eol=lf
 *.json text eol=lf
+# Immutable artifact bytes (archive publication)
+"/raw/WDS_EAFO_20261127_140004.zip" -text -filter -working-tree-encoding
+"/raw/WDS_EAFO_RECOVERY_20261127_140923.zip" -text -filter -working-tree-encoding
+"/processed/eafo_documents.csv" -text -filter -working-tree-encoding
+"/processed/eafo_observations.csv" -text -filter -working-tree-encoding
