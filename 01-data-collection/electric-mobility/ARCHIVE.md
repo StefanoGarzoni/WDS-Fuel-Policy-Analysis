@@ -2,7 +2,7 @@
 
 [Category](README.md) · [Governance audit](GOVERNANCE_AUDIT.md) · [Frozen inventory](archive_inventory.json)
 
-**Status:** GitHub-first storage contract restored; first publication reviewed (49/58 pinned artifacts available), nine missing. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
+**Status:** GitHub-first storage contract restored; all 58/58 initially pinned artifacts available, remote identity review passed. Independent retrieval/replay and seven distinct historical ACI package uploads pending. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
 
 ## Storage contract
 
@@ -20,7 +20,7 @@ No local-only dependency is acceptable for closure except an explicitly document
 
 Historical staging run of the previous read-only preservation tool (report SHA-256 `1e81d4c0730c2e60cfa47ea9d47acb8dd6c9e953626ac34f91cdbb19dbc18f89`): 145 pinned Git files + 6 equivalent artifacts verified in Git, 42 external artifacts copied and rehashed, 10 not found, zero Git or scan errors. Terminal evidence only; report bytes not yet independently reviewed. The inventory contains 19 external originals, 32 derived/replay entries and 7 historical handoffs. Eleven other ZIP names require classification. Subsequent publication recovered the affordability chart inventory; see the reviewed checkpoint below.
 
-| Open | Count | Action |
+| Previously open (before R3) | Count | Action |
 | --- | ---: | --- |
 | UNRAE original archives | 4 | Recover exact frozen bytes from owner files/other approved copies |
 | Derived exports and profiles (UNRAE 2, Motus-E 1) | 3 | Recover or deterministically replay; verify pinned hashes |
@@ -54,3 +54,10 @@ Historical certification statements about local storage describe earlier evidenc
 [Owner candidate](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/3436f405a2d50cb589127e99cc2159e2e7b7d817) · [Original owner report](archive_publication_checkpoint.json) · [Review](archive_publication_review.json). All 58 frozen entry identities match the original inventory; 39 new Git paths match the candidate manifest blob IDs and byte counts; six existing paths match the pinned Git tree; four Release assets match ID, tag, name, size and GitHub SHA-256 digest. Total newly published bytes: 1,147,547,813. This is a manifest/remote identity review, not a new independent download and SHA-256 of every Git blob.
 
 Nine open: four UNRAE original ZIPs, two UNRAE CSV exports, two historical handoffs (Ember and electricity), one Motus-E object inventory. Eleven ACI delivery ZIP names (seven numbered parts plus filename duplicates) require classification. No new SQL certification or complete GitHub-only replay claim. Restricted source access remains subject to provider terms; keep the repository private.
+
+
+## Recovery review — 2026-11-30
+
+[Candidate](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/960fa3667194facbc024630463f62b1e655be2a6) · [Owner recovery evidence](archive_recovery_checkpoint.json) · [Review](archive_recovery_review.json). All nine prior missing entries restored with exact frozen hashes: four UNRAE originals and two CSVs, two historical handoffs and Motus-E object inventory. Motus-E matches the original POSIX/LF representation, with 359 references and 326 unique objects; no source-data correction. Across the original 58-entry inventory, 47 new Git paths match their recorded blob and byte count, six existing entries match pinned tree objects, and five Release assets match asset identity, size and GitHub SHA-256 digest. All 19 original entries available. Newly published bytes across both rounds: 1,375,185,738. Owner performed byte-level checks; reviewer checked manifest/tree/remote digests, not an independent download of every object.
+
+The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byte-identical duplicates. These historical packages were not part of the initial 58-entry inventory; preserve one copy of each unique part and record alias filenames before declaring final archive completeness. No change to certified scope, SQL schema or source rights. Independent clean retrieval, replay and full database build remain open.

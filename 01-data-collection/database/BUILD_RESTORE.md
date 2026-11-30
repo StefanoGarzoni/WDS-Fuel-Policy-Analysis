@@ -37,7 +37,7 @@ Do not bypass certified input pins or normalize missing data into zeros. Stream 
 
 ## Integration sequence
 
-1. Complete Category 3 artifact publication (first transfer reviewed: 49/58 pinned additional entries; nine missing), and recover missing pinned files before claiming GitHub-only replay.
+1. Complete Category 3 artifact publication (R3: 58/58 initial entries available; seven historical ACI package objects pending) and independent retrieval verification before claiming GitHub-only replay.
 2. Finish Vehicle Affordability and category gap recovery, then audit the complete artifact inventory and docs.
 3. Merge reviewed bootstrap, adapt and test loaders, run combined build and source reconciliation on owner infrastructure.
 4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.

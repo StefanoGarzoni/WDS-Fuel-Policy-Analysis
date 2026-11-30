@@ -1,0 +1,29 @@
+{
+  "review_date": "2026-11-30",
+  "candidate_commit": "960fa3667194facbc024630463f62b1e655be2a6",
+  "previous_main": "bd9c2214c185aa890ff337e23e458c63d86a6026",
+  "formerly_missing_recovered": 9,
+  "initial_inventory_entries": 58,
+  "available": 58,
+  "missing": 0,
+  "originals_available": 19,
+  "git_new_blob_and_size_matches": 47,
+  "git_existing_pinned_blob_matches": 6,
+  "release_asset_digest_matches": 5,
+  "newly_published_bytes": 1375185738,
+  "motus": {
+    "matched_variant": "posix_LF",
+    "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+    "references": 359,
+    "unique_objects": 326
+  },
+  "aci_historical_packages": {
+    "filenames": 11,
+    "distinct_sha256": 7,
+    "duplicate_aliases": 4,
+    "published": false
+  },
+  "independent_all_git_sha256_retrieval": false,
+  "complete_replay": false,
+  "sql_scope_changed": false
+}

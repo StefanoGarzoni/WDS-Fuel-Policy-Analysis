@@ -32,3 +32,8 @@ Owner requires GitHub as authoritative archive, with the original folder logic r
 ## Publication review
 
 Owner candidate `3436f405a2d50cb589127e99cc2159e2e7b7d817`: 39 new Git artifacts, six existing, four Release assets with matching remote SHA-256, nine missing. All dataset README files link their new manifests. Eleven ACI package names remain to classify. [Review](archive_publication_review.json). Independent clean retrieval/replay and rights checks remain open. No change to SQL or S09 scope.
+
+
+## R3 recovery review (2026-11-30)
+
+All 9 formerly missing frozen artifacts recovered and all 58 initial entries remotely located; 19/19 original entries. 47 new Git path/blob/size matches, six existing pinned Git entries, five Release digest matches. Motus-E inventory exact POSIX/LF representation. ACI historical package census: eleven filenames, seven distinct objects, four duplicates; actual package publication remains open. [Review](archive_recovery_review.json). No new SQL certification, no complete independent retrieval or database build claim.
