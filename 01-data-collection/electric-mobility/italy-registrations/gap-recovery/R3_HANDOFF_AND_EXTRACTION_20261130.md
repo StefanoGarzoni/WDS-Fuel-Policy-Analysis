@@ -1,6 +1,6 @@
 # UNRAE R3 — owner archive review and selected extraction (2026-11-30)
 
-**S06 candidate for selected complementary tables; real SQL pending.** [Original S09](../CERTIFICATION.md) · [Research](HISTORICAL_GAP_RECOVERY_20261130.md) · [Contract](recovery_20261130/r3_contract.json).
+**Historical S06 checkpoint; subsequently certified in [additive S09](CERTIFICATION_R3.md).** [Original S09](../CERTIFICATION.md) · [Research](HISTORICAL_GAP_RECOVERY_20261130.md) · [Contract](recovery_20261130/r3_contract.json).
 
 ## Archive and inventory
 

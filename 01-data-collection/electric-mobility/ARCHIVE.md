@@ -83,3 +83,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## EAFO residual S09 extension — 2026-11-30
 
 [11-entry artifact manifest](charging-infrastructure/gap-recovery/recovery_20261130/residual/artifact_manifest.json) · [review](charging-infrastructure/gap-recovery/recovery_20261130/residual/s09_review.json). Eight locally recomputed identities (including all three replayed exports), 11 remote blob/size matches, historical ZIP CRC PASS. No new original source acquired; existing R3 bytes reused. Final fresh retrieval pending.
+
+## UNRAE R3 extension — 2026-11-30
+
+[Review archive manifest](italy-registrations/gap-recovery/recovery_20261130/r3/github_review_archive_manifest.json): private Release asset 812472192, 89,050,817 bytes, SHA-256 verified against original and server digest; contains both new Pocket originals and exact review inventory. [11-entry Git manifest](italy-registrations/gap-recovery/recovery_20261130/r3/artifact_manifest.json) and [S09 review](italy-registrations/gap-recovery/recovery_20261130/r3/s09_review.json). Seven independently recomputed local identities; all 11 remote path/blob/size matches. Existing base originals not duplicated as separate assets. Fresh retrieval of new asset remains final audit work.

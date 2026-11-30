@@ -30,3 +30,7 @@
 - 22 used snapshots lack verified release dates: exclude from prospective/as-of analysis unless separately verified. UNRAE YTD differs from Ember cumulative sums of original monthly counts; 40/40 counts match, administrative revision reason unverified.
 - Exact-label view is deliberately restricted (BEV and EV aggregate since 2020-07; PHEV since 2018-02; older source labels remain in fact table). It is not a complete 2019–2025 BEV analysis panel. Wider semantic mappings or new vintages require separate validation.
 - Original PDFs and complete derived CSVs stay local pending reuse rights. Code, hashes and aggregate evidence published; no new CI, permanent database or exhaustive source-coverage claim.
+
+## R3 additive S09 — 2026-11-30
+
+[Separate certificate](gap-recovery/CERTIFICATION_R3.md): seven additional contributing PDFs / 930 positions, combined 51,685 positions and 206 snapshots. Real joint SQL, 464-view regression, 40 Ember/80 MASE pairs and rollback PASS; no schema change. Original certificate remains scoped to its 50,755 cells. Remaining recovery open.

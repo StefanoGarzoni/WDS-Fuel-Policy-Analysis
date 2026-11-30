@@ -60,3 +60,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## EAFO residual additive S09 (2026-11-30)
 
 136 added, 17,560 combined; real SQL regression/rollback PASS without new DDL. Eight local SHA-256/blob identities and 11 remote manifest path/blob/size checks. [Certificate](charging-infrastructure/gap-recovery/CERTIFICATION_RESIDUAL.md) · [Disposition](charging-infrastructure/gap-recovery/RECOVERY_DISPOSITION_20261130.md). Current round checkpoint only; outstanding source and extraction items remain, final archive retrieval/build/restore open.
+
+## UNRAE R3 additive S09 — 2026-11-30
+
+930 added, 51,685 combined, 206 contributing snapshots. Real SQL full 464-row regression, exact readback twice, zero reinserts, 40 Ember/80 MASE comparisons and rollback passed. Seven local artifact identities, 11 remote metadata matches and one Release digest verified. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R3.md). No new DDL; further supplementary review, full baseline PDF replay and independent fresh retrieval pending.

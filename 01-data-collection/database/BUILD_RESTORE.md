@@ -41,3 +41,5 @@ Do not bypass certified input pins or normalize missing data into zeros. Stream 
 2. Vehicle Affordability S09 passed with joint 043/045 test (108,874 annual/legacy positions, full trend-view regression); complete category gap recovery and audit the complete artifact inventory and docs. EAFO selected R3 and residual additive S09 passed (046, 17,560 combined observations); all 46 migrations still require joint schema/bootstrap and data load validation.
 3. Merge reviewed bootstrap, adapt and test loaders, run combined build and source reconciliation on owner infrastructure.
 4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.
+
+UNRAE R3 additive S09 verified 51,685 cells / 206 snapshots with unchanged 035/036. Include both baseline and R3 exports in integrated loader; use source/snapshot-scoped validation. Full baseline PDF replay and unified persistent build/backup/restore remain pending.
