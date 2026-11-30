@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready (2026-11-30), defined national-registration and selected R3–R6 scopes.** [Base certificate](CERTIFICATION.md) · [Latest additive certificate](gap-recovery/CERTIFICATION_R6.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
+**S09 · Analysis Ready (2026-11-30), defined national-registration and selected R3–R7 scopes.** [Base certificate](CERTIFICATION.md) · [Latest additive certificate](gap-recovery/CERTIFICATION_R7.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
 
 ## Sources and coverage
 
@@ -44,6 +44,8 @@ Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` 
 
 **R6 historical candidate freeze:** [fuel demand, mileage and historical CO2 review](gap-recovery/R6_FUEL_DEMAND_MILEAGE_CO2_20261130.md) · [Frozen contract](gap-recovery/recovery_20261130/r6_contract.json). 176 additional exact printed positions, expected 58,694/211, no new schema or snapshot. At freeze, real SQL was pending; superseded by the R6 certificate below.
 
-**Current S09 scope (2026-11-30):** 58,694 cells / 211 contributing PDFs (176 added R6, no new snapshots or DDL). [R6 certificate and replay](gap-recovery/CERTIFICATION_R6.md) · [SQL evidence](gap-recovery/recovery_20261130/r6/sql_integration_evidence.json) · [Textless page disposition](gap-recovery/TEXTLESS_BASE_REVIEW_20261130.md). All 15 previously inaccessible baseline textless pages reviewed: 14 white pages and one cover, no quantitative tables; other 28 pages screened by topic only. Nine monthly gaps, 21 publication hints, 12 unused PDFs, 25 unverified dates, further unselected tables and full baseline/integrated replay remain open.
+**R6 S09 checkpoint (2026-11-30):** 58,694 cells / 211 contributing PDFs (176 added R6, no new snapshots or DDL). [R6 certificate and replay](gap-recovery/CERTIFICATION_R6.md) · [SQL evidence](gap-recovery/recovery_20261130/r6/sql_integration_evidence.json) · [Textless page disposition](gap-recovery/TEXTLESS_BASE_REVIEW_20261130.md). All 15 previously inaccessible baseline textless pages reviewed: 14 white pages and one cover, no quantitative tables; other 28 pages screened by topic only. Nine monthly gaps, 21 publication hints, 12 unused PDFs, 25 unverified dates, further unselected tables and full baseline/integrated replay remain open.
 
-**R7 selected S06 candidate:** [regional CO2 and emission-band review](gap-recovery/R7_REGIONAL_CO2_BANDS_20261130.md) · [Frozen contract](gap-recovery/recovery_20261130/r7_contract.json). 1,617 additional physical positions (1,616 numeric, one blank), six existing baseline snapshots, expected 60,311 / 211. No new DDL; real SQL and candidate publication pending. Certified current scope remains 58,694 R6.
+**R7 historical S06 freeze:** [regional CO2 and emission-band review](gap-recovery/R7_REGIONAL_CO2_BANDS_20261130.md) · [Frozen contract](gap-recovery/recovery_20261130/r7_contract.json). 1,617 additional physical positions (1,616 numeric, one blank), six existing baseline snapshots, expected 60,311 / 211. No new DDL. SQL and candidate publication were pending at freeze; superseded by R7 S09 below.
+
+**Current S09 scope (2026-11-30):** 60,311 selected cells / 211 contributing PDFs, including 1,617 R7 positions (one original blank), six reused baseline snapshots. [R7 certificate](gap-recovery/CERTIFICATION_R7.md) · [SQL evidence](gap-recovery/recovery_20261130/r7/sql_integration_evidence.json) · [Independent review](gap-recovery/recovery_20261130/r7/s09_review.json). No new DDL. Nine monthly gaps, 21 publication hints, 12 unused PDFs, 25 unverified dates, 28 topic-screened textless pages and additional quantitative material remain open. European tables require separate geographic semantics; no full baseline replay or integrated deployment yet.

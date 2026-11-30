@@ -1,0 +1,32 @@
+{
+  "stage": "S09 selected additive R7",
+  "candidate_commit": "d939c58f53e3f9099250d204973941b6ca43ccc2",
+  "base_commit": "5f612cf2006662b8169f445ae4ee7e3387bebbc9",
+  "review_date": "2026-11-30",
+  "remote_manifest_entries": 11,
+  "remote_sha256_matches": 11,
+  "remote_git_blob_size_matches": 11,
+  "local_handoff_sha256": "44b67facecbdb060c6dceaeebbf7c8e9fa2ce664d644b71bb8c163808fa7928a",
+  "handoff_crc_pass": true,
+  "local_script_hash_and_compilation_matches": 3,
+  "independent_replays": 2,
+  "export_hash_matches_each": 3,
+  "replay_transport_sha256": "8cabc81669b56a7b34d8d990e03d86d1fdf6bffe67f842795f95da4f46a1bbbb",
+  "pymupdf_version": "1.26.7",
+  "release_digest_matches": [
+    811775968,
+    812472192
+  ],
+  "r3_attachment_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "r3_attachment_members_verified": 31,
+  "owner_sql_load_groups": 18,
+  "all_groups_second_load": 0,
+  "combined_positions": 60311,
+  "combined_snapshots": 211,
+  "owner_sql_evidence": "PASS",
+  "reviewer_sql_rerun": false,
+  "reviewer_full_base_release_redownload": false,
+  "full_baseline_pdf_replay": false,
+  "integrated_database": false,
+  "remaining_scope_open": true
+}

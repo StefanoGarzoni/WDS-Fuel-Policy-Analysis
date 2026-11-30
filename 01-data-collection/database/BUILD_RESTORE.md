@@ -47,3 +47,5 @@ UNRAE R3 additive S09 verified 51,685 cells / 206 snapshots with unchanged 035/0
 UNRAE R4 additive S09 verified 53,320 cells / 211 snapshots with unchanged 035/036. Integrated loader must include baseline, R3 and R4 exports, reusing R3 snapshots where appropriate. Full baseline PDF replay and persistent build/backup/restore pending.
 
 UNRAE R5 and R6 additive S09 verified 58,694 cells / 211 snapshots with unchanged 035/036. Integrated adapter must include baseline and R3–R6 exports with reused snapshot keys, preserve native metrics and perform source-scoped double load/readback. [R6 certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R6.md). B01–B06 final release not complete.
+
+UNRAE R7 additive S09 verified 60,311 cells / 211 snapshots; integrated adapter must include baseline and R3–R7 exports. 035/036 unchanged; R7 snapshots reused. [R7 certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R7.md). Full baseline PDF replay and B01–B06 integrated release remain pending.

@@ -61,3 +61,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R7 selected candidate — 2026-11-30
 
 [Review](R7_REGIONAL_CO2_BANDS_20261130.md) · [Frozen contract](recovery_20261130/r7_contract.json). 1,197 regional CO2 + 420 band positions, 1,617 total, one blank; 240 regional revision groups. 179 same-label percentage checks and 30 sums zero residual/within rounding; two identical replays. Six reused baseline snapshots; no new DDL. SQL and publication of candidate code, exports and proof pending. R6 certified scope unchanged. Remaining supplementary material and historical gaps open.
+
+## R7 additive S09 — 2026-11-30
+
+[Certificate](CERTIFICATION_R7.md) · [SQL proof](recovery_20261130/r7/sql_integration_evidence.json) · [Independent review](recovery_20261130/r7/s09_review.json). 1,617 positions added, 60,311 combined / 211 contributors. All 11 remote artifact identities and SHA-256 values match; two independent replays from exact baseline PDF transport; owner joint real SQL PASS (18 load groups, 211 R7 aggregates, unchanged 464-row view). R3 review archive reattached and all 31 member identities verified. No new DDL or closure of remaining historical/supplementary gaps.
