@@ -35,3 +35,5 @@ Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` 
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 6/6 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 **Recovery R3 (2026-11-30):** [Historical research and supplementary inventory plan](gap-recovery/HISTORICAL_GAP_RECOVERY_20261130.md). Nine observation months and 21 publication hints remain open. Two early Pocket leads; owner offline review of all 221 PDFs pending, original S09 unchanged.
+
+**R3 selected native candidate:** [review](gap-recovery/R3_HANDOFF_AND_EXTRACTION_20261130.md). 930 physical cells from seven new contributors, 11 exact tables; no schema change. 223 acquired PDFs including two new Pocket originals. Real SQL and private Release publication pending; original S09 remains 50,755 cells.

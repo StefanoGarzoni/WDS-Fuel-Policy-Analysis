@@ -1,0 +1,30 @@
+{
+  "stage": "selected R3 S06 normalization candidate, SQL pending",
+  "archive_name": "WDS_UNRAE_GAP_R3_20261130-120903.zip",
+  "archive_bytes": 89050817,
+  "archive_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "normalizer_sha256": "96cc1b60f36a5ed20c035a9bd0a1f155196a032614608c13f95018bb0862811d",
+  "runner_sha256": "1974371e9229ee8cf26f1305ad459691fd5a2a99af0710c2fdfe5b023fc7c67d",
+  "handoff_sha256": "eb055979a5f5b226c1a1d6db21a76e372d471085b9caabe89ebe9519b9e81d2d",
+  "exports": {
+    "unrae_r3_cells.csv": "c46fd5af06c2448bff053d1c508cfa046c21ad3586b21a1969bcc793ad0b2310",
+    "unrae_r3_snapshots.csv": "bf0731ad982cebdc5111f932210fe76307a599ed3ded625a0834ee36e2eb9178",
+    "unrae_r3_qa.json": "4b7a106725f8621664d4d481bb349200a8a697da8da0b481e02453db91ad91c8"
+  },
+  "documents": 7,
+  "tables": 11,
+  "positions": 930,
+  "numeric": 928,
+  "blank": 2,
+  "autoimm_exact_label_revision_groups": 53,
+  "pocket_annual_comparisons": 32,
+  "pocket_within_display_rounding": 15,
+  "autoimm_share_checks": 179,
+  "autoimm_share_matches": 179,
+  "baseline_positions": 50755,
+  "expected_combined_positions": 51685,
+  "expected_combined_snapshots": 206,
+  "expected_original_view_rows": 464,
+  "no_schema_change": true,
+  "independent_replays": 2
+}

@@ -23,3 +23,7 @@
 
 - **UNRAE-014:** early Pocket Q1 2011 and 2012 publications identified; quarterly/annual fuel composition and monthly overall totals do not establish exact monthly powertrain counts. No disaggregation or substitution. [Research and inventory plan](gap-recovery/HISTORICAL_GAP_RECOVERY_20261130.md).
 - **UNRAE-015:** 22 unused PDFs and unselected pages of the 199 used PDFs require full review; keyword census is not verified extraction. Publication dates of 22 used documents remain unknown unless corroborated by official article. Owner offline inventory pending.
+
+- **UNRAE-016:** 17/32 annual Pocket share comparisons differ from Book 2012 counts beyond printed rounding; exact Q1 shares cannot identify missing months. Preserve both vintages without inferred correction.
+- **UNRAE-017:** 53 exact-label/parent/period/metric auto-registration revision groups differ between Book vintages. All 179 reported auto-registration shares match counts within rounding; two original hydrogen counts absent. Preserve blanks and revisions, no assumption of zero. Separate channel denominators and nested fuel categories.
+- **UNRAE-018:** Book 2013 variants match native text on 54/54 pages, but distinct PDF hashes; Book 2019 variants differ on 69/69 extracted-text pages. Do not deduplicate entire originals by filename or text alone. 43 original pages lack native text; additional tables remain open. [R3 review](gap-recovery/R3_HANDOFF_AND_EXTRACTION_20261130.md). Selected 930 cells pending SQL.

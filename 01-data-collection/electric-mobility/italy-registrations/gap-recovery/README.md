@@ -25,3 +25,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R3 research and review — 2026-11-30
 
 [Research report](HISTORICAL_GAP_RECOVERY_20261130.md) · [Owner offline inventory](profile_unrae_recovery.py). Targeted search found two early Pocket publications, not verified exact replacements for the nine missing months. Full 221-document page census and 22 original supplementary PDFs requested from GitHub-only replay; owner run pending. No new SQL or data certification.
+
+## R3 owner archive and selected native candidate
+
+[Review](R3_HANDOFF_AND_EXTRACTION_20261130.md) · [Frozen contract](recovery_20261130/r3_contract.json). Review ZIP verified; two new Pocket originals, 223 PDFs total; all 22 supplementary original text replays match. 930 selected positions / seven documents / 11 tables, 53 auto-registration revision groups and 17 Pocket share differences retained. Two byte-identical replays. SQL and archive publication pending. Nine months, 21 hints, 22 unknown base dates and remaining supplementary tables still open.
