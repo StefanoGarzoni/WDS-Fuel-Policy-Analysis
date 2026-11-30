@@ -47,3 +47,8 @@ PASS for the inventoried corpus. Owner fresh clone and download verified 145 pin
 ## Affordability S09 (2026-11-30)
 
 All 10/10 category datasets certified for defined scopes; 45 canonical migrations. 043 annual fact reused, 045 source isolation and chart-native tables verified in joint real SQL. New candidate assets (15 manifest entries) retained in Git, 13 independently reproduced local blob identities, five exact normalized export replays, owner SQL proof reviewed. [Certificate](vehicle-affordability/CERTIFICATION.md) · [artifact extension](vehicle-affordability/processed/s06_artifact_manifest.json). Begin systematic gap recovery; category closure and integrated database backup/restore pending.
+
+
+## Category 1 documentation precedent (2026-11-30)
+
+Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Category 3 baseline [central register](gap-recovery/DISCREPANCIES.md) and [recovery protocol](gap-recovery/RECOVERY_PROTOCOL.md) now follow the same search, acquisition, extraction, validation and additive certification separation. Final audit must reconcile all source-specific details, exclusions, conflicts and residual gaps. This checkpoint changes documentation only; EAFO R3 acquisition and ten existing S09 scopes unchanged.

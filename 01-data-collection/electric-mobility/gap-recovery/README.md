@@ -1,6 +1,6 @@
 # Category 3 — systematic recovery checkpoint
 
-**Status:** all ten datasets S09 for defined scopes; recovery and category closure pending. [Category inventory](../README.md) · [Governance](../GOVERNANCE_AUDIT.md) · [Database build/restore](../../database/BUILD_RESTORE.md).
+**Status:** all ten datasets S09 for defined scopes; recovery and category closure pending. [Central discrepancy and outstanding work register](DISCREPANCIES.md) · [Recovery evidence protocol](RECOVERY_PROTOCOL.md). [Category inventory](../README.md) · [Governance](../GOVERNANCE_AUDIT.md) · [Database build/restore](../../database/BUILD_RESTORE.md).
 
 | Order | Dataset | Known recovery targets (not yet claimed recovered) |
 | ---: | --- | --- |
@@ -22,3 +22,7 @@ Next: EAFO recovery. No category 4 work before completion of the recovery and in
 ## Current recovery checkpoint — 2026-11-30
 
 EAFO R3 started: official HDV April 2026 XLSX, AFIR power-class 2020–May 2026 XLSX, Q1 2024 power table, dated news and current chart configuration leads. [Dataset plan](../charging-infrastructure/gap-recovery/README.md). Original S09 unchanged. Owner acquisition needed due reviewer DNS failure. No recovered source data claimed until manifest/byte review.
+
+## Documentation baseline — 2026-11-30
+
+Category 1 precedent reviewed: its recovery overview, central discrepancies, dated search/handoff/extraction reports and all 13 source-specific discrepancy ledgers. [Protocol](RECOVERY_PROTOCOL.md) replicates the evidence and additive certification model. [Central register](DISCREPANCIES.md) maps 32 grouped issues to the ten dataset ledgers, distinguishing acquisition/coverage, analytical limitations and resolved technical/integration issues. Baseline only; EAFO R3 still acquiring. No new data/SQL changes or status promotion.

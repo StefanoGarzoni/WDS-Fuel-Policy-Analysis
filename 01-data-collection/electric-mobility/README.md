@@ -43,7 +43,7 @@ EV registrations, fleet stocks, charging points and capacity, electricity tariff
 
 [Collection workflow and SQL-compatible data contract](../README.md).
 
-## Residual acquisition and extraction recovery (planned)
+## Residual acquisition and extraction recovery (in progress)
 
 All ten datasets now have S09 for defined source scopes. Begin systematic gap recovery before category closure. S09 remains scoped to each certified version, not a completeness claim.
 
@@ -53,7 +53,7 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 | Medium | Eurostat household prices: historic annex equivalence; ACI: six missing PRA years and excluded stock material; Eurostat charging: missing national observations and separate regional statistics. |
 | Additional | IEA Trends: older editions beyond 2016/2020, separate 2026 monthly products and source-native report chart data where pertinent. IEA Affordability: 2020 gap, Italy/France after 2022, Spain absent, PDF-only statistics (136 candidate pages), mixed chart units/axes and unknown geography. Ember: verify remaining provider-specific gaps. |
 
-Retain separate immutable editions, distinguish unavailable vs unextracted vs failed acquisition, and recertify only additional verified scopes. See each certificate and discrepancy register.
+[Recovery overview](gap-recovery/README.md) · [Central discrepancy register](gap-recovery/DISCREPANCIES.md) · [Evidence protocol](gap-recovery/RECOVERY_PROTOCOL.md). Retain separate immutable editions, distinguish unavailable vs unextracted vs failed acquisition, and recertify only additional verified scopes. See each certificate and discrepancy register.
 
 [Governance and reproducibility audit checkpoint](GOVERNANCE_AUDIT.md) — intermediate documentation, durable archive locations, schema reuse, replay code and ER consistency must be checked before category closure.
 

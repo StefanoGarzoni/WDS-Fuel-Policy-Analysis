@@ -1,0 +1,73 @@
+# Gap Recovery — discrepancy and outstanding work register
+
+**Baseline: 2026-11-30.** All ten datasets are S09 for their individually defined frozen scopes. Recovery is in progress; no new EAFO R3 source has yet been reviewed. [Category inventory](../README.md) · [Recovery overview](README.md) · [Governance](../GOVERNANCE_AUDIT.md).
+
+This register supplements, rather than replaces, the source-specific discrepancy ledgers. It follows the [Category 1 recovery register](../../fuel-market/gap-recovery/DISCREPANCIES.md) and [completed recovery audit](../../fuel-market/gap-recovery/README.md). Baseline evidence is pinned to [ae6a225](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/tree/ae6a2258e664a972bea1dc095091073059533b8c/01-data-collection/electric-mobility). Counts below describe different grains and may overlap; never sum them into a single count of missing observations.
+
+## Acquisition and coverage gaps
+
+| ID | Evidence / discrepancy | Resolution or next action | State |
+| --- | --- | --- | --- |
+| C3-GAP-01 | EAFO: 14 HDV CSV URLs returned 404 twice (EAFO-013) | Exact URL census in [manifest](../charging-infrastructure/processed/sql_candidate_manifest.json); inspect fresh declarations and April 2026 official HDV XLSX; distinct vintages until proven comparable | R3 acquisition in progress |
+| C3-GAP-02 | EAFO: 11 comparison other-graphs CSV URLs returned 404 twice; extended counterparts acquired | Compare exact source scope, bytes, periods and geography; no replacement based on filename | R3 acquisition in progress |
+| C3-GAP-03 | EAFO: EU27 target tracker has no CSV config; 27 national Target kW values have unresolved scale (EAFO-008/016) | Inspect current config and actual Q1 2024 power table; distinguish actual installed power from target; no inferred scale correction | R3 acquisition in progress |
+| C3-GAP-04 | EAFO: legacy 33/272, quarterly 44/1,904, annual AC 52/714 and DC 81/952 blank positions; public historical monthly detail and publication dates unverified (EAFO-020/005) | Compare workbook, dated primary publications and separate monthly series; retain blanks and incomplete latest periods; no annual/quarterly disaggregation | Open; R3 leads |
+| C3-GAP-05 | UNRAE: 21/35 legacy publication hints not located after 83 attempts; nine numeric powertrain months missing | [Legacy recovery](../italy-registrations/gap-recovery/README.md); exact nine months below; national total counts are not powertrain-specific counts | Partial recovery |
+| C3-GAP-06 | UNRAE: 22 unused PDFs / 1,178 pages screened, 22 used PDFs with unknown publication date (UNRAE-011/012) | Classify and extract pertinent tables, preserve overlap, vintage and date uncertainty; distinguish outside-scope finance/context from unprocessed quantitative material | Open |
+| C3-GAP-07 | Motus-E: two original URLs 404; 58 omitted linked assets acquired R2 (MOTUS-016) | Revisit 404 only with new primary evidence; identify forecast separately from historical scope | Partial recovery |
+| C3-GAP-08 | Motus-E: full 2023 report and purchased XLS restricted; public summary only; additional quantitative tables/figures unmapped | Preserve public originals; authorized alternatives only; inspect remaining territory, motorway and activation measures | Open / restricted subset |
+| C3-GAP-09 | MIMIT charging: 36 intermediate raster price charts and four raster p9 cost charts not extracted (MIMIT-04) | Recover native tables if available; otherwise documented image-coordinate estimates with independent reading and uncertainty, never promote to exact printed values | Open |
+| C3-GAP-10 | MIMIT charging: five Aug–Dec 2025 report vintages recovered via Wayback, current-source byte identity unverified; no indexed reports before Aug 2025 or after Sep 2026 in frozen corpus | Check new official links/machine-readable tables and dates; distinguish missing publications from observed Nov 2024–Sep 2026 periods | Partial recovery |
+| C3-GAP-11 | Eurostat electricity: historical annex nrg_pc_204_h not independently reconciled; 155,160 explicit missing cells; 2007 method break (ELEC-001–003) | Locate official annex/metadata; compare equivalent original keys and preserve historical standard-consumer vs modern band definitions | Open |
+| C3-GAP-12 | ACI: six PRA years absent (1970, 1972, 1973, 1974, 1976, 1977); ISTAT tax-paid alternatives acquired but different population (ACI-015) | Recover exact PRA series if available, retain ISTAT as separate comparison; no splice | Partial recovery |
+| C3-GAP-13 | ACI: earlier detailed fuel distributions incomplete; image-only 2005 note, auxiliary/technical tables and legacy ancillary ANFIA not fully mapped; MIT CNIT PDF TLS failure | Inventory excluded and unprocessed sheets/figures; validate relevant source meanings; official alternate acquisition without TLS bypass | Open |
+| C3-GAP-14 | Eurostat charging: 2,603 absent numeric positions, Italy point totals only 2024–25; official national series starts 2019 (EC-02/07/09) | Check national/regional official tables and later vintages; source-defined start and missing positions remain explicit | Open |
+| C3-GAP-15 | IEA Trends: API historical 1970–2009 and 2026 and scenarios 2026–34 not returned in targeted probes; 2016/2020 legacy annexes partly extend history | Explore other original editions and separate monthly 2026 products; no inferred unavailable years, no scenarios as observations | Partial recovery |
+| C3-GAP-16 | IEA Trends: legacy 3,084 blank positions; report bodies and additional chart material not fully surveyed (IEA-06/09) | Inventory selected additional source tables; keep published vintage, definition and native missingness | Open |
+| C3-GAP-17 | IEA Affordability: 2020 missing; Italy/France end 2022, Germany through 2025, Spain absent (AFF-03) | Search complementary official editions; preserve incompatible aggregate series separately, no national backfill by inference | Open |
+| C3-GAP-18 | IEA Affordability: 136 keyword-hit candidate pages across four PDFs / 790 pages; PDF-only figures not yet extracted (AFF-05) | Review actual relevant tables/figures and reconcile to 33 certified embedded charts; candidate pages are not missing data counts | Open |
+| C3-GAP-19 | Ember: geographic/time coverage provider-specific; Canada/South Africa quarterly, fleet impact latest only, first publication unknown (EV-006/007/009) | Review original methodology and provider release coverage, no invented monthly/historical fleet data | Open |
+
+UNRAE exact unresolved numeric powertrain observation months: 2010-01, 2010-02, 2010-06, 2010-08, 2010-09, 2011-01, 2011-07, 2011-09, 2011-11. Publication hints and missing observations are not the same set.
+
+## Analytical discrepancies and retained limitations
+
+| ID | Evidence / discrepancy | Resolution or next action | State |
+| --- | --- | --- | --- |
+| C3-GAP-20 | EAFO: 2019 EU27 legacy residual -25,075; AFIR growth text YoY but 1,790/1,790 adjacent-quarter comparisons agree; map/comparison dates conflict (EAFO-014/015/017) | QoQ interpretation validated; preserve aggregate residual and undated comparison values; investigate new dated originals | Mixed: QoQ validated, conflicts open |
+| C3-GAP-21 | UNRAE: arithmetic exceptions (222 monthly shares, 20 changes, 31 annual shares), 70 historical revision groups, one source #DIV/0!; Ember YTD differences despite 40 matching monthly counts | Preserve exact tokens, compare vintages and denominators; no administrative explanation inferred | Documented / unresolved comparisons |
+| C3-GAP-22 | Motus-E: conflicting headings/dates, six period/metric conflicts, 30 undated positions, regional residuals and activation/power class definitions (MOTUS-001–006/013–022) | Reconcile original dated reports and figures; retain competing counts, separate estimated/unknown power and active vs installed | Documented; further review |
+| C3-GAP-23 | ACI: historical territorial boundary changes, one negative stock value, missing 2023 ALTRE national total, 37 matrix residuals and legacy note totals (ACI-009–020/023) | Preserve original flagged values and basis; derived sums separate; no silent repair or decomposition of combined hybrid labels | Documented; further review |
+| C3-GAP-24 | Eurostat charging: 129 authentic zeros, 22 fractional NR cells, 128 imputation flags, 2 breaks, 28 total/class residuals; Italy classification discontinuity | Preserve flags, exact decimals and native labels; compare definitions before aggregation | Documented; further review |
+| C3-GAP-25 | Eurostat electricity: 102 negative cells, original p/e/d flags, currencies and tax bases, first publication unknown | Retain original values/flags; investigate comparable source evidence without speculative cell-level explanations | Documented limitation |
+| C3-GAP-26 | IEA Trends: 15 physical duplicate UAE keys, five out-of-range UAE van shares, 310 unequal cross-vintage comparisons, 6,354 float32-equivalent decimal representations | Physical occurrences retained, canonical dedup and quality exclusion tested; no forced vintage equality | Validated handling; source issues retained |
+| C3-GAP-27 | IEA Affordability: 3,425 API-only sample-sales keys, 1,238 blank geographies, all native unit fields blank, mixed chart axes and announcement periods (AFF-02/04/06/07) | Preserve source labels, separate MSRP definition, sample-sales and registrations, future announcements; no invented geography or harmonized chart unit | Documented; semantic review open |
+| C3-GAP-28 | Ember: provider-filled zeros, aggregate/modelled estimates and incomplete region membership; Italy October 2026 monthly counts agree with UNRAE but cumulative totals differ (EV-004/005/008) | Preserve original source estimates and revision scopes; compare country definitions and published vintages | Documented; comparison open |
+| C3-GAP-29 | First-publication dates and source-specific rights incomplete across datasets; overlapping definitions among charging providers and vehicle count sources | Keep private and preserve terms, dates, source dependencies and exact native definitions; no blanket licensing or independent-measurement claim | Cross-cutting open limitation |
+
+## Resolved technical and reproducibility issues
+
+| ID | Evidence / discrepancy | Resolution | State |
+| --- | --- | --- | --- |
+| C3-GAP-30 | Archive alignment initially left nine pinned files absent and seven historical ACI packages unpublished | Exact recovery, fresh clone, 58/58 initial entries, 145 historical Git files, seven ACI packages and 11 aliases; [archive review](../archive_retrieval_review.json) | Resolved for frozen archive scope |
+| C3-GAP-31 | Shared IEA annual fact could contaminate existing trend views | DDL 045 source-isolation; all four prior views equal before/after additional load; [joint S09](../vehicle-affordability/CERTIFICATION.md) | Resolved (S09) |
+| C3-GAP-32 | Full integrated database not yet built; individual real SQL proofs used isolated instances | [Build/restore gates](../../database/BUILD_RESTORE.md); complete unified load, integrity, backup and actual independent restore | Open integration gate |
+
+## Dataset-level detail
+
+All source-specific findings, including resolved parser, acquisition and SQL issues not repeated in the summary above, remain in the original ledgers. Every future finding receives a stable dataset-specific ID; category-level entries group related findings by recovery objective and link to detailed dated evidence.
+
+| Dataset | Complete baseline ledger |
+| --- | --- |
+| EAFO | [Discrepancies](../charging-infrastructure/DISCREPANCIES.md) · [Recovery](../charging-infrastructure/gap-recovery/README.md) |
+| UNRAE | [Discrepancies](../italy-registrations/DISCREPANCIES.md) · [Recovery](../italy-registrations/gap-recovery/README.md) |
+| Motus-E | [Discrepancies](../motus-e-charging/DISCREPANCIES.md) · [Recovery](../motus-e-charging/gap-recovery/README.md) |
+| MIMIT charging | [Discrepancies](../public-charging-costs/DISCREPANCIES.md) |
+| Eurostat electricity | [Discrepancies](../electricity-prices/DISCREPANCIES.md) |
+| ACI | [Discrepancies](../aci-fleet/DISCREPANCIES.md) · [Recovery](../aci-fleet/gap-recovery/README.md) |
+| Eurostat charging | [Discrepancies](../eurostat-charging/DISCREPANCIES.md) |
+| IEA Trends | [Discrepancies](../global-ev-trends/DISCREPANCIES.md) |
+| IEA Affordability | [Discrepancies](../vehicle-affordability/DISCREPANCIES.md) |
+| Ember | [Discrepancies](../ev-registrations/DISCREPANCIES.md) |
+
+No issue is removed merely because a replacement source or additional observation was acquired. Record exact recovered/remaining counts and status transitions, with evidence, in each dated recovery report. Final category audit must reconcile this register with all source-specific ledgers; these 32 grouped entries are a baseline, not a final exhaustive issue count.
