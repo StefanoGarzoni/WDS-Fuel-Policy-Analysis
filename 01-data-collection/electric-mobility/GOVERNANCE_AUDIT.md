@@ -42,3 +42,8 @@ All 9 formerly missing frozen artifacts recovered and all 58 initial entries rem
 ## Frozen archive retrieval closure — 2026-11-30
 
 PASS for the inventoried corpus. Owner fresh clone and download verified 145 pinned historical Git files, all 58 additional entries and seven distinct ACI historical packages (11 aliases). Reviewer reconciled 53 Git entries, five frozen Release assets and seven ACI package assets against GitHub; zero missing pins. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Prior open archive counts superseded. All ten child README manifests synchronized; scientific gaps, full replay, source-rights audit and integrated SQL backup/restore not certified by this check.
+
+
+## Affordability S09 (2026-11-30)
+
+All 10/10 category datasets certified for defined scopes; 45 canonical migrations. 043 annual fact reused, 045 source isolation and chart-native tables verified in joint real SQL. New candidate assets (15 manifest entries) retained in Git, 13 independently reproduced local blob identities, five exact normalized export replays, owner SQL proof reviewed. [Certificate](vehicle-affordability/CERTIFICATION.md) · [artifact extension](vehicle-affordability/processed/s06_artifact_manifest.json). Begin systematic gap recovery; category closure and integrated database backup/restore pending.

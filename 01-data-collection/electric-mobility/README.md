@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-11-30): 9/10 S09 (defined source scopes); 1/10 S06 candidate (real SQL pending).**
+**Status (2026-11-30): 10/10 S09 (defined source scopes). Category closure pending gap recovery, final audit and integrated database backup/restore.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -21,7 +21,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | [`electricity-prices/`](./electricity-prices/README.md) | [Eurostat `nrg_pc_204`](https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en) | 83,925 numeric prices; 155,160 explicit missing cells; all original dimensions/flags retained. | Half-yearly; 1985-S1–2026-S1 | **S09 · Analysis Ready** ([certificate](electricity-prices/CERTIFICATION.md)) | `wds.electricity_prices` (real SQL Server 2022 verified) |
 | [`public-charging-costs/`](./public-charging-costs/README.md) | [MIMIT public charging price reports](https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture) | 14 indexed reports (9 live, 5 archived); 4,143 selected observations, exact and approximate readings separate. | Monthly, 2024-11–2026-09; report vintages 2025-08–2026-09 | **S09 · Analysis Ready (selected extraction scope)** ([certificate](public-charging-costs/CERTIFICATION.md)) | `wds.mimit_charging_reports` + `wds.mimit_charging_observations` (real SQL verified) |
 | [`global-ev-trends/`](./global-ev-trends/README.md) | [IEA Global EV Data Explorer](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | 60,285 native positions; EV sales/stock, charging, energy and oil displacement; 23 historical annex tables. | Annual, legacy 2005–2019; 2026 edition 2010–2025 + scenarios 2035 | **S09 · Analysis Ready (defined trend scope)** ([certificate](global-ev-trends/CERTIFICATION.md)) | `wds.iea_ev_observations` (real SQL verified) |
-| [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | 48,589 physical annual price/sample-sales positions; 26,007 canonical entries; 33 charts / 1,551 native scalar positions. | Annual/selected markets; companion chart grains vary | S06 · Normalized candidate; SQL pending | Reuse `wds.iea_ev_observations`; proposed `wds.iea_chart_documents` / `wds.iea_chart_observations` (045 candidate) |
+| [`vehicle-affordability/`](./vehicle-affordability/README.md) | [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026) | 48,589 physical annual price/sample-sales positions; 26,007 canonical entries; 33 charts / 1,551 native scalar positions. | Annual/selected markets; companion chart grains vary | **S09 · Analysis Ready (defined annual/native chart scope)** ([certificate](vehicle-affordability/CERTIFICATION.md)) | `wds.iea_ev_observations` (reused) + `wds.iea_chart_documents` / `wds.iea_chart_observations` (real SQL verified) |
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
@@ -45,13 +45,13 @@ EV registrations, fleet stocks, charging points and capacity, electricity tariff
 
 ## Residual acquisition and extraction recovery (planned)
 
-After the remaining dataset (IEA vehicle affordability, currently S06 candidate), review the recorded gaps before category closure. S09 remains scoped to each certified version, not a completeness claim.
+All ten datasets now have S09 for defined source scopes. Begin systematic gap recovery before category closure. S09 remains scoped to each certified version, not a completeness claim.
 
 | Priority | Scope |
 | --- | --- |
 | High | EAFO: 25 declared CSV URLs with repeated 404; check official chart endpoints. UNRAE: 21 unresolved legacy hints, nine missing months, 22 unused PDFs. Motus-E: two 404s, public-only 2023 summary and selective PDF/figure mapping. MIMIT charging: 36 intermediate raster price charts and four raster cost charts, plus non-indexed releases and machine-readable sources. |
 | Medium | Eurostat household prices: historic annex equivalence; ACI: six missing PRA years and excluded stock material; Eurostat charging: missing national observations and separate regional statistics. |
-| Additional | IEA: older editions beyond 2016/2020, separate 2026 monthly products and source-native report chart data where pertinent. Ember: verify remaining provider-specific gaps. |
+| Additional | IEA Trends: older editions beyond 2016/2020, separate 2026 monthly products and source-native report chart data where pertinent. IEA Affordability: 2020 gap, Italy/France after 2022, Spain absent, PDF-only statistics (136 candidate pages), mixed chart units/axes and unknown geography. Ember: verify remaining provider-specific gaps. |
 
 Retain separate immutable editions, distinguish unavailable vs unextracted vs failed acquisition, and recertify only additional verified scopes. See each certificate and discrepancy register.
 
@@ -59,4 +59,4 @@ Retain separate immutable editions, distinguish unavailable vs unextracted vs fa
 
 ## Preservation checkpoint
 
-[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). **Archive retrieval PASS (2026-11-30):** fresh clone and Release downloads verified 145 historical Git files, 58/58 additional entries and seven ACI historical delivery packages. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Resume IEA affordability; full normalization replay, category gap recovery, final documentation audit and integrated database build/restore remain mandatory.
+[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). **Archive retrieval PASS (2026-11-30):** fresh clone and Release downloads verified 145 historical Git files, 58/58 additional entries and seven ACI historical delivery packages. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Affordability S09 now adds five exact exports, code and handoff with [new artifact manifest](vehicle-affordability/processed/s06_artifact_manifest.json). Full category replay, gap recovery, final documentation audit and integrated database build/restore remain mandatory.

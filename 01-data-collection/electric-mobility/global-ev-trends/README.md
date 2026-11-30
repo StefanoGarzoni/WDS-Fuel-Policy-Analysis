@@ -17,7 +17,7 @@
 | Verified SQL scope | 6 snapshots; 60,285 native positions (57,201 numeric, 3,084 blank) |
 | Canonical 2026 workbook view | 26,778 distinct keys (25,517 historical, 640 STEPS, 621 CPS) |
 
-Price-only parameters (26,007 CSV / 22,582 workbook rows) retained in complete local originals for `vehicle-affordability`; Policy Explorer PDF retained for Category 2, not a trend fact. Workbook example/pivot sheets are not additional observations. Historical oil displacement, electricity demand and battery deployment include estimates; historical category is not proof of direct measurement. Projection scenarios only 2035 in acquired edition.
+Price-only parameters (26,007 CSV / 22,582 workbook rows) retained in shared GitHub originals and now independently certified under the [affordability source ID](../vehicle-affordability/CERTIFICATION.md); Policy Explorer PDF retained for Category 2, not a trend fact. Workbook example/pivot sheets are not additional observations. Historical oil displacement, electricity demand and battery deployment include estimates; historical category is not proof of direct measurement. Projection scenarios only 2035 in acquired edition.
 
 ## Pipeline and SQL
 
@@ -40,3 +40,5 @@ The real runner additionally requires `--repo`, `--ddl`, `--evidence`; it create
 
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 10/10 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.
+
+**Joint regression (2026-11-30):** [045](../../database/schema/045_iea_affordability.sql) explicitly isolates the trend canonical and legacy views when sharing 043 with affordability. All four original trend views matched full contents before/after the new 48,589 annual rows; counts 26,778 / 25,512 / 1,261 / 3,615 unchanged. [Joint SQL evidence](../vehicle-affordability/processed/sql_integration_evidence.json).

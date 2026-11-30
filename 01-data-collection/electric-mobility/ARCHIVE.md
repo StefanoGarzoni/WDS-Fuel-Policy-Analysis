@@ -66,3 +66,8 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## Fresh retrieval closure — 2026-11-30
 
 [Owner candidate](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/ca0cff3d9afba06c78ead2f652798612b51e8773) · [Retrieval evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json) · [Historical delivery manifest](aci-fleet/processed/historical_delivery_manifest.json). Owner fresh remote clone verified 145 Git files at the historical pinned commit, 58/58 additional entries (53 Git, five Release assets), and downloaded all seven newly published ACI historical packages (584,333,415 bytes; SHA-256 and ZIP CRC checks). Eleven filenames map to seven distinct packages. Reviewer matched all evidence pins, current Git path/blob/size metadata and all 12 Release asset digests against GitHub. Eight historical paths now have different Git blobs; historical verification is tied to the immutable original commit, not current path equivalence. No missing pinned entries. Previous open counts above are historical, superseded by this checkpoint. This gate is not a full normalization replay, new source-rights determination or integrated SQL backup/restore.
+
+
+## Affordability S09 artifact extension — 2026-11-30
+
+[Manifest](vehicle-affordability/processed/s06_artifact_manifest.json) pins 15 additional entries beyond the historical 58-entry checkpoint; [review](vehicle-affordability/processed/s09_review.json) confirms 13 independent local blob identities and all 15 path/blob/length matches. Original input files already covered by the earlier fresh retrieval. New files are present in Git; include them in final independent category retrieval. No duplicate original archives required.

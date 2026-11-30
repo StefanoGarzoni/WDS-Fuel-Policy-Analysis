@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S06 · Normalized candidate (2026-11-30); real joint SQL test pending.** [Candidate manifest](processed/sql_candidate_manifest.json) · [Discrepancies](DISCREPANCIES.md) · [Acquisition checkpoint](processed/acquisition_checkpoint.json).
+**S09 · Analysis Ready for defined native annual and chart scopes (2026-11-30).** [Certification](CERTIFICATION.md). [Candidate manifest](processed/sql_candidate_manifest.json) · [Discrepancies](DISCREPANCIES.md) · [Acquisition checkpoint](processed/acquisition_checkpoint.json).
 
 ## Sources and scope
 
@@ -13,7 +13,7 @@
 
 Prices are MSRP, not transactions: 2025 USD, VAT/purchase taxes/dealer mark-ups included, subsidies and registration taxes excluded; workbook definition adjusts Chinese electric car prices for the NEV registration tax exemption. Native unit is blank; interpreted price unit derives from workbook definitions. Sample-sales field has no explicit unit definition in the frozen source and is not national registrations.
 
-## Candidate outputs
+## Frozen outputs
 
 | Artifact | Rows / scope |
 | --- | --- |
@@ -25,18 +25,22 @@ Prices are MSRP, not transactions: 2025 USD, VAT/purchase taxes/dealer mark-ups 
 
 All 22,582 common price keys match exactly as decimals; 3,425 API-only price-sample sales keys, no duplicate annual keys; 3,226 complete ordered price groups, 199 sales-only groups; 1,238 canonical entries have blank geography. No invented unit/geography. Chart states: 1,346 numeric (88 negative, 134 zero), 159 explicit null, 28 blank, 18 ragged absent. Option point JSON is a structural serialization with numeric tokens retained as strings; the original decoded options attribute is preserved independently. Axis and panel labels remain source-native; no cross-chart harmonization or assumption that all zeros are observations. Three charts contain explicitly marked availability/announcements; future data excluded from historical interpretation. PDF screening identified 136 candidate pages across 790; additional PDF-only statistics remain recovery work, not extracted facts.
 
-Two complete normalization replays produced all five exports byte-identical; prior trend source replay also matched both certified export hashes. Python preflight passed combined 60,285 trend positions + 48,589 affordability positions, no shared physical row locator within the same snapshot. The complete candidate code/exports will be published by the SQL handoff branch; the current manifest pins their bytes.
+Two complete normalization replays produced all five exports byte-identical; prior trend source replay also matched both certified export hashes. Python preflight passed combined 60,285 trend positions + 48,589 affordability positions, no shared physical row locator within the same snapshot. The complete code and exports are versioned in [artifact manifest](processed/s06_artifact_manifest.json); independent replay repeated after the owner SQL run matched all five frozen hashes.
 
 ## SQL reuse decision
 
-Source ID `ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY`. Reuse [043 annual native fact](../../database/schema/043_iea_ev_observations.sql) with the existing source/snapshot registry and independent source ID. Candidate 045 must isolate all trend views from new price facts and preserve their four certified counts and full contents. Two additional reusable chart-native tables proposed, because arbitrary axes, signed values, ragged rows and boxplots cannot fit the annual fact. No new active DDL yet.
+Source ID `ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY`. Reuse [043 annual native fact](../../database/schema/043_iea_ev_observations.sql) with the existing source/snapshot registry and independent source ID. [045](../../database/schema/045_iea_affordability.sql) isolates trend views from price facts; their full contents and counts remained identical in real SQL. Two additional chart-native tables preserve arbitrary axes, signed values, ragged rows and boxplots that cannot fit the annual fact.
 
-Proposed views: `wds.v_iea_affordability_annual` (26,007 canonical entries, XLSX prices + CSV sample-sales), `wds.v_iea_affordability_price_means` (3,072 named-geography means), `wds.v_iea_chart_numeric_positions` (1,346 native positions; not harmonized). SQL test checks full exact readback twice, zero second inserts, trend-view regression, negative/state rollback, signed chart values and cross-source Ember annual comparison without asserting scope equality.
+Verified views: `wds.v_iea_affordability_annual` (26,007 canonical entries, XLSX prices + CSV sample-sales), `wds.v_iea_affordability_price_means` (3,072 named-geography means), `wds.v_iea_chart_numeric_positions` (1,346 native positions; not harmonized). Real SQL test passed exact readback twice, zero second inserts, trend-view regression, negative/state rollback, signed chart values and 12 cross-source Ember annual comparisons without asserting scope equality. [Evidence](processed/sql_integration_evidence.json) · [Review](processed/s09_review.json).
 
-[ER](../../database/ER.md) · [source registry](../../database/source_catalog.csv). No permanent database deployment or S09 claim.
+[ER](../../database/ER.md) · [source registry](../../database/source_catalog.csv). No permanent database deployment; S09 covers only the defined frozen scope.
 
 ## Replay and preservation
 
-[Acquisition](acquire_iea_affordability.py) · [Native chart profile](profile_iea_affordability_charts.py) · [GitHub archive manifest](processed/github_archive_manifest.json). Original companion archive and shared IEA originals are already recoverable from GitHub. Handoff uses frozen Git paths, pinned prior parser and PyMuPDF 1.26.7; candidate SQL Server 2022 test is disposable. New scripts, DDL, five full exports, test proof and handoff must be retained in the dataset/canonical schema locations. Private repository only; no blanket redistribution permission inferred.
+[Acquisition](acquire_iea_affordability.py) · [Native chart profile](profile_iea_affordability_charts.py) · [GitHub archive manifest](processed/github_archive_manifest.json). Original companion archive and shared IEA originals are already recoverable from GitHub. Handoff uses frozen Git paths, pinned prior parser and PyMuPDF 1.26.7; SQL Server 2022 test is disposable. Scripts, DDL, five full exports, proof and handoff are retained in the dataset/canonical schema locations. Private repository only; no blanket redistribution permission inferred.
 
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 previously pinned additional entries verified on 2026-11-30. New candidate entries must extend the archive manifest after SQL review.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 previously pinned additional entries verified on 2026-11-30. The [S06/S09 artifact extension](processed/s06_artifact_manifest.json) pins 15 additional files (including the contract and attributes). These are separate from the previously closed 58-entry archive checkpoint; independent reviewer recomputed 13 blob identities locally. Owner loaded the frozen inputs from GitHub; fresh retrieval of the new commit remains part of final category audit.
+
+### Reproduce from the repository
+
+From a clean checkout of a certified commit, install [requirements](requirements-affordability.txt), Python 3.11+, ODBC 18 and Linux Docker. Copy the two shared annual input files from `../global-ev-trends/raw/` and the companion ZIP from `raw/` to one new input folder. Run `python normalize_affordability.py --inputs <inputs> --trend-dir ../global-ev-trends --out <new-output>`. For real joint validation, run `python run_affordability_sql_local.py --data <new-output> --trend ../global-ev-trends/processed --contract processed/sql_candidate_manifest.json --repo <repo-root> --ddl ../../database/schema/045_iea_affordability.sql --evidence <new-proof.json>`. `--preflight-only` skips Docker. The [historical handoff](replay/history/handoffs/WDS_IEA_AFFORDABILITY_S06_SQL_HANDOFF.zip) pins the earlier base and is archival, not a current-main command. No secret or local-only data dependency.

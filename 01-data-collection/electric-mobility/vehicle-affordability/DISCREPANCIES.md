@@ -1,6 +1,6 @@
 # Discrepancy Register — IEA Vehicle Affordability
 
-**S06 candidate; real SQL and independent review pending.** [Frozen candidate contract](processed/sql_candidate_manifest.json).
+**S09 for defined native annual/chart scopes; real SQL and independent replay review passed.** [Frozen candidate contract](processed/sql_candidate_manifest.json).
 
 | Issue | Finding | Decision |
 | --- | --- | --- |
@@ -12,3 +12,6 @@
 | AFF-06 | Government spending chart reports conflicting axis/unit context; expected-model chart global unit percent versus axis available models | Retain labels/values as chart-native; do not assign harmonized unit until source definition reconciled. |
 | AFF-07 | Announced models through 2029 and launch/available groups in two other charts | Preserve explicit time status; exclude announcement rows from historical analyses. |
 | AFF-08 | Potential source-specific rights and publication date uncertainty | Keep private; retain credits/terms and retrieval date. No inferred exact publication times or public license for workbook/report data. |
+| AFF-09 | Shared annual table formerly allowed price rows into Trends canonical view | 045 explicitly isolates Trends source ID in canonical and legacy views; all four prior views equal before/after loading affordability. Real SQL regression PASS. |
+
+Open recovery issues AFF-03–08 remain scientifically relevant; no complete 1970–present history or harmonized chart units. [Review](processed/s09_review.json).

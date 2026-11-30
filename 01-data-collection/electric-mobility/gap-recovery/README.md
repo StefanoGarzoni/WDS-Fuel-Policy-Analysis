@@ -1,0 +1,20 @@
+# Category 3 — systematic recovery checkpoint
+
+**Status:** all ten datasets S09 for defined scopes; recovery and category closure pending. [Category inventory](../README.md) · [Governance](../GOVERNANCE_AUDIT.md) · [Database build/restore](../../database/BUILD_RESTORE.md).
+
+| Order | Dataset | Known recovery targets (not yet claimed recovered) |
+| ---: | --- | --- |
+| 1 | [EAFO](../charging-infrastructure/README.md) | 25 CSV links with repeated 404; source-native chart endpoints; EU aggregate configurations; HDV and other unresolved exports. |
+| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 22 unused PDFs, unknown publication dates, additional pertinent tables. |
+| 3 | [Motus-E](../motus-e-charging/README.md) | Two 404 links, public 2023 summary vs restricted full reports, remaining quantitative territorial tables and figures. |
+| 4 | [MIMIT charging](../public-charging-costs/README.md) | 36 intermediate raster price charts, four raster cost charts, earlier/unindexed reports, official machine-readable data. |
+| 5 | [Eurostat electricity](../electricity-prices/README.md) | Historical annex reconciliation and non-equivalent tariff definitions. |
+| 6 | [ACI](../aci-fleet/README.md) | Missing PRA 1970/1972–74/1976–77, unprocessed stock material and historical definitions. |
+| 7 | [Eurostat charging](../eurostat-charging/README.md) | Missing national observations and separate regional sources; no invented zero values. |
+| 8 | [IEA Trends](../global-ev-trends/README.md) | Older editions beyond 2016/2020, 2026 monthly products and complementary report charts. |
+| 9 | [IEA Affordability](../vehicle-affordability/README.md) | Missing 2020, Italy/France after 2022 and Spain; 136 PDF candidate pages, native chart unit/axis interpretation, unknown geography. |
+| 10 | [Ember](../ev-registrations/README.md) | Source-specific remaining geographic/time gaps, reported zero/missing/definition differences. |
+
+For each dataset: inspect existing discrepancy/coverage evidence; acquire exact originals or document exhausted official/archive routes; retain original bytes and distinguish new vintages; profile and reconcile; use existing canonical tables wherever compatible; test additions and regressions against old certified scope; publish code, originals, outputs and proof in the dataset folder or indexed Releases; update parent/child docs, ER and source catalog together. No paid/restricted-source bypass and no imputation of missing source observations. Repeat S09 only for newly verified scopes. Closure requires full artifact/replay audit and integrated database build, backup and independently restored instance.
+
+Next: EAFO recovery. No category 4 work before completion of the recovery and integration gates.
