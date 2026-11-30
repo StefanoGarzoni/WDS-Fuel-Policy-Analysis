@@ -131,4 +131,4 @@ The continuously maintained [database ER diagram and table registry](database/ER
 
 ## Category 1 closure — 2026-11-26
 
-13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; [Category 3 · Electric Mobility](electric-mobility/README.md) is now in progress (9/10 S09). No permanent database deployment or complete 1970–present coverage is claimed.
+13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; [Category 3 · Electric Mobility](electric-mobility/README.md) is now in progress (9/10 S09; IEA affordability S06 candidate, SQL pending). No permanent database deployment or complete 1970–present coverage is claimed.

@@ -1,68 +1,42 @@
-# IEA EV vehicle prices and affordability
+# IEA vehicle prices and affordability
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md) · **vehicle-affordability**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-## Source and purpose
+**S06 · Normalized candidate (2026-11-30); real joint SQL test pending.** [Candidate manifest](processed/sql_candidate_manifest.json) · [Discrepancies](DISCREPANCIES.md) · [Acquisition checkpoint](processed/acquisition_checkpoint.json).
 
-- **Official source:** [IEA EV vehicle prices and affordability](https://www.iea.org/reports/global-ev-outlook-2026)
-- **Original temporal grain:** Annual/selected markets
-- **Role in the study:** EV versus ICE purchase cost, model availability and battery-cost trends.
+## Sources and scope
 
-## What this directory contains
-
-| File / folder | Contents |
+| Source | Frozen scope |
 | --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [IEA Global EV Data Explorer / Global EV Outlook 2026](https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer) | Shared immutable 2026 API CSV and original workbook, indexed by [Global EV Trends](../global-ev-trends/processed/github_archive_manifest.json); 2010–2025, no 2020 prices |
+| [IEA Global EV Outlook and companion charts](https://www.iea.org/reports/global-ev-outlook-2026) | Original companion ZIP: 49 verified objects, 33 chart HTML pages, four reports (790 pages), 12 metadata pages; [archive](processed/github_archive_manifest.json) |
 
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
+Prices are MSRP, not transactions: 2025 USD, VAT/purchase taxes/dealer mark-ups included, subsidies and registration taxes excluded; workbook definition adjusts Chinese electric car prices for the NEV registration tax exemption. Native unit is blank; interpreted price unit derives from workbook definitions. Sample-sales field has no explicit unit definition in the frozen source and is not national registrations.
 
-## Data fields and processing
+## Candidate outputs
 
-**Core fields:** country, year, price segment, EV/ICE vehicle price and comparative affordability.
-
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
-
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
-
-## SQL mapping & provenance
-
-| Property | Mapping |
+| Artifact | Rows / scope |
 | --- | --- |
-| Source ID | `ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.iea_ev_observations` — **reuse candidate**, subject to S04 compatibility and view-isolation tests; companion chart schema pending |
-| Natural record key | source, country, year, vehicle segment and price indicator |
-| Proposed fields | country, year, price segment, EV/ICE vehicle price and comparative affordability. |
-| Source lineage | Retain `source_id` and `source_snapshot_sha256` to identify provider and immutable input version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+| `affordability_annual.csv` | 48,589 physical records: 26,007 CSV, 22,582 XLSX; source/snapshot/physical row locator |
+| `affordability_snapshots.csv` | 35 source-specific snapshots: two annual originals and 33 HTML chart pages |
+| `affordability_charts.csv` | 33 documents, exact decoded CSV/options attributes and complete chart attributes, title, credits and URL |
+| `affordability_chart_cells.csv` | 1,551 positions: 1,431 CSV present positions + 18 absent ragged positions + 102 scalar option components (78 native points, boxplot decomposition) |
+| `affordability_qa.json` | Complete chart axis/category inventory, core coverage/quality, workbook definitions, PDF keyword screening |
 
-Different sources may share this table while retaining their original metric definitions and source IDs.
+All 22,582 common price keys match exactly as decimals; 3,425 API-only price-sample sales keys, no duplicate annual keys; 3,226 complete ordered price groups, 199 sales-only groups; 1,238 canonical entries have blank geography. No invented unit/geography. Chart states: 1,346 numeric (88 negative, 134 zero), 159 explicit null, 28 blank, 18 ragged absent. Option point JSON is a structural serialization with numeric tokens retained as strings; the original decoded options attribute is preserved independently. Axis and panel labels remain source-native; no cross-chart harmonization or assumption that all zeros are observations. Three charts contain explicitly marked availability/announcements; future data excluded from historical interpretation. PDF screening identified 136 candidate pages across 790; additional PDF-only statistics remain recovery work, not extracted facts.
 
-## Integration
+Two complete normalization replays produced all five exports byte-identical; prior trend source replay also matched both certified export hashes. Python preflight passed combined 60,285 trend positions + 48,589 affordability positions, no shared physical row locator within the same snapshot. The complete candidate code/exports will be published by the SQL handoff branch; the current manifest pins their bytes.
 
-EV versus ICE purchase cost, model availability and battery-cost trends. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+## SQL reuse decision
 
-## Acquired companion inputs (not yet certified)
+Source ID `ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY`. Reuse [043 annual native fact](../../database/schema/043_iea_ev_observations.sql) with the existing source/snapshot registry and independent source ID. Candidate 045 must isolate all trend views from new price facts and preserve their four certified counts and full contents. Two additional reusable chart-native tables proposed, because arbitrary axes, signed values, ragged rows and boxplots cannot fit the annual fact. No new active DDL yet.
 
-The [IEA Global EV Trends certificate](../global-ev-trends/CERTIFICATION.md) pins the local original 2026 workbook and API archives. They contain 26,007 CSV price rows and 22,582 workbook price rows (3,425 API-only price-sales keys), excluded from the trend SQL table. The 2020 price series is absent in both formats. Reuse these originals and their hashes for affordability profiling, without duplicating trend facts; additional price sources and historical recovery remain to be assessed. The core originals are frozen; companion acquisition and native chart profiling are now evidenced (S03), not full semantic normalization.
+Proposed views: `wds.v_iea_affordability_annual` (26,007 canonical entries, XLSX prices + CSV sample-sales), `wds.v_iea_affordability_price_means` (3,072 named-geography means), `wds.v_iea_chart_numeric_positions` (1,346 native positions; not harmonized). SQL test checks full exact readback twice, zero second inserts, trend-view regression, negative/state rollback, signed chart values and cross-source Ember annual comparison without asserting scope equality.
 
-## Acquisition checkpoint — 2026-11-29 (S03)
+[ER](../../database/ER.md) · [source registry](../../database/source_catalog.csv). No permanent database deployment or S09 claim.
 
-[Acquisition script](acquire_iea_affordability.py) · [Native chart profiler](profile_iea_affordability_charts.py) · [Acquisition evidence](processed/acquisition_checkpoint.json).
+## Replay and preservation
 
-- Owner archive `WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip`, SHA-256 `d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8`; 49 successful manifest objects verified (12 metadata pages, four PDFs, 33 chart pages), CRC passed.
-- All 33 primary charts contain embedded data: 29 CSV matrices, four options-only charts, one CSV chart also has explicit option series. 1,431 matrix positions and 78 option points, not a count of unique analytic facts. No separately downloaded CSV; preserve decoded source attributes and original HTML, not simulated browser downloads.
-- Two offline extraction replays produced byte-identical files. The original HTML archive and chart inventory are in GitHub; complete native extracts are pending S04–S06 and must be preserved there within source rights. `chart_inventory.json` SHA-256 `056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5`.
-- S04 pending: validate axis/category labels, mixed units, duplicate labels, ragged rows, signed values, future periods, source scope and all remaining PDF content. No cross-country backfill from aggregate charts.
+[Acquisition](acquire_iea_affordability.py) · [Native chart profile](profile_iea_affordability_charts.py) · [GitHub archive manifest](processed/github_archive_manifest.json). Original companion archive and shared IEA originals are already recoverable from GitHub. Handoff uses frozen Git paths, pinned prior parser and PyMuPDF 1.26.7; candidate SQL Server 2022 test is disposable. New scripts, DDL, five full exports, test proof and handoff must be retained in the dataset/canonical schema locations. Private repository only; no blanket redistribution permission inferred.
 
-## Schema decision gate
-
-Review [043](../../database/schema/043_iea_ev_observations.sql) before writing new DDL: native 2026 annual CSV/XLSX price fields are compatible candidates. Reuse common source/snapshot provenance and the existing fact if all native values and keys fit, retaining the affordability source ID. Existing trend views must be explicitly source-isolated and regression tested on their original certified counts before adding price facts. Arbitrary chart axes, signed values and compound points are not compatible with the current annual native constraints; retain separate chart-native physical provenance if required. No DDL or ER change claimed at S03; update the ER and registry atomically when the schema decision is implemented.
-
-Replay from the dataset folder:
-
-```powershell
-python profile_iea_affordability_charts.py --archive "$HOME\Downloads\WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip" --output "$HOME\Downloads\WDS_IEA_AFF_CHART_PROFILE"
-```
-
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 previously pinned additional entries verified on 2026-11-30. New candidate entries must extend the archive manifest after SQL review.

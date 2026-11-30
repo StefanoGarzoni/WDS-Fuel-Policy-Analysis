@@ -1,11 +1,14 @@
 # Discrepancy Register — IEA Vehicle Affordability
 
-**S03 acquisition and native profiling checkpoint; semantic QA pending.** [Acquisition evidence](processed/acquisition_checkpoint.json).
+**S06 candidate; real SQL and independent review pending.** [Frozen candidate contract](processed/sql_candidate_manifest.json).
 
 | Issue | Finding | Decision |
 | --- | --- | --- |
-| AFF-01 | No direct chart CSV downloads; 33 HTML pages acquired | Native embedded attributes recovered: 29 CSV matrices, four options-only charts, one mixed chart. Keep original HTML and exact attribute tokens; no fabricated original CSV download. |
-| AFF-02 | Chart matrices/options may have mixed units, duplicate labels, ragged rows, missing entries, compound points and projections | Preserve coordinates and original options; do not infer units or periods from titles alone. Separate semantic QA before SQL. |
-| AFF-03 | Core 2020 prices absent; national coverage varies | Preserve original gaps; complementary aggregate charts are not direct country-price substitutes. |
-| AFF-04 | API-only price-sales records and missing geography | Preserve original tokens and blank geography, distinguish price sample from national registrations; quantify and validate in S04. |
-| AFF-05 | Acquired PDFs and chart payloads not yet fully normalized; rights vary by product and third-party inputs | Retain local originals, document durable storage and complete source inventory; no complete historical or blanket redistribution claim. |
+| AFF-01 | No direct CSV download; 33 HTML charts have native embedded data | Preserve source HTML/attributes; extract 29 matrices and five explicit option-series representations (one mixed); no fabricated downloads. |
+| AFF-02 | Mixed axes, repeated category labels, negative values, boxplots and ragged rows | Keep physical coordinates and source axis metadata; retain 88 negatives and 134 zeros; separate missing states; 18 absent CSV support cells in mixed spending chart are not extra facts. |
+| AFF-03 | 2020 missing everywhere; Italy and France end 2022; Germany through 2025; Spain absent | No imputation or aggregate-to-country backfill. Recover complementary original series in category gap stage. |
+| AFF-04 | 3,425 API-only sample-sales keys; 1,238 canonical blank geographies; all native unit fields blank | Preserve original tokens; workbook defines MSRP 2025 USD price unit; sample sales scope/unit not national registrations. |
+| AFF-05 | 4 PDFs / 790 pages; 136 keyword-hit pages; PDF-only values not fully extracted | Original PDFs preserved inside acquired ZIP. Index candidate pages; additional extraction in recovery. |
+| AFF-06 | Government spending chart reports conflicting axis/unit context; expected-model chart global unit percent versus axis available models | Retain labels/values as chart-native; do not assign harmonized unit until source definition reconciled. |
+| AFF-07 | Announced models through 2029 and launch/available groups in two other charts | Preserve explicit time status; exclude announcement rows from historical analyses. |
+| AFF-08 | Potential source-specific rights and publication date uncertainty | Keep private; retain credits/terms and retrieval date. No inferred exact publication times or public license for workbook/report data. |

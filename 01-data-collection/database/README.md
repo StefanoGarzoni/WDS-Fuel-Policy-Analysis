@@ -90,3 +90,6 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 ## Integrated database build and restore
 
 [Build/restore contract](BUILD_RESTORE.md) · [Schema initializer](initialize_schema.py). The bootstrap candidate is offline-tested; real unified SQL build, source-scoped adapters, integrated checks and backup/restore remain pending. No downloadable database yet.
+
+
+**Affordability S06 candidate (2026-11-30):** reuse the existing annual IEA fact (043) under the distinct affordability source ID. Candidate 045 isolates previously certified trend views and introduces two chart-native tables linked through shared provenance. [Candidate contract](../electric-mobility/vehicle-affordability/processed/sql_candidate_manifest.json). Canonical migration count remains 44 pending real SQL joint regression; no active DDL added at this checkpoint.

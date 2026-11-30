@@ -1,0 +1,29 @@
+{
+  "annual_positions": 48589,
+  "chart_documents": 33,
+  "chart_positions": 1551,
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "043_iea_ev_observations.sql": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad",
+    "045_iea_affordability.sql": "e26eb2309e6eec2375824e66cdfec498dfadfa82c298e06ede9e86c9728dfd5e"
+  },
+  "double_replay_byte_identical": true,
+  "exports": {
+    "affordability_annual.csv": "42089ced00eb5808c8bb29edd5b2b8f0a07dd732366264eec32e790bd6cf9523",
+    "affordability_chart_cells.csv": "090398098d74b023fbb206064947781f1060b6b9f9955e3f7403d2721785f8a6",
+    "affordability_charts.csv": "a7249b63a7a222e1a057892373bc9f79d8cd6a7f834ee35abbfd8b14d503f86f",
+    "affordability_qa.json": "72208277395ecefc020899df902c737b3705f5fa8cd58155de4d2f0dff8f2f17",
+    "affordability_snapshots.csv": "b1d30c79d7eda2b76f2ff66043870df72e245a062ba7c305340d16bb60ba7852"
+  },
+  "input_sha256": {
+    "EV data by country 2026.xlsx": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+    "WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8",
+    "WDS_IEA_EV_20261129_185436_013878.zip": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7"
+  },
+  "normalizer_sha256": "473ce8d6caf299b98410eb619ae3fb4f0127cf07339fb281277a1bbfe6928cc9",
+  "pymupdf_version": "1.26.7",
+  "runner_sha256": "1ad769969d2d873e7d6ac56eafc4665c6eb9f3514252ed7e335ea1088d6cea24",
+  "scope": "all frozen annual price/sample-sales data and native embedded chart positions; PDF-only extraction pending",
+  "snapshots": 35,
+  "stage": "S06 normalized candidate; SQL and independent review pending"
+}

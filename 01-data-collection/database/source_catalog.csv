@@ -30,7 +30,7 @@ ELECTRIC_MOBILITY__EUROSTAT_CHARGING,electric-mobility,eurostat-charging,wds.eur
 ELECTRIC_MOBILITY__ELECTRICITY_PRICES,electric-mobility,electricity-prices,wds.electricity_prices,ddl_defined,https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en
 ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS,electric-mobility,public-charging-costs,wds.mimit_charging_reports + wds.mimit_charging_observations,ddl_defined,https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture
 ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS,electric-mobility,global-ev-trends,wds.iea_ev_observations,ddl_defined,https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer
-ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,electric-mobility,vehicle-affordability,wds.vehicle_prices,candidate,https://www.iea.org/reports/global-ev-outlook-2026
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,electric-mobility,vehicle-affordability,wds.iea_ev_observations + wds.iea_chart_documents + wds.iea_chart_observations,candidate,https://www.iea.org/reports/global-ev-outlook-2026
 SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION,socioeconomic-demand,fuel-consumption,wds.fuel_demand,candidate,https://sisen.mase.gov.it/dgsaie/consumi-petroliferi
 SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS,socioeconomic-demand,economic-controls,wds.macro_controls,candidate,https://esploradati.istat.it/
 SOCIOECONOMIC_DEMAND__REGIONAL_INCOME,socioeconomic-demand,regional-income,wds.macro_controls,candidate,https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_2hhinc
