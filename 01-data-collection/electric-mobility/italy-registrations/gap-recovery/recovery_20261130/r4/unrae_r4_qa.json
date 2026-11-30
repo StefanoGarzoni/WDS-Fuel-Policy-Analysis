@@ -1,0 +1,7062 @@
+{
+  "checks": [
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "-0.018143991692827212690211333",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.020580664678500061236089725",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.01062953840549596522208812",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.00802799902440964745807421",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.031553543894761854417215611",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.032508617540318992922782861",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.030434022562097058678828747",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.001444438977974896343525042",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.016627744240405560865009489",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "-0.040232948365938498030500807",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "0.012877164591094702397837790",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.030691423493094976651778097",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.019166791406849439820625362",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0000144454365505134933985402",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.037334649473107935673842978",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.035601825149505034443992007",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "0.0270689685853625856912717113",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "-0.027414507614733926573217951",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.000891429983073716737550494",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.012202939541660953042910274",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTALE",
+      "residual": "0.0",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.023511785168941803193993180",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.047507126001058332489659340",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.02833899203745703785887021",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03426481900322613976877418",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.047472787599766624117664863",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.046497535254265946221262463",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.010019507134350821564516011",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.047923257326134445800121280",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.009893216965466422992743012",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.011996835439735062012647804",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.004453450591841655090067852",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.037708261360113807272852519",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.013864259986577755604517639",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0080598177037942367846731746",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.008650876568581302166450443",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049988049401374162283910737",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0471820070952113064143924869",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.003096196578475771596401670",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.047396909126395584645202904",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.008337969191461114630768251",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTALE",
+      "residual": "0.0",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTALE",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "-0.018143991692827212690211333",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.020580664678500061236089725",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.01062953840549596522208812",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.00802799902440964745807421",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.031553543894761854417215611",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.032508617540318992922782861",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.030434022562097058678828747",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.001444438977974896343525042",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.016627744240405560865009489",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "-0.040232948365938498030500807",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "0.012877164591094702397837790",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.030691423493094976651778097",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.019166791406849439820625362",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0000144454365505134933985402",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.037334649473107935673842978",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.035601825149505034443992007",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "0.0270689685853625856912717113",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "-0.027414507614733926573217951",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.000891429983073716737550494",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.012202939541660953042910274",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTALE",
+      "residual": "0.0",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.023511785168941803193993180",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.047507126001058332489659340",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.02833899203745703785887021",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03426481900322613976877418",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.047472787599766624117664863",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.046497535254265946221262463",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.010019507134350821564516011",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.047923257326134445800121280",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.009893216965466422992743012",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.011996835439735062012647804",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.004453450591841655090067852",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.037708261360113807272852519",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.013864259986577755604517639",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0080598177037942367846731746",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.008650876568581302166450443",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049988049401374162283910737",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0471820070952113064143924869",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.003096196578475771596401670",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.047396909126395584645202904",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.008337969191461114630768251",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTALE",
+      "residual": "0.0",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTALE",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "-0.017953441634567074191927650",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.020499078881259420532574108",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.01117275163289231284541953",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.00752805225255401105342489",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.031797437615139842572433428",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.032588762351364930497404120",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.030405292245854965667392397",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.001367023949087255066153073",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.016603165298944900351699883",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "-0.040280103835203483503600737",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "0.012814017752470272986099481",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.030872131971194104840060291",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.019129961480489030313180372",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0000230279685144866856472953",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.037273907218221403450008374",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.035676603583989281527382348",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "0.0269845921956121252721487188",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "-0.027449338469268129291575950",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.000841567576620331602746609",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.012129459052085077876402613",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.023750041734833561483756803",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.046445861573904043270675437",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.03522712096424159460452072",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03198348969984307702580882",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.047922439985309338586357718",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.046615304998163667323294715",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.010305999799672798904877967",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.049371890754899669460118193",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.007799823044305699308871156",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.012167373376514974458281860",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.004270308170011017996060232",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.036689509532235985442890054",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.013722413275015859236753364",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0080719341591265734032252679",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.009246352375546726319655437",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049705352075055924676972388",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0473452472371540182297752997",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.002293329104203532436312644",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.048452055023204567460184969",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.008330690127207772695402491",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.029453362613946122321352313",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.042987925366285121173386297",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "0.03429841615432832407095096",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.04822137648797675694533916",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "0.042947102362957033065185072",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.002726455477592948332843554",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "-0.007854809080078229613469854",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.023643612285697327830431088",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.04527792213808308494514228",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.031054145489130513457838668",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.038099443098958144840594858",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.047094256261336707262875532",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.018760051940757425950401499",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0097607511432612368211909026",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "-0.014055562713253144601736860",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.004502545647211079536818151",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "0.0104134849092411988065785836",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "-0.041316353666180747466295689",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.038013743744453789663094413",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.011883836841168116944875917",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.023990843778756648589320107",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.046272929677800336785348377",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.03546742008651251885810152",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03145938230979661420132419",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.048621871850462297360178784",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.046639971454624747254489950",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.010384423573305066178112291",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.049033359277351289654179456",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.007552839200646026913614767",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.012171639501958321248150706",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.004438931050816193240505220",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.036428531186031128648247109",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.013812581248943633317127016",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0080803443807552421870598472",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.009242817228219023155557689",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049526017398489682557899327",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0473256447227572161581847812",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.002202459325970240194308870",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.048296563078393362782923689",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.008404818492729067246477213",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.029595982843999380461671856",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.042731498168164125546257656",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "0.03275432555002120616006381",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.04713948442251934971635856",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "0.043153884346090322319157775",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.002595981396479922181353923",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "-0.007781864607714989208742439",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.023938642545202413883448628",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.04572337613648371468233462",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.031008472331389314700862866",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.038226962365941604170014055",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.047402064452251399389436292",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.018802119747494705697581340",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0098179454777320844135447291",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "-0.013851892704067674429713521",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.004639734119625903071202035",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "0.0103765432366824591039565049",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "-0.041487065689880536219108125",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.038532099467747095190327096",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.011926402320663195515005710",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.036292676435261054149366066",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "0.017042312359505858481370228",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.04519409713671481910082377",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.01018362588583764176317618",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "0.044784987800118123118313131",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.007023112208044856602512963",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "-0.001644943308448821203991491",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.046832592377148870113273348",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.00189984778443697047813796",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.035149722081408916580520935",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "0.017603362873259107381597351",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.045169608197552340820180532",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.001290711146445914085667385",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0208806277400001783508174298",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.017138210222108504521536204",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.022936463893219993675405628",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0187950893160314748034882676",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.018138140939675579863095169",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.020781986018667842867442127",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.036437346386783930042577828",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.024003169616750767234008590",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.046266753818955205427786104",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.03549276950741046589088610",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03148724197958111605356631",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.048609588873163685456748764",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.046642715437170798836276984",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.010387224295248026684041480",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.047376171847898042255644510",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.007590595690761005367377674",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.012173654934320178241384365",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.002766320057215859977641578",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.036415484798515976673373498",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.013810212154614280698880670",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0080806447321814694272310560",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.009248280211648602389941110",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049530791345214353418527651",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0473249446647306060509632223",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.002204803356997648870524077",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.048291010046683509385477250",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.008407465814201823625121352",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.029583374948072043435654929",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.042680799755667203677729674",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "0.03217535799531309481936308",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.04672734457437892716479871",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "0.042992584615429152897616163",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.002678107463006306623184693",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "-0.007712115751214788503041856",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.025762201079522508869367355",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.04564188744190220608776585",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.031056030084199281765796593",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.036484618468838159919289119",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.047616380140143965283899366",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.018857049391990574080748515",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0098106565575419657499844397",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "-0.013791775769655545761014155",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.004676628149511985768483096",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "0.0104659258519441682190773542",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "-0.041502415102314358459950699",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.038543498619838143997128221",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.011981570822495407904050163",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.036297842947480191978840348",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "0.017242084165312521221042494",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.04664067896361058503884780",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.00951614994214157787839648",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "0.044863015812806226073810473",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.007012084076141271952418221",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "-0.001757359543278579899840109",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.047719925452835611430107918",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.00182622718502142510746850",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.035208719027566948745051853",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "0.018802649620782114168008237",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.045417455203451064533233096",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.001433873688239478307035817",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0208703251115155065372814704",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.017191462333035409903084571",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.022854728374085737470239096",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0187708909373887502923788077",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.018015473269546166356510770",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.021006002596941151777011515",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.036498203885259923902627740",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.006932858627037601842119653",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "0.026099530356698036976056090",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "0.01413061308804141123863105",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03936801686584484151816906",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.038344279525860759570577121",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.041833492311337663205604127",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.043090532404172716944219985",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.014527349279738506497846202",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.03868451270710176009915367",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.043435018500179229979403741",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.029836019757826882066673552",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.001486697490172729095405029",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.034599284295200889466745244",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0221388515915014611800015797",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "-0.024719763294915336618203690",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049199540685205324649286422",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0042741793393400691402429022",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.036294374608883731385903410",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "0.002830618556074681183282400",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.038624364341132368934280316",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.023999061008372675343644853",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "-0.046268812436422441899893059",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "-0.03550170844309971569420173",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03149534416651451524557239",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.048665849396176217428727927",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.046641800777276402618743316",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.010386290722241060017214847",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.047372127598528913117191372",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.007543232739508072719684916",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.012172983124233808915203839",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.002767416990531834424476382",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.036419833589817157463679282",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.013811001851900153890294478",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0080805446151438483006859855",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.009246459219071963274994131",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.049529200031299720910821879",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0473251780171626802994339967",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.002256188215655077075562743",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "-0.048292861055322256709877670",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "0.008406583374631576201778867",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.006985440701483117942393144",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "0.026137627937813697785385718",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "0.01416119803790080599778394",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.03926795686055015633152155",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.038222962089321231848342096",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "-0.041671065112439462830158731",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.043026596483926750119422549",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "0.014276101896103521313412614",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "0.03875533224530340921949675",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.043518868003338515272036593",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "-0.029822829338531979801830715",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "-0.001421071377851426957067878",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "-0.034665423203896250853425054",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "-0.0221373332735904152107494724",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "-0.024843459631381132224494647",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "0.048990509229901128001986705",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0042707326279112331621799988",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.036305062528811401986553287",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "0.002856572189317206795807566",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.038690475738426265214508720",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "PIEMONTE",
+      "residual": "0.03208215202504065019889391",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "VALLE D'AOSTA",
+      "residual": "0.023348759235271923815749742",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "LOMBARDIA",
+      "residual": "0.01784982632294292756763382",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "TRENTINO ALTO ADIGE",
+      "residual": "-0.02346718266510811644183239",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "VENETO",
+      "residual": "-0.019454767037811866985271445",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "FRIULI VENEZIA GIULIA",
+      "residual": "0.030081147181490449836665043",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "LIGURIA",
+      "residual": "0.011263568420333590183431828",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "EMILIA ROMAGNA",
+      "residual": "-0.040096002778322192167710559",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "TOSCANA",
+      "residual": "-0.03361629404250347769074950",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "UMBRIA",
+      "residual": "0.043126748820394110620889893",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "MARCHE",
+      "residual": "0.035522815502680327601979810",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "LAZIO",
+      "residual": "0.01069571051823497379043713",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "ABRUZZO",
+      "residual": "0.034459749759482333203312281",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "MOLISE",
+      "residual": "0.0481132370581704824972724307",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "CAMPANIA",
+      "residual": "0.045040484214571763640878874",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "PUGLIA",
+      "residual": "-0.019615644150042166401836553",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "BASILICATA",
+      "residual": "-0.0467531870585854433026283617",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "CALABRIA",
+      "residual": "0.028421303960066725697501234",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "SICILIA",
+      "residual": "0.027953547372244740052591494",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "SARDEGNA",
+      "residual": "-0.004955972658551735717208680",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_share",
+      "label": "TOTAL",
+      "residual": "0.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_change",
+      "label": "TOTAL",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "year": 2023
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_change",
+      "label": "Totale",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "year": 2019
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "year": 2024
+    },
+    {
+      "kind": "region_sum",
+      "residual": "0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "LOMBARDIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "TRENTINO ALTO ADIGE",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "LAZIO",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "PIEMONTE",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "TOSCANA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "EMILIA ROMAGNA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "VENETO",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "SICILIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "CAMPANIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "PUGLIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "MARCHE",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "LIGURIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "CALABRIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "FRIULI VENEZIA GIULIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "ABRUZZO",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "SARDEGNA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "UMBRIA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "BASILICATA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "VALLE D'AOSTA",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "MOLISE",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "kind": "region_change",
+      "label": "Totale",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 1,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 1,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 2,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 2,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 3,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 3,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 4,
+      "complete": false,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 4,
+      "complete": false,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 5,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 5,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 6,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 6,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 7,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 7,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 8,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 8,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 9,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 9,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 10,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 10,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 11,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 11,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 4,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 6,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 7,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 8,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 9,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 10,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "kind": "co2_share",
+      "row": 11,
+      "within_rounding": true
+    },
+    {
+      "column": 12,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 5
+    },
+    {
+      "column": 12,
+      "complete": true,
+      "kind": "co2_column_sum",
+      "residual_of_present": "0",
+      "total_row": 11
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 1
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 1
+    },
+    {
+      "complete": false,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 2
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 2
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 3
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 3
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 4
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 4
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 5
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 5
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 6
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 6
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 7
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 7
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 8
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 8
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 9
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 9
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 10
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 10
+    },
+    {
+      "complete": true,
+      "first_column": 1,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 11
+    },
+    {
+      "complete": true,
+      "first_column": 7,
+      "kind": "co2_row_sum",
+      "residual_of_present": "0",
+      "row": 11
+    }
+  ],
+  "documents": 9,
+  "existing_r3_snapshots": 4,
+  "new_snapshots": 5,
+  "page_inventory": {
+    "original_pages": 3715,
+    "selected_new_pages": [
+      {
+        "page": 32,
+        "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+      },
+      {
+        "page": 3,
+        "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c"
+      },
+      {
+        "page": 40,
+        "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+      },
+      {
+        "page": 40,
+        "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+      },
+      {
+        "page": 35,
+        "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+      },
+      {
+        "page": 45,
+        "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+      },
+      {
+        "page": 45,
+        "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+      },
+      {
+        "page": 32,
+        "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+      },
+      {
+        "page": 47,
+        "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+      }
+    ],
+    "textless_pages": [
+      {
+        "page": 1,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 17,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 21,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 22,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 23,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 28,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 35,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 38,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 40,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 41,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 44,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 45,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 53,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 54,
+        "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+      },
+      {
+        "page": 1,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 17,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 21,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 22,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 23,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 28,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 35,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 38,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 40,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 41,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 44,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 45,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 53,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 54,
+        "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+      },
+      {
+        "page": 2,
+        "sha256": "3072c7834c377249f2e883b4f5e76f5a30815136e4c06ac3cc7813e5f8716134"
+      },
+      {
+        "page": 2,
+        "sha256": "65324173edd7b57adacf8f21a1ade14627e799e293d07d6aefa6f457176918be"
+      },
+      {
+        "page": 123,
+        "sha256": "65324173edd7b57adacf8f21a1ade14627e799e293d07d6aefa6f457176918be"
+      },
+      {
+        "page": 1,
+        "sha256": "814d97e194683a029c5f4f2ce208d8efa17156e9cf67f2ef400dbb3b821bfd9c"
+      },
+      {
+        "page": 2,
+        "sha256": "81c153ba9bcfc5347327c5918677c3ed14cff178abe25db579b0a98590a54539"
+      },
+      {
+        "page": 129,
+        "sha256": "81c153ba9bcfc5347327c5918677c3ed14cff178abe25db579b0a98590a54539"
+      },
+      {
+        "page": 2,
+        "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1"
+      },
+      {
+        "page": 4,
+        "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1"
+      },
+      {
+        "page": 135,
+        "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1"
+      },
+      {
+        "page": 2,
+        "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+      },
+      {
+        "page": 4,
+        "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+      },
+      {
+        "page": 130,
+        "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+      },
+      {
+        "page": 131,
+        "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+      },
+      {
+        "page": 2,
+        "sha256": "ba984017a49acbd3d62953cda9ed0c55c3e7e5eea95db1044b5e9e2f64e298d9"
+      },
+      {
+        "page": 131,
+        "sha256": "ba984017a49acbd3d62953cda9ed0c55c3e7e5eea95db1044b5e9e2f64e298d9"
+      }
+    ]
+  },
+  "positions": 1635,
+  "regional_count_revision_groups": [
+    {
+      "label": "ABRUZZO",
+      "values": [
+        "30204",
+        "30206"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "ABRUZZO",
+      "values": [
+        "29009",
+        "29016",
+        "29018",
+        "29019"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "ABRUZZO",
+      "values": [
+        "21846",
+        "21847"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "ABRUZZO",
+      "values": [
+        "23305",
+        "23306"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "ABRUZZO",
+      "values": [
+        "18890",
+        "18891"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "ABRUZZO",
+      "values": [
+        "21390",
+        "21392"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "BASILICATA",
+      "values": [
+        "9036",
+        "9038"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "BASILICATA",
+      "values": [
+        "8569",
+        "8575"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "BASILICATA",
+      "values": [
+        "6764",
+        "6765"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "BASILICATA",
+      "values": [
+        "6998",
+        "7000"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "BASILICATA",
+      "values": [
+        "7456",
+        "7457"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "CALABRIA",
+      "values": [
+        "31094",
+        "31096"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "CALABRIA",
+      "values": [
+        "28684",
+        "28709",
+        "28710",
+        "28711",
+        "28712"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "CALABRIA",
+      "values": [
+        "22676",
+        "22680",
+        "22681"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "CALABRIA",
+      "values": [
+        "25976",
+        "25979"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "CALABRIA",
+      "values": [
+        "23049",
+        "23051"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "CALABRIA",
+      "values": [
+        "24859",
+        "24861"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "66159",
+        "66163"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "66902",
+        "66913",
+        "66916"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "52694",
+        "52695",
+        "52696"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "59520",
+        "59522"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "54312",
+        "54314"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "61951",
+        "61974"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "CAMPANIA",
+      "values": [
+        "61909",
+        "61917"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "150968",
+        "150973"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "148547",
+        "148569",
+        "148573",
+        "148582",
+        "148611",
+        "148614"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "109471",
+        "109483",
+        "109512"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "108560",
+        "108578"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "101198",
+        "101202"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "136904",
+        "136906"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "EMILIA ROMAGNA",
+      "values": [
+        "132757",
+        "132766"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "FRIULI VENEZIA GIULIA",
+      "values": [
+        "33601",
+        "33609",
+        "33610",
+        "33611"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "FRIULI VENEZIA GIULIA",
+      "values": [
+        "24906",
+        "24908"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "FRIULI VENEZIA GIULIA",
+      "values": [
+        "24885",
+        "24886"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "FRIULI VENEZIA GIULIA",
+      "values": [
+        "20300",
+        "20302"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "FRIULI VENEZIA GIULIA",
+      "values": [
+        "23024",
+        "23025"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "FRIULI VENEZIA GIULIA",
+      "values": [
+        "23696",
+        "23697"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "LAZIO",
+      "values": [
+        "150354",
+        "150357"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "LAZIO",
+      "values": [
+        "159721",
+        "159769",
+        "159803",
+        "159805"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "LAZIO",
+      "values": [
+        "114020",
+        "114024",
+        "114025"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "LAZIO",
+      "values": [
+        "120339",
+        "120341"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "LAZIO",
+      "values": [
+        "161173",
+        "161175"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "LAZIO",
+      "values": [
+        "151251",
+        "151264"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "33810",
+        "33812"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "34300",
+        "34306"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "27740",
+        "27741"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "29180",
+        "29183"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "23134",
+        "23135"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "28017",
+        "28019"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "LIGURIA",
+      "values": [
+        "28071",
+        "28073"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "LOMBARDIA",
+      "values": [
+        "317369",
+        "317393"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "LOMBARDIA",
+      "values": [
+        "328217",
+        "328459",
+        "328470",
+        "328477",
+        "328478",
+        "328479"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "LOMBARDIA",
+      "values": [
+        "230249",
+        "230287",
+        "230303"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "LOMBARDIA",
+      "values": [
+        "233907",
+        "233939"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "LOMBARDIA",
+      "values": [
+        "205226",
+        "205227"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "LOMBARDIA",
+      "values": [
+        "248642",
+        "248643"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "MARCHE",
+      "values": [
+        "41788",
+        "41791"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "MARCHE",
+      "values": [
+        "40309",
+        "40326",
+        "40336",
+        "40341"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "MARCHE",
+      "values": [
+        "30902",
+        "30921",
+        "30925"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "MARCHE",
+      "values": [
+        "31799",
+        "31815"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "MARCHE",
+      "values": [
+        "27639",
+        "27641"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "MARCHE",
+      "values": [
+        "29091",
+        "29092"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "MOLISE",
+      "values": [
+        "3678",
+        "3679"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "MOLISE",
+      "values": [
+        "2898",
+        "2899"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "MOLISE",
+      "values": [
+        "5510",
+        "5512"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "PIEMONTE",
+      "values": [
+        "178036",
+        "178040"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "PIEMONTE",
+      "values": [
+        "150931",
+        "150972",
+        "150977",
+        "150978",
+        "150979"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "PIEMONTE",
+      "values": [
+        "110119",
+        "110125",
+        "110129"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "PIEMONTE",
+      "values": [
+        "108806",
+        "108811"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "PIEMONTE",
+      "values": [
+        "160832",
+        "160838"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "PIEMONTE",
+      "values": [
+        "162889",
+        "162890"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "59910",
+        "59914"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "58445",
+        "58470",
+        "58475",
+        "58476"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "42891",
+        "42896",
+        "42898"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "46984",
+        "46985"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "36221",
+        "36224"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "41033",
+        "41034"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "PUGLIA",
+      "values": [
+        "42433",
+        "42438"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "SARDEGNA",
+      "values": [
+        "32416",
+        "32426",
+        "32427"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "SARDEGNA",
+      "values": [
+        "21941",
+        "21942"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "SARDEGNA",
+      "values": [
+        "23856",
+        "23858"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "SARDEGNA",
+      "values": [
+        "18943",
+        "18944"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "SARDEGNA",
+      "values": [
+        "20439",
+        "20441"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "SARDEGNA",
+      "values": [
+        "21718",
+        "21720"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "SICILIA",
+      "values": [
+        "68800",
+        "68802"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "SICILIA",
+      "values": [
+        "67976",
+        "68019"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "SICILIA",
+      "values": [
+        "53025",
+        "53036",
+        "53038"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "SICILIA",
+      "values": [
+        "58615",
+        "58621"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "SICILIA",
+      "values": [
+        "59430",
+        "59434"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "TOSCANA",
+      "values": [
+        "175461",
+        "175469"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "TOSCANA",
+      "values": [
+        "176482",
+        "176501",
+        "176504",
+        "176505"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "TOSCANA",
+      "values": [
+        "140295",
+        "140299",
+        "140305"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "TOSCANA",
+      "values": [
+        "151639",
+        "151645"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "TOSCANA",
+      "values": [
+        "172831",
+        "172832"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "TOSCANA",
+      "values": [
+        "179781",
+        "179782"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1910638",
+        "1910720"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1916222",
+        "1916780",
+        "1916864",
+        "1916935",
+        "1916948",
+        "1916950",
+        "1916951"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1381574",
+        "1381674",
+        "1381722"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1457801",
+        "1457869"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1316744",
+        "1316753"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1566014",
+        "1566413"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "TOTAL",
+      "values": [
+        "1558606",
+        "1558680"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "TRENTINO ALTO ADIGE",
+      "values": [
+        "292481",
+        "292484"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "TRENTINO ALTO ADIGE",
+      "values": [
+        "297671",
+        "297714",
+        "297727",
+        "297730",
+        "297731"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "TRENTINO ALTO ADIGE",
+      "values": [
+        "192704",
+        "192705"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "TRENTINO ALTO ADIGE",
+      "values": [
+        "218099",
+        "218103"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "TRENTINO ALTO ADIGE",
+      "values": [
+        "227085",
+        "227107"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "UMBRIA",
+      "values": [
+        "25607",
+        "25609"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "UMBRIA",
+      "values": [
+        "24681",
+        "24686",
+        "24687"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "UMBRIA",
+      "values": [
+        "18913",
+        "18915"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "UMBRIA",
+      "values": [
+        "15228",
+        "15229"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "UMBRIA",
+      "values": [
+        "16555",
+        "16556"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "UMBRIA",
+      "values": [
+        "18337",
+        "18339"
+      ],
+      "year": 2024
+    },
+    {
+      "label": "VALLE D'AOSTA",
+      "values": [
+        "59623",
+        "59624"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "VALLE D'AOSTA",
+      "values": [
+        "75643",
+        "75647",
+        "75648"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "VALLE D'AOSTA",
+      "values": [
+        "48949",
+        "48950"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "VALLE D'AOSTA",
+      "values": [
+        "39973",
+        "40361"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "147722",
+        "147733"
+      ],
+      "year": 2018
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "150375",
+        "150434",
+        "150452",
+        "150454",
+        "150455"
+      ],
+      "year": 2019
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "108551",
+        "108556",
+        "108562"
+      ],
+      "year": 2020
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "110140",
+        "110144"
+      ],
+      "year": 2021
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "87409",
+        "87410"
+      ],
+      "year": 2022
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "103660",
+        "103688"
+      ],
+      "year": 2023
+    },
+    {
+      "label": "VENETO",
+      "values": [
+        "106028",
+        "106033"
+      ],
+      "year": 2024
+    }
+  ],
+  "scope": "8 regional tables all fuels and 3 CO2/channel tables, not territory-specific EV counts; source vintages kept; no inferred values or dates; remaining tables not exhaustively extracted",
+  "states": {
+    "blank": 1,
+    "numeric": 1634
+  },
+  "tables": [
+    {
+      "page": 32,
+      "positions": 105,
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 32,
+      "positions": 105,
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 35,
+      "positions": 147,
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 40,
+      "positions": 189,
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 40,
+      "positions": 252,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 45,
+      "positions": 189,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 45,
+      "positions": 126,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 47,
+      "positions": 126,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "book_regional_market"
+    },
+    {
+      "page": 3,
+      "positions": 132,
+      "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c",
+      "table": "co2_channel_count"
+    },
+    {
+      "page": 3,
+      "positions": 132,
+      "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c",
+      "table": "co2_channel_share_pct"
+    },
+    {
+      "page": 3,
+      "positions": 132,
+      "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c",
+      "table": "co2_channel_change_pct"
+    }
+  ]
+}

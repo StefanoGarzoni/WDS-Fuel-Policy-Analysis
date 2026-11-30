@@ -1,0 +1,81 @@
+{
+  "baseline": {
+    "wds.source_snapshots": {
+      "exact_readback_twice": true,
+      "first_load": 199,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "exact_readback_twice": true,
+      "first_load": 50755,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "exact_readback_twice": true,
+      "first_load": 199,
+      "second_load": 0
+    }
+  },
+  "baseline_normalization_mode": "previously certified export hashes verified; full baseline PDF normalization not rerun",
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "unrae_registration_observations.sql": "ef2289d8d6f7bd9a85b7860560fdc3e646e40a51e29ab6fd590780e39ad84a1a",
+    "unrae_registration_views.sql": "4e870c380c98cd1f8596c48e1e0b6306b3b85f09c602165b730a9f21dae3eff9"
+  },
+  "ember_pairs": 40,
+  "exports": {
+    "unrae_r4_cells.csv": "3e4fb0040dcd1723fca0dbfd5a96b8152b76aa15070125b479fe66401c1bbc9d",
+    "unrae_r4_qa.json": "3e8eec9ca0f02b16a4b7f384518383aab40067e635e60fe277fe81b876b6ff2f",
+    "unrae_r4_snapshots.csv": "2fb6ba46d1051435a904d6259c0cb7be534b732c08b458705bc1a032e5ae9b2f"
+  },
+  "extension": {
+    "wds.source_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 5,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 53320,
+      "exact_readback_twice": true,
+      "first_load": 1635,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 5,
+      "second_load": 0
+    }
+  },
+  "lineage_rows": 53320,
+  "mase_pairs": 80,
+  "negative_count_rollback": true,
+  "no_schema_change": true,
+  "persistent_database": false,
+  "r3": {
+    "wds.source_snapshots": {
+      "combined": 206,
+      "exact_readback_twice": true,
+      "first_load": 7,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 51685,
+      "exact_readback_twice": true,
+      "first_load": 930,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 206,
+      "exact_readback_twice": true,
+      "first_load": 7,
+      "second_load": 0
+    }
+  },
+  "runner_sha256": "d5a13e2ae65db6efd9ada14d35e4a8cd47f49fadb612b9b51a77104487d2414d",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "view_full_regression": true,
+  "view_rows": 464
+}
