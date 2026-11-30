@@ -1,0 +1,90 @@
+{
+  "base_commit": "f9ed9f20aa54c16320740bf6634b90a325b1db45",
+  "items": [
+    {
+      "bytes": 4951,
+      "git_blob": "50ba2c7f701d647d3719d3238a3c30b3175751f2",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/sql_integration_evidence.json",
+      "sha256": "e58c8ca8c98e0eb6fa8490c05d4f624061ab143beec61491e16a49583a8d0c26"
+    },
+    {
+      "bytes": 98047,
+      "git_blob": "8ad5328da63897c0742cd26ad4225d63db626b6d",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/unrae_r8_europe_cells.csv",
+      "sha256": "c481e037aaa3c032a0035b4b1add1f355cb7080ad4f91c1d8918d3a76eb232bd"
+    },
+    {
+      "bytes": 22236,
+      "git_blob": "9a433c7a308e7a44b7955f864d07288c2ae40ef0",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/unrae_r8_qa.json",
+      "sha256": "4d72c6219a4579a8317b2b9a8728d4f2655a9b33bb8aadaf91c742fab60c9c95"
+    },
+    {
+      "bytes": 14208,
+      "git_blob": "17dc482a6b126794916e8ee507f36d7507229a7f",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/unrae_r8_residual_review.json",
+      "sha256": "7e4065375d88a7d4a21aaa6a2dd383ea5117d0fd48e0cbcb6b2e3f2cebb4be15"
+    },
+    {
+      "bytes": 7151,
+      "git_blob": "cdb7f761a6eff454f9d6eb2dde80f257da891e94",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/replay/history/run_unrae_r8_handoff.py",
+      "sha256": "a1b5ea01fc8688880a8a9e01d5a24d327fa39425f71ede7355ea2ed5ea015918"
+    },
+    {
+      "bytes": 19661,
+      "git_blob": "d577bdca324d663117ab9ed58a68048abda82708",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/replay/history/WDS_UNRAE_R8_SQL_HANDOFF.zip",
+      "sha256": "f8a537eb1e6b422b18afff023ec37e3358bdd9ed412b3b120fc3af80df0b5fbe"
+    },
+    {
+      "bytes": 11766,
+      "git_blob": "4aa10d5c39e6219df726cd3b4e5dc92e066a2261",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r8.py",
+      "sha256": "27ea90b68083ae389e5ba629307b3ea2790198d2aa9e50c32286dd05d252b4a8"
+    },
+    {
+      "bytes": 20297,
+      "git_blob": "b78d6f5d9c1ba07099308d4446c7d984df9ed30e",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r8_sql.py",
+      "sha256": "3e0c981865ff9876074f748e40026c89884c4dd03bf1e5275f3bcc4c52796a0f"
+    },
+    {
+      "bytes": 4183,
+      "git_blob": "b245161faca2c492a34d2adc8ebe81687d99a1fb",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/profile_unrae_r8_residual.py",
+      "sha256": "2a0a70c277720e3e63316a1993a969389acd10b64d98792259e5b56fee00a232"
+    },
+    {
+      "bytes": 2666,
+      "git_blob": "e57670f0bffe7dc07e1314d485871949eb12e3a6",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/test_unrae_r8_offline.py",
+      "sha256": "ff63bf6fb481df3f9e8c266fadf79de6f170a94d419737bdb3eb74912c4db46e"
+    },
+    {
+      "bytes": 3357,
+      "git_blob": "0acd6d04b0f9a4607cc1e51cccf820112e36f76d",
+      "path": "01-data-collection/database/schema/047_unrae_european_market_observations.sql",
+      "sha256": "74e682f5d430a139947fcff6255a8b39c5ccc4b24db04fe2eccebf3d3a919cf3"
+    },
+    {
+      "bytes": 271,
+      "git_blob": "0a3a79309c5ddd4317c38a6031f349f526268c84",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/fresh_release_retrieval.json",
+      "sha256": "6c3a0cf0997b6190a1ab6e87625cf0ab1180468b16b0329f80a130413630b96e"
+    },
+    {
+      "bytes": 3684,
+      "git_blob": "a6ff146475ef7822c410ae38861b6b057d299c0c",
+      "path": "01-data-collection/electric-mobility/italy-registrations/.gitattributes",
+      "sha256": "cdc0ea3edefcee90064be329a7d0d6e9e05004ccc73c9fb381dade83b0c83ae4"
+    },
+    {
+      "bytes": 2518,
+      "git_blob": "2fb10b5385f8f48ef3f528f6ae028ea8474786dc",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8_contract.json",
+      "sha256": "4ccfcc2ec55f46e71b49077e48ba7c5c0b93ace3d8b8309a8918ebc13e8db758"
+    }
+  ],
+  "scope": "owner real SQL candidate; independent S09 review pending"
+}

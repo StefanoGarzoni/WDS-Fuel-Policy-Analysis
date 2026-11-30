@@ -1,0 +1,378 @@
+{
+  "archive_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "documents": [
+    {
+      "disposition": "Book 2017; native/raster mixed; market structure and older CO2 candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 65,
+      "published_date": "2018-02-12",
+      "sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "source_url": "https://www.unrae.it/files/Book%20UNRAE%202017_5a81843af099e.pdf"
+    },
+    {
+      "disposition": "Book 2013 variant 1; textless quantitative panels, native tables still open",
+      "native_textless_pages": [
+        1,
+        17,
+        21,
+        22,
+        23,
+        28,
+        35,
+        38,
+        40,
+        41,
+        44,
+        45,
+        53,
+        54
+      ],
+      "normalized_in_r8": false,
+      "pages": 54,
+      "published_date": "2014-01-17",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "source_url": "https://www.unrae.it/files/Book_UNRAE_2013_1.pdf"
+    },
+    {
+      "disposition": "Book 2013 variant 2; retain distinct PDF identity; same topics",
+      "native_textless_pages": [
+        1,
+        17,
+        21,
+        22,
+        23,
+        28,
+        35,
+        38,
+        40,
+        41,
+        44,
+        45,
+        53,
+        54
+      ],
+      "normalized_in_r8": false,
+      "pages": 54,
+      "published_date": "2014-01-17",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "source_url": "https://www.unrae.it/files/Book_UNRAE_2013.pdf"
+    },
+    {
+      "disposition": "Book 2014; native/raster mixed; older market structure candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 63,
+      "published_date": "2015-01-22",
+      "sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "source_url": "https://www.unrae.it/files/Book%20UNRAE%202014_54c1032d542bb.pdf"
+    },
+    {
+      "disposition": "Book 2015; native/raster mixed; older market structure and CO2 candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 61,
+      "published_date": "2016-01-22",
+      "sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "source_url": "https://www.unrae.it/files/Book%20UNRAE%202015_56a215e1281a5.pdf"
+    },
+    {
+      "disposition": "Experian/UNRAE finance; distinct financing and demographic metrics; not registrations or causal effects",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 3,
+      "published_date": "2026-02-19",
+      "sha256": "8a19f7d5cdd5d4998e50bb44ee89a5d7585f6121b5d643c76703314ad3b8e283",
+      "source_url": "https://www.unrae.it/files/Comunicato%20Stampa%20Osservatorio%20Experian%20UNRAE%20anno%202025_69971dc810cb2.pdf"
+    },
+    {
+      "disposition": "Dec 2020 press; monthly and annual CO2 and incentive commentary candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 3,
+      "published_date": "2021-01-04",
+      "sha256": "91cead0d0783c2d5adede75f16ae7a258dc539f25063512de3b4e68995f48614",
+      "source_url": "https://www.unrae.it/files/01%20Analisi%20UNRAE%20struttura%20del%20mercato_Dicembre%202020_5ff34fe7bdd21.pdf"
+    },
+    {
+      "disposition": "Dec 2018 press; fuel, geography, CO2 and fiscal commentary candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 3,
+      "published_date": "2019-01-02",
+      "sha256": "a3c53c4e76dc65f49a92ca02d1b50bbae86e1425e05eaca776844c6b149c7db7",
+      "source_url": "https://www.unrae.it/files/01%20Comunicato%20Stampa%20UNRAE%20Dicembre%202018_5c2ce8d81c919.pdf"
+    },
+    {
+      "disposition": "Book 2016; native/raster mixed; older market structure and CO2 candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 63,
+      "published_date": "2017-01-24",
+      "sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "source_url": "https://www.unrae.it/files/Book%20UNRAE%202016_588726346ff7d.pdf"
+    },
+    {
+      "disposition": "Book 2018; native/raster mixed; older market structure and CO2 candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 74,
+      "published_date": "2019-02-05",
+      "sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "source_url": "https://www.unrae.it/files/Book%20UNRAE%202018_5c59a3fcc0748.pdf"
+    },
+    {
+      "disposition": "Nov 2020 press; channel, CO2, incentives and used market candidate",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 3,
+      "published_date": "2020-12-01",
+      "sha256": "d4a72683fa671f8a3c3424828bca991de1cef048bc258ba3dcc125cf228fcdc6",
+      "source_url": "https://www.unrae.it/files/02%20Analisi%20UNRAE%20struttura%20del%20mercato%20Novembre%202020_5fc6787742cec.pdf"
+    },
+    {
+      "disposition": "Dec 2024 press plus infographic; pages 4–7 structured numeric candidates; distinguish UNRAE/ACEA and estimates",
+      "native_textless_pages": [],
+      "normalized_in_r8": false,
+      "pages": 7,
+      "published_date": "2025-01-02",
+      "sha256": "eac6f7b8801eebafd3b5301e3887a87977ed08a170b7c51a694070ca261e8217",
+      "source_url": "https://www.unrae.it/files/01%20Comunicato%20Stampa%20UNRAE%20Mercato%20Auto%20Dicembre%202024%20e%20infografica_6776c967755b9.pdf"
+    }
+  ],
+  "no_monthly_powertrain_gap_closure": true,
+  "scope": "12 unused identities after R7; R8 uses only existing contributors; 28 panels re-screened visually by reviewer, numeric extraction open",
+  "textless_pages": [
+    {
+      "kind": "context",
+      "native_text_chars": 0,
+      "page": 1,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "cover"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 17,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "buyer sex shares"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 21,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "regional rankings"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 22,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "provincial rankings"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 23,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "private buyers by sex and geographic area"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 28,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "body type counts"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 35,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "used market by counterparty"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 38,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "exports by vehicle age"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 40,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "turnover by sales channel"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 41,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "consumer credit flows"
+    },
+    {
+      "kind": "context",
+      "native_text_chars": 0,
+      "page": 44,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "2014 scenario"
+    },
+    {
+      "kind": "forecast_not_observation",
+      "native_text_chars": 0,
+      "page": 45,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "2014 forecast"
+    },
+    {
+      "kind": "organization_context",
+      "native_text_chars": 0,
+      "page": 53,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "UNRAE business dimensions"
+    },
+    {
+      "kind": "context",
+      "native_text_chars": 0,
+      "page": 54,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "topic": "authors and methodology"
+    },
+    {
+      "kind": "context",
+      "native_text_chars": 0,
+      "page": 1,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "cover"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 17,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "buyer sex shares"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 21,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "regional rankings"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 22,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "provincial rankings"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 23,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "private buyers by sex and geographic area"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 28,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "body type counts"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 35,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "used market by counterparty"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 38,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "exports by vehicle age"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 40,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "turnover by sales channel"
+    },
+    {
+      "kind": "observed_quantitative",
+      "native_text_chars": 0,
+      "page": 41,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "consumer credit flows"
+    },
+    {
+      "kind": "context",
+      "native_text_chars": 0,
+      "page": 44,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "2014 scenario"
+    },
+    {
+      "kind": "forecast_not_observation",
+      "native_text_chars": 0,
+      "page": 45,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "2014 forecast"
+    },
+    {
+      "kind": "organization_context",
+      "native_text_chars": 0,
+      "page": 53,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "UNRAE business dimensions"
+    },
+    {
+      "kind": "context",
+      "native_text_chars": 0,
+      "page": 54,
+      "review_status": "visual_topic_screen_only; not numeric extraction",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "topic": "authors and methodology"
+    }
+  ],
+  "textless_topic_counts": {
+    "context": 6,
+    "forecast_not_observation": 2,
+    "observed_quantitative": 18,
+    "organization_context": 2
+  },
+  "unused_pages": 453
+}

@@ -1,0 +1,792 @@
+{
+  "archive_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "area_kind_counts": {
+    "country": 240,
+    "four_major_markets_ex_it": 15
+  },
+  "checks": [
+    {
+      "area": "Germany",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "value": "42.4"
+    },
+    {
+      "area": "U.K.",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "value": "45.6"
+    },
+    {
+      "area": "France",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "value": "35.6"
+    },
+    {
+      "area": "Italy",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "value": "38.3"
+    },
+    {
+      "area": "Spain",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "value": "33.6"
+    },
+    {
+      "area": "5 MMs ex IT",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "value": "40.3"
+    },
+    {
+      "area": "Germany",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "value": "48.9"
+    },
+    {
+      "area": "U.K.",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "value": "52.6"
+    },
+    {
+      "area": "France",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "value": "43.4"
+    },
+    {
+      "area": "Italy",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "value": "42.9"
+    },
+    {
+      "area": "Spain",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "value": "39.1"
+    },
+    {
+      "area": "5 MMs ex IT",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "value": "47.4"
+    },
+    {
+      "area": "France",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "value": "50.4"
+    },
+    {
+      "area": "Germany",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "value": "48.0"
+    },
+    {
+      "area": "U.K.",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "value": "55.5"
+    },
+    {
+      "area": "Spain",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "value": "43.8"
+    },
+    {
+      "area": "Italy",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "value": "44.8"
+    },
+    {
+      "area": "5 MMs ex IT",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "value": "50.0"
+    },
+    {
+      "area": "France",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "value": "59.7"
+    },
+    {
+      "area": "Germany",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "value": "47.1"
+    },
+    {
+      "area": "U.K.",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "value": "63.5"
+    },
+    {
+      "area": "Spain",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "value": "50.0"
+    },
+    {
+      "area": "Italy",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "value": "47.6"
+    },
+    {
+      "area": "5 MMs ex IT",
+      "kind": "electrified_share_sum_range",
+      "page": 14,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "value": "54.6"
+    },
+    {
+      "area": "France",
+      "kind": "electrified_share_sum_range",
+      "page": 16,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "value": "70.6"
+    },
+    {
+      "area": "Germany",
+      "kind": "electrified_share_sum_range",
+      "page": 16,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "value": "58.6"
+    },
+    {
+      "area": "U.K.",
+      "kind": "electrified_share_sum_range",
+      "page": 16,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "value": "71.4"
+    },
+    {
+      "area": "Spain",
+      "kind": "electrified_share_sum_range",
+      "page": 16,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "value": "61.6"
+    },
+    {
+      "area": "Italy",
+      "kind": "electrified_share_sum_range",
+      "page": 16,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "value": "56.7"
+    },
+    {
+      "area": "5 MMs ex IT",
+      "kind": "electrified_share_sum_range",
+      "page": 16,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "value": "64.9"
+    },
+    {
+      "area": "Germania",
+      "delta": "0",
+      "kind": "private_company_sum",
+      "page": 11,
+      "pass": true,
+      "pdf": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720"
+    },
+    {
+      "area": "Francia",
+      "delta": "0",
+      "kind": "private_company_sum",
+      "page": 11,
+      "pass": true,
+      "pdf": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720"
+    },
+    {
+      "area": "Gran Bretagna",
+      "delta": "0",
+      "kind": "private_company_sum",
+      "page": 11,
+      "pass": true,
+      "pdf": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0",
+      "kind": "private_company_sum",
+      "page": 11,
+      "pass": true,
+      "pdf": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720"
+    },
+    {
+      "area": "Italia",
+      "delta": "0",
+      "kind": "private_company_sum",
+      "page": 11,
+      "pass": true,
+      "pdf": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.1",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.1",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 20,
+      "pass": true,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 24,
+      "pass": true,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 24,
+      "pass": true,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 24,
+      "pass": true,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 24,
+      "pass": true,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 24,
+      "pass": true,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 28,
+      "pass": true,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+    },
+    {
+      "area": "Germania",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 30,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+    },
+    {
+      "area": "UK",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 30,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+    },
+    {
+      "area": "Francia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 30,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+    },
+    {
+      "area": "Spagna",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 30,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+    },
+    {
+      "area": "Italia",
+      "delta": "0.0",
+      "kind": "private_company_sum",
+      "page": 30,
+      "pass": true,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+    },
+    {
+      "area": "U.K.",
+      "calculated": "1.838529",
+      "kind": "co2_yoy_cross_edition",
+      "page": 39,
+      "pass": false,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "reported": "2.3",
+      "within_printed_rounding": false
+    },
+    {
+      "area": "Germany",
+      "calculated": "0.619675",
+      "kind": "co2_yoy_cross_edition",
+      "page": 39,
+      "pass": false,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "reported": "0.8",
+      "within_printed_rounding": false
+    },
+    {
+      "area": "France",
+      "calculated": "-0.803571",
+      "kind": "co2_yoy_cross_edition",
+      "page": 39,
+      "pass": true,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "reported": "-0.9",
+      "within_printed_rounding": true
+    },
+    {
+      "area": "Italy",
+      "calculated": "3.206239",
+      "kind": "co2_yoy_cross_edition",
+      "page": 39,
+      "pass": false,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "reported": "3.8",
+      "within_printed_rounding": false
+    },
+    {
+      "area": "Spain",
+      "calculated": "1.686341",
+      "kind": "co2_yoy_cross_edition",
+      "page": 39,
+      "pass": false,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "reported": "2.0",
+      "within_printed_rounding": false
+    }
+  ],
+  "cross_edition_yoy_mismatches": 4,
+  "documents": 9,
+  "flagged_repeated_totals": 4,
+  "metric_counts": {
+    "company_share_pct": 45,
+    "market_total_count": 5,
+    "market_total_million": 40,
+    "new_car_bev_share_pct": 30,
+    "new_car_co2_unspecified_g_km": 15,
+    "new_car_co2_yoy_pct": 15,
+    "new_car_hev_share_pct": 30,
+    "new_car_phev_share_pct": 30,
+    "private_share_pct": 45
+  },
+  "native_token_matches": 255,
+  "pages": 17,
+  "positions": 255,
+  "scope": "selected international printed native values only; no graph-height inference or aggregate-as-country mapping",
+  "source_snapshots": [
+    "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+    "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+    "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+    "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720",
+    "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+    "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+    "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+    "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+    "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+  ],
+  "tables": [
+    {
+      "page": 14,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "positions": 18,
+      "table": "five_market_electrified_share"
+    },
+    {
+      "page": 14,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "positions": 18,
+      "table": "five_market_electrified_share"
+    },
+    {
+      "page": 14,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "positions": 18,
+      "table": "five_market_electrified_share"
+    },
+    {
+      "page": 14,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "positions": 18,
+      "table": "five_market_electrified_share"
+    },
+    {
+      "page": 16,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "positions": 18,
+      "table": "five_market_electrified_share"
+    },
+    {
+      "page": 11,
+      "pdf": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720",
+      "positions": 15,
+      "table": "five_market_company_2012"
+    },
+    {
+      "page": 20,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 20,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 24,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 28,
+      "pdf": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 28,
+      "pdf": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 28,
+      "pdf": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 28,
+      "pdf": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 30,
+      "pdf": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "positions": 15,
+      "table": "five_market_company"
+    },
+    {
+      "page": 36,
+      "pdf": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "positions": 10,
+      "table": "five_market_co2_map"
+    },
+    {
+      "page": 36,
+      "pdf": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "positions": 10,
+      "table": "five_market_co2_map"
+    },
+    {
+      "page": 39,
+      "pdf": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "positions": 10,
+      "table": "five_market_co2_map"
+    }
+  ]
+}
