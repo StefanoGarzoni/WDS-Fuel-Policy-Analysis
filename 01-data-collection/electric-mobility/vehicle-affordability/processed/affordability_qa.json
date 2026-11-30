@@ -1,0 +1,3368 @@
+{
+  "api_only_sales_keys": 3425,
+  "chart_numeric_negative": 88,
+  "chart_numeric_zero": 134,
+  "chart_profiles": [
+    {
+      "axes": [
+        {
+          "max": "70",
+          "title": {
+            "text": "Price (thousands USD 2024)"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024",
+      "column_labels": [
+        "ICEV",
+        "BEV",
+        "BEV (Chinese OEMs) "
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 90,
+      "options_points": 0,
+      "positions": 90,
+      "row_labels": [
+        "Indonesia (average)",
+        "Indonesia (cheapest)",
+        "Thailand (average)",
+        "Thailand (cheapest)",
+        "Mexico (average)",
+        "Mexico (cheapest)",
+        "Brazil (average)",
+        "Brazil (cheapest)",
+        "India (average)",
+        "India (cheapest)",
+        "Indonesia (average)",
+        "Indonesia (cheapest)",
+        "Thailand (average)",
+        "Thailand (cheapest)",
+        "Mexico (average)",
+        "Mexico (cheapest)",
+        "Brazil (average)",
+        "Brazil (cheapest)",
+        "India (average)",
+        "India (cheapest)",
+        "Indonesia (average)",
+        "Indonesia (cheapest)",
+        "Thailand (average)",
+        "Thailand (cheapest)",
+        "Mexico (average)",
+        "Mexico (cheapest)",
+        "Brazil (average)",
+        "Brazil (cheapest)",
+        "India (average)",
+        "India (cheapest)"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "explicit_null": 60,
+        "numeric": 30
+      },
+      "title": "Average and cheapest battery electric car price values by powertrain in selected emerging markets, 2024",
+      "unit_label": "",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Southeast Asia"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Latin America"
+            },
+            "value": "3.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Europe"
+            },
+            "value": "7.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "floor": "0",
+          "max": "200"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025",
+      "column_labels": [
+        "Average",
+        "LFP",
+        "NMC"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 18,
+      "options_points": 0,
+      "positions": 18,
+      "row_labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 18
+      },
+      "title": "Average battery pack price per watt-hour index by battery chemistry, 2020-2025",
+      "unit_label": "Index (Average 2025 = 100)",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {
+          "floor": "0",
+          "max": "300"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "average-battery-pack-price-per-watt-hour-index-by-region-2020-2025",
+      "column_labels": [
+        "China",
+        "Europe",
+        "North America"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 18,
+      "options_points": 0,
+      "positions": 18,
+      "row_labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 18
+      },
+      "title": "Average battery pack price per watt-hour index by region, 2020-2025",
+      "unit_label": "Index (Average 2025 = 100)",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {
+          "title": {
+            "text": "Battery size and price index (2018 = 100)"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023",
+      "column_labels": [
+        "United States",
+        "China ",
+        "Europe ",
+        "US Battery pack size",
+        "China Battery pack size",
+        "Europe Battery pack size"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 36,
+      "options_points": 0,
+      "positions": 36,
+      "row_labels": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 36
+      },
+      "title": "Average battery size and price index (2018=100) of battery electric cars, 2018-2023",
+      "unit_label": "",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025",
+      "column_labels": [
+        " All (2025) ",
+        " All (2024) ",
+        " Chinese OEMs (2025) ",
+        " Domestic OEMs (2025) "
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 20,
+      "options_points": 0,
+      "positions": 20,
+      "row_labels": [
+        " Indonesia ",
+        " Malaysia ",
+        " Mexico ",
+        " Brazil ",
+        " Türkiye "
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "explicit_null": 3,
+        "numeric": 17
+      },
+      "title": "Average price premium of BEV electric cars in selected emerging markets, 2024-2025",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Southeast Asia"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Latin America"
+            },
+            "value": "1.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Europe"
+            },
+            "value": "3.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "min": "-40",
+          "tickInterval": "20"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025",
+      "column_labels": [
+        " All (2025) ",
+        " All (2024) ",
+        " Chinese OEMs (2025)"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 9,
+      "options_points": 0,
+      "positions": 9,
+      "row_labels": [
+        " Malaysia",
+        " Mexico",
+        " Brazil"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 9
+      },
+      "title": "Average price premium of PHEV electric cars in selected emerging markets, 2024-2025",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Southeast Asia"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Latin America"
+            },
+            "value": "0.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "labels": {
+            "format": "{value}%"
+          },
+          "max": "10",
+          "min": "-15",
+          "tickAmount": "6",
+          "title": {
+            "text": "Car price change"
+          }
+        },
+        {
+          "labels": {
+            "format": "{value}%"
+          },
+          "max": "30",
+          "min": "-45",
+          "tickAmount": "6",
+          "title": {
+            "text": "Battery pack price change"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024",
+      "column_labels": [
+        "China",
+        "United States",
+        "Germany",
+        "Battery pack price change"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 36,
+      "options_points": 0,
+      "positions": 36,
+      "row_labels": [
+        "Small",
+        "Medium",
+        "SUV",
+        "Small",
+        "Medium",
+        "SUV",
+        "Small",
+        "Medium",
+        "SUV"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 36
+      },
+      "title": "Battery electric car price and battery system price changes in selected countries, 2023-2024",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "",
+            "label": {
+              "text": "United States"
+            },
+            "value": "2.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "",
+            "label": {
+              "text": "Germany"
+            },
+            "value": "5.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "labels": {
+            "format": "{value}%"
+          },
+          "title": {
+            "text": "Car price change"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025",
+      "column_labels": [
+        "Battery size",
+        "Battery cell price",
+        "New models",
+        "Others",
+        "Net car price change"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 45,
+      "options_points": 0,
+      "positions": 45,
+      "row_labels": [
+        "Small",
+        "Medium",
+        "SUV",
+        "Small",
+        "Medium",
+        "SUV",
+        "Small",
+        "Medium",
+        "SUV"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 45
+      },
+      "title": "Battery electric car price changes by contributing factor in China, the United States and Germany, 2024-2025",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Germany"
+            },
+            "value": "2.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "United States"
+            },
+            "value": "5.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "title": {
+            "text": "BEV price premium (%))"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023",
+      "column_labels": [
+        "United States",
+        "China",
+        "Europe"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 18,
+      "options_points": 0,
+      "positions": 18,
+      "row_labels": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 18
+      },
+      "title": "Battery electric car price premium compared to internal combustion engine cars, 2018-2023",
+      "unit_label": "%",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {
+          "ceiling": "1800",
+          "tickInterval": "300"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "car-model-availability-by-powertrain-2020-2029",
+      "column_labels": [
+        "Electric cars",
+        "ICE cars",
+        "Hybrid cars "
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 30,
+      "options_points": 0,
+      "positions": 30,
+      "row_labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 30
+      },
+      "title": "Car model availability by powertrain, 2020-2029",
+      "unit_label": "Number of models",
+      "xaxis": {
+        "plotBands": [
+          {
+            "className": "",
+            "from": "2025.5",
+            "label": {
+              "text": "Announced models"
+            },
+            "to": "2029.5"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "alignTicks": false,
+          "max": "150",
+          "min": "0",
+          "tickInterval": "30",
+          "title": {
+            "text": "billion USD"
+          }
+        },
+        {
+          "alignTicks": false,
+          "labels": {
+            "format": "{value}%"
+          },
+          "max": "25",
+          "min": "0",
+          "opposite": true,
+          "tickInterval": "5",
+          "title": {
+            "text": ""
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "consumer-and-government-spending-on-electric-cars-2015-2020",
+      "column_labels": [
+        "Consumer spending",
+        "Government spending",
+        "Share of government spending as a percentage of total"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 18,
+      "options_points": 0,
+      "positions": 18,
+      "row_labels": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "series_axis": [
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 18
+      },
+      "title": "Consumer and government spending on electric cars, 2015-2020",
+      "unit_label": "billion USD",
+      "xaxis": {
+        "type": "category"
+      }
+    },
+    {
+      "axes": [
+        {
+          "alignTicks": true,
+          "max": "250",
+          "min": "0",
+          "title": {
+            "text": "Billion USD"
+          }
+        },
+        {
+          "alignTicks": true,
+          "labels": {
+            "format": "{value}%"
+          },
+          "max": "25",
+          "min": "0",
+          "opposite": true,
+          "title": {
+            "text": ""
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "consumer-and-government-spending-on-electric-cars-2016-2021",
+      "column_labels": [
+        "Consumer spending",
+        "Government spending",
+        "Share of government spending"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 18,
+      "options_points": 0,
+      "positions": 18,
+      "row_labels": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "series_axis": [
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 18
+      },
+      "title": "Consumer and government spending on electric cars, 2016-2021",
+      "unit_label": "Billion USD (2021)",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024",
+      "column_labels": [
+        "CAPEX",
+        "Labour",
+        "Energy",
+        "Components",
+        "Manufacturing inefficiencies",
+        "Economies of scale",
+        "Other"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 49,
+      "options_points": 0,
+      "positions": 49,
+      "row_labels": [
+        "Solar PV: Downstream",
+        "Solar PV: Upstream",
+        "Wind: Nacelles",
+        "Wind: Blades",
+        "Batteries",
+        "Heat pumps<br>(air-water)",
+        "Electrolysers"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 49
+      },
+      "title": "Difference in production cost between the European Union and China for selected clean energy technologies by contributing factor, 2024",
+      "unit_label": "%",
+      "xaxis": {
+        "opposite": true
+      }
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "electric-car-models-available-by-region-2020",
+      "column_labels": [
+        "Battery Electric Vehicle (BEV)",
+        "Plug-in hybrid vehicle (PHEV)"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 30,
+      "options_points": 0,
+      "positions": 30,
+      "row_labels": [
+        "Small car",
+        "Medium car",
+        "Crossover",
+        "Large car",
+        "SUV",
+        " Small Car",
+        " Medium Car",
+        " Crossover",
+        " Large car",
+        " SUV",
+        "   Small Car",
+        "   Medium Car",
+        "   Crossover",
+        "   Large car",
+        "   SUV"
+      ],
+      "series_axis": [],
+      "series_names": [],
+      "states": {
+        "numeric": 30
+      },
+      "title": "Electric car models available by region, 2020",
+      "unit_label": "models",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5"
+          },
+          {
+            "label": {
+              "text": "European Union"
+            },
+            "value": "4.5"
+          },
+          {
+            "label": {
+              "text": "United States"
+            },
+            "value": "9.5"
+          }
+        ],
+        "type": "category"
+      }
+    },
+    {
+      "axes": [
+        {
+          "alignTicks": false,
+          "max": "400",
+          "min": "0",
+          "tickInterval": "50",
+          "title": {
+            "text": "models"
+          }
+        },
+        {
+          "alignTicks": false,
+          "max": "400",
+          "min": "0",
+          "opposite": true,
+          "tickInterval": "50",
+          "title": {
+            "text": "range (km)"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "electric-car-models-available-globally-and-average-range-2015-2020",
+      "column_labels": [
+        "BEV",
+        "PHEV",
+        "BEV Range",
+        "PHEV Range"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 24,
+      "options_points": 0,
+      "positions": 24,
+      "row_labels": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020"
+      ],
+      "series_axis": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 24
+      },
+      "title": "Electric car models available globally and average range, 2015-2020",
+      "unit_label": "models",
+      "xaxis": {
+        "type": "category"
+      }
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021",
+      "column_labels": [
+        "BEV",
+        "PHEV"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 10,
+      "options_points": 0,
+      "positions": 10,
+      "row_labels": [
+        "Small car\t",
+        "Medium car",
+        "Crossover",
+        "Large car",
+        "SUV"
+      ],
+      "series_axis": [],
+      "series_names": [],
+      "states": {
+        "numeric": 10
+      },
+      "title": "Electric car models available in selected emerging markets by segment, 2016-2021",
+      "unit_label": "available models",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024",
+      "column_labels": [
+        "BEV",
+        "PHEV",
+        "BEV",
+        "PHEV",
+        "BEV",
+        "PHEV",
+        "EREV"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 84,
+      "options_points": 0,
+      "positions": 84,
+      "row_labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "explicit_null": 56,
+        "numeric": 28
+      },
+      "title": "Electric SUVs price premium compared to conventional equivalents in selected countries, 2021-2024",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Germany"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "United States"
+            },
+            "value": "3.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "China"
+            },
+            "value": "7.5",
+            "zIndex": "999"
+          }
+        ],
+        "type": "category",
+        "uniqueNames": false
+      }
+    },
+    {
+      "axes": [
+        {
+          "alignTicks": false,
+          "max": "900",
+          "min": "0",
+          "tickInterval": "100",
+          "title": {
+            "text": "Km"
+          }
+        },
+        {
+          "alignTicks": false,
+          "labels": {
+            "format": "{value} "
+          },
+          "max": "36",
+          "min": "0",
+          "opposite": true,
+          "tickInterval": "4",
+          "title": {
+            "text": "Thousands USD"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025",
+      "column_labels": [
+        "Electric car range",
+        "Electric car range",
+        "Battery pack price"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 15,
+      "options_points": 0,
+      "positions": 15,
+      "row_labels": [
+        "Li-ion (LFP)",
+        "Li-ion (LFP)<br>4th generation",
+        "Li-ion (NMC)",
+        "Sodium-ion<br>2nd generation",
+        "All solid-state<br>1st generation"
+      ],
+      "series_axis": [
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 15
+      },
+      "title": "Electric vehicle battery pack driving range and price by chemistry at constant size, 2025",
+      "unit_label": "Km",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {
+          "ceiling": "15",
+          "floor": "0",
+          "tickInterval": "5",
+          "title": {
+            "text": " thousand USD (2021)"
+          }
+        },
+        {
+          "ceiling": "15",
+          "floor": "0",
+          "labels": {
+            "format": "{value}"
+          },
+          "opposite": true,
+          "tickInterval": "5",
+          "title": {
+            "text": " thousand USD (2021)"
+          }
+        }
+      ],
+      "axis_label_conflict": true,
+      "chart_id": "government-spending-on-electric-cars-by-type-2016-2021",
+      "column_labels": [
+        "BEV government spending",
+        "PHEV government spending",
+        "Government support per unit (right axis)"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 36,
+      "options_points": 20,
+      "positions": 74,
+      "row_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "series_axis": [
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        "Government support per unit"
+      ],
+      "states": {
+        "explicit_null": 2,
+        "numeric": 54,
+        "ragged_absent": 18
+      },
+      "title": "Government spending on electric cars by type, 2016-2021",
+      "unit_label": "Thousand USD (2021)",
+      "xaxis": {
+        "categories": [
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021"
+        ],
+        "plotLines": [
+          {
+            "className": "",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "Europe"
+            },
+            "value": "5.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "United States"
+            },
+            "value": "11.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturers-headquarters-2025",
+      "column_labels": [
+        "China",
+        "European Union",
+        "North America",
+        "Japan",
+        "Korea",
+        "RoW",
+        "China BESS",
+        "EU ESS",
+        "North America BESS",
+        "Japan BESS",
+        "Korea BESS",
+        "Rest of world ESS",
+        "2024"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 78,
+      "options_points": 0,
+      "positions": 78,
+      "row_labels": [
+        "China",
+        "European Union",
+        "United States",
+        "Japan",
+        "Korea",
+        "Rest of world"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 78
+      },
+      "title": "Installed electric lithium-ion battery cell nameplate manufacturing capacity by region and location of manufacturer’s headquarters, 2025",
+      "unit_label": "GWh/year",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "lithium-ion-battery-deployment-by-application-2015-2025",
+      "column_labels": [
+        "Electric vehicles",
+        "Battery storage",
+        "Portable electronics",
+        "Other applications",
+        "Total"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 55,
+      "options_points": 0,
+      "positions": 55,
+      "row_labels": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "series_axis": [],
+      "series_names": [],
+      "states": {
+        "numeric": 55
+      },
+      "title": "Lithium-ion battery deployment by application, 2015-2025",
+      "unit_label": "GWh",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {
+          "title": {
+            "text": "Available models"
+          }
+        }
+      ],
+      "axis_label_conflict": true,
+      "chart_id": "number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028",
+      "column_labels": [
+        "Small car",
+        "Medium car",
+        "Large car",
+        "SUV",
+        "Pick-up truck"
+      ],
+      "credit": "IEA. Licence: CC BY NC 4.0",
+      "csv_present": 60,
+      "options_points": 0,
+      "positions": 60,
+      "row_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "series_axis": [],
+      "series_names": [],
+      "states": {
+        "numeric": 60
+      },
+      "title": "Number of available car models in 2023 and expected new ones by powertrain, country or region and segment, 2024-2028",
+      "unit_label": "%",
+      "xaxis": {
+        "categories": [
+          "2023 (ICE)",
+          "2023 (EV)",
+          "Launch (EV)",
+          "2023 (ICE)",
+          "2023 (EV)",
+          "Launch (EV)",
+          "2023 (ICE)",
+          "2023 (EV)",
+          "Launch (EV)",
+          "2023 (ICE)",
+          "2023 (EV)",
+          "Launch (EV)"
+        ],
+        "plotLines": [
+          {
+            "className": "",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "Europe"
+            },
+            "value": "2.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "United States"
+            },
+            "value": "5.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "World"
+            },
+            "value": "8.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "alignTicks": false,
+          "max": "500",
+          "min": "0",
+          "tickInterval": "100",
+          "title": {
+            "text": "Number of available models"
+          }
+        },
+        {
+          "alignTicks": false,
+          "labels": {
+            "format": "{value}"
+          },
+          "max": "500",
+          "min": "0",
+          "opposite": true,
+          "tickInterval": "100",
+          "title": {
+            "text": "Range (km)"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "number-of-available-electric-car-models-and-driving-range-by-type-2015-2021",
+      "column_labels": [
+        "BEV ",
+        "PHEV ",
+        "BEV Range",
+        "PHEV Range"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 28,
+      "options_points": 0,
+      "positions": 28,
+      "row_labels": [
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "series_axis": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 28
+      },
+      "title": "Number of available electric car models and driving range by type, 2015-2021",
+      "unit_label": "",
+      "xaxis": {}
+    },
+    {
+      "axes": [
+        {
+          "alignTicks": false,
+          "max": "140",
+          "min": "0",
+          "tickInterval": "20",
+          "title": {
+            "text": "Number of available models"
+          }
+        },
+        {
+          "alignTicks": false,
+          "labels": {
+            "format": "{value}%"
+          },
+          "max": "70",
+          "min": "0",
+          "opposite": true,
+          "tickInterval": "10",
+          "title": {
+            "text": ""
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "number-of-available-electric-car-models-by-type-and-region-2021",
+      "column_labels": [
+        "BEV ",
+        "PHEV",
+        "Share in country total "
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 45,
+      "options_points": 0,
+      "positions": 45,
+      "row_labels": [
+        "Small car",
+        "Medium car",
+        "Crossover",
+        "Large car",
+        "SUV",
+        "Small car ",
+        "Medium car ",
+        "Crossover ",
+        "Large car ",
+        "SUV ",
+        "Small car  ",
+        "Medium car  ",
+        "Crossover  ",
+        "Large car  ",
+        "SUV  "
+      ],
+      "series_axis": [
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 45
+      },
+      "title": "Number of available electric car models by type and region, 2021",
+      "unit_label": "",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "European Union"
+            },
+            "value": "4.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "United States"
+            },
+            "value": "9.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "labels": {
+            "format": "{value:.0f}"
+          },
+          "min": "0"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022",
+      "column_labels": [],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 0,
+      "options_points": 6,
+      "positions": 14,
+      "row_labels": [],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "Car price distribution",
+        "BEV average price",
+        "PHEV average price"
+      ],
+      "states": {
+        "explicit_null": 2,
+        "numeric": 12
+      },
+      "title": "Price distribution of electric cars compared to overall car market in China, 2021-2022",
+      "unit_label": "USD (2021)",
+      "xaxis": {
+        "categories": [
+          "Overall car market",
+          "Electric vehicles"
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "labels": {
+            "format": "{value:.0f}"
+          },
+          "min": "0"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022",
+      "column_labels": [],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 0,
+      "options_points": 6,
+      "positions": 14,
+      "row_labels": [],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "Car price distribution",
+        "BEV average price",
+        "PHEV average price"
+      ],
+      "states": {
+        "explicit_null": 2,
+        "numeric": 12
+      },
+      "title": "Price distribution of electric cars compared to overall car market in the European Union, 2021-2022",
+      "unit_label": "USD (2021)",
+      "xaxis": {
+        "categories": [
+          "Overall car market",
+          "Electric vehicles"
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "labels": {
+            "format": "{value:.0f}"
+          },
+          "min": "0"
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022",
+      "column_labels": [],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 0,
+      "options_points": 6,
+      "positions": 14,
+      "row_labels": [],
+      "series_axis": [
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "Car price distribution",
+        "BEV average price",
+        "PHEV average price"
+      ],
+      "states": {
+        "explicit_null": 2,
+        "numeric": 12
+      },
+      "title": "Price distribution of electric cars compared to overall car market in the United States, 2021-2022",
+      "unit_label": "USD (2021)",
+      "xaxis": {
+        "categories": [
+          "Overall car market",
+          "Electric vehicles"
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "title": {
+            "text": "Electric premium"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022",
+      "column_labels": [],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 0,
+      "options_points": 40,
+      "positions": 40,
+      "row_labels": [],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "China",
+        "France",
+        "Germany",
+        "United Kingdom",
+        "United States",
+        "China",
+        "France",
+        "Germany",
+        "United Kingdom",
+        "United States",
+        "China",
+        "France",
+        "Germany",
+        "United Kingdom",
+        "United States",
+        "China",
+        "France",
+        "Germany",
+        "United Kingdom",
+        "United States"
+      ],
+      "states": {
+        "numeric": 40
+      },
+      "title": "Price gap between the sales-weighted average price of conventional and electric cars in selected countries, before subsidy, by size, in 2018 and 2022",
+      "unit_label": "%",
+      "xaxis": {
+        "categories": [
+          "2018",
+          "2022",
+          "2018",
+          "2022",
+          "2018",
+          "2022",
+          "2018",
+          "2022"
+        ],
+        "plotLines": [
+          {
+            "className": "",
+            "label": {
+              "text": "Small"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "label": {
+              "text": "Medium"
+            },
+            "value": "1.5"
+          },
+          {
+            "label": {
+              "text": "SUV"
+            },
+            "value": "3.5"
+          },
+          {
+            "label": {
+              "text": "All segments"
+            },
+            "value": "5.5"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {
+          "ceiling": "600",
+          "tickAmount": "7",
+          "tickInterval": "100",
+          "title": {
+            "text": "Metal price (Index: Jan 2017=100)"
+          }
+        },
+        {
+          "ceiling": "120",
+          "tickAmount": "7",
+          "tickInterval": "20",
+          "title": {
+            "text": "Battery price (Index: 2015=100)"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024",
+      "column_labels": [
+        "Cobalt sulfate",
+        "Lithium carbonate",
+        "Nickel sulphate",
+        "Manganese flake",
+        "Phosphoric acid",
+        "Battery pack price"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 222,
+      "options_points": 0,
+      "positions": 222,
+      "row_labels": [
+        "1420070400000",
+        "1427846400000",
+        "1435708800000",
+        "1443657600000",
+        "1451606400000",
+        "1459468800000",
+        "1467331200000",
+        "1475280000000",
+        "1483228800000",
+        "1491004800000",
+        "1498867200000",
+        "1506816000000",
+        "1514764800000",
+        "1522540800000",
+        "1530403200000",
+        "1538352000000",
+        "1546300800000",
+        "1554076800000",
+        "1561939200000",
+        "1569888000000",
+        "1577836800000",
+        "1585699200000",
+        "1593561600000",
+        "1601510400000",
+        "1609459200000",
+        "1617235200000",
+        "1625097600000",
+        "1633046400000",
+        "1640995200000",
+        "1648771200000",
+        "1656633600000",
+        "1664582400000",
+        "1672531200000",
+        "1680307200000",
+        "1688169600000",
+        "1696118400000",
+        "1704067200000"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "blank": 28,
+        "numeric": 194
+      },
+      "title": "Price of selected battery materials and lithium-ion batteries, 2015-2024",
+      "unit_label": "Index: Jan 2017=100",
+      "xaxis": {
+        "type": "datetime"
+      }
+    },
+    {
+      "axes": [
+        {
+          "ceiling": "600",
+          "tickAmount": "7",
+          "tickInterval": "100",
+          "title": {
+            "text": "Metal price (Index: Jan 2017=100)"
+          }
+        },
+        {
+          "ceiling": "120",
+          "tickAmount": "7",
+          "tickInterval": "20",
+          "title": {
+            "text": "Battery price (Index: 2015=100)"
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025",
+      "column_labels": [
+        "Cobalt sulphate",
+        "Graphite sphere",
+        "Lithium carbonate",
+        "Nickel sulphate",
+        "Battery pack price"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 210,
+      "options_points": 0,
+      "positions": 210,
+      "row_labels": [
+        "1420070400000",
+        "1427846400000",
+        "1435708800000",
+        "1443657600000",
+        "1451606400000",
+        "1459468800000",
+        "1467331200000",
+        "1475280000000",
+        "1483228800000",
+        "1491004800000",
+        "1498867200000",
+        "1506816000000",
+        "1514764800000",
+        "1522540800000",
+        "1530403200000",
+        "1538352000000",
+        "1546300800000",
+        "1554076800000",
+        "1561939200000",
+        "1569888000000",
+        "1577836800000",
+        "1585699200000",
+        "1593561600000",
+        "1601510400000",
+        "1609459200000",
+        "1617235200000",
+        "1625097600000",
+        "1633046400000",
+        "1640995200000",
+        "1648771200000",
+        "1656633600000",
+        "1664582400000",
+        "1672531200000",
+        "1680307200000",
+        "1688169600000",
+        "1696118400000",
+        "1704067200000",
+        "1711959523000",
+        "1719821923000",
+        "1727770723000",
+        "1735719523000",
+        "1743495523000"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "explicit_null": 32,
+        "numeric": 178
+      },
+      "title": "Price of selected battery metals and lithium-ion battery packs, 2015-2025",
+      "unit_label": "Index: Jan 2017=100",
+      "xaxis": {
+        "labels": {
+          "format": "{value:%Y}"
+        },
+        "type": "datetime"
+      }
+    },
+    {
+      "axes": [
+        {
+          "labels": {
+            "format": "{value}%"
+          },
+          "max": "100",
+          "tickInterval": "10",
+          "title": {
+            "text": ""
+          }
+        }
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026",
+      "column_labels": [
+        "<25",
+        "25-30",
+        "30-40",
+        "40-50",
+        ">50",
+        "Unknown"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 72,
+      "options_points": 0,
+      "positions": 72,
+      "row_labels": [
+        "ICEV (available)",
+        "PHEV (available)",
+        "BEV (available)",
+        "BEV (announced)",
+        "ICEV (available)",
+        "PHEV (available)",
+        "BEV (available)",
+        "BEV (announced)",
+        "ICEV (available)",
+        "PHEV (available)",
+        "BEV (available)",
+        "BEV (announced)"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 72
+      },
+      "title": "Price range distribution of available and announced car models in selected markets, 2024-2026",
+      "unit_label": "%",
+      "xaxis": {
+        "plotBands": [
+          {
+            "className": "",
+            "from": "2.5",
+            "to": "3.5"
+          },
+          {
+            "className": "",
+            "from": "6.5",
+            "to": "7.5"
+          },
+          {
+            "className": "",
+            "from": "10.5",
+            "to": "11.5"
+          }
+        ],
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Europe"
+            },
+            "value": "3.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "United States"
+            },
+            "value": "7.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024",
+      "column_labels": [
+        "Less expensive than ICE equivalent",
+        "More expensive than ICE equivalent"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 12,
+      "options_points": 0,
+      "positions": 12,
+      "row_labels": [
+        "2021",
+        "2024",
+        "2021",
+        "2024",
+        "2021",
+        "2024"
+      ],
+      "series_axis": [
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 12
+      },
+      "title": "Share of battery electric car sales that are more or less expensive than conventional equivalents, in selected markets, 2021-2024",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "China"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Germany"
+            },
+            "value": "1.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "United States"
+            },
+            "value": "3.5",
+            "zIndex": "999"
+          }
+        ],
+        "type": "category"
+      }
+    },
+    {
+      "axes": [
+        {}
+      ],
+      "axis_label_conflict": false,
+      "chart_id": "share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025",
+      "column_labels": [
+        "Europe",
+        "North America",
+        "Japan and Korea",
+        "Rest of world (excluding China)",
+        "100%"
+      ],
+      "credit": "IEA. Licence: CC BY 4.0",
+      "csv_present": 45,
+      "options_points": 0,
+      "positions": 45,
+      "row_labels": [
+        "Anode active materials",
+        "NCX percursors",
+        "NCX CAM",
+        "LFP precursors",
+        "LFP CAM",
+        "Electrolyte solvent",
+        "Electrolyte salt",
+        "NCX battery cells",
+        "LFP battery cells"
+      ],
+      "series_axis": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "series_names": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "states": {
+        "numeric": 45
+      },
+      "title": "Share of lithium-ion battery deployment outside China that could be met without supply from China, 2025",
+      "unit_label": "%",
+      "xaxis": {
+        "plotLines": [
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Battery components"
+            },
+            "value": "-0.5",
+            "zIndex": "999"
+          },
+          {
+            "className": "highcharts-zero-axis",
+            "label": {
+              "text": "Battery production"
+            },
+            "value": "6.5",
+            "zIndex": "999"
+          }
+        ]
+      }
+    }
+  ],
+  "chart_states": {
+    "blank": 28,
+    "explicit_null": 159,
+    "numeric": 1346,
+    "ragged_absent": 18
+  },
+  "charts": 33,
+  "common_price_keys": 22582,
+  "complete_price_groups": 3226,
+  "core_api_rows": 26007,
+  "core_fact_rows": 48589,
+  "core_workbook_rows": 22582,
+  "coverage": {
+    "": {
+      "api_rows": 1238,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022
+      ]
+    },
+    "France": {
+      "api_rows": 1554,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022
+      ]
+    },
+    "Germany": {
+      "api_rows": 2098,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "Italy": {
+      "api_rows": 1523,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022
+      ]
+    },
+    "Spain": {
+      "api_rows": 0,
+      "years": []
+    }
+  },
+  "csv_present_positions": 1431,
+  "exact_decimal_matches": 22582,
+  "float32_equivalent_nonexact": 0,
+  "options_points": 78,
+  "original_unit_blank": true,
+  "pdf_screening": [
+    {
+      "candidate_pages": [
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 2
+        },
+        {
+          "matched_terms": [
+            "car price",
+            "Government spending",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 23
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 31
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 36
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 37
+        },
+        {
+          "matched_terms": [
+            "Purchase incentives",
+            "purchase incentives"
+          ],
+          "page": 51
+        },
+        {
+          "matched_terms": [
+            "vehicle price"
+          ],
+          "page": 52
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 54
+        },
+        {
+          "matched_terms": [
+            "vehicle price"
+          ],
+          "page": 55
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 58
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 60
+        }
+      ],
+      "pages": 101,
+      "path": "raw/reports/GEVO_2021.pdf",
+      "scope": "text keyword screening only; additional PDF-only facts not extracted",
+      "sha256": "af0823c7993e53d8d40a5984446fb63f1746049d8b6292a04d034218e486cbc5"
+    },
+    {
+      "candidate_pages": [
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 2
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 7
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 9
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 20
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 23
+        },
+        {
+          "matched_terms": [
+            "Model availability",
+            "model availability"
+          ],
+          "page": 25
+        },
+        {
+          "matched_terms": [
+            "Government spending",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 26
+        },
+        {
+          "matched_terms": [
+            "Government spending",
+            "government spending",
+            "vehicle price"
+          ],
+          "page": 27
+        },
+        {
+          "matched_terms": [
+            "Car price"
+          ],
+          "page": 28
+        },
+        {
+          "matched_terms": [
+            "Model availability"
+          ],
+          "page": 38
+        },
+        {
+          "matched_terms": [
+            "vehicle price"
+          ],
+          "page": 62
+        },
+        {
+          "matched_terms": [
+            "model availability",
+            "purchase incentives"
+          ],
+          "page": 66
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 73
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 75
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 106
+        },
+        {
+          "matched_terms": [
+            "Battery price"
+          ],
+          "page": 142
+        },
+        {
+          "matched_terms": [
+            "battery pack prices",
+            "battery price",
+            "battery prices"
+          ],
+          "page": 144
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 146
+        },
+        {
+          "matched_terms": [
+            "Battery pack price",
+            "battery pack price"
+          ],
+          "page": 181
+        }
+      ],
+      "pages": 221,
+      "path": "raw/reports/GEVO_2022.pdf",
+      "scope": "text keyword screening only; additional PDF-only facts not extracted",
+      "sha256": "6e5839293c51c4682119587383796bd2cd0af548e6531d8b94c94466bcb8b8dd"
+    },
+    {
+      "candidate_pages": [
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 2
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 3
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "Government spending",
+            "Model availability"
+          ],
+          "page": 7
+        },
+        {
+          "matched_terms": [
+            "car prices"
+          ],
+          "page": 10
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery prices",
+            "car price"
+          ],
+          "page": 12
+        },
+        {
+          "matched_terms": [
+            "battery pack prices",
+            "purchase incentives"
+          ],
+          "page": 13
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 24
+        },
+        {
+          "matched_terms": [
+            "Government spending",
+            "government spending"
+          ],
+          "page": 27
+        },
+        {
+          "matched_terms": [
+            "Government spending",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 28
+        },
+        {
+          "matched_terms": [
+            "Government spending",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 30
+        },
+        {
+          "matched_terms": [
+            "Model availability",
+            "model availability"
+          ],
+          "page": 39
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "model availability"
+          ],
+          "page": 40
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "model availability"
+          ],
+          "page": 41
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 43
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 46
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "Battery pack price",
+            "battery pack price",
+            "battery pack prices",
+            "battery prices",
+            "Car price",
+            "car price",
+            "car prices"
+          ],
+          "page": 47
+        },
+        {
+          "matched_terms": [
+            "battery pack price",
+            "battery pack prices",
+            "battery prices"
+          ],
+          "page": 48
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 49
+        },
+        {
+          "matched_terms": [
+            "car price"
+          ],
+          "page": 50
+        },
+        {
+          "matched_terms": [
+            "Affordability",
+            "affordability",
+            "battery pack prices",
+            "car prices"
+          ],
+          "page": 51
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car price"
+          ],
+          "page": 52
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 53
+        },
+        {
+          "matched_terms": [
+            "car price"
+          ],
+          "page": 54
+        },
+        {
+          "matched_terms": [
+            "car price"
+          ],
+          "page": 55
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 56
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "purchase incentives"
+          ],
+          "page": 59
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 60
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 66
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 68
+        },
+        {
+          "matched_terms": [
+            "purchase incentives"
+          ],
+          "page": 69
+        },
+        {
+          "matched_terms": [
+            "battery pack price",
+            "Battery price",
+            "battery prices",
+            "model availability"
+          ],
+          "page": 71
+        },
+        {
+          "matched_terms": [
+            "battery price",
+            "battery prices"
+          ],
+          "page": 85
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery prices"
+          ],
+          "page": 88
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 112
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 120
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 127
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 136
+        },
+        {
+          "matched_terms": [
+            "Battery pack price"
+          ],
+          "page": 137
+        },
+        {
+          "matched_terms": [
+            "battery pack price",
+            "Battery pack prices",
+            "Battery price",
+            "battery price",
+            "Battery prices",
+            "battery prices"
+          ],
+          "page": 138
+        },
+        {
+          "matched_terms": [
+            "battery pack prices",
+            "battery price",
+            "battery prices"
+          ],
+          "page": 139
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 141
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 144
+        },
+        {
+          "matched_terms": [
+            "Battery pack prices"
+          ],
+          "page": 158
+        }
+      ],
+      "pages": 173,
+      "path": "raw/reports/GEVO_2025.pdf",
+      "scope": "text keyword screening only; additional PDF-only facts not extracted",
+      "sha256": "7522f23a3844c6a51190d6a6b70dd348ff1cc8061b1f5d8be2eecb25d6c20ce6"
+    },
+    {
+      "candidate_pages": [
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 2
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "vehicle price"
+          ],
+          "page": 3
+        },
+        {
+          "matched_terms": [
+            "car prices",
+            "Model availability",
+            "model availability"
+          ],
+          "page": 7
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices"
+          ],
+          "page": 12
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 13
+        },
+        {
+          "matched_terms": [
+            "Model availability",
+            "model availability"
+          ],
+          "page": 32
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 33
+        },
+        {
+          "matched_terms": [
+            "Model availability",
+            "model availability"
+          ],
+          "page": 34
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 35
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 37
+        },
+        {
+          "matched_terms": [
+            "car price"
+          ],
+          "page": 39
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car price"
+          ],
+          "page": 45
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 46
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "model availability"
+          ],
+          "page": 47
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery pack price",
+            "battery price",
+            "car price",
+            "car prices"
+          ],
+          "page": 48
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery price",
+            "car prices"
+          ],
+          "page": 49
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices"
+          ],
+          "page": 50
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices"
+          ],
+          "page": 51
+        },
+        {
+          "matched_terms": [
+            "car price",
+            "car prices"
+          ],
+          "page": 52
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery pack price",
+            "Battery price",
+            "battery price",
+            "battery prices",
+            "car price",
+            "car prices"
+          ],
+          "page": 53
+        },
+        {
+          "matched_terms": [
+            "car price",
+            "car prices"
+          ],
+          "page": 54
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices"
+          ],
+          "page": 55
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car price",
+            "car prices"
+          ],
+          "page": 56
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices"
+          ],
+          "page": 57
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices"
+          ],
+          "page": 58
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car price",
+            "car prices"
+          ],
+          "page": 59
+        },
+        {
+          "matched_terms": [
+            "car prices"
+          ],
+          "page": 60
+        },
+        {
+          "matched_terms": [
+            "car prices"
+          ],
+          "page": 61
+        },
+        {
+          "matched_terms": [
+            "car prices"
+          ],
+          "page": 62
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "car prices",
+            "purchase incentives"
+          ],
+          "page": 63
+        },
+        {
+          "matched_terms": [
+            "car prices",
+            "Government spending",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 64
+        },
+        {
+          "matched_terms": [
+            "car prices",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 65
+        },
+        {
+          "matched_terms": [
+            "car prices",
+            "Government spending",
+            "government spending",
+            "purchase incentives"
+          ],
+          "page": 66
+        },
+        {
+          "matched_terms": [
+            "car prices",
+            "government spending",
+            "vehicle price"
+          ],
+          "page": 67
+        },
+        {
+          "matched_terms": [
+            "car prices"
+          ],
+          "page": 68
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 84
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 87
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 88
+        },
+        {
+          "matched_terms": [
+            "Battery prices",
+            "battery prices"
+          ],
+          "page": 93
+        },
+        {
+          "matched_terms": [
+            "Battery pack price",
+            "battery prices"
+          ],
+          "page": 94
+        },
+        {
+          "matched_terms": [
+            "Battery pack price",
+            "battery pack price",
+            "battery pack prices",
+            "battery price",
+            "Battery prices",
+            "battery prices"
+          ],
+          "page": 95
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 100
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 104
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 107
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 108
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 114
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 124
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "purchase incentives"
+          ],
+          "page": 136
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 160
+        },
+        {
+          "matched_terms": [
+            "model availability"
+          ],
+          "page": 183
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 194
+        },
+        {
+          "matched_terms": [
+            "Affordability",
+            "battery price"
+          ],
+          "page": 195
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery prices"
+          ],
+          "page": 196
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 204
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 209
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 210
+        },
+        {
+          "matched_terms": [
+            "affordability",
+            "battery prices"
+          ],
+          "page": 212
+        },
+        {
+          "matched_terms": [
+            "vehicle prices"
+          ],
+          "page": 219
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 225
+        },
+        {
+          "matched_terms": [
+            "battery price",
+            "Battery prices",
+            "battery prices"
+          ],
+          "page": 226
+        },
+        {
+          "matched_terms": [
+            "vehicle price"
+          ],
+          "page": 233
+        },
+        {
+          "matched_terms": [
+            "affordability"
+          ],
+          "page": 237
+        },
+        {
+          "matched_terms": [
+            "battery prices"
+          ],
+          "page": 248
+        }
+      ],
+      "pages": 295,
+      "path": "raw/reports/GEVO_2026.pdf",
+      "scope": "text keyword screening only; additional PDF-only facts not extracted",
+      "sha256": "7f0e1575fa3679fe195c24b6adfd036c28ac90f7d0680ef127d62b4f481e8300"
+    }
+  ],
+  "sales_only_groups": 199,
+  "scalar_positions": 1551,
+  "scope": "Native annual facts and all embedded chart scalar positions; axes/labels retained, not a fully harmonized cross-chart fact cube. No PDF-only numerical extraction, no imputation.",
+  "workbook_definitions": [
+    {
+      "A": "Vehicle prices",
+      "B": "Refers to the Manufacturer Suggested Retail Price (MSRP), also known as the sticker price, which includes VAT, purchase taxes and dealer mark-ups, but excludes purchase subsidies and registration taxes. It differs from the transaction price in that it does not account for any rebates and discounts applied at the dealership.\nPrice of electric cars in China has been increased by 10% to adjust for the NEV registration tax exemption."
+    },
+    {
+      "A": "price_mean_2025USD",
+      "B": "Sales‑weighted average vehicle price in 2025 USD."
+    },
+    {
+      "A": "price_p0_2025USD",
+      "B": "Minimum observed vehicle price (0th percentile) in 2025 USD."
+    },
+    {
+      "A": "price_p25_2025USD",
+      "B": "25th percentile of vehicle prices in 2025 USD (lower quartile)."
+    },
+    {
+      "A": "price_p50_2025USD",
+      "B": "Median vehicle price (50th percentile) in 2025 USD."
+    },
+    {
+      "A": "price_p75_2025USD",
+      "B": "75th percentile of vehicle prices in 2025 USD (upper quartile)."
+    },
+    {
+      "A": "price_p95_2025USD",
+      "B": "95th percentile of vehicle prices in 2025 USD."
+    },
+    {
+      "A": "price_p100_2025USD",
+      "B": "Maximum observed vehicle price (100th percentile) in 2025 USD."
+    }
+  ]
+}

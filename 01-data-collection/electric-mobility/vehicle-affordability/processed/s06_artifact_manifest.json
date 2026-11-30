@@ -1,0 +1,95 @@
+{
+  "items": [
+    {
+      "bytes": 13875,
+      "git_blob": "bef49aa239bfda5871f177541ebc84f8b797d1bc",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/normalize_affordability.py",
+      "sha256": "473ce8d6caf299b98410eb619ae3fb4f0127cf07339fb281277a1bbfe6928cc9"
+    },
+    {
+      "bytes": 16213,
+      "git_blob": "e446029aa82b35a045a618431c092ce1a628e842",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/run_affordability_sql_local.py",
+      "sha256": "1ad769969d2d873e7d6ac56eafc4665c6eb9f3514252ed7e335ea1088d6cea24"
+    },
+    {
+      "bytes": 29,
+      "git_blob": "52f5c56a5e64124673a15aa30b7f6be6811ea772",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/requirements-affordability.txt",
+      "sha256": "bcfada2929b31b5a99958a6fe12675691cd145dce236cc94fa6e5e4dca93fa1c"
+    },
+    {
+      "bytes": 1993,
+      "git_blob": "51da1efdc50630fcc24b63b289f54aafae779866",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/stage_affordability.py",
+      "sha256": "73c8c678e743d6e837dfa353a314cf0f28b880e2a56299b5276d08fc1a0ee58e"
+    },
+    {
+      "bytes": 7609,
+      "git_blob": "c0e873b47a5c133824625b58847ef3b6c84fa8b6",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/replay/history/run_handoff.ps1",
+      "sha256": "71fb68d50fee42c297ef9adfb4c4f23134b0bc0331d35a551890ce4a9cce77f5"
+    },
+    {
+      "bytes": 19621,
+      "git_blob": "54d885a2c024d0376b146574549ca4fd97ffd69b",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/replay/history/handoffs/WDS_IEA_AFFORDABILITY_S06_SQL_HANDOFF.zip",
+      "sha256": "c18a511e306e859ad0f86b585babd32f21d87eaee056c8e6818093cb1de31871"
+    },
+    {
+      "bytes": 11384619,
+      "git_blob": "321ec0b0f1822d6c5bc966f65e81c77276da963f",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/affordability_annual.csv",
+      "sha256": "42089ced00eb5808c8bb29edd5b2b8f0a07dd732366264eec32e790bd6cf9523"
+    },
+    {
+      "bytes": 326455,
+      "git_blob": "5b8fc1e10d837c873ad172042852c19a43c06417",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/affordability_chart_cells.csv",
+      "sha256": "090398098d74b023fbb206064947781f1060b6b9f9955e3f7403d2721785f8a6"
+    },
+    {
+      "bytes": 156298,
+      "git_blob": "9631ba6ee938ccb792d34ec13088ea657caf6896",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/affordability_charts.csv",
+      "sha256": "a7249b63a7a222e1a057892373bc9f79d8cd6a7f834ee35abbfd8b14d503f86f"
+    },
+    {
+      "bytes": 74104,
+      "git_blob": "7ab6c6ec01dcb28328b62f49e27b155bb7a26516",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/affordability_qa.json",
+      "sha256": "72208277395ecefc020899df902c737b3705f5fa8cd58155de4d2f0dff8f2f17"
+    },
+    {
+      "bytes": 9943,
+      "git_blob": "ec77e23c5bb879c7c4caaeea5133b9094b98c717",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/affordability_snapshots.csv",
+      "sha256": "b1d30c79d7eda2b76f2ff66043870df72e245a062ba7c305340d16bb60ba7852"
+    },
+    {
+      "bytes": 5258,
+      "git_blob": "ef8cff656f16e609f291fd32c19409cac7567332",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/sql_integration_evidence.json",
+      "sha256": "a1125dc679bc9cc08c68d366330db5617c0e87e1a251daa3435e47e229e069ae"
+    },
+    {
+      "bytes": 5461,
+      "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0",
+      "path": "01-data-collection/database/schema/045_iea_affordability.sql",
+      "sha256": "e26eb2309e6eec2375824e66cdfec498dfadfa82c298e06ede9e86c9728dfd5e"
+    },
+    {
+      "bytes": 1757,
+      "git_blob": "15795bb46ce10ddf47e91aebd148733195a282df",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/sql_candidate_manifest.json",
+      "sha256": "92961ff466836954d57b045aa28f4b9884c78cc6f6f2d6a2d128444f41c7fed4"
+    },
+    {
+      "bytes": 820,
+      "git_blob": "8a0ce273c03b388b967465c941d8b5532be87968",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/.gitattributes",
+      "sha256": "3439dfbb0c745ff4d6349785378f59038a8eb96cb9e80598b0a1ac8362335f23"
+    }
+  ],
+  "scope": "S06/S07 candidate assets; original archive manifest unchanged, SQL evidence pending independent review"
+}

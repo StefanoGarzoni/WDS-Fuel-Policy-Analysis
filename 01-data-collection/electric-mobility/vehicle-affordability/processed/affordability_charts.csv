@@ -1,0 +1,1869 @@
+source_id,source_snapshot_sha256,chart_id,title,source_url,unit_label,credit,credit_url,attributes_json,native_csv,native_options
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,5979a57120f83b07af4bd1312cb5dd2b4fe8e81da18e29f1c826d7edfe751eda,average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024,"Average and cheapest battery electric car price values by powertrain in selected emerging markets, 2024",https://www.iea.org/data-and-statistics/charts/average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024,,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""tooltip\\\"": {\n\\\""pointFormat\\\"": \\\""<strong>{point.y}</strong>\\\"",\n\\\""valueSuffix\\\"": \\\"" thousand USD\\\"", \n\\\""footerFormat\\\"": \\\""<br>{point.key}\\\""\n},\n\n\n\n\\\""yAxis\\\"": {\\\""max\\\"": 70, \\\""title\\\"": {\\\""text\\\"": \\\""Price (thousands USD 2024)\\\""}},\n\\\""series\\\"": [{\\\""colorIndex\\\"": 9}, {\\\""colorIndex\\\"": 1},{\\\""colorIndex\\\"": 6, \\\""zIndex\\\"": 999}],\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": -0.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Southeast Asia\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 3.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Latin America\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 7.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Europe\\\""}\n}]\n}\n}"",""data-chart-charttype"":""scatter"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";ICEV;BEV;BEV (Chinese OEMs) \nIndonesia (average);20;null;null\nIndonesia (cheapest);9;null;null\nThailand (average);34;null;null\nThailand (cheapest);10;null;null\nMexico (average);29;null;null\nMexico (cheapest);10;null;null\nBrazil (average);26;null;null\nBrazil (cheapest);9;null;null\nIndia (average);14;null;null\nIndia (cheapest);4;null;null\nIndonesia (average);null;32;null\nIndonesia (cheapest);null;12;null\nThailand (average);null;35;null\nThailand (cheapest);null;12;null\nMexico (average);null;43;null\nMexico (cheapest);null;12;null\nBrazil (average);null;32;null\nBrazil (cheapest);null;20;null\nIndia (average);null;22;null\nIndia (cheapest);null;8;null\nIndonesia (average);null;null;28\nIndonesia (cheapest);null;null;12\nThailand (average);null;null;30\nThailand (cheapest);null;null;12\nMexico (average);null;null;36\nMexico (cheapest);null;null;18\nBrazil (average);null;null;29\nBrazil (cheapest);null;null;20\nIndia (average);null;null;21\nIndia (cheapest);null;null;8"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""average-and-cheapest-battery-electric-car-price-values-by-powertrain-in-selected-emerging-markets-2024"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":"""",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";ICEV;BEV;BEV (Chinese OEMs) 
+Indonesia (average);20;null;null
+Indonesia (cheapest);9;null;null
+Thailand (average);34;null;null
+Thailand (cheapest);10;null;null
+Mexico (average);29;null;null
+Mexico (cheapest);10;null;null
+Brazil (average);26;null;null
+Brazil (cheapest);9;null;null
+India (average);14;null;null
+India (cheapest);4;null;null
+Indonesia (average);null;32;null
+Indonesia (cheapest);null;12;null
+Thailand (average);null;35;null
+Thailand (cheapest);null;12;null
+Mexico (average);null;43;null
+Mexico (cheapest);null;12;null
+Brazil (average);null;32;null
+Brazil (cheapest);null;20;null
+India (average);null;22;null
+India (cheapest);null;8;null
+Indonesia (average);null;null;28
+Indonesia (cheapest);null;null;12
+Thailand (average);null;null;30
+Thailand (cheapest);null;null;12
+Mexico (average);null;null;36
+Mexico (cheapest);null;null;18
+Brazil (average);null;null;29
+Brazil (cheapest);null;null;20
+India (average);null;null;21
+India (cheapest);null;null;8","{
+\""tooltip\"": {
+\""pointFormat\"": \""<strong>{point.y}</strong>\"",
+\""valueSuffix\"": \"" thousand USD\"", 
+\""footerFormat\"": \""<br>{point.key}\""
+},
+
+
+
+\""yAxis\"": {\""max\"": 70, \""title\"": {\""text\"": \""Price (thousands USD 2024)\""}},
+\""series\"": [{\""colorIndex\"": 9}, {\""colorIndex\"": 1},{\""colorIndex\"": 6, \""zIndex\"": 999}],
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": -0.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Southeast Asia\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 3.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Latin America\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 7.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Europe\""}
+}]
+}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,fec6887b135d4094fc5e137a92de5d5eedd91fef9f238bd14a34ca0f0865c6d3,average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025,"Average battery pack price per watt-hour index by battery chemistry, 2020-2025",https://www.iea.org/data-and-statistics/charts/average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025,Index (Average 2025 = 100),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""yAxis\\\"": {\n\\\""floor\\\"": 0,\n\\\""max\\\"": 200\n},\n\\\""series\\\"": [{\\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""\\\""}}, {\\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""\\\""}},{\\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""\\\""}}],\n\n\t\\\""tooltip\\\"":\n\t\n\t\t{\\\""shared\\\"":true}\n\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Average;LFP;NMC\n2020;156.48;123.62;189.99\n2021;147.22;110.81;169.09\n2022;157.41;141.19;191.26\n2023;137.04;127.64;157.12\n2024;109.26;89.35;123.57\n2025;100;75;118.52"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""average-battery-pack-price-per-watt-hour-index-by-battery-chemistry-2020-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Index (Average 2025 = 100)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Average;LFP;NMC
+2020;156.48;123.62;189.99
+2021;147.22;110.81;169.09
+2022;157.41;141.19;191.26
+2023;137.04;127.64;157.12
+2024;109.26;89.35;123.57
+2025;100;75;118.52","{
+\""yAxis\"": {
+\""floor\"": 0,
+\""max\"": 200
+},
+\""series\"": [{\""tooltip\"": {\""valueSuffix\"": \""\""}}, {\""tooltip\"": {\""valueSuffix\"": \""\""}},{\""tooltip\"": {\""valueSuffix\"": \""\""}}],
+
+	\""tooltip\"":
+	
+		{\""shared\"":true}
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,2ddd3de9c1894fb645ada00d2b5827fe237afa72a1779e952e4cd3917a47b365,average-battery-pack-price-per-watt-hour-index-by-region-2020-2025,"Average battery pack price per watt-hour index by region, 2020-2025",https://www.iea.org/data-and-statistics/charts/average-battery-pack-price-per-watt-hour-index-by-region-2020-2025,Index (Average 2025 = 100),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""yAxis\\\"": {\n\\\""floor\\\"": 0,\n\\\""max\\\"": 300\n},\n\\\""series\\\"": [{\\\""colorIndex\\\"":6,\\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""\\\""}}, {\\\""colorIndex\\\"":1,\\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""\\\""}},{\\\""colorIndex\\\"":3,\\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""\\\""}}],\n\n\t\\\""tooltip\\\"":\n\t\n\t\t{\\\""shared\\\"":true}\n\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";China;Europe;North America\n2020;127;222;159\n2021;124;197;172\n2022;133;177;164\n2023;124;148;137\n2024;89;132;117\n2025;78;121;112"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""average-battery-pack-price-per-watt-hour-index-by-region-2020-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Index (Average 2025 = 100)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";China;Europe;North America
+2020;127;222;159
+2021;124;197;172
+2022;133;177;164
+2023;124;148;137
+2024;89;132;117
+2025;78;121;112","{
+\""yAxis\"": {
+\""floor\"": 0,
+\""max\"": 300
+},
+\""series\"": [{\""colorIndex\"":6,\""tooltip\"": {\""valueSuffix\"": \""\""}}, {\""colorIndex\"":1,\""tooltip\"": {\""valueSuffix\"": \""\""}},{\""colorIndex\"":3,\""tooltip\"": {\""valueSuffix\"": \""\""}}],
+
+	\""tooltip\"":
+	
+		{\""shared\"":true}
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,9ce2a235d4a33f52e05725b01bd776faa186712b7ba7beb6d5c5e2dc9fc2db0d,average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023,"Average battery size and price index (2018=100) of battery electric cars, 2018-2023",https://www.iea.org/data-and-statistics/charts/average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023,,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\n\n\\\""yAxis\\\"":{\\\""title\\\"":{\\\""text\\\"":\\\""Battery size and price index (2018 = 100)\\\"" }},\n\n    \\\""series\\\"": [\n        {\n            \\\""colorIndex\\\"": 3,\n            \\\""showInLegend\\\"": true\n\n        },\n        {\n            \\\""colorIndex\\\"": 6,\n            \\\""showInLegend\\\"": true\n        },\n        {\n            \\\""colorIndex\\\"": 1,\n            \\\""showInLegend\\\"": true\n        },\n        {\n            \\\""colorIndex\\\"": 3,\n            \\\""className\\\"": \\\""highcharts-dotted\\\"",\n            \\\""showInLegend\\\"": false\n        },\n        {\n            \\\""colorIndex\\\"": 6,\n            \\\""className\\\"": \\\""highcharts-dotted\\\"",\n            \\\""showInLegend\\\"": false\n        },\n        {\n            \\\""colorIndex\\\"": 1,\n            \\\""className\\\"": \\\""highcharts-dotted\\\"",\n            \\\""showInLegend\\\"": false\n        }\n    ]\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";United States;China ;Europe ;US Battery pack size;China Battery pack size;Europe Battery pack size\n2018;100;100;100;100;100;100\n2019;87;107;113;100;123;129\n2020;80;94;99;105;124;131\n2021;75;86;97;105;121;136\n2022;87;102;112;114;134;147\n2023;75;93;103;114;141;157"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""average-battery-size-and-price-index-2018100-of-battery-electric-cars-2018-2023"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":"""",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";United States;China ;Europe ;US Battery pack size;China Battery pack size;Europe Battery pack size
+2018;100;100;100;100;100;100
+2019;87;107;113;100;123;129
+2020;80;94;99;105;124;131
+2021;75;86;97;105;121;136
+2022;87;102;112;114;134;147
+2023;75;93;103;114;141;157","{
+
+
+\""yAxis\"":{\""title\"":{\""text\"":\""Battery size and price index (2018 = 100)\"" }},
+
+    \""series\"": [
+        {
+            \""colorIndex\"": 3,
+            \""showInLegend\"": true
+
+        },
+        {
+            \""colorIndex\"": 6,
+            \""showInLegend\"": true
+        },
+        {
+            \""colorIndex\"": 1,
+            \""showInLegend\"": true
+        },
+        {
+            \""colorIndex\"": 3,
+            \""className\"": \""highcharts-dotted\"",
+            \""showInLegend\"": false
+        },
+        {
+            \""colorIndex\"": 6,
+            \""className\"": \""highcharts-dotted\"",
+            \""showInLegend\"": false
+        },
+        {
+            \""colorIndex\"": 1,
+            \""className\"": \""highcharts-dotted\"",
+            \""showInLegend\"": false
+        }
+    ]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,9a1b5d6fecaa90ba3132e03bbd2b935a948cab7bddf4593ed903cb87018df0ab,average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025,"Average price premium of BEV electric cars in selected emerging markets, 2024-2025",https://www.iea.org/data-and-statistics/charts/average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [{\\\""colorIndex\\\"": 1, \\\""stacking\\\"": \\\""normal\\\""},{\\\""colorIndex\\\"": 9, \\\""stacking\\\"": \\\""normal\\\""},{\\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999, \\\""colorIndex\\\"": 6},{\\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999,\\\""colorIndex\\\"": 4}],\n\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": -0.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Southeast Asia\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 1.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Latin America\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 3.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Europe\\\""}\n}]\n}\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":""; All (2025) ; All (2024) ; Chinese OEMs (2025) ; Domestic OEMs (2025) \n Indonesia ;39;16;40;null\n Malaysia ;97;0;65;13\n Mexico ;2;48;-12;null\n Brazil ;13;11;-2;null\n Türkiye ;11;24;-15;-21"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""average-price-premium-of-bev-electric-cars-in-selected-emerging-markets-2024-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}","; All (2025) ; All (2024) ; Chinese OEMs (2025) ; Domestic OEMs (2025) 
+ Indonesia ;39;16;40;null
+ Malaysia ;97;0;65;13
+ Mexico ;2;48;-12;null
+ Brazil ;13;11;-2;null
+ Türkiye ;11;24;-15;-21","{
+\""series\"": [{\""colorIndex\"": 1, \""stacking\"": \""normal\""},{\""colorIndex\"": 9, \""stacking\"": \""normal\""},{\""type\"": \""scatter\"", \""zIndex\"": 999, \""colorIndex\"": 6},{\""type\"": \""scatter\"", \""zIndex\"": 999,\""colorIndex\"": 4}],
+
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": -0.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Southeast Asia\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 1.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Latin America\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 3.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Europe\""}
+}]
+}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,74ac2c9e6bfe64558a25a0a39b05b72aa0bb513691564b9615d5e5431de93680,average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025,"Average price premium of PHEV electric cars in selected emerging markets, 2024-2025",https://www.iea.org/data-and-statistics/charts/average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [{\\\""colorIndex\\\"": 0, \\\""stacking\\\"": \\\""normal\\\""},{\\\""colorIndex\\\"": 9, \\\""stacking\\\"": \\\""normal\\\""},{\\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999, \\\""colorIndex\\\"": 6},{\\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999,\\\""colorIndex\\\"": 4}],\n\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": -0.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Southeast Asia\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 0.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Latin America\\\""}\n}\n]\n},\n\\\""yAxis\\\"": {\n\\\""tickInterval\\\"": 20,\n\\\""min\\\"": -40}\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":""; All (2025) ; All (2024) ; Chinese OEMs (2025)\n Malaysia;16;68;6\n Mexico;84;17;56\n Brazil;36;110;-8"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""average-price-premium-of-phev-electric-cars-in-selected-emerging-markets-2024-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}","; All (2025) ; All (2024) ; Chinese OEMs (2025)
+ Malaysia;16;68;6
+ Mexico;84;17;56
+ Brazil;36;110;-8","{
+\""series\"": [{\""colorIndex\"": 0, \""stacking\"": \""normal\""},{\""colorIndex\"": 9, \""stacking\"": \""normal\""},{\""type\"": \""scatter\"", \""zIndex\"": 999, \""colorIndex\"": 6},{\""type\"": \""scatter\"", \""zIndex\"": 999,\""colorIndex\"": 4}],
+
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": -0.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Southeast Asia\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 0.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Latin America\""}
+}
+]
+},
+\""yAxis\"": {
+\""tickInterval\"": 20,
+\""min\"": -40}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,43eb239413889b6b12630e0712756d5a0ba9450ce3009915cf6238080dd19afa,battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024,"Battery electric car price and battery system price changes in selected countries, 2023-2024",https://www.iea.org/data-and-statistics/charts/battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [{},{},{},{\\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999, \\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""%\\\""}, \\\""yAxis\\\"": 1, \\\""stacking\\\"": \\\""undefined\\\"", \\\""colorIndex\\\"": 5}],\n\\\""yAxis\\\"": [\n{\\\""min\\\"": -15,\n\\\""max\\\"": 10,\n\\\""labels\\\"": {\\\""format\\\"": \\\""{value}%\\\""},\n\\\""title\\\"": {\\\""text\\\"": \\\""Car price change\\\""},\n\\\""tickAmount\\\"": 6\n},\n{\n\\\""min\\\"": -45,\n\\\""max\\\"": 30,\n\\\""labels\\\"": {\\\""format\\\"": \\\""{value}%\\\""},\n\\\""title\\\"": {\\\""text\\\"": \\\""Battery pack price change\\\""},\n\\\""tickAmount\\\"": 6\n}\n],\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""className\\\"": \\\""\\\"",\n\\\""zIndex\\\"": 999,\n\\\""value\\\"": -0.5,\n\\\""label\\\"": {\\\""text\\\"": \\\""China\\\""}\n},\n{\n\\\""className\\\"": \\\""\\\"",\n\\\""zIndex\\\"": 999,\n\\\""value\\\"": 2.5,\n\\\""label\\\"": {\\\""text\\\"": \\\""United States\\\""}\n},\n{\n\\\""className\\\"": \\\""\\\"",\n\\\""zIndex\\\"": 999,\n\\\""value\\\"": 5.5,\n\\\""label\\\"": {\\\""text\\\"": \\\""Germany\\\""}\n}\n]\n}\n\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";China;United States;Germany;Battery pack price change\nSmall;-7;0;0;-37\nMedium;-11;0;0;-32\nSUV;-8;0;0;-33\nSmall;0;-6;0;-17\nMedium;0;-0.1;0;-23\nSUV;0;-3;0;-15\nSmall;0;0;-4;-12\nMedium;0;0;-1;-11\nSUV;0;0;1;-21"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""battery-electric-car-price-and-battery-system-price-changes-in-selected-countries-2023-2024"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";China;United States;Germany;Battery pack price change
+Small;-7;0;0;-37
+Medium;-11;0;0;-32
+SUV;-8;0;0;-33
+Small;0;-6;0;-17
+Medium;0;-0.1;0;-23
+SUV;0;-3;0;-15
+Small;0;0;-4;-12
+Medium;0;0;-1;-11
+SUV;0;0;1;-21","{
+\""series\"": [{},{},{},{\""type\"": \""scatter\"", \""zIndex\"": 999, \""tooltip\"": {\""valueSuffix\"": \""%\""}, \""yAxis\"": 1, \""stacking\"": \""undefined\"", \""colorIndex\"": 5}],
+\""yAxis\"": [
+{\""min\"": -15,
+\""max\"": 10,
+\""labels\"": {\""format\"": \""{value}%\""},
+\""title\"": {\""text\"": \""Car price change\""},
+\""tickAmount\"": 6
+},
+{
+\""min\"": -45,
+\""max\"": 30,
+\""labels\"": {\""format\"": \""{value}%\""},
+\""title\"": {\""text\"": \""Battery pack price change\""},
+\""tickAmount\"": 6
+}
+],
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""className\"": \""\"",
+\""zIndex\"": 999,
+\""value\"": -0.5,
+\""label\"": {\""text\"": \""China\""}
+},
+{
+\""className\"": \""\"",
+\""zIndex\"": 999,
+\""value\"": 2.5,
+\""label\"": {\""text\"": \""United States\""}
+},
+{
+\""className\"": \""\"",
+\""zIndex\"": 999,
+\""value\"": 5.5,
+\""label\"": {\""text\"": \""Germany\""}
+}
+]
+}
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,6418e8b28bfcf79c78275a3c995c3576c291d84793df4968494487dcfd6bc386,battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025,"Battery electric car price changes by contributing factor in China, the United States and Germany, 2024-2025",https://www.iea.org/data-and-statistics/charts/battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025-2,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [{},{},{},{\\\""colorIndex\\\"": 4},{\\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999, \\\""tooltip\\\"": {\\\""valueSuffix\\\"": \\\""%\\\""}, \\\""stacking\\\"": \\\""undefined\\\"", \\\""colorIndex\\\"": 5}],\n\\\""yAxis\\\"": \n{\n\n\\\""labels\\\"": {\\\""format\\\"": \\\""{value}%\\\""},\n\\\""title\\\"": {\\\""text\\\"": \\\""Car price change\\\""}\n},\n\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""value\\\"": -0.5,\n\\\""label\\\"": {\\\""text\\\"": \\\""China\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""value\\\"": 2.5,\n\\\""label\\\"": {\\\""text\\\"": \\\""Germany\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""value\\\"": 5.5,\n\\\""label\\\"": {\\\""text\\\"": \\\""United States\\\""}\n}\n]\n}\n\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",Battery size,Battery cell price,New models,Others,Net car price change\nSmall,2,-4,-7,2,-7\nMedium,0,-4,-8,-2,-13\nSUV,1,-4,-8,-2,-13\nSmall,3,-2,1,-15,-13\nMedium,1,-3,-2,9,6\nSUV,0,-2,-1,-6,-9\nSmall,0,-2,0,4,2\nMedium,3,-2,0,-1,-1\nSUV,1,-2,-1,1,-2"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""battery-electric-car-price-changes-by-contributing-factor-in-china-the-united-states-and-germany-2024-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",Battery size,Battery cell price,New models,Others,Net car price change
+Small,2,-4,-7,2,-7
+Medium,0,-4,-8,-2,-13
+SUV,1,-4,-8,-2,-13
+Small,3,-2,1,-15,-13
+Medium,1,-3,-2,9,6
+SUV,0,-2,-1,-6,-9
+Small,0,-2,0,4,2
+Medium,3,-2,0,-1,-1
+SUV,1,-2,-1,1,-2","{
+\""series\"": [{},{},{},{\""colorIndex\"": 4},{\""type\"": \""scatter\"", \""zIndex\"": 999, \""tooltip\"": {\""valueSuffix\"": \""%\""}, \""stacking\"": \""undefined\"", \""colorIndex\"": 5}],
+\""yAxis\"": 
+{
+
+\""labels\"": {\""format\"": \""{value}%\""},
+\""title\"": {\""text\"": \""Car price change\""}
+},
+
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""value\"": -0.5,
+\""label\"": {\""text\"": \""China\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""value\"": 2.5,
+\""label\"": {\""text\"": \""Germany\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""value\"": 5.5,
+\""label\"": {\""text\"": \""United States\""}
+}
+]
+}
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,f655a4b653aa927488633e149f6890a9978510044a5d44d132b0e3098a6de940,battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023,"Battery electric car price premium compared to internal combustion engine cars, 2018-2023",https://www.iea.org/data-and-statistics/charts/battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\\\""tooltip\\\"": {\\\""shared\\\"":  true},\n\n\\\""yAxis\\\"":{\\\""title\\\"":{\\\""text\\\"":\\\""BEV price premium (%))\\\"" }},\n\n    \\\""series\\\"": [\n        {\n            \\\""colorIndex\\\"": 3\n\n        },\n        {\n            \\\""colorIndex\\\"": 6   },\n        {\n            \\\""colorIndex\\\"": 1\n        }\n    ]\n\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";United States;China;Europe\n2018;57;\t49;34\n2019;60;21;52\n2020;47;32;44\n2021;45;22;38\n2022;48;5;40\n2023;21;-6;38"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""battery-electric-car-price-premium-compared-to-internal-combustion-engine-cars-2018-2023"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";United States;China;Europe
+2018;57;	49;34
+2019;60;21;52
+2020;47;32;44
+2021;45;22;38
+2022;48;5;40
+2023;21;-6;38","{\""tooltip\"": {\""shared\"":  true},
+
+\""yAxis\"":{\""title\"":{\""text\"":\""BEV price premium (%))\"" }},
+
+    \""series\"": [
+        {
+            \""colorIndex\"": 3
+
+        },
+        {
+            \""colorIndex\"": 6   },
+        {
+            \""colorIndex\"": 1
+        }
+    ]
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,10bfd21830896af0e89aa074de48c2366e7b559d6b97c60ed471b798a00cf5ba,car-model-availability-by-powertrain-2020-2029,"Car model availability by powertrain, 2020-2029",https://www.iea.org/data-and-statistics/charts/car-model-availability-by-powertrain-2020-2029,Number of models,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""yAxis\\\"": {\\\""ceiling\\\"": 1800,\n\\\""tickInterval\\\"": 300},\n\\\""xAxis\\\"": {\n\\\""plotBands\\\"": [\n{\n\\\""from\\\"": 2025.5,\n\\\""to\\\"": 2029.5,\n\\\""className\\\"": \\\""\\\"",\n\\\""label\\\"": {\\\""text\\\"": \\\""Announced models\\\""}\n}\n]\n},\n\n\\\""series\\\"": [{},{\\\""colorIndex\\\"": 6, \\\""stacking\\\"": \\\""normal\\\""},{\\\""colorIndex\\\"": 5, \\\""stacking\\\"": \\\""normal\\\""}]\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Electric cars;ICE cars;Hybrid cars \n2020;410;1380;110\n2021;480;1340;120\n2022;550;1310;140\n2023;670;1320;160\n2024;790;1340;180\n2025;980;1330;190\n2026;1130;1330;210\n2027;1200;1330;220\n2028;1240;1340;230\n2029;1250;1340;240"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""car-model-availability-by-powertrain-2020-2029"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Number of models"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Electric cars;ICE cars;Hybrid cars 
+2020;410;1380;110
+2021;480;1340;120
+2022;550;1310;140
+2023;670;1320;160
+2024;790;1340;180
+2025;980;1330;190
+2026;1130;1330;210
+2027;1200;1330;220
+2028;1240;1340;230
+2029;1250;1340;240","{
+\""yAxis\"": {\""ceiling\"": 1800,
+\""tickInterval\"": 300},
+\""xAxis\"": {
+\""plotBands\"": [
+{
+\""from\"": 2025.5,
+\""to\"": 2029.5,
+\""className\"": \""\"",
+\""label\"": {\""text\"": \""Announced models\""}
+}
+]
+},
+
+\""series\"": [{},{\""colorIndex\"": 6, \""stacking\"": \""normal\""},{\""colorIndex\"": 5, \""stacking\"": \""normal\""}]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,2247dc7694c3889bdc6e12579381089661d19eeeee85ae6b11e96caee734cdc2,consumer-and-government-spending-on-electric-cars-2015-2020,"Consumer and government spending on electric cars, 2015-2020",https://www.iea.org/data-and-statistics/charts/consumer-and-government-spending-on-electric-cars-2015-2020,billion USD,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\t\t\n\t\\\""plotOptions\\\"":{\n\t\t\\\""line\\\"":{\n\t\t\t\\\""marker\\\"":{\n\t\t\t\t\\\""enabled\\\"":true\n\t\t\t}\n\t\t}\n\t},\n\t\\\""xAxis\\\"":{\n\t\t\n\t\t\\\""type\\\"":\\\""category\\\""\n\t\t},\n\t\t\n\t\\\""series\\\"":[{},{},{\n\t\t\\\""type\\\"":\\\""line\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\""%\\\""\n\t\t}\n\t\n\t\n\t}],\n\t\n\t\\\""yAxis\\\"":[{\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":150,\n\t\t\\\""tickInterval\\\"":30,\n\t\t\\\""alignTicks\\\"":false,\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""billion USD\\\""}\n\t\t\n\t\t\n\t}, {\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":25,\n\t\t\\\""tickInterval\\\"":5,\n\t\t\\\""alignTicks\\\"":false,\n\t\t\\\""opposite\\\"":true,\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""\\\""},\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value}%\\\""\n\t\t\t}\n\t\t\n\t\t\n\t}]\n\t\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",Consumer spending,Government spending,Share of government spending as a percentage of total\n2015,18,5,22\n2016,24,7,21\n2017,38,9,19\n2018,66,13,17\n2019,79,11,12\n2020,119,14,10"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""consumer-and-government-spending-on-electric-cars-2015-2020"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""billion USD"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",Consumer spending,Government spending,Share of government spending as a percentage of total
+2015,18,5,22
+2016,24,7,21
+2017,38,9,19
+2018,66,13,17
+2019,79,11,12
+2020,119,14,10","{
+			
+	\""plotOptions\"":{
+		\""line\"":{
+			\""marker\"":{
+				\""enabled\"":true
+			}
+		}
+	},
+	\""xAxis\"":{
+		
+		\""type\"":\""category\""
+		},
+		
+	\""series\"":[{},{},{
+		\""type\"":\""line\"",
+		\""zIndex\"":999,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\""%\""
+		}
+	
+	
+	}],
+	
+	\""yAxis\"":[{
+		\""min\"":0,
+		\""max\"":150,
+		\""tickInterval\"":30,
+		\""alignTicks\"":false,
+		\""title\"":{
+			\""text\"":\""billion USD\""}
+		
+		
+	}, {
+		\""min\"":0,
+		\""max\"":25,
+		\""tickInterval\"":5,
+		\""alignTicks\"":false,
+		\""opposite\"":true,
+		\""title\"":{
+			\""text\"":\""\""},
+		\""labels\"":{
+			\""format\"":\""{value}%\""
+			}
+		
+		
+	}]
+	
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,05416e34628d6e12292adc529aa5e1a4fdf7978a4bf9a3e82e60ead6cbebc559,consumer-and-government-spending-on-electric-cars-2016-2021,"Consumer and government spending on electric cars, 2016-2021",https://www.iea.org/data-and-statistics/charts/consumer-and-government-spending-on-electric-cars-2016-2021,Billion USD (2021),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""plotOptions\\\"":{\n\t\t\\\""line\\\"":{\n\t\t\t\\\""marker\\\"":{\n\t\t\t\t\\\""enabled\\\"":true\n\t\t\t}\n\t\t}\n\t},\n\t\\\""series\\\"":[{},{},{\n\t\t\\\""type\\\"":\\\""line\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\""%\\\"",\n\t\t\t\\\""valueDecimals\\\"":0\n\t\t}\n\t}],\n\\\""yAxis\\\"":[{\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""Billion USD\\\""\n\t\t},\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":250,\n\t\t\\\""alignTicks\\\"":true\n\t}, {\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""\\\""\n\t\t},\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value}%\\\""\n\t\t},\n\t\t\\\""opposite\\\"":true,\n\t\t\\\""min\\\"":0, \n\t\t\\\""max\\\"":25,\n\t\t\\\""alignTicks\\\"":true\n\t}]\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",Consumer spending,Government spending,Share of government spending\n2016,32,7,18\n2017,36,9,20\n2018,69,14,16\n2019,83,12,12\n2020,125,15,11\n2021,249,28,10"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""consumer-and-government-spending-on-electric-cars-2016-2021"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Billion USD (2021)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",Consumer spending,Government spending,Share of government spending
+2016,32,7,18
+2017,36,9,20
+2018,69,14,16
+2019,83,12,12
+2020,125,15,11
+2021,249,28,10","{
+\""plotOptions\"":{
+		\""line\"":{
+			\""marker\"":{
+				\""enabled\"":true
+			}
+		}
+	},
+	\""series\"":[{},{},{
+		\""type\"":\""line\"",
+		\""zIndex\"":999,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\""%\"",
+			\""valueDecimals\"":0
+		}
+	}],
+\""yAxis\"":[{
+		\""title\"":{
+			\""text\"":\""Billion USD\""
+		},
+		\""min\"":0,
+		\""max\"":250,
+		\""alignTicks\"":true
+	}, {
+		\""title\"":{
+			\""text\"":\""\""
+		},
+		\""labels\"":{
+			\""format\"":\""{value}%\""
+		},
+		\""opposite\"":true,
+		\""min\"":0, 
+		\""max\"":25,
+		\""alignTicks\"":true
+	}]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,3ca18a8338b444f38dca0948997fb118f052be268bde97e563f282fc74b0d2b7,difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024,"Difference in production cost between the European Union and China for selected clean energy technologies by contributing factor, 2024",https://www.iea.org/data-and-statistics/charts/difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n    \\\""xAxis\\\"": {\n        \\\""opposite\\\"": true\n    },\n    \\\""series\\\"": [\n        {},\n        {},\n        {},\n        {},\n        {},\n        {},\n        {\n            \\\""colorIndex\\\"": 9\n        }\n    ]\n   \n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";CAPEX;Labour;Energy;Components;Manufacturing inefficiencies;Economies of scale;Other\nSolar PV: Downstream;-8.75;-9.18;-15.1;0;0;-9.55;-4.25\nSolar PV: Upstream;-7.74;-3.37;-36.74;0;0;-8.28;-5.08\nWind: Nacelles;-1.89;-2.18;-0.24;-37.22;0;0;-2.05\nWind: Blades;-4.86;-21.42;-0.78;0;0;0;-3.08\nBatteries;-6.57;-0.93;-1.83;-9.99;-14.77;0;0\nHeat pumps<br>(air-water);0;-10.11;0;-7.79;0;-11.59;-7.26\nElectrolysers;-4.68;-2.24;-10.7;-37.72;0;0;-2.98"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""2"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""0"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""difference-in-production-cost-between-the-european-union-and-china-for-selected-clean-energy-technologies-by-contributing-factor-2024"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""0"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";CAPEX;Labour;Energy;Components;Manufacturing inefficiencies;Economies of scale;Other
+Solar PV: Downstream;-8.75;-9.18;-15.1;0;0;-9.55;-4.25
+Solar PV: Upstream;-7.74;-3.37;-36.74;0;0;-8.28;-5.08
+Wind: Nacelles;-1.89;-2.18;-0.24;-37.22;0;0;-2.05
+Wind: Blades;-4.86;-21.42;-0.78;0;0;0;-3.08
+Batteries;-6.57;-0.93;-1.83;-9.99;-14.77;0;0
+Heat pumps<br>(air-water);0;-10.11;0;-7.79;0;-11.59;-7.26
+Electrolysers;-4.68;-2.24;-10.7;-37.72;0;0;-2.98","{
+    \""xAxis\"": {
+        \""opposite\"": true
+    },
+    \""series\"": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {
+            \""colorIndex\"": 9
+        }
+    ]
+   
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,66d7a036fb5dfd1eb9c463f305bf9042d75107254a3eceb17ce3cfc30b98de41,electric-car-models-available-by-region-2020,"Electric car models available by region, 2020",https://www.iea.org/data-and-statistics/charts/electric-car-models-available-by-region-2020,models,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{ \\\""xAxis\\\"":{\n\t\t\\\""type\\\"":\\\""category\\\"",\n\t\t\\\""plotLines\\\"":[{\n\t\t\t\\\""value\\\"":-0.5,\n\t\t\t\\\""className\\\"":\\\""\\\"",\n\t\t\t\\\""label\\\"":{\n\t\t\t\t\\\""text\\\"":\\\""China\\\""\n\t\t\t}\n\t\t},{\n\t\t\t\\\""value\\\"":4.5,\n\t\t\t\\\""label\\\"":{\n\t\t\t\t\\\""text\\\"":\\\""European Union\\\""\n\t\t\t}\n\t\t},{\n\t\t\t\\\""value\\\"":9.5,\n\t\t\t\\\""label\\\"":{\n\t\t\t\t\\\""text\\\"":\\\""United States\\\""\n\t\t\t}\n\t\t}\n\t\t\t\n\t\t]\n\t}\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",Battery Electric Vehicle (BEV),Plug-in hybrid vehicle (PHEV)\nSmall car,25,0\nMedium car,42,17\nCrossover,7,0\nLarge car,10,7\nSUV,65,27\n Small Car,15,0\n Medium Car,8,18\n Crossover,4,2\n Large car,3,7\n SUV,12,32\n   Small Car,4,0\n   Medium Car,5,9\n   Crossover,1,0\n   Large car,2,5\n   SUV,6,17"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""electric-car-models-available-by-region-2020"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""models"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",Battery Electric Vehicle (BEV),Plug-in hybrid vehicle (PHEV)
+Small car,25,0
+Medium car,42,17
+Crossover,7,0
+Large car,10,7
+SUV,65,27
+ Small Car,15,0
+ Medium Car,8,18
+ Crossover,4,2
+ Large car,3,7
+ SUV,12,32
+   Small Car,4,0
+   Medium Car,5,9
+   Crossover,1,0
+   Large car,2,5
+   SUV,6,17","{ \""xAxis\"":{
+		\""type\"":\""category\"",
+		\""plotLines\"":[{
+			\""value\"":-0.5,
+			\""className\"":\""\"",
+			\""label\"":{
+				\""text\"":\""China\""
+			}
+		},{
+			\""value\"":4.5,
+			\""label\"":{
+				\""text\"":\""European Union\""
+			}
+		},{
+			\""value\"":9.5,
+			\""label\"":{
+				\""text\"":\""United States\""
+			}
+		}
+			
+		]
+	}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,0930ff787e5edbfcb16746c5e96d64be7db29e39e85b03bae0b807bbe510926c,electric-car-models-available-globally-and-average-range-2015-2020,"Electric car models available globally and average range, 2015-2020",https://www.iea.org/data-and-statistics/charts/electric-car-models-available-globally-and-average-range-2015-2020-2,models,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\t\t\n\t\n\t\\\""xAxis\\\"":{\n\t\t\n\t\t\\\""type\\\"":\\\""category\\\""\n\t\t},\n\t\\\""series\\\"":[{},{\\\""colorIndex\\\"":2},{\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\"" km\\\""\n\t\t\t\n\t\t},\n\t\t\\\""colorIndex\\\"":1\n\t},{\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\"" km\\\""\n\t\t\t\n\t\t}\n\t\t\n\t}],\n\t\\\""yAxis\\\"":[{\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":400,\n\t\t\\\""tickInterval\\\"":50,\n\t\t\\\""alignTicks\\\"":false,\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""models\\\""\n\t\t}\n\t}, {\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":400,\n\t\t\\\""tickInterval\\\"":50,\n\t\t\\\""alignTicks\\\"":false,\n\t\t\\\""opposite\\\"":true,\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""range (km)\\\""\n\t\t}\n\t\t\n\t\t\n\t}]\n\t\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",BEV,PHEV,BEV Range,PHEV Range\n2015,55,31,211,53\n2016,69,37,233,54\n2017,103,61,267,58\n2018,149,71,304,57\n2019,165,97,336,50\n2020,235,133,338,57"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""electric-car-models-available-globally-and-average-range-2015-2020"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""models"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",BEV,PHEV,BEV Range,PHEV Range
+2015,55,31,211,53
+2016,69,37,233,54
+2017,103,61,267,58
+2018,149,71,304,57
+2019,165,97,336,50
+2020,235,133,338,57","{
+			
+	
+	\""xAxis\"":{
+		
+		\""type\"":\""category\""
+		},
+	\""series\"":[{},{\""colorIndex\"":2},{
+		\""type\"":\""scatter\"",
+		\""zIndex\"":999,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\"" km\""
+			
+		},
+		\""colorIndex\"":1
+	},{
+		\""type\"":\""scatter\"",
+		\""zIndex\"":999,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\"" km\""
+			
+		}
+		
+	}],
+	\""yAxis\"":[{
+		\""min\"":0,
+		\""max\"":400,
+		\""tickInterval\"":50,
+		\""alignTicks\"":false,
+		\""title\"":{
+			\""text\"":\""models\""
+		}
+	}, {
+		\""min\"":0,
+		\""max\"":400,
+		\""tickInterval\"":50,
+		\""alignTicks\"":false,
+		\""opposite\"":true,
+		\""title\"":{
+			\""text\"":\""range (km)\""
+		}
+		
+		
+	}]
+	
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,962257365cfa8fa6ab0f433feef744407a088697d6d51f6b886e78b846b794ef,electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021,"Electric car models available in selected emerging markets by segment, 2016-2021",https://www.iea.org/data-and-statistics/charts/electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021,available models,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":"""",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",BEV,PHEV\nSmall car\t,13,0\nMedium car,9,4\nCrossover,5,0\nLarge car,10,4\nSUV,22,21"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""0"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""electric-car-models-available-in-selected-emerging-markets-by-segment-2016-2021"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":"""",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""available models"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",BEV,PHEV
+Small car	,13,0
+Medium car,9,4
+Crossover,5,0
+Large car,10,4
+SUV,22,21",
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,a8948171d6d339b41ee7cae4ddcb07a9d03d234b2c7db61d076d2eaac8aea199,electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024,"Electric SUVs price premium compared to conventional equivalents in selected countries, 2021-2024",https://www.iea.org/data-and-statistics/charts/electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [\n{\\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} Germany \\\""}\n\n\n},{\\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} Germany\\\""}},\n{\\\""showInLegend\\\"": false, \\\""colorIndex\\\"": 0, \\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} United States\\\""}}, {\\\""showInLegend\\\"": false, \\\""colorIndex\\\"": 1, \\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} United States\\\""}},\n{\\\""showInLegend\\\"": false, \\\""colorIndex\\\"": 0, \\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} China\\\""}}, {\\\""showInLegend\\\"": false, \\\""colorIndex\\\"": 1, \\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} China\\\""}},{ \\\""colorIndex\\\"": 2, \\\""tooltip\\\"": {\\\""headerFormat\\\"": \\\""{point.key} China\\\""}}\n\n],\n\n\n\n\\\""xAxis\\\"":\n{\n\\\""uniqueNames\\\"": false, \\\""type\\\"": \\\""category\\\"",\n\\\""plotLines\\\"": [\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": -0.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Germany\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 3.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""United States\\\""}\n},\n{\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""value\\\"": 7.5,\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""China\\\""}\n}\n]\n\n\n},\n\\\""plotOptions\\\"": {\\\""line\\\"": {\\\""marker\\\"": {\\\""enabled\\\"": true}}}\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";BEV;PHEV;BEV;PHEV;BEV;PHEV;EREV\n2021;23;39;null;null;null;null;null\n2022;21;21;null;null;null;null;null\n2023;17;37;null;null;null;null;null\n2024;20;54;null;null;null;null;null\n2021;null;null;34;23;null;null;null\n2022;null;null;50;28;null;null;null\n2023;null;null;26;29;null;null;null\n2024;null;null;26;34;null;null;null\n2021;null;null;null;null;37;46;71\n2022;null;null;null;null;10;-2;66\n2023;null;null;null;null;12;-7;65\n2024;null;null;null;null;2;-10;61"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""electric-suvs-price-premium-compared-to-conventional-equivalents-in-selected-countries-2021-2024"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";BEV;PHEV;BEV;PHEV;BEV;PHEV;EREV
+2021;23;39;null;null;null;null;null
+2022;21;21;null;null;null;null;null
+2023;17;37;null;null;null;null;null
+2024;20;54;null;null;null;null;null
+2021;null;null;34;23;null;null;null
+2022;null;null;50;28;null;null;null
+2023;null;null;26;29;null;null;null
+2024;null;null;26;34;null;null;null
+2021;null;null;null;null;37;46;71
+2022;null;null;null;null;10;-2;66
+2023;null;null;null;null;12;-7;65
+2024;null;null;null;null;2;-10;61","{
+\""series\"": [
+{\""tooltip\"": {\""headerFormat\"": \""{point.key} Germany \""}
+
+
+},{\""tooltip\"": {\""headerFormat\"": \""{point.key} Germany\""}},
+{\""showInLegend\"": false, \""colorIndex\"": 0, \""tooltip\"": {\""headerFormat\"": \""{point.key} United States\""}}, {\""showInLegend\"": false, \""colorIndex\"": 1, \""tooltip\"": {\""headerFormat\"": \""{point.key} United States\""}},
+{\""showInLegend\"": false, \""colorIndex\"": 0, \""tooltip\"": {\""headerFormat\"": \""{point.key} China\""}}, {\""showInLegend\"": false, \""colorIndex\"": 1, \""tooltip\"": {\""headerFormat\"": \""{point.key} China\""}},{ \""colorIndex\"": 2, \""tooltip\"": {\""headerFormat\"": \""{point.key} China\""}}
+
+],
+
+
+
+\""xAxis\"":
+{
+\""uniqueNames\"": false, \""type\"": \""category\"",
+\""plotLines\"": [
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": -0.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Germany\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 3.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""United States\""}
+},
+{
+\""className\"": \""highcharts-zero-axis\"",
+\""value\"": 7.5,
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""China\""}
+}
+]
+
+
+},
+\""plotOptions\"": {\""line\"": {\""marker\"": {\""enabled\"": true}}}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,b76658dfb17164b7216857746c3266ed9dd3729b12806c8081167a81040267ea,electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025,"Electric vehicle battery pack driving range and price by chemistry at constant size, 2025",https://www.iea.org/data-and-statistics/charts/electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025,Km,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\\\""plotOptions\\\"":{\\\""line\\\"":{\\\""marker\\\"":{\\\""enabled\\\"":true}}}, \n\n \\\""series\\\"":[{\\\""colorIndex\\\"":0},{\\\""colorIndex\\\"":2,\\\""className\\\"":\\\""highcharts-dotted\\\"",\\\""showInLegend\\\"":false},{ \n\n                             \\\""type\\\"":\\\""scatter\\\"", \n\n                             \\\""zIndex\\\"":999, \n\n                             \\\""colorIndex\\\"":15, \n\n                             \\\""yAxis\\\"":1, \n\n                             \\\""tooltip\\\"":{ \n\n                                           \\\""valueSuffix\\\"":\\\"" thousands USD\\\"", \n\n                                           \\\""valueDecimals\\\"":1} \n\n              }], \n\n\\\""yAxis\\\"":[{\\\""title\\\"":{\\\""text\\\"":\\\""Km\\\"" }, \n\n                             \\\""min\\\"":0, \n\n                             \\\""max\\\"":900, \n\n                             \\\""tickInterval\\\"":100, \n\n                             \\\""alignTicks\\\"":false \n\n              }, { \n\n                             \\\""title\\\"":{\\\""text\\\"":\\\""Thousands USD\\\""}, \n\n                             \\\""labels\\\"":{ \\\""format\\\"":\\\""{value} \\\""}, \n\n                             \\\""opposite\\\"":true, \n\n                             \\\""min\\\"":0, \n\n                             \\\""max\\\"":36, \n\n                             \\\""tickInterval\\\"":4, \n\n                             \\\""alignTicks\\\"":false \n\n              }] \n\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""tints"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Electric car range;Electric car range;Battery pack price\nLi-ion (LFP);400;0;5.4\nLi-ion (LFP)<br>4th generation;490;0;7.4\nLi-ion (NMC);600;0;11.7\nSodium-ion<br>2nd generation;340;0;5.8\nAll solid-state<br>1st generation;0;760;28.5"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""electric-vehicle-battery-pack-driving-range-and-price-by-chemistry-at-constant-size-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Km"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Electric car range;Electric car range;Battery pack price
+Li-ion (LFP);400;0;5.4
+Li-ion (LFP)<br>4th generation;490;0;7.4
+Li-ion (NMC);600;0;11.7
+Sodium-ion<br>2nd generation;340;0;5.8
+All solid-state<br>1st generation;0;760;28.5","{\""plotOptions\"":{\""line\"":{\""marker\"":{\""enabled\"":true}}}, 
+
+ \""series\"":[{\""colorIndex\"":0},{\""colorIndex\"":2,\""className\"":\""highcharts-dotted\"",\""showInLegend\"":false},{ 
+
+                             \""type\"":\""scatter\"", 
+
+                             \""zIndex\"":999, 
+
+                             \""colorIndex\"":15, 
+
+                             \""yAxis\"":1, 
+
+                             \""tooltip\"":{ 
+
+                                           \""valueSuffix\"":\"" thousands USD\"", 
+
+                                           \""valueDecimals\"":1} 
+
+              }], 
+
+\""yAxis\"":[{\""title\"":{\""text\"":\""Km\"" }, 
+
+                             \""min\"":0, 
+
+                             \""max\"":900, 
+
+                             \""tickInterval\"":100, 
+
+                             \""alignTicks\"":false 
+
+              }, { 
+
+                             \""title\"":{\""text\"":\""Thousands USD\""}, 
+
+                             \""labels\"":{ \""format\"":\""{value} \""}, 
+
+                             \""opposite\"":true, 
+
+                             \""min\"":0, 
+
+                             \""max\"":36, 
+
+                             \""tickInterval\"":4, 
+
+                             \""alignTicks\"":false 
+
+              }] 
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,92327f200bfdb5549acc4aa66737b52cc03517cf292a82f7476c04f5c35d50ff,government-spending-on-electric-cars-by-type-2016-2021,"Government spending on electric cars by type, 2016-2021",https://www.iea.org/data-and-statistics/charts/government-spending-on-electric-cars-by-type-2016-2021,Thousand USD (2021),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\\\""series\\\"":[{},{},{\n\t\t\\\""type\\\"":\\\""line\\\"",\n\t\t\\\""yAxis\\\"":1,\n\\\""zIndex\\\"":999,\n\t\\\""colorIndex\\\"":6,\n\t\t\\\""label\\\"":{\n\t\t\t\\\""enabled\\\"":false\n\t\t},\n\t\t\\\""name\\\"":\\\""Government support per unit\\\"",\n\t\t\\\""data\\\"":[{\\\""x\\\"":0,\\\""y\\\"":12},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":10},\n\t\t\t{\\\""x\\\"":2,\\\""y\\\"":8},\n\t\t\t{\\\""x\\\"":3,\\\""y\\\"":6},\n\t\t\t{\\\""x\\\"":4,\\\""y\\\"":5},\n\t\t\t{\\\""x\\\"":5,\\\""y\\\"":4},\n{\\\""x\\\"":5.5,\\\""y\\\"":null},\n\t\t\t{\\\""x\\\"":6,\\\""y\\\"":5},\n\t\t\t{\\\""x\\\"":7,\\\""y\\\"":5},\n\t\t\t{\\\""x\\\"":8,\\\""y\\\"":6},\n\t\t\t{\\\""x\\\"":9,\\\""y\\\"":6},\n\t\t\t{\\\""x\\\"":10,\\\""y\\\"":6},\n\t\t\t{\\\""x\\\"":11,\\\""y\\\"":5},\n\t{\\\""x\\\"":11.5,\\\""y\\\"":null},\n\t\t\t{\\\""x\\\"":12,\\\""y\\\"":8},\n\t\t\t{\\\""x\\\"":13,\\\""y\\\"":7},\n\t\t\t{\\\""x\\\"":14,\\\""y\\\"":8},\n\t\t\t{\\\""x\\\"":15,\\\""y\\\"":5},\n\t\t\t{\\\""x\\\"":16,\\\""y\\\"":2},\n\t\t\t{\\\""x\\\"":17,\\\""y\\\"":3}\n]\n\t}],\n\t\n\\\""yAxis\\\"":[{\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\"" thousand USD (2021)\\\""\n\t\t},\n\t\t\\\""floor\\\"":0,\n\t\t\\\""ceiling\\\"":15,\n\t\t\\\""tickInterval\\\"":5\n\t}, {\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\"" thousand USD (2021)\\\""\n\t\t},\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value}\\\""\n\t\t},\n\t\t\\\""opposite\\\"":true,\n\t\t\\\""floor\\\"":0,\n\t\t\\\""ceiling\\\"":15,\n\t\t\\\""tickInterval\\\"":5\n\t}],\n\\\""xAxis\\\"":\n\t\t{\\\""categories\\\"":\n[\\\""2016\\\"",\\\""2017\\\"",\\\""2018\\\"",\\\""2019\\\"",\\\""2020\\\"",\\\""2021\\\"",\\\""2016\\\"",\\\""2017\\\"",\\\""2018\\\"",\\\""2019\\\"",\\\""2020\\\"",\\\""2021\\\"",\\\""2016\\\"",\\\""2017\\\"",\\\""2018\\\"",\\\""2019\\\"",\\\""2020\\\"",\\\""2021\\\""],\n\t\t\\\""plotLines\\\"":\n\t\t\t\t[{\\\""value\\\"":-0.5,\n\t\t\t\t\\\""className\\\"":\\\""\\\"",\n\t\t\t\t\\\""zIndex\\\"":999,\n\t\t\t\t\\\""label\\\"":\n\t\t\t\t\t{\\\""text\\\"":\\\""China\\\""}\n\t\t\t\t},\n\t\t\t\t{\\\""value\\\"":5.5,\n\t\t\t\t\\\""zIndex\\\"":999,\n\t\t\t\t\\\""label\\\"":\n\t\t\t\t\t\t{\\\""text\\\"":\\\""Europe\\\""}\n\t\t\t\t},\n\t\t\t\t{\\\""value\\\"":11.5,\n\t\t\t\t\\\""zIndex\\\"":999,\n\t\t\t\t\\\""label\\\"":\n\t\t\t\t\t{\\\""text\\\"":\\\""United States\\\""}\n\t\t\t\t}\n\t\t\t\t]\n\t\t}\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"",BEV government spending,PHEV government spending,Government support per unit (right axis)\n0,3.3,0.9\n1,5.1,1.0\n2,6.6,1.6\n3,5.3,1.3\n4,4.9,0.9\n5,10.2,2.3\n6,0.7,0.4\n7,1.2,0.3\n8,1.8,0.4\n9,2.8,0.3\n10,5.6,2.4\n11,9.0,3.5\n12,0.7,0.5\n13,0.8,0.7\n14,1.9,0.9\n15,0.9,0.6\n16,0.2,0.4\n17,0.8,1.2"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""government-spending-on-electric-cars-by-type-2016-2021"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Thousand USD (2021)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",BEV government spending,PHEV government spending,Government support per unit (right axis)
+0,3.3,0.9
+1,5.1,1.0
+2,6.6,1.6
+3,5.3,1.3
+4,4.9,0.9
+5,10.2,2.3
+6,0.7,0.4
+7,1.2,0.3
+8,1.8,0.4
+9,2.8,0.3
+10,5.6,2.4
+11,9.0,3.5
+12,0.7,0.5
+13,0.8,0.7
+14,1.9,0.9
+15,0.9,0.6
+16,0.2,0.4
+17,0.8,1.2","{\""series\"":[{},{},{
+		\""type\"":\""line\"",
+		\""yAxis\"":1,
+\""zIndex\"":999,
+	\""colorIndex\"":6,
+		\""label\"":{
+			\""enabled\"":false
+		},
+		\""name\"":\""Government support per unit\"",
+		\""data\"":[{\""x\"":0,\""y\"":12},
+			{\""x\"":1,\""y\"":10},
+			{\""x\"":2,\""y\"":8},
+			{\""x\"":3,\""y\"":6},
+			{\""x\"":4,\""y\"":5},
+			{\""x\"":5,\""y\"":4},
+{\""x\"":5.5,\""y\"":null},
+			{\""x\"":6,\""y\"":5},
+			{\""x\"":7,\""y\"":5},
+			{\""x\"":8,\""y\"":6},
+			{\""x\"":9,\""y\"":6},
+			{\""x\"":10,\""y\"":6},
+			{\""x\"":11,\""y\"":5},
+	{\""x\"":11.5,\""y\"":null},
+			{\""x\"":12,\""y\"":8},
+			{\""x\"":13,\""y\"":7},
+			{\""x\"":14,\""y\"":8},
+			{\""x\"":15,\""y\"":5},
+			{\""x\"":16,\""y\"":2},
+			{\""x\"":17,\""y\"":3}
+]
+	}],
+	
+\""yAxis\"":[{
+		\""title\"":{
+			\""text\"":\"" thousand USD (2021)\""
+		},
+		\""floor\"":0,
+		\""ceiling\"":15,
+		\""tickInterval\"":5
+	}, {
+		\""title\"":{
+			\""text\"":\"" thousand USD (2021)\""
+		},
+		\""labels\"":{
+			\""format\"":\""{value}\""
+		},
+		\""opposite\"":true,
+		\""floor\"":0,
+		\""ceiling\"":15,
+		\""tickInterval\"":5
+	}],
+\""xAxis\"":
+		{\""categories\"":
+[\""2016\"",\""2017\"",\""2018\"",\""2019\"",\""2020\"",\""2021\"",\""2016\"",\""2017\"",\""2018\"",\""2019\"",\""2020\"",\""2021\"",\""2016\"",\""2017\"",\""2018\"",\""2019\"",\""2020\"",\""2021\""],
+		\""plotLines\"":
+				[{\""value\"":-0.5,
+				\""className\"":\""\"",
+				\""zIndex\"":999,
+				\""label\"":
+					{\""text\"":\""China\""}
+				},
+				{\""value\"":5.5,
+				\""zIndex\"":999,
+				\""label\"":
+						{\""text\"":\""Europe\""}
+				},
+				{\""value\"":11.5,
+				\""zIndex\"":999,
+				\""label\"":
+					{\""text\"":\""United States\""}
+				}
+				]
+		}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,3181e66f0135d4cddeb794ab760ede91e7fcf5d3f37d27bae366189935e42008,installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturers-headquarters-2025,"Installed electric lithium-ion battery cell nameplate manufacturing capacity by region and location of manufacturer’s headquarters, 2025",https://www.iea.org/data-and-statistics/charts/installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturer-s-headquarters-2025,GWh/year,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n    \\\""series\\\"": [\n                      {\\\""colorIndex\\\"": 15},\n                     {\\\""colorIndex\\\"": 0 },\n                     { \\\""colorIndex\\\"": 6},\n                     {\\\""colorIndex\\\"": 3 },\n                     { \\\""colorIndex\\\"": 12},\n{ \\\""colorIndex\\\"":18},\n                     {\\\""colorIndex\\\"": 17 },\n                     { \\\""colorIndex\\\"": 2},\n                     {  \\\""colorIndex\\\"": 8},\n                     {\\\""colorIndex\\\"": 5 },\n                     { \\\""colorIndex\\\"": 14},\n                     { \\\""colorIndex\\\"": 20},\n                     { \\\""type\\\"": \\\""scatter\\\"", \\\""zIndex\\\"": 999, \\\""colorIndex\\\"": 9 }\n                   ]\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""tints"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";China;European Union;North America;Japan;Korea;RoW;China BESS;EU ESS;North America BESS;Japan BESS;Korea BESS;Rest of world ESS;2024\nChina;2990;0;9;13;158;0;560;0;0;0;0;0;2930\nEuropean Union;24;36;16;0;193;0;0;9;0;0;0;1;183\nUnited States;0;0;149;63;79;0;3;11;14;0;12;0;219\nJapan;9;0;0;40;0;0;0;0;0;2;0;0;51\nKorea;0;0;0;0;73;0;0;0;0;0;1;2;53\nRest of world;23;0;0;0;19;15;5;0;0;0;12;4;42"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""installed-electric-lithium-ion-battery-cell-nameplate-manufacturing-capacity-by-region-and-location-of-manufacturers-headquarters-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""GWh/year"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";China;European Union;North America;Japan;Korea;RoW;China BESS;EU ESS;North America BESS;Japan BESS;Korea BESS;Rest of world ESS;2024
+China;2990;0;9;13;158;0;560;0;0;0;0;0;2930
+European Union;24;36;16;0;193;0;0;9;0;0;0;1;183
+United States;0;0;149;63;79;0;3;11;14;0;12;0;219
+Japan;9;0;0;40;0;0;0;0;0;2;0;0;51
+Korea;0;0;0;0;73;0;0;0;0;0;1;2;53
+Rest of world;23;0;0;0;19;15;5;0;0;0;12;4;42","{
+    \""series\"": [
+                      {\""colorIndex\"": 15},
+                     {\""colorIndex\"": 0 },
+                     { \""colorIndex\"": 6},
+                     {\""colorIndex\"": 3 },
+                     { \""colorIndex\"": 12},
+{ \""colorIndex\"":18},
+                     {\""colorIndex\"": 17 },
+                     { \""colorIndex\"": 2},
+                     {  \""colorIndex\"": 8},
+                     {\""colorIndex\"": 5 },
+                     { \""colorIndex\"": 14},
+                     { \""colorIndex\"": 20},
+                     { \""type\"": \""scatter\"", \""zIndex\"": 999, \""colorIndex\"": 9 }
+                   ]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,b6a4a48c42442dbae4972fe3260113a3415bdda6db05d26b067f713de6714568,lithium-ion-battery-deployment-by-application-2015-2025,"Lithium-ion battery deployment by application, 2015-2025",https://www.iea.org/data-and-statistics/charts/lithium-ion-battery-deployment-by-application-2015-2025,GWh,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":"""",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Electric vehicles;Battery storage;Portable electronics;Other applications;Total\n2015;30;1;36;13;0\n2016;51;2;36;15;0\n2017;71;4;39;19;0\n2018;108;9;40;24;0\n2019;132;7;43;30;0\n2020;170;10;50;40;0\n2021;340;20;60;50;0\n2022;560;40;50;60;0\n2023;770;90;50;80;0\n2024;950;160;60;90;0\n2025;0;0;0;0;1600"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""lithium-ion-battery-deployment-by-application-2015-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""GWh"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Electric vehicles;Battery storage;Portable electronics;Other applications;Total
+2015;30;1;36;13;0
+2016;51;2;36;15;0
+2017;71;4;39;19;0
+2018;108;9;40;24;0
+2019;132;7;43;30;0
+2020;170;10;50;40;0
+2021;340;20;60;50;0
+2022;560;40;50;60;0
+2023;770;90;50;80;0
+2024;950;160;60;90;0
+2025;0;0;0;0;1600",
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,9a1960a5537a7927846919739e238e3dbf64c22a999b0b4a203df2cb2ae9ba1f,number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028,"Number of available car models in 2023 and expected new ones by powertrain, country or region and segment, 2024-2028",https://www.iea.org/data-and-statistics/charts/number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028,%,IEA. Licence: CC BY NC 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n    \\\""xAxis\\\"": {\n        \\\""categories\\\"": [ \\\""2023 (ICE)\\\"", \\\""2023 (EV)\\\"", \\\""Launch (EV)\\\"", \\\""2023 (ICE)\\\"", \\\""2023 (EV)\\\"", \\\""Launch (EV)\\\"", \\\""2023 (ICE)\\\"", \\\""2023 (EV)\\\"", \\\""Launch (EV)\\\"", \\\""2023 (ICE)\\\"", \\\""2023 (EV)\\\"", \\\""Launch (EV)\\\""\n            ],\n        \\\""plotLines\\\"": [\n            {\n                \\\""value\\\"": -0.5,\n                \\\""className\\\"": \\\""\\\"",\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""China\\\""\n                },\n                \\\""zIndex\\\"": 999\n            },\n            {\n                \\\""value\\\"": 2.5,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""Europe\\\""\n                },\n                \\\""zIndex\\\"": 999\n            },\n            {\n                \\\""value\\\"": 5.5,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""United States\\\""\n                },\n                \\\""zIndex\\\"": 999\n            },\n {\n                \\\""value\\\"": 8.5,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""World\\\""\n                },\n                \\\""zIndex\\\"": 999\n            }\n        ]\n    },\n    \\\""yAxis\\\"": {\n        \\\""title\\\"": {\n            \\\""text\\\"": \\\""Available models\\\""\n        }\n    }\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY NC 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Small car;Medium car;Large car;SUV;Pick-up truck\n0;3;25;15;58;0\n1;9;26;16;49;0\n2;3;20;27;48;4\n3;11;21;30;36;3\n4;8;20;22;49;1\n5;8;18;23;46;5\n6;3;23;18;50;6\n7;2;9;22;63;4\n8;2;14;22;50;12\n9;12;21;23;38;6\n10;11;22;18;48;1\n11;6;19;22;45;8"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""number-of-available-car-models-in-2023-and-expected-new-ones-by-powertrain-country-or-region-and-segment-2024-2028"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""percent"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Small car;Medium car;Large car;SUV;Pick-up truck
+0;3;25;15;58;0
+1;9;26;16;49;0
+2;3;20;27;48;4
+3;11;21;30;36;3
+4;8;20;22;49;1
+5;8;18;23;46;5
+6;3;23;18;50;6
+7;2;9;22;63;4
+8;2;14;22;50;12
+9;12;21;23;38;6
+10;11;22;18;48;1
+11;6;19;22;45;8","{
+    \""xAxis\"": {
+        \""categories\"": [ \""2023 (ICE)\"", \""2023 (EV)\"", \""Launch (EV)\"", \""2023 (ICE)\"", \""2023 (EV)\"", \""Launch (EV)\"", \""2023 (ICE)\"", \""2023 (EV)\"", \""Launch (EV)\"", \""2023 (ICE)\"", \""2023 (EV)\"", \""Launch (EV)\""
+            ],
+        \""plotLines\"": [
+            {
+                \""value\"": -0.5,
+                \""className\"": \""\"",
+                \""label\"": {
+                    \""text\"": \""China\""
+                },
+                \""zIndex\"": 999
+            },
+            {
+                \""value\"": 2.5,
+                \""label\"": {
+                    \""text\"": \""Europe\""
+                },
+                \""zIndex\"": 999
+            },
+            {
+                \""value\"": 5.5,
+                \""label\"": {
+                    \""text\"": \""United States\""
+                },
+                \""zIndex\"": 999
+            },
+ {
+                \""value\"": 8.5,
+                \""label\"": {
+                    \""text\"": \""World\""
+                },
+                \""zIndex\"": 999
+            }
+        ]
+    },
+    \""yAxis\"": {
+        \""title\"": {
+            \""text\"": \""Available models\""
+        }
+    }
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,4f51be53185e160bc0abcc7af8c0572b3308c4674fe0368b0e31152200b5f27a,number-of-available-electric-car-models-and-driving-range-by-type-2015-2021,"Number of available electric car models and driving range by type, 2015-2021",https://www.iea.org/data-and-statistics/charts/number-of-available-electric-car-models-and-driving-range-by-type-2015-2021,,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\\\""series\\\"":[{},{},{\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""colorIndex\\\"":3,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\"" km\\\""\n\t\t}\n\t},{\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""colorIndex\\\"":4,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\"" km\\\""\n\t\t}\n\t}],\n\\\""yAxis\\\"":[{\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""Number of available models\\\""\n\t\t},\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":500,\n\t\t\\\""tickInterval\\\"":100,\n\t\t\\\""alignTicks\\\"":false\n\t}, {\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""Range (km)\\\""\n\t\t},\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value}\\\""\n\t\t},\n\t\t\\\""opposite\\\"":true,\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":500,\n\t\t\\\""tickInterval\\\"":100,\n\t\t\\\""alignTicks\\\"":false\n\t}]\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";BEV ;PHEV ;BEV Range;PHEV Range\n2015;47;32;211;53\n2016;69;39;233;54\n2017;96;56;267;58\n2018;144;76;304;57\n2019;189;116;336;50\n2020;248;143;338;57\n2021;292;158;350;62"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""number-of-available-electric-car-models-and-driving-range-by-type-2015-2021"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":"""",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";BEV ;PHEV ;BEV Range;PHEV Range
+2015;47;32;211;53
+2016;69;39;233;54
+2017;96;56;267;58
+2018;144;76;304;57
+2019;189;116;336;50
+2020;248;143;338;57
+2021;292;158;350;62","{
+	\""series\"":[{},{},{
+		\""type\"":\""scatter\"",
+		\""zIndex\"":999,
+		\""colorIndex\"":3,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\"" km\""
+		}
+	},{
+		\""type\"":\""scatter\"",
+		\""zIndex\"":999,
+		\""colorIndex\"":4,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\"" km\""
+		}
+	}],
+\""yAxis\"":[{
+		\""title\"":{
+			\""text\"":\""Number of available models\""
+		},
+		\""min\"":0,
+		\""max\"":500,
+		\""tickInterval\"":100,
+		\""alignTicks\"":false
+	}, {
+		\""title\"":{
+			\""text\"":\""Range (km)\""
+		},
+		\""labels\"":{
+			\""format\"":\""{value}\""
+		},
+		\""opposite\"":true,
+		\""min\"":0,
+		\""max\"":500,
+		\""tickInterval\"":100,
+		\""alignTicks\"":false
+	}]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,6ad2807f9dc9e5e34e3f1fd5658d4b112034156fe4dedea1fb78ee10f0205039,number-of-available-electric-car-models-by-type-and-region-2021,"Number of available electric car models by type and region, 2021",https://www.iea.org/data-and-statistics/charts/number-of-available-electric-car-models-by-type-and-region-2021,,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\\\""series\\\"":[{},{},{\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""zIndex\\\"":999,\n\t\t\\\""colorIndex\\\"":4,\n\t\t\\\""yAxis\\\"":1,\n\t\t\\\""tooltip\\\"":{\n\t\t\t\\\""valueSuffix\\\"":\\\""%\\\""\n\t\t}\n\t}],\n\\\""yAxis\\\"":[{\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""Number of available models\\\""\n\t\t},\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":140,\n\t\t\\\""tickInterval\\\"":20,\n\t\t\\\""alignTicks\\\"":false\n\t}, {\n\t\t\\\""title\\\"":{\n\t\t\t\\\""text\\\"":\\\""\\\""\n\t\t},\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value}%\\\""\n\t\t},\n\t\t\\\""opposite\\\"":true,\n\t\t\\\""min\\\"":0,\n\t\t\\\""max\\\"":70,\n\t\t\\\""tickInterval\\\"":10,\n\t\t\\\""alignTicks\\\"":false\n\t}],\n\\\""xAxis\\\"":{\\\""plotLines\\\"":\n\t\t\t\t\t[\n\t\t\t\t\t\t\t{\\\""value\\\"":-0.5,\n\t\t\t\t\t\t\t\\\""zIndex\\\"":999,\n\t\t\t\t\t\t\t\\\""label\\\"":\n\t\t\t\t\t\t\t\t\t{\\\""text\\\"":\\\""China\\\""},\n\t\t\t\t\t\t\t\\\""className\\\"":\\\""\\\""\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t{\\\""value\\\"":4.5,\n\t\t\t\t\t\t\t\\\""zIndex\\\"":999,\n\t\t\t\t\t\t\t\\\""label\\\"":\n\t\t\t\t\t\t\t\t\t{\\\""text\\\"":\\\""European Union\\\""}\n\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t{\\\""value\\\"":9.5,\n\t\t\t\t\t\t\t\\\""zIndex\\\"":999,\n\t\t\t\t\t\t\t\\\""label\\\"":\n\t\t\t\t\t\t\t\t{\\\""text\\\"":\\\""United States\\\""}\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t\t]\n\t\t\t\t\t\t\t}\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";BEV ;PHEV;Share in country total \nSmall car;38;0;13\nMedium car;48;22;23\nCrossover;18;1;6\nLarge car;26;13;13\nSUV;84;48;44\nSmall car ;17;0;9\nMedium car ;11;30;22\nCrossover ;7;2;5\nLarge car ;21;14;19\nSUV ;34;48;45\nSmall car  ;1;0;2\nMedium car  ;5;9;22\nCrossover  ;1;0;2\nLarge car  ;7;4;17\nSUV  ;14;22;57"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""number-of-available-electric-car-models-by-type-and-region-2021"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":"""",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";BEV ;PHEV;Share in country total 
+Small car;38;0;13
+Medium car;48;22;23
+Crossover;18;1;6
+Large car;26;13;13
+SUV;84;48;44
+Small car ;17;0;9
+Medium car ;11;30;22
+Crossover ;7;2;5
+Large car ;21;14;19
+SUV ;34;48;45
+Small car  ;1;0;2
+Medium car  ;5;9;22
+Crossover  ;1;0;2
+Large car  ;7;4;17
+SUV  ;14;22;57","{
+	\""series\"":[{},{},{
+		\""type\"":\""scatter\"",
+		\""zIndex\"":999,
+		\""colorIndex\"":4,
+		\""yAxis\"":1,
+		\""tooltip\"":{
+			\""valueSuffix\"":\""%\""
+		}
+	}],
+\""yAxis\"":[{
+		\""title\"":{
+			\""text\"":\""Number of available models\""
+		},
+		\""min\"":0,
+		\""max\"":140,
+		\""tickInterval\"":20,
+		\""alignTicks\"":false
+	}, {
+		\""title\"":{
+			\""text\"":\""\""
+		},
+		\""labels\"":{
+			\""format\"":\""{value}%\""
+		},
+		\""opposite\"":true,
+		\""min\"":0,
+		\""max\"":70,
+		\""tickInterval\"":10,
+		\""alignTicks\"":false
+	}],
+\""xAxis\"":{\""plotLines\"":
+					[
+							{\""value\"":-0.5,
+							\""zIndex\"":999,
+							\""label\"":
+									{\""text\"":\""China\""},
+							\""className\"":\""\""
+							},
+							{\""value\"":4.5,
+							\""zIndex\"":999,
+							\""label\"":
+									{\""text\"":\""European Union\""}
+							},
+							{\""value\"":9.5,
+							\""zIndex\"":999,
+							\""label\"":
+								{\""text\"":\""United States\""}
+							}
+							]
+							}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,b34c11fc918616bdf1c0dd455b5fb093dc41444c1cfd3e6bad25a6f060970104,price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022,"Price distribution of electric cars compared to overall car market in China, 2021-2022",https://www.iea.org/data-and-statistics/charts/price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022,USD (2021),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\\\""yAxis\\\"":{\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value:.0f}\\\""\n\t\t},\n\t\t\\\""min\\\"":0\n\t},\n\t\\\""plotOptions\\\"":{\n\t\t\\\""series\\\"":{\n\t\t\t\\\""dataLabels\\\"":{\n\t\t\t\t\\\""align\\\"":\\\""left\\\""\n\t\t\t}\n\t\t},\n\t\t\\\""boxplot\\\"":{\n\t\t\t\\\""whiskerLength\\\"":\\\""10%\\\"",\n\t\t\t\\\""pointPadding\\\"":0.2\n\t\t},\n\t\t\\\""scatter\\\"":{\n\t\t\t\\\""marker\\\"":{\n\t\t\t\t\\\""enabled\\\"":true\n\t\t\t},\n\t\t\t\\\""zIndex\\\"":999\n\t\t}\n\t},\n\t\\\""xAxis\\\"":{\n\t\t\\\""categories\\\"":[\\\""Overall car market\\\"",\\\""Electric vehicles\\\""]\n\t},\n\t\\\""series\\\"":[{\n\t\t\\\""type\\\"":\\\""boxplot\\\"",\n\t\t\\\""colorIndex\\\"":1,\n\t\t\\\""name\\\"":\\\""Car price distribution\\\"",\n\t\t\\\""data\\\"":[\n\t\t\t[10068,16984,24428,34972,71961],\n\t\t\t[6016,15351,23228,38750,68139]\n\t\t]\n\t}, {\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""colorIndex\\\"":2,\n\t\t\\\""name\\\"":\\\""BEV average price\\\"",\n\t\t\\\""dataLabels\\\"":{\n\t\t\t\\\""enabled\\\"":true,\n\t\t\t\\\""format\\\"":\\\""{point.name}\\\""\n\t\t},\n\t\t\\\""data\\\"":[\n\t\t\t{\\\""x\\\"":0,\\\""y\\\"":null,\\\""name\\\"":\\\""BEV average price\\\""},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":27244,\\\""name\\\"":\\\""BEV average price\\\""}\n\t\t]\t\n\t}, {\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""name\\\"":\\\""PHEV average price\\\"",\n\t\t\\\""colorIndex\\\"":4,\n\t\t\\\""dataLabels\\\"":{\n\t\t\t\\\""enabled\\\"":true,\n\t\t\t\\\""format\\\"":\\\""{point.name}\\\""\n\t\t},\n\t\t\\\""data\\\"":[\n\t\t\t{\\\""x\\\"":0,\\\""y\\\"":null,\\\""name\\\"":\\\""PHEV average price\\\""},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":39172,\\\""name\\\"":\\\""PHEV average price\\\""}\n\t\t]\t\n\t}]\n}"",""data-chart-charttype"":""columnrange"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":""'"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""0"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-distribution-of-electric-cars-compared-to-overall-car-market-in-china-2021-2022"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""USD (2021)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",',"{
+	\""yAxis\"":{
+		\""labels\"":{
+			\""format\"":\""{value:.0f}\""
+		},
+		\""min\"":0
+	},
+	\""plotOptions\"":{
+		\""series\"":{
+			\""dataLabels\"":{
+				\""align\"":\""left\""
+			}
+		},
+		\""boxplot\"":{
+			\""whiskerLength\"":\""10%\"",
+			\""pointPadding\"":0.2
+		},
+		\""scatter\"":{
+			\""marker\"":{
+				\""enabled\"":true
+			},
+			\""zIndex\"":999
+		}
+	},
+	\""xAxis\"":{
+		\""categories\"":[\""Overall car market\"",\""Electric vehicles\""]
+	},
+	\""series\"":[{
+		\""type\"":\""boxplot\"",
+		\""colorIndex\"":1,
+		\""name\"":\""Car price distribution\"",
+		\""data\"":[
+			[10068,16984,24428,34972,71961],
+			[6016,15351,23228,38750,68139]
+		]
+	}, {
+		\""type\"":\""scatter\"",
+		\""colorIndex\"":2,
+		\""name\"":\""BEV average price\"",
+		\""dataLabels\"":{
+			\""enabled\"":true,
+			\""format\"":\""{point.name}\""
+		},
+		\""data\"":[
+			{\""x\"":0,\""y\"":null,\""name\"":\""BEV average price\""},
+			{\""x\"":1,\""y\"":27244,\""name\"":\""BEV average price\""}
+		]	
+	}, {
+		\""type\"":\""scatter\"",
+		\""name\"":\""PHEV average price\"",
+		\""colorIndex\"":4,
+		\""dataLabels\"":{
+			\""enabled\"":true,
+			\""format\"":\""{point.name}\""
+		},
+		\""data\"":[
+			{\""x\"":0,\""y\"":null,\""name\"":\""PHEV average price\""},
+			{\""x\"":1,\""y\"":39172,\""name\"":\""PHEV average price\""}
+		]	
+	}]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,71ed4b4afea5d8311480dee639b9953e25505e7b5211a39368242b023c0f0215,price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022,"Price distribution of electric cars compared to overall car market in the European Union, 2021-2022",https://www.iea.org/data-and-statistics/charts/price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022,USD (2021),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\\\""yAxis\\\"":{\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value:.0f}\\\""\n\t\t},\n\t\t\\\""min\\\"":0\n\t},\n\t\\\""plotOptions\\\"":{\n\t\t\\\""series\\\"":{\n\t\t\t\\\""dataLabels\\\"":{\n\t\t\t\t\\\""align\\\"":\\\""left\\\""\n\t\t\t}\n\t\t},\n\t\t\\\""boxplot\\\"":{\n\t\t\t\\\""whiskerLength\\\"":\\\""10%\\\"",\n\t\t\t\\\""pointPadding\\\"":0.2\n\t\t},\n\t\t\\\""scatter\\\"":{\n\t\t\t\\\""marker\\\"":{\n\t\t\t\t\\\""enabled\\\"":true\n\t\t\t},\n\t\t\t\\\""zIndex\\\"":999\n\t\t}\n\t},\n\t\\\""xAxis\\\"":{\n\t\t\\\""categories\\\"":[\\\""Overall car market\\\"",\\\""Electric vehicles\\\""]\n\t},\n\t\\\""series\\\"":[{\n\t\t\\\""type\\\"":\\\""boxplot\\\"",\n\t\t\\\""colorIndex\\\"":1,\n\t\t\\\""name\\\"":\\\""Car price distribution\\\"",\n\t\t\\\""data\\\"":[\n\t\t\t[14571,21741,31156,41798,68291],\n\t\t\t[25964,39882,47325,57870,87278]\n\t\t]\n\t}, {\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""colorIndex\\\"":2,\n\t\t\\\""name\\\"":\\\""BEV average price\\\"",\n\t\t\\\""dataLabels\\\"":{\n\t\t\t\\\""enabled\\\"":true,\n\t\t\t\\\""format\\\"":\\\""{point.name}\\\""\n\t\t},\n\t\t\\\""data\\\"":[\n\t\t\t{\\\""x\\\"":0,\\\""y\\\"":null,\\\""name\\\"":\\\""BEV average price\\\""},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":47992,\\\""name\\\"":\\\""BEV average price\\\""}\n\t\t]\t\n\t}, {\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""name\\\"":\\\""PHEV average price\\\"",\n\t\t\\\""colorIndex\\\"":4,\n\t\t\\\""dataLabels\\\"":{\n\t\t\t\\\""enabled\\\"":true,\n\t\t\t\\\""format\\\"":\\\""{point.name}\\\""\n\t\t},\n\t\t\\\""data\\\"":[\n\t\t\t{\\\""x\\\"":0,\\\""y\\\"":null,\\\""name\\\"":\\\""PHEV average price\\\""},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":58353,\\\""name\\\"":\\\""PHEV average price\\\""}\n\t\t]\t\n\t}]\n}"",""data-chart-charttype"":""columnrange"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":""'"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""0"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-european-union-2021-2022"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""USD (2021)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",',"{
+	\""yAxis\"":{
+		\""labels\"":{
+			\""format\"":\""{value:.0f}\""
+		},
+		\""min\"":0
+	},
+	\""plotOptions\"":{
+		\""series\"":{
+			\""dataLabels\"":{
+				\""align\"":\""left\""
+			}
+		},
+		\""boxplot\"":{
+			\""whiskerLength\"":\""10%\"",
+			\""pointPadding\"":0.2
+		},
+		\""scatter\"":{
+			\""marker\"":{
+				\""enabled\"":true
+			},
+			\""zIndex\"":999
+		}
+	},
+	\""xAxis\"":{
+		\""categories\"":[\""Overall car market\"",\""Electric vehicles\""]
+	},
+	\""series\"":[{
+		\""type\"":\""boxplot\"",
+		\""colorIndex\"":1,
+		\""name\"":\""Car price distribution\"",
+		\""data\"":[
+			[14571,21741,31156,41798,68291],
+			[25964,39882,47325,57870,87278]
+		]
+	}, {
+		\""type\"":\""scatter\"",
+		\""colorIndex\"":2,
+		\""name\"":\""BEV average price\"",
+		\""dataLabels\"":{
+			\""enabled\"":true,
+			\""format\"":\""{point.name}\""
+		},
+		\""data\"":[
+			{\""x\"":0,\""y\"":null,\""name\"":\""BEV average price\""},
+			{\""x\"":1,\""y\"":47992,\""name\"":\""BEV average price\""}
+		]	
+	}, {
+		\""type\"":\""scatter\"",
+		\""name\"":\""PHEV average price\"",
+		\""colorIndex\"":4,
+		\""dataLabels\"":{
+			\""enabled\"":true,
+			\""format\"":\""{point.name}\""
+		},
+		\""data\"":[
+			{\""x\"":0,\""y\"":null,\""name\"":\""PHEV average price\""},
+			{\""x\"":1,\""y\"":58353,\""name\"":\""PHEV average price\""}
+		]	
+	}]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,b01bc10f4d37854f0d6b7c05ec855e5b77d5c21c3d418d36101d293be11a7fdc,price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022,"Price distribution of electric cars compared to overall car market in the United States, 2021-2022",https://www.iea.org/data-and-statistics/charts/price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022,USD (2021),IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\t\\\""yAxis\\\"":{\n\t\t\\\""labels\\\"":{\n\t\t\t\\\""format\\\"":\\\""{value:.0f}\\\""\n\t\t},\n\t\t\\\""min\\\"":0\n\t},\n\t\\\""plotOptions\\\"":{\n\t\t\\\""series\\\"":{\n\t\t\t\\\""dataLabels\\\"":{\n\t\t\t\t\\\""align\\\"":\\\""left\\\""\n\t\t\t}\n\t\t},\n\t\t\\\""boxplot\\\"":{\n\t\t\t\\\""whiskerLength\\\"":\\\""10%\\\"",\n\t\t\t\\\""pointPadding\\\"":0.2\n\t\t},\n\t\t\\\""scatter\\\"":{\n\t\t\t\\\""marker\\\"":{\n\t\t\t\t\\\""enabled\\\"":true\n\t\t\t},\n\t\t\t\\\""zIndex\\\"":999\n\t\t}\n\t},\n\t\\\""xAxis\\\"":{\n\t\t\\\""categories\\\"":[\\\""Overall car market\\\"",\\\""Electric vehicles\\\""]\n\t},\n\t\\\""series\\\"":[{\n\t\t\\\""type\\\"":\\\""boxplot\\\"",\n\t\t\\\""colorIndex\\\"":1,\n\t\t\\\""name\\\"":\\\""Car price distribution\\\"",\n\t\t\\\""data\\\"":[\n\t\t\t[22806,29245,36596,45756,68569],\n\t\t\t[29900,43709,49990,51190,86700]\n\t\t]\n\t}, {\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""colorIndex\\\"":2,\n\t\t\\\""name\\\"":\\\""BEV average price\\\"",\n\t\t\\\""dataLabels\\\"":{\n\t\t\t\\\""enabled\\\"":true,\n\t\t\t\\\""format\\\"":\\\""{point.name}\\\""\n\t\t},\n\t\t\\\""data\\\"":[\n\t\t\t{\\\""x\\\"":0,\\\""y\\\"":null,\\\""name\\\"":\\\""BEV average price\\\""},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":52219,\\\""name\\\"":\\\""BEV average price\\\""}\n\t\t]\t\n\t}, {\n\t\t\\\""type\\\"":\\\""scatter\\\"",\n\t\t\\\""name\\\"":\\\""PHEV average price\\\"",\n\t\t\\\""colorIndex\\\"":4,\n\t\t\\\""dataLabels\\\"":{\n\t\t\t\\\""enabled\\\"":true,\n\t\t\t\\\""format\\\"":\\\""{point.name}\\\""\n\t\t},\n\t\t\\\""data\\\"":[\n\t\t\t{\\\""x\\\"":0,\\\""y\\\"":null,\\\""name\\\"":\\\""PHEV average price\\\""},\n\t\t\t{\\\""x\\\"":1,\\\""y\\\"":50519,\\\""name\\\"":\\\""PHEV average price\\\""}\n\t\t]\t\n\t}]\n}"",""data-chart-charttype"":""columnrange"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":""'"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""0"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-distribution-of-electric-cars-compared-to-overall-car-market-in-the-united-states-2021-2022"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""USD (2021)"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",',"{
+	\""yAxis\"":{
+		\""labels\"":{
+			\""format\"":\""{value:.0f}\""
+		},
+		\""min\"":0
+	},
+	\""plotOptions\"":{
+		\""series\"":{
+			\""dataLabels\"":{
+				\""align\"":\""left\""
+			}
+		},
+		\""boxplot\"":{
+			\""whiskerLength\"":\""10%\"",
+			\""pointPadding\"":0.2
+		},
+		\""scatter\"":{
+			\""marker\"":{
+				\""enabled\"":true
+			},
+			\""zIndex\"":999
+		}
+	},
+	\""xAxis\"":{
+		\""categories\"":[\""Overall car market\"",\""Electric vehicles\""]
+	},
+	\""series\"":[{
+		\""type\"":\""boxplot\"",
+		\""colorIndex\"":1,
+		\""name\"":\""Car price distribution\"",
+		\""data\"":[
+			[22806,29245,36596,45756,68569],
+			[29900,43709,49990,51190,86700]
+		]
+	}, {
+		\""type\"":\""scatter\"",
+		\""colorIndex\"":2,
+		\""name\"":\""BEV average price\"",
+		\""dataLabels\"":{
+			\""enabled\"":true,
+			\""format\"":\""{point.name}\""
+		},
+		\""data\"":[
+			{\""x\"":0,\""y\"":null,\""name\"":\""BEV average price\""},
+			{\""x\"":1,\""y\"":52219,\""name\"":\""BEV average price\""}
+		]	
+	}, {
+		\""type\"":\""scatter\"",
+		\""name\"":\""PHEV average price\"",
+		\""colorIndex\"":4,
+		\""dataLabels\"":{
+			\""enabled\"":true,
+			\""format\"":\""{point.name}\""
+		},
+		\""data\"":[
+			{\""x\"":0,\""y\"":null,\""name\"":\""PHEV average price\""},
+			{\""x\"":1,\""y\"":50519,\""name\"":\""PHEV average price\""}
+		]	
+	}]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,f567ec5280d9cd4ecc8771a208895d53bc2e23f0aafa0193060f2bd3326e7ec1,price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022,"Price gap between the sales-weighted average price of conventional and electric cars in selected countries, before subsidy, by size, in 2018 and 2022",https://www.iea.org/data-and-statistics/charts/price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n    \\\""tooltip\\\"": {\n        \\\""shared\\\"": true\n    },\n    \\\""xAxis\\\"": {\n        \\\""categories\\\"": [\n            \\\""2018\\\"",\n            \\\""2022\\\"",\n            \\\""2018\\\"",\n            \\\""2022\\\"",\n            \\\""2018\\\"",\n            \\\""2022\\\"",\n            \\\""2018\\\"",\n            \\\""2022\\\""\n        ],\n \n        \\\""plotLines\\\"": [\n            {\n                \\\""value\\\"": -0.5,\n                \\\""className\\\"": \\\""\\\"",\n                \\\""zIndex\\\"": 999,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""Small\\\""\n                }\n            },\n            {\n                \\\""value\\\"": 1.5,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""Medium\\\""\n                }\n            },\n            {\n                \\\""value\\\"": 3.5,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""SUV\\\""\n                }\n            },\n            {\n                \\\""value\\\"": 5.5,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""All segments\\\""\n                }\n            }\n        ]\n    },\n    \\\""plotOptions\\\"": {\n        \\\""line\\\"": {\n            \\\""marker\\\"": {\n                \\\""enabled\\\"": true\n            }\n        }\n    },\n    \\\""yAxis\\\"": {\n        \\\""floor\\\"": -50,\n        \\\""ceiling\\\"": 200,\n        \\\""tickInterval\\\"": 50\n    },\n    \\\""series\\\"": [\n        {\n            \\\""name\\\"": \\\""China\\\"",\n         \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 6,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 0,\n                    \\\""y\\\"": 71\n                },\n                {\n                    \\\""x\\\"": 1,\n                    \\\""y\\\"": -37\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""France\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 3,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 0,\n                    \\\""y\\\"": 72\n                },\n                {\n                    \\\""x\\\"": 1,\n                    \\\""y\\\"": 51\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""Germany\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 2,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 0,\n                    \\\""y\\\"": 69\n                },\n                {\n                    \\\""x\\\"": 1,\n                    \\\""y\\\"": 53\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United Kingdom\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 7,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 0,\n                    \\\""y\\\"": 86\n                },\n                {\n                    \\\""x\\\"": 1,\n                    \\\""y\\\"": 49\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United States\\\"",\n            \\\""colorIndex\\\"": 1,\n         \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 0,\n                    \\\""y\\\"": 113\n                },\n                {\n                    \\\""x\\\"": 1,\n                    \\\""y\\\"": 64\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""China\\\"",\n            \\\""colorIndex\\\"": 6,\n            \\\""showInLegend\\\"": false\n            ,\n\\\""label\\\"": {\n                \\\""enabled\\\"": false},\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 2,\n                    \\\""y\\\"": 67\n                },\n                {\n                    \\\""x\\\"": 3,\n                    \\\""y\\\"": 29\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""France\\\"",\n         \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 3,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 2,\n                    \\\""y\\\"": 29\n                },\n                {\n                    \\\""x\\\"": 3,\n                    \\\""y\\\"": 41\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""Germany\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 2,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 2,\n                    \\\""y\\\"": 8\n                },\n                {\n                    \\\""x\\\"": 3,\n                    \\\""y\\\"": 12\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United Kingdom\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 7,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 2,\n                    \\\""y\\\"": 12\n                },\n                {\n                    \\\""x\\\"": 3,\n                    \\\""y\\\"": 20\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United States\\\"",\n   \\\""showInLegend\\\"": false\n            ,\n\\\""label\\\"": {\n                \\\""enabled\\\"": false},\n            \\\""colorIndex\\\"": 1,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 2,\n                    \\\""y\\\"": 92\n                },\n                {\n                    \\\""x\\\"": 3,\n                    \\\""y\\\"": 76\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""China\\\"",\n   \\\""showInLegend\\\"": false\n            ,\n\\\""label\\\"": {\n                \\\""enabled\\\"": false},\n            \\\""colorIndex\\\"": 6,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 4,\n                    \\\""y\\\"": 40\n                },\n                {\n                    \\\""x\\\"": 5,\n                    \\\""y\\\"": 10\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""France\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 3,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 4,\n                    \\\""y\\\"": 116\n                },\n                {\n                    \\\""x\\\"": 5,\n                    \\\""y\\\"": 32\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""Germany\\\"",\n                     \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 2,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 4,\n                    \\\""y\\\"": 25\n                },\n                {\n                    \\\""x\\\"": 5,\n                    \\\""y\\\"": 21\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United Kingdom\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 7,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 4,\n                    \\\""y\\\"": 139\n                },\n                {\n                    \\\""x\\\"": 5,\n                    \\\""y\\\"": 51\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United States\\\"",\n   \\\""showInLegend\\\"": false\n            ,\n\\\""label\\\"": {\n                \\\""enabled\\\"": false},\n            \\\""colorIndex\\\"": 1,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 4,\n                    \\\""y\\\"": 170\n                },\n                {\n                    \\\""x\\\"": 5,\n                    \\\""y\\\"": 56\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""China\\\"",\n   \\\""showInLegend\\\"": false\n            ,\n\\\""label\\\"": {\n                \\\""enabled\\\"": false},\n            \\\""colorIndex\\\"": 6,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 6,\n                    \\\""y\\\"": 16\n                },\n                {\n                    \\\""x\\\"": 7,\n                    \\\""y\\\"": -14\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""France\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 3,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 6,\n                    \\\""y\\\"": 37\n                },\n                {\n                    \\\""x\\\"": 7,\n                    \\\""y\\\"": 39\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""Germany\\\"",\n            \\\""showInLegend\\\"": false,\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 2,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 6,\n                    \\\""y\\\"": 7\n                },\n                {\n                    \\\""x\\\"": 7,\n                    \\\""y\\\"": 14\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United Kingdom\\\"",\n            \\\""label\\\"": {\n                \\\""enabled\\\"": false\n            },\n            \\\""colorIndex\\\"": 7,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 6,\n                    \\\""y\\\"": 71\n                },\n                {\n                    \\\""x\\\"": 7,\n                    \\\""y\\\"": 44\n                }\n            ]\n        },\n        {\n            \\\""name\\\"": \\\""United States\\\"",\n   \\\""showInLegend\\\"": false\n            ,\n\\\""label\\\"": {\n                \\\""enabled\\\"": false},\n            \\\""colorIndex\\\"": 1,\n            \\\""data\\\"": [\n                {\n                    \\\""x\\\"": 6,\n                    \\\""y\\\"": 80\n                },\n                {\n                    \\\""x\\\"": 7,\n                    \\\""y\\\"": 59\n                }\n            ]\n        }\n    ],\n\\\""yAxis\\\"": \n{\\\""title\\\"": {\\\""text\\\"": \\\""Electric premium\\\""}}\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"","",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""0"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-gap-between-the-sales-weighted-average-price-of-conventional-and-electric-cars-in-selected-countries-before-subsidy-by-size-in-2018-and-2022"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",",","{
+    \""tooltip\"": {
+        \""shared\"": true
+    },
+    \""xAxis\"": {
+        \""categories\"": [
+            \""2018\"",
+            \""2022\"",
+            \""2018\"",
+            \""2022\"",
+            \""2018\"",
+            \""2022\"",
+            \""2018\"",
+            \""2022\""
+        ],
+ 
+        \""plotLines\"": [
+            {
+                \""value\"": -0.5,
+                \""className\"": \""\"",
+                \""zIndex\"": 999,
+                \""label\"": {
+                    \""text\"": \""Small\""
+                }
+            },
+            {
+                \""value\"": 1.5,
+                \""label\"": {
+                    \""text\"": \""Medium\""
+                }
+            },
+            {
+                \""value\"": 3.5,
+                \""label\"": {
+                    \""text\"": \""SUV\""
+                }
+            },
+            {
+                \""value\"": 5.5,
+                \""label\"": {
+                    \""text\"": \""All segments\""
+                }
+            }
+        ]
+    },
+    \""plotOptions\"": {
+        \""line\"": {
+            \""marker\"": {
+                \""enabled\"": true
+            }
+        }
+    },
+    \""yAxis\"": {
+        \""floor\"": -50,
+        \""ceiling\"": 200,
+        \""tickInterval\"": 50
+    },
+    \""series\"": [
+        {
+            \""name\"": \""China\"",
+         \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 6,
+            \""data\"": [
+                {
+                    \""x\"": 0,
+                    \""y\"": 71
+                },
+                {
+                    \""x\"": 1,
+                    \""y\"": -37
+                }
+            ]
+        },
+        {
+            \""name\"": \""France\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 3,
+            \""data\"": [
+                {
+                    \""x\"": 0,
+                    \""y\"": 72
+                },
+                {
+                    \""x\"": 1,
+                    \""y\"": 51
+                }
+            ]
+        },
+        {
+            \""name\"": \""Germany\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 2,
+            \""data\"": [
+                {
+                    \""x\"": 0,
+                    \""y\"": 69
+                },
+                {
+                    \""x\"": 1,
+                    \""y\"": 53
+                }
+            ]
+        },
+        {
+            \""name\"": \""United Kingdom\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 7,
+            \""data\"": [
+                {
+                    \""x\"": 0,
+                    \""y\"": 86
+                },
+                {
+                    \""x\"": 1,
+                    \""y\"": 49
+                }
+            ]
+        },
+        {
+            \""name\"": \""United States\"",
+            \""colorIndex\"": 1,
+         \""label\"": {
+                \""enabled\"": false
+            },
+            \""data\"": [
+                {
+                    \""x\"": 0,
+                    \""y\"": 113
+                },
+                {
+                    \""x\"": 1,
+                    \""y\"": 64
+                }
+            ]
+        },
+        {
+            \""name\"": \""China\"",
+            \""colorIndex\"": 6,
+            \""showInLegend\"": false
+            ,
+\""label\"": {
+                \""enabled\"": false},
+            \""data\"": [
+                {
+                    \""x\"": 2,
+                    \""y\"": 67
+                },
+                {
+                    \""x\"": 3,
+                    \""y\"": 29
+                }
+            ]
+        },
+        {
+            \""name\"": \""France\"",
+         \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 3,
+            \""data\"": [
+                {
+                    \""x\"": 2,
+                    \""y\"": 29
+                },
+                {
+                    \""x\"": 3,
+                    \""y\"": 41
+                }
+            ]
+        },
+        {
+            \""name\"": \""Germany\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 2,
+            \""data\"": [
+                {
+                    \""x\"": 2,
+                    \""y\"": 8
+                },
+                {
+                    \""x\"": 3,
+                    \""y\"": 12
+                }
+            ]
+        },
+        {
+            \""name\"": \""United Kingdom\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 7,
+            \""data\"": [
+                {
+                    \""x\"": 2,
+                    \""y\"": 12
+                },
+                {
+                    \""x\"": 3,
+                    \""y\"": 20
+                }
+            ]
+        },
+        {
+            \""name\"": \""United States\"",
+   \""showInLegend\"": false
+            ,
+\""label\"": {
+                \""enabled\"": false},
+            \""colorIndex\"": 1,
+            \""data\"": [
+                {
+                    \""x\"": 2,
+                    \""y\"": 92
+                },
+                {
+                    \""x\"": 3,
+                    \""y\"": 76
+                }
+            ]
+        },
+        {
+            \""name\"": \""China\"",
+   \""showInLegend\"": false
+            ,
+\""label\"": {
+                \""enabled\"": false},
+            \""colorIndex\"": 6,
+            \""data\"": [
+                {
+                    \""x\"": 4,
+                    \""y\"": 40
+                },
+                {
+                    \""x\"": 5,
+                    \""y\"": 10
+                }
+            ]
+        },
+        {
+            \""name\"": \""France\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 3,
+            \""data\"": [
+                {
+                    \""x\"": 4,
+                    \""y\"": 116
+                },
+                {
+                    \""x\"": 5,
+                    \""y\"": 32
+                }
+            ]
+        },
+        {
+            \""name\"": \""Germany\"",
+                     \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 2,
+            \""data\"": [
+                {
+                    \""x\"": 4,
+                    \""y\"": 25
+                },
+                {
+                    \""x\"": 5,
+                    \""y\"": 21
+                }
+            ]
+        },
+        {
+            \""name\"": \""United Kingdom\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 7,
+            \""data\"": [
+                {
+                    \""x\"": 4,
+                    \""y\"": 139
+                },
+                {
+                    \""x\"": 5,
+                    \""y\"": 51
+                }
+            ]
+        },
+        {
+            \""name\"": \""United States\"",
+   \""showInLegend\"": false
+            ,
+\""label\"": {
+                \""enabled\"": false},
+            \""colorIndex\"": 1,
+            \""data\"": [
+                {
+                    \""x\"": 4,
+                    \""y\"": 170
+                },
+                {
+                    \""x\"": 5,
+                    \""y\"": 56
+                }
+            ]
+        },
+        {
+            \""name\"": \""China\"",
+   \""showInLegend\"": false
+            ,
+\""label\"": {
+                \""enabled\"": false},
+            \""colorIndex\"": 6,
+            \""data\"": [
+                {
+                    \""x\"": 6,
+                    \""y\"": 16
+                },
+                {
+                    \""x\"": 7,
+                    \""y\"": -14
+                }
+            ]
+        },
+        {
+            \""name\"": \""France\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 3,
+            \""data\"": [
+                {
+                    \""x\"": 6,
+                    \""y\"": 37
+                },
+                {
+                    \""x\"": 7,
+                    \""y\"": 39
+                }
+            ]
+        },
+        {
+            \""name\"": \""Germany\"",
+            \""showInLegend\"": false,
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 2,
+            \""data\"": [
+                {
+                    \""x\"": 6,
+                    \""y\"": 7
+                },
+                {
+                    \""x\"": 7,
+                    \""y\"": 14
+                }
+            ]
+        },
+        {
+            \""name\"": \""United Kingdom\"",
+            \""label\"": {
+                \""enabled\"": false
+            },
+            \""colorIndex\"": 7,
+            \""data\"": [
+                {
+                    \""x\"": 6,
+                    \""y\"": 71
+                },
+                {
+                    \""x\"": 7,
+                    \""y\"": 44
+                }
+            ]
+        },
+        {
+            \""name\"": \""United States\"",
+   \""showInLegend\"": false
+            ,
+\""label\"": {
+                \""enabled\"": false},
+            \""colorIndex\"": 1,
+            \""data\"": [
+                {
+                    \""x\"": 6,
+                    \""y\"": 80
+                },
+                {
+                    \""x\"": 7,
+                    \""y\"": 59
+                }
+            ]
+        }
+    ],
+\""yAxis\"": 
+{\""title\"": {\""text\"": \""Electric premium\""}}
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,7edd0a25b4d256d1d1d2afebd0a08cb30b7450875e8b328bf869db35c04de7bc,price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024,"Price of selected battery materials and lithium-ion batteries, 2015-2024",https://www.iea.org/data-and-statistics/charts/price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024,Index: Jan 2017=100,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\\\""xAxis\\\"":\n{\\\""type\\\"": \\\""datetime\\\""},\n    \\\""series\\\"": [\n        {},\n        {},\n     \n \n        {},\n        {},\n        {},\n        {\n            \\\""type\\\"": \\\""scatter\\\"",\n            \\\""zIndex\\\"": 999,\n            \\\""colorIndex\\\"": 5,\n            \\\""yAxis\\\"": 1,\n            \\\""tooltip\\\"": {\n                \\\""valueSuffix\\\"": \\\"" Index: 2015=100\\\""\n            }\n        }\n    ],\n    \\\""yAxis\\\"": [\n        {\n            \\\""title\\\"": {\n                \\\""text\\\"": \\\""Metal price (Index: Jan 2017=100)\\\""\n            },\n                 \\\""tickAmount\\\"": 7,\n          \\\""tickInterval\\\"": 100,\n            \\\""ceiling\\\"": 600\n        },\n        {\n            \\\""title\\\"": {\n                \\\""text\\\"": \\\""Battery price (Index: 2015=100)\\\""\n            },\n           \\\""tickAmount\\\"": 7,\n            \\\""tickInterval\\\"": 20,\n            \\\""ceiling\\\"": 120\n        }\n    ]\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Cobalt sulfate;Lithium carbonate;Nickel sulphate;Manganese flake;Phosphoric acid;Battery pack price\n1420070400000;80;39;131;101;132;\n1427846400000;82;43;121;92;139;\n1435708800000;83;45;108;83;140;100\n1443657600000;75;57;109;75;140;\n1451606400000;65;127;96;82;123;\n1459468800000;66;143;95;81;123;\n1467331200000;60;124;101;79;123;77\n1475280000000;71;99;93;88;123;\n1483228800000;100;100;100;100;100;\n1491004800000;150;106;109;101;102;\n1498867200000;145;120;106;81;100;57\n1506816000000;173;141;117;89;98;\n1514764800000;221;134;128;109;117;\n1522540800000;261;123;131;102;126;\n1530403200000;181;82;122;150;131;47\n1538352000000;147;61;119;118;132;\n1546300800000;120;63;120;106;131;\n1554076800000;91;62;123;105;126;\n1561939200000;64;53;127;99;113;41\n1569888000000;93;45;147;84;108;\n1577836800000;84;39;135;82;102;\n1585699200000;73;35;116;78;102;\n1593561600000;83;31;121;76;108;36\n1601510400000;95;33;129;80;119;\n1609459200000;134;61;154;134;119;\n1617235200000;126;75;155;133;155;\n1625097600000;148;77;171;185;200;34\n1633046400000;164;164;184;368;215;\n1640995200000;194;323;178;328;229;\n1648771200000;197;381;220;125;264;\n1656633600000;99;385;167;116;296;36\n1664582400000;100;422;177;114;198;\n1672531200000;75;383;197;123;198;\n1680307200000;60;140;176;114;181;\n1688169600000;72;202;147;98;147;31\n1696118400000;63;122;141;89;170;\n1704067200000;51;73;136;92;170;"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2024"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Index: Jan 2017=100"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Cobalt sulfate;Lithium carbonate;Nickel sulphate;Manganese flake;Phosphoric acid;Battery pack price
+1420070400000;80;39;131;101;132;
+1427846400000;82;43;121;92;139;
+1435708800000;83;45;108;83;140;100
+1443657600000;75;57;109;75;140;
+1451606400000;65;127;96;82;123;
+1459468800000;66;143;95;81;123;
+1467331200000;60;124;101;79;123;77
+1475280000000;71;99;93;88;123;
+1483228800000;100;100;100;100;100;
+1491004800000;150;106;109;101;102;
+1498867200000;145;120;106;81;100;57
+1506816000000;173;141;117;89;98;
+1514764800000;221;134;128;109;117;
+1522540800000;261;123;131;102;126;
+1530403200000;181;82;122;150;131;47
+1538352000000;147;61;119;118;132;
+1546300800000;120;63;120;106;131;
+1554076800000;91;62;123;105;126;
+1561939200000;64;53;127;99;113;41
+1569888000000;93;45;147;84;108;
+1577836800000;84;39;135;82;102;
+1585699200000;73;35;116;78;102;
+1593561600000;83;31;121;76;108;36
+1601510400000;95;33;129;80;119;
+1609459200000;134;61;154;134;119;
+1617235200000;126;75;155;133;155;
+1625097600000;148;77;171;185;200;34
+1633046400000;164;164;184;368;215;
+1640995200000;194;323;178;328;229;
+1648771200000;197;381;220;125;264;
+1656633600000;99;385;167;116;296;36
+1664582400000;100;422;177;114;198;
+1672531200000;75;383;197;123;198;
+1680307200000;60;140;176;114;181;
+1688169600000;72;202;147;98;147;31
+1696118400000;63;122;141;89;170;
+1704067200000;51;73;136;92;170;","{\""xAxis\"":
+{\""type\"": \""datetime\""},
+    \""series\"": [
+        {},
+        {},
+     
+ 
+        {},
+        {},
+        {},
+        {
+            \""type\"": \""scatter\"",
+            \""zIndex\"": 999,
+            \""colorIndex\"": 5,
+            \""yAxis\"": 1,
+            \""tooltip\"": {
+                \""valueSuffix\"": \"" Index: 2015=100\""
+            }
+        }
+    ],
+    \""yAxis\"": [
+        {
+            \""title\"": {
+                \""text\"": \""Metal price (Index: Jan 2017=100)\""
+            },
+                 \""tickAmount\"": 7,
+          \""tickInterval\"": 100,
+            \""ceiling\"": 600
+        },
+        {
+            \""title\"": {
+                \""text\"": \""Battery price (Index: 2015=100)\""
+            },
+           \""tickAmount\"": 7,
+            \""tickInterval\"": 20,
+            \""ceiling\"": 120
+        }
+    ]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,bb9eb1e410da18860e1c9143be9084b4e69d014b43afb81b2f709fffa70c600e,price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025,"Price of selected battery metals and lithium-ion battery packs, 2015-2025",https://www.iea.org/data-and-statistics/charts/price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025,Index: Jan 2017=100,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""tooltip\\\"": {\\\""xDateFormat\\\"": \\\""%Y\\\"",\n\\\""shared\\\"": true},\n\n\\\""xAxis\\\"":\n{\\\""type\\\"": \\\""datetime\\\"",\n\\\""labels\\\"": {\\\""format\\\"": \\\""{value:%Y}\\\""}\n\n},\n    \\\""series\\\"": [\n        {},\n        {},\n     {},\n{},\n \n \n        {\n            \\\""type\\\"": \\\""scatter\\\"",\n            \\\""zIndex\\\"": 999,\n            \n            \\\""yAxis\\\"": 1,\n            \\\""tooltip\\\"": {\n                \\\""valueSuffix\\\"": \\\"" Index: 2015=100\\\""\n            }\n        }\n    ],\n    \\\""yAxis\\\"": [\n        {\n            \\\""title\\\"": {\n                \\\""text\\\"": \\\""Metal price (Index: Jan 2017=100)\\\""\n            },\n                 \\\""tickAmount\\\"": 7,\n          \\\""tickInterval\\\"": 100,\n            \\\""ceiling\\\"": 600\n        },\n        {\n            \\\""title\\\"": {\n                \\\""text\\\"": \\\""Battery price (Index: 2015=100)\\\""\n            },\n           \\\""tickAmount\\\"": 7,\n            \\\""tickInterval\\\"": 20,\n            \\\""ceiling\\\"": 120\n        }\n    ]\n}"",""data-chart-charttype"":""line"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Cobalt sulphate;Graphite sphere;Lithium carbonate;Nickel sulphate;Battery pack price\n1420070400000;80.465;139.096;38.957;130.618;null\n1427846400000;82.49;135.669;43.07;121.242;null\n1435708800000;82.944;117.043;44.763;108.264;100\n1443657600000;74.96;116.208;56.934;108.692;null\n1451606400000;64.828;106.185;126.826;95.65;null\n1459468800000;66.195;104.29;143.094;94.894;null\n1467331200000;59.738;101.703;123.948;101.25;76.89\n1475280000000;71.178;99.743;99.42;92.891;null\n1483228800000;100;100;100;100;null\n1491004800000;150.269;99.607;105.931;108.834;null\n1498867200000;145.243;103.812;120.344;106.41;57.451\n1506816000000;173.236;136.387;140.579;116.669;null\n1514764800000;221.243;131.052;133.911;127.602;null\n1522540800000;260.586;130.916;123.392;131.153;null\n1530403200000;181.334;121.613;82.273;121.833;47.084\n1538352000000;146.797;118.117;60.933;119.153;null\n1546300800000;120.144;119.555;63.031;119.735;null\n1554076800000;91.406;104.502;61.9;123.416;null\n1561939200000;63.627;96.915;53.036;127.037;40.821\n1569888000000;92.505;95.925;45.291;146.839;null\n1577836800000;84.175;93.824;38.747;135.295;null\n1585699200000;72.908;90.73;34.718;115.63;null\n1593561600000;83.164;90.236;30.86;121.235;35.637\n1601510400000;94.641;90.632;33.386;128.522;null\n1609459200000;134.438;96.133;61.036;154.037;null\n1617235200000;126.157;97.208;74.905;155.161;null\n1625097600000;148.404;97.41;76.747;171.142;33.477\n1633046400000;164.485;101.833;163.766;183.919;null\n1640995200000;193.545;116.933;323.388;178.383;null\n1648771200000;197.054;112.56;381.383;219.833;null\n1656633600000;99.173;110.29;385.004;167.39;35.853\n1664582400000;100.477;109.661;421.856;177.106;null\n1672531200000;75.356;118.584;382.775;196.653;null\n1680307200000;59.948;105.965;139.946;175.887;null\n1688169600000;72.098;90.523;201.797;146.725;31.102\n1696118400000;63.104;86.027;121.777;141.264;null\n1704067200000;51.192;85.882;72.594;136.107;null\n1711959523000;49.864;81.391;83.159;132.754;null\n1719821923000;46.729;88.758;61.511;128.131;24.838\n1727770723000;44.904;81.991;55.503;129.967;null\n1735719523000;43;80;58;120;null\n1743495523000;77;78;55;123;null"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-of-selected-battery-metals-and-lithium-ion-battery-packs-2015-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":"""",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""Index: Jan 2017=100"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Cobalt sulphate;Graphite sphere;Lithium carbonate;Nickel sulphate;Battery pack price
+1420070400000;80.465;139.096;38.957;130.618;null
+1427846400000;82.49;135.669;43.07;121.242;null
+1435708800000;82.944;117.043;44.763;108.264;100
+1443657600000;74.96;116.208;56.934;108.692;null
+1451606400000;64.828;106.185;126.826;95.65;null
+1459468800000;66.195;104.29;143.094;94.894;null
+1467331200000;59.738;101.703;123.948;101.25;76.89
+1475280000000;71.178;99.743;99.42;92.891;null
+1483228800000;100;100;100;100;null
+1491004800000;150.269;99.607;105.931;108.834;null
+1498867200000;145.243;103.812;120.344;106.41;57.451
+1506816000000;173.236;136.387;140.579;116.669;null
+1514764800000;221.243;131.052;133.911;127.602;null
+1522540800000;260.586;130.916;123.392;131.153;null
+1530403200000;181.334;121.613;82.273;121.833;47.084
+1538352000000;146.797;118.117;60.933;119.153;null
+1546300800000;120.144;119.555;63.031;119.735;null
+1554076800000;91.406;104.502;61.9;123.416;null
+1561939200000;63.627;96.915;53.036;127.037;40.821
+1569888000000;92.505;95.925;45.291;146.839;null
+1577836800000;84.175;93.824;38.747;135.295;null
+1585699200000;72.908;90.73;34.718;115.63;null
+1593561600000;83.164;90.236;30.86;121.235;35.637
+1601510400000;94.641;90.632;33.386;128.522;null
+1609459200000;134.438;96.133;61.036;154.037;null
+1617235200000;126.157;97.208;74.905;155.161;null
+1625097600000;148.404;97.41;76.747;171.142;33.477
+1633046400000;164.485;101.833;163.766;183.919;null
+1640995200000;193.545;116.933;323.388;178.383;null
+1648771200000;197.054;112.56;381.383;219.833;null
+1656633600000;99.173;110.29;385.004;167.39;35.853
+1664582400000;100.477;109.661;421.856;177.106;null
+1672531200000;75.356;118.584;382.775;196.653;null
+1680307200000;59.948;105.965;139.946;175.887;null
+1688169600000;72.098;90.523;201.797;146.725;31.102
+1696118400000;63.104;86.027;121.777;141.264;null
+1704067200000;51.192;85.882;72.594;136.107;null
+1711959523000;49.864;81.391;83.159;132.754;null
+1719821923000;46.729;88.758;61.511;128.131;24.838
+1727770723000;44.904;81.991;55.503;129.967;null
+1735719523000;43;80;58;120;null
+1743495523000;77;78;55;123;null","{
+\""tooltip\"": {\""xDateFormat\"": \""%Y\"",
+\""shared\"": true},
+
+\""xAxis\"":
+{\""type\"": \""datetime\"",
+\""labels\"": {\""format\"": \""{value:%Y}\""}
+
+},
+    \""series\"": [
+        {},
+        {},
+     {},
+{},
+ 
+ 
+        {
+            \""type\"": \""scatter\"",
+            \""zIndex\"": 999,
+            
+            \""yAxis\"": 1,
+            \""tooltip\"": {
+                \""valueSuffix\"": \"" Index: 2015=100\""
+            }
+        }
+    ],
+    \""yAxis\"": [
+        {
+            \""title\"": {
+                \""text\"": \""Metal price (Index: Jan 2017=100)\""
+            },
+                 \""tickAmount\"": 7,
+          \""tickInterval\"": 100,
+            \""ceiling\"": 600
+        },
+        {
+            \""title\"": {
+                \""text\"": \""Battery price (Index: 2015=100)\""
+            },
+           \""tickAmount\"": 7,
+            \""tickInterval\"": 20,
+            \""ceiling\"": 120
+        }
+    ]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,09f504b82bb290afa05c6cad12f902b57f558c614fbea4778bb610aad0470249,price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026,"Price range distribution of available and announced car models in selected markets, 2024-2026",https://www.iea.org/data-and-statistics/charts/price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [{\\\""colorIndex\\\"": 2},{\\\""colorIndex\\\"": 3},{\\\""colorIndex\\\"": 4},{\\\""colorIndex\\\"": 5},{\\\""colorIndex\\\"": 6},{\\\""colorIndex\\\"": 9, \\\""className\\\"": \\\""highcharts-dashed\\\""}\n],\n\\\""yAxis\\\"": \n{\n\\\""max\\\"": 100,\n\\\""tickInterval\\\"": 10,\n\\\""labels\\\"": {\\\""format\\\"": \\\""{value}%\\\""},\n\\\""title\\\"": {\\\""text\\\"": \\\""\\\""}\n},\n\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""value\\\"": -0.5,\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""China\\\""}\n},\n{\n\\\""value\\\"": 3.5,\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Europe\\\""}\n},\n{\n\\\""value\\\"": 7.5,\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""United States\\\""}\n}\n],\n\n\\\""plotBands\\\"": [\n{\n\\\""from\\\"": 2.5,\n\\\""to\\\"": 3.5,\n\\\""className\\\"": \\\""\\\""\n},\n{\n\\\""from\\\"": 6.5,\n\\\""to\\\"": 7.5,\n\\\""className\\\"": \\\""\\\""\n},\n{\n\\\""from\\\"": 10.5,\n\\\""to\\\"": 11.5,\n\\\""className\\\"": \\\""\\\""\n}\n]\n\n}\n\n\n\n\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";<25;25-30;30-40;40-50;>50;Unknown\nICEV (available);45;7;8;7;21;11\nPHEV (available);23;8;11;3;24;31\nBEV (available);39;12;15;7;15;11\nBEV (announced);7;6;1;4;3;80\nICEV (available);16;9;16;13;35;12\nPHEV (available);0;0;1;29;66;5\nBEV (available);3;3;17;25;44;8\nBEV (announced);3;4;4;3;10;76\nICEV (available);10;11;21;17;39;1\nPHEV (available);0;0;7;18;71;4\nBEV (available);0;3;9;21;63;4\nBEV (announced);0;1;4;9;35;51"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""price-range-distribution-of-available-and-announced-car-models-in-selected-markets-2024-2026"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";<25;25-30;30-40;40-50;>50;Unknown
+ICEV (available);45;7;8;7;21;11
+PHEV (available);23;8;11;3;24;31
+BEV (available);39;12;15;7;15;11
+BEV (announced);7;6;1;4;3;80
+ICEV (available);16;9;16;13;35;12
+PHEV (available);0;0;1;29;66;5
+BEV (available);3;3;17;25;44;8
+BEV (announced);3;4;4;3;10;76
+ICEV (available);10;11;21;17;39;1
+PHEV (available);0;0;7;18;71;4
+BEV (available);0;3;9;21;63;4
+BEV (announced);0;1;4;9;35;51","{
+\""series\"": [{\""colorIndex\"": 2},{\""colorIndex\"": 3},{\""colorIndex\"": 4},{\""colorIndex\"": 5},{\""colorIndex\"": 6},{\""colorIndex\"": 9, \""className\"": \""highcharts-dashed\""}
+],
+\""yAxis\"": 
+{
+\""max\"": 100,
+\""tickInterval\"": 10,
+\""labels\"": {\""format\"": \""{value}%\""},
+\""title\"": {\""text\"": \""\""}
+},
+
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""value\"": -0.5,
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""China\""}
+},
+{
+\""value\"": 3.5,
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Europe\""}
+},
+{
+\""value\"": 7.5,
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""United States\""}
+}
+],
+
+\""plotBands\"": [
+{
+\""from\"": 2.5,
+\""to\"": 3.5,
+\""className\"": \""\""
+},
+{
+\""from\"": 6.5,
+\""to\"": 7.5,
+\""className\"": \""\""
+},
+{
+\""from\"": 10.5,
+\""to\"": 11.5,
+\""className\"": \""\""
+}
+]
+
+}
+
+
+
+
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,4f95134281403f315e8229fa6c76aebb4bb386be094d52b835bd9d01be48dd24,share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024,"Share of battery electric car sales that are more or less expensive than conventional equivalents, in selected markets, 2021-2024",https://www.iea.org/data-and-statistics/charts/share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n    \\\""xAxis\\\"": {\n        \\\""type\\\"": \\\""category\\\"",\n        \\\""plotLines\\\"": [\n            {\n                \\\""value\\\"": -0.5,\n                \\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n                \\\""zIndex\\\"": 999,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""China\\\""\n                }\n            },\n            {\n                \\\""value\\\"": 1.5,\n                \\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n                \\\""zIndex\\\"": 999,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""Germany\\\""\n                }\n            },\n            {\n                \\\""value\\\"": 3.5,\n                \\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n                \\\""zIndex\\\"": 999,\n                \\\""label\\\"": {\n                    \\\""text\\\"": \\\""United States\\\""\n                }\n            }\n        ]\n    },\n    \\\""series\\\"": [\n        {\n            \n        },\n        {\n           \n        }\n    ]\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default-highlight"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Less expensive than ICE equivalent;More expensive than ICE equivalent\n2021;51;49\n2024;65;35\n2021;15;85\n2024;29;71\n2021;4;96\n2024;17;83"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""share-of-battery-electric-car-sales-that-are-more-or-less-expensive-than-conventional-equivalents-in-selected-markets-2021-2024"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""percent"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Less expensive than ICE equivalent;More expensive than ICE equivalent
+2021;51;49
+2024;65;35
+2021;15;85
+2024;29;71
+2021;4;96
+2024;17;83","{
+    \""xAxis\"": {
+        \""type\"": \""category\"",
+        \""plotLines\"": [
+            {
+                \""value\"": -0.5,
+                \""className\"": \""highcharts-zero-axis\"",
+                \""zIndex\"": 999,
+                \""label\"": {
+                    \""text\"": \""China\""
+                }
+            },
+            {
+                \""value\"": 1.5,
+                \""className\"": \""highcharts-zero-axis\"",
+                \""zIndex\"": 999,
+                \""label\"": {
+                    \""text\"": \""Germany\""
+                }
+            },
+            {
+                \""value\"": 3.5,
+                \""className\"": \""highcharts-zero-axis\"",
+                \""zIndex\"": 999,
+                \""label\"": {
+                    \""text\"": \""United States\""
+                }
+            }
+        ]
+    },
+    \""series\"": [
+        {
+            
+        },
+        {
+           
+        }
+    ]
+}"
+ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY,a4e3ee1092f4ee6885e43d8a74951a4db79c9614c2e62d6a4157ba64c9db0bc2,share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025,"Share of lithium-ion battery deployment outside China that could be met without supply from China, 2025",https://www.iea.org/data-and-statistics/charts/share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025,%,IEA. Licence: CC BY 4.0,https://www.iea.org/terms/creative-commons-cc-licenses,"{""class"":""m-chart-block"",""data-behavior"":""chart"",""data-chart-chartoptions"":""{\n\\\""series\\\"": [{\\\""colorIndex\\\"": 1},{\\\""colorIndex\\\"": 3},{\\\""colorIndex\\\"": 7},{\\\""colorIndex\\\"": 9},{\\\""colorIndex\\\"": 6, \\\""type\\\"": \\\""line\\\"", \\\""label\\\"": {\\\""text\\\"": \\\""100%\\\"", \\\""enabled\\\"": true}, \\\""showInLegend\\\"": false, \\\""zIndex\\\"": 999, \\\""enableMouseTracking\\\"": false}],\n\n\\\""xAxis\\\"": {\n\\\""plotLines\\\"": [\n{\n\\\""value\\\"": -0.5,\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Battery components\\\""}\n},\n{\n\\\""value\\\"": 6.5,\n\\\""className\\\"": \\\""highcharts-zero-axis\\\"",\n\\\""zIndex\\\"": 999,\n\\\""label\\\"": {\\\""text\\\"": \\\""Battery production\\\""}\n}\n]\n}\n\n}"",""data-chart-charttype"":""column"",""data-chart-colorpalette"":""default"",""data-chart-countries"":"""",""data-chart-credit"":""IEA. Licence: CC BY 4.0"",""data-chart-crediturl"":""https://www.iea.org/terms/creative-commons-cc-licenses"",""data-chart-csv"":"";Europe;North America;Japan and Korea;Rest of world (excluding China);100%\nAnode active materials;0;3;29;14;100\nNCX percursors;0;0;26;20;100\nNCX CAM;17;0;121;0;100\nLFP precursors;1;0;0;0;100\nLFP CAM;1;1;1;10;100\nElectrolyte solvent;0;0;51;0;100\nElectrolyte salt;0;4;43;0;100\nNCX battery cells;64;61;26;9;100\nLFP battery cells;1;21;0;1;100"",""data-chart-csvfile"":"""",""data-chart-datasource"":""0"",""data-chart-decimals"":""0"",""data-chart-download"":""1"",""data-chart-downloadcsv"":""1"",""data-chart-endyear"":"""",""data-chart-flows"":"""",""data-chart-futurescenariolabel"":"""",""data-chart-highlights"":"""",""data-chart-identifier"":""share-of-lithium-ion-battery-deployment-outside-china-that-could-be-met-without-supply-from-china-2025"",""data-chart-issingleyear"":""0"",""data-chart-lasthistoricalyear"":"""",""data-chart-legendtype"":""legend"",""data-chart-listing"":""0"",""data-chart-permalink"":""1"",""data-chart-products"":"""",""data-chart-queryparams"":"""",""data-chart-series"":"""",""data-chart-stacking"":""normal"",""data-chart-startyear"":"""",""data-chart-tooltip"":""1"",""data-chart-units"":""%"",""data-chart-xaxisdimension"":"""",""data-chart-yaxisdimension"":"""",""data-chart-year"":""""}",";Europe;North America;Japan and Korea;Rest of world (excluding China);100%
+Anode active materials;0;3;29;14;100
+NCX percursors;0;0;26;20;100
+NCX CAM;17;0;121;0;100
+LFP precursors;1;0;0;0;100
+LFP CAM;1;1;1;10;100
+Electrolyte solvent;0;0;51;0;100
+Electrolyte salt;0;4;43;0;100
+NCX battery cells;64;61;26;9;100
+LFP battery cells;1;21;0;1;100","{
+\""series\"": [{\""colorIndex\"": 1},{\""colorIndex\"": 3},{\""colorIndex\"": 7},{\""colorIndex\"": 9},{\""colorIndex\"": 6, \""type\"": \""line\"", \""label\"": {\""text\"": \""100%\"", \""enabled\"": true}, \""showInLegend\"": false, \""zIndex\"": 999, \""enableMouseTracking\"": false}],
+
+\""xAxis\"": {
+\""plotLines\"": [
+{
+\""value\"": -0.5,
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Battery components\""}
+},
+{
+\""value\"": 6.5,
+\""className\"": \""highcharts-zero-axis\"",
+\""zIndex\"": 999,
+\""label\"": {\""text\"": \""Battery production\""}
+}
+]
+}
+
+}"

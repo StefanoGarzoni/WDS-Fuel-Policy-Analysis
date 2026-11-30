@@ -1,0 +1,164 @@
+{
+  "checks": {
+    "annual_negative_mutation_rollback": true,
+    "chart_state_mutation_rollback": true,
+    "chart_states": {
+      "blank": 28,
+      "explicit_null": 159,
+      "numeric": 1346,
+      "ragged_absent": 18
+    },
+    "combined_annual_fact_count": 108874,
+    "ember_pairs": 12,
+    "negative_chart_positions": 88,
+    "trend_views_full_regression": true,
+    "unknown_geography": 1238
+  },
+  "comparison": [
+    {
+      "ember_registrations": 43627,
+      "iea_price_sample_sales": "42000",
+      "region": "France",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2019
+    },
+    {
+      "ember_registrations": 165627,
+      "iea_price_sample_sales": "160000",
+      "region": "France",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2021
+    },
+    {
+      "ember_registrations": 207364,
+      "iea_price_sample_sales": "200000",
+      "region": "France",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2022
+    },
+    {
+      "ember_registrations": 63281,
+      "iea_price_sample_sales": "62000",
+      "region": "Germany",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2019
+    },
+    {
+      "ember_registrations": 355961,
+      "iea_price_sample_sales": "350000",
+      "region": "Germany",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2021
+    },
+    {
+      "ember_registrations": 470559,
+      "iea_price_sample_sales": "460000",
+      "region": "Germany",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2022
+    },
+    {
+      "ember_registrations": 524219,
+      "iea_price_sample_sales": "510000",
+      "region": "Germany",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2023
+    },
+    {
+      "ember_registrations": 380609,
+      "iea_price_sample_sales": "370000",
+      "region": "Germany",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2024
+    },
+    {
+      "ember_registrations": 545142,
+      "iea_price_sample_sales": "530000",
+      "region": "Germany",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2025
+    },
+    {
+      "ember_registrations": 10533,
+      "iea_price_sample_sales": "10000",
+      "region": "Italy",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2019
+    },
+    {
+      "ember_registrations": 67484,
+      "iea_price_sample_sales": "67000",
+      "region": "Italy",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2021
+    },
+    {
+      "ember_registrations": 49537,
+      "iea_price_sample_sales": "49000",
+      "region": "Italy",
+      "scope": "retrospective comparator; not equivalent",
+      "year": 2022
+    }
+  ],
+  "contract_sha256": "92961ff466836954d57b045aa28f4b9884c78cc6f6f2d6a2d128444f41c7fed4",
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "043_iea_ev_observations.sql": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad",
+    "045_iea_affordability.sql": "e26eb2309e6eec2375824e66cdfec498dfadfa82c298e06ede9e86c9728dfd5e"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "ember_sha256": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+  "exports": {
+    "affordability_annual.csv": "42089ced00eb5808c8bb29edd5b2b8f0a07dd732366264eec32e790bd6cf9523",
+    "affordability_chart_cells.csv": "090398098d74b023fbb206064947781f1060b6b9f9955e3f7403d2721785f8a6",
+    "affordability_charts.csv": "a7249b63a7a222e1a057892373bc9f79d8cd6a7f834ee35abbfd8b14d503f86f",
+    "affordability_qa.json": "72208277395ecefc020899df902c737b3705f5fa8cd58155de4d2f0dff8f2f17",
+    "affordability_snapshots.csv": "b1d30c79d7eda2b76f2ff66043870df72e245a062ba7c305340d16bb60ba7852"
+  },
+  "persistent_database": false,
+  "runner_sha256": "1ad769969d2d873e7d6ac56eafc4665c6eb9f3514252ed7e335ea1088d6cea24",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real SQL evidence; independent S09 review pending",
+  "tables": {
+    "affordability_annual": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 48589,
+      "second_load": 0
+    },
+    "affordability_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 35,
+      "second_load": 0
+    },
+    "chart_documents": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 33,
+      "second_load": 0
+    },
+    "chart_positions": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 1551,
+      "second_load": 0
+    },
+    "trend_facts": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 60285,
+      "second_load": 0
+    },
+    "trend_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 6,
+      "second_load": 0
+    }
+  },
+  "views": {
+    "wds.v_iea_affordability_annual": 26007,
+    "wds.v_iea_affordability_price_means": 3072,
+    "wds.v_iea_chart_numeric_positions": 1346,
+    "wds.v_iea_ev_2026_canonical": 26778,
+    "wds.v_iea_ev_historical": 25512,
+    "wds.v_iea_ev_legacy": 3615,
+    "wds.v_iea_ev_projections": 1261
+  }
+}

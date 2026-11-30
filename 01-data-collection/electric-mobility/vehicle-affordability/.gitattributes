@@ -2,3 +2,14 @@
 # Immutable artifact bytes (archive publication)
 "/raw/WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip" -text -filter -working-tree-encoding
 "/processed/chart_inventory.json" -text -filter -working-tree-encoding
+
+# S06 frozen exports and code
+*.py text eol=lf
+*.txt text eol=lf
+/processed/affordability_*.csv -text -filter -working-tree-encoding
+/processed/affordability_qa.json -text -filter -working-tree-encoding
+/processed/sql_candidate_manifest.json -text -filter -working-tree-encoding
+/processed/sql_integration_evidence.json -text -filter -working-tree-encoding
+/processed/s06_artifact_manifest.json -text -filter -working-tree-encoding
+/replay/history/run_handoff.ps1 -text -filter -working-tree-encoding
+/replay/history/handoffs/WDS_IEA_AFFORDABILITY_S06_SQL_HANDOFF.zip -text -filter -working-tree-encoding
