@@ -33,3 +33,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R3 additive S09 — 2026-11-30
 
 [Certificate](CERTIFICATION_R3.md) · [SQL evidence](recovery_20261130/r3/sql_integration_evidence.json) · [Independent review](recovery_20261130/r3/s09_review.json) · [Private review archive manifest](recovery_20261130/r3/github_review_archive_manifest.json). 930 new positions; 51,685 combined, 206 contributing PDFs, 223 acquired. Exact readback twice, zero inserts on repeat, lineage, rollback, 464-row view regression and 40 Ember/80 MASE comparisons PASS. Seven local and 11 remote artifact checks; Release digest matches original. No new DDL. Further supplementary table review next, with 17 unused PDFs, 43 original textless pages, nine monthly gaps, 21 publication hints and 24 unknown contributing-PDF dates explicitly open.
+
+## R4 selected native candidate — 2026-11-30
+
+[Review](R4_REGIONAL_CO2_EXTRACTION_20261130.md) · [Contract](recovery_20261130/r4_contract.json). 1,239 region positions + 396 CO2/channel positions; 1,635 total, one original blank, five new and four reused R3 snapshots. 719 percentage checks and 69 sum checks, 124 count revision groups, two byte-identical replays. Real SQL pending; nine month gaps/21 hints unchanged. Other complementary source material remains open.
