@@ -1,0 +1,316 @@
+{
+  "parts": [
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_01 (1).zip",
+        "WDS_ACI_SQL_PART_01.zip"
+      ],
+      "asset": {
+        "asset_id": 811901577,
+        "bytes": 94371970,
+        "name": "e569ef1aba4d1db3180d-WDS_ACI_SQL_PART_01.zip",
+        "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/e569ef1aba4d1db3180d-WDS_ACI_SQL_PART_01.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "f8ddfd17",
+          "path": "parts/source.001"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_01.zip",
+      "part": 1,
+      "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_02 (1).zip",
+        "WDS_ACI_SQL_PART_02 (2).zip",
+        "WDS_ACI_SQL_PART_02.zip"
+      ],
+      "asset": {
+        "asset_id": 811907064,
+        "bytes": 94371970,
+        "name": "3d50295ddfad6e39d48f-WDS_ACI_SQL_PART_02.zip",
+        "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/3d50295ddfad6e39d48f-WDS_ACI_SQL_PART_02.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "3de634a4",
+          "path": "parts/source.002"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_02.zip",
+      "part": 2,
+      "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_03 (1).zip",
+        "WDS_ACI_SQL_PART_03.zip"
+      ],
+      "asset": {
+        "asset_id": 811912282,
+        "bytes": 94371970,
+        "name": "55d0a1b8e3205dd9b936-WDS_ACI_SQL_PART_03.zip",
+        "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/55d0a1b8e3205dd9b936-WDS_ACI_SQL_PART_03.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "08c87f03",
+          "path": "parts/source.003"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_03.zip",
+      "part": 3,
+      "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_04.zip"
+      ],
+      "asset": {
+        "asset_id": 811917772,
+        "bytes": 31259728,
+        "name": "50a8592854403e8069a3-WDS_ACI_SQL_PART_04.zip",
+        "sha256": "50a8592854403e8069a39393190c8835a740db2d8428d1ac397d430481aa1b16",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/50a8592854403e8069a3-WDS_ACI_SQL_PART_04.zip"
+      },
+      "bytes": 31259728,
+      "members": [
+        {
+          "bytes": 27318002,
+          "crc32": "7365cdef",
+          "path": "parts/source.004"
+        },
+        {
+          "bytes": 1376380,
+          "crc32": "bab80733",
+          "path": "data/aci_sheets.csv"
+        },
+        {
+          "bytes": 22789,
+          "crc32": "421aceaa",
+          "path": "data/aci_snapshots_final.csv"
+        },
+        {
+          "bytes": 11004687,
+          "crc32": "604f9c88",
+          "path": "data/aci_vehicle_fleet_final.csv"
+        },
+        {
+          "bytes": 1609,
+          "crc32": "e7e39ce8",
+          "path": "data/manifest.json"
+        },
+        {
+          "bytes": 54,
+          "crc32": "ca80bddf",
+          "path": "pipeline/.gitattributes"
+        },
+        {
+          "bytes": 12302,
+          "crc32": "89b9b3ba",
+          "path": "pipeline/build_aci_sql_exports.py"
+        },
+        {
+          "bytes": 2440,
+          "crc32": "af35b1e6",
+          "path": "pipeline/check_aci_ods.py"
+        },
+        {
+          "bytes": 5009,
+          "crc32": "00ad48f3",
+          "path": "pipeline/finish_aci_exports.py"
+        },
+        {
+          "bytes": 8889,
+          "crc32": "03d7ed65",
+          "path": "pipeline/prepare_aci_full.py"
+        },
+        {
+          "bytes": 365244,
+          "crc32": "50877177",
+          "path": "pipeline/processed/aci_export_qa.json"
+        },
+        {
+          "bytes": 1563,
+          "crc32": "af6bfbad",
+          "path": "pipeline/processed/final_fact_summary.json"
+        },
+        {
+          "bytes": 7956,
+          "crc32": "9f4c4d1d",
+          "path": "pipeline/processed/matrix_final_qa.json"
+        },
+        {
+          "bytes": 542,
+          "crc32": "ecbb6a7e",
+          "path": "pipeline/processed/matrix_physical_readback.json"
+        },
+        {
+          "bytes": 4939,
+          "crc32": "5c4d46a2",
+          "path": "pipeline/processed/ods_fuel_parity.json"
+        },
+        {
+          "bytes": 51576,
+          "crc32": "3d527be3",
+          "path": "pipeline/processed/source_row_summary.json"
+        },
+        {
+          "bytes": 1609,
+          "crc32": "e7e39ce8",
+          "path": "pipeline/processed/sql_candidate_manifest.json"
+        },
+        {
+          "bytes": 7036,
+          "crc32": "2b591fdc",
+          "path": "pipeline/repair_aci_matrices.py"
+        },
+        {
+          "bytes": 2287,
+          "crc32": "919812fb",
+          "path": "pipeline/replay_aci.py"
+        },
+        {
+          "bytes": 16150,
+          "crc32": "e4fadad3",
+          "path": "pipeline/run_aci_sql_local.py"
+        },
+        {
+          "bytes": 3318,
+          "crc32": "002f8fa1",
+          "path": "pipeline/verify_aci_exports.py"
+        },
+        {
+          "bytes": 1274,
+          "crc32": "00d88239",
+          "path": "runner/001_provenance.sql"
+        },
+        {
+          "bytes": 5408,
+          "crc32": "165a05d7",
+          "path": "runner/037_aci_vehicle_fleet.sql"
+        },
+        {
+          "bytes": 1526,
+          "crc32": "44821348",
+          "path": "runner/038_aci_vehicle_fleet_views.sql"
+        },
+        {
+          "bytes": 7730567,
+          "crc32": "c0ce4b7e",
+          "path": "runner/monthly_ev_sales.csv"
+        },
+        {
+          "bytes": 16150,
+          "crc32": "e4fadad3",
+          "path": "runner/run_aci_sql_local.py"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_04.zip",
+      "part": 4,
+      "sha256": "50a8592854403e8069a39393190c8835a740db2d8428d1ac397d430481aa1b16",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 26
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_05.zip"
+      ],
+      "asset": {
+        "asset_id": 811919681,
+        "bytes": 94371970,
+        "name": "2b1e7de265cea43d3955-WDS_ACI_SQL_PART_05.zip",
+        "sha256": "2b1e7de265cea43d395515c875b5d5e549c9bf8a005ce186bdfbbb88cd37eb16",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/2b1e7de265cea43d3955-WDS_ACI_SQL_PART_05.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "960f3c7e",
+          "path": "parts/matrix.001"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_05.zip",
+      "part": 5,
+      "sha256": "2b1e7de265cea43d395515c875b5d5e549c9bf8a005ce186bdfbbb88cd37eb16",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_06.zip"
+      ],
+      "asset": {
+        "asset_id": 811925269,
+        "bytes": 94371970,
+        "name": "27a0d10df532af9247cb-WDS_ACI_SQL_PART_06.zip",
+        "sha256": "27a0d10df532af9247cb42be34de3832be614a42e603da6a2b600ec0079f1fb0",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/27a0d10df532af9247cb-WDS_ACI_SQL_PART_06.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "68089b76",
+          "path": "parts/matrix.002"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_06.zip",
+      "part": 6,
+      "sha256": "27a0d10df532af9247cb42be34de3832be614a42e603da6a2b600ec0079f1fb0",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_07.zip"
+      ],
+      "asset": {
+        "asset_id": 811929895,
+        "bytes": 81213837,
+        "name": "90c6e391a92aef845ba4-WDS_ACI_SQL_PART_07.zip",
+        "sha256": "90c6e391a92aef845ba463a29d5bd784d4701c1c945341893eea07be2068d4ba",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/90c6e391a92aef845ba4-WDS_ACI_SQL_PART_07.zip"
+      },
+      "bytes": 81213837,
+      "members": [
+        {
+          "bytes": 81213707,
+          "crc32": "c953a06e",
+          "path": "parts/matrix.003"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_07.zip",
+      "part": 7,
+      "sha256": "90c6e391a92aef845ba463a29d5bd784d4701c1c945341893eea07be2068d4ba",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    }
+  ],
+  "scope": "One exact ZIP per distinct SHA-256; duplicate names recorded; ordered delivery parts, not additional analytical facts"
+}

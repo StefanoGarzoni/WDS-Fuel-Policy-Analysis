@@ -1,0 +1,1067 @@
+{
+  "aci_alias_names": 11,
+  "aci_historical_packages": [
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_01 (1).zip",
+        "WDS_ACI_SQL_PART_01.zip"
+      ],
+      "asset": {
+        "asset_id": 811901577,
+        "bytes": 94371970,
+        "name": "e569ef1aba4d1db3180d-WDS_ACI_SQL_PART_01.zip",
+        "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/e569ef1aba4d1db3180d-WDS_ACI_SQL_PART_01.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "f8ddfd17",
+          "path": "parts/source.001"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_01.zip",
+      "part": 1,
+      "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_02 (1).zip",
+        "WDS_ACI_SQL_PART_02 (2).zip",
+        "WDS_ACI_SQL_PART_02.zip"
+      ],
+      "asset": {
+        "asset_id": 811907064,
+        "bytes": 94371970,
+        "name": "3d50295ddfad6e39d48f-WDS_ACI_SQL_PART_02.zip",
+        "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/3d50295ddfad6e39d48f-WDS_ACI_SQL_PART_02.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "3de634a4",
+          "path": "parts/source.002"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_02.zip",
+      "part": 2,
+      "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_03 (1).zip",
+        "WDS_ACI_SQL_PART_03.zip"
+      ],
+      "asset": {
+        "asset_id": 811912282,
+        "bytes": 94371970,
+        "name": "55d0a1b8e3205dd9b936-WDS_ACI_SQL_PART_03.zip",
+        "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/55d0a1b8e3205dd9b936-WDS_ACI_SQL_PART_03.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "08c87f03",
+          "path": "parts/source.003"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_03.zip",
+      "part": 3,
+      "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_04.zip"
+      ],
+      "asset": {
+        "asset_id": 811917772,
+        "bytes": 31259728,
+        "name": "50a8592854403e8069a3-WDS_ACI_SQL_PART_04.zip",
+        "sha256": "50a8592854403e8069a39393190c8835a740db2d8428d1ac397d430481aa1b16",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/50a8592854403e8069a3-WDS_ACI_SQL_PART_04.zip"
+      },
+      "bytes": 31259728,
+      "members": [
+        {
+          "bytes": 27318002,
+          "crc32": "7365cdef",
+          "path": "parts/source.004"
+        },
+        {
+          "bytes": 1376380,
+          "crc32": "bab80733",
+          "path": "data/aci_sheets.csv"
+        },
+        {
+          "bytes": 22789,
+          "crc32": "421aceaa",
+          "path": "data/aci_snapshots_final.csv"
+        },
+        {
+          "bytes": 11004687,
+          "crc32": "604f9c88",
+          "path": "data/aci_vehicle_fleet_final.csv"
+        },
+        {
+          "bytes": 1609,
+          "crc32": "e7e39ce8",
+          "path": "data/manifest.json"
+        },
+        {
+          "bytes": 54,
+          "crc32": "ca80bddf",
+          "path": "pipeline/.gitattributes"
+        },
+        {
+          "bytes": 12302,
+          "crc32": "89b9b3ba",
+          "path": "pipeline/build_aci_sql_exports.py"
+        },
+        {
+          "bytes": 2440,
+          "crc32": "af35b1e6",
+          "path": "pipeline/check_aci_ods.py"
+        },
+        {
+          "bytes": 5009,
+          "crc32": "00ad48f3",
+          "path": "pipeline/finish_aci_exports.py"
+        },
+        {
+          "bytes": 8889,
+          "crc32": "03d7ed65",
+          "path": "pipeline/prepare_aci_full.py"
+        },
+        {
+          "bytes": 365244,
+          "crc32": "50877177",
+          "path": "pipeline/processed/aci_export_qa.json"
+        },
+        {
+          "bytes": 1563,
+          "crc32": "af6bfbad",
+          "path": "pipeline/processed/final_fact_summary.json"
+        },
+        {
+          "bytes": 7956,
+          "crc32": "9f4c4d1d",
+          "path": "pipeline/processed/matrix_final_qa.json"
+        },
+        {
+          "bytes": 542,
+          "crc32": "ecbb6a7e",
+          "path": "pipeline/processed/matrix_physical_readback.json"
+        },
+        {
+          "bytes": 4939,
+          "crc32": "5c4d46a2",
+          "path": "pipeline/processed/ods_fuel_parity.json"
+        },
+        {
+          "bytes": 51576,
+          "crc32": "3d527be3",
+          "path": "pipeline/processed/source_row_summary.json"
+        },
+        {
+          "bytes": 1609,
+          "crc32": "e7e39ce8",
+          "path": "pipeline/processed/sql_candidate_manifest.json"
+        },
+        {
+          "bytes": 7036,
+          "crc32": "2b591fdc",
+          "path": "pipeline/repair_aci_matrices.py"
+        },
+        {
+          "bytes": 2287,
+          "crc32": "919812fb",
+          "path": "pipeline/replay_aci.py"
+        },
+        {
+          "bytes": 16150,
+          "crc32": "e4fadad3",
+          "path": "pipeline/run_aci_sql_local.py"
+        },
+        {
+          "bytes": 3318,
+          "crc32": "002f8fa1",
+          "path": "pipeline/verify_aci_exports.py"
+        },
+        {
+          "bytes": 1274,
+          "crc32": "00d88239",
+          "path": "runner/001_provenance.sql"
+        },
+        {
+          "bytes": 5408,
+          "crc32": "165a05d7",
+          "path": "runner/037_aci_vehicle_fleet.sql"
+        },
+        {
+          "bytes": 1526,
+          "crc32": "44821348",
+          "path": "runner/038_aci_vehicle_fleet_views.sql"
+        },
+        {
+          "bytes": 7730567,
+          "crc32": "c0ce4b7e",
+          "path": "runner/monthly_ev_sales.csv"
+        },
+        {
+          "bytes": 16150,
+          "crc32": "e4fadad3",
+          "path": "runner/run_aci_sql_local.py"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_04.zip",
+      "part": 4,
+      "sha256": "50a8592854403e8069a39393190c8835a740db2d8428d1ac397d430481aa1b16",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 26
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_05.zip"
+      ],
+      "asset": {
+        "asset_id": 811919681,
+        "bytes": 94371970,
+        "name": "2b1e7de265cea43d3955-WDS_ACI_SQL_PART_05.zip",
+        "sha256": "2b1e7de265cea43d395515c875b5d5e549c9bf8a005ce186bdfbbb88cd37eb16",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/2b1e7de265cea43d3955-WDS_ACI_SQL_PART_05.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "960f3c7e",
+          "path": "parts/matrix.001"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_05.zip",
+      "part": 5,
+      "sha256": "2b1e7de265cea43d395515c875b5d5e549c9bf8a005ce186bdfbbb88cd37eb16",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_06.zip"
+      ],
+      "asset": {
+        "asset_id": 811925269,
+        "bytes": 94371970,
+        "name": "27a0d10df532af9247cb-WDS_ACI_SQL_PART_06.zip",
+        "sha256": "27a0d10df532af9247cb42be34de3832be614a42e603da6a2b600ec0079f1fb0",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/27a0d10df532af9247cb-WDS_ACI_SQL_PART_06.zip"
+      },
+      "bytes": 94371970,
+      "members": [
+        {
+          "bytes": 94371840,
+          "crc32": "68089b76",
+          "path": "parts/matrix.002"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_06.zip",
+      "part": 6,
+      "sha256": "27a0d10df532af9247cb42be34de3832be614a42e603da6a2b600ec0079f1fb0",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    },
+    {
+      "aliases": [
+        "WDS_ACI_SQL_PART_07.zip"
+      ],
+      "asset": {
+        "asset_id": 811929895,
+        "bytes": 81213837,
+        "name": "90c6e391a92aef845ba4-WDS_ACI_SQL_PART_07.zip",
+        "sha256": "90c6e391a92aef845ba463a29d5bd784d4701c1c945341893eea07be2068d4ba",
+        "tag": "electric-mobility-aci-fleet-archive-20261129",
+        "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/90c6e391a92aef845ba4-WDS_ACI_SQL_PART_07.zip"
+      },
+      "bytes": 81213837,
+      "members": [
+        {
+          "bytes": 81213707,
+          "crc32": "c953a06e",
+          "path": "parts/matrix.003"
+        }
+      ],
+      "name": "WDS_ACI_SQL_PART_07.zip",
+      "part": 7,
+      "sha256": "90c6e391a92aef845ba463a29d5bd784d4701c1c945341893eea07be2068d4ba",
+      "verification": "download_sha256_and_zip_crc",
+      "zip_members": 1
+    }
+  ],
+  "artifact_checks": [
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "blob": "019acec0ee5b100cba8992458714cca66e0a7a46",
+        "bytes": 7525790,
+        "path": "01-data-collection/electric-mobility/aci-fleet/raw/WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+        "sha256": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5"
+      },
+      "name": "WDS_ACI_EARLY_COMPARISON_20261127_093221.zip",
+      "sha256": "9ce86cf6be7c4c26283dc59b98763aaddb9766524cbf2993b9f143483751d5b5",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "blob": "641621b9c380bfb15fb18528127466cfdfd6912b",
+        "bytes": 575682,
+        "path": "01-data-collection/electric-mobility/aci-fleet/raw/WDS_ACI_HISTORICAL_20261127_091626.zip",
+        "sha256": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1"
+      },
+      "name": "WDS_ACI_HISTORICAL_20261127_091626.zip",
+      "sha256": "412b4606418ce49291f8619a75b287123589ec027913c828f33ba72dfafe61b1",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "asset": {
+          "asset_id": 809824622,
+          "bytes": 270334689,
+          "name": "89ece425a56aa7e5d3bd-WDS_ACI_20261126_205553.zip",
+          "sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+          "tag": "electric-mobility-aci-fleet-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/89ece425a56aa7e5d3bd-WDS_ACI_20261126_205553.zip",
+          "verification": "github_sha256_digest"
+        }
+      },
+      "name": "WDS_ACI_20261126_205553.zip",
+      "sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "asset": {
+          "asset_id": 809836670,
+          "bytes": 269957387,
+          "name": "6e52aa7c54ea61f3fbe2-aci_matrix_rows.csv.gz",
+          "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+          "tag": "electric-mobility-aci-fleet-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/6e52aa7c54ea61f3fbe2-aci_matrix_rows.csv.gz",
+          "verification": "github_sha256_digest"
+        }
+      },
+      "name": "aci_matrix_rows.csv.gz",
+      "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "blob": "14d290c15de5ce6d2f915d6014cd89f6c98b044c",
+        "bytes": 1376380,
+        "path": "01-data-collection/electric-mobility/aci-fleet/processed/aci_sheets.csv",
+        "sha256": "6a79adf0346c2cba5ed494f370ea2b1e5e3a7cf69688ff541da531d9e00c01dd"
+      },
+      "name": "aci_sheets.csv",
+      "sha256": "6a79adf0346c2cba5ed494f370ea2b1e5e3a7cf69688ff541da531d9e00c01dd",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "blob": "35769eec8627b23e0757e2c80097feff12c98c30",
+        "bytes": 22789,
+        "path": "01-data-collection/electric-mobility/aci-fleet/processed/aci_snapshots_final.csv",
+        "sha256": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e"
+      },
+      "name": "aci_snapshots_final.csv",
+      "sha256": "d61ab832ebaef285a01006821c739d05b42baa2d857a744f52e71ae9a028464e",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "asset": {
+          "asset_id": 809846226,
+          "bytes": 310433522,
+          "name": "e47bbc80dccbd0196839-aci_source_rows.csv.gz",
+          "sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+          "tag": "electric-mobility-aci-fleet-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-fleet-archive-20261129/e47bbc80dccbd0196839-aci_source_rows.csv.gz",
+          "verification": "github_sha256_digest"
+        }
+      },
+      "name": "aci_source_rows.csv.gz",
+      "sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "aci-fleet",
+      "evidence": {
+        "blob": "a876f772e5681fa5d20741dc563da0836f03dbf0",
+        "bytes": 11004687,
+        "path": "01-data-collection/electric-mobility/aci-fleet/processed/aci_vehicle_fleet_final.csv",
+        "sha256": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b"
+      },
+      "name": "aci_vehicle_fleet_final.csv",
+      "sha256": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "charging-infrastructure",
+      "evidence": {
+        "blob": "aa533d4f3d2785774464b11dcbb8ff611ab90af1",
+        "bytes": 2191137,
+        "path": "01-data-collection/electric-mobility/charging-infrastructure/raw/WDS_EAFO_20261127_140004.zip",
+        "sha256": "3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56"
+      },
+      "name": "WDS_EAFO_20261127_140004.zip",
+      "sha256": "3172170c7a9c08052546d7338540e7c17be08ebc9098a7fa4f63f741e5fd0f56",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "charging-infrastructure",
+      "evidence": {
+        "blob": "186d456f7c550a0c3a014c9373e25a32d718736c",
+        "bytes": 622057,
+        "path": "01-data-collection/electric-mobility/charging-infrastructure/raw/WDS_EAFO_RECOVERY_20261127_140923.zip",
+        "sha256": "c4566b34e3beae72eb6f0b852b2f40edd478a15e54e743094f22d3616cc082e4"
+      },
+      "name": "WDS_EAFO_RECOVERY_20261127_140923.zip",
+      "sha256": "c4566b34e3beae72eb6f0b852b2f40edd478a15e54e743094f22d3616cc082e4",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "charging-infrastructure",
+      "evidence": {
+        "blob": "3e2bc01968dcb6f7b192207e8042c38b28897300",
+        "bytes": 347307,
+        "path": "01-data-collection/electric-mobility/charging-infrastructure/processed/eafo_documents.csv",
+        "sha256": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52"
+      },
+      "name": "eafo_documents.csv",
+      "sha256": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "charging-infrastructure",
+      "evidence": {
+        "blob": "25da5797e55c82b1e437f81bd89a0ff891149086",
+        "bytes": 3704936,
+        "path": "01-data-collection/electric-mobility/charging-infrastructure/processed/eafo_observations.csv",
+        "sha256": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d"
+      },
+      "name": "eafo_observations.csv",
+      "sha256": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "electricity-prices",
+      "evidence": {
+        "blob": "bf558a95c3c28cec9daaaf5d790ef4d5d0df8a80",
+        "bytes": 1526747,
+        "path": "01-data-collection/electric-mobility/electricity-prices/replay/history/handoffs/electricity-handoff.zip",
+        "sha256": "393a631fbe3f237278de42d89d06ec5ea3ab41f15b127c7b0a6c3685814cdb00"
+      },
+      "name": "electricity-handoff.zip",
+      "sha256": "393a631fbe3f237278de42d89d06ec5ea3ab41f15b127c7b0a6c3685814cdb00",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "eurostat-charging",
+      "evidence": {
+        "blob": "910a3ff9b52db35d704f6521f4ac05fb162679ce",
+        "bytes": 77380,
+        "path": "01-data-collection/electric-mobility/eurostat-charging/raw/WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip",
+        "sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1"
+      },
+      "name": "WDS_EUROSTAT_CHARGING_20261129_160149_224567.zip",
+      "sha256": "cea438963b66bf98f033bcccdf66098f83b36b0f6dd73e18196a3c662cb4b6b1",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "eurostat-charging",
+      "evidence": {
+        "blob": "fc5406117280f44dafe38af2580b7705021af30b",
+        "bytes": 78335,
+        "path": "01-data-collection/electric-mobility/eurostat-charging/replay/history/handoffs/WDS_EUROSTAT_CHARGING_S06_SQL_HANDOFF.zip",
+        "sha256": "1e32ea402a63315f5f36ce231069ba8e84d45f7a47c283393cdad2934d9fa14e"
+      },
+      "name": "WDS_EUROSTAT_CHARGING_S06_SQL_HANDOFF.zip",
+      "sha256": "1e32ea402a63315f5f36ce231069ba8e84d45f7a47c283393cdad2934d9fa14e",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "ev-registrations",
+      "evidence": {
+        "blob": "722b9d158ae95c4652cb96c210a79179b1b50dac",
+        "bytes": 2825123,
+        "path": "01-data-collection/electric-mobility/ev-registrations/replay/history/handoffs/ember-handoff.zip",
+        "sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7"
+      },
+      "name": "ember-handoff.zip",
+      "sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "f5ebe2fe8d0bf16b5f1d5797ee452850d6d57fe0",
+        "bytes": 2508031,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/raw/EV data by country 2026.xlsx",
+        "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a"
+      },
+      "name": "EV data by country 2026.xlsx",
+      "sha256": "cb6c056fd2c495ee0d52369e547119b5519f3a8df98cab6579a1d4c88bd3561a",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "fb77cd41ee5aa37702c48af21d85c6dd891858d6",
+        "bytes": 1921067,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/raw/GEVO2026 Policy Explorer.pdf",
+        "sha256": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510"
+      },
+      "name": "GEVO2026 Policy Explorer.pdf",
+      "sha256": "9c84eba7c434ca3138a7a0289d75b4014bd23825d9f55a08a0aa738a7f8fb510",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "d7ea7c74f07df8b05082ba6e8616124561d6f4d3",
+        "bytes": 488858,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/raw/WDS_IEA_EV_20261129_185436_013878.zip",
+        "sha256": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7"
+      },
+      "name": "WDS_IEA_EV_20261129_185436_013878.zip",
+      "sha256": "48a31069766b6e5290064f4b7d1c85640bc8381924cf4521d0afca528ae8f9e7",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "9a6e03f4e11ec6a93e7edbf1ccb156501c336e2b",
+        "bytes": 8914016,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/raw/WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip",
+        "sha256": "2c4b1378a7427cc6dc9f60393f1dc1db288594f5d9742bca26806e4d24ab787c"
+      },
+      "name": "WDS_IEA_EV_RECOVERY_20261129_190909_075341.zip",
+      "sha256": "2c4b1378a7427cc6dc9f60393f1dc1db288594f5d9742bca26806e4d24ab787c",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "202c004b119eb19d1330ffa8bd3e45dbed3090f5",
+        "bytes": 318616,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/processed/analytical_quality.json",
+        "sha256": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009"
+      },
+      "name": "analytical_quality.json",
+      "sha256": "2554aed7ab431ed91c2b3925a59a60e800bb08a2b5066be421a154d795380009",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "f2ebbd5d376ae9ae66b3737ccedf5d62241eee45",
+        "bytes": 14231218,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/processed/iea_observations.csv",
+        "sha256": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9"
+      },
+      "name": "iea_observations.csv",
+      "sha256": "7ba1f7959e57db876a4fda8c34d7b7f6fa56f71b7b2d551da1a2605c4c02b3e9",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "244bf1c5068f2dceacfbccab5e8bac146ad9dd5e",
+        "bytes": 945,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/processed/iea_snapshots.csv",
+        "sha256": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c"
+      },
+      "name": "iea_snapshots.csv",
+      "sha256": "f7c5465d4f96928fc67a47ef1ed6076f368b2b5a7f457e0c94d5c888a080605c",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "2745acabd23f3af358b521b689d51c13a6c9b846",
+        "bytes": 850,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/processed/manifest.json",
+        "sha256": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2"
+      },
+      "name": "manifest.json",
+      "sha256": "3996d42413c212e5b4e433f81fa59b1afa101b8fd626f9ce55e6fa1b982d75d2",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "f942bf0ad73b36b89678baccdc073a144fad913e",
+        "bytes": 14670,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/processed/source_quality.json",
+        "sha256": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc"
+      },
+      "name": "source_quality.json",
+      "sha256": "c719cc19d894e65ba1ea00e352bef09cd2fec032e5b0cf36cb6ed56421bca3bc",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "evidence": {
+        "blob": "26cdb3590cdc4f4c3b48e06dca7f726306949167",
+        "bytes": 28858,
+        "path": "01-data-collection/electric-mobility/global-ev-trends/replay/history/handoffs/WDS_IEA_EV_S06_SQL_HANDOFF.zip",
+        "sha256": "ace9ede1de8d13e69e23041ccdad1df165a365b0ce862ef1553534bd147adce6"
+      },
+      "name": "WDS_IEA_EV_S06_SQL_HANDOFF.zip",
+      "sha256": "ace9ede1de8d13e69e23041ccdad1df165a365b0ce862ef1553534bd147adce6",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "evidence": {
+        "asset": {
+          "asset_id": 811775968,
+          "bytes": 196110552,
+          "name": "d20d4cb0ffca45762469-WDS_UNRAE_20261126_153548.zip",
+          "sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+          "tag": "electric-mobility-italy-registrations-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-italy-registrations-archive-20261129/d20d4cb0ffca45762469-WDS_UNRAE_20261126_153548.zip",
+          "verification": "github_sha256_digest"
+        }
+      },
+      "name": "WDS_UNRAE_20261126_153548.zip",
+      "sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "evidence": {
+        "blob": "96438462640112c54ab08c3d204c289285d33353",
+        "bytes": 961890,
+        "path": "01-data-collection/electric-mobility/italy-registrations/raw/WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip",
+        "sha256": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27"
+      },
+      "name": "WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip",
+      "sha256": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "evidence": {
+        "blob": "d4cf66222f5c40e54f8fca2951debb8328ea49dc",
+        "bytes": 170560,
+        "path": "01-data-collection/electric-mobility/italy-registrations/raw/WDS_UNRAE_LEGACY_20261126_162522.zip",
+        "sha256": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1"
+      },
+      "name": "WDS_UNRAE_LEGACY_20261126_162522.zip",
+      "sha256": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "evidence": {
+        "blob": "440e921187ad323491135349f1759252a38d7b2e",
+        "bytes": 3577982,
+        "path": "01-data-collection/electric-mobility/italy-registrations/raw/WDS_UNRAE_RECOVERY_20261126_160507.zip",
+        "sha256": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a"
+      },
+      "name": "WDS_UNRAE_RECOVERY_20261126_160507.zip",
+      "sha256": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "evidence": {
+        "blob": "1fbeb88de40c334f0685581bebe3b83b5615975c",
+        "bytes": 22276167,
+        "path": "01-data-collection/electric-mobility/italy-registrations/processed/unrae_cells.csv",
+        "sha256": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8"
+      },
+      "name": "unrae_cells.csv",
+      "sha256": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "evidence": {
+        "blob": "f3291f312cd22ff5777eb1a32fd1ca3cd139cf89",
+        "bytes": 84265,
+        "path": "01-data-collection/electric-mobility/italy-registrations/processed/unrae_snapshots.csv",
+        "sha256": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f"
+      },
+      "name": "unrae_snapshots.csv",
+      "sha256": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "asset": {
+          "asset_id": 809858251,
+          "bytes": 183213452,
+          "name": "a047561053e94895a1ae-WDS_MOTUS_20261129_151412.zip",
+          "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+          "tag": "electric-mobility-motus-e-charging-archive-20261129",
+          "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-motus-e-charging-archive-20261129/a047561053e94895a1ae-WDS_MOTUS_20261129_151412.zip",
+          "verification": "github_sha256_digest"
+        }
+      },
+      "name": "WDS_MOTUS_20261129_151412.zip",
+      "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "5fcabab31b09b9774708f681e570525232f2e725",
+        "bytes": 4526748,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/raw/WDS_MOTUS_RECOVERY_20261129_160229.zip",
+        "sha256": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea"
+      },
+      "name": "WDS_MOTUS_RECOVERY_20261129_160229.zip",
+      "sha256": "f68b7a85943ee67a1dd23ba0ff035d1521b75323b3c909ded0d8fe486ea10bea",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "6705a144193d80f8d645c20a2c8071c0133137c1",
+        "bytes": 623,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_annual_headlines.csv",
+        "sha256": "88a00fbf8805fc819458f2e64807d6f76b44f1b188159d729944aabf2881e716"
+      },
+      "name": "motus_annual_headlines.csv",
+      "sha256": "88a00fbf8805fc819458f2e64807d6f76b44f1b188159d729944aabf2881e716",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "e01d3a27709af1ae142189eff8f279d410fcda0d",
+        "bytes": 114327,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_documents.csv",
+        "sha256": "9c6eb1d4712ad280810ae868a86a3e27cd9347d6d146cd2f771b746929338eda"
+      },
+      "name": "motus_documents.csv",
+      "sha256": "9c6eb1d4712ad280810ae868a86a3e27cd9347d6d146cd2f771b746929338eda",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "c537ee84e0141b0f8f6759ed3b51a6f8b4a8b631",
+        "bytes": 610794,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_observations.csv",
+        "sha256": "814d63d1bb7c1db923b8b8d173dc6be28fabb0fabb46d6d1f32d8e99389260d6"
+      },
+      "name": "motus_observations.csv",
+      "sha256": "814d63d1bb7c1db923b8b8d173dc6be28fabb0fabb46d6d1f32d8e99389260d6",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "28ba895bf5a036f230f64fcebe8b583147044bfd",
+        "bytes": 74682,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_snapshots.csv",
+        "sha256": "13fc93a479a44ea4786e535723009cec234f4719cc7097287c472cf6ece09a6a"
+      },
+      "name": "motus_snapshots.csv",
+      "sha256": "13fc93a479a44ea4786e535723009cec234f4719cc7097287c472cf6ece09a6a",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "6b0e111f94e675524e108b55598b6a108f930d86",
+        "bytes": 575257,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/motus_workbook_cells.csv",
+        "sha256": "252d3bafe7ff2f77b6eb3696478d870725a31ae24bae4ece522acbb145740684"
+      },
+      "name": "motus_workbook_cells.csv",
+      "sha256": "252d3bafe7ff2f77b6eb3696478d870725a31ae24bae4ece522acbb145740684",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "paths": [
+          {
+            "blob": "e1eef093f87de53b51afe5693cfa5d51a00de461",
+            "bytes": 1625,
+            "path": "01-data-collection/electric-mobility/motus-e-charging/processed/html_profile.json",
+            "sha256": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a"
+          }
+        ]
+      },
+      "name": "profiles/html/html_profile.json",
+      "sha256": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "c5e41b04cde448f9d37beebe6c15610b06bdfd33",
+        "bytes": 104639,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/profiles/r2/object_inventory.json",
+        "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868"
+      },
+      "name": "profiles/r2/object_inventory.json",
+      "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "paths": [
+          {
+            "blob": "adeb0beb5131fb3f1b7d7f1db5d25d2264b6e17b",
+            "bytes": 659,
+            "path": "01-data-collection/electric-mobility/motus-e-charging/processed/r2_profile.json",
+            "sha256": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e"
+          }
+        ]
+      },
+      "name": "profiles/r2/r2_profile.json",
+      "sha256": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "paths": [
+          {
+            "blob": "ec312f0d682aeeaf5370701d06dc373945bbe7b1",
+            "bytes": 17661,
+            "path": "01-data-collection/electric-mobility/motus-e-charging/processed/visual_review.json",
+            "sha256": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9"
+          }
+        ]
+      },
+      "name": "profiles/visual/visual_review.json",
+      "sha256": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "paths": [
+          {
+            "blob": "0b012d35581538ca355816df7ee11d04d738c739",
+            "bytes": 4733,
+            "path": "01-data-collection/electric-mobility/motus-e-charging/processed/workbook_profile.json",
+            "sha256": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f"
+          }
+        ]
+      },
+      "name": "profiles/wb/workbook_profile.json",
+      "sha256": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "cdafa7e798202ea555cb61c25cd77eb8376327f5",
+        "bytes": 1731,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/manifest.json",
+        "sha256": "2a5c66e206b11aa71dcf9a05b707fbf7f438860a88936f2d15dfc8c736dbb632"
+      },
+      "name": "manifest.json",
+      "sha256": "2a5c66e206b11aa71dcf9a05b707fbf7f438860a88936f2d15dfc8c736dbb632",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "8df01179a385907bc3fea9f33b71a2bafe8fb4d2",
+        "bytes": 603,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/processed/eafo_italy_recharging_points_afir.csv",
+        "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e"
+      },
+      "name": "eafo_italy_recharging_points_afir.csv",
+      "sha256": "c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "evidence": {
+        "blob": "0b05829679c3074bb5e251252f6cb6f9edcc79a2",
+        "bytes": 156691,
+        "path": "01-data-collection/electric-mobility/motus-e-charging/replay/history/handoffs/WDS_MOTUS_S06_SQL_HANDOFF.zip",
+        "sha256": "db74556d612909a0c2b90cd3182526117fa5f30040b8f124e7573860fb415dec"
+      },
+      "name": "WDS_MOTUS_S06_SQL_HANDOFF.zip",
+      "sha256": "db74556d612909a0c2b90cd3182526117fa5f30040b8f124e7573860fb415dec",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "247be7151bc86594acf9ec20c46d98c0802b0bea",
+        "bytes": 5974081,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/raw/WDS_MIMIT_CHARGING_20261129_193707_038402.zip",
+        "sha256": "b5bb98d073236f738c098f8e527aae6a146f5f6df7f6a67e1866f7f2792e2004"
+      },
+      "name": "WDS_MIMIT_CHARGING_20261129_193707_038402.zip",
+      "sha256": "b5bb98d073236f738c098f8e527aae6a146f5f6df7f6a67e1866f7f2792e2004",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "3f30de25008be5ac1eec28780fa9a5c0554a2315",
+        "bytes": 2820146,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/raw/WDS_MIMIT_CHARGING_RECOVERY_20261129_194246_246875.zip",
+        "sha256": "e7de6175eb65ecb2354f5f3ea257631bd742d34eaa5ce0e9ed492030a92d51a5"
+      },
+      "name": "WDS_MIMIT_CHARGING_RECOVERY_20261129_194246_246875.zip",
+      "sha256": "e7de6175eb65ecb2354f5f3ea257631bd742d34eaa5ce0e9ed492030a92d51a5",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "90712330718b495ddca13dc7d64a80df1dd1df56",
+        "bytes": 1657487,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/processed/mimit_observations.csv",
+        "sha256": "7b940bcf8bb517ecfe0ab794ddcdf86e400346cd42e2069a6d5f13d6f868a1a7"
+      },
+      "name": "mimit_observations.csv",
+      "sha256": "7b940bcf8bb517ecfe0ab794ddcdf86e400346cd42e2069a6d5f13d6f868a1a7",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "f70382725b9f13e3c44f503a43f8e1bf2ca07007",
+        "bytes": 7742,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/processed/mimit_report_metadata.csv",
+        "sha256": "ebba849cb22846cb76d8aa320f2d6468e7e0b0a6b1c5fd35940991466811ce24"
+      },
+      "name": "mimit_report_metadata.csv",
+      "sha256": "ebba849cb22846cb76d8aa320f2d6468e7e0b0a6b1c5fd35940991466811ce24",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "eea9163757b066dc94a7eca5fe2862e480401e36",
+        "bytes": 3331,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/processed/mimit_snapshots.csv",
+        "sha256": "ef6e585a614cd5ee0aac09b5d855a6ea5cfec2d107de02d4d20435ebed88e253"
+      },
+      "name": "mimit_snapshots.csv",
+      "sha256": "ef6e585a614cd5ee0aac09b5d855a6ea5cfec2d107de02d4d20435ebed88e253",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "paths": [
+          {
+            "blob": "484f8204263bad1543245188d4926923534a3c80",
+            "bytes": 14145,
+            "path": "01-data-collection/electric-mobility/public-charging-costs/processed/qa_summary.json",
+            "sha256": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5"
+          }
+        ]
+      },
+      "name": "qa_summary.json",
+      "sha256": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "paths": [
+          {
+            "blob": "fe45069c44a050507766eff31153f570cd0e2ecc",
+            "bytes": 133638,
+            "path": "01-data-collection/electric-mobility/public-charging-costs/processed/source_inventory.json",
+            "sha256": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68"
+          }
+        ]
+      },
+      "name": "source_inventory.json",
+      "sha256": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "e01e556aa5e0e88aab8b463b85d31ad82eba533e",
+        "bytes": 39194,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/replay/history/handoffs/WDS_MIMIT_CHARGING_S06_SQL_HANDOFF_R1.zip",
+        "sha256": "7b1b3c6273f26586072e8788e68015a7d9f6e529b298fb76e6bcfc7621df017f"
+      },
+      "name": "WDS_MIMIT_CHARGING_S06_SQL_HANDOFF_R1.zip",
+      "sha256": "7b1b3c6273f26586072e8788e68015a7d9f6e529b298fb76e6bcfc7621df017f",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "evidence": {
+        "blob": "473c38d6e30cc2b2971c05c939478d565f498d68",
+        "bytes": 39166,
+        "path": "01-data-collection/electric-mobility/public-charging-costs/replay/history/handoffs/WDS_MIMIT_CHARGING_S06_SQL_HANDOFF.zip",
+        "sha256": "d8d4f05f19f65d0d8350126a33b5d5616dca60a9bcf6649867fd9a84bcc2e1d1"
+      },
+      "name": "WDS_MIMIT_CHARGING_S06_SQL_HANDOFF.zip",
+      "sha256": "d8d4f05f19f65d0d8350126a33b5d5616dca60a9bcf6649867fd9a84bcc2e1d1",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "vehicle-affordability",
+      "evidence": {
+        "blob": "14106b55b79dd7af1ea375cf4d3f832aad1cd580",
+        "bytes": 41019596,
+        "path": "01-data-collection/electric-mobility/vehicle-affordability/raw/WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+        "sha256": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8"
+      },
+      "name": "WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip",
+      "sha256": "d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8",
+      "status": "VERIFIED"
+    },
+    {
+      "dataset": "vehicle-affordability",
+      "evidence": {
+        "blob": "4ad8cad7c5e704d9a9cbfa80363724e1d3f04ad6",
+        "bytes": 32955,
+        "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/chart_inventory.json",
+        "sha256": "056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5"
+      },
+      "name": "chart_inventory.json",
+      "sha256": "056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5",
+      "status": "VERIFIED"
+    }
+  ],
+  "base": "9523de12a44a8fa835dad56416958acdcbaecf3b",
+  "inventory_entries_verified": 58,
+  "pinned_historical_git_files_verified": 145,
+  "scope": "Fresh Git clone byte readback and fresh Release download; not full normalization replay or SQL certification"
+}
