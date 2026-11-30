@@ -11,3 +11,8 @@
 "/raw/WDS_EAFO_GAP_R4_20261130-111159-bdce7fdc.zip" -text -filter -working-tree-encoding
 "/gap-recovery/replay/history/WDS_EAFO_R3_R4_HANDOFF.zip" -text -filter -working-tree-encoding
 *.ps1 text eol=lf
+
+# R3 extension immutable artifacts
+"/gap-recovery/replay/history/WDS_EAFO_R3_EXTENSION_SQL_HANDOFF.zip" -text -filter -working-tree-encoding
+"/gap-recovery/recovery_20261130/extension/eafo_r3_documents.csv" -text -filter -working-tree-encoding
+"/gap-recovery/recovery_20261130/extension/eafo_r3_observations.csv" -text -filter -working-tree-encoding

@@ -1,0 +1,33 @@
+{
+  "companion_positions": 4327,
+  "documents": 5,
+  "infrastructure_positions": 1514,
+  "metrics": {
+    "actual_recharging_power": 33,
+    "actual_recharging_power_as_reported": 27,
+    "afir_target_power_as_reported": 27,
+    "companion_fleet_count": 2147,
+    "companion_fleet_share_fraction": 2147,
+    "companion_ldv_pev_fleet": 33,
+    "hdv_recharging_points": 33,
+    "hdv_recharging_pools": 33,
+    "hdv_recharging_stations": 33,
+    "power_per_ldv_pev": 33,
+    "power_per_point": 33,
+    "recharging_points": 33,
+    "recharging_points_power_class": 1229
+  },
+  "positions": 5841,
+  "power_ratio_checks": 66,
+  "r3_archive_sha256": "2c92042ede36ccd08e376af18d9f3ab13271b77bfd768e3ec6bfb6750f960ee3",
+  "r4_archive_sha256": "0794335872774e8f7501ec876085f2fe50394cd4b910345effa473a55031f622",
+  "r4_new_objects": 0,
+  "r4_remaining_candidates": 53,
+  "scope": "Three XLSX sheets and two selected native HTML sources; other charts/news and PDF not mapped. Original XML tokens kept, chart numeric tokens serialized losslessly as Decimal or integer; no invented zero. New source vintages not replacements.",
+  "share_precision_loss_in_old_decimal20_4": 1113,
+  "states": {
+    "blank": 271,
+    "numeric": 5570
+  },
+  "target_formula_exact": 0
+}

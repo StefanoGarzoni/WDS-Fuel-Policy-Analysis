@@ -1,0 +1,78 @@
+{
+  "base_commit": "951bcad2b2ee82f7ed26394876ed5de5a4d27d22",
+  "items": [
+    {
+      "bytes": 7736,
+      "git_blob": "77628be2a72bc8534e5d3eebbd2251348f797b83",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/normalize_eafo_extension.py",
+      "sha256": "f25be343d511106ab822774587537af97df7158dd0ad6e6ad871a1b1ebcb80d1"
+    },
+    {
+      "bytes": 13308,
+      "git_blob": "830e6e0406822bb1cc8f1c937fdbf656ea13224d",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/run_eafo_extension_sql.py",
+      "sha256": "db47b2a5fce52d81fbc3e7c76e686ebe0682b864ddc8134c2d89d0d0396d4a8c"
+    },
+    {
+      "bytes": 4537,
+      "git_blob": "feca97d38aa2cf0867a22d7bde3d88f33b6787a8",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/replay/history/run_extension_handoff.py",
+      "sha256": "1ea4584f4ce7590b9ae5243530389caedd1cb4da8a7d931b80636ab13f353aa9"
+    },
+    {
+      "bytes": 16463,
+      "git_blob": "e614eef65f31e9a2bb92864d8fbc19edb8a181fc",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/replay/history/WDS_EAFO_R3_EXTENSION_SQL_HANDOFF.zip",
+      "sha256": "ff2ad937f0cd56a077242fb4d532ac4093848731fd44e363010233e4b79a3cee"
+    },
+    {
+      "bytes": 1184,
+      "git_blob": "6b3f73ba736086cca307def66194592004a553a8",
+      "path": "01-data-collection/database/schema/046_eafo_companion_precision.sql",
+      "sha256": "7e04fb12efc12426cd975774d4aab1c6f8e7333f2e33d45a696946c76edd45ec"
+    },
+    {
+      "bytes": 50201,
+      "git_blob": "b716096aaae4f65d7022841a8a94e6c24c887239",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/comparison.json",
+      "sha256": "510c463056072ccbc88496db1170c75cc5afa08e170c339ea565d45ed5f2429c"
+    },
+    {
+      "bytes": 2734,
+      "git_blob": "ec6edd9d774b4b7e6ec91c69605d8ce5d918eb2a",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/sql_integration_evidence.json",
+      "sha256": "98db6b9afe0c25b341d8e865dd68c88c2840ed78acc2ef30715ad54a8b7f43a2"
+    },
+    {
+      "bytes": 3933,
+      "git_blob": "f38e7a9b416636fdf176b647bdeeeee1f052fd13",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/eafo_r3_documents.csv",
+      "sha256": "cb13110137a838d9da7ff7cf1899be10a58fb4546882c1a4f42579bbf452ac76"
+    },
+    {
+      "bytes": 2036954,
+      "git_blob": "1d5471e8f1a416bb939a8473cc2231da4e88751f",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/eafo_r3_observations.csv",
+      "sha256": "36b1524c01234938530d8a2817bfdaefbda87de4501dc6f9847c1ef7df8785d2"
+    },
+    {
+      "bytes": 1252,
+      "git_blob": "3138d68bf5fa00f76b7d02e57b0aa5c541ee2fdf",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/eafo_r3_normalization_qa.json",
+      "sha256": "688ff2ce2ee67da811200619b18d5723bc5db3ecc3d23195a4601aa0277e3ddb"
+    },
+    {
+      "bytes": 1068,
+      "git_blob": "43381f70523696c5cecedfcc122fb5cb0da28e6d",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/.gitattributes",
+      "sha256": "0ef945f1ea1b38595e5db19dbdb288c5064eb5dfe40a8695e2ce00df756cf587"
+    },
+    {
+      "bytes": 1344,
+      "git_blob": "82c02201cf4554369db8e893faff1f6c5c1af42b",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension_contract.json",
+      "sha256": "0435ce482f8ac6aecd26d1150f0984b8b928d1f65b3c8bf269978b0446dcee25"
+    }
+  ],
+  "scope": "owner extension SQL candidate; independent S09 review pending"
+}
