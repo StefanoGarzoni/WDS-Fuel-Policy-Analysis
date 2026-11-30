@@ -1,0 +1,7254 @@
+{
+  "book2013_textless_topics": {
+    "1": "cover",
+    "17": "buyer sex shares",
+    "21": "regional rankings",
+    "22": "provincial rankings",
+    "23": "private registrations by sex and area",
+    "28": "body types",
+    "35": "used market counterpart",
+    "38": "exports by age",
+    "40": "turnover by channel",
+    "41": "consumer credit",
+    "44": "scenario narrative",
+    "45": "forecast not observation",
+    "53": "business profile",
+    "54": "methodology"
+  },
+  "checks": [
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "AGRIGENTO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ALESSANDRIA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "ANCONA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "AOSTA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "AREZZO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ASCOLI PICENO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ASTI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "AVELLINO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BARI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BARLETTA-ANDRIA- TRANI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BELLUNO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BENEVENTO",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "BERGAMO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BIELLA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "BOLOGNA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BOLZANO-BOZEN",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "BRESCIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "BRINDISI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CAGLIARI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CALTANISSETTA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CAMPOBASSO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CASERTA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CATANIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CATANZARO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CHIETI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "COMO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "COSENZA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CREMONA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "CROTONE",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "CUNEO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ENNA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "FERMO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "FERRARA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "FIRENZE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "FOGGIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "FORLI' CESENA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "FROSINONE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "GENOVA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "GORIZIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "GROSSETO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "IMPERIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ISERNIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LA SPEZIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "L'AQUILA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LATINA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LECCE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LECCO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LIVORNO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LODI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "LUCCA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "MACERATA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "MANTOVA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "MASSA-CARRARA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "MATERA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "MESSINA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "MILANO",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "MODENA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "MONZA E DELLA BRIANZA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "NAPOLI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "NOVARA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "NUORO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ORISTANO",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "PADOVA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "PALERMO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PARMA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "PAVIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PERUGIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PESARO URBINO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PESCARA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "PIACENZA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PISA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PISTOIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PORDENONE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "POTENZA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "PRATO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "RAGUSA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "RAVENNA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "REGGIO DI CALABRIA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "REGGIO NELL'EMILIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "RIETI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "RIMINI",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "ROMA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "ROVIGO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SALERNO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SASSARI",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SAVONA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SIENA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SIRACUSA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SONDRIO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "SUD SARDEGNA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "TARANTO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "TERAMO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "TERNI",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "TORINO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "TRAPANI",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "TRENTO",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "TREVISO",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "TRIESTE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "UDINE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "VARESE",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "VENEZIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "VERBANIA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "VERCELLI",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "VERONA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "VIBO VALENTIA",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "VICENZA",
+      "residual": "0"
+    },
+    {
+      "complete": false,
+      "kind": "mit_row_sum",
+      "province": "VITERBO",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "kind": "mit_row_sum",
+      "province": "TOTALE",
+      "residual": "0"
+    },
+    {
+      "brand": "ALFA ROMEO",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "AUDI",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "BMW",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "BYD",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "CITROEN",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "CUPRA",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "DACIA",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "DR/EVO",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "EMC",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "FIAT",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "FORD",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "HONDA",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "HYUNDAI",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "JEEP",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "KIA",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "LANCIA",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "LAND ROVER",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "LEAPMOTOR",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "LEXUS",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "MASERATI",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "MAZDA",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "MERCEDES",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "MG",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "MINI",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "NISSAN",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "OMODA/JAECOO",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "OPEL",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "PEUGEOT",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "PORSCHE",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "RENAULT",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "SEAT",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "SKODA",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "SUBARU",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "SUZUKI",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "TESLA MOTORS",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "TOYOTA",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "VOLKSWAGEN",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "VOLVO",
+      "complete": false,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "ALTRE",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "brand": "Totale",
+      "complete": true,
+      "kind": "mit_column_sum",
+      "residual": "0"
+    },
+    {
+      "complete": true,
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.008977172726019699523945842",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.03262614374927107520383388",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.047881081883435647868358832",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.037150248629621383207693205",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.0215030164233383165283034872",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.001060254248968902742877742083",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.0491979176606550250750129881",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.0481376634116861223321352460",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.021391833210276689734573077",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.04557684365966286651065587",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "0.000680774380858226232339286",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.018483525009698532080241274",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.006886583488718417199564505",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.02440275813738127119598543343",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.0120599682138432466931134165",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "-0.0364627263512245178890988499",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "complete": true,
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2020
+    },
+    {
+      "complete": true,
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.006274518119553001547954791",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02585720647172331898471130",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.046269004855912975253928200",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.037644988231302614559256982",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.0320977968150300048771178354",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.001060243007697364235882864353",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.0492037575012192794588519689",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.0481435144935219152229691045",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.027704941561156421408647576",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02971114425314970702576551",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.003714127036623339344661254",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.023456659157706876002321329",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.026614790362738919084198112",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.02433651788110050981884894511",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.0113751380629379793201999339",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "-0.0357116559440384891390488790",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.000482435648082752925581042",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02398813469081742418480328",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.008775113274586289700433540",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.042202253539491269435963187",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.020330750926298175654384840",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "0.0120239479317201438614410049",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.043093238294959416730955201",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "-0.044882813773320439407603794",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2020
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2021
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2020,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2021,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004154032104158273076189063",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02108611293708517992323841",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.047329247863610339489811065",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.037644988231302614559256982",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.0379291333573655081744735893",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.001060243007697364235882864353",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.0492037575012192794588519689",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.0481435144935219152229691045",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.028845985847820389621734952",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02696776447977636061850266",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.000544122602303785146451347",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.024173520198679629098079347",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.032126945300702617030039062",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.02433575858927479439403961113",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.0113529433788016822873117099",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "-0.0356887019680764766813513210",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.012796400741914377024447485",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.04578184905395101851000665",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.015164902907633823076132744",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.041346044655458640436496564",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.027637392051998896862005007",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "0.0118176361483179849345958135",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.049958632325187776798412346",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "-0.038140996176869791863816533",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.026935059604872861593567524",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.04905509020017536331921721",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.027193751593505338631544254",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.047079454508143200940245882",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.02560864130738951178105703",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.0160214913344402365539242207",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.048407116517110360738515879",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.032385625182670124184591658",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "complete": true,
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2022
+    },
+    {
+      "complete": true,
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_change",
+      "label": "totale",
+      "prior": 2022,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004076039419208117091375590",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01702935236085857113322272",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.047826801456750724929627490",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.038122021427170415449615403",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.0410980762196576529773800752",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.001060226146236992350468354900",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.0492125170298824739316896294",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.0481522908836454815812212745",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.026510818204426759512559065",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.04824670479980104451628948",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.027232031832877393683163392",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.047301666252176075603083810",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.02583934344690375528475504",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.0159413081323053966674956478",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.048296443670728674459089779",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.032355135538423277791594131",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.022877466494347034100969807",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.00627677653739302105488109",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.018544374001445042588050922",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.0254754902459625306562732148",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.040632155250491009189249697",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "0.0479326732270243316678030264",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.024650187753772884081125912",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.023282485473251447586677114",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "complete": true,
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2023
+    },
+    {
+      "complete": true,
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Totale",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_change",
+      "label": "Totale",
+      "prior": 2023,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004024045674058131583271929",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01821237164773299547818343",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.047274982638980921432774423",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.036496307801591382573247597",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.0421504338929501009854697547",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.001060214905561357287122099650",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.0492183565608748893400692320",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.0481581416553135320529471324",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.023269160323985510195775164",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.01465668118360535634335952",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.017241238959664618014571208",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.0260002442101835646546460987",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.041397696283935040091171802",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "0.0367902641540152224347755301",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.024872807196060075705156905",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.011917456957955146729618625",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.033311182263033891137558147",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02198393040536458647979218",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.042705249803660967800398719",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.04009142350832678869892667996",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "0.034906059324593729233371594",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.0129523349241829275660001208",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.030667149962745927223665398",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "-0.043619484886928854789665519",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "complete": true,
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2024
+    },
+    {
+      "complete": true,
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "commercial",
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Totale",
+      "prior": 2019,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Benzina",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Diesel",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Gpl",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Metano",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Ibridi (HEV)",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Ibridi plug-in (PHEV)",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Elettrici (BEV)",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Totale ECV (BEV+PHEV)",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_change",
+      "label": "Totale",
+      "prior": 2024,
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.005588363142884405381622332",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01774366259899704201609398",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.046203920653937087181009531",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.036478620879761664952661655",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.0421464997190445393920759958",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.001060209285312920770560108565",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "0.0492212762799376596940236003",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.0481610669946247389234634917",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.034581259467647695304046743",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.02394981454733949663568240",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "-0.042283709858431931073008460",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.04011162388086742525276417568",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.047948445670171059319688178",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "-0.0299914948440637534410653085",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.030519418428508880087366572",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.039489086727427366471568119",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.026742205435829075020365845",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.03618243564922080807439617",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Gpl",
+      "residual": "0.030222913426645930533955417",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.02592016588906168999481596682",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibridi (HEV)",
+      "residual": "-0.000845314797769807767586039",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibridi plug-in (PHEV)",
+      "residual": "0.007650151818114493075612827",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Elettrici (BEV)",
+      "residual": "-0.001667354344537192793135917",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale ECV (BEV+PHEV)",
+      "residual": "0.005982797473577300282476910",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "commercial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "complete": true,
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2018
+    },
+    {
+      "complete": true,
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.04278900660698229015989679",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.013984127604675710543805465",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.0302474686266077641815551820",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.03127565581140779545721099339",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0384768755619844403612338246",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0316861487939325227725868877",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.02345674185855584659290824504",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.003909456976425974432151374174",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2018
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.04264432029795158286778399",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.022854240731335703402742509",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.024699509057050956492297274",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0137802607076350093109869646",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.038479769764685965803284239",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0174200101574403250380904012",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.03385813441679363467072964280",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004232266802099204333841205350",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.04398492512149161955767133",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.046137062382227511653277794",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.0371615590598036298720618863",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0421600714073192502231478727",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0206783695328771199047902410",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "0.0322225528116631954775364475",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.04545274223941287315283149856",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004958841614598829713378954676",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "complete": true,
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2020
+    },
+    {
+      "complete": true,
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.04743969530258146424037241",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.036394413880660177740160813",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.037706305543800253914515446",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.048497672450275074058400339",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0137960220059246720270842150",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0173931443080829454083791790",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.03385526872619551417689377909",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.03855267054990620989238819",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.004294599664330141178793563",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.021986375752789021621087965",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.018619804521670451179780827",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0406061802744594728008687926",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "0.0334386415243360647645374667",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.04570046401421660578536874321",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.00932891600339380227061533",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.021142580097773827320108278",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.024403054422043553795806230",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.043582077491818512383338047",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0191790230697749585875318169",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0292877055472506161367217486",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.03535614722637469193163912569",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2020
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2021
+    },
+    {
+      "complete": true,
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004231729507849858237061487030",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.04348948415217299310228090",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.036477508357665778003470018",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.037522745546104692988024205",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.048673352799289069442681224",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0138039016546062375692945707",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0173797130887393677796115272",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.03385383606279886589649189624",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004935103390416029215812071263",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.03320337561071904456398362",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.000271430686472881606869664",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.040808369935350145585550017",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.024389280955436016384543256",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0348023491092138380299067265",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "0.0335044169175344223461481518",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.04571386270542367862606721611",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2020
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.01188307058543927750930840529",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.04956824843539570625049513",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.008642953339142834508436980",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.042937495048720589400301038",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.047936306741662045472550107",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0049988116929414560722490692",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0267527529113522934326229898",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.03662362354432385328368850511",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2021
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01564564681965674967746980",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.036006098752883224520114156",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.031064545134680792837874819",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.029418663747605457601939091",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0016458813870753352359357285",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.04300402674068571875366511592",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.02572031744790648578912389069",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "complete": true,
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2019
+    },
+    {
+      "complete": true,
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2022
+    },
+    {
+      "complete": true,
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004232445930503237821136834977",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01696787573538748042493757",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.036145088246497650992508571",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.038257078765818766665255851",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.047970542176323697464764888",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0137723790578575358699792610",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0428281203707622635120836331",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibrido plug-in(diesel+elettrico)",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.03385956744402590256909467982",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01742018678441639638935563",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.035520300105505841897542105",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.029830799890586534328474854",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.028232581767027470595131101",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0015982181235590637333437537",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.04298386151381345004103004963",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibrido plug-in(diesel+elettrico)",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.02575514829432222265640264155",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2022
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.00398159124189387072031239",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.005222787811170769123492086",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.0225088905934035283453036748",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0495990516700369569765009414",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.02789205773655951467819538386",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "0.0050763545080538316714315599",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Ibrido plug-in(diesel+elettrico)",
+      "residual": "0.02329684122446133463496269437",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.0416777072728540548078934523",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "kind": "fuel_share",
+      "label": "totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "complete": false,
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2019
+    },
+    {
+      "complete": false,
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2023
+    },
+    {
+      "complete": false,
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004232804232804232804232804233",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01216931216931216931216931",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.035978835978835978835978836",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.038624338624338624338624339",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.047619047619047619047619048",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0137566137566137566137566138",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0470899470899470899470899471",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.03386243386243386243386243386",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01754874651810584958217270",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.003760445682451253481894150",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.0235376044568245125348189415",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0486072423398328690807799443",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.02785515320334261838440111421",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "0.0121169916434540389972144847",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibrido plug-in (diesel+elettrico)",
+      "residual": "0.02339832869080779944289693593",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.0377437325905292479108635097",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2023
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.00027365540469424271129355",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.0053362803915377328702241869",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.043970810090165947444128688",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0367435006841385117356067782",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0192856892256955408202645336",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "0.00878153176858576290215065081",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Ibrido plug-in (diesel+elettrico)",
+      "residual": "-0.01052520787285548889590569414",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.0472897589727397116093042838",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "complete": false,
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2019
+    },
+    {
+      "complete": false,
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2024
+    },
+    {
+      "complete": false,
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_total",
+      "residual": "0",
+      "vehicle": "industrial",
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.004232983406705045716220792414",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "-0.01188621740602776837114799",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.035895699288858787673552320",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.038807991872671859126312225",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "0.047443278022350152387402641",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "0.0137487301049779884862851338",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0471046393498137487301049780",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.03386386725364036572976633932",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2019
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.01089275687815833801235261",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "GPL",
+      "residual": "-0.003509264458169567658618753509",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "0.0051656372824256035934868052",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "0.043711398090960134755755194",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0369736103312745648512071870",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0193149915777653003930376193",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0087871982032565974171813588",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibrido plug-in (diesel+elettrico)",
+      "residual": "-0.01052779337450870297585626053",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "-0.0369455362156092083099382369",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2024
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Benzina",
+      "residual": "-0.007203313524221141725193589051",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Diesel",
+      "residual": "0.04932468935710426796326310",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Metano",
+      "residual": "-0.0366468575544750585269223843",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "GNL",
+      "residual": "-0.0364307581487484242751665766",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "di cui solo gnl",
+      "residual": "-0.0103727714748784440842787682",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "di cui diesel+gnl",
+      "residual": "-0.0260579866738699801908878084",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Ibrido (diesel+elettrico)",
+      "residual": "-0.0080497028633171258779038358",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Elettrico",
+      "residual": "0.039005942733657482441923285",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    },
+    {
+      "document": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "kind": "fuel_share",
+      "label": "Totale",
+      "residual": "0.0",
+      "vehicle": "industrial",
+      "within_rounding": true,
+      "year": 2025
+    }
+  ],
+  "documents": 9,
+  "mit_column_labels": [
+    "ALFA ROMEO",
+    "AUDI",
+    "BMW",
+    "BYD",
+    "CITROEN",
+    "CUPRA",
+    "DACIA",
+    "DR/EVO",
+    "EMC",
+    "FIAT",
+    "FORD",
+    "HONDA",
+    "HYUNDAI",
+    "JEEP",
+    "KIA",
+    "LANCIA",
+    "LAND ROVER",
+    "LEAPMOTOR",
+    "LEXUS",
+    "MASERATI",
+    "MAZDA",
+    "MERCEDES",
+    "MG",
+    "MINI",
+    "NISSAN",
+    "OMODA/JAECOO",
+    "OPEL",
+    "PEUGEOT",
+    "PORSCHE",
+    "RENAULT",
+    "SEAT",
+    "SKODA",
+    "SUBARU",
+    "SUZUKI",
+    "TESLA MOTORS",
+    "TOYOTA",
+    "VOLKSWAGEN",
+    "VOLVO",
+    "ALTRE",
+    "Totale"
+  ],
+  "mit_grand_total": "131921",
+  "mit_province_rows": 107,
+  "new_snapshots": 0,
+  "positions": 5198,
+  "remaining_unused_pdfs": [
+    {
+      "group": "book",
+      "pages": 65,
+      "sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "url": "https://www.unrae.it/files/Book%20UNRAE%202017_5a81843af099e.pdf"
+    },
+    {
+      "group": "book",
+      "pages": 54,
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "url": "https://www.unrae.it/files/Book_UNRAE_2013_1.pdf"
+    },
+    {
+      "group": "book",
+      "pages": 54,
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "url": "https://www.unrae.it/files/Book_UNRAE_2013.pdf"
+    },
+    {
+      "group": "book",
+      "pages": 63,
+      "sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "url": "https://www.unrae.it/files/Book%20UNRAE%202014_54c1032d542bb.pdf"
+    },
+    {
+      "group": "book",
+      "pages": 61,
+      "sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "url": "https://www.unrae.it/files/Book%20UNRAE%202015_56a215e1281a5.pdf"
+    },
+    {
+      "group": "finance",
+      "pages": 3,
+      "sha256": "8a19f7d5cdd5d4998e50bb44ee89a5d7585f6121b5d643c76703314ad3b8e283",
+      "url": "https://www.unrae.it/files/Comunicato%20Stampa%20Osservatorio%20Experian%20UNRAE%20anno%202025_69971dc810cb2.pdf"
+    },
+    {
+      "group": "press",
+      "pages": 3,
+      "sha256": "91cead0d0783c2d5adede75f16ae7a258dc539f25063512de3b4e68995f48614",
+      "url": "https://www.unrae.it/files/01%20Analisi%20UNRAE%20struttura%20del%20mercato_Dicembre%202020_5ff34fe7bdd21.pdf"
+    },
+    {
+      "group": "press",
+      "pages": 3,
+      "sha256": "a3c53c4e76dc65f49a92ca02d1b50bbae86e1425e05eaca776844c6b149c7db7",
+      "url": "https://www.unrae.it/files/01%20Comunicato%20Stampa%20UNRAE%20Dicembre%202018_5c2ce8d81c919.pdf"
+    },
+    {
+      "group": "book",
+      "pages": 63,
+      "sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "url": "https://www.unrae.it/files/Book%20UNRAE%202016_588726346ff7d.pdf"
+    },
+    {
+      "group": "book",
+      "pages": 74,
+      "sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "url": "https://www.unrae.it/files/Book%20UNRAE%202018_5c59a3fcc0748.pdf"
+    },
+    {
+      "group": "press",
+      "pages": 3,
+      "sha256": "d4a72683fa671f8a3c3424828bca991de1cef048bc258ba3dcc125cf228fcdc6",
+      "url": "https://www.unrae.it/files/02%20Analisi%20UNRAE%20struttura%20del%20mercato%20Novembre%202020_5fc6787742cec.pdf"
+    },
+    {
+      "group": "press",
+      "pages": 7,
+      "sha256": "eac6f7b8801eebafd3b5301e3887a87977ed08a170b7c51a694070ca261e8217",
+      "url": "https://www.unrae.it/files/01%20Comunicato%20Stampa%20UNRAE%20Mercato%20Auto%20Dicembre%202024%20e%20infografica_6776c967755b9.pdf"
+    }
+  ],
+  "revision_groups": [
+    {
+      "key": [
+        "co2_car_wltp",
+        "car",
+        2019
+      ],
+      "values": [
+        "142.9",
+        "143.1"
+      ]
+    },
+    {
+      "key": [
+        "co2_car_wltp",
+        "car",
+        2020
+      ],
+      "values": [
+        "132.0",
+        "133.2"
+      ]
+    },
+    {
+      "key": [
+        "co2_car_wltp",
+        "car",
+        2021
+      ],
+      "values": [
+        "119.7",
+        "120.4"
+      ]
+    },
+    {
+      "key": [
+        "co2_car_wltp",
+        "car",
+        2022
+      ],
+      "values": [
+        "118.7",
+        "118.8"
+      ]
+    },
+    {
+      "key": [
+        "co2_commercial_wltp",
+        "commercial",
+        2020
+      ],
+      "values": [
+        "194.5",
+        "194.6",
+        "194.7"
+      ]
+    },
+    {
+      "key": [
+        "co2_commercial_wltp",
+        "commercial",
+        2022
+      ],
+      "values": [
+        "181.8",
+        "182.2",
+        "182.3"
+      ]
+    },
+    {
+      "key": [
+        "co2_commercial_wltp",
+        "commercial",
+        2023
+      ],
+      "values": [
+        "190.0",
+        "190.2"
+      ]
+    },
+    {
+      "key": [
+        "co2_commercial_wltp",
+        "commercial",
+        2024
+      ],
+      "values": [
+        "195.5",
+        "195.6"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "benzina",
+        2019
+      ],
+      "values": [
+        "9251",
+        "9254",
+        "9255",
+        "9260"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "benzina",
+        2020
+      ],
+      "values": [
+        "5468",
+        "5493",
+        "5495"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "benzina",
+        2021
+      ],
+      "values": [
+        "5891",
+        "5894"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "benzina",
+        2022
+      ],
+      "values": [
+        "8727",
+        "8728"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "diesel",
+        2019
+      ],
+      "values": [
+        "166789",
+        "166793",
+        "166794",
+        "166803",
+        "166814"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "diesel",
+        2020
+      ],
+      "values": [
+        "140567",
+        "140910"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "diesel",
+        2021
+      ],
+      "values": [
+        "153003",
+        "153759"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "diesel",
+        2022
+      ],
+      "values": [
+        "122940",
+        "122965"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "diesel",
+        2023
+      ],
+      "values": [
+        "157999",
+        "158001"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "diesel",
+        2024
+      ],
+      "values": [
+        "166302",
+        "166362"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "elettrici (bev)",
+        2020
+      ],
+      "values": [
+        "1138",
+        "1140"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "elettrici (bev)",
+        2021
+      ],
+      "values": [
+        "3602",
+        "3606"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "elettrici (bev)",
+        2022
+      ],
+      "values": [
+        "4264",
+        "4265"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "elettrici (bev)",
+        2023
+      ],
+      "values": [
+        "6141",
+        "6142"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "elettrici (bev)",
+        2024
+      ],
+      "values": [
+        "3835",
+        "3836"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "gpl",
+        2019
+      ],
+      "values": [
+        "3860",
+        "3862",
+        "3863"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "gpl",
+        2020
+      ],
+      "values": [
+        "2556",
+        "2565",
+        "2570"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "gpl",
+        2021
+      ],
+      "values": [
+        "5170",
+        "5206"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "gpl",
+        2022
+      ],
+      "values": [
+        "4868",
+        "4869"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "gpl",
+        2023
+      ],
+      "values": [
+        "6127",
+        "6129"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "gpl",
+        2024
+      ],
+      "values": [
+        "5448",
+        "5449"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi (hev)",
+        2019
+      ],
+      "values": [
+        "1361",
+        "1381",
+        "1392",
+        "1398",
+        "1400"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi (hev)",
+        2020
+      ],
+      "values": [
+        "5285",
+        "5331",
+        "5340"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi (hev)",
+        2021
+      ],
+      "values": [
+        "12295",
+        "12339"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi (hev)",
+        2022
+      ],
+      "values": [
+        "17487",
+        "17490"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi (hev)",
+        2024
+      ],
+      "values": [
+        "14998",
+        "15027"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi plug-in (phev)",
+        2021
+      ],
+      "values": [
+        "346",
+        "348"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi plug-in (phev)",
+        2023
+      ],
+      "values": [
+        "1085",
+        "1107"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "ibridi plug-in (phev)",
+        2024
+      ],
+      "values": [
+        "423",
+        "457"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "metano",
+        2019
+      ],
+      "values": [
+        "6294",
+        "6295",
+        "6296",
+        "6297"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "metano",
+        2020
+      ],
+      "values": [
+        "4765",
+        "4769",
+        "4770"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "metano",
+        2021
+      ],
+      "values": [
+        "3759",
+        "3775"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "metano",
+        2023
+      ],
+      "values": [
+        "342",
+        "343"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale",
+        2019
+      ],
+      "values": [
+        "188634",
+        "188636",
+        "188639",
+        "188641",
+        "188642"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale",
+        2020
+      ],
+      "values": [
+        "159818",
+        "160253",
+        "160258"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale",
+        2021
+      ],
+      "values": [
+        "184066",
+        "184927"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale",
+        2022
+      ],
+      "values": [
+        "160809",
+        "160840"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale",
+        2023
+      ],
+      "values": [
+        "196534",
+        "196552"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale",
+        2024
+      ],
+      "values": [
+        "198636",
+        "198703"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale ecv (bev+phev)",
+        2020
+      ],
+      "values": [
+        "1177",
+        "1179"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale ecv (bev+phev)",
+        2021
+      ],
+      "values": [
+        "3948",
+        "3954"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale ecv (bev+phev)",
+        2022
+      ],
+      "values": [
+        "4933",
+        "4934"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale ecv (bev+phev)",
+        2023
+      ],
+      "values": [
+        "7226",
+        "7249"
+      ]
+    },
+    {
+      "key": [
+        "commercial",
+        "totale ecv (bev+phev)",
+        2024
+      ],
+      "values": [
+        "4258",
+        "4293"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "di cui diesel+gnl",
+        2020
+      ],
+      "values": [
+        "69",
+        "74"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "di cui diesel+gnl",
+        2021
+      ],
+      "values": [
+        "77",
+        "79"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "di cui solo gnl",
+        2019
+      ],
+      "values": [
+        "269",
+        "981"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "di cui solo gnl",
+        2020
+      ],
+      "values": [
+        "105",
+        "684",
+        "685"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "di cui solo gnl",
+        2021
+      ],
+      "values": [
+        "905",
+        "922"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "diesel",
+        2019
+      ],
+      "values": [
+        "22044",
+        "22045",
+        "22048",
+        "22055",
+        "22058"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "diesel",
+        2020
+      ],
+      "values": [
+        "19048",
+        "19135",
+        "19136"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "diesel",
+        2021
+      ],
+      "values": [
+        "23293",
+        "23769"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "diesel",
+        2022
+      ],
+      "values": [
+        "24611",
+        "24623"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "diesel",
+        2023
+      ],
+      "values": [
+        "27794",
+        "27806"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "diesel",
+        2024
+      ],
+      "values": [
+        "27752",
+        "27762"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "elettrico",
+        2023
+      ],
+      "values": [
+        "97",
+        "98"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "elettrico",
+        2024
+      ],
+      "values": [
+        "210",
+        "213"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "gnl",
+        2019
+      ],
+      "values": [
+        "1025",
+        "313"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "gnl",
+        2020
+      ],
+      "values": [
+        "174",
+        "754",
+        "758"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "gnl",
+        2021
+      ],
+      "values": [
+        "984",
+        "999"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "ibrido (diesel+elettrico)",
+        2019
+      ],
+      "values": [
+        "75",
+        "81",
+        "82"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "ibrido (diesel+elettrico)",
+        2023
+      ],
+      "values": [
+        "228",
+        "255"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "ibrido (diesel+elettrico)",
+        2024
+      ],
+      "values": [
+        "26",
+        "31"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "metano",
+        2019
+      ],
+      "values": [
+        "1176",
+        "464"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "metano",
+        2020
+      ],
+      "values": [
+        "303",
+        "304",
+        "878"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "metano",
+        2021
+      ],
+      "values": [
+        "426",
+        "427"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "totale",
+        2019
+      ],
+      "values": [
+        "23624",
+        "23625",
+        "23627",
+        "23628",
+        "23630",
+        "23631"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "totale",
+        2020
+      ],
+      "values": [
+        "20166",
+        "20258",
+        "20263"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "totale",
+        2021
+      ],
+      "values": [
+        "24751",
+        "25246"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "totale",
+        2022
+      ],
+      "values": [
+        "25579",
+        "25591"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "totale",
+        2023
+      ],
+      "values": [
+        "28682",
+        "28720"
+      ]
+    },
+    {
+      "key": [
+        "industrial",
+        "totale",
+        2024
+      ],
+      "values": [
+        "28496",
+        "28503"
+      ]
+    }
+  ],
+  "scope": "selected MIT owner-residence brand table and commercial/industrial fuel and printed CO2 chart labels; not exhaustive; blanks and source discrepancies retained",
+  "states": {
+    "blank": 412,
+    "dash": 5,
+    "numeric": 4781
+  },
+  "tables": [
+    {
+      "headers": [
+        "ALFA ROMEO",
+        "AUDI",
+        "BMW",
+        "BYD",
+        "CITROEN",
+        "CUPRA",
+        "DACIA",
+        "DR/EVO",
+        "EMC",
+        "FIAT",
+        "FORD",
+        "HONDA",
+        "HYUNDAI",
+        "JEEP",
+        "KIA",
+        "LANCIA",
+        "LAND ROVER",
+        "LEAPMOTOR",
+        "LEXUS",
+        "MASERATI",
+        "MAZDA",
+        "MERCEDES",
+        "MG",
+        "MINI",
+        "NISSAN",
+        "OMODA/JAECOO",
+        "OPEL",
+        "PEUGEOT",
+        "PORSCHE",
+        "RENAULT",
+        "SEAT",
+        "SKODA",
+        "SUBARU",
+        "SUZUKI",
+        "TESLA MOTORS",
+        "TOYOTA",
+        "VOLKSWAGEN",
+        "VOLVO",
+        "ALTRE",
+        "Totale"
+      ],
+      "page": 14,
+      "positions": 4080,
+      "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c",
+      "table": "mit_province_brand"
+    },
+    {
+      "headers": [
+        "ALFA ROMEO",
+        "AUDI",
+        "BMW",
+        "BYD",
+        "CITROEN",
+        "CUPRA",
+        "DACIA",
+        "DR/EVO",
+        "EMC",
+        "FIAT",
+        "FORD",
+        "HONDA",
+        "HYUNDAI",
+        "JEEP",
+        "KIA",
+        "LANCIA",
+        "LAND ROVER",
+        "LEAPMOTOR",
+        "LEXUS",
+        "MASERATI",
+        "MAZDA",
+        "MERCEDES",
+        "MG",
+        "MINI",
+        "NISSAN",
+        "OMODA/JAECOO",
+        "OPEL",
+        "PEUGEOT",
+        "PORSCHE",
+        "RENAULT",
+        "SEAT",
+        "SKODA",
+        "SUBARU",
+        "SUZUKI",
+        "TESLA MOTORS",
+        "TOYOTA",
+        "VOLKSWAGEN",
+        "VOLVO",
+        "ALTRE",
+        "Totale"
+      ],
+      "page": 15,
+      "positions": 240,
+      "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c",
+      "table": "mit_province_brand"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "change_pct",
+          2019
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2020,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Gpl",
+        "Metano",
+        "Ibridi (HEV)",
+        "Ibridi plug-in (PHEV)",
+        "Elettrici (BEV)",
+        "Totale ECV (BEV+PHEV)",
+        "totale"
+      ],
+      "page": 64,
+      "positions": 45,
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "table": "book_commercial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "count",
+          null
+        ],
+        [
+          2021,
+          "count",
+          null
+        ],
+        [
+          2021,
+          "change_pct",
+          2019
+        ],
+        [
+          2021,
+          "change_pct",
+          2020
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2020,
+          "share_pct",
+          null
+        ],
+        [
+          2021,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Gpl",
+        "Metano",
+        "Ibridi (HEV)",
+        "Ibridi plug-in (PHEV)",
+        "Elettrici (BEV)",
+        "Totale ECV (BEV+PHEV)",
+        "totale"
+      ],
+      "page": 65,
+      "positions": 72,
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "book_commercial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "count",
+          null
+        ],
+        [
+          2021,
+          "count",
+          null
+        ],
+        [
+          2022,
+          "count",
+          null
+        ],
+        [
+          2021,
+          "change_pct",
+          2019
+        ],
+        [
+          2021,
+          "change_pct",
+          2020
+        ],
+        [
+          2022,
+          "change_pct",
+          2021
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2020,
+          "share_pct",
+          null
+        ],
+        [
+          2021,
+          "share_pct",
+          null
+        ],
+        [
+          2022,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Gpl",
+        "Metano",
+        "Ibridi (HEV)",
+        "Ibridi plug-in (PHEV)",
+        "Elettrici (BEV)",
+        "Totale ECV (BEV+PHEV)",
+        "totale"
+      ],
+      "page": 72,
+      "positions": 99,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "book_commercial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2022,
+          "count",
+          null
+        ],
+        [
+          2023,
+          "count",
+          null
+        ],
+        [
+          2023,
+          "change_pct",
+          2019
+        ],
+        [
+          2023,
+          "change_pct",
+          2022
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2022,
+          "share_pct",
+          null
+        ],
+        [
+          2023,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Gpl",
+        "Metano",
+        "Ibridi (HEV)",
+        "Ibridi plug-in (PHEV)",
+        "Elettrici (BEV)",
+        "Totale ECV (BEV+PHEV)",
+        "totale"
+      ],
+      "page": 81,
+      "positions": 72,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "book_commercial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2023,
+          "count",
+          null
+        ],
+        [
+          2024,
+          "count",
+          null
+        ],
+        [
+          2024,
+          "change_pct",
+          2019
+        ],
+        [
+          2024,
+          "change_pct",
+          2023
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2023,
+          "share_pct",
+          null
+        ],
+        [
+          2024,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Gpl",
+        "Metano",
+        "Ibridi (HEV)",
+        "Ibridi plug-in (PHEV)",
+        "Elettrici (BEV)",
+        "Totale ECV (BEV+PHEV)",
+        "Totale"
+      ],
+      "page": 79,
+      "positions": 72,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "book_commercial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2024,
+          "count",
+          null
+        ],
+        [
+          2025,
+          "count",
+          null
+        ],
+        [
+          2025,
+          "change_pct",
+          2019
+        ],
+        [
+          2025,
+          "change_pct",
+          2024
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2024,
+          "share_pct",
+          null
+        ],
+        [
+          2025,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Gpl",
+        "Metano",
+        "Ibridi (HEV)",
+        "Ibridi plug-in (PHEV)",
+        "Elettrici (BEV)",
+        "Totale ECV (BEV+PHEV)",
+        "Totale"
+      ],
+      "page": 83,
+      "positions": 72,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "book_commercial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2018,
+          "count",
+          null
+        ],
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "count",
+          null
+        ],
+        [
+          2018,
+          "share_pct",
+          null
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2020,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Diesel",
+        "Metano",
+        "GNL",
+        "di cui diesel+gnl",
+        "di cui solo gnl",
+        "Ibrido (diesel+elettrico)",
+        "Elettrico",
+        "Benzina",
+        "totale"
+      ],
+      "page": 71,
+      "positions": 54,
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f",
+      "table": "book_industrial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "count",
+          null
+        ],
+        [
+          2021,
+          "count",
+          null
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2020,
+          "share_pct",
+          null
+        ],
+        [
+          2021,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Diesel",
+        "Metano",
+        "GNL",
+        "di cui solo gnl",
+        "di cui diesel+gnl",
+        "Ibrido (diesel+elettrico)",
+        "Elettrico",
+        "totale"
+      ],
+      "page": 70,
+      "positions": 48,
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "book_industrial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2020,
+          "count",
+          null
+        ],
+        [
+          2021,
+          "count",
+          null
+        ],
+        [
+          2022,
+          "count",
+          null
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2020,
+          "share_pct",
+          null
+        ],
+        [
+          2021,
+          "share_pct",
+          null
+        ],
+        [
+          2022,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Metano",
+        "GNL",
+        "di cui solo gnl",
+        "di cui diesel+gnl",
+        "Ibrido (diesel+elettrico)",
+        "Elettrico",
+        "totale"
+      ],
+      "page": 77,
+      "positions": 72,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "book_industrial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2022,
+          "count",
+          null
+        ],
+        [
+          2023,
+          "count",
+          null
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2022,
+          "share_pct",
+          null
+        ],
+        [
+          2023,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Metano",
+        "GNL",
+        "di cui solo gnl",
+        "di cui diesel+gnl",
+        "Ibrido (diesel+elettrico)",
+        "Ibrido plug-in(diesel+elettrico)",
+        "Elettrico",
+        "totale"
+      ],
+      "page": 86,
+      "positions": 60,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "book_industrial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2023,
+          "count",
+          null
+        ],
+        [
+          2024,
+          "count",
+          null
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2023,
+          "share_pct",
+          null
+        ],
+        [
+          2024,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "Metano",
+        "GNL",
+        "di cui solo gnl",
+        "di cui diesel+gnl",
+        "Ibrido (diesel+elettrico)",
+        "Ibrido plug-in (diesel+elettrico)",
+        "Elettrico",
+        "Totale"
+      ],
+      "page": 84,
+      "positions": 60,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "book_industrial_fuel"
+    },
+    {
+      "columns": [
+        [
+          2019,
+          "count",
+          null
+        ],
+        [
+          2024,
+          "count",
+          null
+        ],
+        [
+          2025,
+          "count",
+          null
+        ],
+        [
+          2019,
+          "share_pct",
+          null
+        ],
+        [
+          2024,
+          "share_pct",
+          null
+        ],
+        [
+          2025,
+          "share_pct",
+          null
+        ]
+      ],
+      "labels": [
+        "Benzina",
+        "Diesel",
+        "GPL",
+        "Metano",
+        "GNL",
+        "di cui solo gnl",
+        "di cui diesel+gnl",
+        "Ibrido (diesel+elettrico)",
+        "Ibrido plug-in (diesel+elettrico)",
+        "Elettrico",
+        "Totale"
+      ],
+      "page": 89,
+      "positions": 66,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "book_industrial_fuel"
+    },
+    {
+      "page": 35,
+      "positions": 12,
+      "protocol": "protocol_unspecified",
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6",
+      "table": "co2_car_protocol_unspecified"
+    },
+    {
+      "page": 35,
+      "positions": 12,
+      "protocol": "protocol_unspecified",
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd",
+      "table": "co2_car_protocol_unspecified"
+    },
+    {
+      "page": 43,
+      "positions": 11,
+      "protocol": "nedc",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "co2_car_nedc"
+    },
+    {
+      "page": 43,
+      "positions": 3,
+      "protocol": "wltp",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "co2_car_wltp"
+    },
+    {
+      "page": 66,
+      "positions": 8,
+      "protocol": "nedc",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "co2_commercial_nedc"
+    },
+    {
+      "page": 66,
+      "positions": 2,
+      "protocol": "wltp",
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40",
+      "table": "co2_commercial_wltp"
+    },
+    {
+      "page": 43,
+      "positions": 4,
+      "protocol": "wltp",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "co2_car_wltp"
+    },
+    {
+      "page": 73,
+      "positions": 3,
+      "protocol": "wltp",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "co2_commercial_wltp"
+    },
+    {
+      "page": 49,
+      "positions": 5,
+      "protocol": "wltp",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "co2_car_wltp"
+    },
+    {
+      "page": 82,
+      "positions": 4,
+      "protocol": "wltp",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "co2_commercial_wltp"
+    },
+    {
+      "page": 50,
+      "positions": 6,
+      "protocol": "wltp",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "co2_car_wltp"
+    },
+    {
+      "page": 80,
+      "positions": 4,
+      "protocol": "wltp",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "co2_commercial_wltp"
+    },
+    {
+      "page": 52,
+      "positions": 7,
+      "protocol": "wltp",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "co2_car_wltp"
+    },
+    {
+      "page": 84,
+      "positions": 5,
+      "protocol": "wltp",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "co2_commercial_wltp"
+    }
+  ],
+  "textless_pages": [
+    {
+      "page": 1,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 17,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 21,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 22,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 23,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 28,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 35,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 38,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 40,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 41,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 44,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 45,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 53,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 54,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "page": 1,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 17,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 21,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 22,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 23,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 28,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 35,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 38,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 40,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 41,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 44,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 45,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 53,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 54,
+      "reviewer_disposition": "visual_topic_screen_only",
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "page": 2,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "3072c7834c377249f2e883b4f5e76f5a30815136e4c06ac3cc7813e5f8716134"
+    },
+    {
+      "page": 2,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "65324173edd7b57adacf8f21a1ade14627e799e293d07d6aefa6f457176918be"
+    },
+    {
+      "page": 123,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "65324173edd7b57adacf8f21a1ade14627e799e293d07d6aefa6f457176918be"
+    },
+    {
+      "page": 1,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "814d97e194683a029c5f4f2ce208d8efa17156e9cf67f2ef400dbb3b821bfd9c"
+    },
+    {
+      "page": 2,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "81c153ba9bcfc5347327c5918677c3ed14cff178abe25db579b0a98590a54539"
+    },
+    {
+      "page": 129,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "81c153ba9bcfc5347327c5918677c3ed14cff178abe25db579b0a98590a54539"
+    },
+    {
+      "page": 2,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1"
+    },
+    {
+      "page": 4,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1"
+    },
+    {
+      "page": 135,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1"
+    },
+    {
+      "page": 2,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+    },
+    {
+      "page": 4,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+    },
+    {
+      "page": 130,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+    },
+    {
+      "page": 131,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716"
+    },
+    {
+      "page": 2,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "ba984017a49acbd3d62953cda9ed0c55c3e7e5eea95db1044b5e9e2f64e298d9"
+    },
+    {
+      "page": 131,
+      "reviewer_disposition": "original_bytes_required_from_base_archive",
+      "sha256": "ba984017a49acbd3d62953cda9ed0c55c3e7e5eea95db1044b5e9e2f64e298d9"
+    }
+  ]
+}
