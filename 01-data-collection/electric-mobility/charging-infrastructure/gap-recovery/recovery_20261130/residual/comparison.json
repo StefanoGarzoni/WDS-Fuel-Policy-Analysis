@@ -1,0 +1,444 @@
+{
+  "map_count": 87,
+  "map_exact_prior_url": 0,
+  "map_prior_path": 4,
+  "map_references": [
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_fleet_overview_of_af_buses_m2_m3.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_fleet_overview_of_af_trucks_n2_n3.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_electricity_infrastructure.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_ac_recharging_points.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_dc_recharging_points.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_hydrogen_infrastructure.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_hydrogen_vehicles_per_station.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_natural_gas_infrastructure.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/map_countries_overview_of_natural_gas_vehicles_per_station.csv?token=1795962346"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_fleet_overview_of_af_buses_m2_m3.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_fleet_overview_of_af_trucks_n2_n3.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_electricity_infrastructure.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_ac_recharging_points.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_dc_recharging_points.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_hydrogen_infrastructure.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_hydrogen_vehicles_per_station.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_natural_gas_infrastructure.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_countries_overview_of_natural_gas_vehicles_per_station.csv?token=1796021300"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": true,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_fleet_overview_of_af_buses_m2_m3.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": true,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_fleet_overview_of_af_trucks_n2_n3.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": true,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_electricity_infrastructure.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_ac_recharging_points.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": true,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_dc_recharging_points.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_hydrogen_infrastructure.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_hydrogen_vehicles_per_station.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_natural_gas_infrastructure.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/map_countries_overview_of_natural_gas_vehicles_per_station.csv?token=1795970196"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/recharging_power_per_ev_percentage.csv?token=1795727429"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_fleet_overview_of_af_buses_m2_m3.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_fleet_overview_of_af_trucks_n2_n3.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_bev_passenger_cars.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_bev_percentage_passenger_cars.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_phev_passenger_cars.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_phev_percentage_passenger_cars.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_h2_passenger_cars.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_h2_percentage_passenger_cars.csv?token=1796012304"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_af_passenger_cars_vans.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_af_buses.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_af_trucks.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_bev_passenger_cars_vans.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_bev_buses.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_bev_trucks.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_phev_passenger_cars_vans.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_phev_buses.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_phev_trucks.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_h2_passenger_cars_vans.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_h2_buses.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_h2_trucks.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_new_af_buses.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_new_af_trucks.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_new_bev_passenger_car_and_van_registrations_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_market_share_of_new_bev_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_new_phev_passenger_car_and_van_registrations_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_market_share_of_new_phev_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_new_h2_passenger_car_and_van_registrations_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_market_share_of_new_h2_m1_n1.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_electricity_infrastructure.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_of_recharging_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_ac_recharging_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_AC_of_recharging_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_dc_recharging_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_DC_of_recharging_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_hydrogen_infrastructure.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_h2_refuelling_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_hydrogen_vehicles_per_station.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_natural_gas_infrastructure.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_cng_refuelling_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_countries_overview_of_natural_gas_vehicles_per_station.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_lng_refuelling_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_lng_refuelling_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_lng_vehicles_per_lng_refuelling_point.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_lpg_refuelling_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_growth_rate_lpg_refuelling_points.csv?token=1796012305"
+    },
+    {
+      "exact_prior_url": false,
+      "prior_path": false,
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/map_interactive_eu_27_lpg_vehicles_per_lpg_refuelling_point.csv?token=1796012305"
+    }
+  ],
+  "pdf_2025_equal_workbook": 27,
+  "scope": "Matching paths are not proof of same publication vintage or content."
+}

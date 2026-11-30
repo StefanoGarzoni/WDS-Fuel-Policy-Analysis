@@ -1,0 +1,120 @@
+{
+  "baseline": {
+    "wds.charging_infrastructure": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 10527,
+      "second_load": 0
+    },
+    "wds.charging_source_documents": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 470,
+      "second_load": 0
+    },
+    "wds.eafo_companion_observations": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 1056,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 436,
+      "second_load": 0
+    }
+  },
+  "comparison_counts": {
+    "annual_comparable": 153,
+    "annual_equal": 143,
+    "power_comparable": 32,
+    "power_equal": 32
+  },
+  "ddl_applied_twice": true,
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "039_charging_infrastructure.sql": "ee13c56c9d9b21921186e6d31f07611bef4675a95933894fb9f7239dbc6bff3f",
+    "040_charging_infrastructure_views.sql": "cc72433bdb4c50bc7d648b9f8a972092231c9156b11259dddd460c6a2368478e",
+    "046_eafo_companion_precision.sql": "7e04fb12efc12426cd975774d4aab1c6f8e7333f2e33d45a696946c76edd45ec"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "exports": {
+    "eafo_r3_documents.csv": "cb13110137a838d9da7ff7cf1899be10a58fb4546882c1a4f42579bbf452ac76",
+    "eafo_r3_normalization_qa.json": "688ff2ce2ee67da811200619b18d5723bc5db3ecc3d23195a4601aa0277e3ddb",
+    "eafo_r3_observations.csv": "36b1524c01234938530d8a2817bfdaefbda87de4501dc6f9847c1ef7df8785d2"
+  },
+  "extension": {
+    "wds.charging_infrastructure": {
+      "all_fields_verified_twice": true,
+      "combined_count": 12041,
+      "first_load": 1514,
+      "second_load": 0
+    },
+    "wds.charging_source_documents": {
+      "all_fields_verified_twice": true,
+      "combined_count": 475,
+      "first_load": 5,
+      "second_load": 0
+    },
+    "wds.eafo_companion_observations": {
+      "all_fields_verified_twice": true,
+      "combined_count": 5383,
+      "first_load": 4327,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "all_fields_verified_twice": true,
+      "combined_count": 441,
+      "first_load": 5,
+      "second_load": 0
+    }
+  },
+  "persistent_database": false,
+  "precision": [
+    38,
+    20
+  ],
+  "quarterly_view_full_regression": true,
+  "quarterly_view_rows": 952,
+  "residual": {
+    "wds.charging_infrastructure": {
+      "all_fields_verified_twice": true,
+      "combined_count": 12162,
+      "first_load": 121,
+      "second_load": 0
+    },
+    "wds.charging_source_documents": {
+      "all_fields_verified_twice": true,
+      "combined_count": 483,
+      "first_load": 8,
+      "second_load": 0
+    },
+    "wds.eafo_companion_observations": {
+      "all_fields_verified_twice": true,
+      "combined_count": 5398,
+      "first_load": 15,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "all_fields_verified_twice": true,
+      "combined_count": 449,
+      "first_load": 8,
+      "second_load": 0
+    }
+  },
+  "residual_comparison": {
+    "map_count": 87,
+    "map_exact_prior_url": 0,
+    "map_prior_path": 4,
+    "pdf_2025_equal_workbook": 27
+  },
+  "residual_exports": {
+    "eafo_residual_audit.json": "6bfb10757e8be69476f76640644c8df8308766d5ee5287d295c22030f3506615",
+    "eafo_residual_documents.csv": "252f7a5f4df71a83dbc81f3f922497c664581efedaac2e66db87dd5112b9cf87",
+    "eafo_residual_observations.csv": "fcee8613115a6df3c0f08129b156b67e05426083f2d7385ea5eddab105a6ea1c"
+  },
+  "residual_mutation_rollback": true,
+  "runner_sha256": "63f460904d6cedb0559f837600a07038b29519c7bcdc5941fee48e4b5a010d90",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "share_mutation_rollback": true,
+  "stage": "owner real SQL evidence, independent review pending",
+  "workbook_sql_aggregation_verified": true
+}
