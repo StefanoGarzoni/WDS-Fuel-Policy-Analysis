@@ -1,0 +1,1908 @@
+{
+  "archive_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "checks": [
+    {
+      "actual": "178178",
+      "context": "2018 stock",
+      "expected": "178178",
+      "kind": "count_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "3097",
+      "context": "2018 hybrid",
+      "expected": "3097",
+      "kind": "count_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "69.1",
+      "context": "2018 DIESEL",
+      "expected": "69.14153262467869209442243150",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "23.6",
+      "context": "2018 BENZINA",
+      "expected": "23.63928206624835838318984386",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "4.0",
+      "context": "2018 GPL",
+      "expected": "3.986462975227020170840395559",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "1.7",
+      "context": "2018 IBRIDA:",
+      "expected": "1.738149490958479722524666345",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "1.6",
+      "context": "2018 di cui Benzina+Elettrica",
+      "expected": "1.629830843313989381405111742",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "0.1",
+      "context": "2018 di cui Diesel+Elettrica",
+      "expected": "0.1083186476444903411195546027",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "1.2",
+      "context": "2018 METANO",
+      "expected": "1.156708460079246596100528685",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "0.3",
+      "context": "2018 ELETTRICA",
+      "expected": "0.3378643828082030329221340457",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "100.0",
+      "context": "2018 TOTALE",
+      "expected": "100",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "4810",
+      "context": "11/0/fino a 20",
+      "expected": "4810",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4879",
+      "context": "11/0/21-60",
+      "expected": "4879",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "24829",
+      "context": "11/0/61-90",
+      "expected": "24829",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "59383",
+      "context": "11/0/91-110",
+      "expected": "59383",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "93901",
+      "context": "11/0/tot. fino a 110",
+      "expected": "93901",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "43278",
+      "context": "11/0/111-160",
+      "expected": "43278",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1029",
+      "context": "11/0/161-175",
+      "expected": "1029",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "966",
+      "context": "11/0/176-200",
+      "expected": "966",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "518",
+      "context": "11/0/201-250",
+      "expected": "518",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "214",
+      "context": "11/0/oltre 250",
+      "expected": "214",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2727",
+      "context": "11/0/tot. > 160",
+      "expected": "2727",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "139906",
+      "context": "11/0/Totale",
+      "expected": "139906",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "67818",
+      "context": "11/0/<=110/0",
+      "expected": "67818",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1068",
+      "context": "11/0/>160/0",
+      "expected": "1068",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "92484",
+      "context": "11/0/0",
+      "expected": "92484",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "16257",
+      "context": "11/0/<=110/1",
+      "expected": "16257",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "655",
+      "context": "11/0/>160/1",
+      "expected": "655",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "28515",
+      "context": "11/0/1",
+      "expected": "28515",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "9826",
+      "context": "11/0/<=110/2",
+      "expected": "9826",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1004",
+      "context": "11/0/>160/2",
+      "expected": "1004",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "18907",
+      "context": "11/0/2",
+      "expected": "18907",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "93901",
+      "context": "11/0/<=110/3",
+      "expected": "93901",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2727",
+      "context": "11/0/>160/3",
+      "expected": "2727",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "139906",
+      "context": "11/0/3",
+      "expected": "139906",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "25346",
+      "context": "11/1/fino a 20",
+      "expected": "25346",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "19862",
+      "context": "11/1/21-60",
+      "expected": "19862",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "133832",
+      "context": "11/1/61-90",
+      "expected": "133832",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "501119",
+      "context": "11/1/91-110",
+      "expected": "501119",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "680159",
+      "context": "11/1/tot. fino a 110",
+      "expected": "680159",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "559988",
+      "context": "11/1/111-160",
+      "expected": "559988",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "12928",
+      "context": "11/1/161-175",
+      "expected": "12928",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "10370",
+      "context": "11/1/176-200",
+      "expected": "10370",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6206",
+      "context": "11/1/201-250",
+      "expected": "6206",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2125",
+      "context": "11/1/oltre 250",
+      "expected": "2125",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "31629",
+      "context": "11/1/tot. > 160",
+      "expected": "31629",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1271776",
+      "context": "11/1/Totale",
+      "expected": "1271776",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "472531",
+      "context": "11/1/<=110/0",
+      "expected": "472531",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "12975",
+      "context": "11/1/>160/0",
+      "expected": "12975",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "810776",
+      "context": "11/1/0",
+      "expected": "810776",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "133842",
+      "context": "11/1/<=110/1",
+      "expected": "133842",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6571",
+      "context": "11/1/>160/1",
+      "expected": "6571",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "278032",
+      "context": "11/1/1",
+      "expected": "278032",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "73786",
+      "context": "11/1/<=110/2",
+      "expected": "73786",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "12083",
+      "context": "11/1/>160/2",
+      "expected": "12083",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "182968",
+      "context": "11/1/2",
+      "expected": "182968",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "680159",
+      "context": "11/1/<=110/3",
+      "expected": "680159",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "31629",
+      "context": "11/1/>160/3",
+      "expected": "31629",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1271776",
+      "context": "11/1/3",
+      "expected": "1271776",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "7268",
+      "context": "12/0/fino a 20",
+      "expected": "7268",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6354",
+      "context": "12/0/21-60",
+      "expected": "6354",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "20828",
+      "context": "12/0/61-90",
+      "expected": "20828",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "47446",
+      "context": "12/0/91-110",
+      "expected": "47446",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "81896",
+      "context": "12/0/tot. fino a 110",
+      "expected": "81896",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "37152",
+      "context": "12/0/111-160",
+      "expected": "37152",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "734",
+      "context": "12/0/161-175",
+      "expected": "734",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "780",
+      "context": "12/0/176-200",
+      "expected": "780",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "474",
+      "context": "12/0/201-250",
+      "expected": "474",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "170",
+      "context": "12/0/oltre 250",
+      "expected": "170",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2158",
+      "context": "12/0/tot. > 160",
+      "expected": "2158",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "121206",
+      "context": "12/0/Totale",
+      "expected": "121206",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "53722",
+      "context": "12/0/<=110/0",
+      "expected": "53722",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "768",
+      "context": "12/0/>160/0",
+      "expected": "768",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "74732",
+      "context": "12/0/0",
+      "expected": "74732",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "15647",
+      "context": "12/0/<=110/1",
+      "expected": "15647",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "458",
+      "context": "12/0/>160/1",
+      "expected": "458",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "23475",
+      "context": "12/0/1",
+      "expected": "23475",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "12527",
+      "context": "12/0/<=110/2",
+      "expected": "12527",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "932",
+      "context": "12/0/>160/2",
+      "expected": "932",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "22999",
+      "context": "12/0/2",
+      "expected": "22999",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "81896",
+      "context": "12/0/<=110/3",
+      "expected": "81896",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2158",
+      "context": "12/0/>160/3",
+      "expected": "2158",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "121206",
+      "context": "12/0/3",
+      "expected": "121206",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "32623",
+      "context": "12/1/fino a 20",
+      "expected": "32623",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "26220",
+      "context": "12/1/21-60",
+      "expected": "26220",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "154684",
+      "context": "12/1/61-90",
+      "expected": "154684",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "548726",
+      "context": "12/1/91-110",
+      "expected": "548726",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "762253",
+      "context": "12/1/tot. fino a 110",
+      "expected": "762253",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "597504",
+      "context": "12/1/111-160",
+      "expected": "597504",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13670",
+      "context": "12/1/161-175",
+      "expected": "13670",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "11151",
+      "context": "12/1/176-200",
+      "expected": "11151",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6681",
+      "context": "12/1/201-250",
+      "expected": "6681",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2297",
+      "context": "12/1/oltre 250",
+      "expected": "2297",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "33799",
+      "context": "12/1/tot. > 160",
+      "expected": "33799",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1393556",
+      "context": "12/1/Totale",
+      "expected": "1393556",
+      "kind": "channel_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "526347",
+      "context": "12/1/<=110/0",
+      "expected": "526347",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13752",
+      "context": "12/1/>160/0",
+      "expected": "13752",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "885756",
+      "context": "12/1/0",
+      "expected": "885756",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "149534",
+      "context": "12/1/<=110/1",
+      "expected": "149534",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "7032",
+      "context": "12/1/>160/1",
+      "expected": "7032",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "301679",
+      "context": "12/1/1",
+      "expected": "301679",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "86372",
+      "context": "12/1/<=110/2",
+      "expected": "86372",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13015",
+      "context": "12/1/>160/2",
+      "expected": "13015",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "206121",
+      "context": "12/1/2",
+      "expected": "206121",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "762253",
+      "context": "12/1/<=110/3",
+      "expected": "762253",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "33799",
+      "context": "12/1/>160/3",
+      "expected": "33799",
+      "kind": "band_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1393556",
+      "context": "12/1/3",
+      "expected": "1393556",
+      "kind": "band_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "14442",
+      "context": "2020/fino a 20/Privati",
+      "expected": "14444",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "11980",
+      "context": "2020/fino a 20/Noleggio",
+      "expected": "11987",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6192",
+      "context": "2020/fino a 20/Società",
+      "expected": "6192",
+      "kind": "cross_vintage_cumulative",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "32614",
+      "context": "2020/fino a 20/Totale",
+      "expected": "32623",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "8266",
+      "context": "2020/21-60/Privati",
+      "expected": "8268",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "10290",
+      "context": "2020/21-60/Noleggio",
+      "expected": "10291",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "7660",
+      "context": "2020/21-60/Società",
+      "expected": "7661",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "26216",
+      "context": "2020/21-60/Totale",
+      "expected": "26220",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "121039",
+      "context": "2020/61-90/Privati",
+      "expected": "121052",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "20619",
+      "context": "2020/61-90/Noleggio",
+      "expected": "20620",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13002",
+      "context": "2020/61-90/Società",
+      "expected": "13012",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "154660",
+      "context": "2020/61-90/Totale",
+      "expected": "154684",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "382506",
+      "context": "2020/91-110/Privati",
+      "expected": "382583",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "106600",
+      "context": "2020/91-110/Noleggio",
+      "expected": "106636",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "59459",
+      "context": "2020/91-110/Società",
+      "expected": "59507",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "548565",
+      "context": "2020/91-110/Totale",
+      "expected": "548726",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "526253",
+      "context": "2020/tot. fino a 110/Privati",
+      "expected": "526347",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "149489",
+      "context": "2020/tot. fino a 110/Noleggio",
+      "expected": "149534",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "86313",
+      "context": "2020/tot. fino a 110/Società",
+      "expected": "86372",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "762055",
+      "context": "2020/tot. fino a 110/Totale",
+      "expected": "762253",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "345512",
+      "context": "2020/111-160/Privati",
+      "expected": "345657",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "144989",
+      "context": "2020/111-160/Noleggio",
+      "expected": "145113",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "106639",
+      "context": "2020/111-160/Società",
+      "expected": "106734",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "597140",
+      "context": "2020/111-160/Totale",
+      "expected": "597504",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "5872",
+      "context": "2020/161-175/Privati",
+      "expected": "5876",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "3375",
+      "context": "2020/161-175/Noleggio",
+      "expected": "3377",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4415",
+      "context": "2020/161-175/Società",
+      "expected": "4417",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13662",
+      "context": "2020/161-175/Totale",
+      "expected": "13670",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4610",
+      "context": "2020/176-200/Privati",
+      "expected": "4613",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2187",
+      "context": "2020/176-200/Noleggio",
+      "expected": "2188",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4353",
+      "context": "2020/176-200/Società",
+      "expected": "4350",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "11150",
+      "context": "2020/176-200/Totale",
+      "expected": "11151",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2542",
+      "context": "2020/201-250/Privati",
+      "expected": "2543",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1161",
+      "context": "2020/201-250/Noleggio",
+      "expected": "1161",
+      "kind": "cross_vintage_cumulative",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2977",
+      "context": "2020/201-250/Società",
+      "expected": "2977",
+      "kind": "cross_vintage_cumulative",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6680",
+      "context": "2020/201-250/Totale",
+      "expected": "6681",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "719",
+      "context": "2020/oltre 250/Privati",
+      "expected": "720",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "306",
+      "context": "2020/oltre 250/Noleggio",
+      "expected": "306",
+      "kind": "cross_vintage_cumulative",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1270",
+      "context": "2020/oltre 250/Società",
+      "expected": "1271",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2295",
+      "context": "2020/oltre 250/Totale",
+      "expected": "2297",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13743",
+      "context": "2020/tot. > 160/Privati",
+      "expected": "13752",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "7029",
+      "context": "2020/tot. > 160/Noleggio",
+      "expected": "7032",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13015",
+      "context": "2020/tot. > 160/Società",
+      "expected": "13015",
+      "kind": "cross_vintage_cumulative",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "33787",
+      "context": "2020/tot. > 160/Totale",
+      "expected": "33799",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "885508",
+      "context": "2020/Totale/Privati",
+      "expected": "885756",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "301507",
+      "context": "2020/Totale/Noleggio",
+      "expected": "301679",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "205967",
+      "context": "2020/Totale/Società",
+      "expected": "206121",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1392982",
+      "context": "2020/Totale/Totale",
+      "expected": "1393556",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "-4.9",
+      "context": "0",
+      "expected": "-4.933408872222372100970315020",
+      "kind": "headline_change_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "-0.5",
+      "context": "3",
+      "expected": "-0.4990038435488576278262468200",
+      "kind": "headline_change_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "107645",
+      "context": "2024 users vs fuel",
+      "expected": "107645",
+      "kind": "method_total",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "59.7",
+      "context": "2024 users/0",
+      "expected": "59.68414696455943146453620698",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "11.0",
+      "context": "2024 users/1",
+      "expected": "11.02419991639184355984950532",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "19.4",
+      "context": "2024 users/2",
+      "expected": "19.36179107250685122393051233",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "2.4",
+      "context": "2024 users/3",
+      "expected": "2.413488782572344279808630220",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "7.5",
+      "context": "2024 users/4",
+      "expected": "7.516373263969529471875145153",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "28.1",
+      "context": "2024 fuels/0",
+      "expected": "28.13321566259463978819267035",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "13.1",
+      "context": "2024 fuels/1",
+      "expected": "13.06238097449951228575409912",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "9.2",
+      "context": "2024 fuels/2",
+      "expected": "9.174601700032514283060058526",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "0.0",
+      "context": "2024 fuels/3",
+      "expected": "0",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "40.7",
+      "context": "2024 fuels/4",
+      "expected": "40.73296483812531933670862557",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "3.4",
+      "context": "2024 fuels/5",
+      "expected": "3.443727065818198708718472758",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "5.5",
+      "context": "2024 fuels/6",
+      "expected": "5.453109758929815597566073668",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "0.0",
+      "context": "2024 fuels/7",
+      "expected": "0",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "43847",
+      "context": "2024 HEV",
+      "expected": "43847",
+      "kind": "count_subtotal",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "43847",
+      "context": "0",
+      "expected": "43847",
+      "kind": "same_report_count",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "40.7",
+      "context": "0",
+      "expected": "40.7",
+      "kind": "same_report_share",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "3707",
+      "context": "3",
+      "expected": "3707",
+      "kind": "same_report_count",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "3.4",
+      "context": "3",
+      "expected": "3.4",
+      "kind": "same_report_share",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "5870",
+      "context": "4",
+      "expected": "5870",
+      "kind": "same_report_count",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "5.5",
+      "context": "4",
+      "expected": "5.5",
+      "kind": "same_report_share",
+      "passed": true,
+      "tolerance": "0"
+    },
+    {
+      "actual": "40.7",
+      "context": "2024 electric/0",
+      "expected": "40.73296483812531933670862557",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "13.6",
+      "context": "2024 electric/1",
+      "expected": "13.58446746249245204143248641",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "27.1",
+      "context": "2024 electric/2",
+      "expected": "27.14849737563286729527613916",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "3.4",
+      "context": "2024 electric/3",
+      "expected": "3.443727065818198708718472758",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "5.5",
+      "context": "2024 electric/4",
+      "expected": "5.453109758929815597566073668",
+      "kind": "share_rounding",
+      "passed": true,
+      "tolerance": "0.05"
+    },
+    {
+      "actual": "99.9",
+      "context": "2024 CO2 bands",
+      "expected": "100",
+      "kind": "share_sum",
+      "passed": true,
+      "tolerance": "0.3"
+    },
+    {
+      "actual": "100.0",
+      "context": "2024 area/0",
+      "expected": "100",
+      "kind": "share_sum",
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "context": "2024 area/1",
+      "expected": "100",
+      "kind": "share_sum",
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "context": "press_fleet_euro",
+      "expected": "100",
+      "kind": "share_sum",
+      "passed": true,
+      "tolerance": "0.35"
+    },
+    {
+      "actual": "22.4",
+      "context": "ante EURO 4",
+      "expected": "22.4",
+      "kind": "share_subtotal",
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "context": "press_fleet_fuel",
+      "expected": "100",
+      "kind": "share_sum",
+      "passed": true,
+      "tolerance": "0.35"
+    },
+    {
+      "actual": "40438000",
+      "context": "two pie totals",
+      "expected": "40438000",
+      "kind": "same_report_stock_total",
+      "passed": true,
+      "tolerance": "0"
+    }
+  ],
+  "document_counts": {
+    "91cead0d0783c2d5adede75f16ae7a258dc539f25063512de3b4e68995f48614": 192,
+    "a3c53c4e76dc65f49a92ca02d1b50bbae86e1425e05eaca776844c6b149c7db7": 18,
+    "d4a72683fa671f8a3c3424828bca991de1cef048bc258ba3dcc125cf228fcdc6": 192,
+    "eac6f7b8801eebafd3b5301e3887a87977ed08a170b7c51a694070ca261e8217": 82
+  },
+  "documents": 4,
+  "duplicate_text_layer_tokens_collapsed": 14,
+  "failed_checks": [
+    {
+      "actual": "14442",
+      "context": "2020/fino a 20/Privati",
+      "expected": "14444",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "11980",
+      "context": "2020/fino a 20/Noleggio",
+      "expected": "11987",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "32614",
+      "context": "2020/fino a 20/Totale",
+      "expected": "32623",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "8266",
+      "context": "2020/21-60/Privati",
+      "expected": "8268",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "10290",
+      "context": "2020/21-60/Noleggio",
+      "expected": "10291",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "7660",
+      "context": "2020/21-60/Società",
+      "expected": "7661",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "26216",
+      "context": "2020/21-60/Totale",
+      "expected": "26220",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "121039",
+      "context": "2020/61-90/Privati",
+      "expected": "121052",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "20619",
+      "context": "2020/61-90/Noleggio",
+      "expected": "20620",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13002",
+      "context": "2020/61-90/Società",
+      "expected": "13012",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "154660",
+      "context": "2020/61-90/Totale",
+      "expected": "154684",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "382506",
+      "context": "2020/91-110/Privati",
+      "expected": "382583",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "106600",
+      "context": "2020/91-110/Noleggio",
+      "expected": "106636",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "59459",
+      "context": "2020/91-110/Società",
+      "expected": "59507",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "548565",
+      "context": "2020/91-110/Totale",
+      "expected": "548726",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "526253",
+      "context": "2020/tot. fino a 110/Privati",
+      "expected": "526347",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "149489",
+      "context": "2020/tot. fino a 110/Noleggio",
+      "expected": "149534",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "86313",
+      "context": "2020/tot. fino a 110/Società",
+      "expected": "86372",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "762055",
+      "context": "2020/tot. fino a 110/Totale",
+      "expected": "762253",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "345512",
+      "context": "2020/111-160/Privati",
+      "expected": "345657",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "144989",
+      "context": "2020/111-160/Noleggio",
+      "expected": "145113",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "106639",
+      "context": "2020/111-160/Società",
+      "expected": "106734",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "597140",
+      "context": "2020/111-160/Totale",
+      "expected": "597504",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "5872",
+      "context": "2020/161-175/Privati",
+      "expected": "5876",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "3375",
+      "context": "2020/161-175/Noleggio",
+      "expected": "3377",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4415",
+      "context": "2020/161-175/Società",
+      "expected": "4417",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13662",
+      "context": "2020/161-175/Totale",
+      "expected": "13670",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4610",
+      "context": "2020/176-200/Privati",
+      "expected": "4613",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2187",
+      "context": "2020/176-200/Noleggio",
+      "expected": "2188",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "4353",
+      "context": "2020/176-200/Società",
+      "expected": "4350",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "11150",
+      "context": "2020/176-200/Totale",
+      "expected": "11151",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2542",
+      "context": "2020/201-250/Privati",
+      "expected": "2543",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "6680",
+      "context": "2020/201-250/Totale",
+      "expected": "6681",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "719",
+      "context": "2020/oltre 250/Privati",
+      "expected": "720",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1270",
+      "context": "2020/oltre 250/Società",
+      "expected": "1271",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "2295",
+      "context": "2020/oltre 250/Totale",
+      "expected": "2297",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "13743",
+      "context": "2020/tot. > 160/Privati",
+      "expected": "13752",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "7029",
+      "context": "2020/tot. > 160/Noleggio",
+      "expected": "7032",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "33787",
+      "context": "2020/tot. > 160/Totale",
+      "expected": "33799",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "885508",
+      "context": "2020/Totale/Privati",
+      "expected": "885756",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "301507",
+      "context": "2020/Totale/Noleggio",
+      "expected": "301679",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "205967",
+      "context": "2020/Totale/Società",
+      "expected": "206121",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    },
+    {
+      "actual": "1392982",
+      "context": "2020/Totale/Totale",
+      "expected": "1393556",
+      "kind": "cross_vintage_cumulative",
+      "passed": false,
+      "tolerance": "0"
+    }
+  ],
+  "headline_month_count": 105715,
+  "method_denominator_derived": "107645",
+  "metric_counts": {
+    "press_area_share_pct": 10,
+    "press_co2_band_share_pct": 6,
+    "press_co2_change_pct": 1,
+    "press_co2_channel_change_pct": 192,
+    "press_co2_channel_count": 192,
+    "press_co2_unspecified_g_km": 1,
+    "press_electric_change_pct": 5,
+    "press_electric_count": 5,
+    "press_electric_share_pct": 5,
+    "press_fleet_count": 2,
+    "press_fleet_euro_share_pct": 8,
+    "press_fleet_fuel_share_pct": 7,
+    "press_fuel_count": 8,
+    "press_fuel_share_pct": 8,
+    "press_market_change_pct": 2,
+    "press_market_count": 4,
+    "press_user_count": 5,
+    "press_user_share_pct": 5,
+    "self_registration_stock_count": 9,
+    "self_registration_stock_share_pct": 9
+  },
+  "native_token_matches": 484,
+  "pages": 7,
+  "positions": 484,
+  "scope": "selected native press cells only; no raster estimation; no narrative causal claims",
+  "tables": 14
+}
