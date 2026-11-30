@@ -34,3 +34,7 @@
 ## R3 additive S09 — 2026-11-30
 
 [Separate certificate](gap-recovery/CERTIFICATION_R3.md): seven additional contributing PDFs / 930 positions, combined 51,685 positions and 206 snapshots. Real joint SQL, 464-view regression, 40 Ember/80 MASE pairs and rollback PASS; no schema change. Original certificate remains scoped to its 50,755 cells. Remaining recovery open.
+
+## R4 additive S09 — 2026-11-30
+
+[Separate certificate](gap-recovery/CERTIFICATION_R4.md): 1,635 additional positions and five new snapshots, combined 53,320 / 211. Full real SQL regression, lineage, idempotence and rollback PASS; unchanged 035/036. Original certificate remains scoped to 50,755 cells. Further recovery open.

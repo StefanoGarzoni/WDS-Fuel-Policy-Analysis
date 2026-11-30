@@ -37,3 +37,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R4 selected native candidate — 2026-11-30
 
 [Review](R4_REGIONAL_CO2_EXTRACTION_20261130.md) · [Contract](recovery_20261130/r4_contract.json). 1,239 region positions + 396 CO2/channel positions; 1,635 total, one original blank, five new and four reused R3 snapshots. 719 percentage checks and 69 sum checks, 124 count revision groups, two byte-identical replays. Real SQL pending; nine month gaps/21 hints unchanged. Other complementary source material remains open.
+
+## R4 additive S09 — 2026-11-30
+
+[Certificate](CERTIFICATION_R4.md) · [SQL proof](recovery_20261130/r4/sql_integration_evidence.json) · [Review](recovery_20261130/r4/s09_review.json). 1,635 added positions, 53,320 combined, 211 contributing PDFs / 223 acquired; 12 unused PDFs, 25 unknown dates. 719 percentage checks, 69 sum checks (three partial), 124 regional revision groups. Exact joint SQL regression PASS, fresh owner Release retrieval PASS. No new DDL. Nine monthly gaps, 21 hints, 43 textless pages and other complementary tables remain open.

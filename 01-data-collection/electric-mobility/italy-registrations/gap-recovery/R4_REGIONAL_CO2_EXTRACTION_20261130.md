@@ -1,6 +1,6 @@
 # UNRAE R4 — selected regional and CO2-channel tables
 
-**S06 normalization candidate, 2026-11-30; real SQL pending.** [R3 S09](CERTIFICATION_R3.md) · [Frozen contract](recovery_20261130/r4_contract.json).
+**Historical S06 checkpoint, 2026-11-30; subsequently certified in [R4 S09](CERTIFICATION_R4.md).** [R3 S09](CERTIFICATION_R3.md) · [Frozen contract](recovery_20261130/r4_contract.json).
 
 ## Sources and native coordinates
 

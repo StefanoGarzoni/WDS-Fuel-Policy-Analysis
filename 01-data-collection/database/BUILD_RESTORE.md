@@ -43,3 +43,5 @@ Do not bypass certified input pins or normalize missing data into zeros. Stream 
 4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.
 
 UNRAE R3 additive S09 verified 51,685 cells / 206 snapshots with unchanged 035/036. Include both baseline and R3 exports in integrated loader; use source/snapshot-scoped validation. Full baseline PDF replay and unified persistent build/backup/restore remain pending.
+
+UNRAE R4 additive S09 verified 53,320 cells / 211 snapshots with unchanged 035/036. Integrated loader must include baseline, R3 and R4 exports, reusing R3 snapshots where appropriate. Full baseline PDF replay and persistent build/backup/restore pending.
