@@ -32,3 +32,7 @@ New official evidence: [FAQ downloads](https://alternative-fuels-observatory.ec.
 ## R3 partial result — 2026-11-30
 
 [Handoff review](HANDOFF_REVIEW_20261130_R3.md): 32/32 original objects and archive integrity independently verified. Three workbooks, 28 HTML pages, one PDF; 429 stopped before any of 42 CSV requests. New native power data: 33 Q1 2024 table rows, 66/66 ratio checks; EU27 tracker 27 actual + 27 target values, dated fleet Q1 2026/infrastructure May 2026. Fleet-workbook formula differs for all 27 reported targets; preserve both. R4 bounded continuation and original retention pending owner branch. No new S09 yet.
+
+## R4 and selected extension — 2026-11-30
+
+[R4 / extraction review](R4_AND_EXTRACTION_20261130.md): two fresh HDV URLs 404, Greece 429; no new objects, 53 candidates remain. R3/R4 originals and scripts now pinned in GitHub ([manifest](recovery_20261130/r3_r4_archive_manifest.json)). New selected normalization candidate: 5,841 physical positions / five documents; three identical replays. 1,113 native shares require wider companion precision, proposed 046. Real SQL and remaining offline material review pending; frozen S09 unchanged.

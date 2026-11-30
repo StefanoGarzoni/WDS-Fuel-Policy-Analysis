@@ -75,3 +75,5 @@ No issue is removed merely because a replacement source or additional observatio
 ## R3 status transition — 2026-11-30
 
 C3-GAP-01/02: 20 same-path new declared URLs and 22 alternative routes identified; 0 attempted before HTTP 429, no original old URL closed. C3-GAP-03: new dated EU27 inline actual/target chart and Q1 2024 actual-power table acquired; workbook formula disagrees with all 27 target values, unresolved. C3-GAP-04: official workbook historical classes and dated publications acquired, not yet normalized. See [EAFO R3 review](../charging-infrastructure/gap-recovery/HANDOFF_REVIEW_20261130_R3.md) and dataset IDs EAFO-022–025. Partial acquisition only, no additive S09.
+
+R4 transition: C3-GAP-01/02 remain open: two renewed HDV URLs 404, Greece 429, 53 candidates pending; no new source bytes. C3-GAP-03/04: selected native R3 normalization candidate (5,841 positions); precision issue EAFO-027, proposed 046. See [R4 review](../charging-infrastructure/gap-recovery/R4_AND_EXTRACTION_20261130.md). Other acquired charts/news/PDF remain unprocessed.

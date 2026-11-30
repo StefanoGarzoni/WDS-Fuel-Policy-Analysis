@@ -71,3 +71,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## Affordability S09 artifact extension — 2026-11-30
 
 [Manifest](vehicle-affordability/processed/s06_artifact_manifest.json) pins 15 additional entries beyond the historical 58-entry checkpoint; [review](vehicle-affordability/processed/s09_review.json) confirms 13 independent local blob identities and all 15 path/blob/length matches. Original input files already covered by the earlier fresh retrieval. New files are present in Git; include them in final independent category retrieval. No duplicate original archives required.
+
+## EAFO R3/R4 archive extension — 2026-11-30
+
+[Seven-entry extension manifest](charging-infrastructure/gap-recovery/recovery_20261130/r3_r4_archive_manifest.json): local SHA-256 and Git blob independently recomputed, remote path/blob/size matched 7/7. Original R3 and R4 ZIPs, profile, scripts and exact historical handoff retained; fresh retrieval during final audit. No SQL scope promotion.

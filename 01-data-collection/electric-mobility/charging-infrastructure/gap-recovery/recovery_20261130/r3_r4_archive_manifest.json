@@ -1,0 +1,58 @@
+{
+  "review_date": "2026-11-30",
+  "candidate_commit": "d96b969d8582278c1dcf8bb0c39daa397fd55d5d",
+  "reviewer_local_sha256_and_git_blob_matches": 7,
+  "remote_path_blob_size_matches": 7,
+  "r3_objects_verified": 32,
+  "r4_references": 0,
+  "r4_statuses": {
+    "HTTP_404": 2,
+    "STOP": 1
+  },
+  "r4_remaining_candidates": 53,
+  "independent_remote_download_pending": true,
+  "items": [
+    {
+      "path": "raw/WDS_EAFO_GAP_R3_20261130-105407.zip",
+      "bytes": 3517242,
+      "git_blob": "32ecd1e32180d672008d275c29e2811bb5ac640b",
+      "sha256": "2c92042ede36ccd08e376af18d9f3ab13271b77bfd768e3ec6bfb6750f960ee3"
+    },
+    {
+      "path": "raw/WDS_EAFO_GAP_R4_20261130-111159-bdce7fdc.zip",
+      "bytes": 1483,
+      "git_blob": "3ba22982dcefed166153e465e7cf0ea6b99e280b",
+      "sha256": "0794335872774e8f7501ec876085f2fe50394cd4b910345effa473a55031f622"
+    },
+    {
+      "path": "gap-recovery/replay/history/WDS_EAFO_R3_R4_HANDOFF.zip",
+      "bytes": 9316,
+      "git_blob": "488c85d8249a4e02109641a85bbc1e9db06a1600",
+      "sha256": "ffb563472388d758c6b38ddc6e7441acee236fd1a0db83af81208296caf51724"
+    },
+    {
+      "path": "gap-recovery/profile_eafo_r3.py",
+      "bytes": 8658,
+      "git_blob": "bae98704c3f5152f562d700db7a691e65d6ef89d",
+      "sha256": "f9cd5d7dafee7f9cf1d1111e4e1ac36c331d2421a3d02916cd903941d8997a7c"
+    },
+    {
+      "path": "gap-recovery/resume_eafo_r4.py",
+      "bytes": 8734,
+      "git_blob": "afa0531069f2ccf9c24d1465f477cdc0a792f789",
+      "sha256": "a2ac6d8087e279b7e0b1a18f7debebde944c61eb1e28f07d7be8e7e83ecf7a66"
+    },
+    {
+      "path": "gap-recovery/replay/history/run_r3_r4_handoff.ps1",
+      "bytes": 3829,
+      "git_blob": "8e5959864cf8e70579a4ff4dd83091c475085755",
+      "sha256": "79c39247fc792ab758929fe01349299a5d44d35ee4a4967f86e10a9b942d6615"
+    },
+    {
+      "path": "gap-recovery/recovery_20261130/r3_profile.json",
+      "bytes": 29909,
+      "git_blob": "a37acd8e653430ef42fb8ca1beebafab22dc85ce",
+      "sha256": "c08fb712932578ce0791dd13fdcdc90d5e9d9bb9cb98f7737c1ed2573057e3d1"
+    }
+  ]
+}

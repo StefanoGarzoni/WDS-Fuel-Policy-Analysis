@@ -1,0 +1,25 @@
+{
+  "stage": "S06 selected R3 native data normalized candidate; real SQL pending",
+  "normalizer_sha256": "f25be343d511106ab822774587537af97df7158dd0ad6e6ad871a1b1ebcb80d1",
+  "profile_sha256": "f9cd5d7dafee7f9cf1d1111e4e1ac36c331d2421a3d02916cd903941d8997a7c",
+  "runner_sha256": "2918a5a154518b5e41f0cda0596f50e6bf3bafa57e66c3cc754d9dd113b56d5a",
+  "ddl_sha256": "7e04fb12efc12426cd975774d4aab1c6f8e7333f2e33d45a696946c76edd45ec",
+  "archives": {
+    "WDS_EAFO_GAP_R3_20261130-105407.zip": "2c92042ede36ccd08e376af18d9f3ab13271b77bfd768e3ec6bfb6750f960ee3",
+    "WDS_EAFO_GAP_R4_20261130-111159-bdce7fdc.zip": "0794335872774e8f7501ec876085f2fe50394cd4b910345effa473a55031f622"
+  },
+  "exports": {
+    "eafo_r3_documents.csv": "cb13110137a838d9da7ff7cf1899be10a58fb4546882c1a4f42579bbf452ac76",
+    "eafo_r3_observations.csv": "36b1524c01234938530d8a2817bfdaefbda87de4501dc6f9847c1ef7df8785d2",
+    "eafo_r3_normalization_qa.json": "688ff2ce2ee67da811200619b18d5723bc5db3ecc3d23195a4601aa0277e3ddb"
+  },
+  "replays_byte_identical": 3,
+  "documents": 5,
+  "positions": 5841,
+  "numeric": 5570,
+  "blank": 271,
+  "infrastructure": 1514,
+  "companion": 4327,
+  "share_precision_loss_in_old_decimal20_4": 1113,
+  "scope": "three original workbook sheets, Q1 2024 HTML table and May 2026 inline tracker; other chart/prose/PDF extraction pending"
+}

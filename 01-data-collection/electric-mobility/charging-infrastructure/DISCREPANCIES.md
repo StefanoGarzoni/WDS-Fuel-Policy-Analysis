@@ -41,3 +41,8 @@
 | EAFO-025 | EU27 inline tracker explicitly reports 27 actual/27 target kW, fleet Q1 2026 and infra May 2026; 0/27 exact target matches to new workbook formula | Preserve both source values; no assumed scale or fleet reconciliation. Q1 2024 actual power table 66/66 ratio checks pass, separate vintage. |
 
 [Detailed handoff review](gap-recovery/HANDOFF_REVIEW_20261130_R3.md). New sources not yet normalized/SQL certified.
+
+| EAFO-026 | Fresh Croatia/Cyprus HDV URLs 404; Greece 429; 53 R4 jobs remain, no new objects | Suspend further direct acquisition; exact attempts and remaining candidates preserved in R4 ZIP. No old CSV gap resolved. |
+| EAFO-027 | 1,113 of 1,876 original numeric fleet-share fractions differ at decimal(20,4) | Candidate 046 widens existing companion column to decimal(38,20); exact tokens and blank states retained; real SQL regression required. |
+
+[R4 / selected extraction review](gap-recovery/R4_AND_EXTRACTION_20261130.md). Other chart/news/PDF extraction remains open.

@@ -5,3 +5,9 @@
 "/raw/WDS_EAFO_RECOVERY_20261127_140923.zip" -text -filter -working-tree-encoding
 "/processed/eafo_documents.csv" -text -filter -working-tree-encoding
 "/processed/eafo_observations.csv" -text -filter -working-tree-encoding
+
+# R3/R4 immutable acquisition and historical handoff
+"/raw/WDS_EAFO_GAP_R3_20261130-105407.zip" -text -filter -working-tree-encoding
+"/raw/WDS_EAFO_GAP_R4_20261130-111159-bdce7fdc.zip" -text -filter -working-tree-encoding
+"/gap-recovery/replay/history/WDS_EAFO_R3_R4_HANDOFF.zip" -text -filter -working-tree-encoding
+*.ps1 text eol=lf
