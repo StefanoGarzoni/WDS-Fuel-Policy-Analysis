@@ -73,3 +73,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R8 additive S09 — 2026-11-30
 
 [Certificate](CERTIFICATION_R8.md) · [SQL proof](recovery_20261130/r8/sql_integration_evidence.json) · [Independent review](recovery_20261130/r8/s09_review.json). All 14 remote artifact hashes and Git identities match; two independent normalization/profile replays, three exact export hashes each. Canonical 047 applied twice on SQL Server, 19 load groups idempotent, 48 R8 aggregates, five negative checks and trusted constraints PASS. 60,311 domestic + 255 comparative = 60,566 / 211. No changes to 035/036; all residual historical and quantitative gaps remain open.
+
+## R9 selected press tables — 2026-11-30
+
+[Review](R9_PRESS_CO2_MARKET_20261130.md) · [Frozen contract](recovery_20261130/r9_contract.json). 484 numeric positions from four unused acquired PDF identities / seven pages / 14 table blocks. Four new contributing snapshots with known publication dates; no new raw bytes. 190 arithmetic checks (147 pass, 43 cross-vintage count differences explicitly flagged), two byte-identical normalizations, 14 negative offline checks (11 validation mutations and three export hash mutations). Reuse 035/036/047; expected 60,795 domestic + 255 comparative = 61,050 / 215. Full prior preflight and real SQL pending. Remaining eight unused PDFs conditional on R9 certification, 18 quantitative image-only panels, unselected prose/tables and historical gaps open.
