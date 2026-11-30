@@ -53,3 +53,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R6 selected candidate — 2026-11-30
 
 [Review](R6_FUEL_DEMAND_MILEAGE_CO2_20261130.md) · [Contract](recovery_20261130/r6_contract.json). 176 positions in nine existing contributor PDFs, fuel-demand and mileage provider/edition boundaries, historical CO2 with unspecified protocol; 34 rounding checks PASS, 15 revision groups preserved. Two identical replays. Real SQL pending; R5 remains authoritative. Owner handoff also requests seven baseline originals for the 15 textless pages; no new gap closure.
+
+## R6 additive S09 and baseline textless review — 2026-11-30
+
+[Certificate](CERTIFICATION_R6.md) · [Review](recovery_20261130/r6/s09_review.json) · [SQL proof](recovery_20261130/r6/sql_integration_evidence.json) · [Textless disposition](TEXTLESS_BASE_REVIEW_20261130.md). 176 added, 58,694 combined, 211 contributors. All 11 candidate artifact hashes and Git identities match; owner real SQL joint regression PASS. 15/15 baseline textless pages reviewed (14 entirely white renders, one 2013 cover), no quantitative extraction; other 28 screened by topic only. Remaining nine months, 21 hints, 12 unused PDFs, 25 unknown dates and unselected quantitative material open. Full baseline replay and integrated build/restore pending.

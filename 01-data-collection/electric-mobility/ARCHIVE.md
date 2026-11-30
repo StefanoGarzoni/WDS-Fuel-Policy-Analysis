@@ -91,3 +91,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R4 extension — 2026-11-30
 
 [11-entry artifact manifest](italy-registrations/gap-recovery/recovery_20261130/r4/artifact_manifest.json) · [review](italy-registrations/gap-recovery/recovery_20261130/r4/s09_review.json) · [fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r4/fresh_release_retrieval.json). Seven independently recomputed local identities; all 11 path/blob/size matches. Owner freshly retrieved exact 89,050,817-byte R3 Release asset; no new original acquired or redundant upload. Reviewer Release download not repeated. Final category artifact audit remains pending.
+
+## UNRAE R6 extension — 2026-11-30
+
+[11-entry artifact manifest](italy-registrations/gap-recovery/recovery_20261130/r6/artifact_manifest.json) · [review](italy-registrations/gap-recovery/recovery_20261130/r6/s09_review.json) · [fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r6/fresh_release_retrieval.json). Reviewer independently recomputed 11 SHA-256 values from GitHub bytes and matched all 11 blob/size identities. Owner freshly retrieved R3 archive. Seven baseline originals verified from attached review transport; original bytes already pinned in asset 811775968, no duplicate upload needed. Full independent archive retrieval/replay and integrated build remain separate gates.

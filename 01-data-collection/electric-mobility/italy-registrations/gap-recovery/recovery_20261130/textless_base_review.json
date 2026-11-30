@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-30",
+  "transport_sha256": "8cabc81669b56a7b34d8d990e03d86d1fdf6bffe67f842795f95da4f46a1bbbb",
+  "transport_crc_pass": true,
+  "source_asset_id": 811775968,
+  "source_archive_sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+  "source_retrieval": "owner_verified_cached_private_release_bytes",
+  "source_review_asset_id": 812472192,
+  "render_scale": 2,
+  "all_original_pdf_sha256_and_size_match": true,
+  "documents": [
+    {
+      "sha256": "3072c7834c377249f2e883b4f5e76f5a30815136e4c06ac3cc7813e5f8716134",
+      "bytes": 11783941,
+      "original_member_path": "pdf/3072c7834c377249f2e883b4f5e76f5a30815136e4c06ac3cc7813e5f8716134.pdf",
+      "pages": [
+        {
+          "page": 2,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        }
+      ]
+    },
+    {
+      "sha256": "65324173edd7b57adacf8f21a1ade14627e799e293d07d6aefa6f457176918be",
+      "bytes": 7805648,
+      "original_member_path": "pdf/65324173edd7b57adacf8f21a1ade14627e799e293d07d6aefa6f457176918be.pdf",
+      "pages": [
+        {
+          "page": 2,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 123,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        }
+      ]
+    },
+    {
+      "sha256": "814d97e194683a029c5f4f2ce208d8efa17156e9cf67f2ef400dbb3b821bfd9c",
+      "bytes": 7871893,
+      "original_member_path": "pdf/814d97e194683a029c5f4f2ce208d8efa17156e9cf67f2ef400dbb3b821bfd9c.pdf",
+      "pages": [
+        {
+          "page": 1,
+          "native_text_chars": 0,
+          "classification": "cover_no_quantitative_table"
+        }
+      ]
+    },
+    {
+      "sha256": "81c153ba9bcfc5347327c5918677c3ed14cff178abe25db579b0a98590a54539",
+      "bytes": 6553765,
+      "original_member_path": "pdf/81c153ba9bcfc5347327c5918677c3ed14cff178abe25db579b0a98590a54539.pdf",
+      "pages": [
+        {
+          "page": 2,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 129,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        }
+      ]
+    },
+    {
+      "sha256": "8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1",
+      "bytes": 10347321,
+      "original_member_path": "pdf/8bda8803dc66da45d1c03626eaa02f41c68973b4c603fee0b5a5878bffbaabf1.pdf",
+      "pages": [
+        {
+          "page": 2,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 4,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 135,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        }
+      ]
+    },
+    {
+      "sha256": "9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716",
+      "bytes": 11850778,
+      "original_member_path": "pdf/9be6eb926c2a01f86a7371564203e571befa4f3eb05972cd61027b50e128f716.pdf",
+      "pages": [
+        {
+          "page": 2,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 4,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 130,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 131,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        }
+      ]
+    },
+    {
+      "sha256": "ba984017a49acbd3d62953cda9ed0c55c3e7e5eea95db1044b5e9e2f64e298d9",
+      "bytes": 1815102,
+      "original_member_path": "pdf/ba984017a49acbd3d62953cda9ed0c55c3e7e5eea95db1044b5e9e2f64e298d9.pdf",
+      "pages": [
+        {
+          "page": 2,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        },
+        {
+          "page": 131,
+          "native_text_chars": 0,
+          "classification": "entirely_white_rgb_render"
+        }
+      ]
+    }
+  ],
+  "pages_reviewed": 15,
+  "white": 14,
+  "cover": 1,
+  "quantitative_tables": 0,
+  "other_topic_screened_pages": 28
+}

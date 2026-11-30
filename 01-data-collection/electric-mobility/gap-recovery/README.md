@@ -5,7 +5,7 @@
 | Order | Dataset | Known recovery targets (not yet claimed recovered) |
 | ---: | --- | --- |
 | 1 | [EAFO](../charging-infrastructure/README.md) | 25 CSV links with repeated 404; source-native chart endpoints; EU aggregate configurations; HDV and other unresolved exports. |
-| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 12 unused PDFs, 25 unknown contributor dates, 15/43 textless pages requiring originals, additional pertinent tables. |
+| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 12 unused PDFs, 25 unknown contributor dates, 15 baseline textless pages reviewed (14 white, one cover); other 28 screened by topic only, additional pertinent tables. |
 | 3 | [Motus-E](../motus-e-charging/README.md) | Two 404 links, public 2023 summary vs restricted full reports, remaining quantitative territorial tables and figures. |
 | 4 | [MIMIT charging](../public-charging-costs/README.md) | 36 intermediate raster price charts, four raster cost charts, earlier/unindexed reports, official machine-readable data. |
 | 5 | [Eurostat electricity](../electricity-prices/README.md) | Historical annex reconciliation and non-equivalent tariff definitions. |
@@ -52,3 +52,5 @@ UNRAE R5 candidate: [province/brand, non-passenger fuel and CO2 review](../italy
 **UNRAE R5 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R5.md). 5,198 added, 58,518 combined, 211 contributors. Independent original replay twice and three export hashes PASS; real SQL full regression PASS. 12 unused PDFs, 25 unknown dates, nine months/21 hints and further extraction open; 15/43 textless pages require baseline bytes, 28 screened by topic only. No new DDL or category closure.
 
 UNRAE R6 candidate: [fuel demand, mileage and historical CO2](../italy-registrations/gap-recovery/R6_FUEL_DEMAND_MILEAGE_CO2_20261130.md), 176 exact positions, expected 58,694 combined, nine reused snapshots, 34 rounding checks PASS, 15 revisions retained. SQL pending; R5 S09 unchanged. Seven baseline originals requested for 15 textless pages, no new gap closure.
+
+**UNRAE R6 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R6.md), 176 added / 58,694 combined, 211 contributors; owner real SQL and independent artifact verification PASS. [Textless review](../italy-registrations/gap-recovery/TEXTLESS_BASE_REVIEW_20261130.md): 15/15 baseline pages classified without data, other 28 topic-screened only. No new historical month, new snapshot, schema migration or category closure.

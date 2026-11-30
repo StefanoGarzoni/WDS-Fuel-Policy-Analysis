@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready (2026-11-30), defined national-registration and selected R3–R5 scopes.** [Base certificate](CERTIFICATION.md) · [Latest additive certificate](gap-recovery/CERTIFICATION_R5.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
+**S09 · Analysis Ready (2026-11-30), defined national-registration and selected R3–R6 scopes.** [Base certificate](CERTIFICATION.md) · [Latest additive certificate](gap-recovery/CERTIFICATION_R6.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
 
 ## Sources and coverage
 
@@ -40,6 +40,8 @@ Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` 
 
 **R4 S09 checkpoint (2026-11-30):** 53,320 physical cells (50,755 base + 930 R3 + 1,635 R4), 211 contributing PDFs / 223 acquired. [R4 certificate](gap-recovery/CERTIFICATION_R4.md). Real SQL and 464-row view regression PASS; no new schema. 12 unused PDFs, 25 unverified contributing publication dates, nine monthly gaps and 21 publication hints remain open.
 
-**Current S09 scope (2026-11-30):** 58,518 physical cells (50,755 base + 930 R3 + 1,635 R4 + 5,198 R5), 211 contributing PDFs / 223 acquired, 3,719 pages acquired. [R5 certificate and replay commands](gap-recovery/CERTIFICATION_R5.md) · [SQL proof](gap-recovery/recovery_20261130/r5/sql_integration_evidence.json). 4,320 MIT owner-residence/brand + 792 commercial/industrial fuel + 86 printed CO2 positions; nine reused snapshots, no schema change, full 464-row view regression PASS. 12 unused PDFs, 25 unknown contributing dates, nine monthly gaps and 21 publication hints remain open; 15/43 textless pages require base originals, 28 screened by topic only.
+**R5 S09 checkpoint (2026-11-30):** 58,518 physical cells (50,755 base + 930 R3 + 1,635 R4 + 5,198 R5), 211 contributing PDFs / 223 acquired, 3,719 pages acquired. [R5 certificate and replay commands](gap-recovery/CERTIFICATION_R5.md) · [SQL proof](gap-recovery/recovery_20261130/r5/sql_integration_evidence.json). 4,320 MIT owner-residence/brand + 792 commercial/industrial fuel + 86 printed CO2 positions; nine reused snapshots, no schema change, full 464-row view regression PASS. 12 unused PDFs, 25 unknown contributing dates, nine monthly gaps and 21 publication hints remain open; 15/43 textless pages require base originals, 28 screened by topic only.
 
-**R6 selected candidate:** [fuel demand, mileage and historical CO2 review](gap-recovery/R6_FUEL_DEMAND_MILEAGE_CO2_20261130.md) · [Frozen contract](gap-recovery/recovery_20261130/r6_contract.json). 176 additional exact printed positions, expected 58,694/211, no new schema or snapshot. Real SQL pending; certified scope remains R5.
+**R6 historical candidate freeze:** [fuel demand, mileage and historical CO2 review](gap-recovery/R6_FUEL_DEMAND_MILEAGE_CO2_20261130.md) · [Frozen contract](gap-recovery/recovery_20261130/r6_contract.json). 176 additional exact printed positions, expected 58,694/211, no new schema or snapshot. At freeze, real SQL was pending; superseded by the R6 certificate below.
+
+**Current S09 scope (2026-11-30):** 58,694 cells / 211 contributing PDFs (176 added R6, no new snapshots or DDL). [R6 certificate and replay](gap-recovery/CERTIFICATION_R6.md) · [SQL evidence](gap-recovery/recovery_20261130/r6/sql_integration_evidence.json) · [Textless page disposition](gap-recovery/TEXTLESS_BASE_REVIEW_20261130.md). All 15 previously inaccessible baseline textless pages reviewed: 14 white pages and one cover, no quantitative tables; other 28 pages screened by topic only. Nine monthly gaps, 21 publication hints, 12 unused PDFs, 25 unverified dates, further unselected tables and full baseline/integrated replay remain open.
