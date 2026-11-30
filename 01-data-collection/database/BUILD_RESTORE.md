@@ -37,7 +37,7 @@ Do not bypass certified input pins or normalize missing data into zeros. Stream 
 
 ## Integration sequence
 
-1. Complete Category 3 artifact publication (R3: 58/58 initial entries available; seven historical ACI package objects pending) and independent retrieval verification before claiming GitHub-only replay.
+1. Category 3 frozen archive retrieval PASS (2026-11-30): 145 historical Git files, 58 additional entries, seven ACI delivery packages. [Evidence](../electric-mobility/archive_retrieval_evidence.json). B01 for the final integrated release still requires category 1/2 and subsequent category 3 inputs; full replay is a separate gate.
 2. Finish Vehicle Affordability and category gap recovery, then audit the complete artifact inventory and docs.
 3. Merge reviewed bootstrap, adapt and test loaders, run combined build and source reconciliation on owner infrastructure.
 4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.

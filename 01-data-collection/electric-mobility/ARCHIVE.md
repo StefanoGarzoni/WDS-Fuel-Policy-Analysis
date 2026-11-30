@@ -2,7 +2,7 @@
 
 [Category](README.md) · [Governance audit](GOVERNANCE_AUDIT.md) · [Frozen inventory](archive_inventory.json)
 
-**Status:** GitHub-first storage contract restored; all 58/58 initially pinned artifacts available, remote identity review passed. Independent retrieval/replay and seven distinct historical ACI package uploads pending. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
+**Status:** GitHub-first storage contract restored; **archive retrieval PASS for the frozen inventory**: 145 historical Git files, 58 additional pinned entries and seven distinct ACI historical packages verified from a fresh clone and Release downloads. Full normalization replay and integrated SQL build remain separate gates. The earlier local-vault-only approach is superseded. Existing certified scopes and folder hierarchy are unchanged.
 
 ## Storage contract
 
@@ -61,3 +61,8 @@ Nine open: four UNRAE original ZIPs, two UNRAE CSV exports, two historical hando
 [Candidate](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/960fa3667194facbc024630463f62b1e655be2a6) · [Owner recovery evidence](archive_recovery_checkpoint.json) · [Review](archive_recovery_review.json). All nine prior missing entries restored with exact frozen hashes: four UNRAE originals and two CSVs, two historical handoffs and Motus-E object inventory. Motus-E matches the original POSIX/LF representation, with 359 references and 326 unique objects; no source-data correction. Across the original 58-entry inventory, 47 new Git paths match their recorded blob and byte count, six existing entries match pinned tree objects, and five Release assets match asset identity, size and GitHub SHA-256 digest. All 19 original entries available. Newly published bytes across both rounds: 1,375,185,738. Owner performed byte-level checks; reviewer checked manifest/tree/remote digests, not an independent download of every object.
 
 The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byte-identical duplicates. These historical packages were not part of the initial 58-entry inventory; preserve one copy of each unique part and record alias filenames before declaring final archive completeness. No change to certified scope, SQL schema or source rights. Independent clean retrieval, replay and full database build remain open.
+
+
+## Fresh retrieval closure — 2026-11-30
+
+[Owner candidate](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/commit/ca0cff3d9afba06c78ead2f652798612b51e8773) · [Retrieval evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json) · [Historical delivery manifest](aci-fleet/processed/historical_delivery_manifest.json). Owner fresh remote clone verified 145 Git files at the historical pinned commit, 58/58 additional entries (53 Git, five Release assets), and downloaded all seven newly published ACI historical packages (584,333,415 bytes; SHA-256 and ZIP CRC checks). Eleven filenames map to seven distinct packages. Reviewer matched all evidence pins, current Git path/blob/size metadata and all 12 Release asset digests against GitHub. Eight historical paths now have different Git blobs; historical verification is tied to the immutable original commit, not current path equivalence. No missing pinned entries. Previous open counts above are historical, superseded by this checkpoint. This gate is not a full normalization replay, new source-rights determination or integrated SQL backup/restore.

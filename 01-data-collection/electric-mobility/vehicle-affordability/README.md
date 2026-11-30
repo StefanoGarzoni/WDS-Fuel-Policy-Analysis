@@ -52,7 +52,7 @@ The [IEA Global EV Trends certificate](../global-ev-trends/CERTIFICATION.md) pin
 
 - Owner archive `WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip`, SHA-256 `d94971f13d9c2e095356269b88f5a0097575bc025bf72caa601d9b7997cd1be8`; 49 successful manifest objects verified (12 metadata pages, four PDFs, 33 chart pages), CRC passed.
 - All 33 primary charts contain embedded data: 29 CSV matrices, four options-only charts, one CSV chart also has explicit option series. 1,431 matrix positions and 78 option points, not a count of unique analytic facts. No separately downloaded CSV; preserve decoded source attributes and original HTML, not simulated browser downloads.
-- Two offline extraction replays produced byte-identical files. Full native extracts remain local pending rights review. `chart_inventory.json` SHA-256 `056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5`.
+- Two offline extraction replays produced byte-identical files. The original HTML archive and chart inventory are in GitHub; complete native extracts are pending S04–S06 and must be preserved there within source rights. `chart_inventory.json` SHA-256 `056e4c3857f5f5e1975500cb428f065b093222caff9df59eac53e761585ad6a5`.
 - S04 pending: validate axis/category labels, mixed units, duplicate labels, ragged rows, signed values, future periods, source scope and all remaining PDF content. No cross-country backfill from aggregate charts.
 
 ## Schema decision gate
@@ -65,4 +65,4 @@ Replay from the dataset folder:
 python profile_iea_affordability_charts.py --archive "$HOME\Downloads\WDS_IEA_AFFORDABILITY_20261129_201556_887972.zip" --output "$HOME\Downloads\WDS_IEA_AFF_CHART_PROFILE"
 ```
 
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Pinned artifact inventory](../archive_inventory.json) (dataset key `vehicle-affordability`). All artifacts must be retrievable from this repository (dataset paths or indexed GitHub Release assets). Local copies are staging/backup only. [GitHub artifact manifest](processed/github_archive_manifest.json): 2/2 additional pinned entries available at publication checkpoint; historical S09 scope unchanged. All entries of this particular inventory are present; final retrieval/replay audit pending.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.

@@ -37,3 +37,8 @@ Owner candidate `3436f405a2d50cb589127e99cc2159e2e7b7d817`: 39 new Git artifacts
 ## R3 recovery review (2026-11-30)
 
 All 9 formerly missing frozen artifacts recovered and all 58 initial entries remotely located; 19/19 original entries. 47 new Git path/blob/size matches, six existing pinned Git entries, five Release digest matches. Motus-E inventory exact POSIX/LF representation. ACI historical package census: eleven filenames, seven distinct objects, four duplicates; actual package publication remains open. [Review](archive_recovery_review.json). No new SQL certification, no complete independent retrieval or database build claim.
+
+
+## Frozen archive retrieval closure — 2026-11-30
+
+PASS for the inventoried corpus. Owner fresh clone and download verified 145 pinned historical Git files, all 58 additional entries and seven distinct ACI historical packages (11 aliases). Reviewer reconciled 53 Git entries, five frozen Release assets and seven ACI package assets against GitHub; zero missing pins. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Prior open archive counts superseded. All ten child README manifests synchronized; scientific gaps, full replay, source-rights audit and integrated SQL backup/restore not certified by this check.

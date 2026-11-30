@@ -59,4 +59,4 @@ Retain separate immutable editions, distinguish unavailable vs unextracted vs fa
 
 ## Preservation checkpoint
 
-[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). Remote publication and R3 recovery reviewed: 58/58 initially pinned additional artifacts available. See [recovery review](archive_recovery_review.json). Seven distinct historical ACI delivery packages and independent retrieval/replay remain open. The existing dataset structure and certification scopes are unchanged. Complete publication/recovery before further gap recovery; final category audit remains mandatory.
+[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). **Archive retrieval PASS (2026-11-30):** fresh clone and Release downloads verified 145 historical Git files, 58/58 additional entries and seven ACI historical delivery packages. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Resume IEA affordability; full normalization replay, category gap recovery, final documentation audit and integrated database build/restore remain mandatory.
