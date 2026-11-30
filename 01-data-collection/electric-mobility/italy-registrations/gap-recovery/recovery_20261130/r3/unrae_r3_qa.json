@@ -1,0 +1,3295 @@
+{
+  "all_supplementary_pdf_text_replay": [
+    {
+      "group": "book",
+      "pages": 65,
+      "sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036"
+    },
+    {
+      "group": "book",
+      "pages": 54,
+      "sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992"
+    },
+    {
+      "group": "book",
+      "pages": 54,
+      "sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87"
+    },
+    {
+      "group": "book",
+      "pages": 69,
+      "sha256": "227b92e9d0488113c862386849fcda32c8aff5a33e6bf1e25508f358f72cbcd6"
+    },
+    {
+      "group": "book",
+      "pages": 63,
+      "sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3"
+    },
+    {
+      "group": "combined_october_2026",
+      "pages": 15,
+      "sha256": "6dca7b668f651610d68786bb23e9961c6b65f4354d5eb5d6425b71926113921c"
+    },
+    {
+      "group": "book",
+      "pages": 61,
+      "sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e"
+    },
+    {
+      "group": "finance",
+      "pages": 3,
+      "sha256": "8a19f7d5cdd5d4998e50bb44ee89a5d7585f6121b5d643c76703314ad3b8e283"
+    },
+    {
+      "group": "book",
+      "pages": 86,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028"
+    },
+    {
+      "group": "press",
+      "pages": 3,
+      "sha256": "91cead0d0783c2d5adede75f16ae7a258dc539f25063512de3b4e68995f48614"
+    },
+    {
+      "group": "press",
+      "pages": 3,
+      "sha256": "a3c53c4e76dc65f49a92ca02d1b50bbae86e1425e05eaca776844c6b149c7db7"
+    },
+    {
+      "group": "book",
+      "pages": 63,
+      "sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65"
+    },
+    {
+      "group": "book",
+      "pages": 74,
+      "sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb"
+    },
+    {
+      "group": "book",
+      "pages": 79,
+      "sha256": "c2287c2acb35ce21e1b1acd824b8a224815e34234423b649644141f2c17d5b40"
+    },
+    {
+      "group": "book",
+      "pages": 44,
+      "sha256": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720"
+    },
+    {
+      "group": "press",
+      "pages": 3,
+      "sha256": "d4a72683fa671f8a3c3424828bca991de1cef048bc258ba3dcc125cf228fcdc6"
+    },
+    {
+      "group": "book",
+      "pages": 77,
+      "sha256": "dd513b6349c82fa58be1db1ccbbb80ce5e37b5a4adaf0e1490ee08ae8ffb446f"
+    },
+    {
+      "group": "press",
+      "pages": 7,
+      "sha256": "eac6f7b8801eebafd3b5301e3887a87977ed08a170b7c51a694070ca261e8217"
+    },
+    {
+      "group": "book",
+      "pages": 93,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368"
+    },
+    {
+      "group": "book",
+      "pages": 95,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26"
+    },
+    {
+      "group": "book",
+      "pages": 69,
+      "sha256": "f9fb31918baaf3d31ad0446d84a6aacaef1997920090c7b1e132d46aa57360dd"
+    },
+    {
+      "group": "book",
+      "pages": 98,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250"
+    }
+  ],
+  "autoimm_checks": [
+    {
+      "missing_categories": 0,
+      "period": "2019-01-01",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "82cbbc01e6beb78dea21e45d6c535dc33485bce61707ce6f7b10b68868b2f817",
+      "difference_pp": "-0.015406",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c56931d3de2a7a505038e50020f65b71a2d77a42525f0034cdac1b11e891bc99",
+      "difference_pp": "-0.032891",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f469173a2c95717bda747cef2af0def7d2f304b6eea7a5adbfb407e03ef341f1",
+      "difference_pp": "-0.041116",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b7d645c76e05a109c23ef7eb1856d14bb308c20d29ba0b91f742d4bf9106e9d7",
+      "difference_pp": "-0.023650",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e60442117d4dba063760abe8037d24a26d4fc97d43d183c0152523f76f1e3cf3",
+      "difference_pp": "0.008043",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "8e6a64f42109f66f7a6c7b4ab623448a36e103c3faad3d241b92233004b64da5",
+      "difference_pp": "0.045355",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "817432af519f2a19c103b6a95fa3ebbbc05789956ca9592dd532471f00096f57",
+      "difference_pp": "-0.037313",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "dcd3e03c93c5f84abddceb5e4bcc2fa315a5639041819136780291a6b2d9e613",
+      "difference_pp": "-0.021421",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "0f90dcf1e06e2ca2a698dda8d997dc10e5334586ed8dbde081b25e5126705dac",
+      "difference_pp": "-0.010362",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c676d314985ea8397692f40d3de2c3ce9cf8a2ea08201b097861a9114fc05120",
+      "difference_pp": "-0.011059",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c12c71aec9e73df88ba36ab44004af2843ce8c875f5f96fcdc545079d63b5b1d",
+      "difference_pp": "0.028393",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "4b6119f950b56e69c9e256037fa5448b153b3fe0fa4d7b249843437c5fa4255b",
+      "difference_pp": "-0.001952",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c82c2fc78c845cd3d56a6bf64bfd413ab6c5b6fd60f4429fdc8c201cc57c18ec",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2020-01-01",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "153099eebda7b4a8ffb21c612996340f1b30af24855c1ab8b8d69797e593c932",
+      "difference_pp": "0.013968",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ea1476d8880285ebfd6660147a43a2f27442bc478d87b4914e31096e4c456f88",
+      "difference_pp": "-0.039376",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9e3835616b5a5517c46312ff9e3be4cd667cfe35aea3a56a80ad021d652ac284",
+      "difference_pp": "0.044457",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "4445704d8ba58a43792aa84593ffabc6db68261e5b26067b393d7e860bdf0bea",
+      "difference_pp": "-0.025266",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ae4a56f96aab42a7933fdbc17bcb037a1b27fa89107f6112b5a1e118cba34b8b",
+      "difference_pp": "0.004487",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "132184ca57e47b7ca974669f35b210020f167990331c8fd252e8cd51095ff96b",
+      "difference_pp": "0.028491",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "dafed854ad48b6cef9fcf11d9988e9b003037c4740ea40820f7ad58baf04e560",
+      "difference_pp": "-0.024004",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2c8356915b14deec65e94e7c8b28fb9af8455a1afd7f9d093e3c485624aec961",
+      "difference_pp": "-0.040050",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "38031bd8523a94293207cb7a9105b7c9c8c6d7374742bc7f764b016357da8279",
+      "difference_pp": "-0.021484",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "3179d2f4a3a1075f1316e0f09ab6b492b12722ffb2faa692b2ac1cc88386edb1",
+      "difference_pp": "-0.018566",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "8a8dcbbcefacc08d206395696f9a7e1ddf8b97b65b432c7407f9db76205d1e59",
+      "difference_pp": "0.043072",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d3b7c0ec950bf115c5ece501b7356593157ca64f0ad10d330c651e4eae0a708d",
+      "difference_pp": "-0.001292",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "5797ebc791482238f1548764eb348e61622bc907a3427886a1a51ffd9125b4ad",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 1,
+      "period": "2021-01-01",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "5f5c47fe683ae2f4dc13122cb8c2dc384ddbf311f850135a0c1c4f52baae8f67",
+      "difference_pp": "0.025476",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "71618d1b01c3d7ee53288e97eeb6e43beaeafdf853a8d48103fda50e3efee663",
+      "difference_pp": "-0.020724",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2befc3f5cc20fc51a678361d3d09f081cfd1f00a26b5bf3f8eaaa4721bac492d",
+      "difference_pp": "-0.026027",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c5a105051cbe58c6d187e44a90b91eb3416b02607c825922c6e2525ed7db8b05",
+      "difference_pp": "-0.011445",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c77c090e351172d02da926f56f76f9479d3163aa5a0feb0110ad05cd8906bfec",
+      "difference_pp": "0.041330",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "bc7ea5c16b1e3539e0b49d0dabbaa1edf94fc7c3246e3d5c66b95105d49c79e6",
+      "difference_pp": "-0.029878",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "950d1a5ec146c05174d28b4178b668ad2f63e5afe6fe3572738b0d42d0721838",
+      "difference_pp": "-0.028792",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "3a005d3bf09d82f504fb9257760d911e02e5ae35e8cb5b8c5df5725e2e68d2f9",
+      "difference_pp": "0.023777",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f2def1eb08ea3425837f1f2fe13e9d6b95b0d8fcabe0eb4cb1520eb7f084781c",
+      "difference_pp": "-0.016652",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ccff66d525cb92d33120bf96213e404af0e42b10a57e481b0be03897985eb06f",
+      "difference_pp": "0.040429",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d50d0fa7f33dd03d719d30682d92c92e4619c0e1a935c5c7e0c34dffbda30add",
+      "difference_pp": "-0.032389",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2a9d76ac31e313282c460a05eabfba4567c0ff7443605bbd7b238b46641bc93f",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 1,
+      "period": "2022-01-01",
+      "residual": "0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "76b215e2c0bc14b2c37930ba200683ddc37c53ccfd1bfda379942cdf30ad847c",
+      "difference_pp": "0.009758",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d21d5210677d3e5831f0865ad483cd03dff137d7482bd0864f8b565df03dbc72",
+      "difference_pp": "-0.041900",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "5d43fb42bef343615bcbaa543de519e51258daf1da37f6b25c22ecc9e117696d",
+      "difference_pp": "-0.014079",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f336cebb726b0b3280ce2f920e53d00066b3ecf977cd53e861f0c6c1cf679ea4",
+      "difference_pp": "0.045472",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9b0122f07dfc3c78c5ac437bd5c1a259fe8135b3cca89cf5030e27e1ba5cba28",
+      "difference_pp": "0.042966",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "153511019ec502a116f984e514bde9aeba198da04dc7375c227c62637e492acb",
+      "difference_pp": "-0.007839",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e63f08aafa41331ae96bf5a9b2a6c8d59daf81ee400ddb458803b9afc441e1f4",
+      "difference_pp": "-0.049195",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "491597db9dab70be9fc6eeb37a2096c60c4e5c337d05c977fad46e63bea88490",
+      "difference_pp": "0.039577",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "5568e675a1b524d2647ab1511f3c111e2109a301c1bb67b7d49a52c88b81293e",
+      "difference_pp": "0.020597",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "6ffbad91728916069fd40768af59caf5687f1cc1fab019e2ff0c4c3c44fbaa7d",
+      "difference_pp": "0.018980",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "74c6033eb5b765d8d5b46ee06fd3ad13e73b94b9f4f97c2cbe92840224a15745",
+      "difference_pp": "0.018206",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "3f8151d88bb5737013139d6410a9db904bce2669fec61b97fe8f1158c6304628",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2019-01-01",
+      "residual": "0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "ea6754fd877540625cac75f91bec79120639fb7ff6249ed781c2e3b8982ddd3f",
+      "difference_pp": "0.013340",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "86f04e49accf9fbf139caeea692492695e35337acce84b944ad6772b0e6f285f",
+      "difference_pp": "0.025219",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "578e97a3c9779241fe4420d9c9f63831e88898f6d312e10a6f22cc31e9985337",
+      "difference_pp": "0.001737",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "811910689cf6d3d41fba59f5aa80ef7f79c38f1deb3cab83e1ef09309ac836ed",
+      "difference_pp": "-0.014384",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "de8c74a799d99bbd55d384ec45c5d7add7adb3f527e07b428ee24437a943ad4d",
+      "difference_pp": "-0.028774",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d2d17eab166df86bcf9e089c473ac333f12211125705777897d8195ec957afdd",
+      "difference_pp": "0.007929",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "8c6e3519f6d7e4c46d49fe27ea68f453b8072d4f156b91805d9fe456b181a4fc",
+      "difference_pp": "-0.036703",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "0b248c15a1435f120a5450571259b55e60df33a2bef8775b110bded0fc28b0da",
+      "difference_pp": "-0.017538",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "72101ffa40a76de9add565694fa8d129d026dd8112c48031750ebe520970cd0e",
+      "difference_pp": "-0.006796",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "3e0c863587b83113bccedf1ee9d73758c3e9af7a3f7ae8c94234de2485f64c24",
+      "difference_pp": "-0.010741",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f9ade0f1cf9f2d2deeedec83cff003280418bee000777faf49c8e3585af1e28b",
+      "difference_pp": "0.022352",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f74f06bc65ecc829d5dfda246f6bacd487d614b94e59aebaea0f22b49130c3f9",
+      "difference_pp": "0.004815",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "25f7649a7fe62768c4dd454ebc685b343a0c3ed1be94f654844d8604d0ae41bc",
+      "difference_pp": "-0.001953",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "7bddf07e635542b3e0b4aeec2485eb6c0bede3827f7094c125707a88a68fe93a",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2022-01-01",
+      "residual": "0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "23895e450c1c75423381f13339c97651c09a7b2f272002cae686b1abaf8bb85a",
+      "difference_pp": "0.035422",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "cfc3fde53eb31dc4a82ac5c06c748ce0c5be97fe990e8c961b34ce76b1e12ad0",
+      "difference_pp": "-0.005053",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e05fe9d92fd9d4a0b9b9b1d1f4c4966cbd84eead096b27b309a4131013b8fa7c",
+      "difference_pp": "-0.049532",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9c6a2a88a8b92a5458489fca8efab914449cfdda24729c4662d95fb2a6b576e4",
+      "difference_pp": "0.041844",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "32149d6ffab2dd5100b7cc5d0e3341686c1e56662fec941ea74eb2e3d05214f1",
+      "difference_pp": "-0.035535",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "5f53080a62e07e40d704e8cb9e90288a053a6ae5af2aa84d93a2e8a3752f6568",
+      "difference_pp": "0.010415",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f4637c2bd02dfd219f6f72872a9ea48bb1a096f53d62bca6be95532859657e6b",
+      "difference_pp": "-0.045949",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f9b9eacd96ff59bb067cd96cbc11dd5e6268ec26075b21ae8332027e6723cc69",
+      "difference_pp": "-0.010451",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "59a0ac6ec4f4935d9a1ba30fa77f2858c48488904d01d2ec28669ef8bf5ae711",
+      "difference_pp": "-0.024665",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d1ffc8f0675a5900c5fde940632d20bad8b6e594b88c54dc710d6c4bd017aae3",
+      "difference_pp": "0.014215",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "dfbd67a7816b7e5b488c0719a42fa743451e8edd3a43edd0ed2c3d4dce7372fc",
+      "difference_pp": "0.023304",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "26950e0cd9968ec7292b207e0ca103cbb33e407556c11158cfc6a1c1179a85c6",
+      "difference_pp": "0.012854",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "43a3b4c9a5aaf37202783fdaf3cb04a111c709fe21a06f9fb5b6030034fd759b",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "62c9fcd54883fe8688774bc6712fe24618a0405f0887ac5a9c7809706d84badc",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2023-01-01",
+      "residual": "0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "568ef1a0f93f2be9e0c404deac57a6bfe3bc434caf576024171643f746c65ae6",
+      "difference_pp": "0.007361",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ad15b09f2c26a638cf7acedfffba9431d0b647fcee78b2c53c2333b7ed01534f",
+      "difference_pp": "0.045176",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "05730548d69ef6deb5892edffe34a5d0f3054de2dc3c84b9a859f87fa04ff4cf",
+      "difference_pp": "-0.044483",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d123fb1a560cc61a2e66b20f2ba90007cfa4a4c0bcf65393df797b5bfc076325",
+      "difference_pp": "0.021814",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c0da13fc55f629308013e11265bf128f419c58b979f4ac35ed9831d606e5deb0",
+      "difference_pp": "0.036392",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d6baa32ef20cca52f62d57222b6359a979dcc06f87b4fa87873df01af328c6f1",
+      "difference_pp": "-0.036809",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "79ddc3d7ff3e45b412bbe84696f1ae51ab3d4c6f1eb2f93f0ef070570d567168",
+      "difference_pp": "-0.026799",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "36459bf69252a35650684ebd4e1cce1ff7f6fe435a5a13287514677dc1d7ecea",
+      "difference_pp": "-0.045906",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b82d825b2193b6bb35ae08381d284f499f1b3d522d7101f403ea608cd1b7c06e",
+      "difference_pp": "0.027355",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "7d5fb81b8625685ad0956b3d1f68f17dc15fe7f9dd6c5dddc0d3f292e368def1",
+      "difference_pp": "0.026739",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "1f81735dd710a9297948ae75dbb026b0af1cb149eb4f93819d74067e76dfb9c1",
+      "difference_pp": "-0.020354",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "6b07c8e279a265271b9ee38282f2430451d465f0629901cce81fa37ff39a80db",
+      "difference_pp": "0.033740",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "31e52b7e3fb4f61bb26ea1b234fd5421854ced65a1ddd0bddae231709e923122",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d77cb82ec9e2b6098ad5cef7923a076044519308adcdeb616251bd8d01cd9879",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2019-01-01",
+      "residual": "0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "a5d251e7f456889369811d4c450d8ad4807f66a7e6cbd7dba6f4644008484cfb",
+      "difference_pp": "0.013067",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "6afde673ac67fca7123f22b49aacb4743d9376c4681cf94f3a7ff1b4a767bb2d",
+      "difference_pp": "0.029647",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ca29de1f0d7dcc803f3826292f56f4638b945dd753e65db333c024152786edd0",
+      "difference_pp": "-0.001724",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "702648b9b2350e6dc2c596b084a908faaa0d6a9152e0146c4fe9339e4477aac3",
+      "difference_pp": "-0.014178",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "fe61c4611733f717a5165a38a992921415220f3abedf2240dd917765c2da21e3",
+      "difference_pp": "-0.030097",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "bded8ec10641fbef8cf133d1bf77bdd73e1a2402788977f3efd828cd236fbf9c",
+      "difference_pp": "0.007458",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "38f144ed3246383f8d33f1a80259beae03d561e1d8a48ab4b4082c2ca72a6b88",
+      "difference_pp": "-0.037554",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "37ed816ab54d0c5e49f198ca0c7a3e910b207103f60cd5a2f8fa2993f3cccc3b",
+      "difference_pp": "-0.017475",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "772469a2fe0ffad1b7e20616b032a28418dc8013cc813b1201a3a144e6f9e7f3",
+      "difference_pp": "-0.006735",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "5db3599610e86f9b7a22d4b6cc40dd4de9538b54d97731e7540df5a46887693d",
+      "difference_pp": "-0.010740",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "4dcedb1487f9c4663159e015749e59be57b0aff70e66c555ffd910259fab153b",
+      "difference_pp": "0.022711",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "698063b2ddcf7b10c9a87a65addbd01ac98a4cf6f23e60bf0e4217520ad8faba",
+      "difference_pp": "0.005236",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "4d34c485fe75d86732fe18cc546eb653e416f836d49eb91e403c488cadc2ab97",
+      "difference_pp": "-0.001953",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "af440e9bb080f9cf465dc1789a5b57045330202fbdbccc1dd233d26f83354cb0",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2023-01-01",
+      "residual": "0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "cac753f0a4a3e42bed59aa2d660b94fe631fe855f9df72f52e535817ad297015",
+      "difference_pp": "0.017902",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b365d83552610255d30ace6272f7c92383e1bf1532cf9803779b77cd77da014c",
+      "difference_pp": "-0.033077",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "7e93c10fd14d6db89f8b708835b0c09a9ca0abd6da816742eea1121cee7cb797",
+      "difference_pp": "0.001009",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f5319a316886833f70cc96df8a49280d17f218429710236a406820703efb9551",
+      "difference_pp": "0.021917",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9cf8d22d01c125014057b0ca7bc4740965cb6ed121eee99188b35eefbb110ec9",
+      "difference_pp": "0.024374",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "a762a779dc7d835b3c65fd126dbd927915af50acb39967d1cc279044894be952",
+      "difference_pp": "-0.046057",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ecf588c3dabdb9e592acf530d29a23fe0449c971bcd1ccbff8c71c2c635498cf",
+      "difference_pp": "-0.029569",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "579b5038043a8867d8654724c38985cbd73be2746c0eaac583585dc2600c30e5",
+      "difference_pp": "-0.001709",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "739e45e932dc7b247c6524de8e78cdc2b870f7f8afdbefdacfa3def6d159e82b",
+      "difference_pp": "-0.028491",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e2f42cf4728755e21596901fbaee240f95c4eae75f943bd79f62d5d8ffa77352",
+      "difference_pp": "0.026781",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c2b65d677c7695b8ec86a2d3399276e07040a805ed0e95962ab5b749203ab3fc",
+      "difference_pp": "-0.030416",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "8f2dafad4b6daf152725db766ac666a9b5accf061f7bae176fa647b82f97fda1",
+      "difference_pp": "-0.032125",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "ff61e3f6f57b1ab3c5c7dd3acde002bbb3402e88bf444efaf83d569197db26ce",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "a7db47c43068a452cf5d6dbfc50ba2729040974bf9f33e9bc844f683baa25c16",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2024-01-01",
+      "residual": "0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "5949563e411962b8d3160e030a412a9dc79572538e1eefd3afb9fd9a6e498de2",
+      "difference_pp": "-0.045941",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "4b33a748eba70e0ca48d815c25a01781c97fbb70f2be1cf15bbfa8d601908d48",
+      "difference_pp": "0.033827",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b4a22659609dbd3757e490a034bb6d17fa3890a00b9f116e8ea28a4a99b3f56d",
+      "difference_pp": "0.018588",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "558a334c937e9fe968117f0a775bd682a5254be292d99e8ae75ced317a19f53a",
+      "difference_pp": "-0.010531",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "1d48514bd0d64921aeb27e39717b7cc69c2cee26a2d2ec83b48c3b0119d356cd",
+      "difference_pp": "-0.017017",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "0a614034768316129e7e4775e3748af832fcf56f7fde81a2b0ae0a68b0fcff18",
+      "difference_pp": "-0.037289",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e21d7bd91d3397f9a9c2e82eb6e8f57714d862bd2455e8054b154090d7188cc9",
+      "difference_pp": "0.020272",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "1c26b448ad95f800587fa1e0e4ed1d42d2c4c6ffdad458b4b28df1d222eedb54",
+      "difference_pp": "-0.020861",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9224cee45bd336dba91f9e3c75d929d2210048086a0a33f21802d51b0a3c88bd",
+      "difference_pp": "-0.001913",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b7a0c5409f6097351f6fef590ca115586538cc191a3ad2d180f0e5b1c3aaae89",
+      "difference_pp": "-0.018947",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "bd5d02588d7a44cf79dae2bdbd441f91032b73b18ebc03173fb9d9a4643db6ec",
+      "difference_pp": "0.041935",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e3fe3fd3fa664193ba9f67cd5bdf5592aca9f2c8b4844ffe9bc6425ed4f844e7",
+      "difference_pp": "0.021074",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "688eaddd59e18a534e2be4a628caa422d59afebdfbdca97207188a911a14031b",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "f465180fdfc230dd02504ea1cf011dc269305607604831e83e2666d0f7061f08",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2019-01-01",
+      "residual": "0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "26972d7248b400555ae8a8bc55ff0e8d7127e49161e7c0cb14b7abe60db7b115",
+      "difference_pp": "0.022019",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2b2a6784158b1aa5040743297108f59634a1a9ead5e36b321aec8012610a28cd",
+      "difference_pp": "0.025725",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "31fd52ede10e55639e9e03cd7c1d0b845798add9e012d34dd4e1687afd2a7335",
+      "difference_pp": "0.000349",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e9de21f6f55739b0c6f4e68bba5a1b37014a227c39c6b695b2f77eaaacb712da",
+      "difference_pp": "-0.014901",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "c80f650998d73c86fb683ed17c7545604ae83c56da597be74c62d7dfdfd988ef",
+      "difference_pp": "-0.030064",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "44affce267e88605e99e7af98e2a9a5d4b9c71ac2d176855d6be5452d4ad1f34",
+      "difference_pp": "0.006293",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2d414f804ded21e76e214ec383b9ef01e22a0bfeb49d44a54728534390541923",
+      "difference_pp": "-0.036357",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2e9faae595b8cf85f8593655bf1ef0e4577d36dce68c7b8ec6e57defac559861",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "58e57bc5912fc5f0eef8398778d20513cafefd265fb262f718c814559fe03d59",
+      "difference_pp": "-0.019805",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "61eb9474a716d13dfcf39efb3b446187ab33dfbdb9c34589bb67f55b6dcdd841",
+      "difference_pp": "-0.007119",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d82a93a0a83435ea072c5f97fc7424fd8bf101d39dd821c9353cc48085e77b4f",
+      "difference_pp": "-0.012686",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "661e362da75a19d9f8bf6fed5f7c70d244f39e3721f604663248027b7a0e53e3",
+      "difference_pp": "0.018629",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "97ca4fd12d17c25705a38c7893face3960dd33644c48970f768b606d23dc31cb",
+      "difference_pp": "-0.001176",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "6a3e432d7f5e83ede531f687e891518c29c6ae9e879f651de924671eb9042b45",
+      "difference_pp": "-0.001952",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "44e1d0929943e188126d074685bbcbc9807b3ca74c6b0ecd9d8e49095abba00d",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2024-01-01",
+      "residual": "0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "77d8f3bac340dcb77fe16544707a08bf615ce4a4c13c0a658955116e7d62a8e9",
+      "difference_pp": "0.010857",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "16e47e5e1e1b81b24c0b643642ef0622ab5424fec5ce56c884f77eade107ef9c",
+      "difference_pp": "0.040028",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "1874b33d2b4e07c2b61eb3cdf45d578a6e2f63e711f3a8d3d65a580a333937ac",
+      "difference_pp": "0.003146",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b7f80f0f81fbcc49d1111004cac5d90c3489d99054e8a5c53caafabd4e037383",
+      "difference_pp": "-0.010902",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "3b11702792a4524b6448eff38e4c0a12bcc52f49263159bfdf1a7cde76cb21ed",
+      "difference_pp": "-0.043460",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2e4805a52d0a04c31ff1080c670bc782ef383327e4c91acff2f19a42e324e495",
+      "difference_pp": "0.040512",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "8b8d09214443a1cf07cb738c2bf8f99e9eccbe223f27c7d509e93c0c33cfa3e9",
+      "difference_pp": "0.016588",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9e28a2345e31c1e96f519e817e48e4144a7389c8c8e025690c19a1195ccad1f7",
+      "difference_pp": "-0.000560",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "cd179b52ae6c0e5990bc53c286cc8ec88e13e42d837107e51a9f4220919adcef",
+      "difference_pp": "-0.042443",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "65d63b52cad47d9697ac31453b8801ab8fb25ac4a3316c73cd86bde87ac04986",
+      "difference_pp": "-0.023139",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "b5e7e2c54cb0c1a792f63798bd0d00d98047a2633b0656151d0dcc4bf5ecdce9",
+      "difference_pp": "-0.019304",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "2d5d88a892dfae638419c58fefb79831100c9522c26715bcaebf20a9e8074eb7",
+      "difference_pp": "0.042775",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "82cf97270288989327e91c8f44f4b2527eb0d4df7d7300384e45d7007d3ca9f5",
+      "difference_pp": "0.000332",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "7240acab359c32cb14f4844455600e4583548b27ab95510a77048ab5d373f0b9",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "1867aa6a132ee26971cfc8718842a02ce27f1fb3eb532aa23fccc4e57167d354",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "missing_categories": 0,
+      "period": "2025-01-01",
+      "residual": "0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "type": "category_total"
+    },
+    {
+      "cell_id": "cf04254e8ae215c26cb7ebd6b01f5e031e172ea888a546965d3fc9463f4dbb48",
+      "difference_pp": "-0.035619",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "d9dcdc80af3ed3bd9e242aac023fdebfdbc4f6816acd8ef16d460f517ea96657",
+      "difference_pp": "0.014586",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "a4aadc2bc62040dc856a111c2afae5cdb7e22cfcd97703e28899368aafcca074",
+      "difference_pp": "0.002772",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "a3223ad9d9e3ea806915fd0364af9c1857ccdc071deb1d92f2947f1a2adc3321",
+      "difference_pp": "-0.001095",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "a2c615fee0333590ffc94db2ba1ef5298f871f435d3e5a6c401e02f2173accc9",
+      "difference_pp": "-0.031161",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "79e484dfa5e8fb00a0003cef0a078880fbddfcf0d6f5c5f10ae64962b489a1d3",
+      "difference_pp": "-0.042953",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "96f83fb0abc56b5b0c827b7a14b23231202da941eda0ca416689e2dd6889c7e2",
+      "difference_pp": "0.045205",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "7d23c133f0660e698a46df68c2a11fb1d053be9f331ecac4588668dd04791eb8",
+      "difference_pp": "-0.033412",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "3d4754c41b211bb04a93c2302477fc6cdabadfe4ea28a69be02380872e5e06aa",
+      "difference_pp": "-0.003423",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "9aa58298bb9252991e9a5dea4042966f7cd82e4f5129fb730eecb887a951bd0d",
+      "difference_pp": "0.018174",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "8e3414e535f9464a64ae08187ab47b57d46460ab69695a882bba3144c573d890",
+      "difference_pp": "-0.021597",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "e3b1db65dbab3a14998904823384f975231c1dc9795f1672ed1cb37758b200ac",
+      "difference_pp": "-0.046059",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "4444a6fe891232b81665c38c5d2e57cf64f7d2467e72934923774182c97b9b60",
+      "difference_pp": "-0.049482",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "85752aa581789bbc19d5d25254ba3d1eebf5e2305fe72faa2885eca4eaf11652",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    },
+    {
+      "cell_id": "711389369750c0bfed3e577915ec8d222b053b3a0549ec875e57f61d2ad5b563",
+      "difference_pp": "0.000000",
+      "type": "share",
+      "within_display_rounding": true
+    }
+  ],
+  "autoimm_exact_label_revision_groups": 53,
+  "autoimm_revision_evidence": [
+    {
+      "key": [
+        "Benzina",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "57a87d8718f3c1d54b876ea3c94b8ac81e888fa99044da08d1fac37b45898a80",
+          "report_year": 2022,
+          "value": "150995"
+        },
+        {
+          "cell_id": "32e65387aff316b735b87b9fffac685418ea630c34b41ff3bdc963500db99d48",
+          "report_year": 2023,
+          "value": "150806"
+        },
+        {
+          "cell_id": "dcff852de96a9928ab7431b088db837c1c96d01baaa7af21a0ae0b243fb6c36a",
+          "report_year": 2024,
+          "value": "150825"
+        },
+        {
+          "cell_id": "2e7f495f27e771db7ee7cb62c00e91fb1633db46780038be1dae511264f143fa",
+          "report_year": 2025,
+          "value": "150877"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Benzina",
+        null,
+        "2022-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "32f97026744a4148fa22a510dda3a34128aa02d501510fb9af0a289f066ad0cf",
+          "report_year": 2022,
+          "value": "28871"
+        },
+        {
+          "cell_id": "315ddf1af9cb637904035f6dc3e6175a84f9b79f4df381787b79ca28c2806677",
+          "report_year": 2023,
+          "value": "29472"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Benzina",
+        null,
+        "2022-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "76b215e2c0bc14b2c37930ba200683ddc37c53ccfd1bfda379942cdf30ad847c",
+          "report_year": 2022,
+          "value": "26.0"
+        },
+        {
+          "cell_id": "23895e450c1c75423381f13339c97651c09a7b2f272002cae686b1abaf8bb85a",
+          "report_year": 2023,
+          "value": "26.1"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "b7688672cad31cfc47ceeab4e5474c42c058e2d4d1da0856d8143a31d872d793",
+          "report_year": 2022,
+          "value": "121843"
+        },
+        {
+          "cell_id": "dbaa68a604f5da8263d699e989f100cd5931d013a8a37d4c3c602d8ce6424aed",
+          "report_year": 2023,
+          "value": "121276"
+        },
+        {
+          "cell_id": "6917d4084660f707fb3e530214d5ea51b5fd8168738551f91fd30d892b3fba06",
+          "report_year": 2024,
+          "value": "121277"
+        },
+        {
+          "cell_id": "2ca303b6320d45d6e69303205d145e3403039dcdbcfa210f9fcefce50284893b",
+          "report_year": 2025,
+          "value": "121353"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2022-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "6c3cd2ed59d44eb7dc85ea04d7feba58b3a9fe28de0f60419e1ccc36f3f5c834",
+          "report_year": 2022,
+          "value": "20486"
+        },
+        {
+          "cell_id": "c71746585a163566f2a7615fde98c78cccf0eebec3c1eac3e0e7e7ae4175072f",
+          "report_year": 2023,
+          "value": "20585"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2019-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "c56931d3de2a7a505038e50020f65b71a2d77a42525f0034cdac1b11e891bc99",
+          "report_year": 2022,
+          "value": "39.6"
+        },
+        {
+          "cell_id": "86f04e49accf9fbf139caeea692492695e35337acce84b944ad6772b0e6f285f",
+          "report_year": 2023,
+          "value": "39.5"
+        },
+        {
+          "cell_id": "6afde673ac67fca7123f22b49aacb4743d9376c4681cf94f3a7ff1b4a767bb2d",
+          "report_year": 2024,
+          "value": "39.5"
+        },
+        {
+          "cell_id": "2b2a6784158b1aa5040743297108f59634a1a9ead5e36b321aec8012610a28cd",
+          "report_year": 2025,
+          "value": "39.5"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2022-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "d21d5210677d3e5831f0865ad483cd03dff137d7482bd0864f8b565df03dbc72",
+          "report_year": 2022,
+          "value": "18.4"
+        },
+        {
+          "cell_id": "cfc3fde53eb31dc4a82ac5c06c748ce0c5be97fe990e8c961b34ce76b1e12ad0",
+          "report_year": 2023,
+          "value": "18.2"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "f6dbdddf00f6c16c250daf88aa1a28822c55c49aa7c99446f4153ee98152e4e2",
+          "report_year": 2022,
+          "value": "19187"
+        },
+        {
+          "cell_id": "2610e8638c7011ef09731cf3c07a9d609e50ea2cb321169510871b2ded83f56f",
+          "report_year": 2023,
+          "value": "19657"
+        },
+        {
+          "cell_id": "ec0073a0119368d771e3bcd557811c6a5aaaba9bb1b41116d0b5ce9043e20572",
+          "report_year": 2024,
+          "value": "19670"
+        },
+        {
+          "cell_id": "df8735a7766b0794cd69696bbefff7eaf90525de03ca04307b8bba626e4c78e4",
+          "report_year": 2025,
+          "value": "19674"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2022-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "0804a960a4400be5acd983613830724ebd6081624eaa5ecda46174ddabeae843",
+          "report_year": 2022,
+          "value": "4459"
+        },
+        {
+          "cell_id": "9e8b2819b1f86642bc29151298e6ad023b9a1ab0d419bd9ba1a66cd0510c79f1",
+          "report_year": 2023,
+          "value": "4692"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2019-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "f469173a2c95717bda747cef2af0def7d2f304b6eea7a5adbfb407e03ef341f1",
+          "report_year": 2022,
+          "value": "6.2"
+        },
+        {
+          "cell_id": "578e97a3c9779241fe4420d9c9f63831e88898f6d312e10a6f22cc31e9985337",
+          "report_year": 2023,
+          "value": "6.4"
+        },
+        {
+          "cell_id": "ca29de1f0d7dcc803f3826292f56f4638b945dd753e65db333c024152786edd0",
+          "report_year": 2024,
+          "value": "6.4"
+        },
+        {
+          "cell_id": "31fd52ede10e55639e9e03cd7c1d0b845798add9e012d34dd4e1687afd2a7335",
+          "report_year": 2025,
+          "value": "6.4"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2022-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "5d43fb42bef343615bcbaa543de519e51258daf1da37f6b25c22ecc9e117696d",
+          "report_year": 2022,
+          "value": "4.0"
+        },
+        {
+          "cell_id": "e05fe9d92fd9d4a0b9b9b1d1f4c4966cbd84eead096b27b309a4131013b8fa7c",
+          "report_year": 2023,
+          "value": "4.1"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Metano",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "bb125c0fe9f6720f4b73b54dc9fd04c4e31496199335fa67a1637702b55d9597",
+          "report_year": 2022,
+          "value": "5299"
+        },
+        {
+          "cell_id": "7524b265447c949b2cee899884ce47089968c86d1d771716cb029c86f160568a",
+          "report_year": 2023,
+          "value": "5267"
+        },
+        {
+          "cell_id": "05475a45d440edeb6379e0f2a860f3782654d174021107d2cfbfa32b14190c16",
+          "report_year": 2024,
+          "value": "5267"
+        },
+        {
+          "cell_id": "6f2d66b58e9ca01bd4633f21b3bc3bc0bd08808c61be1638db2ce1f7e2463d55",
+          "report_year": 2025,
+          "value": "5272"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Metano",
+        null,
+        "2022-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "f7457935023e289767f7867e52944f6c6db8e5f0643a5e608f89f5dddfd884e4",
+          "report_year": 2022,
+          "value": "1949"
+        },
+        {
+          "cell_id": "bc1e98f8e75845a4366c5af67ed17c38d2595dd3c2c4a31a11acaa3c291d5cca",
+          "report_year": 2023,
+          "value": "1988"
+        }
+      ]
+    },
+    {
+      "key": [
+        "TOTALE",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "074110a47a7c994f149bc9425fa2152413b0c30fb5341457ef25eeb49554af61",
+          "report_year": 2022,
+          "value": "307429"
+        },
+        {
+          "cell_id": "fc693a64b094d44aa3cd87a8e623a47de99ee8c8fcc66d6bd01027a2a41da889",
+          "report_year": 2023,
+          "value": "307224"
+        }
+      ]
+    },
+    {
+      "key": [
+        "TOTALE",
+        null,
+        "2022-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "e588ba71f6c707d6ee43b1d30cc5fde08a9ccc33e7dd63f4a93ec30f3caef363",
+          "report_year": 2022,
+          "value": "111084"
+        },
+        {
+          "cell_id": "a90f36edbe045eacf4c1de1746b7d627a9c084926e242ab4051b275dc662a111",
+          "report_year": 2023,
+          "value": "113073"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Benzina",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "9526f5b0c0376b7127c412fbe76451cc79f27f476ce7a1d487875ef07beda977",
+          "report_year": 2023,
+          "value": "47020"
+        },
+        {
+          "cell_id": "809253ff30e0bf1dc5d965983fd5fcd2fc09b6f0180f2e82b111d766412e4a60",
+          "report_year": 2024,
+          "value": "46869"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Benzina",
+        null,
+        "2023-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "568ef1a0f93f2be9e0c404deac57a6bfe3bc434caf576024171643f746c65ae6",
+          "report_year": 2023,
+          "value": "29.2"
+        },
+        {
+          "cell_id": "cac753f0a4a3e42bed59aa2d660b94fe631fe855f9df72f52e535817ad297015",
+          "report_year": 2024,
+          "value": "29.1"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "4a32752574434672d3093a94f4d10262789acbc30f4ce3ba1b46bdb42e0db7db",
+          "report_year": 2023,
+          "value": "27792"
+        },
+        {
+          "cell_id": "ce8048686287bbf9a0e1446e7cc33a225e9384e80c66361600d71963847ca04e",
+          "report_year": 2024,
+          "value": "27773"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2023-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "ad15b09f2c26a638cf7acedfffba9431d0b647fcee78b2c53c2333b7ed01534f",
+          "report_year": 2023,
+          "value": "17.3"
+        },
+        {
+          "cell_id": "b365d83552610255d30ace6272f7c92383e1bf1532cf9803779b77cd77da014c",
+          "report_year": 2024,
+          "value": "17.2"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "18ce1e3241df53659d28042627cddbf7a53b39c64c532903e8a7b406a0f8ea59",
+          "report_year": 2023,
+          "value": "10380"
+        },
+        {
+          "cell_id": "161e203775149488bb487688a6a9322ad24a1dc1841a7367348ecde9c459cc82",
+          "report_year": 2024,
+          "value": "10635"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2023-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "05730548d69ef6deb5892edffe34a5d0f3054de2dc3c84b9a859f87fa04ff4cf",
+          "report_year": 2023,
+          "value": "6.4"
+        },
+        {
+          "cell_id": "7e93c10fd14d6db89f8b708835b0c09a9ca0abd6da816742eea1121cee7cb797",
+          "report_year": 2024,
+          "value": "6.6"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Ibride elettriche (HEV)",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "19f1b69d45fcd47335e54afcb25be78bb4a03482b33990e22ae9993e9ed3cb24",
+          "report_year": 2023,
+          "value": "7769"
+        },
+        {
+          "cell_id": "07b93ad79600e523f77094a69bb7eb1e4d8c43b477d1c861fd387d38e6e7ded2",
+          "report_year": 2024,
+          "value": "7774"
+        },
+        {
+          "cell_id": "7ae2dbcc28a0922c1b64a3f08cf0590768b7d6ecc59a377e15867f04160156a7",
+          "report_year": 2025,
+          "value": "7778"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Ibride elettriche (HEV)",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "574984d712d6d223985c1ff8f98bab99ef0887f07c44ddfbc7a9344c3491d26f",
+          "report_year": 2023,
+          "value": "58248"
+        },
+        {
+          "cell_id": "495ebb7a4d58e39bb84a0ca29b3b65a2670b769a71771a83e67f5380390da89f",
+          "report_year": 2024,
+          "value": "58301"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche (HEV)",
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "4904c74994261436da5626112e6c18be55903e23cba20020dc47f4e08f8428dd",
+          "report_year": 2023,
+          "value": "4584"
+        },
+        {
+          "cell_id": "5fa1a6337da53c21e990f763a889aa06807177f00bc2298cf6d8f7a67d01fef5",
+          "report_year": 2024,
+          "value": "4586"
+        },
+        {
+          "cell_id": "9853d48690d28e898bc076bf7dc33cffd25c4f01767e6381ff47b0cad9e409d0",
+          "report_year": 2025,
+          "value": "4592"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche (HEV)",
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "eaf9c62c2e4ac7df9d949404a7dc6ae2b4ab61a784a98eca874aa57b88c49c23",
+          "report_year": 2023,
+          "value": "53856"
+        },
+        {
+          "cell_id": "d59fbf8ca4e095b6719019e17d665a1542d231cdb7a9797461fa37ca11222947",
+          "report_year": 2024,
+          "value": "53902"
+        }
+      ]
+    },
+    {
+      "key": [
+        "diesel+elettrica",
+        "Ibride elettriche (HEV)",
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "d5920b310d29dedced4e421e58a596417a71c7de242172359909fbadc527bdf2",
+          "report_year": 2023,
+          "value": "3185"
+        },
+        {
+          "cell_id": "392545a88507cb67fcd3367f072136fbc99c6e20afb778acd57be12ac9ab4f96",
+          "report_year": 2024,
+          "value": "3188"
+        },
+        {
+          "cell_id": "10456fa27c316f605b7dddc38531bf3f0c1810f570afb01dc701e1ffd493d735",
+          "report_year": 2025,
+          "value": "3186"
+        }
+      ]
+    },
+    {
+      "key": [
+        "diesel+elettrica",
+        "Ibride elettriche (HEV)",
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "4c5cb27f3857ed1d9aa1627c5aec1fa35d237336e8ba4a7a1ef8897c726ed444",
+          "report_year": 2023,
+          "value": "4392"
+        },
+        {
+          "cell_id": "bb3acd8bd8ce936de10197f575f733a8d791ad575d747a87e8be035e48d0c1b4",
+          "report_year": 2024,
+          "value": "4399"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "5f5d47217b45208e77c93153b464fe5771738a5a913eb0f4b273445b34466519",
+          "report_year": 2023,
+          "value": "1590"
+        },
+        {
+          "cell_id": "9a4d4521ed33cc5f4089531a69c234b4c0885bc5c8f9bb76a571d15606ed445e",
+          "report_year": 2024,
+          "value": "1590"
+        },
+        {
+          "cell_id": "a560c6ff16da361d161280e045f3383365f065ebd26ed22a623dce62881cdd29",
+          "report_year": 2025,
+          "value": "1598"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "3ad14773c99a1e528778753e4f21d8b84f489be5054ed350c342f2a3657ac583",
+          "report_year": 2023,
+          "value": "7322"
+        },
+        {
+          "cell_id": "617d47e3b89b7d1240de087ed30785ac293566d01a9513f83459ac02e06d5c0c",
+          "report_year": 2024,
+          "value": "7255"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "3c511919cf8df69c471a39eee19e4cd3cf1283e15551759debf3599e2104a6b3",
+          "report_year": 2023,
+          "value": "1557"
+        },
+        {
+          "cell_id": "01996190deec337b7280822dcc9cfeeb901f9965d9cde8803ca6b795450b7a42",
+          "report_year": 2024,
+          "value": "1557"
+        },
+        {
+          "cell_id": "5ee8e5ff45b58d5fdce7fe017ab8bc3877c8c2472ed87c6c5aff4c17ad1097ae",
+          "report_year": 2025,
+          "value": "1559"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "cdc3bf0ace895b5f9cd106ae250ec12c1bc85d4ebd03d68a2c24e3cd5f34cbdc",
+          "report_year": 2023,
+          "value": "7204"
+        },
+        {
+          "cell_id": "f729c6bd24aecd9610c7e942e1adfa89e26f8c908d51db2d13023cde117042d7",
+          "report_year": 2024,
+          "value": "7137"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        "2023-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "b82d825b2193b6bb35ae08381d284f499f1b3d522d7101f403ea608cd1b7c06e",
+          "report_year": 2023,
+          "value": "4.5"
+        },
+        {
+          "cell_id": "739e45e932dc7b247c6524de8e78cdc2b870f7f8afdbefdacfa3def6d159e82b",
+          "report_year": 2024,
+          "value": "4.4"
+        }
+      ]
+    },
+    {
+      "key": [
+        "diesel+elettrica",
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "be40c8822580989f86df64274155db030dbb67a2721969ac09039e825fabca6b",
+          "report_year": 2023,
+          "value": "33"
+        },
+        {
+          "cell_id": "b58da29e5aa6fcbd11890cebbce115c8773ebf65db495cdf7b48754d0b28da09",
+          "report_year": 2024,
+          "value": "33"
+        },
+        {
+          "cell_id": "e7b12bb996a48a805e78a9dc939e1a330e109c1a67c7acffc6ef3077261c026a",
+          "report_year": 2025,
+          "value": "39"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Elettriche (BEV)",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "65e04c0d3e5e0cb174d75d9f855408c3143a3b2984ac98ee5cb612cd73fa96ab",
+          "report_year": 2023,
+          "value": "853"
+        },
+        {
+          "cell_id": "e6be5868f9d5acbe8987138ade4c637a14490fc2bd054b9616c81f3bd40aa44f",
+          "report_year": 2024,
+          "value": "852"
+        },
+        {
+          "cell_id": "77f51a67de18d0811f720756f254b916459dde0d1b3b0fb32a7f5840b841edd6",
+          "report_year": 2025,
+          "value": "865"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Elettriche (BEV)",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "2456b808d6e55c3ebe018e80d63550ea81d295962791fc07d460a9a699eacd00",
+          "report_year": 2023,
+          "value": "10019"
+        },
+        {
+          "cell_id": "3584cac851dec06954aa2a6fe512ea79d1db06bad187e8be7cd8503a0c352824",
+          "report_year": 2024,
+          "value": "10041"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Totale ECV (BEV+PHEV+Rex)",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "f215e36608f269a8481d298be095751ad1d1ee99e829c6ccde39555343744ca5",
+          "report_year": 2023,
+          "value": "2443"
+        },
+        {
+          "cell_id": "0790bc5b31742b77ba7c9e40a78f21f0982f81d64023e569ccaf89f5d02ea321",
+          "report_year": 2024,
+          "value": "2442"
+        },
+        {
+          "cell_id": "fb055d14bb5f6675eaa9e51541b606952a2e2073321ea98905b91bcc5066ff64",
+          "report_year": 2025,
+          "value": "2463"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Totale ECV (BEV+PHEV+Rex)",
+        null,
+        "2023-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "f80f06b40d5abef97ffb50e5951b3cb81ddbc7a9990bf26ad18827244296ca1b",
+          "report_year": 2023,
+          "value": "17341"
+        },
+        {
+          "cell_id": "6c812c90fc5a6eed78d20184c72fc15b741b6f2bdf70324ff85a90e459796c3b",
+          "report_year": 2024,
+          "value": "17296"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Totale ECV (BEV+PHEV+Rex)",
+        null,
+        "2023-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "6b07c8e279a265271b9ee38282f2430451d465f0629901cce81fa37ff39a80db",
+          "report_year": 2023,
+          "value": "10.8"
+        },
+        {
+          "cell_id": "8f2dafad4b6daf152725db766ac666a9b5accf061f7bae176fa647b82f97fda1",
+          "report_year": 2024,
+          "value": "10.7"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Benzina",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "b0c6fa01c1c836f5861fe5821e6cc5b3b0d930c40a69541ddf592e4867dcbf4b",
+          "report_year": 2024,
+          "value": "61393"
+        },
+        {
+          "cell_id": "83362b8d3e9360ed1f43819f904d0fbfcb9934097784cfa5d2a14a1668b81890",
+          "report_year": 2025,
+          "value": "61397"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "4b08bb79e6565387398cbd2bb7bb6575c28b2dfe9a4da6baecd07ff455c9e81f",
+          "report_year": 2024,
+          "value": "21862"
+        },
+        {
+          "cell_id": "337d1756d5410913089889c053fb52819923c815934391ba3674dc77e4c7754e",
+          "report_year": 2025,
+          "value": "22067"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Diesel",
+        null,
+        "2024-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "4b33a748eba70e0ca48d815c25a01781c97fbb70f2be1cf15bbfa8d601908d48",
+          "report_year": 2024,
+          "value": "12.3"
+        },
+        {
+          "cell_id": "16e47e5e1e1b81b24c0b643642ef0622ab5424fec5ce56c884f77eade107ef9c",
+          "report_year": 2025,
+          "value": "12.4"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Gpl",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "25be37a4962e74ec08092ef82461621bfa3e2457185f041dce0a1584989b3ba0",
+          "report_year": 2024,
+          "value": "5492"
+        },
+        {
+          "cell_id": "33b5beeeab7d3b59d62a4421eee01d770792a4f79f7c2f6fe6312304575d75c4",
+          "report_year": 2025,
+          "value": "5529"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Metano",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "0ef701a121b9727519f2ec18a45d0154ae029b3cbb31aaab56ea8049a8e5fbf1",
+          "report_year": 2024,
+          "value": "197"
+        },
+        {
+          "cell_id": "9bbf8ff207ac0f49ea1adaa0842aa29cc257de508c6b71d57e26b1c1a83863cd",
+          "report_year": 2025,
+          "value": "198"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Ibride elettriche (HEV)",
+        null,
+        "2024-01-01",
+        "autoimm_share_pct"
+      ],
+      "values": [
+        {
+          "cell_id": "1d48514bd0d64921aeb27e39717b7cc69c2cee26a2d2ec83b48c3b0119d356cd",
+          "report_year": 2024,
+          "value": "42.9"
+        },
+        {
+          "cell_id": "3b11702792a4524b6448eff38e4c0a12bcc52f49263159bfdf1a7cde76cb21ed",
+          "report_year": 2025,
+          "value": "42.8"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche (HEV)",
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "9f7634bd096ceb4024bf32a719dd9b580c035dd342071060c93de3b105373dd2",
+          "report_year": 2024,
+          "value": "71002"
+        },
+        {
+          "cell_id": "3757247af3ea7abd6a4696720b8415baefcb668b93325d90e139955a1ed8ef9e",
+          "report_year": 2025,
+          "value": "70985"
+        }
+      ]
+    },
+    {
+      "key": [
+        "diesel+elettrica",
+        "Ibride elettriche (HEV)",
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "645f7ce5d478313ad8385135b764a45dd87e7c86e64e413bf5784f8df5bc23eb",
+          "report_year": 2024,
+          "value": "5489"
+        },
+        {
+          "cell_id": "10600f7868947530894f9d6fde0f87f359518dbafaa4d3cbb7750faefe2ff33a",
+          "report_year": 2025,
+          "value": "5505"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "d2b694980ba2d31cbcc8cfb2180b009e7b6b7246f78ad37a4bc54002a3a02214",
+          "report_year": 2024,
+          "value": "6097"
+        },
+        {
+          "cell_id": "6c9e646bd95b598e640d38969a8816b1bb5c347613e8cede18c398d976985f55",
+          "report_year": 2025,
+          "value": "6146"
+        }
+      ]
+    },
+    {
+      "key": [
+        "benzina+elettrica",
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "c5423b2e4caa5102977c390abf0e6fec3e33ff17221eafd4821ba518c2282915",
+          "report_year": 2024,
+          "value": "5885"
+        },
+        {
+          "cell_id": "9deaf7f1406e4db439d398afb2805b07daa7386c1d44eafd22a29d80b90215d6",
+          "report_year": 2025,
+          "value": "5933"
+        }
+      ]
+    },
+    {
+      "key": [
+        "diesel+elettrica",
+        "Ibride elettriche plug-in (PHEV+Rex)",
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "39d09db36d1ed2425ab94372f309437d23c2b1209653842ac411c7648e636419",
+          "report_year": 2024,
+          "value": "212"
+        },
+        {
+          "cell_id": "1871e1f13c70e895233e456258a1e96b4b36b5c3cc9c31b83459a8746afb5725",
+          "report_year": 2025,
+          "value": "213"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Elettriche (BEV)",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "d5cd71d646d6a6be86148c727a87e8977bbaf6231b97fea6eacd3d1df662318e",
+          "report_year": 2024,
+          "value": "6698"
+        },
+        {
+          "cell_id": "49cbae5cacec4b76ee8b052cc74e41e754264fb3611d0dc87d5e3bb013fa02cb",
+          "report_year": 2025,
+          "value": "6708"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Totale ECV (BEV+PHEV+Rex)",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "cccdd43ae88b0784ffa36b1f02942fa8911455333cfe9784a9a395890e585e5d",
+          "report_year": 2024,
+          "value": "12795"
+        },
+        {
+          "cell_id": "aeda50bb0960cb8eee9d9dc227b8106132954c6ee8b9cf794fc10ffa7a914fa9",
+          "report_year": 2025,
+          "value": "12854"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Totale",
+        null,
+        "2019-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "8868f5d952b2438fbdd6afe722d5cb40b738768a13bb50cea9f4507db641e244",
+          "report_year": 2024,
+          "value": "307261"
+        },
+        {
+          "cell_id": "1c7f09001bf12bb81a5413cf71b4d467ef28d00e3d35dc0d0e14c3e91cb485cc",
+          "report_year": 2025,
+          "value": "307423"
+        }
+      ]
+    },
+    {
+      "key": [
+        "Totale",
+        null,
+        "2024-01-01",
+        "autoimm_count"
+      ],
+      "values": [
+        {
+          "cell_id": "b1672f238edd090409e86341873766c561e10881e9a50587667f2cd11f0a1c10",
+          "report_year": 2024,
+          "value": "178230"
+        },
+        {
+          "cell_id": "4832bfb23f20dce9355fd9a29b2c414f57953ae8e491e2018bd352c8761b1bfa",
+          "report_year": 2025,
+          "value": "178536"
+        }
+      ]
+    }
+  ],
+  "documents": 7,
+  "frozen_pages": 3715,
+  "new_pocket_sha256": [
+    "4c6823d911ca28448f4f7da616dcf5d3e8be5bb0e63d59bf480f3cf0a71bc1e5",
+    "524d6ab93c8bed01ebea3a45b233b51aa43ad1664fc94ae389ffcd10e02d5b5a"
+  ],
+  "old_month_gaps_not_reconstructed": true,
+  "physical_positions": 930,
+  "pocket_annual_share_comparisons": [
+    {
+      "book_calculated": "45.941031",
+      "cell_id": "0bf97c04c8f0f152a957ec23725f0ccfcd3e7835dff4fff154f91cc96401f31e",
+      "label": "Diesel",
+      "reported": "46.16",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "36.234744",
+      "cell_id": "231162b750c0bab9fb0c12eafda37aae9968031c1519308466cf8601bae9c5ae",
+      "label": "Benzina",
+      "reported": "36.04",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "14.229270",
+      "cell_id": "9c0bfc6b6b36bffd28de1caff2b6ee137f6627a7a6fd480aaf10fbf90668414b",
+      "label": "Gpl",
+      "reported": "14.22",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "3.338209",
+      "cell_id": "134b88aa2d3ff95940070ff3dfdc58bc3e3cfb91c50453b071fe8e6437b470ab",
+      "label": "Metano",
+      "reported": "3.33",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "0.246907",
+      "cell_id": "5258bbed46d205cabadbcce4685e7aa0042b7a371acb38839ef5090b7bdf97c3",
+      "label": "Ibride",
+      "reported": "0.25",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "0.005914",
+      "cell_id": "91a3a6c4fb46f26f7ad9ca85216ce07c879dec724b96502f09fe26a7211666c9",
+      "label": "Elettrica",
+      "reported": "0.01",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "0.003926",
+      "cell_id": "8bdc1456f8f8a9acfcc5819b774a4c907f9d4f1822c23c2ed640005986a81ccf",
+      "label": "Etanolo",
+      "reported": "0.00",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "100.000000",
+      "cell_id": "976668114e649b1765faebcb97767afc740f28857024f4078abe234bd4f75058",
+      "label": "Totale",
+      "reported": "100.00",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "53.131235",
+      "cell_id": "565513dbe0b8b9aa92efb1f568f7ecb75852b4a05cd2186a221a19fbb6216499",
+      "label": "Diesel",
+      "reported": "53.35",
+      "within_display_rounding": false,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "55.202378",
+      "cell_id": "15a4735e971d03b9c2a77252a3976b2416db557f00ab7c51d84a1194be2667b5",
+      "label": "Diesel",
+      "reported": "55.38",
+      "within_display_rounding": false,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "45.941031",
+      "cell_id": "90e58a9309937d35fc819ae785444c9b695e2adf4fb2184442874b0b437fe9f8",
+      "label": "Diesel",
+      "reported": "46.16",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "33.333096",
+      "cell_id": "43495b9397df83b0505dc82a041e7f37460b8391987f4a80df9876130690d435",
+      "label": "Benzina",
+      "reported": "33.15",
+      "within_display_rounding": false,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "39.104357",
+      "cell_id": "17328a4c5a2e96ef659be849f23b036f8b7dc717db8c2eab46cacd3749c172da",
+      "label": "Benzina",
+      "reported": "38.91",
+      "within_display_rounding": false,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "36.234744",
+      "cell_id": "e90c60f2f62dddce30bc09964a068a5ca0459860b8975841244446d93b11b4a5",
+      "label": "Benzina",
+      "reported": "36.04",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "9.183319",
+      "cell_id": "13357a4c415e776f3b06b70b286480aa4facc725189c1601c4350918cc110341",
+      "label": "Gpl",
+      "reported": "9.17",
+      "within_display_rounding": false,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "3.187059",
+      "cell_id": "8b833667c6b222edc9745953dfcb10e1a1035ce87af9579efa42015170188013",
+      "label": "Gpl",
+      "reported": "3.22",
+      "within_display_rounding": false,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "14.229270",
+      "cell_id": "65f0f4d0c62d03ac400654bf0f69aa002efbe3c3ffd276d4eda92a163b08f405",
+      "label": "Gpl",
+      "reported": "14.22",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "3.827798",
+      "cell_id": "3b747231fb22004f67571e77beef29cf67f7038c50ab33f18dc670c1274fb4d9",
+      "label": "Metano",
+      "reported": "3.81",
+      "within_display_rounding": false,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "2.190021",
+      "cell_id": "40a593bf391715b71dbae97cfb0f0e5c0b4107cf1481d0cc170f7c5c85b6931b",
+      "label": "Metano",
+      "reported": "2.18",
+      "within_display_rounding": false,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "3.338209",
+      "cell_id": "419d2e8f2c9e33ad94ddb2a089ea5ea57ed73499df539fb3011eb086c5669db8",
+      "label": "Metano",
+      "reported": "3.33",
+      "within_display_rounding": false,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "0.482968",
+      "cell_id": "ed8b3b6f974b66bdf7cbc2ee067c009f085b2ec49262c870fe6e8d125c3436ff",
+      "label": "Ibrida",
+      "reported": "0.48",
+      "within_display_rounding": true,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "0.295144",
+      "cell_id": "a8f600c09fabd9fb5f37b45165f27e29ace3f4e18b333accfd7e4a3be36526f9",
+      "label": "Ibrida",
+      "reported": "0.29",
+      "within_display_rounding": false,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "0.246907",
+      "cell_id": "66abb12c91f816118183364c772de5a4cd6c3e79b8d042298251a2c9b7d04f11",
+      "label": "Ibrida",
+      "reported": "0.25",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "0.037376",
+      "cell_id": "a284ca5d4d86b83b9b629f1f1ba6786835a97d78235ab9e6e9bb61b55a23d315",
+      "label": "Elettrica",
+      "reported": "0.04",
+      "within_display_rounding": true,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "0.017553",
+      "cell_id": "823bcefc2552c7efe2a83a3528611784a407d8de4f14afd603a97f8f460136fd",
+      "label": "Elettrica",
+      "reported": "0.02",
+      "within_display_rounding": true,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "0.005914",
+      "cell_id": "7bc6efea162392233e2612376f057f5f78ec5f52bc69339188ad9e454c23db49",
+      "label": "Elettrica",
+      "reported": "0.01",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "0.004208",
+      "cell_id": "8c26f6c74feb4524c6414fb5c67ec45976c7427100bd223446ab62eeead0ede3",
+      "label": "Etanolo",
+      "reported": "0.00",
+      "within_display_rounding": true,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "0.003488",
+      "cell_id": "71156d728c11a4cb32fa330447c80910e8455cb0e61e6db71b93d4ee54927c1e",
+      "label": "Etanolo",
+      "reported": "0.00",
+      "within_display_rounding": true,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "0.003926",
+      "cell_id": "93ed9225280b90a960690373adce3eb620b74f9a88a770839cbfdd2ab8935d64",
+      "label": "Etanolo",
+      "reported": "0.00",
+      "within_display_rounding": true,
+      "year": "2010"
+    },
+    {
+      "book_calculated": "100.000000",
+      "cell_id": "7f1faa890206492b92cd351b703cf6c705b002039b3eb876151338a83a8d0e10",
+      "label": "Totale",
+      "reported": "100.00",
+      "within_display_rounding": true,
+      "year": "2012"
+    },
+    {
+      "book_calculated": "100.000000",
+      "cell_id": "35b7f9fb301742415b0f19a820ca502f7c6c80819fe2ddd7c0fdc2b62137d19e",
+      "label": "Totale",
+      "reported": "100.00",
+      "within_display_rounding": true,
+      "year": "2011"
+    },
+    {
+      "book_calculated": "100.000000",
+      "cell_id": "d47046d1c2b1614e240857fc6a92d7886a0a70c10da8852b23d500e8154610c2",
+      "label": "Totale",
+      "reported": "100.00",
+      "within_display_rounding": true,
+      "year": "2010"
+    }
+  ],
+  "scope": "selected literal tables only; no exhaustive extraction, no imputation, no SQL proof",
+  "source_zip_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "states": {
+    "blank": 2,
+    "numeric": 928
+  },
+  "supplementary_pages": 1178,
+  "table_checks": [
+    {
+      "column": 1,
+      "printed_total": "100.00",
+      "sha256": "4c6823d911ca28448f4f7da616dcf5d3e8be5bb0e63d59bf480f3cf0a71bc1e5",
+      "sum_category_share": "99.99",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "column": 2,
+      "printed_total": "100.00",
+      "sha256": "4c6823d911ca28448f4f7da616dcf5d3e8be5bb0e63d59bf480f3cf0a71bc1e5",
+      "sum_category_share": "99.98",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "column": 3,
+      "printed_total": "100.00",
+      "sha256": "4c6823d911ca28448f4f7da616dcf5d3e8be5bb0e63d59bf480f3cf0a71bc1e5",
+      "sum_category_share": "100.01",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "column": 1,
+      "printed_total": "100.00",
+      "sha256": "524d6ab93c8bed01ebea3a45b233b51aa43ad1664fc94ae389ffcd10e02d5b5a",
+      "sum_category_share": "100.00",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "column": 2,
+      "printed_total": "100.00",
+      "sha256": "524d6ab93c8bed01ebea3a45b233b51aa43ad1664fc94ae389ffcd10e02d5b5a",
+      "sum_category_share": "100.00",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "column": 3,
+      "printed_total": "100.00",
+      "sha256": "524d6ab93c8bed01ebea3a45b233b51aa43ad1664fc94ae389ffcd10e02d5b5a",
+      "sum_category_share": "100.01",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "column": 1,
+      "residual": "0",
+      "sha256": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720",
+      "table": "book_fuel_counts"
+    },
+    {
+      "column": 2,
+      "residual": "0",
+      "sha256": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720",
+      "table": "book_fuel_counts"
+    },
+    {
+      "column": 4,
+      "residual": "0",
+      "sha256": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720",
+      "table": "book_fuel_counts"
+    },
+    {
+      "column": 1,
+      "printed_total": "100.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 2,
+      "printed_total": "100.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_excluding_ecv_overlap": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 3,
+      "printed_total": "100.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 4,
+      "printed_total": "100.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_excluding_ecv_overlap": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 5,
+      "printed_total": "100.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_excluding_ecv_overlap": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 6,
+      "printed_total": "100.0",
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_excluding_ecv_overlap": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 1,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 2,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 3,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 4,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 5,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 6,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 7,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 8,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 9,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 10,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 1,
+      "printed_total": "100.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 2,
+      "printed_total": "100.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 3,
+      "printed_total": "100.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_excluding_ecv_overlap": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 4,
+      "printed_total": "100.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 5,
+      "printed_total": "100.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 6,
+      "printed_total": "100.0",
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 1,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 2,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 3,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 4,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 5,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 6,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 7,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 8,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 9,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 10,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 1,
+      "printed_total": "100.0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 2,
+      "printed_total": "100.0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 3,
+      "printed_total": "100.0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_excluding_ecv_overlap": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 4,
+      "printed_total": "100.0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 5,
+      "printed_total": "100.0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 6,
+      "printed_total": "100.0",
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 1,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 2,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 3,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 4,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 5,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 6,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 7,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 8,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 9,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 10,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 1,
+      "printed_total": "100.0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_excluding_ecv_overlap": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 2,
+      "printed_total": "100.0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_excluding_ecv_overlap": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 3,
+      "printed_total": "100.0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_excluding_ecv_overlap": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 4,
+      "printed_total": "100.0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 5,
+      "printed_total": "100.0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_excluding_ecv_overlap": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "column": 6,
+      "printed_total": "100.0",
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_excluding_ecv_overlap": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 1,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 2,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.1",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 3,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 4,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 5,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 6,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "99.9",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 7,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 8,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 9,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    },
+    {
+      "printed_total": "100.0",
+      "row": 10,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "sum_channel_shares": "100.0",
+      "table": "book_channel_mix"
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "positions": 24,
+      "sha256": "4c6823d911ca28448f4f7da616dcf5d3e8be5bb0e63d59bf480f3cf0a71bc1e5",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "page": 1,
+      "positions": 24,
+      "sha256": "524d6ab93c8bed01ebea3a45b233b51aa43ad1664fc94ae389ffcd10e02d5b5a",
+      "table": "pocket_fuel_share"
+    },
+    {
+      "page": 7,
+      "positions": 40,
+      "sha256": "cf624f91f1c25fb68a5bc88d054377024df7ca7591891e6c7f366a3b70dda720",
+      "table": "book_fuel_counts"
+    },
+    {
+      "page": 24,
+      "positions": 120,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "book_channel_mix"
+    },
+    {
+      "page": 26,
+      "positions": 104,
+      "sha256": "90416d2175bc2cf30a5867c8d0509134ae4b8edd714d6e70d222d33159bc0028",
+      "table": "book_autoimm"
+    },
+    {
+      "page": 24,
+      "positions": 120,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "book_channel_mix"
+    },
+    {
+      "page": 26,
+      "positions": 84,
+      "sha256": "ee4241fe7d2e616919d1e121b93d9ebfdba18245420fa4ee3d00122995c29a26",
+      "table": "book_autoimm"
+    },
+    {
+      "page": 24,
+      "positions": 120,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "book_channel_mix"
+    },
+    {
+      "page": 26,
+      "positions": 84,
+      "sha256": "ecd32674ed02010e0e8805d10323b52476f4fcb500419abb29b799aaebc21368",
+      "table": "book_autoimm"
+    },
+    {
+      "page": 26,
+      "positions": 120,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "book_channel_mix"
+    },
+    {
+      "page": 28,
+      "positions": 90,
+      "sha256": "fecbc8610fa22b9294c8b88bec7ac78c6a16c2e835c4601423ea9885700c3250",
+      "table": "book_autoimm"
+    }
+  ]
+}

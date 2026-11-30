@@ -7,3 +7,11 @@
 "/raw/WDS_UNRAE_RECOVERY_20261126_160507.zip" -text -filter -working-tree-encoding
 "/processed/unrae_cells.csv" -text -filter -working-tree-encoding
 "/processed/unrae_snapshots.csv" -text -filter -working-tree-encoding
+
+# R3 frozen bytes
+/gap-recovery/recovery_20261130/r3/* -text -filter -working-tree-encoding
+/gap-recovery/recovery_20261130/r3_contract.json -text -filter -working-tree-encoding
+/gap-recovery/normalize_unrae_r3.py -text -filter -working-tree-encoding
+/gap-recovery/run_unrae_r3_sql.py -text -filter -working-tree-encoding
+/gap-recovery/replay/history/run_unrae_r3_handoff.py -text -filter -working-tree-encoding
+/gap-recovery/replay/history/WDS_UNRAE_R3_SQL_HANDOFF.zip -text -filter -working-tree-encoding
