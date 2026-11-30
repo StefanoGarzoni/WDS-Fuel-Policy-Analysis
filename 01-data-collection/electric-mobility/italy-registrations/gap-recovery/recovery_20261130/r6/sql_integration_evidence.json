@@ -1,0 +1,129 @@
+{
+  "baseline": {
+    "wds.source_snapshots": {
+      "combined": 199,
+      "exact_readback_twice": true,
+      "first_load": 199,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 50755,
+      "exact_readback_twice": true,
+      "first_load": 50755,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 199,
+      "exact_readback_twice": true,
+      "first_load": 199,
+      "second_load": 0
+    }
+  },
+  "baseline_normalization_mode": "previously certified export hashes verified; full baseline PDF normalization not rerun",
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "unrae_registration_observations.sql": "ef2289d8d6f7bd9a85b7860560fdc3e646e40a51e29ab6fd590780e39ad84a1a",
+    "unrae_registration_views.sql": "4e870c380c98cd1f8596c48e1e0b6306b3b85f09c602165b730a9f21dae3eff9"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "ember_pairs": 40,
+  "exports": {
+    "unrae_r6_cells.csv": "77ec525e7a9184333ea89f62f23b64307bc33cae70ae18bab1fe1ac46ad657c4",
+    "unrae_r6_qa.json": "29392a65f8b67f059e3164e551bfd4bcb2dfc78c07af0c5c8e573797eb2e2874",
+    "unrae_r6_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d"
+  },
+  "extension": {
+    "wds.source_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 0,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 58694,
+      "exact_readback_twice": true,
+      "first_load": 176,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 0,
+      "second_load": 0
+    }
+  },
+  "lineage_rows": 58694,
+  "mase_pairs": 80,
+  "mit_grand_total": 131921,
+  "mit_sql_aggregates": 40,
+  "negative_count_rollback": true,
+  "no_schema_change": true,
+  "persistent_database": false,
+  "r3": {
+    "wds.source_snapshots": {
+      "combined": 206,
+      "exact_readback_twice": true,
+      "first_load": 7,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 51685,
+      "exact_readback_twice": true,
+      "first_load": 930,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 206,
+      "exact_readback_twice": true,
+      "first_load": 7,
+      "second_load": 0
+    }
+  },
+  "r4": {
+    "wds.source_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 5,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 53320,
+      "exact_readback_twice": true,
+      "first_load": 1635,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 5,
+      "second_load": 0
+    }
+  },
+  "r5": {
+    "wds.source_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 0,
+      "second_load": 0
+    },
+    "wds.unrae_registration_observations": {
+      "combined": 58518,
+      "exact_readback_twice": true,
+      "first_load": 5198,
+      "second_load": 0
+    },
+    "wds.unrae_report_snapshots": {
+      "combined": 211,
+      "exact_readback_twice": true,
+      "first_load": 0,
+      "second_load": 0
+    }
+  },
+  "r6_positions": 176,
+  "r6_sql_aggregates": 51,
+  "runner_sha256": "9420e8b89fc3fec7fc5a4133f2bc00dda483af87c084dd1a431c69bfea9caf72",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "view_full_regression": true,
+  "view_rows": 464
+}

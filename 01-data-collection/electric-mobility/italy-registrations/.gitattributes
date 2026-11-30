@@ -31,3 +31,11 @@
 /gap-recovery/run_unrae_r5_sql.py -text -filter -working-tree-encoding
 /gap-recovery/replay/history/run_unrae_r5_handoff.py -text -filter -working-tree-encoding
 /gap-recovery/replay/history/WDS_UNRAE_R5_SQL_HANDOFF.zip -text -filter -working-tree-encoding
+
+# R6 frozen bytes
+/gap-recovery/recovery_20261130/r6/* -text -filter -working-tree-encoding
+/gap-recovery/recovery_20261130/r6_contract.json -text -filter -working-tree-encoding
+/gap-recovery/normalize_unrae_r6.py -text -filter -working-tree-encoding
+/gap-recovery/run_unrae_r6_sql.py -text -filter -working-tree-encoding
+/gap-recovery/replay/history/run_unrae_r6_handoff.py -text -filter -working-tree-encoding
+/gap-recovery/replay/history/WDS_UNRAE_R6_SQL_HANDOFF.zip -text -filter -working-tree-encoding
