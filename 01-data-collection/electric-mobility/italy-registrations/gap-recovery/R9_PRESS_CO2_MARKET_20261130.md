@@ -1,6 +1,6 @@
 # UNRAE R9 — press CO2 bands, channels and market infographic (2026-11-30)
 
-**S06 selected native candidate; real SQL pending.** [Current R8 S09](CERTIFICATION_R8.md) · [Frozen contract](recovery_20261130/r9_contract.json) · [R3 review archive](recovery_20261130/r3/github_review_archive_manifest.json).
+**Historical S06 candidate; subsequently certified in [R9 S09](CERTIFICATION_R9.md).** [Current R8 S09](CERTIFICATION_R8.md) · [Frozen contract](recovery_20261130/r9_contract.json) · [R3 review archive](recovery_20261130/r3/github_review_archive_manifest.json).
 
 ## Inputs and selection
 
@@ -27,3 +27,5 @@ Existing 035 fact, shared provenance and 036/047 unchanged. Four new report snap
 ## Remaining
 
 223 acquired PDFs / 3,719 pages, currently 211 contributing; after R9 certification expected 215 contributors, eight unused PDF identities (seven Books and one finance report); four press PDFs still have unselected narrative/raster/other content. The 18 quantitative image-only panels remain open, as do other tables, nine historical monthly powertrain observation gaps, 21 publication hints, 25 unverified contributing publication dates, full baseline PDF replay and integrated build/restore. No full-source or category closure claim.
+
+Certification transition: owner joint SQL PASS, independent artifact verification and two fresh replays PASS. 215 contributing identities, eight unused PDFs, 61,050 combined cells; see [certificate](CERTIFICATION_R9.md). Original frozen contract retained.

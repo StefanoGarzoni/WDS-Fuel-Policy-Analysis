@@ -76,3 +76,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## UNRAE R6–R8 additive S09 — 2026-11-30
 
 60,311 domestic cells through R7 plus 255 comparative cells R8, 211 snapshots. [R8 certificate](italy-registrations/gap-recovery/CERTIFICATION_R8.md). R8 14 remote artifact checks, two independent replays, all 19 load groups idempotent, five negative SQL checks and trusted constraints, 47 canonical migrations. 035/036 unchanged. Residual recovery, full baseline replay and integrated build/restore remain pending.
+
+## UNRAE R9 additive S09 — 2026-11-30
+
+61,050 combined / 215 snapshots, 484 additional domestic observations. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R9.md). Twelve remote artifact pins, two independent replays, 22 real SQL load groups and full regression PASS. 43 cross-vintage count differences preserved, 47 migrations unchanged. Eight unused PDFs, historical and residual quantitative gaps, full baseline replay and integrated build/restore remain open.

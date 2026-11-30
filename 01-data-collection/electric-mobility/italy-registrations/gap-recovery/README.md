@@ -77,3 +77,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R9 selected press tables — 2026-11-30
 
 [Review](R9_PRESS_CO2_MARKET_20261130.md) · [Frozen contract](recovery_20261130/r9_contract.json). 484 numeric positions from four unused acquired PDF identities / seven pages / 14 table blocks. Four new contributing snapshots with known publication dates; no new raw bytes. 190 arithmetic checks (147 pass, 43 cross-vintage count differences explicitly flagged), two byte-identical normalizations, 14 negative offline checks (11 validation mutations and three export hash mutations). Reuse 035/036/047; expected 60,795 domestic + 255 comparative = 61,050 / 215. Full prior preflight and real SQL pending. Remaining eight unused PDFs conditional on R9 certification, 18 quantitative image-only panels, unselected prose/tables and historical gaps open.
+
+## R9 additive S09 — 2026-11-30
+
+[Certificate](CERTIFICATION_R9.md) · [SQL proof](recovery_20261130/r9/sql_integration_evidence.json) · [Review](recovery_20261130/r9/s09_review.json). 484 additional domestic positions, four newly contributing already archived PDFs; 61,050 combined / 215. Twelve remote artifact pins, two independent replays / three exact hashes each, 22 owner real SQL load groups, 27 R9 technical aggregates, 43 revision flags and two negative SQL checks PASS. No new DDL. Eight unused PDFs remain (seven Books and one financing report); 18 quantitative image-only panels, historical gaps and full integrated replay remain open.

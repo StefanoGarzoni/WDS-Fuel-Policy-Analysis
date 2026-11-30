@@ -103,3 +103,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R8 extension — 2026-11-30
 
 [Manifest](italy-registrations/gap-recovery/recovery_20261130/r8/artifact_manifest.json) · [Review](italy-registrations/gap-recovery/recovery_20261130/r8/s09_review.json) · [Fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r8/fresh_release_retrieval.json). All 14 remote SHA-256/size/Git identities match. Owner freshly retrieved pinned R3 Release 812472192; reviewer independently checked local R3 ZIP CRC/31 members and replayed normalization/profile twice, three matching export hashes each. Handoff six members including canonical 047 verified. No new raw bytes. Integrated build and full baseline replay remain pending.
+
+## UNRAE R9 extension — 2026-11-30
+
+[Manifest](italy-registrations/gap-recovery/recovery_20261130/r9/artifact_manifest.json) · [Review](italy-registrations/gap-recovery/recovery_20261130/r9/s09_review.json) · [Fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r9/fresh_release_retrieval.json). Twelve remote byte/size/Git identity checks PASS. Owner fresh R3 release retrieval; reviewer independently verified local R3 ZIP SHA-256, CRC and 31 pinned members on each of two replays. All three export hashes match. Four newly contributing PDFs already archived, no new raw bytes. Full baseline/integrated replay pending.
