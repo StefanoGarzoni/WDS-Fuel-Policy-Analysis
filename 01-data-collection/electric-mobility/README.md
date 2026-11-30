@@ -64,3 +64,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **UNRAE R8 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R8.md); 255 comparative cells in canonical 047, 60,566 combined / 211 snapshots. 035/036 unchanged; real SQL PASS. Residual quantitative panels and historical gaps remain open.
 
 **UNRAE R9 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R9.md), 484 additional press positions and four newly contributing archived PDFs; 61,050 combined / 215 snapshots. 43 cross-vintage differences preserved; 035/036/047 unchanged. Eight unused PDFs remain.
+
+**UNRAE R10 selected candidate:** [historical printed EV/hybrid charts](italy-registrations/gap-recovery/R10_HISTORICAL_RASTER_EV_HYBRID_20261130.md), 278 positions and seven newly contributing archived Book identities. Expected 61,328 cells / 222 snapshots. Manual chart-label transcription explicitly distinguished from native extraction; identical variants flagged. R9 S09 unchanged until real SQL and independent review.
