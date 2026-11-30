@@ -36,3 +36,7 @@ New official evidence: [FAQ downloads](https://alternative-fuels-observatory.ec.
 ## R4 and selected extension — 2026-11-30
 
 [R4 / extraction review](R4_AND_EXTRACTION_20261130.md): two fresh HDV URLs 404, Greece 429; no new objects, 53 candidates remain. R3/R4 originals and scripts now pinned in GitHub ([manifest](recovery_20261130/r3_r4_archive_manifest.json)). New selected normalization candidate: 5,841 physical positions / five documents; three identical replays. 1,113 native shares require wider companion precision, proposed 046. Real SQL and remaining offline material review pending; frozen S09 unchanged.
+
+## Additive S09 — 2026-11-30
+
+[Certificate](CERTIFICATION_R3_EXTENSION.md) · [SQL evidence](recovery_20261130/extension/sql_integration_evidence.json) · [Review](recovery_20261130/extension/s09_review.json). 5,841 selected new observations, 17,424 combined; exact readback twice, zero reinsert, 046 applied twice, 952-row quarterly regression PASS. 143/153 comparable annual totals agree, ten residuals, eight previous NULL totals with separate workbook sums; 32/32 Q1 2024 counts agree, Malta new 101 vs NULL. Preserve distinct vintages. Remaining offline extraction next; no further direct requests now.

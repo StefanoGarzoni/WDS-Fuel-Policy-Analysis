@@ -1,6 +1,6 @@
 # Gap Recovery — discrepancy and outstanding work register
 
-**Baseline: 2026-11-30.** All ten datasets are S09 for their individually defined frozen scopes. Recovery is in progress; no new EAFO R3 source has yet been reviewed. [Category inventory](../README.md) · [Recovery overview](README.md) · [Governance](../GOVERNANCE_AUDIT.md).
+**Baseline: 2026-11-30.** All ten datasets are S09 for their individually defined frozen scopes. Recovery is in progress; baseline entries below describe the initial checkpoint; dated transitions govern current state. [Category inventory](../README.md) · [Recovery overview](README.md) · [Governance](../GOVERNANCE_AUDIT.md).
 
 This register supplements, rather than replaces, the source-specific discrepancy ledgers. It follows the [Category 1 recovery register](../../fuel-market/gap-recovery/DISCREPANCIES.md) and [completed recovery audit](../../fuel-market/gap-recovery/README.md). Baseline evidence is pinned to [ae6a225](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/tree/ae6a2258e664a972bea1dc095091073059533b8c/01-data-collection/electric-mobility). Counts below describe different grains and may overlap; never sum them into a single count of missing observations.
 
@@ -77,3 +77,5 @@ No issue is removed merely because a replacement source or additional observatio
 C3-GAP-01/02: 20 same-path new declared URLs and 22 alternative routes identified; 0 attempted before HTTP 429, no original old URL closed. C3-GAP-03: new dated EU27 inline actual/target chart and Q1 2024 actual-power table acquired; workbook formula disagrees with all 27 target values, unresolved. C3-GAP-04: official workbook historical classes and dated publications acquired, not yet normalized. See [EAFO R3 review](../charging-infrastructure/gap-recovery/HANDOFF_REVIEW_20261130_R3.md) and dataset IDs EAFO-022–025. Partial acquisition only, no additive S09.
 
 R4 transition: C3-GAP-01/02 remain open: two renewed HDV URLs 404, Greece 429, 53 candidates pending; no new source bytes. C3-GAP-03/04: selected native R3 normalization candidate (5,841 positions); precision issue EAFO-027, proposed 046. See [R4 review](../charging-infrastructure/gap-recovery/R4_AND_EXTRACTION_20261130.md). Other acquired charts/news/PDF remain unprocessed.
+
+Selected R3 additive S09: C3-GAP-03/04 partially addressed with 5,841 certified native positions. Ten annual vintage residuals retained, eight old NULL Q4 totals have separate workbook sums and Malta Q1 2024 has 101 points vs prior NULL. EAFO-027 precision issue resolved; EAFO-028/029 documented. 25 old URLs/53 R4 jobs remain open; 27 target formula differences unresolved. [Certificate](../charging-infrastructure/gap-recovery/CERTIFICATION_R3_EXTENSION.md).

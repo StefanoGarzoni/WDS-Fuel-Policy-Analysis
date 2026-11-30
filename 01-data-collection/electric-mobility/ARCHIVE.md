@@ -75,3 +75,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## EAFO R3/R4 archive extension — 2026-11-30
 
 [Seven-entry extension manifest](charging-infrastructure/gap-recovery/recovery_20261130/r3_r4_archive_manifest.json): local SHA-256 and Git blob independently recomputed, remote path/blob/size matched 7/7. Original R3 and R4 ZIPs, profile, scripts and exact historical handoff retained; fresh retrieval during final audit. No SQL scope promotion.
+
+## EAFO selected R3 S09 extension — 2026-11-30
+
+[12-entry artifact manifest](charging-infrastructure/gap-recovery/recovery_20261130/extension/artifact_manifest.json) and [review](charging-infrastructure/gap-recovery/recovery_20261130/extension/s09_review.json). All remote path/blob/size checks passed; nine locally recomputed identities including three independently regenerated exports. Code, exact handoff, DDL, exports, comparison and SQL proof retained. Fresh retrieval of new commits remains final audit work.

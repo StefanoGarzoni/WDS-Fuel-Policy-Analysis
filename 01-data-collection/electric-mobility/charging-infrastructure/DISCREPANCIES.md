@@ -43,6 +43,11 @@
 [Detailed handoff review](gap-recovery/HANDOFF_REVIEW_20261130_R3.md). New sources not yet normalized/SQL certified.
 
 | EAFO-026 | Fresh Croatia/Cyprus HDV URLs 404; Greece 429; 53 R4 jobs remain, no new objects | Suspend further direct acquisition; exact attempts and remaining candidates preserved in R4 ZIP. No old CSV gap resolved. |
-| EAFO-027 | 1,113 of 1,876 original numeric fleet-share fractions differ at decimal(20,4) | Candidate 046 widens existing companion column to decimal(38,20); exact tokens and blank states retained; real SQL regression required. |
+| EAFO-027 | 1,113 of 1,876 original numeric fleet-share fractions differ at decimal(20,4) | 046 widens existing companion column to decimal(38,20); exact tokens and blank states retained; real SQL regression PASS. |
 
 [R4 / selected extraction review](gap-recovery/R4_AND_EXTRACTION_20261130.md). Other chart/news/PDF extraction remains open.
+
+| EAFO-028 | 143/153 comparable annual workbook / Q4 totals agree; ten residuals (+1 to +31); eight earlier NULL totals have new published class sums | Preserve both vintages, exact residuals and class coverage; no overwrite. |
+| EAFO-029 | Q1 2024 actual-power table point counts match 32/32 comparable quarterly totals; Malta 101 vs prior NULL | Keep separate dated original; no inferred component split. |
+
+[Additive S09](gap-recovery/CERTIFICATION_R3_EXTENSION.md) and [exact comparison rows](gap-recovery/recovery_20261130/extension/comparison.json). EAFO-027 resolved; EAFO-028/029 are documented comparison/coverage results, not a closure of the original missing CSVs.

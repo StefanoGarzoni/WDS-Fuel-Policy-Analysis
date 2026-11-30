@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready (2026-11-29), defined CSV scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json). [Acquisition](ACQUISITION_REVIEW.md) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
+**S09 · Analysis Ready: original CSV scope (2026-11-29) + selected R3 native extension (2026-11-30).** [Additive certificate](gap-recovery/CERTIFICATION_R3_EXTENSION.md). [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json). [Acquisition](ACQUISITION_REVIEW.md) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
 | Source / family | Coverage |
 | --- | --- |
@@ -32,4 +32,4 @@ From this directory: `python normalize_eafo.py --archives <R1.zip> <R2.zip> --ou
 
 **R3 recovery in progress (2026-11-30):** [targeted recovery plan and acquisition code](gap-recovery/README.md#r3--targeted-independent-recovery-2026-11-30). Three official XLSX, 28 HTML and one PDF acquired and independently inventory-verified; 429 stopped before CSV attempts. [R3 handoff review](gap-recovery/HANDOFF_REVIEW_20261130_R3.md). Normalization, preservation publication and SQL extension pending. Frozen S09 CSV scope unchanged.
 
-**R4 checkpoint:** rate limit remains; no new source object, 53 candidates pending. [Selected extension normalization](gap-recovery/R4_AND_EXTRACTION_20261130.md) yields 5,841 additional physical positions (5,570 numeric/271 blank); candidate 046 precision change and real SQL pending. [Original archive extension](gap-recovery/recovery_20261130/r3_r4_archive_manifest.json). No promotion of prior certificate scope.
+**R3 additive S09:** 5,841 additional physical positions (5,570 numeric / 271 blank) across five documents; combined EAFO 17,424 observations / 475 documents / 441 snapshots. [046](../../database/schema/046_eafo_companion_precision.sql) widens the companion decimal to (38,20); real SQL and full regression passed. [Additive certificate](gap-recovery/CERTIFICATION_R3_EXTENSION.md) · [Original archive extension](gap-recovery/recovery_20261130/r3_r4_archive_manifest.json). R4 rate limit, 25 historic CSV gaps, 53 remaining candidates and remaining offline extraction still open. Original CSV certificate unchanged.

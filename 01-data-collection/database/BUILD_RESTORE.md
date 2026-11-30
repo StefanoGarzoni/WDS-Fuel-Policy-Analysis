@@ -38,6 +38,6 @@ Do not bypass certified input pins or normalize missing data into zeros. Stream 
 ## Integration sequence
 
 1. Category 3 frozen archive retrieval PASS (2026-11-30): 145 historical Git files, 58 additional entries, seven ACI delivery packages. [Evidence](../electric-mobility/archive_retrieval_evidence.json). B01 for the final integrated release still requires category 1/2 and subsequent category 3 inputs; full replay is a separate gate.
-2. Vehicle Affordability S09 passed with joint 043/045 test (108,874 annual/legacy positions, full trend-view regression); complete category gap recovery and audit the complete artifact inventory and docs. All 45 migrations still require joint schema/bootstrap and data load validation.
+2. Vehicle Affordability S09 passed with joint 043/045 test (108,874 annual/legacy positions, full trend-view regression); complete category gap recovery and audit the complete artifact inventory and docs. EAFO selected R3 additive S09 passed (046, 17,424 combined observations); all 46 migrations still require joint schema/bootstrap and data load validation.
 3. Merge reviewed bootstrap, adapt and test loaders, run combined build and source reconciliation on owner infrastructure.
 4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.

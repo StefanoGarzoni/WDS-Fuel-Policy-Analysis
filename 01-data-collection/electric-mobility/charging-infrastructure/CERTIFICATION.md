@@ -50,3 +50,7 @@ Legacy annual 2012–2019; AFIR quarterly 2020 Q1–2026 Q4 (latest partial), an
 - AFIR growth labels conflict with observed quarterly arithmetic; source numbers unchanged. EU27 2019 discrepancy -25,075 points preserved. Target kW scale not reconciled and not actual installed power. Comparison/map dates unresolved.
 - Original ZIPs and exports remain local; keep durable copies, no blanket redistribution license asserted. Replay instructions in [README](README.md#reproduce).
 - Review relies on owner real SQL execution, not an independent second SQL run. No permanent DB or complete-history claim. Scope is frozen source-labelled observation periods, not prospective release-date alignment.
+
+## Additive R3 extension — 2026-11-30
+
+[Separate additive S09 certificate](gap-recovery/CERTIFICATION_R3_EXTENSION.md): five new documents, 5,841 positions, 17,424 combined EAFO observations; 046 real SQL precision and full quarterly regression PASS. This original CSV certificate remains valid for its own 11,583 positions. Remaining recovery open.

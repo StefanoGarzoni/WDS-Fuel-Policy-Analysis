@@ -52,3 +52,7 @@ All 10/10 category datasets certified for defined scopes; 45 canonical migration
 ## Category 1 documentation precedent (2026-11-30)
 
 Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Category 3 baseline [central register](gap-recovery/DISCREPANCIES.md) and [recovery protocol](gap-recovery/RECOVERY_PROTOCOL.md) now follow the same search, acquisition, extraction, validation and additive certification separation. Final audit must reconcile all source-specific details, exclusions, conflicts and residual gaps. This checkpoint changes documentation only; EAFO R3 acquisition and ten existing S09 scopes unchanged.
+
+## EAFO selected additive S09 (2026-11-30)
+
+5,841 added observations, 17,424 combined. 046 precision widening and all old quarterly rows regression verified on real SQL Server 2022. Nine locally verified identities, 12 manifest path/blob/size checks. [Certificate](charging-infrastructure/gap-recovery/CERTIFICATION_R3_EXTENSION.md). 46 numbered migrations; remaining offline extraction, retrieval and integrated build/restore open.

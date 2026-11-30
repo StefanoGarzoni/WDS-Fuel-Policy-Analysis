@@ -1,6 +1,6 @@
 # EAFO R4 and native extension extraction — 2026-11-30
 
-**R4 rate-limited; R3 archive preservation reviewed. S06 extension candidate, real SQL pending.** [R3 handoff](HANDOFF_REVIEW_20261130_R3.md) · [Archive manifest](recovery_20261130/r3_r4_archive_manifest.json) · [Candidate contract](recovery_20261130/extension_contract.json).
+**Historical extraction checkpoint.** Selected scope subsequently certified: [additive S09](CERTIFICATION_R3_EXTENSION.md). R4 rate-limited; remaining offline extraction open. [R3 handoff](HANDOFF_REVIEW_20261130_R3.md) · [Archive manifest](recovery_20261130/r3_r4_archive_manifest.json) · [Candidate contract](recovery_20261130/extension_contract.json).
 
 ## R4 attempt review
 
