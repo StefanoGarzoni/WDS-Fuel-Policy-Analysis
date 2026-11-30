@@ -28,3 +28,5 @@
 | EAFO-021 | Windows SQL DDL hashes differ from Git LF bytes | Verified all three CRLF hashes exactly, same canonical content; runner pins LF-normalized SHA-256. No DDL change required. |
 
 [Infrastructure](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) · [FAQ](https://alternative-fuels-observatory.ec.europa.eu/general-information/frequently-asked-questions) · [HDV announcement](https://alternative-fuels-observatory.ec.europa.eu/general-information/news/new-public-hdv-recharging-infrastructure-data-now-live-eafo).
+
+**R3 open:** new official HDV and AFIR workbook links and Q1 2024 actual power table located; compare their native period/units/geography against R1/R2 only after acquisition. Do not use an alternative publication to fill missing original CSVs without proven equivalence. See [R3 recovery](gap-recovery/README.md).

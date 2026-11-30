@@ -18,3 +18,7 @@
 For each dataset: inspect existing discrepancy/coverage evidence; acquire exact originals or document exhausted official/archive routes; retain original bytes and distinguish new vintages; profile and reconcile; use existing canonical tables wherever compatible; test additions and regressions against old certified scope; publish code, originals, outputs and proof in the dataset folder or indexed Releases; update parent/child docs, ER and source catalog together. No paid/restricted-source bypass and no imputation of missing source observations. Repeat S09 only for newly verified scopes. Closure requires full artifact/replay audit and integrated database build, backup and independently restored instance.
 
 Next: EAFO recovery. No category 4 work before completion of the recovery and integration gates.
+
+## Current recovery checkpoint — 2026-11-30
+
+EAFO R3 started: official HDV April 2026 XLSX, AFIR power-class 2020–May 2026 XLSX, Q1 2024 power table, dated news and current chart configuration leads. [Dataset plan](../charging-infrastructure/gap-recovery/README.md). Original S09 unchanged. Owner acquisition needed due reviewer DNS failure. No recovered source data claimed until manifest/byte review.
