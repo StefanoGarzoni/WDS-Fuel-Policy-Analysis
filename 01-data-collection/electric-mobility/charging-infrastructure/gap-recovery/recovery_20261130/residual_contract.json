@@ -1,0 +1,19 @@
+{
+  "stage": "selected residual normalization candidate; real SQL pending",
+  "archive_sha256": "2c92042ede36ccd08e376af18d9f3ab13271b77bfd768e3ec6bfb6750f960ee3",
+  "normalizer_sha256": "b575387326b954460b0375a89f85448d7ddf89922193e320afa99baa04995a1a",
+  "runner_sha256": "63f460904d6cedb0559f837600a07038b29519c7bcdc5941fee48e4b5a010d90",
+  "exports": {
+    "eafo_residual_audit.json": "6bfb10757e8be69476f76640644c8df8308766d5ee5287d295c22030f3506615",
+    "eafo_residual_documents.csv": "252f7a5f4df71a83dbc81f3f922497c664581efedaac2e66db87dd5112b9cf87",
+    "eafo_residual_observations.csv": "fcee8613115a6df3c0f08129b156b67e05426083f2d7385ea5eddab105a6ea1c"
+  },
+  "documents": 8,
+  "positions": 136,
+  "infrastructure": 121,
+  "companion": 15,
+  "pdf_2025_equal_workbook": 27,
+  "map_references": 87,
+  "pymupdf_version": "1.26.7",
+  "no_schema_change": true
+}

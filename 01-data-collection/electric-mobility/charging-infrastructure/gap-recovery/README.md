@@ -40,3 +40,7 @@ New official evidence: [FAQ downloads](https://alternative-fuels-observatory.ec.
 ## Additive S09 — 2026-11-30
 
 [Certificate](CERTIFICATION_R3_EXTENSION.md) · [SQL evidence](recovery_20261130/extension/sql_integration_evidence.json) · [Review](recovery_20261130/extension/s09_review.json). 5,841 selected new observations, 17,424 combined; exact readback twice, zero reinsert, 046 applied twice, 952-row quarterly regression PASS. 143/153 comparable annual totals agree, ten residuals, eight previous NULL totals with separate workbook sums; 32/32 Q1 2024 counts agree, Malta new 101 vs NULL. Preserve distinct vintages. Remaining offline extraction next; no further direct requests now.
+
+## Residual offline review — 2026-11-30
+
+[Review](RESIDUAL_REVIEW_20261130.md) · [Contract](recovery_20261130/residual_contract.json). 28 HTML, 266 configurations, 44 PDF pages inventoried; 136 selected literal observations from eight documents, 27/27 printed 2025 totals match workbook. Two final replays identical. 87 map URLs require comparison with frozen corpus; November HDV workbook link identified but not downloaded. No new HTTP requests. Real SQL and final recovery disposition pending; existing 17,424 certified observations unchanged.

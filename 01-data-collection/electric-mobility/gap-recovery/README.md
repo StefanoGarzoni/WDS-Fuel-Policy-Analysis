@@ -32,3 +32,5 @@ Category 1 precedent reviewed: its recovery overview, central discrepancies, dat
 EAFO R4 stopped at 429 after two 404s; 53 remaining jobs, no new object. R3/R4 preservation reviewed and selected extension S06 candidate normalized (5,841 positions, five documents). [Review](../charging-infrastructure/gap-recovery/R4_AND_EXTRACTION_20261130.md). Joint SQL and remaining offline extraction pending.
 
 **EAFO additive S09:** [certificate](../charging-infrastructure/gap-recovery/CERTIFICATION_R3_EXTENSION.md), 5,841 additional observations, 17,424 combined. Real SQL 046 precision/quarterly regression passed; ten annual comparison residuals and nine prior NULL totals with alternative numerical evidence retained. 25 historic URLs / 53 R4 jobs still open; remaining offline extraction next.
+
+EAFO residual review: [audit](../charging-infrastructure/gap-recovery/RESIDUAL_REVIEW_20261130.md). 136 additional selected positions; 87 map references to reconcile against previous archives, new November HDV XLSX lead, 44 PDF pages screened. Joint SQL pending; 25 old CSVs and 53 R4 jobs remain documented. No new requests.
