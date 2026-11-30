@@ -1,0 +1,147 @@
+{
+  "aci_part_inventory": [
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_01 (1).zip",
+      "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_01.zip",
+      "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_02 (1).zip",
+      "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_02 (2).zip",
+      "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_02.zip",
+      "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_03 (1).zip",
+      "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_03.zip",
+      "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+      "zip_members": 1
+    },
+    {
+      "bytes": 31259728,
+      "name": "WDS_ACI_SQL_PART_04.zip",
+      "sha256": "50a8592854403e8069a39393190c8835a740db2d8428d1ac397d430481aa1b16",
+      "zip_members": 26
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_05.zip",
+      "sha256": "2b1e7de265cea43d395515c875b5d5e549c9bf8a005ce186bdfbbb88cd37eb16",
+      "zip_members": 1
+    },
+    {
+      "bytes": 94371970,
+      "name": "WDS_ACI_SQL_PART_06.zip",
+      "sha256": "27a0d10df532af9247cb42be34de3832be614a42e603da6a2b600ec0079f1fb0",
+      "zip_members": 1
+    },
+    {
+      "bytes": 81213837,
+      "name": "WDS_ACI_SQL_PART_07.zip",
+      "sha256": "90c6e391a92aef845ba463a29d5bd784d4701c1c945341893eea07be2068d4ba",
+      "zip_members": 1
+    }
+  ],
+  "base": "bd9c2214c185aa890ff337e23e458c63d86a6026",
+  "motus_diagnostics": {
+    "expected_sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+    "matched_variant": "posix_LF",
+    "original_archive_hashes_pass": true,
+    "references": 359,
+    "unique_objects": 326,
+    "variants": [
+      {
+        "bytes": 104639,
+        "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+        "unique_images": 101,
+        "unique_objects": 326,
+        "unique_pdf": 9,
+        "unique_xlsx": 12,
+        "variant": "posix_LF"
+      }
+    ]
+  },
+  "open": [],
+  "recovered": [
+    {
+      "dataset": "electricity-prices",
+      "name": "electricity-handoff.zip",
+      "sha256": "393a631fbe3f237278de42d89d06ec5ea3ab41f15b127c7b0a6c3685814cdb00",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "ev-registrations",
+      "name": "ember-handoff.zip",
+      "sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "name": "WDS_UNRAE_20261126_153548.zip",
+      "sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+      "status": "RELEASE_VERIFIED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "name": "WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip",
+      "sha256": "3ea06cb934a6eb51250063d4c3fe5643e369c9840611022548388f5d51f57b27",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "name": "WDS_UNRAE_LEGACY_20261126_162522.zip",
+      "sha256": "0d4387846b6626b156b13946c4c2a2015ddd6f6e479c2a00bc2e9d47f1c33ca1",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "name": "WDS_UNRAE_RECOVERY_20261126_160507.zip",
+      "sha256": "bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "name": "unrae_cells.csv",
+      "sha256": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "italy-registrations",
+      "name": "unrae_snapshots.csv",
+      "sha256": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f",
+      "status": "GIT_STAGED"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "name": "profiles/r2/object_inventory.json",
+      "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
+      "status": "GIT_STAGED"
+    }
+  ],
+  "scope": "Exact pinned recovery only; ACI part names and hashes classified for later review, no new SQL certification."
+}

@@ -90,11 +90,14 @@
       "status": "GIT_VERIFIED"
     },
     {
+      "bytes": 104639,
+      "git_blob": "c5e41b04cde448f9d37beebe6c15610b06bdfd33",
+      "git_path": "01-data-collection/electric-mobility/motus-e-charging/processed/profiles/r2/object_inventory.json",
       "kind": "derived",
       "logical_path": "processed/profiles/r2/object_inventory.json",
       "name": "profiles/r2/object_inventory.json",
       "sha256": "07597bcf998d86c4d5f0765f074d33c839e99439a05cba67803e32b1f72b6868",
-      "status": "NOT_FOUND"
+      "status": "GIT_STAGED"
     },
     {
       "git_paths": [
@@ -161,6 +164,7 @@
   "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
   "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
   "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "recovery_base": "bd9c2214c185aa890ff337e23e458c63d86a6026",
   "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
   "shared_inputs": [
     {

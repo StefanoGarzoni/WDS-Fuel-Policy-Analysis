@@ -3,3 +3,5 @@ processed/*.gz -text
 *.sql text eol=lf
 *.py text eol=lf
 processed/*.json text eol=lf
+# Recovered immutable artifact bytes
+"/replay/history/handoffs/ember-handoff.zip" -text -filter -working-tree-encoding

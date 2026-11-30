@@ -11,3 +11,5 @@
 "/processed/manifest.json" -text -filter -working-tree-encoding
 "/processed/eafo_italy_recharging_points_afir.csv" -text -filter -working-tree-encoding
 "/replay/history/handoffs/WDS_MOTUS_S06_SQL_HANDOFF.zip" -text -filter -working-tree-encoding
+# Recovered immutable artifact bytes
+"/processed/profiles/r2/object_inventory.json" -text -filter -working-tree-encoding

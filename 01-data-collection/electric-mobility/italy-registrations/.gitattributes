@@ -1,3 +1,9 @@
 *.py text eol=lf
 *.sql text eol=lf
 *.json text eol=lf
+# Recovered immutable artifact bytes
+"/raw/WDS_UNRAE_FINAL_RECOVERY_20261126_160957.zip" -text -filter -working-tree-encoding
+"/raw/WDS_UNRAE_LEGACY_20261126_162522.zip" -text -filter -working-tree-encoding
+"/raw/WDS_UNRAE_RECOVERY_20261126_160507.zip" -text -filter -working-tree-encoding
+"/processed/unrae_cells.csv" -text -filter -working-tree-encoding
+"/processed/unrae_snapshots.csv" -text -filter -working-tree-encoding

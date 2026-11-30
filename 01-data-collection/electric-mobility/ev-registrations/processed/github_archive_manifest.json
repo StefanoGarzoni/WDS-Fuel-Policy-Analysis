@@ -1,18 +1,22 @@
 {
   "artifacts": [
     {
+      "bytes": 2825123,
+      "git_blob": "722b9d158ae95c4652cb96c210a79179b1b50dac",
+      "git_path": "01-data-collection/electric-mobility/ev-registrations/replay/history/handoffs/ember-handoff.zip",
       "kind": "handoff",
       "logical_path": "replay/history/handoffs/ember-handoff.zip",
       "name": "ember-handoff.zip",
       "pattern": "*EMBER*HANDOFF*.zip",
       "sha256": "7de90a217b798a01939dc2a6a55c52397b6685a3de81a2faffec934956c831a7",
-      "status": "NOT_FOUND"
+      "status": "GIT_STAGED"
     }
   ],
   "dataset": "ev-registrations",
   "inventory_base_commit": "92000bd86a450a01d6c7b0e02723cbb4b6419905",
   "inventory_sha256": "4a9e5047a40fb86d08821f7c33a08fd6a692239ec7e99f310386f668bb2cb68c",
   "publication_base": "cf10f48d85c70b7eac8269b44f3d8c6351aa39f7",
+  "recovery_base": "bd9c2214c185aa890ff337e23e458c63d86a6026",
   "scope": "Frozen artifacts only. Unclassified historical packages and missing entries remain open; no new SQL certification.",
   "shared_inputs": []
 }
