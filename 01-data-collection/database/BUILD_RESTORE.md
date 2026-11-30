@@ -38,7 +38,7 @@ Do not bypass certified input pins or normalize missing data into zeros. Stream 
 ## Integration sequence
 
 1. Category 3 frozen archive retrieval PASS (2026-11-30): 145 historical Git files, 58 additional entries, seven ACI delivery packages. [Evidence](../electric-mobility/archive_retrieval_evidence.json). B01 for the final integrated release still requires category 1/2 and subsequent category 3 inputs; full replay is a separate gate.
-2. Vehicle Affordability S09 passed with joint 043/045 test (108,874 annual/legacy positions, full trend-view regression); complete category gap recovery and audit the complete artifact inventory and docs. EAFO selected R3 and residual additive S09 passed (046, 17,560 combined observations); all 46 migrations still require joint schema/bootstrap and data load validation.
+2. Vehicle Affordability S09 passed with joint 043/045 test (108,874 annual/legacy positions, full trend-view regression); complete category gap recovery and audit the complete artifact inventory and docs. EAFO selected R3 and residual additive S09 passed (046, 17,560 combined observations); the full canonical migration sequence still requires joint schema/bootstrap and data load validation.
 3. Merge reviewed bootstrap, adapt and test loaders, run combined build and source reconciliation on owner infrastructure.
 4. Publish verified native backup and restore proof. Only then claim a downloadable integrated database.
 
@@ -50,4 +50,4 @@ UNRAE R5 and R6 additive S09 verified 58,694 cells / 211 snapshots with unchange
 
 UNRAE R7 additive S09 verified 60,311 cells / 211 snapshots; integrated adapter must include baseline and R3–R7 exports. 035/036 unchanged; R7 snapshots reused. [R7 certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R7.md). Full baseline PDF replay and B01–B06 integrated release remain pending.
 
-UNRAE R8 proposed 047 companion is not yet a canonical migration. Upon S09, include European source cells as a separate source-scoped adapter using the same report-snapshot IDs and explicit aggregate geography; maintain 035/036 regression. [R8 candidate](../electric-mobility/italy-registrations/gap-recovery/R8_EUROPEAN_MARKET_20261130.md). Current canonical migrations: 46. B01–B06 still pending.
+UNRAE R8 S09: canonical [047](schema/047_unrae_european_market_observations.sql) adds 255 European comparison positions (60,566 total / 211 snapshots). Include European source cells as a separate source-scoped adapter using shared report-snapshot IDs and explicit comparator geography; preserve 035/036 regression. [R8 certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R8.md). Current canonical migrations: 47. B01–B06 still pending.

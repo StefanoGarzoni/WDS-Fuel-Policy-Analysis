@@ -72,3 +72,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## UNRAE R5 additive S09 — 2026-11-30
 
 5,198 added, 58,518 combined, 211 snapshots. 11 candidate artifact identities, 31 original archive member identities, two independent replays / three exact export hashes and owner real SQL regression PASS. 464 view rows, 40 Ember/80 MASE pairs, 40 MIT aggregates, rollback and lineage PASS. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R5.md). No new DDL. Remaining recovery, full baseline replay and integrated build/restore pending.
+
+## UNRAE R6–R8 additive S09 — 2026-11-30
+
+60,311 domestic cells through R7 plus 255 comparative cells R8, 211 snapshots. [R8 certificate](italy-registrations/gap-recovery/CERTIFICATION_R8.md). R8 14 remote artifact checks, two independent replays, all 19 load groups idempotent, five negative SQL checks and trusted constraints, 47 canonical migrations. 035/036 unchanged. Residual recovery, full baseline replay and integrated build/restore remain pending.

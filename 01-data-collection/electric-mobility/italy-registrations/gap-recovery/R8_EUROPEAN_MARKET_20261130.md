@@ -1,6 +1,6 @@
 # UNRAE R8 — European market comparison (2026-11-30)
 
-**S06 selected native candidate; real SQL and canonical migration 047 pending.** [Current R7 S09](CERTIFICATION_R7.md) · [Frozen contract](recovery_20261130/r8_contract.json) · [R3 original review archive](recovery_20261130/r3/github_review_archive_manifest.json).
+**Historical S06 candidate; subsequently certified in [R8 S09](CERTIFICATION_R8.md).** [Current R7 S09](CERTIFICATION_R7.md) · [Frozen contract](recovery_20261130/r8_contract.json) · [R3 original review archive](recovery_20261130/r3/github_review_archive_manifest.json).
 
 ## Inputs and selection
 
@@ -30,4 +30,4 @@ Proposed canonical migration 047 creates separate wds.unrae_european_market_obse
 
 All 12 previously unused PDF identities / 453 pages (seven Books 2013–18, four press/analysis documents, one financing report) re-profiled. R8 uses existing contributors only. Exact 28 textless pages in two 2013 variants: each p1 cover; p17 buyer sex; p21/22 region/province rankings; p23 private buyer sex/geography; p28 body types; p35 used market; p38 exports by age; p40 turnover; p41 credit; p44 scenario; p45 2014 forecast; p53 organizational business dimensions; p54 methods. 18 observed quantitative panels, six context, two forecast, two organizational; topics reviewed visually, **not numeric extraction**. No duplicate identity inference. December 2024 press/infographic (eac6f7b8 pp4–7) has structured fuel/channel/CO2/fleet data with provider/denominator and estimate differences. 2018 and 2020 press reports include CO2/fuel/policy narrative and other printed counts. Older Book raster European CO2 and market-structure panels, other native tables and 2020–24 raster CO2 maps remain candidates; no OCR or guessed numbers. Historical nine missing monthly powertrain observations, 21 publication hints, 25 unverified dates, 12 unused PDFs and full baseline/integrated replay remain open.
 
-Next: real R8 SQL and independent certification, then prioritize exact printed 2024 infographic and older quantitative panels; record remaining sources distinctly rather than silently excluding them.
+R8 real SQL and independent certification subsequently PASS (see certificate). Next: prioritize exact printed 2024 infographic and older quantitative panels; record remaining sources distinctly rather than silently excluding them.

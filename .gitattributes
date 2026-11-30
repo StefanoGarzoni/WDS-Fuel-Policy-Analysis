@@ -1,3 +1,6 @@
 # Immutable dataset originals must retain their exact downloaded bytes on all OSes.
 # In particular, Git must not translate historical JSON LF↔CRLF on Windows.
 **/raw/** -text
+
+# Preserve exact certified R8 migration bytes, including on Windows.
+/01-data-collection/database/schema/047_unrae_european_market_observations.sql -text -filter -working-tree-encoding

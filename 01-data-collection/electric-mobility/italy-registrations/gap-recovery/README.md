@@ -69,3 +69,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R8 selected European companion candidate — 2026-11-30
 
 [Review](R8_EUROPEAN_MARKET_20261130.md) · [Frozen contract](recovery_20261130/r8_contract.json). 255 additional native positions, 240 country and 15 four-market comparator, 9 reused contributors / 17 pages; 255 exact token readbacks, two byte-identical replays, 76/80 reconciliation/range checks pass, four cross-edition CO2 changes flagged and retained, four repeated printed volume labels flagged. Proposed additive 047 companion table with nullable geo for exact aggregate; 035/036 unchanged. Expected 60,311 domestic + 255 comparative = 60,566 / 211. 12 unused PDFs / 453 pages and 28 textless panels re-inventoried; 18 quantitative panels still open. Real SQL, canonical migration and candidate artifact publication pending. R7 S09 remains authoritative.
+
+## R8 additive S09 — 2026-11-30
+
+[Certificate](CERTIFICATION_R8.md) · [SQL proof](recovery_20261130/r8/sql_integration_evidence.json) · [Independent review](recovery_20261130/r8/s09_review.json). All 14 remote artifact hashes and Git identities match; two independent normalization/profile replays, three exact export hashes each. Canonical 047 applied twice on SQL Server, 19 load groups idempotent, 48 R8 aggregates, five negative checks and trusted constraints PASS. 60,311 domestic + 255 comparative = 60,566 / 211. No changes to 035/036; all residual historical and quantitative gaps remain open.
