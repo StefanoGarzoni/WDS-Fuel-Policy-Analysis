@@ -2,7 +2,7 @@
 
 [Dataset](../README.md) · [Acquisition history](../ACQUISITION_REVIEW.md) · [Certificate](../CERTIFICATION.md).
 
-| Archive (local research copy, exact order for replay) | SHA-256 |
+| Archive (GitHub original, exact order for replay) | SHA-256 |
 | --- | --- |
 | `WDS_UNRAE_20261126_153548.zip` | `d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f` |
 | `WDS_UNRAE_RECOVERY_20261126_160507.zip` | `bfd40abe2be8b8118d98fb11f902680a731cd67e55b4c7791ccb67eacae7820a` |
@@ -20,4 +20,8 @@
 
 22 unused PDFs (1,178 pages) screened by attachment filename and PDF text. See [inventory](supplementary_inventory.json) for hashes (unique 12-character prefixes within this corpus) and document families. Sixteen Book PDFs include overlapping annual series and additional charts/breakdowns (some image-only pages); four press reports contain context and selected counts; one finance release is outside national registration count scope; one combined October 2026 report contains market tables and model rankings, with the monthly totals already reconciled to the separately selected table. Not proof of exact duplicates or exhaustive extraction. Supplemental revisions/charts, finance, channel/model/geography, other vehicles, and undiscovered pre-index originals remain an extension, not S09-certified facts. Do not add graph-read values as exact observations without separate provenance and validation. No extra original URL confirmed for the nine gaps during final review.
 
-Originals and complete derived CSVs remain local because open reuse/redistribution terms have not been established; retain the four immutable ZIPs outside Downloads for repeatability. This workspace does not count as an additional dataset.
+Originals and complete derived CSVs are indexed in the [private GitHub archive manifest](../processed/github_archive_manifest.json); fresh retrieval passed. No public redistribution right inferred. Local copies are caches only. This workspace does not count as an additional dataset.
+
+## R3 research and review — 2026-11-30
+
+[Research report](HISTORICAL_GAP_RECOVERY_20261130.md) · [Owner offline inventory](profile_unrae_recovery.py). Targeted search found two early Pocket publications, not verified exact replacements for the nine missing months. Full 221-document page census and 22 original supplementary PDFs requested from GitHub-only replay; owner run pending. No new SQL or data certification.

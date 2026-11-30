@@ -20,3 +20,6 @@
 
 - **UNRAE-012:** 22 unused PDF documents screened: 16 Book vintages/variants, four press releases/analysis, one financing release, one combined October 2026 market report. Additional chart vintages or other breakdowns can be useful, but are not part of the certified selected tables; no claim of exact duplicate content. [Scope audit](gap-recovery/README.md).
 - **UNRAE-013:** SQL R0 collation conflict 468 in Ember join; R1 explicit `Latin1_General_100_BIN2` projection, real SQL retest passed. No data values changed. [Evidence](processed/sql_integration_evidence.json).
+
+- **UNRAE-014:** early Pocket Q1 2011 and 2012 publications identified; quarterly/annual fuel composition and monthly overall totals do not establish exact monthly powertrain counts. No disaggregation or substitution. [Research and inventory plan](gap-recovery/HISTORICAL_GAP_RECOVERY_20261130.md).
+- **UNRAE-015:** 22 unused PDFs and unselected pages of the 199 used PDFs require full review; keyword census is not verified extraction. Publication dates of 22 used documents remain unknown unless corroborated by official article. Owner offline inventory pending.
