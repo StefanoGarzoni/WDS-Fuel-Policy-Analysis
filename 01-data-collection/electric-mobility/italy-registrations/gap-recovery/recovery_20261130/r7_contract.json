@@ -1,0 +1,53 @@
+{
+  "stage": "S06 selected R7 regional CO2 and national emission bands; owner real SQL pending",
+  "base_certified_commit": "0251cf5a78aa364fe6b5abf57dd38a67351fe411",
+  "source_archive_asset_id": 811775968,
+  "source_archive_bytes": 196110552,
+  "source_archive_sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+  "review_transport_sha256": "8cabc81669b56a7b34d8d990e03d86d1fdf6bffe67f842795f95da4f46a1bbbb",
+  "handoff_sha256": "44b67facecbdb060c6dceaeebbf7c8e9fa2ce664d644b71bb8c163808fa7928a",
+  "handoff_bytes": 12944,
+  "scripts": {
+    "normalize_unrae_r7.py": "910a617a038aeeb32ea73618081a8fc1907fbef929c2957b9f70ed207d9e99b1",
+    "run_unrae_r7_sql.py": "6b119e7a606ea917fa2389d5fe1e983b9459de34cbf1ecdc12b9782bb5fc7550",
+    "run_unrae_r7_handoff.py": "e339b8ec2a35e4ebab84253d6d79ad2b3cf35fc7194d41cea3cda55fdf3c78c4"
+  },
+  "exports": {
+    "unrae_r7_cells.csv": "73ac3a3ae9d77a9e692f89e67f46763f2b97f263ccfac4dcbe3c97ad749f6e1f",
+    "unrae_r7_qa.json": "07a281f6dea285d50be9f2784fc0697bc2143c3619a49686012850b00c9aea18",
+    "unrae_r7_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d"
+  },
+  "documents": 6,
+  "pages": 6,
+  "tables": 10,
+  "positions": 1617,
+  "numeric": 1616,
+  "blank": 1,
+  "regional_positions": 1197,
+  "band_positions": 420,
+  "new_snapshots": 0,
+  "metric_counts": {
+    "regional_new_car_co2_unspecified_g_km": 1071,
+    "regional_new_car_co2_wltp_g_km": 126,
+    "annual_co2_band_unspecified_count": 144,
+    "annual_co2_band_wltp_count": 66,
+    "annual_co2_band_share_unspecified_pct": 144,
+    "annual_co2_band_share_wltp_pct": 66
+  },
+  "revision_groups": 240,
+  "same_label_share_checks": 179,
+  "count_subtotal_checks": 30,
+  "coordinate_token_matches": 1616,
+  "replays": 2,
+  "pymupdf_version": "1.26.7",
+  "negative_export_tests": 3,
+  "fixture_preflight_prior_groups": "simulated",
+  "expected_combined_positions": 60311,
+  "expected_combined_snapshots": 211,
+  "expected_r7_sql_aggregates": 211,
+  "expected_original_view_rows": 464,
+  "no_schema_change": true,
+  "owner_sql_pending": true,
+  "next_review_asset_id": 812472192,
+  "next_review_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b"
+}
