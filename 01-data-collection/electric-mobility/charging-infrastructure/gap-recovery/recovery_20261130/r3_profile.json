@@ -1,0 +1,945 @@
+{
+  "archive_sha256": "2c92042ede36ccd08e376af18d9f3ab13271b77bfd768e3ec6bfb6750f960ee3",
+  "continuation": {
+    "alternate_routes": [
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/countries_overview_of_hdv_infrastructure.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/countries_overview_of_hydrogen_infrastructure.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/countries_overview_of_hydrogen_vehicles_per_station.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/countries_overview_of_natural_gas_infrastructure.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/countries_overview_of_natural_gas_vehicles_per_station.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/countries_overview_of_recharging_stations.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/fleet_overview_of_af_buses_m2_m3.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/fleet_overview_of_af_trucks_n2_n3.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27-plus/market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1795970196",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/countries_overview_of_hdv_infrastructure.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/countries_overview_of_hydrogen_infrastructure.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/countries_overview_of_hydrogen_vehicles_per_station.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/countries_overview_of_natural_gas_infrastructure.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/countries_overview_of_natural_gas_vehicles_per_station.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/countries_overview_of_recharging_stations.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/fleet_overview_of_af_buses_m2_m3.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/fleet_overview_of_af_trucks_n2_n3.csv?token=1795962346",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1795944947",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/european-union-eu27/market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1795944947"
+    ],
+    "csv_attempted": 0,
+    "old_exact_url_recovered": 0,
+    "remaining_pages": [
+      "infra_france",
+      "infra_germany",
+      "infra_italy",
+      "infra_norway",
+      "infra_portugal",
+      "infra_spain",
+      "infra_switzerland",
+      "infra_turkey",
+      "infra_united-kingdom",
+      "target_france",
+      "target_germany",
+      "target_italy",
+      "target_spain"
+    ],
+    "same_path_new_tokens": [
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/croatia/eu_27_hdv.csv?token=1795781755",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/cyprus/eu_27_hdv.csv?token=1796032650",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/greece/eu_27_hdv.csv?token=1796025713",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/hungary/eu_27_hdv.csv?token=1796032666",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/iceland/eu_27_hdv.csv?token=1795965449",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/ireland/eu_27_hdv.csv?token=1796032683",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/latvia/eu_27_hdv.csv?token=1795965422",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/liechtenstein/eu_27_hdv.csv?token=1796032699",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/malta/eu_27_hdv.csv?token=1796032708",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_hdv_infrastructure.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_hydrogen_infrastructure.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_hydrogen_vehicles_per_station.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_natural_gas_infrastructure.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_natural_gas_vehicles_per_station.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/countries_overview_of_recharging_stations.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_overview_of_af_buses_m2_m3.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_overview_of_af_passenger_cars_and_vans_m1_n2.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_overview_of_af_trucks_n2_n3.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/fleet_percentage_of_passenger_car_and_van_total_fleet_m1_n1.csv?token=1796021300",
+      "https://alternative-fuels-observatory.ec.europa.eu/sites/default/files/csv/other-graphs/market_share_of_new_af_passenger_car_and_van_registrations_m1_n1.csv?token=1796021300"
+    ]
+  },
+  "kinds": {
+    "html": 28,
+    "pdf": 1,
+    "xlsx": 3
+  },
+  "manifest_sha256": "80eac9833d5a3eabc3c514dea0d266b5ca987d37621740e4a2ca32ae2eb27b54",
+  "power_q1_2024": {
+    "header": [
+      "Country",
+      "Recharging Power / Recharging Point",
+      "Recharging Power / Total Light Duty PEV fleet",
+      "Total Recharging Power Output (kW)",
+      "Recharging Points",
+      "Light Duty PEV Fleet"
+    ],
+    "page_sha256": "ca1e4f616862c0c26ecb76ce5c4baf60036d7271d76695f07d256e927bf10fe2",
+    "ratio_checks": [
+      {
+        "country": "Austria",
+        "fleet_ratio_residual": "-0.000696993193762384767812527",
+        "point_ratio_residual": "0.00164550670943839515655356"
+      },
+      {
+        "country": "Belgium",
+        "fleet_ratio_residual": "0.003517328190549496813756238",
+        "point_ratio_residual": "0.00278071296419920273131282"
+      },
+      {
+        "country": "Bulgaria",
+        "fleet_ratio_residual": "0.00107710417892878163625662",
+        "point_ratio_residual": "0.00266907123534715960324617"
+      },
+      {
+        "country": "Croatia",
+        "fleet_ratio_residual": "0.004296686416502084704849682",
+        "point_ratio_residual": "0.00468795355587808417997097"
+      },
+      {
+        "country": "Cyprus",
+        "fleet_ratio_residual": "0.000737622094981475244189963",
+        "point_ratio_residual": "0.00311827956989247311827957"
+      },
+      {
+        "country": "Czech Republic",
+        "fleet_ratio_residual": "0.004893691181596375043569188",
+        "point_ratio_residual": "-0.00294358135731807031888798"
+      },
+      {
+        "country": "Denmark",
+        "fleet_ratio_residual": "-0.002351846021163876302208107",
+        "point_ratio_residual": "0.00265332247177935528918887"
+      },
+      {
+        "country": "Estonia",
+        "fleet_ratio_residual": "-0.003725992317541613316261204",
+        "point_ratio_residual": "-0.00071428571428571428571429"
+      },
+      {
+        "country": "Finland",
+        "fleet_ratio_residual": "-0.003436309186242028077087624",
+        "point_ratio_residual": "0.00164359996872312143248104"
+      },
+      {
+        "country": "France",
+        "fleet_ratio_residual": "0.002113158390614375015361424",
+        "point_ratio_residual": "0.00166784286050341096212656"
+      },
+      {
+        "country": "Germany",
+        "fleet_ratio_residual": "-0.002550948385519157086644847",
+        "point_ratio_residual": "0.00297367536001467575748311"
+      },
+      {
+        "country": "Greece",
+        "fleet_ratio_residual": "0.000090042372881355932203390",
+        "point_ratio_residual": "-0.00243673851921274601686973"
+      },
+      {
+        "country": "Hungary",
+        "fleet_ratio_residual": "0.001926266017953813472212705",
+        "point_ratio_residual": "-0.00095905776780706674144700"
+      },
+      {
+        "country": "Iceland",
+        "fleet_ratio_residual": "0.002234663249131563859566288",
+        "point_ratio_residual": "0.00429082240762812872467223"
+      },
+      {
+        "country": "Ireland",
+        "fleet_ratio_residual": "-0.0042496583728459146895090657",
+        "point_ratio_residual": "-0.00328877005347593582887701"
+      },
+      {
+        "country": "Italy",
+        "fleet_ratio_residual": "-0.002570203427785285832580970",
+        "point_ratio_residual": "0.00394494586868936955592068"
+      },
+      {
+        "country": "Latvia",
+        "fleet_ratio_residual": "-0.001906932872189907247288162",
+        "point_ratio_residual": "0.00406876790830945558739255"
+      },
+      {
+        "country": "Lichtenstein",
+        "fleet_ratio_residual": "0.003043478260869565217391304",
+        "point_ratio_residual": "-0.00452830188679245283018868"
+      },
+      {
+        "country": "Lithuania",
+        "fleet_ratio_residual": "0.000134547091482018706547292",
+        "point_ratio_residual": "-0.00056777157860190351165080"
+      },
+      {
+        "country": "Luxembourg",
+        "fleet_ratio_residual": "-0.002576993507574496420842351",
+        "point_ratio_residual": "-0.00098921706516643225503985"
+      },
+      {
+        "country": "Malta",
+        "fleet_ratio_residual": "-0.0024694708276797829036635007",
+        "point_ratio_residual": "0.00435643564356435643564356"
+      },
+      {
+        "country": "Netherlands",
+        "fleet_ratio_residual": "0.003617256565630436329067263",
+        "point_ratio_residual": "-0.00182292713608569631498064"
+      },
+      {
+        "country": "Norway",
+        "fleet_ratio_residual": "-0.001512544187618347718336454",
+        "point_ratio_residual": "0.00021392454297938545313108"
+      },
+      {
+        "country": "Poland",
+        "fleet_ratio_residual": "0.000530731931355490589201650",
+        "point_ratio_residual": "0.00428786283651676943901339"
+      },
+      {
+        "country": "Portugal",
+        "fleet_ratio_residual": "-0.002499895413534883072331999",
+        "point_ratio_residual": "-0.00398302281997574688567964"
+      },
+      {
+        "country": "Romania",
+        "fleet_ratio_residual": "-0.002149007862223886184949457",
+        "point_ratio_residual": "0.00451336192675684592543715"
+      },
+      {
+        "country": "Slovakia",
+        "fleet_ratio_residual": "-0.001517916091471100174059180",
+        "point_ratio_residual": "-0.00288425047438330170777989"
+      },
+      {
+        "country": "Slovenia",
+        "fleet_ratio_residual": "-0.003870967741935483870967742",
+        "point_ratio_residual": "0.00311475409836065573770492"
+      },
+      {
+        "country": "Spain",
+        "fleet_ratio_residual": "0.003417960979015175369864552",
+        "point_ratio_residual": "0.00229977316349677194206945"
+      },
+      {
+        "country": "Sweden",
+        "fleet_ratio_residual": "0.002831887464422196973021825",
+        "point_ratio_residual": "-0.00364878904716828665758548"
+      },
+      {
+        "country": "Switzerland",
+        "fleet_ratio_residual": "-0.000885004835314864326753513",
+        "point_ratio_residual": "0.00441320960698689956331878"
+      },
+      {
+        "country": "Turkey",
+        "fleet_ratio_residual": "-0.004531755439914809829016897",
+        "point_ratio_residual": "-0.00152575697994494691309477"
+      },
+      {
+        "country": "United Kingdom",
+        "fleet_ratio_residual": "-0.004745637660382338298012729",
+        "point_ratio_residual": "-0.00316168047526440578629086"
+      }
+    ],
+    "ratio_checks_count": 66,
+    "ratio_within_0_005": 66,
+    "rows": [
+      [
+        "Austria",
+        "30,74",
+        "2,93",
+        "680332",
+        "22133",
+        "232140"
+      ],
+      [
+        "Belgium",
+        "27,51",
+        "3,07",
+        "1442176",
+        "52429",
+        "470303"
+      ],
+      [
+        "Bulgaria",
+        "50,44",
+        "13,17",
+        "111870",
+        "2218",
+        "8495"
+      ],
+      [
+        "Croatia",
+        "42,57",
+        "6,44",
+        "58655",
+        "1378",
+        "9114"
+      ],
+      [
+        "Cyprus",
+        "20,03",
+        "2,51",
+        "7450",
+        "372",
+        "2969"
+      ],
+      [
+        "Czech Republic",
+        "39,30",
+        "5,16",
+        "192270",
+        "4892",
+        "37297"
+      ],
+      [
+        "Denmark",
+        "34,60",
+        "3,05",
+        "891885",
+        "25779",
+        "292196"
+      ],
+      [
+        "Estonia",
+        "51,81",
+        "4,64",
+        "29014",
+        "560",
+        "6248"
+      ],
+      [
+        "Finland",
+        "42,18",
+        "2,68",
+        "539419",
+        "12789",
+        "201018"
+      ],
+      [
+        "France",
+        "30,39",
+        "2,27",
+        "3875424",
+        "127530",
+        "1708826"
+      ],
+      [
+        "Germany",
+        "40,68",
+        "2,05",
+        "5321694",
+        "130828",
+        "2592722"
+      ],
+      [
+        "Greece",
+        "26,45",
+        "2,99",
+        "112899",
+        "4268",
+        "37760"
+      ],
+      [
+        "Hungary",
+        "34,13",
+        "1,67",
+        "121711",
+        "3566",
+        "72965"
+      ],
+      [
+        "Iceland",
+        "39,90",
+        "2,26",
+        "66945",
+        "1678",
+        "29651"
+      ],
+      [
+        "Ireland",
+        "36,23",
+        "0,99",
+        "108410",
+        "2992",
+        "109037"
+      ],
+      [
+        "Italy",
+        "33,63",
+        "2,79",
+        "1493972",
+        "44429",
+        "534981"
+      ],
+      [
+        "Latvia",
+        "42,58",
+        "4,67",
+        "29718",
+        "698",
+        "6361"
+      ],
+      [
+        "Lichtenstein",
+        "36,42",
+        "5,09",
+        "3861",
+        "106",
+        "759"
+      ],
+      [
+        "Lithuania",
+        "28,41",
+        "4,33",
+        "86567",
+        "3047",
+        "19993"
+      ],
+      [
+        "Luxembourg",
+        "36,33",
+        "1,61",
+        "77494",
+        "2133",
+        "48056"
+      ],
+      [
+        "Malta",
+        "11,44",
+        "0,14",
+        "1155",
+        "101",
+        "8107"
+      ],
+      [
+        "Netherlands",
+        "18,73",
+        "3,74",
+        "2888803",
+        "154219",
+        "773155"
+      ],
+      [
+        "Norway",
+        "59,15",
+        "1,63",
+        "1520741",
+        "25710",
+        "932105"
+      ],
+      [
+        "Poland",
+        "38,99",
+        "2,29",
+        "259216",
+        "6649",
+        "113221"
+      ],
+      [
+        "Portugal",
+        "33,97",
+        "1,43",
+        "308178",
+        "9071",
+        "215133"
+      ],
+      [
+        "Romania",
+        "44,28",
+        "2,51",
+        "134199",
+        "3031",
+        "53420"
+      ],
+      [
+        "Slovakia",
+        "38,64",
+        "6,11",
+        "101824",
+        "2635",
+        "16661"
+      ],
+      [
+        "Slovenia",
+        "37,79",
+        "4,16",
+        "64540",
+        "1708",
+        "15500"
+      ],
+      [
+        "Spain",
+        "33,98",
+        "2,38",
+        "973631",
+        "28655",
+        "409677"
+      ],
+      [
+        "Sweden",
+        "30,92",
+        "2,18",
+        "1339396",
+        "43313",
+        "615201"
+      ],
+      [
+        "Switzerland",
+        "33,03",
+        "1,72",
+        "484023",
+        "14656",
+        "281264"
+      ],
+      [
+        "Turkey",
+        "43,59",
+        "4,45",
+        "443413",
+        "10172",
+        "99542"
+      ],
+      [
+        "United Kingdom",
+        "27,86",
+        "1,25",
+        "2091799",
+        "75074",
+        "1667110"
+      ]
+    ]
+  },
+  "scope": "Source inventory and comparisons only; no new S09, PDF not profiled, HTML prose and other chart configurations not fully mapped.",
+  "stop": [
+    {
+      "error": "HTTP 429; stop, Retry-After=0.000",
+      "stage": "stop"
+    }
+  ],
+  "target_inline": {
+    "chart_index": 1,
+    "comparison": [
+      {
+        "actual_kw_as_reported": "1516312",
+        "country": "Austria",
+        "fleet_formula_kw": "471003.5",
+        "formula_minus_reported_kw": "-76882.9",
+        "target_kw_as_reported": "547886.4"
+      },
+      {
+        "actual_kw_as_reported": "3314368",
+        "country": "Belgium",
+        "fleet_formula_kw": "968501.5",
+        "formula_minus_reported_kw": "-110065.8",
+        "target_kw_as_reported": "1078567.3"
+      },
+      {
+        "actual_kw_as_reported": "229119",
+        "country": "Bulgaria",
+        "fleet_formula_kw": "35945.0",
+        "formula_minus_reported_kw": "-4759.8",
+        "target_kw_as_reported": "40704.8"
+      },
+      {
+        "actual_kw_as_reported": "156012",
+        "country": "Croatia",
+        "fleet_formula_kw": "30048.4",
+        "formula_minus_reported_kw": "-5474.6",
+        "target_kw_as_reported": "35523"
+      },
+      {
+        "actual_kw_as_reported": "13837",
+        "country": "Cyprus",
+        "fleet_formula_kw": "7430.7",
+        "formula_minus_reported_kw": "-3702.8",
+        "target_kw_as_reported": "11133.5"
+      },
+      {
+        "actual_kw_as_reported": "398425",
+        "country": "Czech Republic",
+        "fleet_formula_kw": "117981.0",
+        "formula_minus_reported_kw": "3275.7",
+        "target_kw_as_reported": "114705.3"
+      },
+      {
+        "actual_kw_as_reported": "2414473",
+        "country": "Denmark",
+        "fleet_formula_kw": "906351.7",
+        "formula_minus_reported_kw": "-171218.1",
+        "target_kw_as_reported": "1077569.8"
+      },
+      {
+        "actual_kw_as_reported": "139551",
+        "country": "Estonia",
+        "fleet_formula_kw": "21478.3",
+        "formula_minus_reported_kw": "-4213.0",
+        "target_kw_as_reported": "25691.3"
+      },
+      {
+        "actual_kw_as_reported": "990308",
+        "country": "Finland",
+        "fleet_formula_kw": "392414.9",
+        "formula_minus_reported_kw": "-47637.3",
+        "target_kw_as_reported": "440052.2"
+      },
+      {
+        "actual_kw_as_reported": "7371017",
+        "country": "France",
+        "fleet_formula_kw": "3054117.7",
+        "formula_minus_reported_kw": "-362193.5",
+        "target_kw_as_reported": "3416311.2"
+      },
+      {
+        "actual_kw_as_reported": "11366976",
+        "country": "Germany",
+        "fleet_formula_kw": "4228806.9",
+        "formula_minus_reported_kw": "-480155.5",
+        "target_kw_as_reported": "4708962.4"
+      },
+      {
+        "actual_kw_as_reported": "277867",
+        "country": "Greece",
+        "fleet_formula_kw": "80894.9",
+        "formula_minus_reported_kw": "-13684.6",
+        "target_kw_as_reported": "94579.5"
+      },
+      {
+        "actual_kw_as_reported": "251103",
+        "country": "Hungary",
+        "fleet_formula_kw": "149170.9",
+        "formula_minus_reported_kw": "-16993.2",
+        "target_kw_as_reported": "166164.1"
+      },
+      {
+        "actual_kw_as_reported": "240854",
+        "country": "Ireland",
+        "fleet_formula_kw": "209594.6",
+        "formula_minus_reported_kw": "-54916.3",
+        "target_kw_as_reported": "264510.9"
+      },
+      {
+        "actual_kw_as_reported": "2904106",
+        "country": "Italy",
+        "fleet_formula_kw": "901212.8",
+        "formula_minus_reported_kw": "-146068.1",
+        "target_kw_as_reported": "1047280.9"
+      },
+      {
+        "actual_kw_as_reported": "158237",
+        "country": "Latvia",
+        "fleet_formula_kw": "18957.0",
+        "formula_minus_reported_kw": "-3520.1",
+        "target_kw_as_reported": "22477.1"
+      },
+      {
+        "actual_kw_as_reported": "277484",
+        "country": "Lithuania",
+        "fleet_formula_kw": "42797.9",
+        "formula_minus_reported_kw": "-23869.0",
+        "target_kw_as_reported": "66666.9"
+      },
+      {
+        "actual_kw_as_reported": "176498",
+        "country": "Luxembourg",
+        "fleet_formula_kw": "70385.1",
+        "formula_minus_reported_kw": "-9585.1",
+        "target_kw_as_reported": "79970.2"
+      },
+      {
+        "actual_kw_as_reported": "1811",
+        "country": "Malta",
+        "fleet_formula_kw": "18347.8",
+        "formula_minus_reported_kw": "-3294.0",
+        "target_kw_as_reported": "21641.8"
+      },
+      {
+        "actual_kw_as_reported": "4522577",
+        "country": "Netherlands",
+        "fleet_formula_kw": "1433743.0",
+        "formula_minus_reported_kw": "-190636.8",
+        "target_kw_as_reported": "1624379.8"
+      },
+      {
+        "actual_kw_as_reported": "801313",
+        "country": "Poland",
+        "fleet_formula_kw": "247866.9",
+        "formula_minus_reported_kw": "-104485.8",
+        "target_kw_as_reported": "352352.7"
+      },
+      {
+        "actual_kw_as_reported": "797218",
+        "country": "Portugal",
+        "fleet_formula_kw": "494979.7",
+        "formula_minus_reported_kw": "-75362.3",
+        "target_kw_as_reported": "570342"
+      },
+      {
+        "actual_kw_as_reported": "607270",
+        "country": "Romania",
+        "fleet_formula_kw": "101808.1",
+        "formula_minus_reported_kw": "-12085.6",
+        "target_kw_as_reported": "113893.7"
+      },
+      {
+        "actual_kw_as_reported": "247639",
+        "country": "Slovakia",
+        "fleet_formula_kw": "40012.5",
+        "formula_minus_reported_kw": "-15646.3",
+        "target_kw_as_reported": "55658.8"
+      },
+      {
+        "actual_kw_as_reported": "111725",
+        "country": "Slovenia",
+        "fleet_formula_kw": "38156.0",
+        "formula_minus_reported_kw": "-11877.8",
+        "target_kw_as_reported": "50033.8"
+      },
+      {
+        "actual_kw_as_reported": "1987448",
+        "country": "Spain",
+        "fleet_formula_kw": "771559.5",
+        "formula_minus_reported_kw": "-138490.3",
+        "target_kw_as_reported": "910049.8"
+      },
+      {
+        "actual_kw_as_reported": "2777472",
+        "country": "Sweden",
+        "fleet_formula_kw": "957276.6",
+        "formula_minus_reported_kw": "-122522.8",
+        "target_kw_as_reported": "1079799.4"
+      }
+    ],
+    "countries": 27,
+    "formula_complete_pairs": 27,
+    "formula_exact_matches": 0,
+    "interpretation": "reported target and actual values are distinct; discrepancy in fleet-based formula unresolved",
+    "page_sha256": "809ec2bbb2d2bb82fa45c40e55700169fe86b2ad7827ab2322a9a7a0949e9563",
+    "reference_fleet": "Q1 2026",
+    "reference_infrastructure": "May 2026"
+  },
+  "verified_objects": 32,
+  "workbooks": {
+    "afir": {
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden"
+      ],
+      "duplicate_keys": 0,
+      "headers": {
+        "A": "Country",
+        "B": "AC/DC",
+        "C": "Category",
+        "D": "Year",
+        "E": "Total Recharging Points"
+      },
+      "italy_class_sum": {
+        "2020": "11564",
+        "2021": "21365",
+        "2022": "30855",
+        "2023": "41113",
+        "2024": "58189",
+        "2025": "70039",
+        "2026": "78134"
+      },
+      "missing_positions": 0,
+      "numeric_zero": 0,
+      "physical_cells_including_header": 6150,
+      "power_classes": [
+        "Fast AC recharging point, triple-phase (P > 22kW)",
+        "Fast DC recharging point (50kW ≤ P <150kW)",
+        "Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW)",
+        "Level 2 - Ultra-fast DC recharging point (P ≥ 350kW)",
+        "Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",
+        "Slow AC recharging point, single-phase (P < 7.4kW)",
+        "Slow DC recharging point (P < 50kW)"
+      ],
+      "rows": 1229,
+      "sha256": "65b914a0ea07315bb4f40a826b94012d1a67db521128aa4101be9c154ef8b73f",
+      "sheet": "Recharging points per power lev",
+      "styles": {
+        "default": 6150
+      },
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/system/files/documents/2026-06/Recharging%20points%20per%20power%20level%20%28AFIR%29%20dataset%20%282020%20-%20May%202026%29.xlsx",
+      "year_rows": {
+        "2020": 157,
+        "2021": 170,
+        "2022": 173,
+        "2023": 180,
+        "2024": 183,
+        "2025": 183,
+        "2026": 183
+      }
+    },
+    "fleet": {
+      "classes": [
+        "M1",
+        "M2&M3",
+        "N1",
+        "N2&N3"
+      ],
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden"
+      ],
+      "drivetrains": [
+        "BEV",
+        "PHEV"
+      ],
+      "duplicate_keys": 0,
+      "headers": {
+        "A": "Country",
+        "B": "Category",
+        "C": "Total AF Fleet",
+        "D": "Percentage AF of Total Fleet",
+        "E": "Year",
+        "F": "Drive Train"
+      },
+      "missing_positions": 271,
+      "physical_cells_including_header": 12617,
+      "rows": 2147,
+      "sha256": "15ec77f89aa096b8d49a4f0cf5967c88dbfb4fc0fa51af4377d1d495b7640e3e",
+      "share_missing": 271,
+      "share_native_representation": "fraction; style 1; preserve original numeric token, no imputation",
+      "share_zero": 288,
+      "sheet": "data",
+      "styles": {
+        "1": 1876,
+        "default": 10741
+      },
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/system/files/documents/2026-05/AF%20fleet%20and%20AF%20share%201.xlsx",
+      "year_rows": {
+        "2008": 14,
+        "2009": 16,
+        "2010": 25,
+        "2011": 38,
+        "2012": 65,
+        "2013": 79,
+        "2014": 92,
+        "2015": 105,
+        "2016": 115,
+        "2017": 128,
+        "2018": 131,
+        "2019": 138,
+        "2020": 151,
+        "2021": 160,
+        "2022": 167,
+        "2023": 171,
+        "2024": 175,
+        "2025": 180,
+        "2026": 197
+      }
+    },
+    "hdv": {
+      "countries": [
+        "Austria",
+        "Belgium",
+        "Czech Republic",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Iceland",
+        "Italy",
+        "Lithuania",
+        "Netherlands",
+        "Norway",
+        "Poland",
+        "Romania",
+        "Slovakia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Turkey",
+        "United Kingdom"
+      ],
+      "duplicate_keys": 0,
+      "headers": {
+        "A": "Member State",
+        "B": "Recharging pool type",
+        "C": "Recharging Pools",
+        "D": "Recharging Points",
+        "E": "Recharging Stations"
+      },
+      "italy": {
+        "C": "4",
+        "D": "32",
+        "E": "17"
+      },
+      "missing_positions": 0,
+      "physical_cells_including_header": 170,
+      "rows": 33,
+      "sha256": "ae10c9baf058d1eeec0f3b8536329c96125beaa78f44621e7fe1057bb2e7f060",
+      "sheet": "Aggregated data",
+      "styles": {
+        "1": 5,
+        "2": 99,
+        "default": 66
+      },
+      "totals": {
+        "C": "373",
+        "D": "2405",
+        "E": "1225"
+      },
+      "url": "https://alternative-fuels-observatory.ec.europa.eu/system/files/documents/2026-05/EAFO_April_2026_HDV%20Recharging%20Infrastructure.xlsx"
+    }
+  }
+}
