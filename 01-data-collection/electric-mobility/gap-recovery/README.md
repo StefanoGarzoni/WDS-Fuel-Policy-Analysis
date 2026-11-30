@@ -5,7 +5,7 @@
 | Order | Dataset | Known recovery targets (not yet claimed recovered) |
 | ---: | --- | --- |
 | 1 | [EAFO](../charging-infrastructure/README.md) | 25 CSV links with repeated 404; source-native chart endpoints; EU aggregate configurations; HDV and other unresolved exports. |
-| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 22 unused PDFs, unknown publication dates, additional pertinent tables. |
+| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 12 unused PDFs, 25 unknown contributor dates, 15/43 textless pages requiring originals, additional pertinent tables. |
 | 3 | [Motus-E](../motus-e-charging/README.md) | Two 404 links, public 2023 summary vs restricted full reports, remaining quantitative territorial tables and figures. |
 | 4 | [MIMIT charging](../public-charging-costs/README.md) | 36 intermediate raster price charts, four raster cost charts, earlier/unindexed reports, official machine-readable data. |
 | 5 | [Eurostat electricity](../electricity-prices/README.md) | Historical annex reconciliation and non-equivalent tariff definitions. |
@@ -47,4 +47,6 @@ UNRAE R4 candidate: [regional and CO2 review](../italy-registrations/gap-recover
 
 **UNRAE R4 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R4.md). 1,635 added, 53,320 combined, 211 contributors. Full regression and fresh owner Release retrieval PASS; 12 unused PDFs, 25 unknown dates, nine months/21 hints and further extraction open. No new DDL.
 
-UNRAE R5 candidate: [province/brand, non-passenger fuel and CO2 review](../italy-registrations/gap-recovery/R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md), 5,198 added positions, nine existing snapshots, expected 58,518 total. 80 revision groups, 412 blanks/five dashes, protocol/vehicle/population boundaries retained. 28 textless pages screened, 15 originals still needed. Real SQL pending, no new DDL or closure.
+UNRAE R5 candidate: [province/brand, non-passenger fuel and CO2 review](../italy-registrations/gap-recovery/R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md), 5,198 added positions, nine existing snapshots, expected 58,518 total. 80 revision groups, 412 blanks/five dashes, protocol/vehicle/population boundaries retained. 28 textless pages screened, 15 originals still needed. At candidate freeze real SQL was pending; no new DDL or closure.
+
+**UNRAE R5 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R5.md). 5,198 added, 58,518 combined, 211 contributors. Independent original replay twice and three export hashes PASS; real SQL full regression PASS. 12 unused PDFs, 25 unknown dates, nine months/21 hints and further extraction open; 15/43 textless pages require baseline bytes, 28 screened by topic only. No new DDL or category closure.

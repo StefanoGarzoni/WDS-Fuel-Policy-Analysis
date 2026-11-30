@@ -1,6 +1,6 @@
 # UNRAE R5 — province/brand, vehicle fuel and CO2 series
 
-**S06 selected normalization candidate, 2026-11-30; real SQL pending.** [R4 S09](CERTIFICATION_R4.md) · [Frozen contract](recovery_20261130/r5_contract.json).
+**Historical S06 candidate, 2026-11-30; subsequently certified for the selected scope.** [R5 S09](CERTIFICATION_R5.md). [R4 S09](CERTIFICATION_R4.md) · [Frozen contract](recovery_20261130/r5_contract.json).
 
 ## Native source selection
 
@@ -22,7 +22,7 @@ CO2: 86 printed values, no chart-height estimates. Passenger 2008–2025; commer
 
 ## QA and integration
 
-4,781 numeric, 412 blank, five dash. Every nonblank coordinate/token independently read back through sorted native word extraction. Two complete replays identical for all three exports. Local R3/R4/R5 7,763 physical positions, 12 snapshot identities, no collisions; width, date, decimal and cell-state checks against 035 passed. Existing 035/036 and provenance reused. Expected combined 58,518 positions, 211 report snapshots, 464 original monthly view rows unchanged; R5 snapshot export header-only. Runner calls frozen R4 preflight, loads baseline, R3, R4, R5 separately, exact readback twice and zero repeat inserts including no R5 snapshot inserts, 40 SQL MIT column aggregates and national total, lineage, negative count rollback, 40 Ember and 80 MASE pairs. Owner real SQL and repository-baseline preflight pending; full base PDF replay remains final audit work. Handoff downloads exact private Release; no re-upload of originals.
+4,781 numeric, 412 blank, five dash. Every nonblank coordinate/token independently read back through sorted native word extraction. Two complete replays identical for all three exports. Local R3/R4/R5 7,763 physical positions, 12 snapshot identities, no collisions; width, date, decimal and cell-state checks against 035 passed. Existing 035/036 and provenance reused. Expected combined 58,518 positions, 211 report snapshots, 464 original monthly view rows unchanged; R5 snapshot export header-only. Runner calls frozen R4 preflight, loads baseline, R3, R4, R5 separately, exact readback twice and zero repeat inserts including no R5 snapshot inserts, 40 SQL MIT column aggregates and national total, lineage, negative count rollback, 40 Ember and 80 MASE pairs. At candidate freeze owner real SQL and repository-baseline preflight were pending; both subsequently passed (see R5 S09); full base PDF replay remains final audit work. Handoff downloads exact private Release; no re-upload of originals.
 
 ## Residual material disposition
 

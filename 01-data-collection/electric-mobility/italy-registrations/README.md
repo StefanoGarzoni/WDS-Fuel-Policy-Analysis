@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready (2026-11-26), defined national-registration table scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
+**S09 · Analysis Ready (2026-11-30), defined national-registration and selected R3–R5 scopes.** [Base certificate](CERTIFICATION.md) · [Latest additive certificate](gap-recovery/CERTIFICATION_R5.md) · [SQL evidence](processed/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
 
 ## Sources and coverage
 
@@ -12,7 +12,7 @@
 | [Annual summaries](https://www.unrae.it/pubblicazioni/sintesi-statistica) | 18 vintages, national monthly totals and annual powertrain counts/shares 2000–2025 |
 | Historical national market tables | 18 vintages, 1928–2025; grouped missing interval 1943–1945 |
 
-[Official historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) · [Acquisition history](ACQUISITION_REVIEW.md). Four owner-acquired original ZIPs (221 PDFs, 3,715 pages) pinned by SHA-256; 199 PDFs/326 pages contribute selected tables. 22 unused PDFs screened and classified as complementary; not a certificate of all UNRAE tables. Nine pre-index powertrain observation months remain missing in 2010–2012; publication dates unknown for 22 used PDFs. [Scope, limitations and recovery](gap-recovery/README.md).
+[Official historical archive](https://www.unrae.it/pubblicazioni/sintesi-statistica/5108/dati-storici) · [Acquisition history](ACQUISITION_REVIEW.md). Baseline: four owner-acquired original ZIPs (221 PDFs, 3,715 pages) pinned by SHA-256; 199 PDFs/326 pages contribute selected tables. 22 unused PDFs screened and classified as complementary; not a certificate of all UNRAE tables. Nine pre-index powertrain observation months remain missing in 2010–2012; publication dates unknown for 22 used PDFs. [Scope, limitations and recovery](gap-recovery/README.md).
 
 ## Reproduction and files
 
@@ -30,7 +30,7 @@ From repository root, use Python 3.11 virtual environment and requirements; run 
 
 Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` and `wds.source_snapshots` reused. [035 source cells and report metadata](../../database/schema/035_unrae_registration_observations.sql), [036 exact-label view](../../database/schema/036_unrae_registration_views.sql), [ER](../../database/ER.md), [registry](../../database/source_catalog.csv).
 
-50,755 printed cell positions (49,541 numeric, 469 dash, 744 blank, 1 source error), 199 PDF metadata rows. Grain preserves PDF/page/table/row/column, metric, scope, time, original tokens and quality flags; no arbitrary correction, no collapsing revisions or overlapping categories. 464 view rows: restricted exact-label mapping only, not all earlier BEV/PHEV observations. 40 monthly Ember matches and 80 MASE retrospective pairs (certified CSVs in temporary SQL tables). Use report publication date for as-of analysis; unknown dates are not valid prospective evidence. Use compatible denominators and explicit vintage selection. Additional Book chart values, channel/model/territorial tables and other provider publications outside the selected national tables are not certified.
+50,755 printed cell positions (49,541 numeric, 469 dash, 744 blank, 1 source error), 199 PDF metadata rows. Grain preserves PDF/page/table/row/column, metric, scope, time, original tokens and quality flags; no arbitrary correction, no collapsing revisions or overlapping categories. 464 view rows: restricted exact-label mapping only, not all earlier BEV/PHEV observations. 40 monthly Ember matches and 80 MASE retrospective pairs (certified CSVs in temporary SQL tables). Use report publication date for as-of analysis; unknown dates are not valid prospective evidence. Use compatible denominators and explicit vintage selection. Additional selected Book/chart and territorial tables are certified in R3–R5; unselected material is not certified.
 
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 6/6 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
@@ -38,6 +38,6 @@ Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` 
 
 **R3 S09 checkpoint (2026-11-30):** 50,755 original + 930 R3 cells = 51,685, 206 source PDFs, 223 acquired PDFs. [Additive certificate](gap-recovery/CERTIFICATION_R3.md) · [Review archive Release manifest](gap-recovery/recovery_20261130/r3/github_review_archive_manifest.json). Real SQL passed with no schema change, original 464 monthly view rows unchanged. 24 contributing PDFs with unknown dates (22 base, two Pocket). 17 unused PDFs, nine monthly gaps and 21 publication hints remain open; further supplementary extraction pending.
 
-**Current S09 scope (2026-11-30):** 53,320 physical cells (50,755 base + 930 R3 + 1,635 R4), 211 contributing PDFs / 223 acquired. [R4 certificate](gap-recovery/CERTIFICATION_R4.md). Real SQL and 464-row view regression PASS; no new schema. 12 unused PDFs, 25 unverified contributing publication dates, nine monthly gaps and 21 publication hints remain open.
+**R4 S09 checkpoint (2026-11-30):** 53,320 physical cells (50,755 base + 930 R3 + 1,635 R4), 211 contributing PDFs / 223 acquired. [R4 certificate](gap-recovery/CERTIFICATION_R4.md). Real SQL and 464-row view regression PASS; no new schema. 12 unused PDFs, 25 unverified contributing publication dates, nine monthly gaps and 21 publication hints remain open.
 
-**R5 selected candidate:** [province-brand, vehicle fuel and CO2 review](gap-recovery/R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md). 5,198 additional positions from nine existing snapshots, expected 58,518/211; no schema change. 107 provinces × 40 columns including national total row, separate commercial/industrial fuel and protocol-specific CO2 values. Current S09 remains 53,320 pending real SQL.
+**Current S09 scope (2026-11-30):** 58,518 physical cells (50,755 base + 930 R3 + 1,635 R4 + 5,198 R5), 211 contributing PDFs / 223 acquired, 3,719 pages acquired. [R5 certificate and replay commands](gap-recovery/CERTIFICATION_R5.md) · [SQL proof](gap-recovery/recovery_20261130/r5/sql_integration_evidence.json). 4,320 MIT owner-residence/brand + 792 commercial/industrial fuel + 86 printed CO2 positions; nine reused snapshots, no schema change, full 464-row view regression PASS. 12 unused PDFs, 25 unknown contributing dates, nine monthly gaps and 21 publication hints remain open; 15/43 textless pages require base originals, 28 screened by topic only.

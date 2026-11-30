@@ -16,7 +16,7 @@
 - [Legacy probe](../recover_unrae_legacy.py): 83 attempts, 14/35 reports recovered. 21 publication hints unresolved; no proof of nonexistence. Comparison columns and indexed reports provide numeric observations for 26/35 months in Jan 2010–Nov 2012. Nine actual powertrain observation gaps: 2010-01, 2010-02, 2010-06, 2010-08, 2010-09, 2011-01, 2011-07, 2011-09, 2011-11. A further targeted web search for early missing reports found no new verified original URL. Annual summaries supply national total monthly counts from 2000, not powertrain-specific monthly counts. Earlier periods remain unverified; 1943–1945 grouped historical missing interval preserved.
 - Scripts stay at their original source-directory paths so existing imports and replay commands remain valid; this workspace links them rather than duplicating code.
 
-## Remaining source scope
+## Baseline remaining source scope
 
 22 unused PDFs (1,178 pages) screened by attachment filename and PDF text. See [inventory](supplementary_inventory.json) for hashes (unique 12-character prefixes within this corpus) and document families. Sixteen Book PDFs include overlapping annual series and additional charts/breakdowns (some image-only pages); four press reports contain context and selected counts; one finance release is outside national registration count scope; one combined October 2026 report contains market tables and model rankings, with the monthly totals already reconciled to the separately selected table. Not proof of exact duplicates or exhaustive extraction. Supplemental revisions/charts, finance, channel/model/geography, other vehicles, and undiscovered pre-index originals remain an extension, not S09-certified facts. Do not add graph-read values as exact observations without separate provenance and validation. No extra original URL confirmed for the nine gaps during final review.
 
@@ -44,4 +44,8 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 
 ## R5 selected candidate — 2026-11-30
 
-[Review](R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md) · [Contract](recovery_20261130/r5_contract.json). 4,320 MIT province/brand + 792 vehicle fuel + 86 printed CO2 = 5,198 positions, nine reused snapshots, 412 blanks and five dashes. 437 percentage checks / 185 sums, 80 revision groups; two byte-identical replays, local R3/R4/R5 key checks PASS. 28 textless pages screened by topic, 15 require base archive bytes. Real SQL pending, 12 unused PDFs and historical gaps remain open.
+[Review](R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md) · [Contract](recovery_20261130/r5_contract.json). 4,320 MIT province/brand + 792 vehicle fuel + 86 printed CO2 = 5,198 positions, nine reused snapshots, 412 blanks and five dashes. 437 percentage checks / 185 sums, 80 revision groups; two byte-identical replays, local R3/R4/R5 key checks PASS. 28 textless pages screened by topic, 15 require base archive bytes. At candidate freeze, real SQL was pending; 12 unused PDFs and historical gaps remain open.
+
+## R5 additive S09 — 2026-11-30
+
+[Certificate](CERTIFICATION_R5.md) · [SQL proof](recovery_20261130/r5/sql_integration_evidence.json) · [Review](recovery_20261130/r5/s09_review.json). 5,198 added positions, 58,518 combined, 211 contributors / 223 acquired. Two independent original-archive replays, three exact export hashes, 11 artifact identities and joint SQL regression PASS. 437 share/change checks, 185 sums (120 partial), 80 revision groups; no new DDL. 12 unused PDFs, 25 unknown dates, nine monthly gaps, 21 publication hints and further extraction open. 28/43 textless pages screened by topic only; 15 need base originals. Full baseline replay and integrated database build/restore pending.

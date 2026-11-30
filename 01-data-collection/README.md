@@ -13,6 +13,8 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 | [Events, News & Geopolitics](events-and-news/README.md) | 6 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
 | **Total** | **45** | Each dataset has its own description and error register | |
 
+Current Category 3 recovery checkpoints are indexed in the [Electric Mobility recovery overview](electric-mobility/gap-recovery/README.md); additive certificates preserve earlier scopes without changing the dataset count.
+
 [Data collection reference notebook](resources/README.md) · [Python requirements](requirements.txt) · [Repository conventions](../CONTRIBUTING.md)
 
 ## Temporal acquisition and certification policy (updated 2026-11-22)
