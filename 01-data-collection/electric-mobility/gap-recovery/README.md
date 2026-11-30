@@ -26,3 +26,5 @@ EAFO R3 started: official HDV April 2026 XLSX, AFIR power-class 2020–May 2026 
 ## Documentation baseline — 2026-11-30
 
 Category 1 precedent reviewed: its recovery overview, central discrepancies, dated search/handoff/extraction reports and all 13 source-specific discrepancy ledgers. [Protocol](RECOVERY_PROTOCOL.md) replicates the evidence and additive certification model. [Central register](DISCREPANCIES.md) maps 32 grouped issues to the ten dataset ledgers, distinguishing acquisition/coverage, analytical limitations and resolved technical/integration issues. Baseline only; EAFO R3 still acquiring. No new data/SQL changes or status promotion.
+
+**EAFO R3 partial review:** [evidence](../charging-infrastructure/gap-recovery/HANDOFF_REVIEW_20261130_R3.md). 32 verified source objects, including three original workbooks, native actual/target power evidence and new discrepancy; R4 continuation and GitHub retention pending. No new certification.

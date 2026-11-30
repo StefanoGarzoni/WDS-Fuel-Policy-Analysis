@@ -71,3 +71,7 @@ All source-specific findings, including resolved parser, acquisition and SQL iss
 | Ember | [Discrepancies](../ev-registrations/DISCREPANCIES.md) |
 
 No issue is removed merely because a replacement source or additional observation was acquired. Record exact recovered/remaining counts and status transitions, with evidence, in each dated recovery report. Final category audit must reconcile this register with all source-specific ledgers; these 32 grouped entries are a baseline, not a final exhaustive issue count.
+
+## R3 status transition — 2026-11-30
+
+C3-GAP-01/02: 20 same-path new declared URLs and 22 alternative routes identified; 0 attempted before HTTP 429, no original old URL closed. C3-GAP-03: new dated EU27 inline actual/target chart and Q1 2024 actual-power table acquired; workbook formula disagrees with all 27 target values, unresolved. C3-GAP-04: official workbook historical classes and dated publications acquired, not yet normalized. See [EAFO R3 review](../charging-infrastructure/gap-recovery/HANDOFF_REVIEW_20261130_R3.md) and dataset IDs EAFO-022–025. Partial acquisition only, no additive S09.

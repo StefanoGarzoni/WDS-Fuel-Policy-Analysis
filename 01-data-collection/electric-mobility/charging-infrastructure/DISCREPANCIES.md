@@ -30,3 +30,14 @@
 [Infrastructure](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure) · [FAQ](https://alternative-fuels-observatory.ec.europa.eu/general-information/frequently-asked-questions) · [HDV announcement](https://alternative-fuels-observatory.ec.europa.eu/general-information/news/new-public-hdv-recharging-infrastructure-data-now-live-eafo).
 
 **R3 open:** new official HDV and AFIR workbook links and Q1 2024 actual power table located; compare their native period/units/geography against R1/R2 only after acquisition. Do not use an alternative publication to fill missing original CSVs without proven equivalence. See [R3 recovery](gap-recovery/README.md).
+
+## R3 findings (2026-11-30)
+
+| ID | Evidence | Decision |
+| --- | --- | --- |
+| EAFO-022 | HTTP 429 stopped R3 after 32 objects; 42 newly declared CSV candidates not attempted and 13 HTML pages not acquired | Keep exact partial archive; bounded continuation, not repetitive full acquisition. Exact 25 historical CSV URLs remain unresolved. |
+| EAFO-023 | FAQ workbook April 2026 HDV: 21 countries, 373 pools / 2,405 points / 1,225 stations; 350 kW operational subset | Preserve pool, station, point and publication/grain; not replacement for all missing quarterly CSVs. |
+| EAFO-024 | New AFIR workbook 1,229 rows; Italy 2024/25 sums match frozen totals, latest 2026 May partial; fleet workbook 2,147 rows, 271 absent shares, 288 zero shares | Compare equivalent source keys and retain vintages, raw fraction and missingness. |
+| EAFO-025 | EU27 inline tracker explicitly reports 27 actual/27 target kW, fleet Q1 2026 and infra May 2026; 0/27 exact target matches to new workbook formula | Preserve both source values; no assumed scale or fleet reconciliation. Q1 2024 actual power table 66/66 ratio checks pass, separate vintage. |
+
+[Detailed handoff review](gap-recovery/HANDOFF_REVIEW_20261130_R3.md). New sources not yet normalized/SQL certified.
