@@ -46,3 +46,5 @@ UNRAE R3: [archive and selected extraction review](../italy-registrations/gap-re
 UNRAE R4 candidate: [regional and CO2 review](../italy-registrations/gap-recovery/R4_REGIONAL_CO2_EXTRACTION_20261130.md). 1,635 new selected positions, no schema change; 124 regional revision groups and one missing CO2/channel cell preserved. Real SQL pending. Further extraction and historical gaps remain open.
 
 **UNRAE R4 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R4.md). 1,635 added, 53,320 combined, 211 contributors. Full regression and fresh owner Release retrieval PASS; 12 unused PDFs, 25 unknown dates, nine months/21 hints and further extraction open. No new DDL.
+
+UNRAE R5 candidate: [province/brand, non-passenger fuel and CO2 review](../italy-registrations/gap-recovery/R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md), 5,198 added positions, nine existing snapshots, expected 58,518 total. 80 revision groups, 412 blanks/five dashes, protocol/vehicle/population boundaries retained. 28 textless pages screened, 15 originals still needed. Real SQL pending, no new DDL or closure.

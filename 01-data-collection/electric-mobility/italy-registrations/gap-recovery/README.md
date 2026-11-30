@@ -41,3 +41,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R4 additive S09 — 2026-11-30
 
 [Certificate](CERTIFICATION_R4.md) · [SQL proof](recovery_20261130/r4/sql_integration_evidence.json) · [Review](recovery_20261130/r4/s09_review.json). 1,635 added positions, 53,320 combined, 211 contributing PDFs / 223 acquired; 12 unused PDFs, 25 unknown dates. 719 percentage checks, 69 sum checks (three partial), 124 regional revision groups. Exact joint SQL regression PASS, fresh owner Release retrieval PASS. No new DDL. Nine monthly gaps, 21 hints, 43 textless pages and other complementary tables remain open.
+
+## R5 selected candidate — 2026-11-30
+
+[Review](R5_PROVINCE_VEHICLE_CO2_EXTRACTION_20261130.md) · [Contract](recovery_20261130/r5_contract.json). 4,320 MIT province/brand + 792 vehicle fuel + 86 printed CO2 = 5,198 positions, nine reused snapshots, 412 blanks and five dashes. 437 percentage checks / 185 sums, 80 revision groups; two byte-identical replays, local R3/R4/R5 key checks PASS. 28 textless pages screened by topic, 15 require base archive bytes. Real SQL pending, 12 unused PDFs and historical gaps remain open.
