@@ -56,3 +56,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## EAFO selected additive S09 (2026-11-30)
 
 5,841 added observations, 17,424 combined. 046 precision widening and all old quarterly rows regression verified on real SQL Server 2022. Nine locally verified identities, 12 manifest path/blob/size checks. [Certificate](charging-infrastructure/gap-recovery/CERTIFICATION_R3_EXTENSION.md). 46 numbered migrations; remaining offline extraction, retrieval and integrated build/restore open.
+
+## EAFO residual additive S09 (2026-11-30)
+
+136 added, 17,560 combined; real SQL regression/rollback PASS without new DDL. Eight local SHA-256/blob identities and 11 remote manifest path/blob/size checks. [Certificate](charging-infrastructure/gap-recovery/CERTIFICATION_RESIDUAL.md) · [Disposition](charging-infrastructure/gap-recovery/RECOVERY_DISPOSITION_20261130.md). Current round checkpoint only; outstanding source and extraction items remain, final archive retrieval/build/restore open.

@@ -54,3 +54,7 @@ Legacy annual 2012–2019; AFIR quarterly 2020 Q1–2026 Q4 (latest partial), an
 ## Additive R3 extension — 2026-11-30
 
 [Separate additive S09 certificate](gap-recovery/CERTIFICATION_R3_EXTENSION.md): five new documents, 5,841 positions, 17,424 combined EAFO observations; 046 real SQL precision and full quarterly regression PASS. This original CSV certificate remains valid for its own 11,583 positions. Remaining recovery open.
+
+## Selected residual extension — 2026-11-30
+
+[Residual S09](gap-recovery/CERTIFICATION_RESIDUAL.md): 136 additional positions, combined EAFO 17,560. Full real SQL regression PASS; original certificate scope unchanged. [Remaining limitations](gap-recovery/RECOVERY_DISPOSITION_20261130.md).

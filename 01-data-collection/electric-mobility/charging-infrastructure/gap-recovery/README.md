@@ -44,3 +44,7 @@ New official evidence: [FAQ downloads](https://alternative-fuels-observatory.ec.
 ## Residual offline review — 2026-11-30
 
 [Review](RESIDUAL_REVIEW_20261130.md) · [Contract](recovery_20261130/residual_contract.json). 28 HTML, 266 configurations, 44 PDF pages inventoried; 136 selected literal observations from eight documents, 27/27 printed 2025 totals match workbook. Two final replays identical. 87 map URLs require comparison with frozen corpus; November HDV workbook link identified but not downloaded. No new HTTP requests. Real SQL and final recovery disposition pending; existing 17,424 certified observations unchanged.
+
+## Selected residual S09 and round disposition — 2026-11-30
+
+[Certificate](CERTIFICATION_RESIDUAL.md) · [Final round disposition](RECOVERY_DISPOSITION_20261130.md) · [SQL proof](recovery_20261130/residual/sql_integration_evidence.json) · [Review](recovery_20261130/residual/s09_review.json). 136 additional literal positions, 17,560 combined. All fields twice, zero reinsert, full 952-row quarterly regression, both mutation rollback checks. Map reconciliation: 87 paths, zero exact URLs, four path matches, 83 new paths vs original CSV corpus. Current selected round complete; source restrictions and incomplete extraction carry forward to final category audit. No further direct requests now.

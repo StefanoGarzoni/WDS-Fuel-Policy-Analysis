@@ -1,6 +1,6 @@
 # EAFO residual source review — 2026-11-30
 
-**Selected native extension candidate; real joint SQL pending.** [R3 additive S09](CERTIFICATION_R3_EXTENSION.md) remains unchanged. [Contract](recovery_20261130/residual_contract.json).
+**Historical extraction checkpoint; subsequently certified in [Residual S09](CERTIFICATION_RESIDUAL.md).** [R3 additive S09](CERTIFICATION_R3_EXTENSION.md) remains unchanged. [Contract](recovery_20261130/residual_contract.json).
 
 ## Offline inventory
 

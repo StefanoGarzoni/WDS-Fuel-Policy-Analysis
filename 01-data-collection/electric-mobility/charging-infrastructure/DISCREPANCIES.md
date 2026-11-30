@@ -52,9 +52,9 @@
 
 [Additive S09](gap-recovery/CERTIFICATION_R3_EXTENSION.md) and [exact comparison rows](gap-recovery/recovery_20261130/extension/comparison.json). EAFO-027 resolved; EAFO-028/029 are documented comparison/coverage results, not a closure of the original missing CSVs.
 
-| EAFO-030 | 87 map CSV references in frozen R3 HTML were outside previous chart-only resume; November HDV XLSX link discovered | Compare exact URLs/paths against R1/R2 before counting missing; new binary not acquired, no direct HTTP retry now. |
+| EAFO-030 | 87 map CSV references in frozen R3 HTML were outside previous chart-only resume; November HDV XLSX link discovered | Comparison complete: zero exact prior URLs, four shared paths, 83 paths absent from prior CSV corpus; no new map bytes. New binary not acquired, no direct HTTP retry now. |
 | EAFO-031 | Five news releases have varying registration reporter counts and September Belgium incomplete; June infrastructure geography contextual; July points below June | Keep explicit preliminary vintage, reporter subset, contextual scope flag; no smoothing or full EU registration claim. |
 | EAFO-032 | Webinar p31 title per BEV vs legend per EV, date absent; p37 subtitle January vs February chart | Retain printed labels and unknown dates for ratio/operator metrics; no compliance inference. 27/27 p30 counts match workbook. |
 | EAFO-033 | 44 PDF pages and 313 numeric paragraph occurrences inventoried; other vehicle/price charts, country prose and unlabelled graphs not fully mapped | Route separate domains, preserve originals and record residual limits. No bar-height estimates or ambiguous price-unit conversion. |
 
-[Residual review](gap-recovery/RESIDUAL_REVIEW_20261130.md). 136 selected observations pending SQL, no new certified scope yet.
+[Residual S09](gap-recovery/CERTIFICATION_RESIDUAL.md): 136 selected observations certified. [Current disposition](gap-recovery/RECOVERY_DISPOSITION_20261130.md). Other acquisition/extraction issues remain open.
