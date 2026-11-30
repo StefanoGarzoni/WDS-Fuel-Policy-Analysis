@@ -716,3 +716,7 @@ Same 035/036 and provenance tables; 176 numeric cells from nine existing contrib
 ## UNRAE R7 additive S09 (2026-11-30)
 
 Same 035/036 and provenance tables; 1,617 regional CO2 and emission-band cells from six baseline snapshots, 60,311 / 211 combined. Region labels within Italian scope, vintage and protocol-specific metrics, one original blank. Exact readback twice, zero repeat inserts, lineage, 211 R7 / 51 R6 / 40 MIT SQL aggregates, 464-row view regression and 40 Ember/80 MASE pairs PASS. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R7.md). International geography is not mapped to IT; separate schema evaluation pending.
+
+## UNRAE R8 proposed European companion — S06 (2026-11-30)
+
+Proposed 047: `wds.unrae_european_market_observations` FK (source_id, source_snapshot_sha256) → `wds.unrae_report_snapshots`; grain PDF/page/table/row/column. Native country label and ISO-2 for countries; `four_major_markets_ex_it` comparator with NULL geo (not EU). Observation/report/comparison years, source metric, token, value, bbox and flags. No new snapshots; 255 candidate observations separate from 60,311 certified Italian 035 rows. [R8 design](../electric-mobility/italy-registrations/gap-recovery/R8_EUROPEAN_MARKET_20261130.md). Actual 047 canonical publication and joint SQL pending; do not infer unified deployment.

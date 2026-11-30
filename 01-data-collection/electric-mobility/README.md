@@ -60,3 +60,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 ## Preservation checkpoint
 
 [GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). **Archive retrieval PASS (2026-11-30):** fresh clone and Release downloads verified 145 historical Git files, 58/58 additional entries and seven ACI historical delivery packages. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Affordability S09 now adds five exact exports, code and handoff with [new artifact manifest](vehicle-affordability/processed/s06_artifact_manifest.json). Full category replay, gap recovery, final documentation audit and integrated database build/restore remain mandatory.
+
+**UNRAE R8 candidate (not certified):** [international market comparison](italy-registrations/gap-recovery/R8_EUROPEAN_MARKET_20261130.md); 255 native country/comparator cells, no new snapshot. Proposed 047 companion table; 60,311 certified domestic cells remain unchanged. Real SQL and 047 publication pending.

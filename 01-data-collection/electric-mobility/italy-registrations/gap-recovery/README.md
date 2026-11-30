@@ -65,3 +65,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R7 additive S09 — 2026-11-30
 
 [Certificate](CERTIFICATION_R7.md) · [SQL proof](recovery_20261130/r7/sql_integration_evidence.json) · [Independent review](recovery_20261130/r7/s09_review.json). 1,617 positions added, 60,311 combined / 211 contributors. All 11 remote artifact identities and SHA-256 values match; two independent replays from exact baseline PDF transport; owner joint real SQL PASS (18 load groups, 211 R7 aggregates, unchanged 464-row view). R3 review archive reattached and all 31 member identities verified. No new DDL or closure of remaining historical/supplementary gaps.
+
+## R8 selected European companion candidate — 2026-11-30
+
+[Review](R8_EUROPEAN_MARKET_20261130.md) · [Frozen contract](recovery_20261130/r8_contract.json). 255 additional native positions, 240 country and 15 four-market comparator, 9 reused contributors / 17 pages; 255 exact token readbacks, two byte-identical replays, 76/80 reconciliation/range checks pass, four cross-edition CO2 changes flagged and retained, four repeated printed volume labels flagged. Proposed additive 047 companion table with nullable geo for exact aggregate; 035/036 unchanged. Expected 60,311 domestic + 255 comparative = 60,566 / 211. 12 unused PDFs / 453 pages and 28 textless panels re-inventoried; 18 quantitative panels still open. Real SQL, canonical migration and candidate artifact publication pending. R7 S09 remains authoritative.
