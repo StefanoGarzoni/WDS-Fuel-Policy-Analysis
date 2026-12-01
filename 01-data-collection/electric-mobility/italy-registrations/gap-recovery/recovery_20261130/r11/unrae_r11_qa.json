@@ -1,0 +1,664 @@
+{
+  "documents": 1,
+  "exclusions": [
+    "Repeated headline/bullet/quote values",
+    "Approximate five-region share (quasi 60%)",
+    "2026 forecast and January 2026 quoted commentary outside selected 2025 scope",
+    "Methodology database sizes, corporate details and thresholds as standalone observations",
+    "No loan approvals, loan disbursements, individual records or causal claims inferred"
+  ],
+  "full_report_article": "https://unrae.it/pubblicazioni/osservatorio-credit-mobility/7529/osservatorio-credit-mobility",
+  "full_report_included": false,
+  "full_report_pdf": "https://unrae.it/files/Osservatorio%20Credit%20%20Mobility%20-%20Febbraio%202026%20-%20finale_6996d806a9b29.pdf",
+  "grouped_checksums": 13,
+  "locators": [
+    {
+      "bbox": [
+        456.14,
+        332.148,
+        491.728,
+        346.497
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_new_registration_yoy_pct",
+      "page": 1,
+      "paragraph_sha256": "3eb2df2bf04701dc32ee3ec37ced4e1afa5cf797fab8ee358819cbd51b7573c3",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 1,
+      "scope": "new",
+      "token": "(-2,5%),",
+      "word_locator": [
+        5,
+        2,
+        10
+      ]
+    },
+    {
+      "bbox": [
+        83.393,
+        691.466,
+        131.268,
+        705.143
+      ],
+      "comparison_year": null,
+      "metric": "credit_new_registration_count",
+      "page": 1,
+      "paragraph_sha256": "4879650901fa184435d26908b3a4b2d57f1f0caaa513817bde436066658a5b7b",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 2,
+      "scope": "new",
+      "token": "(1.538.378",
+      "word_locator": [
+        8,
+        1,
+        1
+      ]
+    },
+    {
+      "bbox": [
+        72.151,
+        716.315,
+        98.041,
+        729.993
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_yoy_pct",
+      "page": 1,
+      "paragraph_sha256": "4879650901fa184435d26908b3a4b2d57f1f0caaa513817bde436066658a5b7b",
+      "period": [
+        "2025-11-01",
+        "2025-11-30"
+      ],
+      "row_no": 3,
+      "scope": "new",
+      "token": "+11%",
+      "word_locator": [
+        8,
+        3,
+        1
+      ]
+    },
+    {
+      "bbox": [
+        122.017,
+        728.58,
+        159.896,
+        742.929
+      ],
+      "comparison_year": null,
+      "metric": "credit_registration_price_share_pct",
+      "page": 1,
+      "paragraph_sha256": "4879650901fa184435d26908b3a4b2d57f1f0caaa513817bde436066658a5b7b",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 4,
+      "scope": "new",
+      "token": "(39,9%),",
+      "word_locator": [
+        8,
+        4,
+        3
+      ]
+    },
+    {
+      "bbox": [
+        524.604,
+        740.945,
+        538.456,
+        755.293
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_vehicle_price_share_change_pp",
+      "page": 1,
+      "paragraph_sha256": "4879650901fa184435d26908b3a4b2d57f1f0caaa513817bde436066658a5b7b",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 5,
+      "scope": "new",
+      "token": "3,9",
+      "word_locator": [
+        8,
+        5,
+        18
+      ]
+    },
+    {
+      "bbox": [
+        137.692,
+        130.124,
+        157.762,
+        144.472
+      ],
+      "comparison_year": null,
+      "metric": "credit_market_age_share_pct",
+      "page": 2,
+      "paragraph_sha256": "3fef3722ff60eba2bfe2edc8cd89622b915b9d02b6b41990c70c67ac45153e7c",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 6,
+      "scope": "new",
+      "token": "36%",
+      "word_locator": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "bbox": [
+        425.596,
+        142.548,
+        456.758,
+        156.897
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_new_registration_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "3fef3722ff60eba2bfe2edc8cd89622b915b9d02b6b41990c70c67ac45153e7c",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 7,
+      "scope": "new",
+      "token": "15,3%.",
+      "word_locator": [
+        0,
+        3,
+        17
+      ]
+    },
+    {
+      "bbox": [
+        56.7,
+        245.414,
+        79.527,
+        259.762
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_used_transfer_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "9cd127a1a0b711ff133e089caeb906f573693c3332f64b6cd1e283e7a4e11119",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 8,
+      "scope": "used",
+      "token": "1,8%",
+      "word_locator": [
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "bbox": [
+        278.608,
+        245.414,
+        301.376,
+        259.762
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "9cd127a1a0b711ff133e089caeb906f573693c3332f64b6cd1e283e7a4e11119",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 9,
+      "scope": "used",
+      "token": "4,5%",
+      "word_locator": [
+        2,
+        1,
+        9
+      ]
+    },
+    {
+      "bbox": [
+        404.885,
+        270.263,
+        433.234,
+        284.612
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "9cd127a1a0b711ff133e089caeb906f573693c3332f64b6cd1e283e7a4e11119",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 10,
+      "scope": "used",
+      "token": "10,4%",
+      "word_locator": [
+        2,
+        3,
+        13
+      ]
+    },
+    {
+      "bbox": [
+        169.675,
+        282.688,
+        198.086,
+        297.037
+      ],
+      "comparison_year": null,
+      "metric": "credit_financing_duration_share_pct",
+      "page": 2,
+      "paragraph_sha256": "9cd127a1a0b711ff133e089caeb906f573693c3332f64b6cd1e283e7a4e11119",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 11,
+      "scope": "used",
+      "token": "40,8%",
+      "word_locator": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "bbox": [
+        142.316,
+        307.578,
+        161.809,
+        321.255
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_market_price_share_change_pp",
+      "page": 2,
+      "paragraph_sha256": "9cd127a1a0b711ff133e089caeb906f573693c3332f64b6cd1e283e7a4e11119",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 12,
+      "scope": "used",
+      "token": "0,74",
+      "word_locator": [
+        2,
+        6,
+        1
+      ]
+    },
+    {
+      "bbox": [
+        485.386,
+        327.939,
+        514.928,
+        342.287
+      ],
+      "comparison_year": null,
+      "metric": "credit_request_age_share_pct",
+      "page": 2,
+      "paragraph_sha256": "1a2feb99a02b6629834cf831284cfa0296382b38b11449a317dd9b30cb25e6f9",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 13,
+      "scope": "used",
+      "token": "(34%),",
+      "word_locator": [
+        3,
+        0,
+        16
+      ]
+    },
+    {
+      "bbox": [
+        493.416,
+        340.464,
+        522.066,
+        354.141
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_used_transfer_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "1a2feb99a02b6629834cf831284cfa0296382b38b11449a317dd9b30cb25e6f9",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 14,
+      "scope": "used",
+      "token": "+2,9%",
+      "word_locator": [
+        3,
+        1,
+        18
+      ]
+    },
+    {
+      "bbox": [
+        433.908,
+        352.888,
+        465.857,
+        366.566
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_used_transfer_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "1a2feb99a02b6629834cf831284cfa0296382b38b11449a317dd9b30cb25e6f9",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 15,
+      "scope": "used",
+      "token": "(+5,3%",
+      "word_locator": [
+        3,
+        2,
+        12
+      ]
+    },
+    {
+      "bbox": [
+        80.204,
+        365.313,
+        108.844,
+        378.99
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_used_transfer_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "1a2feb99a02b6629834cf831284cfa0296382b38b11449a317dd9b30cb25e6f9",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 16,
+      "scope": "used",
+      "token": "+7,6%",
+      "word_locator": [
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "bbox": [
+        198.994,
+        377.517,
+        219.064,
+        391.866
+      ],
+      "comparison_year": null,
+      "metric": "credit_request_area_share_pct",
+      "page": 2,
+      "paragraph_sha256": "1a2feb99a02b6629834cf831284cfa0296382b38b11449a317dd9b30cb25e6f9",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 17,
+      "scope": "used",
+      "token": "34%",
+      "word_locator": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "bbox": [
+        458.107,
+        430.964,
+        486.518,
+        444.641
+      ],
+      "comparison_year": null,
+      "metric": "credit_new_registration_fuel_share_pct",
+      "page": 2,
+      "paragraph_sha256": "f2cda141503e496b105d19af6087323b832af1a363fadbd94133d0b5e945ab00",
+      "period": [
+        "2024-01-01",
+        "2024-12-31"
+      ],
+      "row_no": 18,
+      "scope": "new",
+      "token": "40,1%",
+      "word_locator": [
+        5,
+        1,
+        12
+      ]
+    },
+    {
+      "bbox": [
+        56.67,
+        443.229,
+        85.08,
+        457.577
+      ],
+      "comparison_year": null,
+      "metric": "credit_new_registration_fuel_share_pct",
+      "page": 2,
+      "paragraph_sha256": "f2cda141503e496b105d19af6087323b832af1a363fadbd94133d0b5e945ab00",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 19,
+      "scope": "new",
+      "token": "44,3%",
+      "word_locator": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "bbox": [
+        510.275,
+        443.229,
+        538.625,
+        457.577
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_used_transfer_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "f2cda141503e496b105d19af6087323b832af1a363fadbd94133d0b5e945ab00",
+      "period": [
+        "2025-01-01",
+        "2025-11-30"
+      ],
+      "row_no": 20,
+      "scope": "used",
+      "token": "34,8%",
+      "word_locator": [
+        5,
+        2,
+        16
+      ]
+    },
+    {
+      "bbox": [
+        415.791,
+        455.814,
+        438.62,
+        469.491
+      ],
+      "comparison_year": null,
+      "metric": "credit_used_transfer_fuel_share_pct",
+      "page": 2,
+      "paragraph_sha256": "f2cda141503e496b105d19af6087323b832af1a363fadbd94133d0b5e945ab00",
+      "period": [
+        "2024-01-01",
+        "2024-11-30"
+      ],
+      "row_no": 21,
+      "scope": "used",
+      "token": "7,7%",
+      "word_locator": [
+        5,
+        3,
+        16
+      ]
+    },
+    {
+      "bbox": [
+        450.777,
+        455.814,
+        479.188,
+        469.491
+      ],
+      "comparison_year": null,
+      "metric": "credit_used_transfer_fuel_share_pct",
+      "page": 2,
+      "paragraph_sha256": "f2cda141503e496b105d19af6087323b832af1a363fadbd94133d0b5e945ab00",
+      "period": [
+        "2025-01-01",
+        "2025-11-30"
+      ],
+      "row_no": 22,
+      "scope": "used",
+      "token": "10,2%",
+      "word_locator": [
+        5,
+        3,
+        18
+      ]
+    },
+    {
+      "bbox": [
+        145.427,
+        480.443,
+        168.256,
+        494.792
+      ],
+      "comparison_year": null,
+      "metric": "credit_new_registration_fuel_share_pct",
+      "page": 2,
+      "paragraph_sha256": "f2cda141503e496b105d19af6087323b832af1a363fadbd94133d0b5e945ab00",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 23,
+      "scope": "new",
+      "token": "6,2%",
+      "word_locator": [
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "bbox": [
+        510.155,
+        558.519,
+        538.566,
+        572.867
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "211c0f971f9c2ee36754f40c10013301a37422790ae31d5c1d56ab9081461dc1",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 24,
+      "scope": "commercial",
+      "token": "43,1%",
+      "word_locator": [
+        7,
+        1,
+        13
+      ]
+    },
+    {
+      "bbox": [
+        56.66,
+        595.954,
+        87.888,
+        609.631
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "211c0f971f9c2ee36754f40c10013301a37422790ae31d5c1d56ab9081461dc1",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 25,
+      "scope": "commercial",
+      "token": "27,4%,",
+      "word_locator": [
+        7,
+        4,
+        0
+      ]
+    },
+    {
+      "bbox": [
+        396.579,
+        595.954,
+        427.747,
+        609.631
+      ],
+      "comparison_year": 2024,
+      "metric": "credit_request_yoy_pct",
+      "page": 2,
+      "paragraph_sha256": "211c0f971f9c2ee36754f40c10013301a37422790ae31d5c1d56ab9081461dc1",
+      "period": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "row_no": 26,
+      "scope": "commercial",
+      "token": "15,2%.",
+      "word_locator": [
+        7,
+        4,
+        11
+      ]
+    }
+  ],
+  "metric_counts": {
+    "credit_financing_duration_share_pct": 1,
+    "credit_market_age_share_pct": 1,
+    "credit_market_price_share_change_pp": 1,
+    "credit_new_registration_count": 1,
+    "credit_new_registration_fuel_share_pct": 3,
+    "credit_new_registration_yoy_pct": 2,
+    "credit_registration_price_share_pct": 1,
+    "credit_request_age_share_pct": 1,
+    "credit_request_area_share_pct": 1,
+    "credit_request_vehicle_price_share_change_pp": 1,
+    "credit_request_yoy_pct": 6,
+    "credit_used_transfer_fuel_share_pct": 2,
+    "credit_used_transfer_yoy_pct": 5
+  },
+  "native_token_matches": 26,
+  "pages": 2,
+  "positions": 26,
+  "scope": "selected exact native prose claims; no forecasts, approximations, repeated mentions or implied loan grants",
+  "scope_counts": {
+    "credit_press_commercial": 3,
+    "credit_press_new": 10,
+    "credit_press_used": 13
+  }
+}
