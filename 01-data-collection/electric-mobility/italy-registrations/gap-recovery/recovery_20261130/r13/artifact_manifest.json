@@ -1,0 +1,84 @@
+{
+  "base_commit": "fc426e6f719633df3a69a04a532d6f16b3894f4d",
+  "items": [
+    {
+      "bytes": 11008,
+      "git_blob": "03ecca61a33c70d29a1027f23b8abc75a78b02a3",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/sql_integration_evidence.json",
+      "sha256": "0468dd085a03da22411da20f6df633e56dad5db1d4e6f672c2d64fb01202fa8f"
+    },
+    {
+      "bytes": 130897,
+      "git_blob": "7456a694e3a2f1f6f36f7761df69bbe011fb67ef",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/unrae_r13_cells.csv",
+      "sha256": "68504b3a653f207025d4c678986c08de002000dcefe6abbab04833c56294407f"
+    },
+    {
+      "bytes": 23007,
+      "git_blob": "725387a99f3dcfc44fce2251e54e91e8e267ac83",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/unrae_r13_qa.json",
+      "sha256": "6b5ba8bf66c03ce3dc41c62c4b5806239ec850a21c32e489d7aff1f7ec46d169"
+    },
+    {
+      "bytes": 586,
+      "git_blob": "127f01a453f10cb71207e0241add3b4c6bf3296b",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/unrae_r13_snapshots.csv",
+      "sha256": "b2f49f00cd68ed2f0d1a940c0f5858f2fa68fb6f1b9a6bcde6849c9fb4e9dc10"
+    },
+    {
+      "bytes": 18128,
+      "git_blob": "af4aeea0c002437b2dccc6366124fd804da23910",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/replay/history/run_unrae_r13_handoff.py",
+      "sha256": "4423aa819b5037842fdec3b85d2de30dfe7563c17d04abb9467948dcc2cc24b2"
+    },
+    {
+      "bytes": 22873,
+      "git_blob": "fffa92982422866563c6666e4ce644de7112a7ac",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/replay/history/WDS_UNRAE_R13_SQL_HANDOFF.zip",
+      "sha256": "c5e190caea8d9a3beb90124ce9f57e616b79d92e740432172106076013d4f30f"
+    },
+    {
+      "bytes": 13608,
+      "git_blob": "620e195fc36676e62fb6b54da22bb55cdc7db0b6",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r13.py",
+      "sha256": "6fb6843b9218d8f98e3f25d98ebd24d02449ad7c887a4a6f9a897bb713acd4b9"
+    },
+    {
+      "bytes": 5501,
+      "git_blob": "ad0480dabe0bf7233b31a425aedae7d95eb3e590",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r13.py",
+      "sha256": "0674ae09034e4e62d58ac06fdaa4699b9ec1214664d75d36f2d7a5d3df464199"
+    },
+    {
+      "bytes": 32142,
+      "git_blob": "42fef94ef34ab6a30f8713426a604cd2265064dc",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r13_sql.py",
+      "sha256": "6afb456d080263cd6186ae681578abd0f440d43f78c6e1d94c4bc9985f37b7a9"
+    },
+    {
+      "bytes": 271,
+      "git_blob": "f02c6c08afefb4ba4a46623e48f297c360436441",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/fresh_release_retrieval.json",
+      "sha256": "4be12ec635512827a561731bf16081688779f46dab9d24afa158054945695223"
+    },
+    {
+      "bytes": 542,
+      "git_blob": "8f649d3b0aa21841fb930e3d52e7c3b9441496eb",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/credit_release_manifest.json",
+      "sha256": "ceaa81f620f2f256fc415c5d0e13d6d1e4e23caaf5ecc6f9f2cbaac6503fb952"
+    },
+    {
+      "bytes": 6616,
+      "git_blob": "c5f042057b6a765db77f8cc5916f0a7cead8c114",
+      "path": "01-data-collection/electric-mobility/italy-registrations/.gitattributes",
+      "sha256": "6b3f45e63c866509de2bb0bd30fd0b46d5b67f207cdf2fcd20c45f089b326bb7"
+    },
+    {
+      "bytes": 4017,
+      "git_blob": "99cf2bb185984c0bc3ed0c0ef3a02bfc413cbb7c",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13_contract.json",
+      "sha256": "fabd66bcd107903ea988eba060e51f906ad43c4a797b160190985254e3cee969"
+    }
+  ],
+  "scope": "owner real SQL candidate; independent S09 review pending"
+}

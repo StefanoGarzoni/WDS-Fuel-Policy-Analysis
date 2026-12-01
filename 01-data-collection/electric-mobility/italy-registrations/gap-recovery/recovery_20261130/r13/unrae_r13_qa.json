@@ -1,0 +1,1037 @@
+{
+  "charts": {
+    "10": {
+      "bbox": [
+        153.09,
+        99.302,
+        806.91,
+        465.572
+      ],
+      "decoded_md5": "efd519aaf93849cba1d19d1dc203f2ae",
+      "height": 763,
+      "width": 1362,
+      "xref": 50
+    },
+    "11": {
+      "bbox": [
+        154.05,
+        102.183,
+        805.95,
+        477.093
+      ],
+      "decoded_md5": "2c0963799ba5474f7feb94fdacea5dc3",
+      "height": 781,
+      "width": 1358,
+      "xref": 54
+    },
+    "12": {
+      "bbox": [
+        42.922,
+        128.87,
+        917.082,
+        411.13
+      ],
+      "decoded_md5": "1f97835b156b8b3b046f593a272aeaae",
+      "height": 588,
+      "width": 1821,
+      "xref": 58
+    },
+    "13": {
+      "bbox": [
+        132.9,
+        109.086,
+        827.1,
+        487.636
+      ],
+      "decoded_md5": "a40808581398b03d43f257f1e5e23ea5",
+      "height": 987,
+      "width": 1810,
+      "xref": 62
+    },
+    "14": {
+      "bbox": [
+        109.64,
+        100.503,
+        826.69,
+        486.513
+      ],
+      "decoded_md5": "e85092aa234f52ed3a42d8de8c45290f",
+      "height": 976,
+      "width": 1813,
+      "xref": 66
+    },
+    "15": {
+      "bbox": [
+        111.19,
+        100.691,
+        831.27,
+        488.551
+      ],
+      "decoded_md5": "e7c62a3835966ec1f08904f924e831e6",
+      "height": 976,
+      "width": 1812,
+      "xref": 70
+    },
+    "19": {
+      "bbox": [
+        107.98,
+        101.535,
+        851.15,
+        479.275
+      ],
+      "decoded_md5": "4767e6be05fd7cec73eba8ce3c5ca747",
+      "height": 981,
+      "width": 1930,
+      "xref": 90
+    },
+    "20": {
+      "bbox": [
+        103.98,
+        106.974,
+        855.46,
+        476.004
+      ],
+      "decoded_md5": "8766d00e1140b661ebf7e9ab7477b745",
+      "height": 989,
+      "width": 2014,
+      "xref": 94
+    },
+    "24": {
+      "bbox": [
+        149.25,
+        110.86,
+        810.75,
+        429.13
+      ],
+      "decoded_md5": "9b56df40bd7d4375eb036a53e6056674",
+      "height": 663,
+      "width": 1378,
+      "xref": 108
+    },
+    "25": {
+      "bbox": [
+        150.45,
+        107.26,
+        809.55,
+        432.73
+      ],
+      "decoded_md5": "78bd2193d83a4344c410a0ef7786c082",
+      "height": 678,
+      "width": 1373,
+      "xref": 112
+    },
+    "26": {
+      "bbox": [
+        120.84,
+        111.246,
+        839.16,
+        479.996
+      ],
+      "decoded_md5": "232053ff8b40188822ec3ea49d4db54f",
+      "height": 942,
+      "width": 1835,
+      "xref": 116
+    },
+    "27": {
+      "bbox": [
+        114.42,
+        108.829,
+        845.58,
+        478.189
+      ],
+      "decoded_md5": "c9bd4e220435731962a195f961ad7056",
+      "height": 929,
+      "width": 1839,
+      "xref": 120
+    },
+    "31": {
+      "bbox": [
+        14.84,
+        102.22,
+        945.16,
+        437.77
+      ],
+      "decoded_md5": "012a2f81726fd3c43b5dad116582bc9f",
+      "height": 699,
+      "width": 1938,
+      "xref": 140
+    },
+    "32": {
+      "bbox": [
+        16.52,
+        106.06,
+        943.48,
+        433.93
+      ],
+      "decoded_md5": "28111f63cbb1620b6b46ff1170f4c042",
+      "height": 683,
+      "width": 1931,
+      "xref": 144
+    },
+    "38": {
+      "bbox": [
+        105.08,
+        99.82,
+        854.93,
+        490.0
+      ],
+      "decoded_md5": "4cc9df1d253a85eabbf7b002cfd6dd44",
+      "height": 959,
+      "width": 1843,
+      "xref": 166
+    },
+    "39": {
+      "bbox": [
+        78.834,
+        99.682,
+        881.164,
+        491.672
+      ],
+      "decoded_md5": "ae53b431d19aadd153afdb357dd9d59d",
+      "height": 918,
+      "width": 1879,
+      "xref": 170
+    }
+  },
+  "checks": [
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_commercial_duration",
+        "r13_requests_duration_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_commercial_duration",
+        "r13_requests_duration_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_commercial_price",
+        "r13_requested_credit_amount_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_commercial_price",
+        "r13_requested_credit_amount_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_lease_gender",
+        "r13_lease_requests_gender_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_lease_gender",
+        "r13_lease_requests_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_age",
+        "r13_registrations_age_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_age",
+        "r13_requests_age_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_all_gender",
+        "r13_registrations_gender_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_all_gender",
+        "r13_registrations_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_balloon",
+        "r13_contract_balloon_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_new_balloon",
+        "r13_contract_balloon_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_duration",
+        "r13_requests_duration_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_duration",
+        "r13_requests_duration_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_new_fuel",
+        "r13_registration_fuel_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.35"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_new_fuel",
+        "r13_registration_fuel_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.35"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_gender",
+        "r13_registrations_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_new_gender",
+        "r13_requests_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_new_price",
+        "r13_registered_vehicle_price_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_price",
+        "r13_requested_credit_amount_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_new_requests_gender",
+        "r13_new_only_requests_gender_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_new_requests_gender",
+        "r13_new_only_requests_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_new_segment",
+        "r13_registration_segment_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.65"
+    },
+    {
+      "actual": "100.2",
+      "expected": "100",
+      "group": [
+        "r13_new_segment",
+        "r13_registration_segment_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.65"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_used_age",
+        "r13_requests_age_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_used_age",
+        "r13_used_legend_immatricolazioni_age_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_used_duration",
+        "r13_requests_duration_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_used_duration",
+        "r13_requests_duration_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_used_fuel",
+        "r13_transfer_fuel_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.35"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_used_fuel",
+        "r13_transfer_fuel_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.35"
+    },
+    {
+      "actual": "99.9",
+      "expected": "100",
+      "group": [
+        "r13_used_gender",
+        "r13_requests_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_used_gender",
+        "r13_used_legend_immatricolazioni_gender_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.15"
+    },
+    {
+      "actual": "100.2",
+      "expected": "100",
+      "group": [
+        "r13_used_price",
+        "r13_requested_credit_amount_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_used_price",
+        "r13_transfer_vehicle_price_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.25"
+    },
+    {
+      "actual": "100.0",
+      "expected": "100",
+      "group": [
+        "r13_used_segment",
+        "r13_transfer_segment_share_pct",
+        "2024-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.65"
+    },
+    {
+      "actual": "100.1",
+      "expected": "100",
+      "group": [
+        "r13_used_segment",
+        "r13_transfer_segment_share_pct",
+        "2025-01-01"
+      ],
+      "passed": true,
+      "tolerance": "0.65"
+    },
+    {
+      "actual": "7.6",
+      "expected": "7.6",
+      "group": [
+        19,
+        2024,
+        "ECV subtotal"
+      ],
+      "passed": true,
+      "tolerance": ".15"
+    },
+    {
+      "actual": "12.7",
+      "expected": "12.7",
+      "group": [
+        19,
+        2025,
+        "ECV subtotal"
+      ],
+      "passed": true,
+      "tolerance": ".15"
+    },
+    {
+      "actual": "1.8",
+      "expected": "1.8",
+      "group": [
+        31,
+        2024,
+        "ECV subtotal"
+      ],
+      "passed": true,
+      "tolerance": ".15"
+    },
+    {
+      "actual": "2.4",
+      "expected": "2.4",
+      "group": [
+        31,
+        2025,
+        "ECV subtotal"
+      ],
+      "passed": true,
+      "tolerance": ".15"
+    }
+  ],
+  "conditional_cross_checks": [
+    {
+      "assumption": "same total request denominator as page 4; printed 4.5% rounded",
+      "expected_interval": [
+        "-2.2348000",
+        "1.150000000000000000000000000"
+      ],
+      "page": 26,
+      "printed": "-1.5",
+      "row": 1,
+      "within_rounding": true
+    },
+    {
+      "assumption": "same total request denominator as page 4; printed 4.5% rounded",
+      "expected_interval": [
+        "-1.065511551155115511551155110",
+        "0.381893687707641196013289000"
+      ],
+      "page": 26,
+      "printed": "-0.8",
+      "row": 2,
+      "within_rounding": true
+    },
+    {
+      "assumption": "same total request denominator as page 4; printed 4.5% rounded",
+      "expected_interval": [
+        "0.131653746770025839793281700",
+        "1.291298701298701298701298700"
+      ],
+      "page": 26,
+      "printed": "0.4",
+      "row": 3,
+      "within_rounding": true
+    },
+    {
+      "assumption": "same total request denominator as page 4; printed 4.5% rounded",
+      "expected_interval": [
+        "1.458591885441527446300716000",
+        "2.544244604316546762589928100"
+      ],
+      "page": 26,
+      "printed": "1.2",
+      "row": 4,
+      "within_rounding": false
+    },
+    {
+      "assumption": "same total request denominator as page 4; printed 4.5% rounded",
+      "expected_interval": [
+        "10.41083009079118028534370940",
+        "11.07587776332899869960988290"
+      ],
+      "page": 26,
+      "printed": "10.4",
+      "row": 5,
+      "within_rounding": true
+    },
+    {
+      "note": "prose approximation not substituted for two printed chart shares",
+      "page": 14,
+      "printed_bin_sum": "46.4%",
+      "prose_value": "47%"
+    }
+  ],
+  "documents": 1,
+  "failed_checks": [],
+  "grouped_checksums": 38,
+  "metric_counts": {
+    "r13_contract_balloon_reported_change_pct": 5,
+    "r13_contract_balloon_share_pct": 10,
+    "r13_lease_requests_gender_reported_change_pct": 3,
+    "r13_lease_requests_gender_share_pct": 6,
+    "r13_new_only_requests_gender_reported_change_pct": 3,
+    "r13_new_only_requests_gender_share_pct": 6,
+    "r13_registered_vehicle_price_share_pct": 5,
+    "r13_registration_fuel_reported_change_pct": 8,
+    "r13_registration_fuel_share_pct": 16,
+    "r13_registration_segment_reported_change_pct": 13,
+    "r13_registration_segment_share_pct": 26,
+    "r13_registrations_age_share_pct": 5,
+    "r13_registrations_gender_reported_change_pct": 3,
+    "r13_registrations_gender_share_pct": 9,
+    "r13_requested_credit_amount_printed_delta_pp": 5,
+    "r13_requested_credit_amount_reported_change_pct": 5,
+    "r13_requested_credit_amount_share_pct": 20,
+    "r13_requests_age_share_pct": 10,
+    "r13_requests_duration_reported_change_pct": 15,
+    "r13_requests_duration_share_pct": 30,
+    "r13_requests_gender_share_pct": 6,
+    "r13_transfer_fuel_reported_change_pct": 8,
+    "r13_transfer_fuel_share_pct": 16,
+    "r13_transfer_segment_reported_change_pct": 12,
+    "r13_transfer_segment_share_pct": 26,
+    "r13_transfer_vehicle_price_printed_delta_pp": 5,
+    "r13_transfer_vehicle_price_share_pct": 5,
+    "r13_used_legend_immatricolazioni_age_share_pct": 5,
+    "r13_used_legend_immatricolazioni_gender_share_pct": 3
+  },
+  "new_snapshots": 1,
+  "omitted_grid_positions": [
+    {
+      "label": "B-BERLINE",
+      "page": 32,
+      "reason": "overlapping category text; not sufficiently legible",
+      "series": "var.%"
+    }
+  ],
+  "page_inventory": [
+    {
+      "image_count": 1,
+      "native_text_chars": 0,
+      "page": 1,
+      "pending_reason": null,
+      "status": "context"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 45,
+      "page": 2,
+      "pending_reason": null,
+      "status": "context"
+    },
+    {
+      "image_count": 0,
+      "native_text_chars": 1845,
+      "page": 3,
+      "pending_reason": null,
+      "status": "summary_prose_pending"
+    },
+    {
+      "image_count": 0,
+      "native_text_chars": 1587,
+      "page": 4,
+      "pending_reason": null,
+      "status": "summary_prose_pending"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 84,
+      "page": 5,
+      "pending_reason": null,
+      "status": "context"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 198,
+      "page": 6,
+      "pending_reason": "monthly YoY new combined; overlapping/partial labels",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 198,
+      "page": 7,
+      "pending_reason": "monthly distribution new combined; overlapping/partial labels",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 198,
+      "page": 8,
+      "pending_reason": "monthly YoY new/leasing series; overlapping/partial labels",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 198,
+      "page": 9,
+      "pending_reason": "monthly distribution new/leasing series; overlapping/partial labels",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 10,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 11,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 12,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 13,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 547,
+      "page": 14,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 15,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 16,
+      "pending_reason": "regional YoY new",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 2,
+      "native_text_chars": 96,
+      "page": 17,
+      "pending_reason": "regional shares new",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 2,
+      "native_text_chars": 96,
+      "page": 18,
+      "pending_reason": "top-five maps new",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 19,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 96,
+      "page": 20,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 75,
+      "page": 21,
+      "pending_reason": null,
+      "status": "context"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 189,
+      "page": 22,
+      "pending_reason": "monthly distribution used",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 199,
+      "page": 23,
+      "pending_reason": "monthly YoY used",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 24,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 25,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 26,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 27,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 28,
+      "pending_reason": "regional YoY used",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 2,
+      "native_text_chars": 87,
+      "page": 29,
+      "pending_reason": "regional shares used",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 2,
+      "native_text_chars": 87,
+      "page": 30,
+      "pending_reason": "top-five maps used",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 31,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 87,
+      "page": 32,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 102,
+      "page": 33,
+      "pending_reason": null,
+      "status": "context"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 103,
+      "page": 34,
+      "pending_reason": "regional commercial new provisional",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 86,
+      "page": 35,
+      "pending_reason": "regional commercial transfers 11 months",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 86,
+      "page": 36,
+      "pending_reason": "regional commercial requests",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 86,
+      "page": 37,
+      "pending_reason": "commercial top-five maps",
+      "status": "pending_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 86,
+      "page": 38,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 86,
+      "page": 39,
+      "pending_reason": null,
+      "status": "selected_chart"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 74,
+      "page": 40,
+      "pending_reason": null,
+      "status": "context"
+    },
+    {
+      "image_count": 1,
+      "native_text_chars": 0,
+      "page": 41,
+      "pending_reason": null,
+      "status": "context"
+    }
+  ],
+  "positions": 289,
+  "scope": "manual printed-label transcription; source-image identity, not independent pixel interpretation",
+  "source_archive_sha256": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8",
+  "source_pdf_sha256": "5b4667d17ace8791779a008c84f53515650f61c03645795d86bc9b60a0f175bc"
+}
