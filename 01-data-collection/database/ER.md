@@ -737,3 +737,7 @@ Reuse 035/036/047 unchanged. 26 exact native prose claim positions with native w
 ## UNRAE R12 historical textless panels — additive S09 (2026-12-01)
 
 Reuse 035/036/047. 334 manually transcribed numeric positions, grain PDF/page/logical row/column, bbox whole panel, two existing R10 snapshots. Scope distinguishes buyer, geographic extreme rankings, commercial body method, used counterparties, export age, turnover and Assofin funded credit; preserve partial-year periods, subsets, and source units. Verified 61,433 domestic + 255 comparative = 61,688 / 223. [R12 design](../electric-mobility/italy-registrations/gap-recovery/R12_HISTORICAL_TEXTLESS_PANELS_20261201.md). Real SQL exact readback twice, 28 aggregate checks and full regression PASS; no new DDL. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R12.md).
+
+## UNRAE R13 full credit report — S06 (2026-12-01)
+
+Reuse 035/036/047. 289 printed numeric chart positions, grain PDF/page/chart/logical row/column, bbox whole embedded chart region; one verified new original and snapshot. Preserve 2024/25, Jan–Nov vs full year, vehicle-price vs requested amount and financing-request vs registration/transfer series. No inferred credit approvals. Expected 61,722 domestic + 255 comparative = 61,977 / 224. [R13 design](../electric-mobility/italy-registrations/gap-recovery/R13_CREDIT_MOBILITY_FULL_20261201.md). Real SQL pending; no new DDL.

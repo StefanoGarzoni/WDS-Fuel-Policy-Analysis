@@ -70,3 +70,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **UNRAE R11 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R11.md). 26 selected credit/market press positions, 61,354 combined / 223 snapshots. All 223 previously archived identities contribute; not exhaustive content coverage. Full linked report acquisition rejected by optional identity gate; excluded from R11.
 
 **UNRAE R12 additive S09:** [R12 certificate](italy-registrations/gap-recovery/CERTIFICATION_R12.md); 334 printed positions across all 18 selected quantitative textless panels, 61,688 / 223. Two reused snapshots, no new DDL. Identical variants and manual transcription flagged. Full report downloaded by owner into separate quarantine; independent byte review pending.
+
+**UNRAE R13 selected candidate:** [Credit & Mobility report](italy-registrations/gap-recovery/R13_CREDIT_MOBILITY_FULL_20261201.md), 289 positions, 16 pages / 18 charts, one newly acquired verified original, expected 61,977 / 224. R12 S09 remains unchanged. Private archive publication and SQL pending; other chart pages and additional report editions not certified.
