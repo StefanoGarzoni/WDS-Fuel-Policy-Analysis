@@ -129,3 +129,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R15 selected residual and native historical credit panels — 2026-12-01
 
 [Review](R15_CREDIT_RESIDUAL_NATIVE_20261201.md) · [Frozen contract](recovery_20261130/r15_contract.json). 985 additional positions, 37 pages, three reused snapshots; 677 native / 308 visual; 96 checks PASS, 124 repeat-label flags, 144 omissions. Two deterministic replays, 20 semantic and three hash mutation tests PASS. Expected 63,630 / 229; actual prior preflight/SQL pending. All three raw credit archives already pinned in private Releases; no new DDL.
+
+## R15 additive S09 — 2026-12-01
+
+[Certificate](CERTIFICATION_R15.md) · [SQL](recovery_20261130/r15/sql_integration_evidence.json) · [Review](recovery_20261130/r15/s09_review.json). 985 positions, 63,630 / 229. Twelve remote artifact checks, two new local replays, 40 SQL groups, 82 aggregates, three negative checks PASS. 47 migrations unchanged. 116 other credit pages remain pending.

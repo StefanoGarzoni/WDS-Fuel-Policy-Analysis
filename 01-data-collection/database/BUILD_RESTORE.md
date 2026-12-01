@@ -64,4 +64,4 @@ UNRAE R13 S09: include 289 credit chart positions and one new source snapshot us
 
 UNRAE R14 S09: include 668 credit/regional positions and five source snapshots using [private Release retrieval manifest](../electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r14/fresh_release_retrieval.json). Verified 62,645 / 229; 47 migrations unchanged. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R14.md). Integrated B01–B06 still pending.
 
-UNRAE R15 candidate: upon S09, include 985 additional credit positions using three pinned existing archives, no new snapshots. Expected 63,630 / 229; 47 migrations unchanged. [Design](../electric-mobility/italy-registrations/gap-recovery/R15_CREDIT_RESIDUAL_NATIVE_20261201.md). Integrated B01–B06 still pending.
+UNRAE R15 S09: include 985 additional credit positions using three pinned existing archives, no new snapshots. Verified 63,630 / 229; 47 migrations unchanged. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R15.md). Integrated B01–B06 still pending.

@@ -1,6 +1,6 @@
 # UNRAE R15 — remaining February charts and native historical credit panels (2026-12-01)
 
-**S06 selected candidate; real cumulative preflight/SQL pending.** [Current R14 S09](CERTIFICATION_R14.md) · [Frozen contract](recovery_20261130/r15_contract.json) · [Prior archive retrieval](recovery_20261130/r14/fresh_release_retrieval.json).
+**Historical S06 candidate; certified in [R15 S09](CERTIFICATION_R15.md).** [Current R14 S09](CERTIFICATION_R14.md) · [Frozen contract](recovery_20261130/r15_contract.json) · [Prior archive retrieval](recovery_20261130/r14/fresh_release_retrieval.json).
 
 ## Selection and sources
 
@@ -26,3 +26,5 @@ Expected 63,375 domestic + 255 comparative = 63,630 / 229, 40 load groups, 82 te
 ## Residual
 
 All 32 February chart pages now represented by selected printed labels, plus both summary pages; does not establish exhaustive point or label coverage. All six edition page inventory (241): 83 selected/certified across R13–R15, 42 context, 116 pending (remaining five editions). 229 original identities / 3,960 pages. Other historical native/raster Book charts, nine monthly gaps, 21 hints, 25 unverified dates, full baseline PDF replay and unified build/restore open. Prioritize material series relevant to study period, document genuinely unavailable or ambiguous values.
+
+Certification transition: owner cumulative preflight and real SQL PASS; independent remote artifact checks and two additional local replays PASS. 63,630 / 229. [Review](recovery_20261130/r15/s09_review.json). Frozen contract retained.
