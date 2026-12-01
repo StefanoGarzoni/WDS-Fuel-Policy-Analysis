@@ -111,3 +111,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R10 extension — 2026-12-01
 
 [Manifest](italy-registrations/gap-recovery/recovery_20261130/r10/artifact_manifest.json) · [Review](italy-registrations/gap-recovery/recovery_20261130/r10/s09_review.json) · [Fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r10/fresh_release_retrieval.json). Twelve remote byte/size/Git identity checks PASS. Owner fresh R3 Release retrieval; reviewer independently verified local archive SHA-256, CRC and 31 pinned members via two frozen-transcription replays, three matching export hashes each. No independent pixel rereading. Seven newly contributing Books already archived; no new raw bytes. Full baseline/integrated replay pending.
+
+## UNRAE R11 extension — 2026-12-01
+
+[Manifest](italy-registrations/gap-recovery/recovery_20261130/r11/artifact_manifest.json) · [Review](italy-registrations/gap-recovery/recovery_20261130/r11/s09_review.json) · [Fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r11/fresh_release_retrieval.json). Twelve remote byte/size/Git identity checks PASS. Owner fresh R3 Release retrieval; reviewer independently replayed the pinned local R3 archive twice, including CRC and 31 member identities; all three exports match. All 223 original identities now contribute. No new raw bytes. Linked full report acquisition rejected, not archived; see [status](italy-registrations/gap-recovery/recovery_20261130/r11/full_report_acquisition_status.json). Full baseline/integrated replay pending.

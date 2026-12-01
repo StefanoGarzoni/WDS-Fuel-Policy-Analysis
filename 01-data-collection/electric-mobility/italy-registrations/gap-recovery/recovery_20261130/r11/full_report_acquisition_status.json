@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "status": "PENDING_REVIEW_ORIGINAL_BYTES",
+  "source_article": "https://unrae.it/pubblicazioni/osservatorio-credit-mobility/7529/osservatorio-credit-mobility",
+  "web_report_pages": 41,
+  "web_metadata_title": "Osservatorio Credit & Mobility",
+  "owner_candidate_commit": "ea08f90de666b4f37cb8538ea122d9ac27afd834",
+  "owner_sql_pass": true,
+  "attempts": [
+    {
+      "url": "https://unrae.it/files/Osservatorio%20Credit%20%20Mobility%20-%20Febbraio%202026%20-%20finale_6996d806a9b29.pdf",
+      "error": "full report identity/page census"
+    },
+    {
+      "url": "https://www.unrae.it/files/Osservatorio%20Credit%20%20Mobility%20-%20Febbraio%202026%20-%20finale_6996d806a9b29.pdf",
+      "error": "full report identity/page census"
+    }
+  ],
+  "failed_gate": "len(doc)==41 and 'Credit' in doc[0].get_text() and 'Mobility' in doc[0].get_text()",
+  "exact_failed_subcondition": "unknown; owner log does not distinguish page count and native cover title",
+  "owner_bytes_retained": false,
+  "full_report_snapshot_created": false,
+  "full_report_included_in_r11": false,
+  "next": "Acquire exact original via official download and verify page count, visual cover, identity, SHA-256, retention/redistribution before archiving; no SQL rerun required."
+}

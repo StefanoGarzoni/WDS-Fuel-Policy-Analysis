@@ -1,6 +1,6 @@
 # UNRAE R11 — Experian–UNRAE Credit & Mobility press claims (2026-12-01)
 
-**S06 selected candidate; real SQL pending.** [Current R10 S09](CERTIFICATION_R10.md) · [Frozen contract](recovery_20261130/r11_contract.json) · [R3 review archive](recovery_20261130/r3/github_review_archive_manifest.json).
+**Historical S06 candidate; subsequently certified in [R11 S09](CERTIFICATION_R11.md).** [Current R10 S09](CERTIFICATION_R10.md) · [Frozen contract](recovery_20261130/r11_contract.json) · [R3 review archive](recovery_20261130/r3/github_review_archive_manifest.json).
 
 ## Inputs and selection
 
@@ -26,3 +26,5 @@ Existing 035 fact, shared provenance and 036/047 unchanged. 26 numeric positions
 ## Remaining
 
 223 previously acquired PDFs / 3,719 pages, currently 222 contributing; after R11 S09 all 223 would contribute, without implying complete extraction. Separately recover and review the newly identified full report; 18 quantitative image-only panels, other native/raster Book charts and press content, nine historical monthly powertrain gaps, 21 publication hints, 25 unverified contributing publication dates, full baseline PDF replay and integrated build/restore remain open.
+
+Certification transition (2026-12-01): owner SQL PASS, independent remote artifact verification and two fresh replays PASS. 223 contributors, 61,354 combined cells. Optional full report download failed the combined identity/page census check on both official hosts. No report bytes retained by the wrapper, no new report snapshot. [Acquisition status](recovery_20261130/r11/full_report_acquisition_status.json). Original contract retained.
