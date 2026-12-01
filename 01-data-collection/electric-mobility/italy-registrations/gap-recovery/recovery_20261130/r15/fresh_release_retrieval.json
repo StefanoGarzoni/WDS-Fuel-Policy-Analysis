@@ -1,0 +1,53 @@
+{
+  "base_commit": "2f089ca5ffa2f2001d9da064f367576f42699041",
+  "credit_archives": [
+    {
+      "asset_id": 817433862,
+      "base_commit": "2f089ca5ffa2f2001d9da064f367576f42699041",
+      "bytes": 1651904,
+      "fresh_download_pass": true,
+      "name": "WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip",
+      "private_research_only": true,
+      "public_redistribution_license_established": false,
+      "release_id": 464772349,
+      "release_tag": "electric-mobility-unrae-credit-mobility-20260219",
+      "sha256": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8"
+    },
+    {
+      "asset_id": 817588060,
+      "base_commit": "2f089ca5ffa2f2001d9da064f367576f42699041",
+      "bytes": 8346414,
+      "fresh_download_pass": true,
+      "name": "WDS_UNRAE_CREDIT_OTHER_EDITIONS_RETRY.zip",
+      "private_research_only": true,
+      "public_redistribution_license_established": false,
+      "release_id": 464830194,
+      "release_tag": "electric-mobility-unrae-credit-mobility-2023-2025",
+      "sha256": "7669404b4100ef726eba1e6b869f763c1716dc6b97651bc5ffaf7b48f8011760"
+    },
+    {
+      "asset_id": 817589090,
+      "base_commit": "2f089ca5ffa2f2001d9da064f367576f42699041",
+      "bytes": 2010059,
+      "fresh_download_pass": true,
+      "name": "WDS_UNRAE_CREDIT_OTHER_EDITIONS_REVIEW.zip",
+      "private_research_only": true,
+      "public_redistribution_license_established": false,
+      "release_id": 464830492,
+      "release_tag": "electric-mobility-unrae-credit-mobility-20260903",
+      "sha256": "07b35511d6d23248d8a2d411085aec4c291e936379c2ee1c89a1e94e6e867f39"
+    }
+  ],
+  "prior_r3": {
+    "asset_id": 812472192,
+    "base_commit": "2f089ca5ffa2f2001d9da064f367576f42699041",
+    "bytes": 89050817,
+    "fresh_download_pass": true,
+    "name": "WDS_UNRAE_GAP_R3_20261130-120903.zip",
+    "private_research_only": true,
+    "public_redistribution_license_established": false,
+    "release_id": 463300570,
+    "release_tag": "electric-mobility-unrae-r3-20261130",
+    "sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b"
+  }
+}
