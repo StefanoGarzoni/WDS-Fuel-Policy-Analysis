@@ -749,3 +749,7 @@ Reuse 035/036/047, existing PDF/page/chart/logical row/column grain. 174 native 
 ## UNRAE R15 residual and native credit panels — additive S09 (2026-12-01)
 
 Reuse 035/036/047. 985 selected observations, 677 native word bbox / 308 chart-region bbox, three existing source identities. Explicit monthly periods within annual report family; exact chart-window share or denominator unspecified, year-only nominal bounds and repeat-chart flags. Verified 63,375 domestic + 255 comparative = 63,630 / 229. [R15 design](../electric-mobility/italy-registrations/gap-recovery/R15_CREDIT_RESIDUAL_NATIVE_20261201.md). Real SQL exact readback twice and full regression PASS. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R15.md). No new DDL.
+
+## UNRAE R16 demographics and monthly credit — S06 (2026-12-01)
+
+Reuse 035/036/047. 794 positions, 177 native word bbox / 617 chart-region bbox, five existing source identities. Explicit mixed series windows, uncertain denominators and original share-sum discrepancy flags. Expected 64,169 domestic + 255 comparative = 64,424 / 229. [R16 design](../electric-mobility/italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). Real SQL pending.

@@ -137,3 +137,5 @@ R14 S09 C3-GAP-06/21: UNRAE-041 known five additional original reports archived 
 UNRAE R15 C3-GAP-06/21: UNRAE-043 selected 985 printed labels, 144 explicit omissions, 124 same-report repeat flags, age/used legend and denominator ambiguity retained. [Review](../italy-registrations/gap-recovery/R15_CREDIT_RESIDUAL_NATIVE_20261201.md). No certified count change until SQL; other content and legacy gaps open.
 
 R15 S09 C3-GAP-06/21: UNRAE-043 selected scope certified; 144 omissions, 124 repeat-label flags and period/denominator limitations retained. [Certificate](../italy-registrations/gap-recovery/CERTIFICATION_R15.md). Remaining content and legacy gaps open.
+
+UNRAE R16 C3-GAP-06/21: UNRAE-044 selected 794 labels, original 97.3% price-share sum retained, 11 differing vintage groups, 24 repeat flags and 138 monthly grid omissions. [Review](../italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). No certified count change until SQL.

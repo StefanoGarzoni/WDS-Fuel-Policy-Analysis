@@ -76,3 +76,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **UNRAE R14 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R14.md). 668 positions, 62,645 / 229; all six Credit & Mobility originals archived and contributing, real SQL verified. Further chart extraction and historical gaps remain open.
 
 **UNRAE R15 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229; all February chart pages represented by selected values. Real SQL verified. Other edition contents and historical gaps remain open.
+
+**UNRAE R16 selected candidate:** [credit demographics and monthly series](italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md), 794 positions, 44 pages, no new snapshots; expected 64,424 / 229. One preserved source discrepancy. R15 S09 unchanged; real SQL pending.

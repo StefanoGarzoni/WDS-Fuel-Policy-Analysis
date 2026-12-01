@@ -133,3 +133,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R15 additive S09 — 2026-12-01
 
 [Certificate](CERTIFICATION_R15.md) · [SQL](recovery_20261130/r15/sql_integration_evidence.json) · [Review](recovery_20261130/r15/s09_review.json). 985 positions, 63,630 / 229. Twelve remote artifact checks, two new local replays, 40 SQL groups, 82 aggregates, three negative checks PASS. 47 migrations unchanged. 116 other credit pages remain pending.
+
+## R16 selected credit demographics and native monthly series — 2026-12-01
+
+[Review](R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md) · [Frozen contract](recovery_20261130/r16_contract.json). 794 positions, 44 pages, five reused PDFs; 177 native / 617 frozen visual. 103 conforming checks, one documented source discrepancy, 11 revision groups, 24 repeat-label flags. Two deterministic replays, 24 semantic and three hash mutation tests PASS. Expected 64,424 / 229; actual cumulative preflight/SQL pending. 72 other credit pages pending.

@@ -82,3 +82,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **UNRAE R14 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R14.md). 668 positions, 62,645 / 229. All six credit editions archived and contributing. Eleven February chart pages, other edition content, historical gaps and full replay remain open.
 
 **UNRAE R15 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229. February chart pages represented by selected values. 116 other edition pages, legacy gaps and full replay remain open.
+
+UNRAE R16 selected candidate: [credit demographics and monthly series](../italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). 794 positions, 44 pages, 5 reused source identities; expected 64,424 / 229. 72 other credit pages pending; historical gaps and full replay open. SQL pending.
