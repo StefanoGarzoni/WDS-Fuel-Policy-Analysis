@@ -28,3 +28,7 @@ Use separate acquisition, extraction, analysis and integration states. A success
 ## Final category closure
 
 Consolidate a dated recovery summary and outstanding limitations across all ten datasets, analogous to Category 1. Verify parent/child documentation, links, source catalogue, ER, SQL, archived originals, all relevant code and artifacts. Complete integrated database build, backup in GitHub and independent restore. No move to Category 4 before those gates. Current EAFO R3 acquisition is unaffected by this documentation checkpoint.
+
+## Operating refinement — 2026-12-01
+
+The project-wide [Post-S09 P01–P07 protocol](../../POST_S09_RECOVERY.md) is authoritative for sequencing, materiality, batching and stop rules. Existing evidence requirements remain; recover useful missing values and variables, not every repeated label. One consolidated real SQL gate per dataset, unless a failure or material change requires repetition. Document reasons for exclusions and open limitations. Keep integrated build/restore gate unchanged.

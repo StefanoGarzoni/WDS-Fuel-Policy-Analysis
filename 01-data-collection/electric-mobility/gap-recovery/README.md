@@ -17,7 +17,7 @@
 
 For each dataset: inspect existing discrepancy/coverage evidence; acquire exact originals or document exhausted official/archive routes; retain original bytes and distinguish new vintages; profile and reconcile; use existing canonical tables wherever compatible; test additions and regressions against old certified scope; publish code, originals, outputs and proof in the dataset folder or indexed Releases; update parent/child docs, ER and source catalog together. No paid/restricted-source bypass and no imputation of missing source observations. Repeat S09 only for newly verified scopes. Closure requires full artifact/replay audit and integrated database build, backup and independently restored instance.
 
-Next: finish UNRAE R17 residual credit pages and historical recovery/full replay; then Motus-E. No category 4 work before completion of the recovery and integration gates.
+Next: finish high-value UNRAE gaps with bounded materiality review and one cumulative R17 SQL gate; Motus-E recovery profiling proceeds in parallel. [Mandatory post-S09 protocol](../../POST_S09_RECOVERY.md). No category 4 work before completion of the recovery and integration gates.
 
 ## Current recovery checkpoint — 2026-11-30
 
@@ -84,3 +84,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **UNRAE R15 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229. February chart pages represented by selected values. 116 other edition pages, legacy gaps and full replay remain open.
 
 **UNRAE R16 additive S09:** [credit demographics and monthly series](../italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). 794 positions, 44 pages, 5 reused source identities; 64,424 / 229 verified. 72 residual credit pages at freeze; historical gaps and full replay open. SQL and canonical replay PASS. [Certificate](../italy-registrations/gap-recovery/CERTIFICATION_R16.md). R17A separate candidate.
+
+**Operating refinement (2026-12-01):** apply P01–P07 to every dataset. Existing residual page inventories are review queues, not mandatory exhaustive extraction targets. Prioritize missing comparable periods/territories and useful measures; record explicit exclusion/defer reasons and combine acquisitions/SQL.

@@ -34,3 +34,7 @@ The `01-data-collection/database/` directory defines the `wds` schema, stable so
 ## Dataset execution protocol
 
 Research and acquire primary originals; profile gaps immediately and pursue source-backed recovery in a documented `gap-recovery/` workspace. Verify discrepancies before normalization; reuse compatible global entities and provenance first. Implement, run and test extraction/ETL autonomously wherever available; synchronize parent/child documentation, ER, registry, conversion and load scripts. Owner intervention only for inaccessible source downloads, real SQL/environment constraints or material scientific decisions. Provide one bounded final integration test, review real evidence, certify S09 only after all scoped gates, then integrate into main and proceed to the next dataset. Record limits and source reuse rights explicitly; no false claims of complete historical coverage.
+
+## Mandatory post-S09 category recovery
+
+Once all datasets of a category have scoped S09, follow [P01–P07](01-data-collection/POST_S09_RECOVERY.md). Batch gap and material complementary acquisitions, document low-value/redundant exclusions, keep documentation and ER aligned, perform one cumulative real SQL gate per dataset and close the category before starting the next. Avoid repeated micro-rounds; no relaxation of original-source or reproducibility requirements.
