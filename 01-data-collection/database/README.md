@@ -125,3 +125,7 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 **UNRAE R15 additive S09:** 985 selected credit positions, 63,375 domestic + 255 comparative = 63,630 / 229. 035/036/047 unchanged; 82 aggregates and full regression PASS. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R15.md). 47 migrations, integrated build/restore pending.
 
 **UNRAE R16 candidate:** 794 credit positions, no new snapshots, expected 64,424 / 229. 035/036/047 unchanged; preserve chart-window shares, demographics, price bands, revisions and original discrepancy. [Design](../electric-mobility/italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). SQL pending; 47 migrations.
+
+## Fiscal incentives — DDL 048-051 (2026-12-01)
+
+[048](schema/048_incentive_programs.sql) program header, [049](schema/049_policy_events.sql) shared legal events, [050](schema/050_incentive_grant_terms.sql) grant terms and funding, [051](schema/051_incentive_views.sql) analytical view and publication-safe function. Verified with `ev-incentives/run_sql_validation.sh` in a disposable SQL Server 2025 container (not 2022): schema and load twice, 19 same-source and 4 cross-dataset checks, one negative check. They replace uncommitted drafts numbered 043/044. **S09 for a defined row subset only** ([certificate](../policies-and-incentives/ev-incentives/CERTIFICATION.md)); no persistent deployment.

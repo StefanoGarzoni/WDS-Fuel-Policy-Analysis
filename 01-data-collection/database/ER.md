@@ -344,8 +344,10 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.oil_supply_month_calendar` / `wds.v_oil_supply_all_observed` | Original source monthly axes and observed-only zero-run expansion reconstructing 32,320,255 authentic numeric source observations | Eurostat monthly stocks/imports | **DDL defined** ([017](schema/017_eurostat_oil_supply.sql), [018](schema/018_eurostat_oil_supply_view.sql)) | **Real source CI verified**, missing cells not imputed |
 | `wds.oil_production_series` / `wds.oil_production` | All **522** EIA original crude+lease-condensate producer/aggregate monthly+annual source series and **117,527** numeric+missing original facts; primary source SHA, series/geography/period keys | EIA production source / provider-defined OPEC and World aggregates (source folder `opec-production`) | **DDL defined** ([020](schema/020_eia_opec_crude_production.sql)) | **Real-data SQL Server CI verified** ([run #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223)); no persistent database |
 | `wds.v_eia_opec_world_production` | Same-frequency original EIA provider-defined OPEC and World series, ratio only on numeric same-period observations | EIA OPEC/global production (not original OPEC crude-only/quotas) | **View DDL** ([021](schema/021_eia_opec_crude_production_view.sql)) | **696 real-data same-period OPEC/World matches**, SQL CI verified |
-| `wds.fuel_tax_rates` / `wds.policy_events` | Dated fiscal validity and legal policy events | ADM and policy sources | Candidate | Not verified |
-| `wds.incentive_programs` / `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Funding programs, bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
+| `wds.fuel_tax_rates` | Dated fiscal validity | ADM and policy sources | Candidate | Not verified |
+| `wds.incentive_programs` / `wds.policy_events` | Program header and shared dated legal events (program link optional) | ev-incentives (1 program, 28 events); policy sources | **DDL defined** ([048](schema/048_incentive_programs.sql), [049](schema/049_policy_events.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
+| `wds.incentive_grant_terms` / `wds.incentive_funding` | Dated grant terms and funding lines per legal act | ev-incentives (171 terms, 110 funding lines) | **DDL defined** ([050](schema/050_incentive_grant_terms.sql), views [051](schema/051_incentive_views.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
+| `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
 | `wds.ev_registrations` | Source vintage × area/type × frequency × source date × drivetrain; source-defined counts, shares, windows and group flags | Ember (IEA and UNRAE use separate native facts) | [032](schema/032_ev_registrations.sql), real SQL verified for Ember | 47,014 rows; full-field equality, zero reimports |
 | `wds.ev_fleet_impact` | Latest-area modelled fleet and annualized energy/oil displacement estimates, separate from observed stock | Ember | [033](schema/033_ev_fleet_impact.sql), real SQL verified | 61 original rows; all reference dates reconciled |
 | `wds.v_ember_monthly_ev_share` | Exact vintage/area/month pairing of EV aggregate and all-drivetrain denominator | Ember | [034](schema/034_ev_registrations_view.sql), real SQL verified | 6,355 view rows, 188 retrospective MASE CSV matches |
@@ -753,3 +755,15 @@ Reuse 035/036/047. 985 selected observations, 677 native word bbox / 308 chart-r
 ## UNRAE R16 demographics and monthly credit — S06 (2026-12-01)
 
 Reuse 035/036/047. 794 positions, 177 native word bbox / 617 chart-region bbox, five existing source identities. Explicit mixed series windows, uncertain denominators and original share-sum discrepancy flags. Expected 64,169 domestic + 255 comparative = 64,424 / 229. [R16 design](../electric-mobility/italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). Real SQL pending.
+
+## Fiscal incentives (ev-incentives), 2026-12-01
+
+```mermaid
+erDiagram
+    source_snapshots ||--o{ incentive_programs : "source_id + sha"
+    source_snapshots ||--o{ policy_events : "source_id + sha"
+    policy_events ||--o{ incentive_grant_terms : "measure_code, same sha"
+    policy_events ||--o{ incentive_funding : "measure_code, same sha"
+```
+
+`program_code` is a label without a foreign key, so sources without a program can use `policy_events`. S09 for a defined row subset only: [certificate](../policies-and-incentives/ev-incentives/CERTIFICATION.md).

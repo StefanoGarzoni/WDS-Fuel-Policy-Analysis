@@ -1,0 +1,6 @@
+# Hashed and byte-compared files keep LF; the shell script must not get CRLF.
+processed/*.csv -text
+load_ev_incentives_sqlserver.sql -text
+run_sql_validation.sh text eol=lf
+validate_ev_incentives_s08.sql -text
+*.py -text

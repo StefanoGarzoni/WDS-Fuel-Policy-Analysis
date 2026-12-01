@@ -1,0 +1,64 @@
+{
+  "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+  "verified_on": "2026-12-01",
+  "environment": "disposable Docker container mcr.microsoft.com/mssql/server:2025-latest, no published port, removed after the run",
+  "sql_server_version": "17.0.5065.9",
+  "runner": "run_sql_validation.sh",
+  "log": "processed/S07_S08_SQL_RUN.log",
+  "file_sha256": {
+    "load_ev_incentives_sqlserver.sql": "418951adafed63e4e2af1cbcda81d907f78c359addb5c2ae38c6892bfab3ccbc",
+    "048_incentive_programs.sql": "a21be0c02adc709aedc0706d2f8b9f068018d8c28edf1c2d92cd976e8b113598",
+    "049_policy_events.sql": "e7cef859c4ab6f8c447afe3b161c57af76c6364e78f29ed8ae029a89b92000df",
+    "050_incentive_grant_terms.sql": "4ef8d38ee569ac3b129e523d0a786fcb19ed67dc5719b7ceac5b78f3193d8c43",
+    "051_incentive_views.sql": "17b8f2958d19e5d47ddb3e3723cd29420eacff43c0da62deda31740cefa1b232"
+  },
+  "rows": {
+    "wds.incentive_programs": 1,
+    "wds.policy_events": 28,
+    "wds.incentive_grant_terms": 171,
+    "wds.incentive_funding": 110
+  },
+  "schema_and_loader_executed_twice": true,
+  "reconciliation": "loaded columns compared in both directions, plus row count",
+  "negative_check": "altered amount rejected by loader",
+  "persistent_deployment": false,
+  "superseded_run_2026_11_29": {
+    "note": "Earlier schema (former migrations 043/044) on the user-provided DB_WTS1. Not re-run or modified. If that database still has the old table shapes, 048-049 skip existing tables: review them before any load.",
+    "record": {
+      "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+      "source_snapshot_sha256": "45160068840c9f8176bf185916208e2dfe4c8108e341ead3f81f3b96af232532",
+      "database": "DB_WTS1",
+      "server": "mssql",
+      "sql_server_version": "17.0.5065.9",
+      "verified_at_utc": "2026-11-29T19:30:20Z",
+      "objects": [
+        "wds.data_sources",
+        "wds.source_snapshots",
+        "wds.incentive_programs",
+        "wds.policy_events"
+      ],
+      "source_rows": {
+        "wds.data_sources": 1,
+        "wds.source_snapshots": 1,
+        "wds.incentive_programs": 1,
+        "wds.policy_events": 7
+      },
+      "integrity_checks": {
+        "distinct_policy_event_urls": 7,
+        "orphan_policy_events_without_program": 0,
+        "orphan_policy_events_without_snapshot": 0,
+        "event_link_dates_preserved_as_legal_act_date": true,
+        "announced_enacted_effective_dates_imputed": false
+      },
+      "idempotency": {
+        "loader_executed_twice": true,
+        "counts_after_first_and_second_execution": {
+          "program_rows": 1,
+          "policy_event_rows": 7,
+          "snapshot_rows": 1
+        }
+      },
+      "deployment_scope": "Execution and validation confirmed in the user-provided DB_WTS1 instance; no broader or hosted deployment is implied."
+    }
+  }
+}
