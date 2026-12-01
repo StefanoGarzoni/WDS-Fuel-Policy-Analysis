@@ -1,0 +1,1976 @@
+{
+  "archive_sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+  "charts": [
+    {
+      "chart_bbox": [
+        25.5,
+        134.88,
+        531.5,
+        485.25
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            25.5,
+            134.88,
+            531.5,
+            485.25
+          ],
+          "decoded_md5": "e1c70b7ab3d9a47868b6e47a8e6db8f1",
+          "height": 973,
+          "width": 1405,
+          "xref": 88
+        }
+      ],
+      "page": 9,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        25.375,
+        134.88,
+        531.495,
+        485.25
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            25.375,
+            134.88,
+            531.495,
+            485.25
+          ],
+          "decoded_md5": "e1e9ce96cd42b19c7f9c94334c4ac9ef",
+          "height": 973,
+          "width": 1405,
+          "xref": 81
+        }
+      ],
+      "page": 8,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        69.24,
+        62.76,
+        525.96,
+        379.32
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            69.24,
+            62.76,
+            525.96,
+            221.04
+          ],
+          "decoded_md5": "e1b61a68b714d6125ac542ec2c057f67",
+          "height": 484,
+          "width": 1395,
+          "xref": 44
+        },
+        {
+          "bbox": [
+            69.24,
+            221.04,
+            525.96,
+            379.32
+          ],
+          "decoded_md5": "4a631a04f93119f414d372e6a060bb9a",
+          "height": 483,
+          "width": 1395,
+          "xref": 43
+        }
+      ],
+      "page": 11,
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        69.24,
+        62.76,
+        525.96,
+        379.32
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            69.24,
+            62.76,
+            525.96,
+            221.04
+          ],
+          "decoded_md5": "a24dcf2c186a2bbdd43bb3a8e26bd122",
+          "height": 484,
+          "width": 1395,
+          "xref": 40
+        },
+        {
+          "bbox": [
+            69.24,
+            221.04,
+            525.96,
+            379.32
+          ],
+          "decoded_md5": "d552d401849e68fc422157b24ddd20d3",
+          "height": 483,
+          "width": 1395,
+          "xref": 39
+        }
+      ],
+      "page": 10,
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        69.24,
+        62.76,
+        525.96,
+        379.32
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            69.24,
+            62.76,
+            525.96,
+            221.04
+          ],
+          "decoded_md5": "e1b61a68b714d6125ac542ec2c057f67",
+          "height": 484,
+          "width": 1395,
+          "xref": 44
+        },
+        {
+          "bbox": [
+            69.24,
+            221.04,
+            525.96,
+            379.32
+          ],
+          "decoded_md5": "4a631a04f93119f414d372e6a060bb9a",
+          "height": 483,
+          "width": 1395,
+          "xref": 43
+        }
+      ],
+      "page": 11,
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        69.24,
+        62.76,
+        525.96,
+        379.32
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            69.24,
+            62.76,
+            525.96,
+            221.04
+          ],
+          "decoded_md5": "a24dcf2c186a2bbdd43bb3a8e26bd122",
+          "height": 484,
+          "width": 1395,
+          "xref": 40
+        },
+        {
+          "bbox": [
+            69.24,
+            221.04,
+            525.96,
+            379.32
+          ],
+          "decoded_md5": "d552d401849e68fc422157b24ddd20d3",
+          "height": 483,
+          "width": 1395,
+          "xref": 39
+        }
+      ],
+      "page": 10,
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        95.88,
+        78.12,
+        499.2,
+        381.0
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            95.88,
+            78.12,
+            499.2,
+            229.56
+          ],
+          "decoded_md5": "048bd1efb71436618515a19bc023f2ed",
+          "height": 463,
+          "width": 1232,
+          "xref": 44
+        },
+        {
+          "bbox": [
+            95.88,
+            229.56,
+            499.2,
+            381.0
+          ],
+          "decoded_md5": "6c68a0b6aff832f16e9a429c11ba0dd5",
+          "height": 462,
+          "width": 1232,
+          "xref": 43
+        }
+      ],
+      "page": 12,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        95.88,
+        78.12,
+        499.2,
+        381.0
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            95.88,
+            78.12,
+            499.2,
+            229.56
+          ],
+          "decoded_md5": "3316126250db199d780d438aac638f3b",
+          "height": 463,
+          "width": 1232,
+          "xref": 40
+        },
+        {
+          "bbox": [
+            95.88,
+            229.56,
+            499.2,
+            381.0
+          ],
+          "decoded_md5": "7fd515c43239d0260dcda3201192b886",
+          "height": 462,
+          "width": 1232,
+          "xref": 39
+        }
+      ],
+      "page": 11,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        33.125,
+        129.88,
+        493.745,
+        467.38
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            33.125,
+            129.88,
+            493.745,
+            467.38
+          ],
+          "decoded_md5": "d2dc994d1db677091bcc89a1544d5327",
+          "height": 937,
+          "width": 1279,
+          "xref": 82
+        }
+      ],
+      "page": 11,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        33.125,
+        129.88,
+        493.625,
+        467.38
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            33.125,
+            129.88,
+            493.625,
+            467.38
+          ],
+          "decoded_md5": "ee5a3c35ed85466d270af2269af96397",
+          "height": 937,
+          "width": 1279,
+          "xref": 78
+        }
+      ],
+      "page": 10,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        19.625,
+        129.88,
+        507.245,
+        467.38
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            19.625,
+            129.88,
+            507.245,
+            467.38
+          ],
+          "decoded_md5": "9174507f6ef0895ef6b5c0413dba5d3d",
+          "height": 937,
+          "width": 1354,
+          "xref": 83
+        }
+      ],
+      "page": 11,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        19.625,
+        129.88,
+        507.125,
+        467.38
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            19.625,
+            129.88,
+            507.125,
+            467.38
+          ],
+          "decoded_md5": "74068c04b803662c6b3de7cc6c16a592",
+          "height": 937,
+          "width": 1354,
+          "xref": 76
+        }
+      ],
+      "page": 10,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        31.68,
+        140.64,
+        561.36,
+        507.36
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            31.68,
+            140.64,
+            561.36,
+            324.0
+          ],
+          "decoded_md5": "5f10afe9104aba172bf34fdd75649033",
+          "height": 560,
+          "width": 1618,
+          "xref": 84
+        },
+        {
+          "bbox": [
+            31.68,
+            324.0,
+            561.36,
+            507.36
+          ],
+          "decoded_md5": "22f2f0fc827055fdedaf70624fe1393d",
+          "height": 560,
+          "width": 1618,
+          "xref": 85
+        }
+      ],
+      "page": 9,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "table_key": "book_raster_electric",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    },
+    {
+      "chart_bbox": [
+        31.68,
+        140.64,
+        561.36,
+        507.36
+      ],
+      "image_parts": [
+        {
+          "bbox": [
+            31.68,
+            140.64,
+            561.36,
+            324.0
+          ],
+          "decoded_md5": "6e49e1b4bb32123d4622b354e1d8d002",
+          "height": 560,
+          "width": 1618,
+          "xref": 79
+        },
+        {
+          "bbox": [
+            31.68,
+            324.0,
+            561.36,
+            507.36
+          ],
+          "decoded_md5": "31378a7f659fccb8fd3f9d3623a671ff",
+          "height": 560,
+          "width": 1618,
+          "xref": 80
+        }
+      ],
+      "page": 8,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "table_key": "book_raster_hybrid",
+      "transcription_method": "manual_visual_printed_label; bbox chart region; no OCR or height estimate"
+    }
+  ],
+  "checks": [
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "27.3",
+      "expected": "27.31481481481481481481481480",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "32.0",
+      "expected": "32.00",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "-5.2",
+      "expected": "-5.165289256198347107438016530",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2016
+    },
+    {
+      "actual": "42.7",
+      "expected": "42.70152505446623093681917210",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2017
+    },
+    {
+      "actual": "5162",
+      "expected": "5162",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2011
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "6836",
+      "expected": "6836",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2012
+    },
+    {
+      "actual": "121.7",
+      "expected": "121.7086015213575190169689877",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "15156",
+      "expected": "15156",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2013
+    },
+    {
+      "actual": "41.8",
+      "expected": "41.77883346529427289522301400",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "21488",
+      "expected": "21488",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2014
+    },
+    {
+      "actual": "21.8",
+      "expected": "21.78425167535368577810871180",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "26169",
+      "expected": "26169",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2015
+    },
+    {
+      "actual": "47.4",
+      "expected": "47.84668883029538767243685280",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": false,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2016
+    },
+    {
+      "actual": "38690",
+      "expected": "38690",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2016
+    },
+    {
+      "actual": "71.2",
+      "expected": "71.24579994830705608684414580",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2017
+    },
+    {
+      "actual": "66255",
+      "expected": "66255",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0",
+      "year": 2017
+    },
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "118.3",
+      "expected": "118.3440608543007606787595085",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "118.3",
+      "expected": "118.3440608543007606787595085",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 12,
+      "passed": true,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 12,
+      "passed": true,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "27.0",
+      "expected": "26.96759259259259259259259260",
+      "kind": "same_chart_yoy",
+      "page": 12,
+      "passed": true,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "121.7",
+      "expected": "121.7086015213575190169689877",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "41.0",
+      "expected": "41.00026392187912377936130910",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "27.3",
+      "expected": "27.31481481481481481481481480",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "32.0",
+      "expected": "32.00",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "5162",
+      "expected": "5162",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0",
+      "year": 2011
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "6836",
+      "expected": "6836",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0",
+      "year": 2012
+    },
+    {
+      "actual": "121.7",
+      "expected": "121.7086015213575190169689877",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "15156",
+      "expected": "15156",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0",
+      "year": 2013
+    },
+    {
+      "actual": "41.8",
+      "expected": "41.77883346529427289522301400",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "21488",
+      "expected": "21488",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0",
+      "year": 2014
+    },
+    {
+      "actual": "21.5",
+      "expected": "21.52829486224869694713328370",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "26114",
+      "expected": "26114",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+      "tolerance": "0",
+      "year": 2015
+    },
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "27.3",
+      "expected": "27.31481481481481481481481480",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "32.0",
+      "expected": "32.00",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "-5.3",
+      "expected": "-5.303030303030303030303030300",
+      "kind": "same_chart_yoy",
+      "page": 11,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2016
+    },
+    {
+      "actual": "5162",
+      "expected": "5162",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0",
+      "year": 2011
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "6836",
+      "expected": "6836",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0",
+      "year": 2012
+    },
+    {
+      "actual": "121.7",
+      "expected": "121.7086015213575190169689877",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "15156",
+      "expected": "15156",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0",
+      "year": 2013
+    },
+    {
+      "actual": "41.8",
+      "expected": "41.77883346529427289522301400",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "21488",
+      "expected": "21488",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0",
+      "year": 2014
+    },
+    {
+      "actual": "21.8",
+      "expected": "21.79355919583023082650781830",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "26171",
+      "expected": "26171",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0",
+      "year": 2015
+    },
+    {
+      "actual": "47.4",
+      "expected": "47.40743571128348171640365290",
+      "kind": "same_chart_yoy",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0.05",
+      "year": 2016
+    },
+    {
+      "actual": "38578",
+      "expected": "38578",
+      "kind": "hybrid_components",
+      "page": 10,
+      "passed": true,
+      "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+      "tolerance": "0",
+      "year": 2016
+    },
+    {
+      "actual": "70.7",
+      "expected": "70.68403908794788273615635180",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "64.9",
+      "expected": "64.88549618320610687022900760",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "27.3",
+      "expected": "27.31481481481481481481481480",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "32.0",
+      "expected": "32.00",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "-5.2",
+      "expected": "-5.165289256198347107438016530",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2016
+    },
+    {
+      "actual": "46.7",
+      "expected": "46.69571532316630355846042120",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2017
+    },
+    {
+      "actual": "147.3",
+      "expected": "147.3267326732673267326732673",
+      "kind": "same_chart_yoy",
+      "page": 9,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2018
+    },
+    {
+      "actual": "5162",
+      "expected": "5162",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2011
+    },
+    {
+      "actual": "32.4",
+      "expected": "32.42929097249128244866330880",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2012
+    },
+    {
+      "actual": "6836",
+      "expected": "6836",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2012
+    },
+    {
+      "actual": "121.7",
+      "expected": "121.7086015213575190169689877",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2013
+    },
+    {
+      "actual": "15156",
+      "expected": "15156",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2013
+    },
+    {
+      "actual": "41.8",
+      "expected": "41.77883346529427289522301400",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2014
+    },
+    {
+      "actual": "21488",
+      "expected": "21488",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2014
+    },
+    {
+      "actual": "21.8",
+      "expected": "21.77959791511541325390915860",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2015
+    },
+    {
+      "actual": "26168",
+      "expected": "26168",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2015
+    },
+    {
+      "actual": "47.9",
+      "expected": "47.85233873433200856007337210",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2016
+    },
+    {
+      "actual": "38690",
+      "expected": "38690",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2016
+    },
+    {
+      "actual": "71.5",
+      "expected": "71.51977255104678211424140600",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2017
+    },
+    {
+      "actual": "66361",
+      "expected": "66361",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2017
+    },
+    {
+      "actual": "30.5",
+      "expected": "30.52244541221500580160033750",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0.05",
+      "year": 2018
+    },
+    {
+      "actual": "86616",
+      "expected": "86616",
+      "kind": "hybrid_components",
+      "page": 8,
+      "passed": true,
+      "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+      "tolerance": "0",
+      "year": 2018
+    }
+  ],
+  "document_counts": {
+    "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036": 56,
+    "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992": 19,
+    "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87": 19,
+    "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3": 24,
+    "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e": 40,
+    "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65": 48,
+    "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb": 72
+  },
+  "documents": 7,
+  "failed_checks": [
+    {
+      "actual": "47.4",
+      "expected": "47.84668883029538767243685280",
+      "kind": "same_chart_yoy",
+      "page": 8,
+      "passed": false,
+      "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+      "tolerance": "0.05",
+      "year": 2016
+    }
+  ],
+  "grouped_checksums": 51,
+  "metric_counts": {
+    "book_raster_hybrid_diesel_count": 26,
+    "book_raster_hybrid_gasoline_count": 26,
+    "book_raster_hybrid_plugin_count": 8,
+    "book_raster_registration_change_pct": 68,
+    "book_raster_registration_count": 76,
+    "book_raster_registration_share_pct": 74
+  },
+  "omitted": [
+    {
+      "metric": "book_raster_registration_share_pct",
+      "page": 11,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "year": 2010
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 11,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "year": 2010
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 11,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "year": 2011
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 10,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "year": 2010
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 10,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+      "year": 2011
+    },
+    {
+      "metric": "book_raster_registration_share_pct",
+      "page": 11,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "year": 2010
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 11,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "year": 2010
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 11,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "year": 2011
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 10,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "year": 2010
+    },
+    {
+      "metric": "book_raster_registration_change_pct",
+      "page": 10,
+      "reason": "not printed or partly clipped; not inferred",
+      "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+      "year": 2011
+    }
+  ],
+  "positions": 278,
+  "revision_groups": [
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "162.4"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "164.7"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "162.4"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "162.4"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "162.4"
+        }
+      ],
+      "year": 2011
+    },
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "27.3"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "27.0"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "27.3"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "27.3"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "27.3"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "-5.2"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "-5.3"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "-5.2"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "42.7"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "46.7"
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "1100"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "1097"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "1100"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "1100"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "1100"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "1377"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "1375"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "1377"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "kind": "electric",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "1965"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "2020"
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_hybrid_gasoline_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "25530"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "25475"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "25532"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "25529"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_hybrid_gasoline_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "38198"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "38086"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "38198"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_hybrid_gasoline_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "65924"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "66030"
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "121.7"
+        },
+        {
+          "report_year": 2013,
+          "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+          "value": "118.3"
+        },
+        {
+          "report_year": 2013,
+          "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+          "value": "118.3"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "121.7"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "121.7"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "121.7"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "121.7"
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "41.8"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "41.0"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "41.8"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "41.8"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "41.8"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "21.8"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "21.5"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "21.8"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "21.8"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "47.4"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "47.4"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "47.9"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_change_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "71.2"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "71.5"
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "15156"
+        },
+        {
+          "report_year": 2013,
+          "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+          "value": "14926"
+        },
+        {
+          "report_year": 2013,
+          "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+          "value": "14926"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "15156"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "15156"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "15156"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "15156"
+        }
+      ],
+      "year": 2013
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "21488"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "21370"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "21488"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "21488"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "21488"
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "26169"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "26114"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "26171"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "26168"
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "38690"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "38578"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "38690"
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_count",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "66255"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "66361"
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "kind": "hybrid",
+      "metric": "book_raster_registration_share_pct",
+      "values": [
+        {
+          "report_year": 2017,
+          "snapshot_sha256": "025111bcc26b26fc423dba7bd4b8d293e21c9ce8672ec45efe9c155e1af1b036",
+          "value": "1.2"
+        },
+        {
+          "report_year": 2013,
+          "snapshot_sha256": "06fe8d535622ddf361a1615a7e3cc38b775a6e444d833391ca9ffdf3139c0992",
+          "value": "1.1"
+        },
+        {
+          "report_year": 2013,
+          "snapshot_sha256": "1c68bb732098cf52981f445c0e0968e39cd841b2f1a162d6369c07b4b0ee6b87",
+          "value": "1.1"
+        },
+        {
+          "report_year": 2014,
+          "snapshot_sha256": "60375892913b5c12e2546816a11fa933db06d180e6746d0660b897042e5b72d3",
+          "value": "1.2"
+        },
+        {
+          "report_year": 2015,
+          "snapshot_sha256": "806f142d1615662bd630198b4e82d73f4c864c5db53c0f3f2fab2198ba70b22e",
+          "value": "1.2"
+        },
+        {
+          "report_year": 2016,
+          "snapshot_sha256": "a839b295b19faff701bef0d9bd215b154cc514a3e968fe382c3decb5bb79ca65",
+          "value": "1.2"
+        },
+        {
+          "report_year": 2018,
+          "snapshot_sha256": "b36000046741cc82cb23cfe0140d7fa613725deb55579ba49979b399668c60eb",
+          "value": "1.2"
+        }
+      ],
+      "year": 2013
+    }
+  ],
+  "scope": "selected raster printed labels only; manual transcription replay, not independent pixel interpretation"
+}
