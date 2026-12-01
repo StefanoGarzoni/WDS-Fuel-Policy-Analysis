@@ -1,0 +1,91 @@
+{
+  "stage": "S06 selected residual February charts and native historical credit panels; actual SQL pending",
+  "base_certified_commit": "0d7ae3503a33fa57bb4df44f95f1d3584e5e40cf",
+  "source_archives": {
+    "WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8",
+    "WDS_UNRAE_CREDIT_OTHER_EDITIONS_RETRY.zip": "7669404b4100ef726eba1e6b869f763c1716dc6b97651bc5ffaf7b48f8011760",
+    "WDS_UNRAE_CREDIT_OTHER_EDITIONS_REVIEW.zip": "07b35511d6d23248d8a2d411085aec4c291e936379c2ee1c89a1e94e6e867f39"
+  },
+  "source_archive_sizes": [
+    1651904,
+    8346414,
+    2010059
+  ],
+  "credit_release_asset_ids": [
+    817433862,
+    817588060,
+    817589090
+  ],
+  "prior_archive_asset_id": 812472192,
+  "handoff_sha256": "1c6ef7067195f53e4f1ece29368c612781732d838876077332fb48b7d3659205",
+  "handoff_bytes": 23524,
+  "scripts": {
+    "normalize_unrae_r15.py": "c58489403bf1ac18d05d4ed6e32c903fbb6bc8364de068e36067f69bfa5065d8",
+    "validate_unrae_r15.py": "a1938b3e244b4fd52ff22f72d5c0ffe26d03d57c0c27d5727c4bdd9f6477e7ea",
+    "run_unrae_r15_sql.py": "122ba9a9f720550e62a24d30b7186efdc1c066dd95b08ba1d807d0e4854088c8",
+    "run_unrae_r15_handoff.py": "28189de2ea8d546ca8a9848a22c0525abf6ea1c286d26d293a69ce624f688779"
+  },
+  "exports": {
+    "unrae_r15_cells.csv": "276ea988021932b7f0075aaa949621c69dc075184fb53934fd0664de05c56cdf",
+    "unrae_r15_qa.json": "69e86800ab76149ac61bbf49570778e992acc357aea16920ed35bcf50759615e",
+    "unrae_r15_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d"
+  },
+  "r14_runner_sha256": "794b66625ab0d52f8ba75c96f4f1b4c5ced0b78f1a5381d7c09a99a09eaa1cbc",
+  "migration_047_sha256": "74e682f5d430a139947fcff6255a8b39c5ccc4b24db04fe2eccebf3d3a919cf3",
+  "positions": 985,
+  "new_snapshots": 0,
+  "selected_pages": 37,
+  "contributing_documents": 3,
+  "scope_counts": {
+    "credit_full_commercial": 285,
+    "credit_full_new": 388,
+    "credit_full_used": 312
+  },
+  "expected_flags": {
+    "age_denominator_unspecified": 30,
+    "chart_region_bbox": 308,
+    "chart_window_2024_2025": 68,
+    "denominator_unspecified": 22,
+    "jan_to_month": 327,
+    "literal_amount_bins": 15,
+    "manual_visual_printed_label": 308,
+    "monthly_printed_only": 200,
+    "native_printed_claim": 11,
+    "native_printed_label": 666,
+    "native_word_bbox": 677,
+    "printed_growth_basis_uncertain": 67,
+    "prose_period_unspecified": 2,
+    "provisional": 40,
+    "repeat_chart_label": 124,
+    "top5": 34,
+    "used_legend_conflict": 26,
+    "visual_map_region": 108,
+    "visual_region_order": 399,
+    "visual_series_order": 267,
+    "year_label_only": 399
+  },
+  "checks": 96,
+  "checks_pass": 96,
+  "native_share_checks": 34,
+  "repeated_label_checks": 62,
+  "omitted_grid_positions": 144,
+  "prior_credit_page_and_id_overlap": 0,
+  "prior_credit_rows_checked": 957,
+  "replays": 2,
+  "pymupdf_version": "1.26.7",
+  "independent_pixel_interpretation": false,
+  "offline_negative_validation_checks": 20,
+  "offline_negative_hash_checks": 3,
+  "prior_full_preflight_locally_run": false,
+  "expected_domestic_positions": 63375,
+  "expected_european_positions": 255,
+  "expected_combined_positions": 63630,
+  "expected_combined_snapshots": 229,
+  "expected_sql_aggregates": 82,
+  "expected_negative_sql_checks": 3,
+  "expected_load_groups": 40,
+  "expected_original_view_rows": 464,
+  "expected_canonical_migrations": 47,
+  "no_new_ddl": true,
+  "owner_sql_pending": true
+}

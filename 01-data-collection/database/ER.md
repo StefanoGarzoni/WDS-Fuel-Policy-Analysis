@@ -745,3 +745,7 @@ Reuse 035/036/047. 289 printed numeric chart positions, grain PDF/page/chart/log
 ## UNRAE R14 credit vintages and regional charts — additive S09 (2026-12-01)
 
 Reuse 035/036/047, existing PDF/page/chart/logical row/column grain. 174 native token bbox and 494 chart-region bbox positions; five new report snapshots, 668 additional domestic facts. Preserve literal period labels, geographic scope, provisional and cross-vintage flags. Verified 62,390 domestic + 255 comparative = 62,645 / 229. [R14 design](../electric-mobility/italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md). Real SQL exact readback twice and full regression PASS. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R14.md). No new DDL.
+
+## UNRAE R15 residual and native credit panels — S06 (2026-12-01)
+
+Reuse 035/036/047. 985 selected observations, 677 native word bbox / 308 chart-region bbox, three existing source identities. Explicit monthly periods within annual report family; exact chart-window share or denominator unspecified, year-only nominal bounds and repeat-chart flags. Expected 63,375 domestic + 255 comparative = 63,630 / 229. [R15 design](../electric-mobility/italy-registrations/gap-recovery/R15_CREDIT_RESIDUAL_NATIVE_20261201.md). Real SQL pending.

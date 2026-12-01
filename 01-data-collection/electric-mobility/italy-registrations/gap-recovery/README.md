@@ -125,3 +125,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R14 additive S09 — 2026-12-01
 
 [Certificate](CERTIFICATION_R14.md) · [SQL](recovery_20261130/r14/sql_integration_evidence.json) · [Review](recovery_20261130/r14/s09_review.json) · [Release retrieval](recovery_20261130/r14/fresh_release_retrieval.json). 668 positions, 62,645 / 229. Twelve remote artifact checks, two fresh deterministic replays, 37 SQL groups, 60 aggregates, three negative checks PASS. Three credit archive assets verified. No new DDL; remaining content and historical gaps open.
+
+## R15 selected residual and native historical credit panels — 2026-12-01
+
+[Review](R15_CREDIT_RESIDUAL_NATIVE_20261201.md) · [Frozen contract](recovery_20261130/r15_contract.json). 985 additional positions, 37 pages, three reused snapshots; 677 native / 308 visual; 96 checks PASS, 124 repeat-label flags, 144 omissions. Two deterministic replays, 20 semantic and three hash mutation tests PASS. Expected 63,630 / 229; actual prior preflight/SQL pending. All three raw credit archives already pinned in private Releases; no new DDL.
