@@ -61,7 +61,7 @@ A second AI agent, not the transcriber, compared rule rows with the acts:
 
 - **No independent human review was performed.** The S01 requirements and the "Lombardy regional only" scope were not individually reviewed by the owner.
 - **Reuse (LEZ-013):** the regional legal notice reserves all rights unless a licence is stated. This certificate does not authorize redistribution. The owner must check the terms before sharing the originals.
-- At certification the artifacts were **not yet committed**. The [storage contract](../../README.md#large-immutable-source-archives), subject to those source rights, is met only once they are in the project GitHub repository with unchanged bytes.
+- At certification the artifacts were not yet committed; they are now committed in 3b5ba97 (SQL re-run 2026-12-01 passed). The [storage contract](../../README.md#large-immutable-source-archives), subject to those source rights, is met only while the pushed bytes stay unchanged; the pushed state has not been verified.
 - Any change to the files below, a new source vintage or a change in the rules requires a new version and recertification.
 
 ## Version fingerprints

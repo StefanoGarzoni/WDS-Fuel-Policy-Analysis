@@ -12,7 +12,7 @@
 
 ## Requirements (S01)
 
-**Status: approved by the dataset owner on 2026-12-01.** These are requirements derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories), not claims about what the source publishes. Source coverage, breakdowns and measure definitions are unverified until assessment (S02) and profiling (S04).
+**Status: approved by the dataset owner on 2026-12-01.** These are requirements derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories), not claims about what the source publishes. Source coverage, breakdowns and measure definitions were verified at assessment (S02) and profiling (S04); see the S04 profile.
 
 ### Research questions
 

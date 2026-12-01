@@ -57,7 +57,7 @@ Effective dates: for 7 EU acts (2005/55/EC onwards) they match the rule in the a
 
 - Extraction and this review were done by the same AI agent. **No independent human review was performed.** In particular, the assignment of dates to vehicle scopes inside multi-date paragraphs should be spot-checked.
 - **Database sync (2026-12-01):** the coordinating session applied the reserved edits to `database/ER.md`, `database/README.md`, `database/source_catalog.csv`, `database/schema/.gitattributes` and the category catalog, after rerunning the tests, the SQL validation and the fingerprint comparison. No fingerprinted artifact changed.
-- At certification the artifacts were **not yet committed**. The [storage contract](../../README.md#large-immutable-source-archives) is met only once they are in the project GitHub repository with unchanged bytes.
+- At certification the artifacts were not yet committed; they are now committed in 3b5ba97 (SQL re-run 2026-12-01 passed, see S09 re-verification note). The [storage contract](../../README.md#large-immutable-source-archives) is met only while the pushed bytes stay unchanged; the pushed state has not been verified.
 - Any change to the files below, a new source vintage, or a change in the law requires a new version and recertification. Italian Euro 5 dates have changed twice since 2023.
 
 ## Version fingerprints
