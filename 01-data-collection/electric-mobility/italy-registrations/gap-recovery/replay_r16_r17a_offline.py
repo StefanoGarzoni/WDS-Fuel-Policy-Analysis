@@ -51,7 +51,9 @@ def main():
   result={name:sha(out/name) for name in contract['exports']};req(result==contract['exports'],'R16 output hash equality');r16.append(result)
  print('R16_TWO_CANONICAL_REPLAYS_PASS',json.dumps(r16,sort_keys=True),flush=True)
  x=v.run(paths);req(x==v.run(paths),'source input replay');print('R16_SOURCE_INPUT_REPLAY_PASS',json.dumps(x,sort_keys=True),flush=True)
- docs=n.sources(paths);spec=(R17/'spec_r17a.txt').read_text(encoding='utf-8');rows,loc,coverage=n.build(docs,spec);expected={f.name:sha(f) for f in R17.glob('unrae_r17a_*')};req(len(expected)==3,'retained export census')
+ review=json.loads((R17/'offline_review.json').read_text(encoding='utf-8'))
+ req(sha(HERE/'normalize_r17a.py')==review['script_sha256'] and sha(R17/'spec_r17a.txt')==review['spec_sha256'] and sha(HERE/'verify_r16_source_inputs.py')==review['r16_source_verifier_sha256'],'R17A code/spec pins')
+ docs=n.sources(paths);spec=(R17/'spec_r17a.txt').read_text(encoding='utf-8');rows,loc,coverage=n.build(docs,spec);expected=review['exports'];req({f.name:sha(f) for f in R17.glob('unrae_r17a_*')}==expected,'retained export census and pins')
  r17=[]
  for i in (1,2):
   rr,ll,cc=n.build(n.sources(paths),spec);res=n.save(a.out/('r17a_replay_'+str(i)),rr,ll,cc);req(res==expected,'R17A retained export equality');r17.append(res)

@@ -129,3 +129,12 @@
 /gap-recovery/run_unrae_r16_sql.py -text -filter -working-tree-encoding
 /gap-recovery/replay/history/run_unrae_r16_handoff.py -text -filter -working-tree-encoding
 /gap-recovery/replay/history/WDS_UNRAE_R16_SQL_HANDOFF.zip -text -filter -working-tree-encoding
+
+# R17A byte-pinned replay files
+/gap-recovery/normalize_r17a.py -text
+/gap-recovery/verify_r16_source_inputs.py -text
+/gap-recovery/replay_r16_r17a_offline.py -text
+/gap-recovery/recovery_20261130/r17a/spec_r17a.txt -text
+/gap-recovery/recovery_20261130/r17a/unrae_r17a_cells.csv -text
+/gap-recovery/recovery_20261130/r17a/unrae_r17a_snapshots.csv -text
+/gap-recovery/recovery_20261130/r17a/unrae_r17a_qa.json -text
