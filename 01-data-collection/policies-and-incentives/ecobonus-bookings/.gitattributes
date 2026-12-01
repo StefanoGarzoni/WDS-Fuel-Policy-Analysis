@@ -1,0 +1,7 @@
+# Hashed and byte-compared files keep their bytes; the shell script must not get CRLF.
+raw/** -text
+processed/*.csv -text
+load_ecobonus_bookings_sqlserver.sql -text
+validate_ecobonus_bookings_s08.sql -text
+*.py -text
+run_sql_validation.sh text eol=lf

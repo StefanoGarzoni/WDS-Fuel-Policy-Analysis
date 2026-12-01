@@ -347,7 +347,8 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.fuel_tax_rates` | Dated fiscal validity | ADM and policy sources | Candidate | Not verified |
 | `wds.incentive_programs` / `wds.policy_events` | Program header and shared dated legal events (program link optional) | ev-incentives (1 program, 28 events); policy sources | **DDL defined** ([048](schema/048_incentive_programs.sql), [049](schema/049_policy_events.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
 | `wds.incentive_grant_terms` / `wds.incentive_funding` | Dated grant terms and funding lines per legal act | ev-incentives (171 terms, 110 funding lines) | **DDL defined** ([050](schema/050_incentive_grant_terms.sql), views [051](schema/051_incentive_views.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
-| `wds.incentive_utilization` / `wds.policy_benefits` / `wds.access_restrictions` | Bookings and location-dependent rules | Ecobonus and policy sources | Candidate | Not verified |
+| `wds.incentive_utilization` | Printed point-in-time booking counts, snapshot SHA FK | ecobonus-bookings (79 rows, 74 certified) | **DDL defined** ([052](schema/052_incentive_utilization.sql)) | Disposable SQL Server 2022 only, 2026-12-01 |
+| `wds.policy_benefits` / `wds.access_restrictions` | Location-dependent rules and benefits | Policy sources | Candidate | Not verified |
 | `wds.ev_registrations` | Source vintage × area/type × frequency × source date × drivetrain; source-defined counts, shares, windows and group flags | Ember (IEA and UNRAE use separate native facts) | [032](schema/032_ev_registrations.sql), real SQL verified for Ember | 47,014 rows; full-field equality, zero reimports |
 | `wds.ev_fleet_impact` | Latest-area modelled fleet and annualized energy/oil displacement estimates, separate from observed stock | Ember | [033](schema/033_ev_fleet_impact.sql), real SQL verified | 61 original rows; all reference dates reconciled |
 | `wds.v_ember_monthly_ev_share` | Exact vintage/area/month pairing of EV aggregate and all-drivetrain denominator | Ember | [034](schema/034_ev_registrations_view.sql), real SQL verified | 6,355 view rows, 188 retrospective MASE CSV matches |
@@ -767,3 +768,13 @@ erDiagram
 ```
 
 `program_code` is a label without a foreign key, so sources without a program can use `policy_events`. S09 for a defined row subset only: [certificate](../policies-and-incentives/ev-incentives/CERTIFICATION.md).
+
+## Incentive utilization (ecobonus-bookings), 2026-12-01
+
+```mermaid
+erDiagram
+    source_snapshots ||--o{ incentive_utilization : "source_id + sha"
+    incentive_programs }o..o{ incentive_utilization : "program_code label, no FK"
+```
+
+Point-in-time counts; dimensions overlap and must not be summed together. S09 for one snapshot subset only: [certificate](../policies-and-incentives/ecobonus-bookings/CERTIFICATION.md).

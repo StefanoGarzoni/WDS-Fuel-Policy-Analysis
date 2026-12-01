@@ -14,7 +14,7 @@ FUEL_MARKET__OIL_IMPORTS_STOCKS,fuel-market,oil-imports-stocks,wds.oil_supply_no
 FUEL_MARKET__OPEC_PRODUCTION,fuel-market,opec-production,wds.oil_production + wds.oil_production_series,ddl_defined,https://www.eia.gov/opendata/bulk/INTL.zip
 POLICIES_AND_INCENTIVES__FUEL_TAXES,policies-and-incentives,fuel-taxes,wds.fuel_tax_rates,candidate,https://www.adm.gov.it/portale/-/aliquote-nazionali-anni-precedenti
 POLICIES_AND_INCENTIVES__EV_INCENTIVES,policies-and-incentives,ev-incentives,wds.incentive_programs,ddl_defined,https://www.mimit.gov.it/it/incentivi/ecobonus-automotive
-POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS,policies-and-incentives,ecobonus-bookings,wds.incentive_utilization,candidate,https://ecobonus.mimit.gov.it/dati-e-numeri
+POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS,policies-and-incentives,ecobonus-bookings,wds.incentive_utilization,ddl_defined,https://ecobonus.mimit.gov.it/dati-e-numeri
 POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS,policies-and-incentives,environmental-regulations,wds.policy_events,candidate,https://www.normattiva.it/
 POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES,policies-and-incentives,local-emission-zones,wds.access_restrictions,candidate,https://www.regione.lombardia.it/
 POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS,policies-and-incentives,ev-tax-benefits,wds.policy_benefits,candidate,https://www.aci.it/

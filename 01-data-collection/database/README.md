@@ -129,3 +129,7 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 ## Fiscal incentives — DDL 048-051 (2026-12-01)
 
 [048](schema/048_incentive_programs.sql) program header, [049](schema/049_policy_events.sql) shared legal events, [050](schema/050_incentive_grant_terms.sql) grant terms and funding, [051](schema/051_incentive_views.sql) analytical view and publication-safe function. Verified with `ev-incentives/run_sql_validation.sh` in a disposable SQL Server 2025 container (not 2022): schema and load twice, 19 same-source and 4 cross-dataset checks, one negative check. They replace uncommitted drafts numbered 043/044. **S09 for a defined row subset only** ([certificate](../policies-and-incentives/ev-incentives/CERTIFICATION.md)); no persistent deployment.
+
+## Incentive utilization — DDL 052 (2026-12-01)
+
+[052](schema/052_incentive_utilization.sql) stores printed booking counts with screenshot SHA lineage and a retrieval-time-safe function. Verified with `ecobonus-bookings/run_sql_validation.sh` in a disposable SQL Server 2022 container: double load, 79 rows reconciled, 14 checks, one negative check. **S09 for 74 rows of one snapshot only** ([certificate](../policies-and-incentives/ecobonus-bookings/CERTIFICATION.md)); no persistent deployment.
