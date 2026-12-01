@@ -1,0 +1,28 @@
+# UNRAE R11 — Experian–UNRAE Credit & Mobility press claims (2026-12-01)
+
+**S06 selected candidate; real SQL pending.** [Current R10 S09](CERTIFICATION_R10.md) · [Frozen contract](recovery_20261130/r11_contract.json) · [R3 review archive](recovery_20261130/r3/github_review_archive_manifest.json).
+
+## Inputs and selection
+
+Pinned private Release 812472192 (89,050,817 bytes); full local archive SHA-256, CRC and 31 member identities validated on each replay. Original press PDF `8a19f7d5cdd5d4998e50bb44ee89a5d7585f6121b5d643c76703314ad3b8e283`, 188,590 bytes, three pages, article 7530, published 2026-02-19. Already retained in baseline Release 811775968. All 222 prior contributing snapshot IDs inspected on main: no collision. The first two pages were rendered and read, native words and original token/coordinates checked. This is a press summary, not the full report or a credit microdataset.
+
+| Segment | Selected positions |
+| --- | ---: |
+| New-car market | 10 |
+| Used-car market | 13 |
+| Commercial vehicles | 3 |
+| Total | 26 |
+
+Report vintage 2025; source-native observation periods 2024–2025, including November 2025 YoY and Jan–Nov 2024/25 used HEV observations. One canonical occurrence per selected claim; repeat headline/bullet/quote mentions not independently counted. Numeric tokens (including surrounding punctuation) and native word bbox retained, QA stores block/line/word locator and paragraph SHA-256. The selected annual family describes the report, not a claim that every observation is annual. Two unsigned printed declines (new registrations age 18–29 and commercial funding amount EUR 35,001–50,000) normalized as negative based on surrounding text and flagged. Two market-share denominators not sufficiently specified, flagged rather than inferred. New-car November request +11% is press-rounded, not substituted with the full report's more precise +11.2%. Pp changes for vehicle price groups separate from percent growth. Source-worded financing share is not relabeled as approved/disbursed loans. Used HEV share and transfer change retained as Jan–Nov comparisons. Regional aggregate Sicily/Campania/Apulia not represented as a single region. Approximate five-region share (quasi 60%), repeated mentions, quoted 2026 forecast and January commentary outside selected study window, methodology scale and corporate details not loaded; no implied causal relationships or reconstructed microdata.
+
+## Full report identified, not acquired
+
+The original PDF page 2 links to [article 7529](https://unrae.it/pubblicazioni/osservatorio-credit-mobility/7529/osservatorio-credit-mobility), same publication date, 2025 data. Official [full PDF](https://unrae.it/files/Osservatorio%20Credit%20%20Mobility%20-%20Febbraio%202026%20-%20finale_6996d806a9b29.pdf) was accessible to web review (41 pages); title, new/used/commercial sections and sample monthly-change chart inspected. It distinguishes monthly funding requests from registrations and states no direct same-month linkage. Reviewer raw-byte retrieval failed, so no pinned original bytes, snapshot, or extracted full-report rows are claimed here. The owner wrapper optionally attempts direct acquisition from official hosts after publishing the R11 SQL candidate; validates PDF header, size bound, redirect host, 41-page count and title, records retrieval metadata and SHA-256, packages exact PDF bytes plus acquisition manifest in `WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip`. Separate review transport only; no automatic upload of unreviewed full report, no effect on R11 SQL PASS if retrieval fails. Review and archive the full source before extraction, including redistribution/retention assessment. The full report is additional to the 223 originally acquired PDF identities, not part of that denominator.
+
+## Integration and QA
+
+Existing 035 fact, shared provenance and 036/047 unchanged. 26 numeric positions, unique IDs/physical keys/native word boxes; 13 distinct metric types/grouped technical SQL checksums. Two deterministic replays, three byte-identical exports each, 26 exact native token/coordinate matches. 15 adversarial validation mutations and three export hash mutations rejected; four new scripts compile, package CRC/member byte checks pass. R11 combined preflight tested with real R11 rows and simulated prior 61,073 domestic/255 comparative/222 snapshot context, including cross-table collision rejection. Optional acquisition exercised with a synthetic PDF and simulated network failure; no actual full report acquisition in reviewer environment. Retained R10 SQL body exactly except function signature and disposable database/container naming; appended R11 after all previous regression gates. Full prior preflight and real SQL pending. Expected 61,099 domestic + 255 comparative = 61,354 / 223; 28 load groups, exact readback twice and zero repeat inserts, lineage, 13 R11 grouped technical checksums, 26 native-claim flags, two contextual-negative flags, two unspecified-denominator flags, three Jan–Nov flags, two negative SQL constraints and full prior fact/view readback. 464 original view rows, 40 Ember / 80 MASE pairs, 40 MIT / 51 R6 / 211 R7 / 48 R8 / 27 R9 / 51 R10 technical aggregate checks. No new DDL; 47 canonical migrations.
+
+## Remaining
+
+223 previously acquired PDFs / 3,719 pages, currently 222 contributing; after R11 S09 all 223 would contribute, without implying complete extraction. Separately recover and review the newly identified full report; 18 quantitative image-only panels, other native/raster Book charts and press content, nine historical monthly powertrain gaps, 21 publication hints, 25 unverified contributing publication dates, full baseline PDF replay and integrated build/restore remain open.
