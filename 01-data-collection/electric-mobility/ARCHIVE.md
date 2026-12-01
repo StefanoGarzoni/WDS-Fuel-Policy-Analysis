@@ -143,3 +143,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R16 archive replay — 2026-12-01
 
 Three existing private credit archives verified by SHA-256/CRC; six exact PDF identities and two canonical replays match frozen export hashes. No new archive. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R16.md).
+
+## Motus-E post-S09 preservation — 2026-12-01
+
+Three new originals: [Release asset evidence](motus-e-charging/gap-recovery/post_s09_20261201/release_evidence.json); remote digest and local regenerated archive agree. Twenty originals reused. All eight owner evidence ZIP members retained exactly as separate Git files, with [pins](motus-e-charging/gap-recovery/post_s09_20261201/s09_review.json); no duplicate ZIP container required. [Certificate](motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md).

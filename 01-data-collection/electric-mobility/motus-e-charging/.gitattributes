@@ -13,3 +13,7 @@
 "/replay/history/handoffs/WDS_MOTUS_S06_SQL_HANDOFF.zip" -text -filter -working-tree-encoding
 # Recovered immutable artifact bytes
 "/processed/profiles/r2/object_inventory.json" -text -filter -working-tree-encoding
+
+# Byte-pinned post-S09 evidence, including Windows CRLF SQL proof
+/gap-recovery/post_s09_20261201/** -text -filter -working-tree-encoding
+/gap-recovery/WDS_MOTUS_POST_S09_SQL_HANDOFF.zip -text -filter -working-tree-encoding

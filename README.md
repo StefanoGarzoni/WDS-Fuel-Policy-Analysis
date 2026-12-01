@@ -52,3 +52,5 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 [Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
 
 **Artifact preservation:** the private GitHub repository is the authoritative project archive. All research inputs, outputs, code and evidence must be retrievable from dataset paths or immutable GitHub Release assets indexed there. Local copies are caches/backups; source rights exceptions must be explicit. [Phase storage contract](01-data-collection/README.md#large-immutable-source-archives).
+
+Motus-E [post-S09 closure](01-data-collection/electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md): 1,849 selected positions; category-wide closure remains open.

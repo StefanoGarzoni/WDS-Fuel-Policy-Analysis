@@ -1,0 +1,103 @@
+{
+  "status": "S09_ADDITIVE_PASS_POST_S09_CLOSED_SELECTED_SCOPE",
+  "date": "2026-12-01",
+  "owner_candidate": "a5728f8124c8b324553b8888385595296b209645",
+  "owner_evidence_zip": {
+    "sha256": "0e818e7bc30cd3fdb742baf90964e14800da145a45caa4f348cdda2c1cb643f8",
+    "member_census": 8,
+    "crc_pass": true,
+    "storage": "all eight exact member bytes retained separately; redundant ZIP container not retained on Git"
+  },
+  "review_package": {
+    "sha256": "c29cdb1b94ed792feab3615f670b5e542c7d57ce2ca7a53bdbfcdbb457e6bcc3",
+    "objects": 23,
+    "independently_verified": true
+  },
+  "independent_normalization_replays": 2,
+  "exact_observations_locators_review_and_new_archive_hash": true,
+  "dependencies": {
+    "PyMuPDF": "1.26.7",
+    "beautifulsoup4": "4.14.3",
+    "owner_pyodbc": "5.5.0",
+    "owner_soupsieve": "2.10",
+    "owner_typing_extensions": "4.16.0"
+  },
+  "owner_sql": {
+    "snapshots": 329,
+    "documents": 241,
+    "facts": 1849,
+    "workbook_native": 1207,
+    "repeat_inserts": 0,
+    "exact_view": 1849,
+    "exact_native": 762,
+    "annual_comparison_pairs": 6,
+    "additional_metric_aggregates": 18,
+    "negative_rollbacks": 3
+  },
+  "original_release": {
+    "asset_id": 818795775,
+    "bytes": 1494201,
+    "sha256": "794578d10a38a88caba81bb321b69e985332be694085c158bb90fb349512ddd1",
+    "remote_metadata_match": true,
+    "independently_reconstructed_archive_hash_match": true,
+    "independent_remote_byte_download": false
+  },
+  "artifacts": [
+    {
+      "path": "sql_integration_evidence.json",
+      "git_blob": "d1ad5ad562655a9fffbe9e3f81e9a49bde63e563",
+      "sha256": "c604574ac130ff6b32cccaa6b20f1dd4c715220b9cebdc71fe77a269ccc25a84",
+      "bytes": 5581
+    },
+    {
+      "path": "release_evidence.json",
+      "git_blob": "3725b5183edf7a1ef366ff8418b7347bb3e1f8c5",
+      "sha256": "0822fa12d28b98ad9e5a2d8ba883eb9381b7f4217fbf6fdad7a870491a0a1aa8",
+      "bytes": 442
+    },
+    {
+      "path": "generated_sql_runner.py",
+      "git_blob": "e1fee573fc03e2ae2d1eb94b2cf5bb2aa95b47b7",
+      "sha256": "e5bcf23072c1672b4343db46638d57bfe724671ff27edc6ab86b149f603685f4",
+      "bytes": 13419
+    },
+    {
+      "path": "candidate/post_s09_documents.csv",
+      "git_blob": "bc8bbcb30135863fb49c13e5357bed7873e17e2c",
+      "sha256": "e36e70cd97bae69e9cdb2ea960592eaf2798b6ee51cf60aa190151f3dec602b1",
+      "bytes": 35450
+    },
+    {
+      "path": "candidate/post_s09_observations.csv",
+      "git_blob": "b68ed13788ea82b3b3f9e13b21b4fae62cc65170",
+      "sha256": "b659fb98cd51e5b62781e709287ece9ee42c0c979a7d342d8e0e328e4b475739",
+      "bytes": 81747
+    },
+    {
+      "path": "candidate/post_s09_snapshots.csv",
+      "git_blob": "f5b675b4f2d75c6fb1ae28bb9588b6930c94152d",
+      "sha256": "b4849a3c8d826ed9f538acc4a8284e7cdbb55f7b59e34ba250450e94d253d341",
+      "bytes": 798
+    },
+    {
+      "path": "candidate/normalization_review.json",
+      "git_blob": "f4bf456e2333d04ee8de446f352c0c9c064c08d0",
+      "sha256": "121172174195686b0ed007099591c572bcbb4be42eda8fce69a9755587eada82",
+      "bytes": 1177
+    },
+    {
+      "path": "candidate/post_s09_locators.json",
+      "git_blob": "2e4dafb0af353ea732ca0e379367569fa565c354",
+      "sha256": "dcbed920b5ec90f4f17e2f2186f8dc053382a801cb810362dc964be28e4be864",
+      "bytes": 97304
+    }
+  ],
+  "limits": [
+    "No independent second real SQL run",
+    "No integrated database build or restore",
+    "No complete territorial coverage or second visual transcription",
+    "No public redistribution permission asserted",
+    "25 differing-value baseline comparison groups retained, not arbitrary correction"
+  ],
+  "closed_scope": "Post-S09 selected material recovery only; bounded limitations retained."
+}

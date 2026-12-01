@@ -36,3 +36,7 @@ For SQL preflight/load, extract the byte-exact EAFO Italian AFIR CSV from the se
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 15/15 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 **Post-S09 recovery:** [P01–P04 checkpoint](gap-recovery/POST_S09_REVIEW_20261201.md). Certified national quarterly counts complete over 2020-09–2026-09; territorial/activation recovery targeted in one 23-source batch (20 already archived, three public leads). No change to S09 or schema before actual review and SQL.
+
+**Post-S09 P05 candidate:** [selected recovery and final SQL handoff](gap-recovery/POST_S09_CANDIDATE_20261201.md). 192 new positions, 49 sections, three new snapshots; real SQL and original archive publication passed. See current certificate below.
+
+**Current certified scope:** [post-S09 additive certificate](gap-recovery/CERTIFICATION_POST_S09.md), 1,849 positions / 329 snapshots / 241 sections. Original baseline preserved. No more marginal recovery before integrated category build.

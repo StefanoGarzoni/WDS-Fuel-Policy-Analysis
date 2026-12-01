@@ -108,3 +108,5 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## UNRAE R16 additive S09 — 2026-12-01
 
 64,424 / 229; owner real SQL, independent remote review, original input replay and owner double canonical replay PASS. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R16.md). No new DDL; R17A separate candidate. Integrated build pending.
+
+Motus-E post-S09 selected recovery closed: 1,849 / 329, 192 additions, original Release verified, two independent replays and real SQL PASS. [Review](motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md); category-wide build/restore still open.

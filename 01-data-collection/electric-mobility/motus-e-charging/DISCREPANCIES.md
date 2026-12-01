@@ -32,3 +32,7 @@
 
 | MOTUS-026 | Post-S09 core count audit: 217 repeated comparison groups, including 25 differing-value groups (six metrics, explicit month, territory, unit and regime) | [Exact comparison evidence](gap-recovery/post_s09_audit.json); review vintages, rounding and mislabeling, do not delete as physical duplicates or choose arbitrary values. Zero duplicate physical keys. |
 | MOTUS-027 | Direct regional point counts missing or partial across later quarters; annual AC/DC tables distinct | [23-source plan](gap-recovery/post_s09_targets.json); preserve partial ranks, do not invent full regional coverage. Paid/low-value sources excluded or deferred with [rationale](gap-recovery/POST_S09_REVIEW_20261201.md). |
+
+| MOTUS-028 | Selected post-S09 additions: partial regional/provincial ranks, approximate availability, different power-class denominators, June 2023 Campania paragraph repeats March date; March 2024 PDF marked INTERNAL | [Candidate review](gap-recovery/POST_S09_CANDIDATE_20261201.md): retain explicit printed positions and scope flags, omit ambiguous Campania date and map colors, retain private originals without asserting redistribution rights. SQL pending. |
+
+MOTUS-026–028 post-S09 final disposition: [certificate](gap-recovery/CERTIFICATION_POST_S09.md). 192 selected additions S09, remaining source-limited gaps and ambiguous/repeated observations explicitly retained or excluded. No arbitrary corrections.

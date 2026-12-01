@@ -143,3 +143,7 @@ UNRAE R16 C3-GAP-06/21: UNRAE-044 selected 794 labels, original 97.3% price-shar
 R16 S09 C3-GAP-06/21: UNRAE-044 selected scope certified; 794 positions, source discrepancy and omission/revision flags preserved. [Certificate](../italy-registrations/gap-recovery/CERTIFICATION_R16.md). Further content and legacy gaps open.
 
 Motus-E P01–P04: MOTUS-026/027 — direct territorial coverage gaps; 217 core count repeat groups, 25 differing-value groups, zero physical duplicates. [Review](../motus-e-charging/gap-recovery/POST_S09_REVIEW_20261201.md). Preserve vintages and review consolidated source package before normalization; no new S09 increment.
+
+Motus-E P05: MOTUS-028 — 23/23 source objects verified, 192 selected additional positions. Partial ranks, inconsistent dates and scope boundaries explicitly retained or excluded. [Review](../motus-e-charging/gap-recovery/POST_S09_CANDIDATE_20261201.md). No S09 increment before real SQL.
+
+Motus-E MOTUS-026–028: post-S09 selected recovery closed; 192 additions certified, 217 repeat and 25 differing-value groups remain source-labelled, partial territory and paid/404 limits retained. [Certificate](../motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md).

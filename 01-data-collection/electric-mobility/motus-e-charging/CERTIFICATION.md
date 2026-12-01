@@ -50,3 +50,7 @@ Seven annual editions (V public summary only), nine PDFs/249 pages retained; 101
 - Report 2025 headline 73,047 installed / 62,145 active, regional columns sum to one more each. Six HTML conflicts, 30 undated HTML positions, ambiguous early dates, workbook fractional counts and additional residuals preserved.
 - Public 2023 summary only; paid full report and XLS excluded; two 404 links, non-exhaustive PDF/figure mapping, incomplete territorial detail and unverified historical publication dates. Manual visual transcriptions not independently repeated; replay checks frozen transcription, not a new reading.
 - Both original ZIPs and exports remain local; retain durably. No new network retrieval, blanket redistribution permission, permanent deployment or independent second real SQL run claimed.
+
+## Additive certificate — 2026-12-01
+
+[Post-S09 selected recovery closed](gap-recovery/CERTIFICATION_POST_S09.md), cumulative 1,849 facts / 329 snapshots. This baseline certificate remains immutable in scope; additive evidence and original archive publication are linked separately.

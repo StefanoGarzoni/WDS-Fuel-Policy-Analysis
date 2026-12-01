@@ -1,0 +1,36 @@
+{
+  "exports": {
+    "post_s09_locators.json": "dcbed920b5ec90f4f17e2f2186f8dc053382a801cb810362dc964be28e4be864",
+    "post_s09_observations.csv": "b659fb98cd51e5b62781e709287ece9ee42c0c979a7d342d8e0e328e4b475739"
+  },
+  "geo_levels": {
+    "national": 63,
+    "province": 59,
+    "region": 70
+  },
+  "metrics": {
+    "active_public_points": 8,
+    "active_public_points_by_current": 11,
+    "installed_points_power_share": 13,
+    "installed_public_points": 110,
+    "motorway_additional_points_within_3km": 1,
+    "motorway_fast_dc_points": 2,
+    "motorway_fast_dc_share": 9,
+    "motorway_fast_points_per_100km": 3,
+    "motorway_fast_share": 1,
+    "motorway_high_power_share": 14,
+    "motorway_pending_points": 1,
+    "motorway_points_as_reported": 1,
+    "motorway_points_per_100km": 2,
+    "motorway_service_areas_covered": 1,
+    "motorway_service_areas_covered_share": 6,
+    "motorway_service_areas_total": 1,
+    "pending_activation_points_share": 4,
+    "unusable_infrastructure_share": 4
+  },
+  "new_snapshots": 3,
+  "originals_sha256": "794578d10a38a88caba81bb321b69e985332be694085c158bb90fb349512ddd1",
+  "positions": 192,
+  "sections": 49,
+  "sources": 20
+}

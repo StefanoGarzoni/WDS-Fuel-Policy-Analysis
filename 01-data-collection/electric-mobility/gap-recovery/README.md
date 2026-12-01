@@ -6,7 +6,7 @@
 | ---: | --- | --- |
 | 1 | [EAFO](../charging-infrastructure/README.md) | 25 CSV links with repeated 404; source-native chart endpoints; EU aggregate configurations; HDV and other unresolved exports. |
 | 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 25 unknown contributor dates; all 229 archived PDF identities contribute selected data; 72 residual credit pages at R16 freeze, other Book contents and full baseline replay open. |
-| 3 | [Motus-E](../motus-e-charging/README.md) | Two 404 links, public 2023 summary vs restricted full reports, remaining quantitative territorial tables and figures. |
+| 3 | [Motus-E](../motus-e-charging/README.md) | P07 closed for selected scope; 1,849 facts, territorial/paid/404 limits retained. |
 | 4 | [MIMIT charging](../public-charging-costs/README.md) | 36 intermediate raster price charts, four raster cost charts, earlier/unindexed reports, official machine-readable data. |
 | 5 | [Eurostat electricity](../electricity-prices/README.md) | Historical annex reconciliation and non-equivalent tariff definitions. |
 | 6 | [ACI](../aci-fleet/README.md) | Missing PRA 1970/1972–74/1976–77, unprocessed stock material and historical definitions. |
@@ -17,7 +17,7 @@
 
 For each dataset: inspect existing discrepancy/coverage evidence; acquire exact originals or document exhausted official/archive routes; retain original bytes and distinguish new vintages; profile and reconcile; use existing canonical tables wherever compatible; test additions and regressions against old certified scope; publish code, originals, outputs and proof in the dataset folder or indexed Releases; update parent/child docs, ER and source catalog together. No paid/restricted-source bypass and no imputation of missing source observations. Repeat S09 only for newly verified scopes. Closure requires full artifact/replay audit and integrated database build, backup and independently restored instance.
 
-Next: finish high-value UNRAE gaps with bounded materiality review and one cumulative R17 SQL gate; Motus-E recovery profiling proceeds in parallel. [Mandatory post-S09 protocol](../../POST_S09_RECOVERY.md). No category 4 work before completion of the recovery and integration gates.
+Next: MIMIT charging costs; finish high-value UNRAE gaps and residual EAFO disposition in bounded rounds. [Mandatory post-S09 protocol](../../POST_S09_RECOVERY.md). No category 4 work before completion of the recovery and integration gates.
 
 ## Current recovery checkpoint — 2026-11-30
 
@@ -88,3 +88,7 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Operating refinement (2026-12-01):** apply P01–P07 to every dataset. Existing residual page inventories are review queues, not mandatory exhaustive extraction targets. Prioritize missing comparable periods/territories and useful measures; record explicit exclusion/defer reasons and combine acquisitions/SQL.
 
 **Motus-E P01–P04:** [review](../motus-e-charging/gap-recovery/POST_S09_REVIEW_20261201.md). 25/25 national quarters, no physical duplicates; 217 repeat groups and 25 differing-value groups. One 23-target batch (20 archived, three new URLs), owner acquisition pending. UNRAE R17A remains separate candidate; high-value gaps and one cumulative SQL gate still open.
+
+**Motus-E P05:** [selected recovery](../motus-e-charging/gap-recovery/POST_S09_CANDIDATE_20261201.md). 192 additional positions (70 regional, 59 provincial, 63 national), 3 new source snapshots. Expected 1,849 / 329; real SQL and archive publication pending. S09 unchanged; final owner gate passed; see certificate below.
+
+**Motus-E P07 closed (selected scope):** [certificate](../motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). 1,849 facts / 329 snapshots; no further marginal round. Next MIMIT charging costs; UNRAE high-value gaps and EAFO disposition remain open.

@@ -1,0 +1,91 @@
+# source|locator|period|metric|unit|series|geography:printed token pairs|flags
+9d55c76f|h126|2022-09|installed_public_points|points|territorial published counts|lombardia:5.418|partial_regional_coverage
+63bbff9e|h61|2023-03|installed_public_points|points|territorial published counts|lombardia:6.661;piemonte:4.215;veneto:4.169;lazio:4.032;emilia-romagna:3.732;campania:2.145|partial_regional_coverage
+844f22e1|h71|2023-06|installed_public_points|points|territorial published counts|lombardia:7.657|partial_regional_coverage
+a0e29b80|h59|2023-09|installed_public_points|points|territorial published counts|lombardia:8.094;piemonte:4.713;veneto:4.564;lazio:4.558;emilia-romagna:4.050|partial_regional_coverage
+4b768e5a|h56|2024-03|installed_public_points|points|territorial published counts|lombardia:10.158;piemonte:5.841;veneto:5.167;lazio:5.141;emilia-romagna:4.516|partial_regional_coverage
+5dc0a00f|h58|2024-06|installed_public_points|points|territorial published counts|lombardia:10.902;piemonte:5.775;lazio:5.641;veneto:5.508;emilia-romagna:4.720|partial_regional_coverage
+4cdefb5d|h61|2024-09|installed_public_points|points|territorial published counts|lombardia:11.687;lazio:6.217;piemonte:6.035;veneto:5.690;emilia-romagna:4.946|partial_regional_coverage
+4aab53b5|h64|2024-12|installed_public_points|points|territorial published counts|lombardia:12.926;lazio:6.917;piemonte:6.151;veneto:5.880;emilia-romagna:5.086;campania:4.130|partial_regional_coverage
+9086459b|h59|2025-03|installed_public_points|points|territorial published counts|lombardia:13.306;lazio:7.040;piemonte:6.351;veneto:6.031;emilia-romagna:5.225|partial_regional_coverage
+b09d9686|h62|2025-06|installed_public_points|points|territorial published counts|lombardia:13.763;lazio:7.142;piemonte:6.561;veneto:6.176;emilia-romagna:5.282|partial_regional_coverage
+2c35bf62|h57|2025-09|installed_public_points|points|territorial published counts|lombardia:14.242;lazio:7.447;piemonte:6.777;veneto:6.408;emilia-romagna:5.489|partial_regional_coverage
+d712c49e|h64|2025-12|installed_public_points|points|territorial published counts|lombardia:15.836;piemonte:6.981;lazio:6.975;veneto:6.700;emilia-romagna:5.927;campania:4.969|partial_regional_coverage
+17b48952|h59|2026-03|installed_public_points|points|territorial published counts|lombardia:17.143;piemonte:7.574;veneto:7.413;lazio:6.985;emilia-romagna:6.366|partial_regional_coverage
+f696f77e|h62|2026-06|installed_public_points|points|territorial published counts|lombardia:18.177;piemonte:9.003;veneto:8.122;lazio:7.864;emilia-romagna:6.713|partial_regional_coverage
+5fbb6750|h64|2026-09|installed_public_points|points|territorial published counts|lombardia:18.866;piemonte:9.557;veneto:8.646;lazio:8.161;emilia-romagna:6.951|partial_regional_coverage
+4b768e5a|h57|2024-03|installed_public_points|points|province published counts|p/roma:4.006;p/milano:3.246;p/napoli:2.679;p/torino:2.429;p/brescia:1.600|partial_province_coverage
+5dc0a00f|h59|2024-06|installed_public_points|points|province published counts|p/roma:4.451;p/milano:3.618;p/napoli:2.839;p/torino:2.641;p/brescia:1.681|partial_province_coverage
+4cdefb5d|h62|2024-09|installed_public_points|points|province published counts|p/roma:4.919;p/milano:3.999;p/napoli:2.879;p/torino:2.751;p/brescia:1.764|partial_province_coverage
+9086459b|h60|2025-03|installed_public_points|points|province published counts|p/roma:5.605;p/milano:4.414;p/napoli:3.046;p/torino:2.903;p/brescia:1.867|partial_province_coverage
+b09d9686|h63|2025-06|installed_public_points|points|province published counts|p/roma:5.644;p/milano:4.604;p/napoli:3.092;p/torino:2.963;p/brescia:1.892|partial_province_coverage
+2c35bf62|h58|2025-09|installed_public_points|points|province published counts|p/roma:5.881;p/milano:4.970;p/napoli:3.120;p/torino:3.075;p/brescia:1.843|partial_province_coverage
+f696f77e|h63|2026-06|installed_public_points|points|province published counts|p/milano:7.423;p/roma:6.109;p/torino:4.498;p/napoli:3.470;p/brescia:2.489|partial_province_coverage
+5fbb6750|h65|2026-09|installed_public_points|points|province published counts|p/milano:7.710;p/roma:6.243;p/torino:4.688;p/napoli:3.550;p/brescia:2.588|partial_province_coverage
+c6b20bed|p15|2024-12|active_public_points|points|province reported active points|p/roma:4.098;p/milano:3.427;p/torino:2.538|partial_province_coverage
+c6b20bed|p15|2024-12|active_public_points_by_current|points|DC high power as described|p/milano:909;p/roma:759;p/torino:449;p/brescia:438;p/bolzano:328;p/bergamo:275|partial_province_coverage;source_high_power_DC_definition
+5aaba67c|p24|2025-12|active_public_points|points|province reported active points|p/milano:6.203;p/roma:5.491;p/napoli:3.331;p/torino:3.183;p/brescia:1.976|partial_province_coverage
+5aaba67c|p24|2025-12|active_public_points_by_current|points|DC|p/roma:1.842;p/milano:1.677;p/torino:757;p/napoli:748;p/brescia:613|partial_province_coverage
+9d55c76f|h120|2022-09|unusable_infrastructure_share|fraction|installed infrastructure unusable|IT:12%|approximate
+9d55c76f|h120|2022-06|unusable_infrastructure_share|fraction|installed infrastructure unusable|IT:11,5%|historical_reference
+9d55c76f|h120|2022-09|unusable_infrastructure_share|fraction|DC infrastructure not active|IT:20%|current_type_scope
+9d55c76f|h120|2022-09|unusable_infrastructure_share|fraction|AC infrastructure not active|IT:11%|current_type_scope
+5dc0a00f|h55|2024-06|pending_activation_points_share|fraction|installed points awaiting connection and activation|IT:17,9%|as_reported
+2c35bf62|h59|2024-09|pending_activation_points_share|fraction|installed points awaiting grid connection|IT:18%|historical_reference
+2c35bf62|h59|2025-09|pending_activation_points_share|fraction|installed points awaiting grid connection|IT:14%|as_reported
+9d55c76f|h129|2022-09|motorway_points_as_reported|points|public motorway points|IT:310|as_reported
+9d55c76f|h129|2022-09|motorway_fast_share|fraction|fast or ultrafast as reported|IT:76%|approximate
+9d55c76f|h130|2022-09|motorway_points_per_100km|points_per_100km|all public motorway points|IT:4,2|as_reported
+9d55c76f|h130|2022-09|motorway_fast_points_per_100km|points_per_100km|fast and ultrafast|IT:3,2|as_reported
+dc8f328b|p6|2022-09|motorway_fast_dc_points|points|veloci e ultraveloci DC|IT:234|historical_reference;native_chart_label
+dc8f328b|p6|2023-09|motorway_fast_dc_points|points|veloci e ultraveloci DC|IT:677|native_chart_label
+dc8f328b|p6|2023-09|motorway_fast_points_per_100km|points_per_100km|DC points per 100 km|IT:9,2|native_chart_label
+dc8f328b|p6|2023-09|installed_points_power_share|fraction|P <= 7 kW|IT:9,6%|native_chart_label
+dc8f328b|p6|2023-09|installed_points_power_share|fraction|7 kW < P <= 43 kW|IT:78,1%|native_chart_label
+dc8f328b|p6|2023-09|installed_points_power_share|fraction|43 kW < P <= 50 kW|IT:3,2%|native_chart_label
+dc8f328b|p6|2023-09|installed_points_power_share|fraction|50 kW < P <= 99 kW|IT:1,9%|native_chart_label
+dc8f328b|p6|2023-09|installed_points_power_share|fraction|99 kW < P <= 150 kW|IT:4,1%|native_chart_label
+dc8f328b|p6|2023-09|installed_points_power_share|fraction|P > 150 kW|IT:3,1%|native_chart_label
+37665de5|p12|2024-03|installed_points_power_share|fraction|AC P < 7,4 kW|IT:8,19%|native_chart_label;current_type_from_legend
+37665de5|p12|2024-03|installed_points_power_share|fraction|AC 7,4 kW <= P <= 22 kW|IT:72,91%|native_chart_label;current_type_from_legend
+37665de5|p12|2024-03|installed_points_power_share|fraction|AC P > 22 kW|IT:2,01%|native_chart_label;current_type_from_legend
+37665de5|p12|2024-03|installed_points_power_share|fraction|DC P < 50 kW|IT:0,20%|native_chart_label;current_type_from_legend
+37665de5|p12|2024-03|installed_points_power_share|fraction|DC 50 kW <= P < 150 kW|IT:11,11%|native_chart_label;current_type_from_legend
+37665de5|p12|2024-03|installed_points_power_share|fraction|DC 150 kW <= P < 350 kW|IT:4,96%|native_chart_label;current_type_from_legend
+37665de5|p12|2024-03|installed_points_power_share|fraction|DC P >= 350 kW|IT:0,62%|native_chart_label;current_type_from_legend
+844f22e1|h74|2023-06|motorway_high_power_share|fraction|P > 150 kW|IT:58%|as_reported
+844f22e1|h74|2023-06|motorway_service_areas_covered|areas|service areas with charging|IT:121|as_reported
+844f22e1|h74|2023-06|motorway_service_areas_total|areas|all service areas ART|IT:476|as_reported
+844f22e1|h75|2023-06|motorway_points_per_100km|points_per_100km|all public motorway points|IT:8,9|as_reported
+844f22e1|h75|2023-06|motorway_fast_points_per_100km|points_per_100km|fast and ultrafast|IT:6,8|as_reported
+a0e29b80|h60|2023-09|motorway_high_power_share|fraction|P > 150 kW|IT:59%|as_reported
+9ba6b9a1|h65|2023-12|motorway_high_power_share|fraction|P > 150 kW|IT:61%|as_reported
+4b768e5a|h58|2024-03|motorway_fast_dc_share|fraction|fast DC|IT:85%|as_reported
+4b768e5a|h58|2024-03|motorway_high_power_share|fraction|P > 150 kW|IT:61%|as_reported
+4b768e5a|h58|2024-03|motorway_service_areas_covered_share|fraction|service areas with charging|IT:40%|as_reported
+5dc0a00f|h57|2024-06|motorway_fast_dc_share|fraction|fast DC|IT:85%|as_reported
+5dc0a00f|h57|2024-06|motorway_high_power_share|fraction|P > 150 kW|IT:62%|as_reported
+5dc0a00f|h57|2024-06|motorway_service_areas_covered_share|fraction|service areas with charging|IT:41%|as_reported
+4cdefb5d|h60|2024-09|motorway_fast_dc_share|fraction|fast DC|IT:86%|as_reported
+4cdefb5d|h60|2024-09|motorway_high_power_share|fraction|P > 150 kW|IT:64%|as_reported
+4cdefb5d|h60|2024-09|motorway_service_areas_covered_share|fraction|service areas with charging|IT:42%|as_reported
+4aab53b5|h66|2024-12|motorway_high_power_share|fraction|P > 150 kW|IT:64%|as_reported
+9086459b|h58|2025-03|motorway_fast_dc_share|fraction|fast DC|IT:86%|as_reported
+9086459b|h58|2025-03|motorway_high_power_share|fraction|P > 150 kW|IT:64%|as_reported
+9086459b|h58|2025-03|motorway_service_areas_covered_share|fraction|service areas with charging|IT:45,5%|as_reported
+b09d9686|h55|2025-06|motorway_pending_points|points|points in activation|IT:49|as_reported
+b09d9686|h55|2025-06|motorway_fast_dc_share|fraction|fast DC|IT:85%|as_reported
+b09d9686|h55|2025-06|motorway_high_power_share|fraction|P > 150 kW|IT:62%|as_reported
+b09d9686|h56|2025-06|motorway_service_areas_covered_share|fraction|service areas with charging|IT:45%|as_reported
+b09d9686|h56|2025-06|motorway_additional_points_within_3km|points|additional points within 3 km of exits|IT:2.527|as_reported
+2c35bf62|h56|2025-09|motorway_fast_dc_share|fraction|fast DC|IT:86%|as_reported
+2c35bf62|h56|2025-09|motorway_high_power_share|fraction|P > 150 kW|IT:63%|as_reported
+2c35bf62|h56|2025-09|motorway_service_areas_covered_share|fraction|service areas with charging|IT:48%|as_reported
+d712c49e|h62|2025-12|motorway_high_power_share|fraction|P > 150 kW|IT:62%|as_reported
+17b48952|h57|2026-03|pending_activation_points_share|fraction|installed points awaiting grid connection|IT:12,9%|as_reported
+17b48952|h58|2026-03|motorway_fast_dc_share|fraction|fast DC|IT:87%|as_reported
+17b48952|h58|2026-03|motorway_high_power_share|fraction|P > 150 kW|IT:61%|as_reported
+f696f77e|h57|2026-06|motorway_fast_dc_share|fraction|fast DC|IT:86%|as_reported
+f696f77e|h57|2026-06|motorway_high_power_share|fraction|P > 150 kW|IT:59%|as_reported
+5fbb6750|h63|2026-09|motorway_fast_dc_share|fraction|fast DC|IT:85%|as_reported
+5fbb6750|h63|2026-09|motorway_high_power_share|fraction|P > 150 kW|IT:57%|as_reported
