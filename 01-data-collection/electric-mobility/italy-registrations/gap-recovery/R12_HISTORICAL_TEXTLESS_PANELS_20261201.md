@@ -1,6 +1,6 @@
 # UNRAE R12 — historical quantitative textless panels (2026-12-01)
 
-**S06 selected candidate; real SQL pending.** [Current R11 S09](CERTIFICATION_R11.md) · [Frozen contract](recovery_20261130/r12_contract.json) · [R3 original review archive](recovery_20261130/r3/github_review_archive_manifest.json).
+**Historical S06 candidate; subsequently certified in [R12 S09](CERTIFICATION_R12.md).** [Current R11 S09](CERTIFICATION_R11.md) · [Frozen contract](recovery_20261130/r12_contract.json) · [R3 original review archive](recovery_20261130/r3/github_review_archive_manifest.json).
 
 ## Inputs and selection
 
@@ -32,3 +32,5 @@ R11 optional download rejected both official hosts at a combined page/title cond
 ## Remaining
 
 223 previously acquired identities / 3,719 pages all contribute. After R12 S09, the 18 selected quantitative textless pages will have selected printed values; other embedded charts and native tables remain open. Other ten of the 28 previously classified textless pages are cover/context/methodology, forecast or organizational (prior topic screening); 15 baseline textless pages already reviewed separately. No closure of other quantitative material, nine missing historical monthly observations, 21 publication hints, 25 unverified dates, full baseline PDF replay or unified build/restore. Full Credit & Mobility report additional, not acquired/certified.
+
+Certification transition (2026-12-01): owner joint SQL PASS; independent remote artifact verification and two frozen-transcription replays PASS. 61,688 / 223. Owner full report quarantine ready, 41 pages and native title check false; original candidate bytes not yet independently reviewed. [Status](recovery_20261130/r12/full_report_acquisition_status.json). Original contract retained.

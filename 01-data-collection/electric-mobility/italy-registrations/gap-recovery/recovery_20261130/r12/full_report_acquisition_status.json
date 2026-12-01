@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "status": "OWNER_QUARANTINE_READY_INDEPENDENT_REVIEW_PENDING",
+  "owner_candidate_commit": "f07649810cc761fb99353e505141f2d4dc888d36",
+  "source_article": "https://unrae.it/pubblicazioni/osservatorio-credit-mobility/7529/osservatorio-credit-mobility",
+  "owner_reported_zip_name": "WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip",
+  "owner_reported_zip_sha256": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8",
+  "owner_reported_pdf_sha256": "5b4667d17ace8791779a008c84f53515650f61c03645795d86bc9b60a0f175bc",
+  "owner_reported_pages": 41,
+  "owner_reported_native_title_match": false,
+  "independent_bytes_verified": false,
+  "independent_visual_identity_verified": false,
+  "archived": false,
+  "full_report_included_in_r12": false,
+  "next": "Receive quarantine ZIP, verify exact hashes, inspect original/cover and retention/redistribution before archiving or extracting."
+}
