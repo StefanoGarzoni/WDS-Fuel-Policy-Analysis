@@ -61,3 +61,5 @@ UNRAE R11 S09: include 26 exact native credit/market prose claim exports and one
 UNRAE R12 S09: include 334 panel-label positions in domestic adapter, reusing two R10 snapshots. Verified 61,688 / 223; identical-image variants are not independent samples. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R12.md). 47 migrations unchanged; full report owner quarantine review and integrated B01–B06 still pending.
 
 UNRAE R13 S09: include 289 credit chart positions and one new source snapshot using [private Release manifest](../electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/credit_release_manifest.json). Verified 61,977 / 224, 47 migrations unchanged. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R13.md). B01–B06 pending.
+
+UNRAE R14 candidate: upon S09, include 668 positions and five source/report snapshots in domestic adapter; two new private archive assets pending. Expected 62,645 / 229; 47 migrations unchanged. [Design](../electric-mobility/italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md). Integrated B01–B06 still pending.

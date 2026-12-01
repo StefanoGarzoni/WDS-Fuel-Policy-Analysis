@@ -72,3 +72,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **UNRAE R12 additive S09:** [R12 certificate](italy-registrations/gap-recovery/CERTIFICATION_R12.md); 334 printed positions across all 18 selected quantitative textless panels, 61,688 / 223. Two reused snapshots, no new DDL. Identical variants and manual transcription flagged. Full report downloaded by owner into separate quarantine; independent byte review pending.
 
 **UNRAE R13 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R13.md). 289 credit chart positions, 61,977 / 224; private source Release and real SQL verified. September 2026 report verified in quarantine; four older editions require corrected URL retrieval.
+
+**UNRAE R14 selected candidate:** [credit vintages and regional charts](italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md), 668 positions, five newly verified original identities, expected 62,645 / 229. R13 certified scope unchanged; two private archive publications and SQL pending.

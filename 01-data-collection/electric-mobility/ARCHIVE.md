@@ -127,3 +127,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R13 verified archive — 2026-12-01
 
 [Release manifest](italy-registrations/gap-recovery/recovery_20261130/r13/credit_release_manifest.json): asset 817433862, 1,651,904 bytes, SHA-256 verified against server digest and local original; owner fresh retrieval PASS. [Review](italy-registrations/gap-recovery/recovery_20261130/r13/s09_review.json). September 2026 verified in quarantine, not archived/loaded; [status](italy-registrations/gap-recovery/recovery_20261130/r13/other_editions_review.json). No public redistribution right inferred.
+
+## UNRAE R14 additional source candidates — 2026-12-01
+
+[Review](italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md). Verified retry ZIP (four PDFs, 8,346,414 bytes, SHA-256 7669404b4100ef726eba1e6b869f763c1716dc6b97651bc5ffaf7b48f8011760) and September ZIP (one PDF, 2,010,059 bytes, SHA-256 07b35511d6d23248d8a2d411085aec4c291e936379c2ee1c89a1e94e6e867f39). Private Release tags electric-mobility-unrae-credit-mobility-2023-2025 and electric-mobility-unrae-credit-mobility-20260903 pending owner publication and fresh retrieval. No public redistribution license established; private academic retention only. Existing February archive unchanged.

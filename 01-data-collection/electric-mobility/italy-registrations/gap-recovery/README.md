@@ -117,3 +117,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ### Credit edition URL retry
 
 [Recovery-only script](retry_unrae_credit_editions.py): encode four known official PDF URL paths, try official host aliases, keep exact bytes and acquisition/cover manifest in quarantine. Run `python retry_unrae_credit_editions.py --self-test` and `python retry_unrae_credit_editions.py --out <new-directory>` from this directory. Synthetic test PASS (encoding/idempotency, fallback, partial failure, dedup and CRC/member hashes); real retry pending because reviewer DNS failed. No SQL, no Git publication of downloaded PDFs. Script SHA-256 `3e5a76a295508f134028fe90c608c4d26e3e207393dc4e67f2569967305451c5`.
+
+## R14 selected credit vintages and regional charts — 2026-12-01
+
+[Review](R14_CREDIT_VINTAGES_REGIONAL_20261201.md) · [Frozen contract](recovery_20261130/r14_contract.json). 668 positions, six PDFs, 30 charts/pages, five new snapshots. 174 native and 494 manual printed labels, 77 arithmetic checks PASS; 17 cross-vintage groups, 34 flagged positions, three omitted obscured labels. Two deterministic replays, 18 semantic and three hash mutation tests PASS. Expected 62,645 / 229; actual prior preflight/SQL and two new private archive publications pending. 035/036/047 unchanged.

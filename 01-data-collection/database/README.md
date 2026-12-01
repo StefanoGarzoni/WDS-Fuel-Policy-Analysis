@@ -119,3 +119,5 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 **UNRAE R12 additive S09:** 334 printed historical panel positions, two reused snapshot IDs. 61,433 domestic + 255 comparative = 61,688 / 223. 035/036/047 unchanged; 28 R12 technical aggregate checks and full regression PASS. Manual panel-bbox/variant flags and distinct units retained. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R12.md). Current 47 migrations; integrated build/restore pending.
 
 **UNRAE R13 additive S09:** 289 credit positions, 61,722 domestic + 255 comparative = 61,977 / 224. 035/036/047 unchanged; 38 aggregates and full regression PASS. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R13.md). 47 migrations, integrated build/restore pending.
+
+**UNRAE R14 candidate:** 668 selected credit and regional positions, five new snapshots; expected 62,645 / 229. 035/036/047 unchanged; distinct periods, scopes and printed growth labels. [Design](../electric-mobility/italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md). SQL pending; 47 migrations.

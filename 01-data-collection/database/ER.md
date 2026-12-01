@@ -741,3 +741,7 @@ Reuse 035/036/047. 334 manually transcribed numeric positions, grain PDF/page/lo
 ## UNRAE R13 full credit report — additive S09 (2026-12-01)
 
 Reuse 035/036/047. 289 printed numeric chart positions, grain PDF/page/chart/logical row/column, bbox whole embedded chart region; one verified new original and snapshot. Preserve 2024/25, Jan–Nov vs full year, vehicle-price vs requested amount and financing-request vs registration/transfer series. No inferred credit approvals. Verified 61,722 domestic + 255 comparative = 61,977 / 224. [R13 design](../electric-mobility/italy-registrations/gap-recovery/R13_CREDIT_MOBILITY_FULL_20261201.md). Real SQL exact readback twice and full regression PASS; no new DDL. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R13.md).
+
+## UNRAE R14 credit vintages and regional charts — S06 (2026-12-01)
+
+Reuse 035/036/047, existing PDF/page/chart/logical row/column grain. 174 native token bbox and 494 chart-region bbox positions; five new report snapshots, 668 additional domestic facts. Preserve literal period labels, geographic scope, provisional and cross-vintage flags. Expected 62,390 domestic + 255 comparative = 62,645 / 229. [R14 design](../electric-mobility/italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md). Real SQL pending.
