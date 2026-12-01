@@ -113,3 +113,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R13 additive S09 — 2026-12-01
 
 [Certificate](CERTIFICATION_R13.md) · [SQL](recovery_20261130/r13/sql_integration_evidence.json) · [Review](recovery_20261130/r13/s09_review.json) · [Credit Release](recovery_20261130/r13/credit_release_manifest.json). 289 positions, 61,977 / 224. 13 artifact checks, two frozen-transcription replays, 34 SQL groups, 38 aggregates, three negative checks PASS. No new DDL. [Other editions](recovery_20261130/r13/other_editions_review.json): one verified quarantine original, four pending URL retries.
+
+### Credit edition URL retry
+
+[Recovery-only script](retry_unrae_credit_editions.py): encode four known official PDF URL paths, try official host aliases, keep exact bytes and acquisition/cover manifest in quarantine. Run `python retry_unrae_credit_editions.py --self-test` and `python retry_unrae_credit_editions.py --out <new-directory>` from this directory. Synthetic test PASS (encoding/idempotency, fallback, partial failure, dedup and CRC/member hashes); real retry pending because reviewer DNS failed. No SQL, no Git publication of downloaded PDFs. Script SHA-256 `3e5a76a295508f134028fe90c608c4d26e3e207393dc4e67f2569967305451c5`.
