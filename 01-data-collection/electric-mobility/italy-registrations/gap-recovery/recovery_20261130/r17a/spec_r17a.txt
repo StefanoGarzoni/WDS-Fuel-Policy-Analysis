@@ -1,0 +1,60 @@
+# pdf|page|word index|exact token|scope|metric|label|months|window flag|other flags
+ad5e47f8|3|117|48%|new|registration_price_share_pct|fino a 25000 EUR|12|year_label_only|
+ad5e47f8|3|129|77%|new|requests_amount_share_pct|fino a 25000 EUR|12|year_label_only|
+ad5e47f8|3|253|75%|new|requests_acceptance_share_pct|acceptance estimate|12|period_unspecified_nominal_year|approximate
+ad5e47f8|4|80|80%|used|requests_acceptance_share_pct|acceptance estimate|12|period_unspecified_nominal_year|approximate
+fc3b0fe1|3|169|51%|new|registration_price_share_pct|fino a 25000 EUR|12|year_label_only|
+fc3b0fe1|3|174|65%|new|requests_amount_share_pct|fino a 25000 EUR|12|year_label_only|
+fc3b0fe1|3|219|40%|new|combined_age_share_pct|46-60; requests and registrations|12|period_unspecified_nominal_year|approximate;combined_denominators
+fc3b0fe1|3|291|75%|new|requests_acceptance_share_pct|acceptance estimate|12|period_unspecified_nominal_year|approximate
+fc3b0fe1|4|35|+4,6%|used|transfer_reported_change_pct|all|3|jan_to_month|
+fc3b0fe1|4|44|11,6%|used|requests_reported_change_pct|all|3|jan_to_month|
+fc3b0fe1|4|72|36%|used|age_share_pct|46-60|3|jan_to_month|approximate;denominator_unspecified
+fc3b0fe1|4|89|80%|used|requests_acceptance_share_pct|acceptance estimate|12|period_unspecified_nominal_year|approximate
+190684e2|3|38|+1.9%|new|registration_reported_change_pct|all|9|jan_to_month|
+190684e2|3|40|+3.8%|new|requests_reported_change_pct|all|9|jan_to_month|
+190684e2|3|174|50%|new|registration_price_share_pct|fino a 25000 EUR|12|year_label_only|
+190684e2|3|179|61%|new|requests_amount_share_pct|fino a 25000 EUR|12|year_label_only|
+190684e2|3|195|-2,9%|new|registration_reported_change_pct|societa|9|jan_to_month|
+190684e2|3|202|10%|new|registration_reported_change_pct|noleggio|9|jan_to_month|negative_sign_from_prose
+190684e2|3|228|-3.1%|new|registration_age_reported_change_pct|18-29|9|report_window_inferred|
+190684e2|3|234|-0.8%|new|requests_age_reported_change_pct|18-29|9|report_window_inferred|
+190684e2|3|243|40%|new|combined_age_share_pct|46-60; requests and registrations|9|report_window_inferred|approximate;combined_denominators
+190684e2|4|40|+6.7%|used|transfer_reported_change_pct|all|9|jan_to_month|
+190684e2|4|48|10.9%|used|requests_reported_change_pct|all|9|jan_to_month|
+190684e2|4|76|36%|used|age_share_pct|46-60|9|jan_to_month|approximate;denominator_unspecified
+190684e2|4|81|14.5%|used|requests_duration_reported_change_pct|oltre 5 anni|9|report_window_inferred|
+576a88a7|3|38|-1.2%|new|registration_reported_change_pct|all|4|jan_to_month|
+576a88a7|3|40|-12%|new|requests_reported_change_pct|all|4|jan_to_month|
+576a88a7|3|51|10.8%|new|registration_reported_change_pct|noleggio|4|report_window_inferred|
+576a88a7|3|221|44.9%|new|registration_powertrain_share_pct|HEV|4|report_window_inferred|
+576a88a7|3|257|80%|new|combined_requests_share_pct|auto nuove o usate|12|period_unspecified_nominal_year|approximate;combined_denominator
+576a88a7|4|23|+2.7%|used|transfer_reported_change_pct|all|4|jan_to_month|
+576a88a7|4|35|5.2%|used|requests_reported_change_pct|all|4|jan_to_month|
+576a88a7|4|65|36%|used|age_share_pct|46-60|4|jan_to_month|approximate;denominator_unspecified
+576a88a7|4|71|6.7%|used|requests_duration_reported_change_pct|oltre 5 anni|4|report_window_inferred|
+576a88a7|4|162|9.4%|used|transfer_powertrain_share_pct|HEV|4|jan_to_month|
+576a88a7|4|170|+39.3%|used|transfer_powertrain_reported_change_pct|HEV|4|jan_to_month|
+576a88a7|4|213|+40%|commercial|requests_duration_reported_change_pct|2-3 anni|4|jan_to_month|
+99b7bf0e|3|29|9,8%|new|registration_reported_change_pct|all|6|jan_to_month|
+99b7bf0e|3|38|6,7%|new|requests_reported_change_pct|all|6|jan_to_month|
+99b7bf0e|3|44|64%|new|requests_amount_share_pct|fino a 25000 EUR|6|report_window_inferred|
+99b7bf0e|3|69|70%|new|registration_price_share_pct|15000-35000 EUR|6|report_window_inferred|
+99b7bf0e|3|139|8%|new|balloon_amount_reported_change_pct|15000 EUR|6|report_window_inferred|
+99b7bf0e|3|193|49.7%|new|registration_powertrain_share_pct|HEV|6|report_window_inferred|
+99b7bf0e|3|233|8.4%|new|registration_powertrain_share_pct|BEV|6|report_window_inferred|
+99b7bf0e|3|239|80%|new|combined_requests_share_pct|auto nuove o usate|12|period_unspecified_nominal_year|approximate;combined_denominator
+99b7bf0e|4|22|-1.8%|used|transfer_reported_change_pct|all|6|jan_to_month|
+99b7bf0e|4|29|-0.8%|used|requests_reported_change_pct|all|6|jan_to_month|
+99b7bf0e|4|63|35%|used|age_share_pct|46-60|6|jan_to_month|approximate;denominator_unspecified
+99b7bf0e|4|69|5%|used|requests_duration_reported_change_pct|oltre 5 anni|6|report_window_inferred|
+99b7bf0e|4|155|12.2%|used|transfer_powertrain_share_pct|HEV|6|report_window_inferred|
+99b7bf0e|4|163|+26.5%|used|transfer_powertrain_reported_change_pct|HEV|6|report_window_inferred|
+# TREEMAP|page|scope|metric|ordered region:value pairs
+T|14|new|registration_regional_share_pct|LOMBARDIA:15.2;TRENTINO ALTO ADIGE:14.6;TOSCANA:10.8;LAZIO:10.4;PIEMONTE:9.5
+T|14|new|requests_regional_share_pct|LOMBARDIA:20.5;LAZIO:12.5;EMILIA ROMAGNA:9.3;TOSCANA:9.2;CAMPANIA:7.8
+T|25|used|requests_regional_share_pct|CAMPANIA:16.3;LOMBARDIA:13.7;SICILIA:12.7;LAZIO:10.5;PUGLIA:8.2
+T|25|used|transfer_regional_share_pct|LOMBARDIA:15.4;LAZIO:9.8;CAMPANIA:9.1;SICILIA:8.5;VENETO:7.8
+T|32|commercial|registration_regional_share_pct|TRENTINO ALTO ADIGE:16.3;LOMBARDIA:14.3;EMILIA ROMAGNA:12.3;TOSCANA:11.3;PIEMONTE:10.8
+T|32|commercial|requests_regional_share_pct|LOMBARDIA:17.6;SICILIA:12.6;PUGLIA:10.8;CAMPANIA:9.6;LAZIO:7.4
+T|32|commercial|transfer_regional_share_pct|LOMBARDIA:16.2;VENETO:9.1;PIEMONTE:8.7;EMILIA ROMAGNA:8.7;LAZIO:8.2
