@@ -86,3 +86,5 @@
 - **R15 S09:** UNRAE-043 selected 985 positions certified, 144 explicit omissions and 124 repeat-label flags retained. [Certificate](gap-recovery/CERTIFICATION_R15.md). No closure of other edition contents or legacy coverage.
 
 - **UNRAE-044:** R16 preserves November 2024 p14 five registration price shares summing to 97.3%, not 100%; five flagged positions. 11 same-window cross-vintage differences (22 rows), 24 repeated chart labels, 138 unprinted/ambiguous monthly grid positions omitted. Explicit period conflicts, unknown pp comparison window and denominator ambiguity retained. [Review](gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). No source correction, new snapshots or DDL; owner SQL PASS, independent original replay pending. [Remote review](gap-recovery/R16_SQL_REVIEW_20261201.md).
+
+- **UNRAE-045:** R17A retains 51 summary percentages and 35 partial top-five regional labels. 12 approximate, one sign from explicit prose, uncertain denominators and nominal/inferred windows flagged; 86 repeat_possible positions are not independent samples. [Review](gap-recovery/R17A_SUMMARIES_TREEMAPS_20261201.md). SQL pending; 59 other credit pages remain.

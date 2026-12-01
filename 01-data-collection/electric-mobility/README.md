@@ -78,3 +78,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **UNRAE R15 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229; all February chart pages represented by selected values. Real SQL verified. Other edition contents and historical gaps remain open.
 
 **UNRAE R16 real SQL PASS; S09 pending:** [credit demographics and monthly series](italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md), 794 positions, 44 pages, no new snapshots; 64,424 / 229 validated in owner SQL. One preserved source discrepancy. R15 S09 unchanged; independent original replay pending. [Remote review](italy-registrations/gap-recovery/R16_SQL_REVIEW_20261201.md).
+
+**UNRAE R17A selected candidate:** [review](italy-registrations/gap-recovery/R17A_SUMMARIES_TREEMAPS_20261201.md), 86 positions, 13 pages, 59 residual; 64,510 expected including R16. No new DDL or SQL certification. R16 independent source-input replay PASS twice; canonical replay still pending.

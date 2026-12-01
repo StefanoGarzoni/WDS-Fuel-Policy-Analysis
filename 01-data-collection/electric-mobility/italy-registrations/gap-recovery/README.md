@@ -141,3 +141,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R16 real SQL and remote review — 2026-12-01
 
 [Review](R16_SQL_REVIEW_20261201.md) · [SQL proof](recovery_20261130/r16/sql_integration_evidence.json) · [Audit](recovery_20261130/r16/remote_sql_review.json). 64,424 / 229; owner SQL, 12 remote artifact and 18 export/evidence checks PASS. Original replay pending; R15 remains last S09. [R17 exact 72-page queue](recovery_20261130/r17_pending_page_inventory.json).
+
+## R17A selected summaries and treemaps — 2026-12-01
+
+[Review](R17A_SUMMARIES_TREEMAPS_20261201.md) · [Evidence](recovery_20261130/r17a/offline_review.json). All 72 residual pages screened, 13 selected, 59 pending extraction. 86 additional positions (51 native, 35 manual), two identical replays, six negative tests PASS. 64,510 expected including R16; real SQL pending. R16 original-input replay PASS twice, canonical replay pending. No new DDL/snapshots. Combine further R17 recovery before SQL.

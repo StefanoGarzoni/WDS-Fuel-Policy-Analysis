@@ -1,0 +1,50 @@
+{
+  "scope": "selected R17A normalization; no SQL",
+  "source_input_replay": {
+    "r16": {
+      "pass": true,
+      "replays": 2,
+      "pymupdf": "1.26.7",
+      "source_pdf_count": 6,
+      "pages": 241,
+      "native_pages": 9,
+      "raster_pages": 35,
+      "all_native_tokens_including_axis": 220,
+      "chart_input_sha256": "b0b778ddc3dee3d57b4c77354385c7c3a4c34852cfb9a9dcdeaf1fa9c1a89f87",
+      "canonical_normalization_replays": 0,
+      "independent_raster_pixel_interpretation": false
+    }
+  },
+  "positions": 86,
+  "native": 51,
+  "visual": 35,
+  "selected_pages": 13,
+  "screened_pages": 72,
+  "pending_pages": 59,
+  "new_snapshots": 0,
+  "scope_counts": {
+    "credit_full_new": 39,
+    "credit_full_used": 31,
+    "credit_full_commercial": 16
+  },
+  "negative_tests": [
+    "native_token",
+    "duplicate",
+    "rank",
+    "bad_page",
+    "invalid_share",
+    "archive_hash"
+  ],
+  "negative_passed": 6,
+  "normalization_replays": 2,
+  "exports": {
+    "unrae_r17a_cells.csv": "877db4b4cad8e54754785e1de5d2b00f14039a0f0e35f91603ae5c73ee86c95f",
+    "unrae_r17a_qa.json": "6e2ebb6e60a135920896c54f5e2c66f64b33087b2a5a9dcb3a3e975c882f24f4",
+    "unrae_r17a_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d"
+  },
+  "script_sha256": "54b79ed055f02655b86550f35d2a289179738ae90d745d4d0806f68422e0d192",
+  "spec_sha256": "e7dcb5af13a7b2a723dda77182026d87ae1905a9ca85b6a1c2ee53b791aa3755",
+  "r16_source_verifier_sha256": "4f34c3dfbfa28c8de10ed939585b224c9d09afd68db03f055e23fb30475d2d21",
+  "actual_sql": false,
+  "scope_limit": "R17A only; no claims of exhaustive extraction or final R17 S09"
+}
