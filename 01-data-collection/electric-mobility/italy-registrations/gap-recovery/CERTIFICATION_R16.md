@@ -1,0 +1,9 @@
+# Additive S09 — UNRAE R16 (2026-12-01)
+
+**PASS for 794 selected credit observations.** [Frozen design](R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md) · [Contract](recovery_20261130/r16_contract.json) · [SQL proof](recovery_20261130/r16/sql_integration_evidence.json) · [Remote review](recovery_20261130/r16/remote_sql_review.json) · [Final replay evidence](recovery_20261130/r16/s09_review.json).
+
+Owner real SQL candidate `0bce08da3c82803f4bb48930a557cba3e145a548`; 43 idempotent load groups, 112 R16 aggregate checks, three negative SQL checks, exact readback twice and full regression PASS (464 view rows, 40 Ember and 80 MASE comparisons). 64,169 domestic + 255 comparative = **64,424 positions / 229 snapshots**. 035/036/047 unchanged; SQL tested on the frozen 47-migration scope. Current main adds four unrelated colleague migrations (51 total), not jointly tested by R16.
+
+Independent reviewer matched 12 remote artifact SHA-256/size/blob identities and 18 export/evidence checks; verified all three attached original ZIP hashes/CRC and six PDF identities. Two independent source-input replays matched 44 page fingerprints (nine native, 35 raster). Owner canonical replay at `7d4d006a437fbb1c8cbaf10a75a1a4ea3b64a3e9`: two exact three-export hash matches, 24 semantic and three hash mutation tests PASS on each; source-input fingerprint confirmed. No independent second pixel transcription or SQL rerun.
+
+177 native and 617 manual chart positions on 44 pages; 103/104 source checks conform, one original 97.3% price-share sum retained; 11 revision groups, 24 repeat-label flags, 138 unprinted/ambiguous slots excluded. No new snapshots/DDL. R17A remains separate S06 candidate, not included. 72 residual pages after R16, nine legacy monthly gaps, 21 hints, 25 unverified dates, other Book contents, full baseline replay and integrated build/restore open.

@@ -1,0 +1,118 @@
+{
+  "scope": "R17 review queue, not extraction or certification",
+  "source_candidate": "0bce08da3c82803f4bb48930a557cba3e145a548",
+  "source_qa": "r16/unrae_r16_qa.json",
+  "total_pages": 241,
+  "selected_r13_r16": 127,
+  "context": 42,
+  "pending": 72,
+  "documents": [
+    {
+      "source_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+      "total_pages": 41,
+      "pending_pages": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        16,
+        17,
+        18,
+        22,
+        23,
+        28,
+        29,
+        30,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "source_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+      "total_pages": 41,
+      "pending_pages": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        16,
+        17,
+        18,
+        22,
+        23,
+        28,
+        29,
+        30,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "source_sha256": "5b4667d17ace8791779a008c84f53515650f61c03645795d86bc9b60a0f175bc",
+      "total_pages": 41,
+      "pending_pages": []
+    },
+    {
+      "source_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+      "total_pages": 41,
+      "pending_pages": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        16,
+        17,
+        18,
+        22,
+        23,
+        28,
+        29,
+        30,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "source_sha256": "ad5e47f8c3294d63b56956c022aeb0af7942def2029dac703a67a57d2f39f2e4",
+      "total_pages": 36,
+      "pending_pages": [
+        3,
+        4,
+        14,
+        25,
+        32
+      ]
+    },
+    {
+      "source_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+      "total_pages": 41,
+      "pending_pages": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        12,
+        14,
+        17,
+        18,
+        29,
+        30,
+        37
+      ]
+    }
+  ]
+}

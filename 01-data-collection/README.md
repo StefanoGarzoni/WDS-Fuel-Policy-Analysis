@@ -134,3 +134,5 @@ The continuously maintained [database ER diagram and table registry](database/ER
 ## Category 1 closure — 2026-11-26
 
 13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; [Category 3 · Electric Mobility](electric-mobility/README.md) has 10/10 S09 for defined source scopes; systematic gap recovery, final audit and integrated database backup/restore remain open. No permanent database deployment or complete 1970–present coverage is claimed.
+
+UNRAE R16 additive S09: 64,424 positions across domestic and European companion tables; [certificate](electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R16.md). Category 3 recovery and integrated build/restore still open.

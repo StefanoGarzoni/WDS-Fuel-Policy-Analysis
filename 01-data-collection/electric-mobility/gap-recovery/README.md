@@ -5,7 +5,7 @@
 | Order | Dataset | Known recovery targets (not yet claimed recovered) |
 | ---: | --- | --- |
 | 1 | [EAFO](../charging-infrastructure/README.md) | 25 CSV links with repeated 404; source-native chart endpoints; EU aggregate configurations; HDV and other unresolved exports. |
-| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 12 unused PDFs, 25 unknown contributor dates, 15 baseline textless pages reviewed (14 white, one cover); other 28 screened by topic only, additional pertinent tables. |
+| 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 25 unknown contributor dates; all 229 archived PDF identities contribute selected data; 72 residual credit pages at R16 freeze, other Book contents and full baseline replay open. |
 | 3 | [Motus-E](../motus-e-charging/README.md) | Two 404 links, public 2023 summary vs restricted full reports, remaining quantitative territorial tables and figures. |
 | 4 | [MIMIT charging](../public-charging-costs/README.md) | 36 intermediate raster price charts, four raster cost charts, earlier/unindexed reports, official machine-readable data. |
 | 5 | [Eurostat electricity](../electricity-prices/README.md) | Historical annex reconciliation and non-equivalent tariff definitions. |
@@ -17,7 +17,7 @@
 
 For each dataset: inspect existing discrepancy/coverage evidence; acquire exact originals or document exhausted official/archive routes; retain original bytes and distinguish new vintages; profile and reconcile; use existing canonical tables wherever compatible; test additions and regressions against old certified scope; publish code, originals, outputs and proof in the dataset folder or indexed Releases; update parent/child docs, ER and source catalog together. No paid/restricted-source bypass and no imputation of missing source observations. Repeat S09 only for newly verified scopes. Closure requires full artifact/replay audit and integrated database build, backup and independently restored instance.
 
-Next: EAFO recovery. No category 4 work before completion of the recovery and integration gates.
+Next: finish UNRAE R17 residual credit pages and historical recovery/full replay; then Motus-E. No category 4 work before completion of the recovery and integration gates.
 
 ## Current recovery checkpoint — 2026-11-30
 
@@ -83,4 +83,4 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 
 **UNRAE R15 additive S09:** [certificate](../italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229. February chart pages represented by selected values. 116 other edition pages, legacy gaps and full replay remain open.
 
-UNRAE R16 selected candidate: [credit demographics and monthly series](../italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). 794 positions, 44 pages, 5 reused source identities; expected 64,424 / 229. 72 other credit pages pending; historical gaps and full replay open. SQL pending.
+**UNRAE R16 additive S09:** [credit demographics and monthly series](../italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). 794 positions, 44 pages, 5 reused source identities; 64,424 / 229 verified. 72 residual credit pages at freeze; historical gaps and full replay open. SQL and canonical replay PASS. [Certificate](../italy-registrations/gap-recovery/CERTIFICATION_R16.md). R17A separate candidate.
