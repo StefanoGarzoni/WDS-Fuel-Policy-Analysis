@@ -29,3 +29,6 @@
 | MOTUS-023 | Shared decimal(20,4) cannot represent every workbook numeric token | Exact mapped workbook decimal(38,20) and raw JSON in 041, flagged 117 rounded shared projections; use exact view for analysis. |
 | MOTUS-024 | Windows DDL bytes use CRLF, Git LF | All three owner hashes match exact CRLF representation; canonical LF hashes pinned and verified. No DDL changes. |
 | MOTUS-025 | Annual comparison yields different Motus-E installed and EAFO AFIR point counts in every tested year | SQL verifies six joined rows and exact original values, not equal provider definitions/counts. Keep separately labelled series and Ember registration flows. |
+
+| MOTUS-026 | Post-S09 core count audit: 217 repeated comparison groups, including 25 differing-value groups (six metrics, explicit month, territory, unit and regime) | [Exact comparison evidence](gap-recovery/post_s09_audit.json); review vintages, rounding and mislabeling, do not delete as physical duplicates or choose arbitrary values. Zero duplicate physical keys. |
+| MOTUS-027 | Direct regional point counts missing or partial across later quarters; annual AC/DC tables distinct | [23-source plan](gap-recovery/post_s09_targets.json); preserve partial ranks, do not invent full regional coverage. Paid/low-value sources excluded or deferred with [rationale](gap-recovery/POST_S09_REVIEW_20261201.md). |

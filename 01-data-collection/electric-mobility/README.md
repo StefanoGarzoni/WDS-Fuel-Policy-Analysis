@@ -78,3 +78,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **UNRAE R15 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229; all February chart pages represented by selected values. Real SQL verified. Other edition contents and historical gaps remain open.
 
 **UNRAE R16 additive S09:** [credit demographics and monthly series](italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md), 794 positions, 44 pages, no new snapshots; 64,424 / 229. One preserved source discrepancy; real SQL and original replay PASS. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R16.md). 72 residual pages at R16 freeze; R17A separate candidate.
+
+**Motus-E post-S09 recovery:** [audit and consolidated acquisition plan](motus-e-charging/gap-recovery/POST_S09_REVIEW_20261201.md). National quarter coverage 25/25; targeted territorial, power and activation gaps. No data or schema changes yet.

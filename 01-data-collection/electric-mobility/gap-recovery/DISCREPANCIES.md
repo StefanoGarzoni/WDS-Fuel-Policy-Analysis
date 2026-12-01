@@ -141,3 +141,5 @@ R15 S09 C3-GAP-06/21: UNRAE-043 selected scope certified; 144 omissions, 124 rep
 UNRAE R16 C3-GAP-06/21: UNRAE-044 selected 794 labels, original 97.3% price-share sum retained, 11 differing vintage groups, 24 repeat flags and 138 monthly grid omissions. [Review](../italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). No certified count change until SQL.
 
 R16 S09 C3-GAP-06/21: UNRAE-044 selected scope certified; 794 positions, source discrepancy and omission/revision flags preserved. [Certificate](../italy-registrations/gap-recovery/CERTIFICATION_R16.md). Further content and legacy gaps open.
+
+Motus-E P01–P04: MOTUS-026/027 — direct territorial coverage gaps; 217 core count repeat groups, 25 differing-value groups, zero physical duplicates. [Review](../motus-e-charging/gap-recovery/POST_S09_REVIEW_20261201.md). Preserve vintages and review consolidated source package before normalization; no new S09 increment.
