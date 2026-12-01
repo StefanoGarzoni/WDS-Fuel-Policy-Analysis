@@ -96,3 +96,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## UNRAE R13 additive S09 — 2026-12-01
 
 61,977 / 224; 289 additional positions. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R13.md). 13 artifact checks, two frozen transcription replays, 34 SQL groups, 47 migrations unchanged. Remaining credit charts, other editions, historical gaps and integrated replay open.
+
+## UNRAE R14 additive S09 — 2026-12-01
+
+62,645 / 229; 668 additional positions. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R14.md). Twelve artifact checks, two deterministic replays, 37 SQL groups, 47 migrations unchanged. Six credit editions archived and contributing. Remaining contents, historical gaps and integrated replay open.

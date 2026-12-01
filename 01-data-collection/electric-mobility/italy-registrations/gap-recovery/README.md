@@ -121,3 +121,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R14 selected credit vintages and regional charts — 2026-12-01
 
 [Review](R14_CREDIT_VINTAGES_REGIONAL_20261201.md) · [Frozen contract](recovery_20261130/r14_contract.json). 668 positions, six PDFs, 30 charts/pages, five new snapshots. 174 native and 494 manual printed labels, 77 arithmetic checks PASS; 17 cross-vintage groups, 34 flagged positions, three omitted obscured labels. Two deterministic replays, 18 semantic and three hash mutation tests PASS. Expected 62,645 / 229; actual prior preflight/SQL and two new private archive publications pending. 035/036/047 unchanged.
+
+## R14 additive S09 — 2026-12-01
+
+[Certificate](CERTIFICATION_R14.md) · [SQL](recovery_20261130/r14/sql_integration_evidence.json) · [Review](recovery_20261130/r14/s09_review.json) · [Release retrieval](recovery_20261130/r14/fresh_release_retrieval.json). 668 positions, 62,645 / 229. Twelve remote artifact checks, two fresh deterministic replays, 37 SQL groups, 60 aggregates, three negative checks PASS. Three credit archive assets verified. No new DDL; remaining content and historical gaps open.

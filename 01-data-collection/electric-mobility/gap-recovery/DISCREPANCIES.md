@@ -131,3 +131,5 @@ UNRAE R13 transition C3-GAP-06/21: original full report independently verified; 
 R13 S09 C3-GAP-06/21: UNRAE-040 selected scope certified. UNRAE-041 one verified quarantine original, four earlier editions not retrieved because of URL encoding. [Review](../italy-registrations/gap-recovery/recovery_20261130/r13/other_editions_review.json). Historical gaps open.
 
 UNRAE R14 C3-GAP-06/21: UNRAE-041 retrieval retry completed, five additional original reports verified. UNRAE-042 preserves 17 differing same-window groups, year-only/provisional flags and three obscured omissions. [Review](../italy-registrations/gap-recovery/R14_CREDIT_VINTAGES_REGIONAL_20261201.md). No certified count change until SQL and archive gates.
+
+R14 S09 C3-GAP-06/21: UNRAE-041 known five additional original reports archived and contributing; UNRAE-042 selected scope certified, 17 revision groups and omissions preserved. [Certificate](../italy-registrations/gap-recovery/CERTIFICATION_R14.md). No claim of complete contents or historic coverage.

@@ -1,6 +1,6 @@
 # UNRAE R14 — Credit vintages and regional charts (2026-12-01)
 
-**S06 selected candidate; two private Release publications and real SQL pending.** [Current R13 S09](CERTIFICATION_R13.md) · [Frozen contract](recovery_20261130/r14_contract.json).
+**Historical S06 candidate; certified in [R14 S09](CERTIFICATION_R14.md).** [Current R13 S09](CERTIFICATION_R13.md) · [Frozen contract](recovery_20261130/r14_contract.json).
 
 ## Sources
 
@@ -35,3 +35,5 @@ Expected 62,390 domestic + 255 European = 62,645 / 229, five new snapshots, 37 l
 ## Residual
 
 February: 21/32 chart pages selected across R13 and R14; remaining pages 6–9, 17–18, 22–23, 29–30, 37; summary prose p3–4 and one obscured R13 label open. Five other editions: five selected charts each, other pages not extracted. Total 229 acquired identities / 3,960 pages, 224 certified before R14; full content coverage not claimed. Nine historic monthly gaps, 21 hints, 25 unverified original dates, full baseline replay and unified build/restore remain open.
+
+Certification transition: both new private Releases published; all three credit archives freshly retrieved by owner. Independent remote artifact checks and two local normalization replays PASS; SQL owner PASS. 62,645 / 229. [Evidence](recovery_20261130/r14/fresh_release_retrieval.json) · [Review](recovery_20261130/r14/s09_review.json). Frozen contract retained.
