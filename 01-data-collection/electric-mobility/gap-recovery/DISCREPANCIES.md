@@ -149,3 +149,5 @@ Motus-E P05: MOTUS-028 — 23/23 source objects verified, 192 selected additiona
 Motus-E MOTUS-026–028: post-S09 selected recovery closed; 192 additions certified, 217 repeat and 25 differing-value groups remain source-labelled, partial territory and paid/404 limits retained. [Certificate](../motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md).
 
 MIMIT post-S09: [coverage audit and bounded gate](../public-charging-costs/gap-recovery/POST_S09_REVIEW_20261201.md). No internal time holes; 40 repeated-vintage raster charts explicitly deferred, exact vs estimated values and source-access limits retained. Live refresh and final SQL pending.
+
+MIMIT post-S09: October 2026 original verified, 45 new selected positions; five old 404s and two November 404s remain explicit. [Candidate](../public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). No arbitrary source correction or new S09 yet.

@@ -1,0 +1,62 @@
+{
+  "status": "S06_SELECTED_OCTOBER_CANDIDATE_SQL_PENDING",
+  "baseline": "4eb9484886bad879e8519e25fb8e66174a5cdf2f",
+  "refresh_archive_sha256": "49c09c81fcc36e3b800ab7b1068c5623bc775d543fa02ebfcb04c4112671adb5",
+  "refresh_archive_bytes": 683113,
+  "refresh_archive_crc_pass": true,
+  "official_index_sha256": "209c2be34ba5d0d2f0a920f5d267516e9bd0977d761da15667a9fcd01914265c",
+  "index_links": 15,
+  "requests": 10,
+  "report_month": "202610",
+  "source_sha256": "d640bfdde3d76478e4ccc7608298b64cdb608b09179b90ca1baaefb618e2ec01",
+  "source_bytes": 764964,
+  "source_pages": 9,
+  "source_url": "https://osservaprezzi.mise.gov.it/images/documenti/Monitoraggi/approfondimenti_ricarica_elettrica_per_autovetture_mensili/Analisi_Colonnine_202610.pdf",
+  "retrieved_utc": "2026-12-01T19:29:07.547433+00:00",
+  "new_objects": 1,
+  "prior_archived_urls_404": 5,
+  "november_probes_404": 2,
+  "alternate_skipped": 1,
+  "positions": 45,
+  "semantic_keys": 39,
+  "methods": {
+    "printed_text": 10,
+    "printed_image_label": 6,
+    "raster_estimate": 12,
+    "vector_estimate": 17
+  },
+  "scope": "October observation month only; 21 prior months in latest vector/raster report preserved in original without duplicating extraction; no exhaustive vintage claim",
+  "independent_normalization_replays": 2,
+  "pymupdf": "1.26.7",
+  "exports": {
+    "october_observations.csv": "8304325b33741887bb499bead472aa89f30278b04870fd59e6ab455292ed3b8e",
+    "october_reports.csv": "80221ac232b2d4cf9fae3994e45a330d3ff69a5f961ab651e3ffe9ec9c0578cb",
+    "october_snapshots.csv": "7dff4beadcdc5363ac50a41f7156a3919c23acad9ced493990386aa8488398fd",
+    "october_qa.json": "3d1bdf9bd1de822b93ed08514104acafa38b2b244aa10eb69b4fa4567bf97af1"
+  },
+  "normalizer_sha256": "8aa6a4dac9e32aaa40e19f642fda6bebd7fb8c418cd49fb1ad9973685ca98118",
+  "handoff_sha256": "28813511a035cf2234ae414fbd22f0dd1ad076ad874c9b1d58cf589e489cec1f",
+  "handoff_git_blob": "87d5365451bd3504068a0497f466f5f0d59fcef8",
+  "runner_base_git_blob": "29807004c973ea62ef3c785ba263b5bb5a1c05c1",
+  "runner_patch_anchors_verified": 10,
+  "archive_mutation_rejected": true,
+  "python_compile_pass": true,
+  "expected_sql": {
+    "snapshots": 15,
+    "reports": 15,
+    "facts": 4188,
+    "views": [
+      174,
+      696,
+      75,
+      79
+    ],
+    "same_edition_geometry": 90,
+    "pun_groups": 228,
+    "extrema_groups": 192,
+    "mase_reference_pairs": 48,
+    "target_series_24_months": 32
+  },
+  "sql_executed": false,
+  "archive_release_pending": true
+}

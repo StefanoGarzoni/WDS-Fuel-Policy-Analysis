@@ -811,3 +811,7 @@ Reuse 001/039/041 and existing source/document keys; 192 candidate facts, 49 sou
 ## Motus-E post-S09 additive S09 — 2026-12-01
 
 192 additions using existing 001/039/041; 329 snapshots, 241 sections, 1,849 facts and 1,207 native cells. Exact view and readback twice, six comparative pairs, 18 additional aggregate groups and three negative rollbacks PASS. [Certificate](../electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). No new entities/DDL. Distinguish region/province and installed/active/current-type; preserve partial ranks and vintages.
+
+## MIMIT October 2026 post-S09 candidate
+
+Reuse 001/044 without schema change: one report/snapshot and 45 new physical observations (October only); expected 15 reports/snapshots and 4,188 facts, four views 174/696/75/79. [Design](../electric-mobility/public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). Real SQL pending; 48 MASE comparison pairs planned. Original baseline S09 unchanged.

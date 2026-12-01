@@ -94,3 +94,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Motus-E P07 closed (selected scope):** [certificate](../motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). 1,849 facts / 329 snapshots; no further marginal round. Next MIMIT charging costs; UNRAE high-value gaps and EAFO disposition remain open.
 
 **MIMIT P01–P05:** [review](../public-charging-costs/gap-recovery/POST_S09_REVIEW_20261201.md). 4,143 physical positions, no duplicates or internal gaps; 32 complete 23-month series. Bounded fresh acquisition and conditional final SQL pending. Defer 40 additional raster vintages; no new data yet.
+
+**MIMIT October P05:** [selected recovery](../public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). New October report, 45 positions; two exact local replays PASS. Expected 4,188 / 15; single cumulative real SQL and original archive publication pending.
