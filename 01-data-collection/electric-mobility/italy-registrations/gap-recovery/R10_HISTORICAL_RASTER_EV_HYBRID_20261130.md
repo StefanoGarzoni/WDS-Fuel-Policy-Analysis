@@ -1,6 +1,6 @@
 # UNRAE R10 — historical EV/hybrid printed chart labels (2026-11-30)
 
-**S06 selected candidate; real SQL pending.** [Current R9 S09](CERTIFICATION_R9.md) · [Frozen contract](recovery_20261130/r10_contract.json) · [R3 original review archive](recovery_20261130/r3/github_review_archive_manifest.json).
+**Historical S06 candidate; subsequently certified in [R10 S09](CERTIFICATION_R10.md).** [Current R9 S09](CERTIFICATION_R9.md) · [Frozen contract](recovery_20261130/r10_contract.json) · [R3 original review archive](recovery_20261130/r3/github_review_archive_manifest.json).
 
 ## Inputs and selection
 
@@ -32,3 +32,5 @@ Source identity SHA-256, one-based page, table key, logical metric row/year colu
 ## Remaining
 
 223 acquired PDFs / 3,719 pages, currently 215 contributing; after R10 S09 expected 222, one unused Experian/UNRAE financing report (8a19f7d5). Contributing identity coverage is not content coverage. The 18 previously inventoried quantitative textless panels are separate from these 14 chart pages and remain open. Other native/raster Book charts, remaining press content, finance metrics, nine historical monthly powertrain gaps, 21 publication hints, 25 unverified contributing publication dates, full baseline PDF replay and integrated build/restore remain open. No full-source or category closure claim.
+
+Certification transition (2026-12-01): owner joint SQL PASS, independent remote artifact verification and two fresh frozen-transcription replays PASS. 222 contributing identities, one unused finance PDF, 61,328 combined cells. See [certificate](CERTIFICATION_R10.md). Replay does not independently reread pixels. Original frozen contract retained.
