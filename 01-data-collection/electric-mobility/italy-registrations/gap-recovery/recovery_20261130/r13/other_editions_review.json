@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "status": "VERIFIED_QUARANTINE_NOT_ARCHIVED",
+  "zip_sha256": "07b35511d6d23248d8a2d411085aec4c291e936379c2ee1c89a1e94e6e867f39",
+  "zip_bytes": 2010059,
+  "crc_pass": true,
+  "member_count": 3,
+  "pdf_identities": 1,
+  "records": 2,
+  "article_id": 7771,
+  "publication_month": "2026-09",
+  "period": "2026-01/2026-06",
+  "pdf_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+  "pdf_bytes": 2420077,
+  "pages": 41,
+  "title_page": 2,
+  "visual_identity_pass": true,
+  "cover_hash_match": true,
+  "failed_attempts": 5,
+  "pending_articles": [
+    6483,
+    6758,
+    6956,
+    7253
+  ],
+  "failure_cause": "unescaped URL spaces rejected client side",
+  "reviewer_encoded_retry": "DNS unavailable",
+  "server_unavailability_established": false,
+  "archived": false,
+  "sql_loaded": false
+}

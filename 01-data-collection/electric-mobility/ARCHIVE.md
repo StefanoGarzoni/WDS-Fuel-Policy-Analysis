@@ -123,3 +123,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R13 raw source candidate — 2026-12-01
 
 [Design and archive contract](italy-registrations/gap-recovery/R13_CREDIT_MOBILITY_FULL_20261201.md). Owner quarantine ZIP independently verified: 1,651,904 bytes, SHA-256 944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8; 3 members, original PDF 1,996,828 bytes, SHA-256 5b4667d17ace8791779a008c84f53515650f61c03645795d86bc9b60a0f175bc, 41 pages. R12 identity blocker resolved (page 1 logo cover; page 2 native title). Exact private research archive to be published via owner handoff at tag `electric-mobility-unrae-credit-mobility-20260219`, with server digest, asset ID and fresh download; not yet published. Source site copyright reserved, no open redistribution license established; private academic retention only under existing source governance, no public dissemination. Optional separate other-edition quarantine does not authorize archival or certification.
+
+## UNRAE R13 verified archive — 2026-12-01
+
+[Release manifest](italy-registrations/gap-recovery/recovery_20261130/r13/credit_release_manifest.json): asset 817433862, 1,651,904 bytes, SHA-256 verified against server digest and local original; owner fresh retrieval PASS. [Review](italy-registrations/gap-recovery/recovery_20261130/r13/s09_review.json). September 2026 verified in quarantine, not archived/loaded; [status](italy-registrations/gap-recovery/recovery_20261130/r13/other_editions_review.json). No public redistribution right inferred.

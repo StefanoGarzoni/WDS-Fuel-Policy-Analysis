@@ -109,3 +109,7 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 ## R13 selected Credit & Mobility full report — 2026-12-01
 
 [Review](R13_CREDIT_MOBILITY_FULL_20261201.md) · [Frozen contract](recovery_20261130/r13_contract.json). Verified owner quarantine ZIP SHA-256 944735d0…; official original 1,996,828 bytes, 41 pages, PDF SHA-256 5b4667d1…; title on page 2. 289 printed positions / 16 chart pages / 18 graphs, 146 new / 113 used / 30 commercial. Two deterministic frozen-label replays, 40/40 distribution/subtotal checks, 16 semantic + three hash mutations rejected. Conditional comparisons and one obscured label documented. One new source snapshot, expected 61,977 / 224, 035/036/047 unchanged. Owner handoff archives exact ZIP in private release, verifies fresh download, runs joint SQL; create/existing/mismatch archive and optional other-vintage quarantine paths tested with synthetic services. Actual SQL and remote archive pending. Sixteen chart pages plus two summary pages and five other editions open.
+
+## R13 additive S09 — 2026-12-01
+
+[Certificate](CERTIFICATION_R13.md) · [SQL](recovery_20261130/r13/sql_integration_evidence.json) · [Review](recovery_20261130/r13/s09_review.json) · [Credit Release](recovery_20261130/r13/credit_release_manifest.json). 289 positions, 61,977 / 224. 13 artifact checks, two frozen-transcription replays, 34 SQL groups, 38 aggregates, three negative checks PASS. No new DDL. [Other editions](recovery_20261130/r13/other_editions_review.json): one verified quarantine original, four pending URL retries.

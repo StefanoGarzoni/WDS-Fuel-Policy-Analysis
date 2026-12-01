@@ -1,6 +1,6 @@
 # UNRAE R13 — Credit & Mobility full report selected charts (2026-12-01)
 
-**S06 selected candidate; private Release and real SQL pending.** [Current R12 S09](CERTIFICATION_R12.md) · [Frozen contract](recovery_20261130/r13_contract.json).
+**Historical S06 candidate; certified in [R13 S09](CERTIFICATION_R13.md).** [Current R12 S09](CERTIFICATION_R12.md) · [Frozen contract](recovery_20261130/r13_contract.json).
 
 ## Original and identity
 
@@ -36,3 +36,5 @@ Pending chart pages: 6–9 (monthly new/lease/rent), 16–18 (new regional), 22�
 | [7771](https://unrae.it/pubblicazioni/osservatorio-credit-mobility/7771/osservatorio-credit-mobility) | 2026-09 (month hint) | First half 2026 |
 
 No full original bytes yet for those editions. Optional owner retrieval after R13 candidate push collects bounded official PDFs and cover previews into single quarantine ZIP with provenance/hashes; duplicate bytes deduplicated, distinct variants retained, no automatic archive or SQL load. Previous source universe: 223 PDFs / 3,719 pages, all contributing. R13 verified additional original raises acquired identities to 224 / 3,760 pages, 224 contributing expected only after S09. Nine monthly observation gaps, 21 legacy publication hints, 25 unverified dates, other content, full baseline replay and unified build/restore remain open.
+
+Certification transition: owner private Release retrieval and SQL PASS; independent remote artifact verification and frozen-transcription replays PASS. 61,977 / 224. [Other editions review](recovery_20261130/r13/other_editions_review.json).

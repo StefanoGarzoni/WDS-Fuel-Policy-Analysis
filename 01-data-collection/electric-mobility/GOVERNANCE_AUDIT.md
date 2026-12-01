@@ -92,3 +92,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## UNRAE R12 additive S09 — 2026-12-01
 
 61,688 combined / 223 snapshots, 334 additional domestic printed positions; all 18 selected quantitative textless panels represented. [R12 certificate](italy-registrations/gap-recovery/CERTIFICATION_R12.md). Twelve remote artifact pins, two frozen-transcription replays, 31 real SQL groups and full regression PASS. No independent pixel interpretation; 47 migrations unchanged. Full report owner quarantine ready but independent review pending. Other content, historical gaps and integrated build/restore remain open.
+
+## UNRAE R13 additive S09 — 2026-12-01
+
+61,977 / 224; 289 additional positions. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R13.md). 13 artifact checks, two frozen transcription replays, 34 SQL groups, 47 migrations unchanged. Remaining credit charts, other editions, historical gaps and integrated replay open.
