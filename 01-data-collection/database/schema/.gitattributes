@@ -2,4 +2,4 @@
 04[89]_*.sql -text
 05[01]_*.sql -text
 # Fingerprinted by later policy datasets: keep exact bytes.
-05[234]_*.sql -text
+05[2345]_*.sql -text

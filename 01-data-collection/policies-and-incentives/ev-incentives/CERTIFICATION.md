@@ -33,7 +33,7 @@ For event dates, certified rows are those with a proven publication (`PUBLICATIO
 | Excluded rows | Reason |
 | --- | --- |
 | All DPCM 10 June 2026 rows | Entry into force precedes gazette publication (EVI-003) |
-| 3 September 2024 retrofit funding lines and circulars | Publication date not proven (the directorial decree is dated 23 September; EVI-006) |
+| 3 September 2024 retrofit funding lines and circulars | Publication date not proven (the directorial decree is dated 23 September; EVI-017) |
 | January 2020 band change and the wording it replaces | Start date conflicts with publication (EVI-013) |
 | August 2020 M1 tables, both wordings | Table applying on 1-14 August not established (EVI-014) |
 | c. 654 and c. 657 extensions of July 2021 | 1-24 July not established (EVI-015) |
@@ -63,7 +63,7 @@ For event dates, certified rows are those with a proven publication (`PUBLICATIO
 
 - Transcription and this review were done by an AI agent. **No independent human review was performed.** Three commercial-vehicle tables are compared cell by cell; for other values the tests prove presence in the cited text, not the link to beneficiary and condition.
 - SQL was verified on SQL Server 2025, not the 2022 version named in the Phase 01 contract.
-- At certification the artifacts were **not yet committed**. The [storage contract](../../README.md#large-immutable-source-archives) is met only once they are in the project GitHub repository with unchanged bytes.
+- At certification the artifacts were not yet committed; they are now committed (4fce355). The [storage contract](../../README.md#large-immutable-source-archives) is met only while the pushed bytes stay unchanged. Documentation fix-up 2026-12-01 (no fingerprinted file changed): storage sentence updated, retrofit exclusion traced to EVI-017.
 - Any change to the files below, or a new source vintage, requires a new version and recertification.
 
 ## Version fingerprints

@@ -1,0 +1,249 @@
+[
+ {
+  "issue_id": "EVI-003",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DPCM_20260610",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2026-06-10",
+  "evidence_sha256": "cf0a758fe5eeb0afd41516a2f075712b58cec837136e624ef49d1d0c08f46fb3",
+  "evidence_locator": "GU n. 155 of 7 July 2026, notice 26A03342: \"decreto del Presidente del Consiglio dei ministri del 10 giugno 2026\"",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "EVI-003",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DPCM_20260610",
+   "field": "gazette_publication_date",
+   "previous_value": "2026-07-07"
+  },
+  "resolved_value": "2026-07-07",
+  "evidence_sha256": "cf0a758fe5eeb0afd41516a2f075712b58cec837136e624ef49d1d0c08f46fb3",
+  "evidence_locator": "same notice",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "EVI-017",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DD_20240923",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2024-09-23",
+  "evidence_sha256": "056dfbb1ddd34c163585250ae5631270ed8d27ce16ac5b30576cff4e88169e36",
+  "evidence_locator": "GU n. 230 of 1 October 2024, notice 24A05100: \"decreto del direttore generale ... del 23 settembre 2024\"",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "EVI-017",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DD_20240923",
+   "field": "public_known_date",
+   "previous_value": "2024-09-24"
+  },
+  "resolved_value": "2024-10-01",
+  "evidence_sha256": "056dfbb1ddd34c163585250ae5631270ed8d27ce16ac5b30576cff4e88169e36",
+  "evidence_locator": "same notice: first proven publication",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DM_20190320",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2019-03-20",
+  "evidence_sha256": "cd7f849afd161dbfb97237706992513359ff3b987eab25733da657744c646815",
+  "evidence_locator": "title/heading of the act prints 20 marzo 2019",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DM_20231017",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2023-10-17",
+  "evidence_sha256": "8adb6487c2b32167052415332d8dd948d72bd0029a944f254ede46d12b08f90a",
+  "evidence_locator": "title/heading of the act prints 17 ottobre 2023",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DD_20240603",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2024-06-03",
+  "evidence_sha256": "e8e87d01b57ee35aa6b8b4256c87c591a2f380eadfde8f7210894703e0679062",
+  "evidence_locator": "title/heading of the act prints 3 giugno 2024",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DD_20260727",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2026-07-27",
+  "evidence_sha256": "3bc047cce74d2e1823260f3a5d075a9c28d36b90b036930c3b45dfd25ec21fae",
+  "evidence_locator": "title/heading of the act prints 27 luglio 2026",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20190628_58",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2019-06-28",
+  "evidence_sha256": "a5a231c2ff3d74116eb707492f6fde22988dd490aa50d44da029f296af8eba99",
+  "evidence_locator": "title/heading of the act prints 28 giugno 2019",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DL_20191230_162",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2019-12-30",
+  "evidence_sha256": "92809aeee509f11fbeb8ca49b94ba3fa562e7fa8ae919db833389da2115cf78e",
+  "evidence_locator": "title/heading of the act prints 30 dicembre 2019",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20200228_8",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2020-02-28",
+  "evidence_sha256": "ad8ad020be61a640fb5ef87ea908e01339a01aed17598264f927ae136b7f6e22",
+  "evidence_locator": "title/heading of the act prints 28 febbraio 2020",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20200717_77",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2020-07-17",
+  "evidence_sha256": "f3aa150dae1ee081856e1dc8382ca0ba5a75a3e19a0dd24f82abc10be4e468ff",
+  "evidence_locator": "title/heading of the act prints 17 luglio 2020",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DL_20200814_104",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2020-08-14",
+  "evidence_sha256": "3187f92cd13590597e9760515c759f05213948a1476c7c92d24aeecec94abcaa",
+  "evidence_locator": "title/heading of the act prints 14 agosto 2020",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20201013_126",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2020-10-13",
+  "evidence_sha256": "ba48d9cc22bea5244855a81021b75f6d48d649446e14a9bb9d8670ab639c3735",
+  "evidence_locator": "title/heading of the act prints 13 ottobre 2020",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20210723_106",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2021-07-23",
+  "evidence_sha256": "1effa2248eb654b41da0d30af3ddd724f93aea406b5fe84c8a2a092d03c9642a",
+  "evidence_locator": "title/heading of the act prints 23 luglio 2021",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DL_20211021_146",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2021-10-21",
+  "evidence_sha256": "716186bed02d9440cbcb60224e891f79c0555e47ea17f11ee704f041f6273664",
+  "evidence_locator": "title/heading of the act prints 21 ottobre 2021",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20211109_156",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2021-11-09",
+  "evidence_sha256": "65c4a8994905ef15702bc4ceb154e080199ad3927ca9caf50778d7d3b11024a8",
+  "evidence_locator": "title/heading of the act prints 9 novembre 2021",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "LAW_20211230_234",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2021-12-30",
+  "evidence_sha256": "e037e60e357bbadf5a0ad5f398bda7057856467bc60035aa2184ebbbc2cf1c7e",
+  "evidence_locator": "title/heading of the act prints 30 dicembre 2021",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ },
+ {
+  "issue_id": "ENACTED",
+  "key": {
+   "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+   "event_code": "DL_20221229_198",
+   "field": "enacted_date",
+   "previous_value": ""
+  },
+  "resolved_value": "2022-12-29",
+  "evidence_sha256": "a16e87d2cbbb6375449091ad35ac68e1fbcfc63b5cf9fe2f2526eb8fd1686a37",
+  "evidence_locator": "title/heading of the act prints 29 dicembre 2022",
+  "scope": "gap-recovery additive date resolution; not applied to processed/ev_incentives_*.csv"
+ }
+]

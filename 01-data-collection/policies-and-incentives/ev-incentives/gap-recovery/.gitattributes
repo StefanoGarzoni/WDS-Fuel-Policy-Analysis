@@ -1,0 +1,6 @@
+# Hashed files keep LF byte-for-byte; the shell script must not get CRLF.
+processed/* -text
+*.sql -text
+*.py -text
+corrections.json -text
+run_sql_validation_gap_recovery.sh text eol=lf

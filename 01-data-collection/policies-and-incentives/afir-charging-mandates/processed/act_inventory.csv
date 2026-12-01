@@ -1,0 +1,49 @@
+kind,act_code,jurisdiction,event_row,obligation_rows,title,note
+act,CELEX_32014L0094,EU,yes,7,DIRECTIVE 2014/94/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 22 October 2014 on the deployment of alternative fuels infrastructure,
+act,CELEX_32018R0674,EU,yes,2,"COMMISSION DELEGATED REGULATION (EU) 2018/674 of 17 November 2017 supplementing Directive 2014/94/EU of the European Parliament and of the Council as regards recharging points for L-category motor vehicles, shore-side electricity supply for inland waterway vessels and refuelling points for LNG for waterborne transport, and amending that Directive as regards connectors for motor vehicles for the refuelling of gaseous hydrogen",
+act,CELEX_32018R0732,EU,yes,2,COMMISSION IMPLEMENTING REGULATION (EU) 2018/732 of 17 May 2018 on a common methodology for alternative fuels unit price comparison in accordance with Directive 2014/94/EU of the European Parliament and of the Council,
+act,CELEX_32019R1745,EU,yes,2,"COMMISSION DELEGATED REGULATION (EU) 2019/1745 of 13 August 2019 supplementing and amending Directive 2014/94/EU of the European Parliament and of the Council as regards recharging points for L-category motor vehicles, shore-side electricity supply for inland waterway vessels, hydrogen supply for road transport and natural gas supply for road and waterborne transport and repealing Commission Delegated Regulation (EU) 2018/674",
+act,CELEX_32020R0858,EU,yes,0,COMMISSION IMPLEMENTING REGULATION (EU) 2020/858 of 18 June 2020 amending Implementing Regulation (EU) 2018/732 as regards postponing its date of application,
+act,CELEX_32021R1444,EU,yes,2,COMMISSION DELEGATED REGULATION (EU) 2021/1444 of 17 June 2021 supplementing Directive 2014/94/EU of the European Parliament and of the Council with regards standards for recharging points for electric buses,
+act,CELEX_32023R1804,EU,yes,57,"REGULATION (EU) 2023/1804 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 13 September 2023 on the deployment of alternative fuels infrastructure, and repealing Directive 2014/94/EU",
+act,CELEX_32025R0645,EU,yes,1,COMMISSION DELEGATED REGULATION (EU) 2025/645 of 1 April 2025 supplementing Regulation (EU) 2023/1804 of the European Parliament and of the Council as regards common technical requirements for a common application programme interface,
+act,CELEX_32025R0655,EU,yes,1,COMMISSION IMPLEMENTING REGULATION (EU) 2025/655 of 2 April 2025 laying down rules for the application of Regulation (EU) 2023/1804 of the European Parliament and of the Council as regards specifications and procedures relating to the availability and accessibility of data on alternative fuels infrastructure,
+act,CELEX_32025R0656,EU,yes,1,"COMMISSION DELEGATED REGULATION (EU) 2025/656 of 2 April 2025 amending Regulation (EU) 2023/1804 of the European Parliament and of the Council as regards standards for wireless recharging, electric road system, vehicle-to-grid communication and hydrogen supply for road transport vehicles",
+act,CELEX_32025R0671,EU,yes,1,COMMISSION DELEGATED REGULATION (EU) 2025/671 of 2 April 2025 amending Regulation (EU) 2023/1804 of the European Parliament and of the Council as regards additional data types on alternative fuels infrastructure,
+act,IT_DL_83_2012,IT,yes,2,"DECRETO-LEGGE 22 giugno 2012, n. 83",
+act,IT_L_134_2012,IT,yes,0,"LEGGE 7 agosto 2012, n. 134",
+act,IT_DLGS_257_2016,IT,yes,5,"DECRETO LEGISLATIVO 16 dicembre 2016, n. 257",
+act,IT_DL_76_2020,IT,yes,4,"DECRETO-LEGGE 16 luglio 2020, n. 76",
+act,IT_DLGS_199_2021,IT,yes,0,"DECRETO LEGISLATIVO 8 novembre 2021, n. 199",
+act,IT_DLGS_210_2021,IT,yes,0,"DECRETO LEGISLATIVO 8 novembre 2021, n. 210",
+act,IT_L_164_2014,IT,no,0,it_L_164_2014_act,Conversion law of DL 133/2014: acquired for relevance check only
+act,IT_DL_133_2014,IT,no,0,it_DL_133_2014_act,"Decree-law, art. 39 acquired; no charging provision (AFIR-IT-005)"
+act,IT_DL_50_2017,IT,no,0,it_DL_50_2017_act,"Decree-law, art. 52-bis acquired; no number or date"
+act,IT_L_96_2017,IT,no,0,it_L_96_2017_act,Conversion law of DL 50/2017
+act,IT_L_178_2020,IT,no,0,it_L_178_2020_act,Budget law 2021: act page only
+excluded_provision,CELEX_32023R1804,EU,,0,"Art. 3(2)-(3), 3(5)-(9)","Request procedure, calculation rules and derogations (traffic thresholds of 8 500 and 3 000 vehicles): conditions on the extracted targets, not targets"
+excluded_provision,CELEX_32023R1804,EU,,0,Art. 4(2)-(6),Calculation rules and derogations for heavy-duty pools (2 000 and 800 vehicle thresholds)
+excluded_provision,CELEX_32023R1804,EU,,0,"Art. 5(1) point (c), 5(2)-(6), 5(8), 5(9), 5(11)","Payment device details, pricing transparency, smart charging (two different 'after' dates) and signposting: qualitative or needing several dated sub-rows; not extracted in this version"
+excluded_provision,CELEX_32023R1804,EU,,0,"Art. 6-9, 10-12","Hydrogen, shore-side electricity, liquefied methane and aircraft supply: not road electric charging"
+excluded_provision,CELEX_32023R1804,EU,,0,Art. 20-21 and Annexes,Data and technical-specification duties: handled by the delegated and implementing acts
+excluded_provision,CELEX_32014L0094,EU,,0,Art. 4(5)-(6),Shore-side electricity for ships: not road electric charging
+excluded_provision,CELEX_32014L0094,EU,,0,"Art. 4(7), 4(8), 4(10)-(14)","Metering, supplier choice, price transparency, DSO cooperation, standards: no number or date"
+excluded_provision,CELEX_32018R0674,EU,,0,all provisions,"Technical specifications (L-category recharging points, shore-side electricity): act-level dates only"
+excluded_provision,CELEX_32019R1745,EU,,0,all provisions,Technical specifications: act-level dates only
+excluded_provision,CELEX_32021R1444,EU,,0,all provisions,Standards for electric-bus recharging points: act-level dates only
+excluded_provision,CELEX_32018R0732,EU,,0,all provisions,Unit price comparison methodology: act-level dates only
+excluded_provision,CELEX_32025R0645,EU,,0,all provisions,Common API technical requirements: act-level dates only
+excluded_provision,CELEX_32025R0655,EU,,0,all provisions,Data availability and accessibility specifications: act-level dates only
+excluded_provision,CELEX_32025R0656,EU,,0,all provisions,"Standards for wireless charging, electric road systems, vehicle-to-grid and hydrogen: act-level dates only"
+excluded_provision,CELEX_32025R0671,EU,,0,all provisions,Additional data types: act-level dates only
+excluded_provision,IT_DLGS_257_2016,IT,,0,"art. 3, art. 4 c. 2-4, 6, 8-9, 11-13","Quadro Strategico Nazionale description, designation of areas, optional measures, metering, operator status and price criteria: no number or date to extract"
+excluded_provision,IT_DLGS_257_2016,IT,,0,art. 4 c. 7,Shore-side electricity for ships (31 December 2025): not road electric charging
+excluded_provision,IT_DLGS_257_2016,IT,,0,art. 6 and other articles,"Natural gas, LNG, hydrogen and LPG provisions: not electric charging"
+excluded_provision,IT_DL_83_2012,IT,,0,art. 17-septies c. 8-10,"PNIRE funding amounts (EUR 20 million for 2013, 15 million for 2014 and 2015): grants belong to charging-grants"
+excluded_provision,IT_DL_83_2012,IT,,0,art. 17-bis to 17-sexies,"Definitions, regional legislation, standardisation, building simplification and urban planning: no charging target with number or date"
+excluded_provision,IT_DL_76_2020,IT,,0,art. 57 other commi,"Authorisation procedure, fees, platform and definitions: no number or date for a charging target"
+excluded_provision,IT_DLGS_199_2021,IT,,0,art. 45 c. 3,Platform operation within 90 days: not a charging target
+excluded_provision,IT_DL_133_2014,IT,,0,art. 39,Acquired act contains no 'ricarica' string (checked in S05): excluded (AFIR-IT-005)
+excluded_provision,IT_DL_50_2017,IT,,0,art. 52-bis,Inserted art. 17-septies c. 4 letter a-bis (interoperability parameters): no number or date
+excluded_provision,IT_L_178_2020,IT,,0,art. 1 c. 725-727,Act page only: article 1 not acquired
+excluded_provision,IT_PNIRE_DPCM,IT,,0,DPCM 2014-09-26 and 2016-04-18,Not acquired: only the Gazzetta Ufficiale carries them and its reuse terms are unverified (AFIR-IT-002)

@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?celex ?base ?title WHERE { VALUES ?base {"32023R1804"^^<http://www.w3.org/2001/XMLSchema#string> "32014L0094"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?base . ?a cdm:resource_legal_based_on_resource_legal ?w . ?a cdm:resource_legal_id_celex ?celex . OPTIONAL { ?e cdm:expression_belongs_to_work ?a ; cdm:expression_title ?title ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> } }

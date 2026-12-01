@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **ev-incentives**
 
-**Stage: S09 · Analysis Ready for a defined subset only** (105 of 171 grant terms, 87 of 110 funding lines): read [CERTIFICATION.md](CERTIFICATION.md) before use. Completeness is not claimed; see [open issues](DISCREPANCIES.md).
+**Stage: S09 · Analysis Ready for a defined subset only** (105 of 171 grant terms, 87 of 110 funding lines): read [CERTIFICATION.md](CERTIFICATION.md) before use. Completeness is not claimed; see [open issues](DISCREPANCIES.md). The [gap-recovery additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds 21 grant terms and 23 funding lines (EVI-003, EVI-017) and the 2013-2015 scheme (18 terms) without changing v1.
 
 ## Source and purpose
 
@@ -66,6 +66,7 @@ Uptake (reservations, used and remaining budget) belongs to [ecobonus-bookings](
 - 2026-12-01, second run: 5 Gazzetta Ufficiale files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T151023Z.csv): Laws 145/2018 and 178/2020, DM 20 marzo 2019, DPCM 4 agosto 2022. Their URLs were found by web search or follow the Gazette ELI pattern; every file comes from the official site.
 - 2026-12-01, third run: 32 files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T152746Z.csv): 17 Gazette issues of amending and conversion acts (about 116 MB) and Normattiva pages with article versions (non-authentic). Identified changes are normalized: see the [amendment inventory](AMENDMENTS_INVENTORY.md).
 - 2026-12-01, fourth run: 7 Normattiva version pages, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T153545Z.csv). This is still not proven to be the full history.
+- 2026-12-01/02, gap-recovery batch: 43 files, 0 failed ([manifest 1](raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv), [manifest 2](raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv)): the 2012-2014 acts of the 2013-2015 scheme, five 2007-2010 acts (assessed), the two Gazette notices that resolve EVI-003 and EVI-017, and 26 Normattiva article versions. See [gap-recovery/](gap-recovery/README.md).
 - The files are local until committed; the [storage contract](../../README.md#large-immutable-source-archives) requires the GitHub repository.
 
 ## What this directory contains
@@ -80,6 +81,7 @@ Uptake (reservations, used and remaining budget) belongs to [ecobonus-bookings](
 | [normalize_ev_incentives.py](normalize_ev_incentives.py) | Builds `processed/` and the SQL loader from raw files (needs `pdftotext`) |
 | [test_ev_incentives.py](test_ev_incentives.py) | S05/S06 checks; `--report` writes the QA JSON |
 | [run_sql_validation.sh](run_sql_validation.sh) | S07/S08 in a disposable SQL Server container ([log](processed/S07_S08_SQL_RUN.log)) |
+| [gap-recovery/](gap-recovery/README.md) | Additive step 2026-12-02: 2013-2015 scheme (4 events, 18 terms, 9 funding lines), date resolutions, amendment scan, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 | [processed/](processed/) | Program, 28 legal events, 171 grant terms, 110 funding lines and stage reports |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.

@@ -348,6 +348,7 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.incentive_programs` / `wds.policy_events` | Program header and shared dated legal events (program link optional) | ev-incentives (1 program, 28 events); environmental-regulations (35 events); policy sources | **DDL defined** ([048](schema/048_incentive_programs.sql), [049](schema/049_policy_events.sql)) | Disposable SQL Server 2025 (ev-incentives) and 2022 (environmental-regulations), 2026-12-01 |
 | `wds.incentive_grant_terms` / `wds.incentive_funding` | Dated grant terms and funding lines per legal act | ev-incentives (171 terms, 110 funding lines) | **DDL defined** ([050](schema/050_incentive_grant_terms.sql), views [051](schema/051_incentive_views.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
 | `wds.incentive_utilization` | Printed point-in-time booking counts, snapshot SHA FK | ecobonus-bookings (79 rows, 74 certified) | **DDL defined** ([052](schema/052_incentive_utilization.sql)) | Disposable SQL Server 2022 only, 2026-12-01 |
+| `wds.charging_obligations` | Dated charging-infrastructure obligation wordings (EU and Italy); unique source + act + provision + type + scope + metric + period + setting event | afir-charging-mandates (87 rows) | **DDL defined** ([055](schema/055_charging_obligations.sql)) | Disposable SQL Server 2022 only, 2026-12-01 |
 | `wds.vehicle_regulation_obligations` | Dated vehicle obligation wordings; unique source + act + provision + type + scope + emission class + period + setting event | environmental-regulations (65 rows, 63 certified) | **DDL defined** ([053](schema/053_vehicle_regulation_obligations.sql)) | Disposable SQL Server 2022 only, 2026-12-01 |
 | `wds.policy_benefits` | Location-dependent benefits | Policy sources | Candidate | Not verified |
 | `wds.access_restrictions` / `wds.access_restriction_conditions` / `wds.access_restriction_zone_municipalities` | One rule or planned date per act version; verbatim condition sections; dated zone lists | local-emission-zones (67 / 23 / 560 rows, Lombardy regional acts only) | **DDL defined** ([054](schema/054_access_restrictions.sql)) | Disposable SQL Server 2022 only, 2026-12-01; S09 for a defined subset |
@@ -771,6 +772,8 @@ erDiagram
 
 `program_code` is a label without a foreign key, so sources without a program can use `policy_events`. S09 for a defined row subset only: [certificate](../policies-and-incentives/ev-incentives/CERTIFICATION.md).
 
+Gap recovery (2026-12-02): the 2013-2015 scheme (4 events, 18 terms, 9 funding lines) uses the same tables under the companion source ID `POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY`; `wds.v_incentive_terms` and `wds.incentive_terms_known_at` are not source-filtered and show both. [Additive certificate](../policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md).
+
 ## Incentive utilization (ecobonus-bookings), 2026-12-01
 
 ```mermaid
@@ -791,6 +794,17 @@ erDiagram
 ```
 
 `wds.vehicle_regulation_obligations_known_at` returns the latest wording published by a date and hides repeal dates. S09 for a defined subset only: [certificate](../policies-and-incentives/environmental-regulations/CERTIFICATION.md).
+
+## Charging obligations (afir-charging-mandates), 2026-12-01
+
+```mermaid
+erDiagram
+    source_snapshots ||--o{ policy_events : "source_id + sha"
+    source_snapshots ||--o{ charging_obligations : "source_id + sha"
+    policy_events ||--o{ charging_obligations : "setting event: source_id + event sha + event_code"
+```
+
+One row per provision, wording and metric (`target_value` in the original unit; deadline, application and wording-validity dates separate; relative deadlines stored as a metric, never as a date). `wds.charging_obligations_known_at` returns the latest wording published by a date and hides wording end dates. S09 for a defined subset only: [certificate](../policies-and-incentives/afir-charging-mandates/CERTIFICATION.md).
 
 ## Local access restrictions (local-emission-zones), 2026-12-01
 

@@ -1,0 +1,31 @@
+{
+  "AFIR-001_header_dates": {
+    "32025R0645": "2025-06-18",
+    "32025R0655": "2025-04-03",
+    "32025R0656": "2025-06-18",
+    "32025R0671": "2025-06-18"
+  },
+  "AFIR-005_application_before_entry_into_force": [
+    "CELEX_32025R0645",
+    "CELEX_32025R0655",
+    "CELEX_32025R0671"
+  ],
+  "AFIR-005_application_before_publication": [
+    "CELEX_32025R0645",
+    "CELEX_32025R0671"
+  ],
+  "consolidated_comparison": {
+    "AFIR_rows_absent_from_consolidated": [],
+    "AFIR_rows_total": 56,
+    "Directive_rows_absent": []
+  },
+  "entry_into_force_matches_provider_dates": 11,
+  "errors": 0,
+  "events": 17,
+  "failed_manifest_rows": 5,
+  "failures": 0,
+  "monotonic_pairs_checked": 20,
+  "obligations": 87,
+  "raw_files": 134,
+  "tests_run": 16
+}

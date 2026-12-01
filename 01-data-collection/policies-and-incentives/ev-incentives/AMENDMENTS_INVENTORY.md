@@ -41,3 +41,7 @@ DL 73/2021 art. 73-quinquies(2) funding is attributed to its conversion law L 10
 - The first search by comma range **missed c. 77** of Law 178/2020; it was found by chance inside L 156/2021. A systematic search of the budget laws and of later acts for other vehicle grants has not been done.
 - Amendments to DM 20 marzo 2019 other than DM 17 ottobre 2023, and to the 2022, 2024 and 2026 decrees beyond those cited in acquired texts, were not inventoried.
 - Whether the European Commission authorised c. 77 was not checked (c. 79-bis).
+
+## Gap-recovery search (2026-12-02)
+
+A bounded scan of the acquired issues and of the official act lists found no further 2019-2022 vehicle-grant provision or amendment of the 2019, 2022, 2024 or 2026 decrees; see [gap-recovery/README.md](gap-recovery/README.md#b-search-for-missed-2019-2022-amendments). The c. 77 authorisation (c. 79-bis) is still unchecked (EVI-022). Completeness is still not proven.

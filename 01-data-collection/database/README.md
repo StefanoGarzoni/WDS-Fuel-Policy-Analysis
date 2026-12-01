@@ -9,7 +9,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | Artifact | Purpose |
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
-| [source_catalog.csv](source_catalog.csv) | Registry of 45 stable source identifiers, dataset paths and table destinations |
+| [source_catalog.csv](source_catalog.csv) | Registry of 45 dataset source identifiers (plus one gap-recovery companion of `ev-incentives`), dataset paths and table destinations |
 | [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
@@ -138,8 +138,16 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 
 [053](schema/053_vehicle_regulation_obligations.sql) adds `wds.vehicle_regulation_obligations` and a publication-safe function; legal events reuse 049. Verified with `environmental-regulations/run_sql_validation.sh` in a disposable SQL Server 2022 container (001, 048–051, 053; loaders twice; 21 checks; two negative checks). **S09 for 63 obligation wordings and 35 events only** ([certificate](../policies-and-incentives/environmental-regulations/CERTIFICATION.md)); no persistent deployment; unified build not tested.
 
+## Charging obligations — DDL 055 (2026-12-01)
+
+[055](schema/055_charging_obligations.sql) adds `wds.charging_obligations` and a publication-safe function; legal events reuse 049. Verified with `afir-charging-mandates/run_sql_validation.sh` in a disposable SQL Server 2022 container (001, 049, 055 alone; then with 048-051, 053 and the other policy loaders; loaders twice per stage; 26 checks per stage; four negative checks). **S09 for 87 obligation rows and 17 events only** ([certificate](../policies-and-incentives/afir-charging-mandates/CERTIFICATION.md)); no persistent deployment; unified build not tested.
+
 ## Local access restrictions — DDL 054 (2026-12-01)
 
 [054](schema/054_access_restrictions.sql) stores vehicle restriction rules per legal act version, verbatim condition sections and dated zone municipality lists, with snapshot SHA lineage; it depends only on 001. Verified with `local-emission-zones/run_sql_validation.sh` in a disposable SQL Server 2022 container: 054 with 001 alone, double load, 67/23/560 rows reconciled, 25 checks, two loader negative checks ([report](../policies-and-incentives/local-emission-zones/processed/S08_INTEGRATION_VALIDATION.md)). **S09 for 48 rules, 17 condition texts and 560 list rows, Lombardy regional acts only** ([certificate](../policies-and-incentives/local-emission-zones/CERTIFICATION.md)); no persistent deployment.
 
 Motus-E post-S09 additive S09: 1,849 facts, 241 sections, 329 snapshots, 1,207 native cells. [Certificate](../electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). No DDL change; integrated build pending.
+
+## ev-incentives gap recovery - no new DDL (2026-12-02)
+
+Companion source `POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY` (slug `ev-incentives-gap-recovery`: `wds.data_sources` is unique on category + slug) reuses 048-051 for the 2013-2015 low-emission vehicle scheme: 4 events, 18 grant terms, 9 funding lines. A separate ID is needed because the certified `ev-incentives` loader and S08 script assert exact row counts for their own ID. Verified with `ev-incentives/gap-recovery/run_sql_validation_gap_recovery.sh` in a disposable SQL Server 2025 container: v1 load twice, additive load twice, 22 same-source/regression checks, v1 loader and cross join rerun after the additive load, one negative check. One known interaction: the v1 S08 check `known_before_first_publication` returns 18 once the additive rows exist (views are not filtered by source). [Additive certificate](../policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md); no persistent deployment.
