@@ -803,3 +803,7 @@ erDiagram
 ```
 
 Natural key of rules: source, snapshot, jurisdiction, act, record type, vehicle category, fuel, Euro class, area. Conditions: source, snapshot, act, condition type. Zones: source, snapshot, zone, list position. No foreign key links rules to conditions or zones; zone lists apply only to their own vintage. View `wds.v_access_restriction_euro5_schedule` and retrieval-time function `wds.access_restrictions_known_at`. Rows are act texts, not an in-force history. Lombardy regional acts only; no municipal ZTL/LEZ. [Dataset](../policies-and-incentives/local-emission-zones/README.md).
+
+## Motus-E post-S09 territorial and availability recovery — P05 (2026-12-01)
+
+Reuse 001/039/041 and existing source/document keys; 192 candidate facts, 49 source sections, three new snapshots, expected 1,849 observations and 329 snapshots. `geography` distinguishes region, province, national; installed vs active, power bands and fraction units retain explicit series labels. No new entities/DDL. [Design and SQL gate](../electric-mobility/motus-e-charging/gap-recovery/POST_S09_CANDIDATE_20261201.md). Existing certified scope unchanged.

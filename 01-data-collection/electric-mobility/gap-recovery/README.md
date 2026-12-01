@@ -88,3 +88,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Operating refinement (2026-12-01):** apply P01–P07 to every dataset. Existing residual page inventories are review queues, not mandatory exhaustive extraction targets. Prioritize missing comparable periods/territories and useful measures; record explicit exclusion/defer reasons and combine acquisitions/SQL.
 
 **Motus-E P01–P04:** [review](../motus-e-charging/gap-recovery/POST_S09_REVIEW_20261201.md). 25/25 national quarters, no physical duplicates; 217 repeat groups and 25 differing-value groups. One 23-target batch (20 archived, three new URLs), owner acquisition pending. UNRAE R17A remains separate candidate; high-value gaps and one cumulative SQL gate still open.
+
+**Motus-E P05:** [selected recovery](../motus-e-charging/gap-recovery/POST_S09_CANDIDATE_20261201.md). 192 additional positions (70 regional, 59 provincial, 63 national), 3 new source snapshots. Expected 1,849 / 329; real SQL and archive publication pending. S09 unchanged; one final owner gate.
