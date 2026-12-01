@@ -139,3 +139,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R15 archive replay — 2026-12-01
 
 [Fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r15/fresh_release_retrieval.json): owner freshly retrieved four pinned assets (R3 and three credit archives); reviewer server digest/size checks and local credit archive CRC/SHA-256 PASS. No new originals; [review](italy-registrations/gap-recovery/recovery_20261130/r15/s09_review.json).
+
+## UNRAE R16 archive status — 2026-12-01
+
+Owner fresh retrieval of R3 and all three credit Releases PASS; independent Release metadata digests verified. No new archive or independent byte retrieval in this review. [Owner retrieval](italy-registrations/gap-recovery/recovery_20261130/r16/fresh_release_retrieval.json) · [Review](italy-registrations/gap-recovery/R16_SQL_REVIEW_20261201.md).

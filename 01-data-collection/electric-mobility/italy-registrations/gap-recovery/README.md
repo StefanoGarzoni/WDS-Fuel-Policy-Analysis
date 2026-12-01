@@ -136,4 +136,8 @@ Originals and complete derived CSVs are indexed in the [private GitHub archive m
 
 ## R16 selected credit demographics and native monthly series — 2026-12-01
 
-[Review](R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md) · [Frozen contract](recovery_20261130/r16_contract.json). 794 positions, 44 pages, five reused PDFs; 177 native / 617 frozen visual. 103 conforming checks, one documented source discrepancy, 11 revision groups, 24 repeat-label flags. Two deterministic replays, 24 semantic and three hash mutation tests PASS. Expected 64,424 / 229; actual cumulative preflight/SQL pending. 72 other credit pages pending.
+[Review](R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md) · [Frozen contract](recovery_20261130/r16_contract.json). 794 positions, 44 pages, five reused PDFs; 177 native / 617 frozen visual. 103 conforming checks, one documented source discrepancy, 11 revision groups, 24 repeat-label flags. Two deterministic replays, 24 semantic and three hash mutation tests PASS. At freeze expected 64,424 / 229; actual cumulative preflight/SQL was pending. 72 other credit pages pending.
+
+## R16 real SQL and remote review — 2026-12-01
+
+[Review](R16_SQL_REVIEW_20261201.md) · [SQL proof](recovery_20261130/r16/sql_integration_evidence.json) · [Audit](recovery_20261130/r16/remote_sql_review.json). 64,424 / 229; owner SQL, 12 remote artifact and 18 export/evidence checks PASS. Original replay pending; R15 remains last S09. [R17 exact 72-page queue](recovery_20261130/r17_pending_page_inventory.json).

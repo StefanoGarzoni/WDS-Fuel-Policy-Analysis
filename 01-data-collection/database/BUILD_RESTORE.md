@@ -66,4 +66,6 @@ UNRAE R14 S09: include 668 credit/regional positions and five source snapshots u
 
 UNRAE R15 S09: include 985 additional credit positions using three pinned existing archives, no new snapshots. Verified 63,630 / 229; 47 migrations unchanged. [Certificate](../electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R15.md). Integrated B01–B06 still pending.
 
-UNRAE R16 candidate: upon S09, include 794 positions using three pinned credit archives, no new snapshots. Expected 64,424 / 229; 47 migrations unchanged. [Design](../electric-mobility/italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). Integrated B01–B06 still pending.
+UNRAE R16 owner SQL PASS, independent original replay pending: upon S09, include 794 positions using three pinned credit archives, no new snapshots. Owner validated 64,424 / 229; 47 migrations unchanged. [Design](../electric-mobility/italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md). Integrated B01–B06 still pending.
+
+[R16 remote review](../electric-mobility/italy-registrations/gap-recovery/R16_SQL_REVIEW_20261201.md). No integrated build or restore performed.

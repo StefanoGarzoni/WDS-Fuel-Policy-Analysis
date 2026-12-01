@@ -104,3 +104,7 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 ## UNRAE R15 additive S09 — 2026-12-01
 
 63,630 / 229; 985 additional positions. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R15.md). Twelve artifact checks, two fresh deterministic replays, 40 SQL groups, 47 migrations unchanged. Remaining contents, legacy gaps and integrated replay open.
+
+## UNRAE R16 owner SQL and remote review — 2026-12-01
+
+64,424 / 229 validated by owner SQL; 12/12 remote artifact checks and 18/18 export/evidence checks PASS. Independent original replay blocked on raw archive access; R15 remains last S09. [Review](italy-registrations/gap-recovery/R16_SQL_REVIEW_20261201.md).
