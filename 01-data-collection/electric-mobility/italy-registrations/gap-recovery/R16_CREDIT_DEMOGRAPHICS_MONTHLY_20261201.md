@@ -28,3 +28,7 @@ Expected 64,169 domestic + 255 comparative = 64,424 / 229, 43 load groups, 112 t
 ## Residual
 
 All six edition page inventory (241): 127 selected across R13–R16, 42 context, 72 pending. Other historic Book content, nine monthly gaps, 21 publication hints, 25 unverified dates, full baseline PDF replay and integrated build/restore open. 229 acquired/archived contributing PDFs / 3,960 source pages does not imply exhaustive extraction.
+
+## Post-freeze certification — 2026-12-01
+
+Owner SQL, independent remote and source-input review, and two owner canonical replays PASS. [S09 certificate](CERTIFICATION_R16.md). Frozen design above unchanged.

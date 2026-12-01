@@ -1,0 +1,37 @@
+{
+  "status": "S09_SELECTED_R16_PASS",
+  "candidate_commit": "0bce08da3c82803f4bb48930a557cba3e145a548",
+  "owner_replay_commit": "7d4d006a437fbb1c8cbaf10a75a1a4ea3b64a3e9",
+  "review_date": "2026-12-01",
+  "owner_replay_log": "ALL_REPLAYS_PASS (2026-12-01 17:34 local)",
+  "canonical_replays": 2,
+  "pymupdf": "1.26.7",
+  "exports": {
+    "unrae_r16_cells.csv": "c218e4e6a4f427d961664245246bc93d2479ac2f948143b4443ebfea9ab4e711",
+    "unrae_r16_qa.json": "3460d425c3182621313da65508512f5e7df46dc9ab3e9c0c3a0b81cd4cdea374",
+    "unrae_r16_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d"
+  },
+  "each_replay_negative_tests": {
+    "semantic": 24,
+    "hash": 3
+  },
+  "source_input_fingerprint": "b0b778ddc3dee3d57b4c77354385c7c3a4c34852cfb9a9dcdeaf1fa9c1a89f87",
+  "independent_source_input_replays": 2,
+  "independent_remote_review": "remote_sql_review.json",
+  "owner_real_sql": "sql_integration_evidence.json",
+  "domestic": 64169,
+  "european": 255,
+  "total": 64424,
+  "snapshots": 229,
+  "source_discrepancies": 1,
+  "sql_load_groups": 43,
+  "sql_r16_aggregates": 112,
+  "sql_r16_negative_tests": 3,
+  "sql_migrations_at_test": 47,
+  "current_main_migrations": 51,
+  "independent_sql_rerun": false,
+  "independent_second_pixel_interpretation": false,
+  "full_baseline_pdf_replay": false,
+  "integrated_build_restore": false,
+  "r17a_candidate_excluded": true
+}

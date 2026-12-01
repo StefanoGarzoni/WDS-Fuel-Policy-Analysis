@@ -139,3 +139,7 @@ The eleven ACI delivery filenames are seven unique SHA-256 objects plus four byt
 ## UNRAE R15 archive replay — 2026-12-01
 
 [Fresh retrieval](italy-registrations/gap-recovery/recovery_20261130/r15/fresh_release_retrieval.json): owner freshly retrieved four pinned assets (R3 and three credit archives); reviewer server digest/size checks and local credit archive CRC/SHA-256 PASS. No new originals; [review](italy-registrations/gap-recovery/recovery_20261130/r15/s09_review.json).
+
+## UNRAE R16 archive replay — 2026-12-01
+
+Three existing private credit archives verified by SHA-256/CRC; six exact PDF identities and two canonical replays match frozen export hashes. No new archive. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R16.md).
