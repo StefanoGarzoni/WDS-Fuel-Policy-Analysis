@@ -1,0 +1,245 @@
+{
+  "status": "TARGETED_REVIEW_NOT_ACQUISITION_PROOF",
+  "baseline": "767d302c8d163b1e6bfe993f359700f1bf346eb6",
+  "source_inventory_git_blob": "c5e41b04cde448f9d37beebe6c15610b06bdfd33",
+  "targets": [
+    {
+      "period_hint": "2022-09",
+      "url": "https://www.motus-e.org/analisi-di-mercato/settembre-2022-troppa-incertezza-consumatori-preoccupati-non-acquistano/",
+      "format": "html",
+      "known_objects": []
+    },
+    {
+      "period_hint": "2023-03",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-crescita-record-per-la-rete-di-ricarica-nel-primo-trimestre-dellanno/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "63bbff9e80dba2289dea62b591d6ca2d98afa9f23ef7c46706a79e0ff702b8df",
+          "bytes": 327555
+        }
+      ]
+    },
+    {
+      "period_hint": "2023-06",
+      "url": "https://www.motus-e.org/analisi-di-mercato/giugno-2023-litalia-arriva-a-200-000-auto-elettriche-circolanti-ma-serve-una-rimodulazione-degli-incentivi-a-costo-zero-per-raggiungere-leuropa/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "844f22e142622c1a68c82b8572398f99c93a694d42165647a4fb0c83455a2e67",
+          "bytes": 357791
+        }
+      ]
+    },
+    {
+      "period_hint": "2023-09",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-in-italia-e-boom-di-colonnine-di-ricarica-tutti-i-dati-aggiornati/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "a0e29b80a74c5480b7ea2fedc172e13402db9d06e71110137e65fd5078c37bf1",
+          "bytes": 329876
+        }
+      ]
+    },
+    {
+      "period_hint": "2023-09",
+      "url": "https://www.motus-e.org/wp-content/uploads/2024/02/01_DatiMercato_%40GENNAIO2024-IdR%40SETTEMBRE-2023.pdf",
+      "format": "pdf",
+      "known_objects": []
+    },
+    {
+      "period_hint": "2023-12",
+      "url": "https://www.motus-e.org/news-associative/auto-elettrica-litalia-supera-i-50-000-punti-di-ricarica-a-uso-pubblico-tutti-i-dati-e-il-confronto-con-leuropa/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "9ba6b9a1926285e4ad723ffda1c8e160958b4f927805eb8abdab096ae2ba6fb8",
+          "bytes": 333560
+        }
+      ]
+    },
+    {
+      "period_hint": "2024-03",
+      "url": "https://www.motus-e.org/news-associative/colonnine-auto-elettriche-in-italia-punti-di-ricarica-in-crescita-del-315-nel-primo-trimestre/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "4b768e5a8f2c4474303d0a0fa80b26befc7e0a1aa1c99e0a7d2fbd54d0c4782f",
+          "bytes": 329222
+        }
+      ]
+    },
+    {
+      "period_hint": "2024-03",
+      "url": "https://www.motus-e.org/wp-content/uploads/2024/06/05_DatiMercato_%40MAGGIO2024-IdR%40MARZO2024.pdf",
+      "format": "pdf",
+      "known_objects": []
+    },
+    {
+      "period_hint": "2024-06",
+      "url": "https://www.motus-e.org/news-associative/colonnine-auto-elettriche-gli-ultimi-dati-su-strade-e-autostrade-e-la-sfida-del-pnrr/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "5dc0a00f8b863fd8215aafea91f79346fbd52c636fc266fa06d234f5bc921bf0",
+          "bytes": 329418
+        }
+      ]
+    },
+    {
+      "period_hint": "2024-09",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-i-punti-di-ricarica-pubblici-italiani-superano-quota-60-000-ora-bisogna-cambiare-strategia-sul-pnrr/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "4cdefb5db21c59ebed3b7de06e45ab2908313d69bcdfa37b0413c876939fbe8e",
+          "bytes": 330217
+        }
+      ]
+    },
+    {
+      "period_hint": "2024-12",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-litalia-supera-i-64-391-punti-di-ricarica-a-uso-pubblico-tutti-i-dati-e-il-confronto-con-leuropa/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "4aab53b52d701720276240dd27ad9b0ce9058c7cf8e51e1504e183590d816ce8",
+          "bytes": 335910
+        }
+      ]
+    },
+    {
+      "period_hint": "2025-03",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-la-rete-di-ricarica-italiana-cresce-ancora-e-raggiunge-la-fase-2/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "9086459b31c8c6a71e8bb8e5ecaed45a6a3538492e7245e5381bf3aae2af9e57",
+          "bytes": 328570
+        }
+      ]
+    },
+    {
+      "period_hint": "2025-06",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-litalia-accelera-in-autostrada-cresce-la-rete-di-ricarica-lungo-la-viabilita-nazionale-tutti-i-dati-sulla-rete-di-ricarica/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "b09d9686b13c72f4a2798924a5e2cd2709958593dc19b16dd4da06f5c06706b0",
+          "bytes": 332838
+        }
+      ]
+    },
+    {
+      "period_hint": "2025-09",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-litalia-supera-la-soglia-dei-70-000-punti-di-ricarica-lappello-del-settore-senza-regole-chiare-e-collaborazione-la-crescita-rischia-di-fermarsi/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "2c35bf627e966f7c1c1c368c3a3c8ddcf1bd935414c627d58173bad559e705d6",
+          "bytes": 333129
+        }
+      ]
+    },
+    {
+      "period_hint": "2025-12",
+      "url": "https://www.motus-e.org/news-associative/colonnine-auto-elettriche-italia-come-i-grandi-deuropa-ma-non-mancano-i-problemi-tutti-i-dati-i-confronti-e-le-classifiche/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "d712c49e6ae815479746f7379e4c447197cecde5e9ea4f7db664868a3a748da5",
+          "bytes": 336132
+        }
+      ]
+    },
+    {
+      "period_hint": "2026-03",
+      "url": "https://www.motus-e.org/news-associative/colonnine-auto-elettriche-litalia-supera-i-78-000-punti-di-ricarica-installati-ora-pero-bisogna-fare-davvero-sistema/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "17b48952539c748997649d3bd37ec4f67a28eee5ec12b48e9720374b6b55fafa",
+          "bytes": 330716
+        }
+      ]
+    },
+    {
+      "period_hint": "2026-06",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-record-in-italia-per-le-nuove-colonnine-di-ricarica-tutti-i-dati-aggiornati/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "f696f77e2637fb1223d6460da2b9d7e2597904a4f6e949388e2baf2490274161",
+          "bytes": 330677
+        }
+      ]
+    },
+    {
+      "period_hint": "2026-09",
+      "url": "https://www.motus-e.org/news-associative/auto-elettriche-e-caro-carburanti-ecco-quanto-si-puo-risparmiare-e-litalia-corre-verso-i-90-000-punti-di-ricarica-a-uso-pubblico/",
+      "format": "html",
+      "known_objects": [
+        {
+          "sha256": "5fbb6750bbf15764efd1b789ee1bf80004432ab7ab28184d1c62ea86c7429de8",
+          "bytes": 331914
+        }
+      ]
+    },
+    {
+      "period_hint": "2022-12",
+      "url": "https://www.motus-e.org/wp-content/uploads/2023/02/Report-Infrastrutture-di-ricarica-a-uso-pubblico-Italia-quarta-edizione.pdf",
+      "format": "pdf",
+      "known_objects": [
+        {
+          "sha256": "906b2b90bca4af5a6131a2e4f08df7aa8179047d8e4ca81ac72e7cd8a634b668",
+          "bytes": 2335101
+        }
+      ]
+    },
+    {
+      "period_hint": "2023-12",
+      "url": "https://www.motus-e.org/wp-content/uploads/2024/04/Motus-E.-Le-infrastrutture-di-ricarica-a-uso-pubblico-in-Italia-2023-executive-summary.pdf",
+      "format": "pdf",
+      "known_objects": [
+        {
+          "sha256": "49813af86da7db8d663881308f48baaf6a5019511385fc50e12aa2f964c407fb",
+          "bytes": 620735
+        }
+      ]
+    },
+    {
+      "period_hint": "2024-06",
+      "url": "https://www.motus-e.org/wp-content/uploads/2024/09/08_DatiMercato_%40AGOSTO2024-IdR%40GIUGNO2024.pdf",
+      "format": "pdf",
+      "known_objects": [
+        {
+          "sha256": "c15a695de0de69bed66f3e47ed88ee3901094ec913c6412fbd6d39788a4854a9",
+          "bytes": 521219
+        }
+      ]
+    },
+    {
+      "period_hint": "2024-12",
+      "url": "https://www.motus-e.org/wp-content/uploads/2025/03/Motus-E.-Le-infrastrutture-di-ricarica-a-uso-pubblico-in-Italia-2024.pdf",
+      "format": "pdf",
+      "known_objects": [
+        {
+          "sha256": "c6b20bed788d2c67942c6714bee2671ba837256064576257a04e30ca1c9733f2",
+          "bytes": 15687656
+        }
+      ]
+    },
+    {
+      "period_hint": "2025-12",
+      "url": "https://www.motus-e.org/wp-content/uploads/2026/03/Report-idr-2025.pdf",
+      "format": "pdf",
+      "known_objects": [
+        {
+          "sha256": "5aaba67c57a7275c327252a45fcfe122a2af644a691d65d9ef7de91e2079320c",
+          "bytes": 18308022
+        }
+      ]
+    }
+  ]
+}

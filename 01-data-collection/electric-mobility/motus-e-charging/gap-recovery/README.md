@@ -19,3 +19,5 @@ All targeted linked assets recovered. Two prior 404s remain; forecast study outs
 ## Prioritized recovery checkpoint — 2026-12-01
 
 Certified export reviewed directly (1,657 positions; 1,627 numeric). National installed point and station counts have every quarterly reference label from 2020-09 through 2026-09 (25 quarters); early dates remain irregular/ambiguous. No new historical national quarterly gap identified inside that interval. Prioritize complementary territorial series after 2022-06, installed versus active and consistent power classes, rather than duplicating national totals or chasing ancillary prose. Public-only acquisition; retain paid/404 and unverified dates as explicit limits. Reuse 326 existing distinct source objects; review source-backed tables in batches and combine SQL testing with other compatible additions. No new observations, source retrieval or certification claimed by this checkpoint.
+
+**P01–P04:** [Consolidated post-S09 review](POST_S09_REVIEW_20261201.md). 23 targets, 20 pinned original sources and three new public leads; one acquisition package pending. No new SQL or certification.
