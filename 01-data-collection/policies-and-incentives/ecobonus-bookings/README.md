@@ -90,7 +90,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 - The owner stated that retrofit vehicles are included and that the file names give the order. Filters, browser and export options were not reported.
 - The screenshots are images of the report, not a provider data export. No export file was supplied.
 - To extend coverage, add new captures or a provider export as a **new** snapshot folder: detail pages, toggled views, the information panel, and any update time or funding year on the retrofit page. Never replace these files.
-- The files are local until committed; the [storage contract](../../README.md#large-immutable-source-archives) requires the GitHub repository.
+- The raw files are in the project GitHub repository (commit `8901ddd`) with bytes matching the manifest, checked 2026-12-01, as the [storage contract](../../README.md#large-immutable-source-archives) requires.
 
 ## SQL mapping & provenance
 

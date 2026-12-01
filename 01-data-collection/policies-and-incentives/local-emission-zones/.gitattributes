@@ -1,0 +1,6 @@
+# Hashed and byte-compared files keep their exact bytes; the shell script keeps LF.
+raw/** -text
+processed/*.csv -text
+*.py -text
+*.sql -text
+run_sql_validation.sh text eol=lf

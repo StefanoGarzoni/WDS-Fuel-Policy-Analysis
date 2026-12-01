@@ -1,0 +1,11 @@
+{
+  "dataset": "local-emission-zones",
+  "date": "2026-12-01",
+  "command": "python -B -m unittest -v test_local_emission_zones",
+  "tests_run": 15,
+  "tests_failed": 0,
+  "rows": {"access_restrictions": 67, "access_restriction_conditions": 23, "access_restriction_zone_municipalities": 560},
+  "rows_by_act": {"DGR_3606_2020": 12, "DGR_1008_2023": 16, "DGR_2634_2024": 19, "DGR_4843_2025": 3, "DGR_6846_2026": 17},
+  "corrections_applied": 0,
+  "open_issues": ["LEZ-001", "LEZ-002", "LEZ-003", "LEZ-004", "LEZ-005", "LEZ-006", "LEZ-007", "LEZ-008", "LEZ-009", "LEZ-010", "LEZ-011", "LEZ-012", "LEZ-013"]
+}

@@ -15,8 +15,8 @@ FUEL_MARKET__OPEC_PRODUCTION,fuel-market,opec-production,wds.oil_production + wd
 POLICIES_AND_INCENTIVES__FUEL_TAXES,policies-and-incentives,fuel-taxes,wds.fuel_tax_rates,candidate,https://www.adm.gov.it/portale/-/aliquote-nazionali-anni-precedenti
 POLICIES_AND_INCENTIVES__EV_INCENTIVES,policies-and-incentives,ev-incentives,wds.incentive_programs,ddl_defined,https://www.mimit.gov.it/it/incentivi/ecobonus-automotive
 POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS,policies-and-incentives,ecobonus-bookings,wds.incentive_utilization,ddl_defined,https://ecobonus.mimit.gov.it/dati-e-numeri
-POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS,policies-and-incentives,environmental-regulations,wds.policy_events,candidate,https://www.normattiva.it/
-POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES,policies-and-incentives,local-emission-zones,wds.access_restrictions,candidate,https://www.regione.lombardia.it/
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS,policies-and-incentives,environmental-regulations,wds.policy_events + wds.vehicle_regulation_obligations,ddl_defined,https://www.normattiva.it/
+POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES,policies-and-incentives,local-emission-zones,wds.access_restrictions,ddl_defined,https://www.regione.lombardia.it/ambiente-e-territorio/qualita-dell-aria/misure-permanenti-per-migliorare-la-qualita-dell-aria
 POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS,policies-and-incentives,ev-tax-benefits,wds.policy_benefits,candidate,https://www.aci.it/
 POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS,policies-and-incentives,eu-co2-standards,wds.policy_events,candidate,https://eur-lex.europa.eu/eli/reg/2019/631/oj
 POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES,policies-and-incentives,afir-charging-mandates,wds.policy_events,candidate,https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng

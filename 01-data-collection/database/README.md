@@ -133,3 +133,11 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 ## Incentive utilization — DDL 052 (2026-12-01)
 
 [052](schema/052_incentive_utilization.sql) stores printed booking counts with screenshot SHA lineage and a retrieval-time-safe function. Verified with `ecobonus-bookings/run_sql_validation.sh` in a disposable SQL Server 2022 container: double load, 79 rows reconciled, 14 checks, one negative check. **S09 for 74 rows of one snapshot only** ([certificate](../policies-and-incentives/ecobonus-bookings/CERTIFICATION.md)); no persistent deployment.
+
+## Vehicle environmental regulations — DDL 053 (2026-12-01)
+
+[053](schema/053_vehicle_regulation_obligations.sql) adds `wds.vehicle_regulation_obligations` and a publication-safe function; legal events reuse 049. Verified with `environmental-regulations/run_sql_validation.sh` in a disposable SQL Server 2022 container (001, 048–051, 053; loaders twice; 21 checks; two negative checks). **S09 for 63 obligation wordings and 35 events only** ([certificate](../policies-and-incentives/environmental-regulations/CERTIFICATION.md)); no persistent deployment; unified build not tested.
+
+## Local access restrictions — DDL 054 (2026-12-01)
+
+[054](schema/054_access_restrictions.sql) stores vehicle restriction rules per legal act version, verbatim condition sections and dated zone municipality lists, with snapshot SHA lineage; it depends only on 001. Verified with `local-emission-zones/run_sql_validation.sh` in a disposable SQL Server 2022 container: 054 with 001 alone, double load, 67/23/560 rows reconciled, 25 checks, two loader negative checks ([report](../policies-and-incentives/local-emission-zones/processed/S08_INTEGRATION_VALIDATION.md)). **S09 for 48 rules, 17 condition texts and 560 list rows, Lombardy regional acts only** ([certificate](../policies-and-incentives/local-emission-zones/CERTIFICATION.md)); no persistent deployment.

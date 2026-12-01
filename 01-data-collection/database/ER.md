@@ -345,10 +345,12 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.oil_production_series` / `wds.oil_production` | All **522** EIA original crude+lease-condensate producer/aggregate monthly+annual source series and **117,527** numeric+missing original facts; primary source SHA, series/geography/period keys | EIA production source / provider-defined OPEC and World aggregates (source folder `opec-production`) | **DDL defined** ([020](schema/020_eia_opec_crude_production.sql)) | **Real-data SQL Server CI verified** ([run #45144469223](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45144469223)); no persistent database |
 | `wds.v_eia_opec_world_production` | Same-frequency original EIA provider-defined OPEC and World series, ratio only on numeric same-period observations | EIA OPEC/global production (not original OPEC crude-only/quotas) | **View DDL** ([021](schema/021_eia_opec_crude_production_view.sql)) | **696 real-data same-period OPEC/World matches**, SQL CI verified |
 | `wds.fuel_tax_rates` | Dated fiscal validity | ADM and policy sources | Candidate | Not verified |
-| `wds.incentive_programs` / `wds.policy_events` | Program header and shared dated legal events (program link optional) | ev-incentives (1 program, 28 events); policy sources | **DDL defined** ([048](schema/048_incentive_programs.sql), [049](schema/049_policy_events.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
+| `wds.incentive_programs` / `wds.policy_events` | Program header and shared dated legal events (program link optional) | ev-incentives (1 program, 28 events); environmental-regulations (35 events); policy sources | **DDL defined** ([048](schema/048_incentive_programs.sql), [049](schema/049_policy_events.sql)) | Disposable SQL Server 2025 (ev-incentives) and 2022 (environmental-regulations), 2026-12-01 |
 | `wds.incentive_grant_terms` / `wds.incentive_funding` | Dated grant terms and funding lines per legal act | ev-incentives (171 terms, 110 funding lines) | **DDL defined** ([050](schema/050_incentive_grant_terms.sql), views [051](schema/051_incentive_views.sql)) | Disposable SQL Server 2025 only, 2026-12-01 |
 | `wds.incentive_utilization` | Printed point-in-time booking counts, snapshot SHA FK | ecobonus-bookings (79 rows, 74 certified) | **DDL defined** ([052](schema/052_incentive_utilization.sql)) | Disposable SQL Server 2022 only, 2026-12-01 |
-| `wds.policy_benefits` / `wds.access_restrictions` | Location-dependent rules and benefits | Policy sources | Candidate | Not verified |
+| `wds.vehicle_regulation_obligations` | Dated vehicle obligation wordings; unique source + act + provision + type + scope + emission class + period + setting event | environmental-regulations (65 rows, 63 certified) | **DDL defined** ([053](schema/053_vehicle_regulation_obligations.sql)) | Disposable SQL Server 2022 only, 2026-12-01 |
+| `wds.policy_benefits` | Location-dependent benefits | Policy sources | Candidate | Not verified |
+| `wds.access_restrictions` / `wds.access_restriction_conditions` / `wds.access_restriction_zone_municipalities` | One rule or planned date per act version; verbatim condition sections; dated zone lists | local-emission-zones (67 / 23 / 560 rows, Lombardy regional acts only) | **DDL defined** ([054](schema/054_access_restrictions.sql)) | Disposable SQL Server 2022 only, 2026-12-01; S09 for a defined subset |
 | `wds.ev_registrations` | Source vintage × area/type × frequency × source date × drivetrain; source-defined counts, shares, windows and group flags | Ember (IEA and UNRAE use separate native facts) | [032](schema/032_ev_registrations.sql), real SQL verified for Ember | 47,014 rows; full-field equality, zero reimports |
 | `wds.ev_fleet_impact` | Latest-area modelled fleet and annualized energy/oil displacement estimates, separate from observed stock | Ember | [033](schema/033_ev_fleet_impact.sql), real SQL verified | 61 original rows; all reference dates reconciled |
 | `wds.v_ember_monthly_ev_share` | Exact vintage/area/month pairing of EV aggregate and all-drivetrain denominator | Ember | [034](schema/034_ev_registrations_view.sql), real SQL verified | 6,355 view rows, 188 retrospective MASE CSV matches |
@@ -778,3 +780,26 @@ erDiagram
 ```
 
 Point-in-time counts; dimensions overlap and must not be summed together. S09 for one snapshot subset only: [certificate](../policies-and-incentives/ecobonus-bookings/CERTIFICATION.md).
+
+## Vehicle environmental regulations (environmental-regulations), 2026-12-01
+
+```mermaid
+erDiagram
+    source_snapshots ||--o{ policy_events : "source_id + sha"
+    source_snapshots ||--o{ vehicle_regulation_obligations : "source_id + sha"
+    policy_events ||--o{ vehicle_regulation_obligations : "setting event: source_id + event sha + event_code"
+```
+
+`wds.vehicle_regulation_obligations_known_at` returns the latest wording published by a date and hides repeal dates. S09 for a defined subset only: [certificate](../policies-and-incentives/environmental-regulations/CERTIFICATION.md).
+
+## Local access restrictions (local-emission-zones), 2026-12-01
+
+```mermaid
+erDiagram
+    source_snapshots ||--o{ access_restrictions : "source_id + sha"
+    source_snapshots |o--o{ access_restrictions : "supporting sha"
+    source_snapshots ||--o{ access_restriction_conditions : "source_id + sha"
+    source_snapshots ||--o{ access_restriction_zone_municipalities : "source_id + sha"
+```
+
+Natural key of rules: source, snapshot, jurisdiction, act, record type, vehicle category, fuel, Euro class, area. Conditions: source, snapshot, act, condition type. Zones: source, snapshot, zone, list position. No foreign key links rules to conditions or zones; zone lists apply only to their own vintage. View `wds.v_access_restriction_euro5_schedule` and retrieval-time function `wds.access_restrictions_known_at`. Rows are act texts, not an in-force history. Lombardy regional acts only; no municipal ZTL/LEZ. [Dataset](../policies-and-incentives/local-emission-zones/README.md).

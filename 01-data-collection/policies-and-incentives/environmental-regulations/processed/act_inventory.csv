@@ -1,0 +1,86 @@
+act_code,inventory_group,status,obligation_rows,related_base_acts,reason
+CELEX_31970L0220,event_loaded,EVENT_ONLY,0,,Only permissive (may not refuse) provisions on the dated articles read; no binding restriction extracted
+CELEX_31988L0077,event_loaded,EVENT_ONLY,0,,Dated provisions read are permissive (Member States may refuse); no binding restriction extracted
+CELEX_31991L0441,event_loaded,OBLIGATIONS_EXTRACTED,2,,
+CELEX_31991L0542,event_loaded,OBLIGATIONS_EXTRACTED,4,,
+CELEX_31994L0012,event_loaded,OBLIGATIONS_EXTRACTED,2,,
+CELEX_31997L0024,event_loaded,EVENT_ONLY,0,,Two- and three-wheel emission requirements sit in chapter annexes; not transcribed
+CELEX_31998L0069,event_loaded,OBLIGATIONS_EXTRACTED,10,,
+CELEX_31999L0096,event_loaded,OBLIGATIONS_EXTRACTED,6,,
+CELEX_32005L0055,event_loaded,OBLIGATIONS_EXTRACTED,4,,
+CELEX_32007R0715,event_loaded,OBLIGATIONS_EXTRACTED,8,,
+CELEX_32009L0033,event_loaded,OBLIGATIONS_EXTRACTED,1,,
+CELEX_32009R0595,event_loaded,OBLIGATIONS_EXTRACTED,2,,
+CELEX_32013R0168,event_loaded,EVENT_ONLY,0,,"Euro 4 and Euro 5 timetable is in annex IV, later amended; not transcribed"
+CELEX_32019L1161,event_loaded,OBLIGATIONS_EXTRACTED,6,,
+CELEX_32024R1257,event_loaded,OBLIGATIONS_EXTRACTED,6,,
+CELEX_32026R1214,event_loaded,EVENT_ONLY,0,,Replaces annex III table 4 of Regulation (EU) 2024/1257 only; no date obligation
+CELEX_32026R1216,event_loaded,EVENT_ONLY,0,,Replaces annex IV table 2 of Regulation (EU) 2024/1257 only; no date obligation
+IT_DLGS_187_2021,event_loaded,OBLIGATIONS_EXTRACTED,2,,
+IT_DL_121_2021,event_loaded,OBLIGATIONS_EXTRACTED,5,,
+IT_DL_121_2023,event_loaded,OBLIGATIONS_EXTRACTED,5,,
+IT_DL_124_2019,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_DL_132_2023,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_DL_167_2026,event_loaded,SETS_EXTRACTED_WORDING,0,,
+IT_DL_198_2022,event_loaded,SETS_EXTRACTED_WORDING,0,,
+IT_DL_215_2023,event_loaded,SETS_EXTRACTED_WORDING,0,,
+IT_DL_73_2025,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_L_105_2025,event_loaded,SETS_EXTRACTED_WORDING,0,,
+IT_L_155_2023,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_L_156_2021,event_loaded,SETS_EXTRACTED_WORDING,0,,
+IT_L_157_2019,event_loaded,SETS_EXTRACTED_WORDING,0,,
+IT_L_170_2023,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_L_177_2024,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_L_18_2024,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+IT_L_190_2014,event_loaded,OBLIGATIONS_EXTRACTED,2,,
+IT_L_210_2026,event_loaded,EVENT_ONLY,0,,"Named by an amendment note of an acquired article version; no extracted row names it as wording setter (a change it introduced, if any, is attributed to the latest-published act of that note)"
+CELEX_11972BN01/10/PT1A16,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_11994NN01/11/C1,cellar_related,NOT_EXTRACTED,0,amended_by:31988L0077,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_12003TN02/01/A,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220 amended_by:31988L0077,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31974L0290,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31977L0102,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31978L0665,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31983L0351,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31988L0076,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31988L0436,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31989L0458,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31989L0491,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31993L0059,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31996L0001,cellar_related,NOT_EXTRACTED,0,amended_by:31988L0077,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31996L0044,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31996L0069,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31998L0077,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_31999L0102,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32001L0001,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32001L0027,cellar_related,NOT_EXTRACTED,0,amended_by:31988L0077,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32001L0100,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32002L0051,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32002L0080,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32003L0076,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32003L0077,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32005L0030,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32005L0078,cellar_related,NOT_EXTRACTED,0,amended_by:32005L0055,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32006L0027,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32006L0051,cellar_related,NOT_EXTRACTED,0,amended_by:32005L0055,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32006L0072,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32006L0096,cellar_related,NOT_EXTRACTED,0,amended_by:31970L0220,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32007L0046,cellar_related,NOT_EXTRACTED,0,implicitly_repealed_by:32007R0715,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32008L0074,cellar_related,NOT_EXTRACTED,0,amended_by:32005L0055,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32008R0692,cellar_related,NOT_EXTRACTED,0,amended_by:32007R0715,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32009L0108,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32011R0566,cellar_related,NOT_EXTRACTED,0,amended_by:32007R0715,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32011R0582,cellar_related,NOT_EXTRACTED,0,amended_by:32009R0595,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32012R0459,cellar_related,NOT_EXTRACTED,0,amended_by:32007R0715,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32013L0060,cellar_related,NOT_EXTRACTED,0,amended_by:31997L0024,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32014R0133,cellar_related,NOT_EXTRACTED,0,amended_by:32009R0595,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32014R0134,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32018R0858,cellar_related,NOT_EXTRACTED,0,amended_by:32007R0715 amended_by:32009R0595 implicitly_repealed_by:32009R0595,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32019R0129,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32019R1242,cellar_related,NOT_EXTRACTED,0,amended_by:32009R0595,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32020R1694,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32024D1254,cellar_related,NOT_EXTRACTED,0,amended_by:32009L0033,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32024R1252,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32024R1689,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32024R2838,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32024R2847,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified
+CELEX_32026R1738,cellar_related,NOT_EXTRACTED,0,amended_by:32013R0168,Recorded by Cellar as amending or repealing a base act; text not acquired and effect not verified

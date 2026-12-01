@@ -1,0 +1,29 @@
+{
+  "tests_run": 22,
+  "failures": 0,
+  "errors": 0,
+  "snapshots": 74,
+  "events": 35,
+  "obligations": 65,
+  "obligations_by_jurisdiction": {
+    "EU": 51,
+    "IT": 14
+  },
+  "obligations_by_type": {
+    "CIRCULATION_BAN": 7,
+    "NEW_TYPE_APPROVAL_REFUSAL": 20,
+    "NEW_VEHICLE_FIRST_REGISTRATION_BAN": 1,
+    "NEW_VEHICLE_REGISTRATION_SALE_BAN": 23,
+    "PUBLIC_PROCUREMENT_CRITERIA": 1,
+    "PUBLIC_PROCUREMENT_MIN_SHARE": 8,
+    "REGIONAL_PLAN_LIMIT_REQUIRED": 3,
+    "REGIONAL_SEASONAL_LIMIT_PERMITTED": 2
+  },
+  "inventory_by_status": {
+    "EVENT_ONLY": 14,
+    "NOT_EXTRACTED": 50,
+    "OBLIGATIONS_EXTRACTED": 15,
+    "SETS_EXTRACTED_WORDING": 6
+  },
+  "source_corrections": 0
+}

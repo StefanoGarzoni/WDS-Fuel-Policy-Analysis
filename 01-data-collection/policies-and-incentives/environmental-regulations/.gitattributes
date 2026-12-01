@@ -1,0 +1,6 @@
+# Fingerprinted in CERTIFICATION.md: keep exact bytes on every OS.
+processed/** -text
+*.py -text
+*.sql -text
+*.sh -text
+corrections.json -text
