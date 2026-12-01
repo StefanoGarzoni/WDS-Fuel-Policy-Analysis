@@ -84,3 +84,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **Motus-E post-S09 P05:** [candidate](motus-e-charging/gap-recovery/POST_S09_CANDIDATE_20261201.md), 192 additions and three new originals; frozen candidate now certified below.
 
 **Motus-E post-S09 closed:** [additive certificate](motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). 192 added positions; 1,849 / 329, real SQL and independent replay PASS. No DDL. Move to MIMIT charging; source limitations retained.
+
+**MIMIT charging post-S09:** [P01–P05 review](public-charging-costs/gap-recovery/POST_S09_REVIEW_20261201.md). Full target-month coverage; bounded source refresh and conditional final SQL pending. No new data/schema changes.

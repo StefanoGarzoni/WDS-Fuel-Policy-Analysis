@@ -14,3 +14,5 @@
 R1 test-only repair: the initial real SQL run passed all three table loads but failed the MASE temporary-table join (collation 468). R1 sets both temporary text keys to `Latin1_General_100_BIN2`; all SQL gates passed without DDL or export changes.
 
 Category recovery: complete the outstanding raster scope, seek primary structured tables and latest releases, compare earlier/later vintages and recertify additions. Working digitization allowances are not statistical confidence intervals or independent accuracy guarantees.
+
+MIMIT-04/05 post-S09 disposition: 40 series, no internal calendar gaps, 32 complete 23-month target series, six complete exact mean-price series, 477 repeat groups (324 differing values; vintages/methods retained), no exact mean-price conflicts. Defer redundant raster vintages; originals preserved. [Audit and final conditional gate](gap-recovery/POST_S09_REVIEW_20261201.md).
