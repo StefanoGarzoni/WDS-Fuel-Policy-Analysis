@@ -126,3 +126,5 @@ IEA Trends first acquisition and partial native profile verified: [review](../gl
 IEA Trends P01–P05 selected scope: [cumulative candidate](../global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 176 contributing originals, 35,051 native positions; two exact replays; one cumulative real SQL gate and private publication pending.
 
 **IEA Global EV Trends P07 closed:** [certificate](../global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new positions, 176 snapshots, 065 real SQL PASS with joint 043/045 regression. Next Vehicle Affordability; B01–B06 pending.
+
+**Vehicle Affordability P01–P04 staged:** [review](../vehicle-affordability/gap-recovery/POST_S09_REVIEW_20261202.md). Baseline 48,589 annual positions; TCO/payback, operating costs and corrigenda targeted, no MSRP substitution. Owner acquisition pending.

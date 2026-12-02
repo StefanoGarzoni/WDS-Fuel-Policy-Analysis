@@ -118,3 +118,5 @@ IEA Trends first batch verified: [review](global-ev-trends/gap-recovery/FIRST_BA
 IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 35,051 new native positions, 176 snapshots, all selected acquisition links recovered; real SQL and P07 pending.
 
 **IEA Global EV Trends P07 closed:** [certificate](global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new positions, 95,336 trend total; 065 certified. Next Vehicle Affordability.
+
+**Vehicle Affordability P01–P04:** [review](vehicle-affordability/gap-recovery/POST_S09_REVIEW_20261202.md). Consolidated recovery staged; shared Trends originals reused.

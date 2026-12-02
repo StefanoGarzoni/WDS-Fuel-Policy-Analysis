@@ -15,3 +15,5 @@
 | AFF-09 | Shared annual table formerly allowed price rows into Trends canonical view | 045 explicitly isolates Trends source ID in canonical and legacy views; all four prior views equal before/after loading affordability. Real SQL regression PASS. |
 
 Open recovery issues AFF-03–08 remain scientifically relevant; no complete 1970–present history or harmonized chart units. [Review](processed/s09_review.json).
+
+AFF-03–08 post-S09 review: [selected acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Preserve missing MSRP keys and separate TCO and modelled savings; investigate official 2026 corrigenda. No new certification.
