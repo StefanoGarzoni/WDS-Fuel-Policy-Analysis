@@ -1,0 +1,22 @@
+{
+    "status":  "PASS",
+    "release_url":  "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/eurostat-charging-regional-20261202",
+    "tag":  "eurostat-charging-regional-20261202",
+    "release_target_commit":  "d5e366815bcbbe84514bbf21d5eb5264c56be5b3",
+    "retrieved_utc":  "2026-12-02T17:39:18.9676212Z",
+    "assets":  [
+                   {
+                       "name":  "WDS_EUROSTAT_CHARGING_POST_S09_20261202-182006.zip",
+                       "sha256":  "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+                       "bytes":  1571898,
+                       "role":  "immutable_originals_and_acquisition_manifest"
+                   },
+                   {
+                       "name":  "WDS_EUROSTAT_REGIONAL_NORMALIZED_20261202.zip",
+                       "sha256":  "6a705f5e93b04a88334dc06e6813f58b68beed30c9cf86aa2896b07ebf3e4669",
+                       "bytes":  4771030,
+                       "role":  "normalized_cells_dimensions_qa_snapshots_sql_evidence"
+                   }
+               ],
+    "independent_fresh_download_sha256_verified":  true
+}
