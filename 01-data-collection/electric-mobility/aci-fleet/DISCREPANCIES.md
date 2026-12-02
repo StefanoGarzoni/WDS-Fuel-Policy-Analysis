@@ -35,3 +35,5 @@
 [OPV definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).
 
 ACI-015/020/023 post-S09 disposition: six early stock years remain source-limited (tax-paid comparison not equivalent); retain known residuals and missing/negative source values. Defer redundant note and exhaustive ancillary mappings. Material turnover/radiazioni acquisition and direct stock audit pending; [review](gap-recovery/POST_S09_REVIEW_20261202.md).
+
+ACI post-S09: owner stock audit 0 physical duplicates, 2,677 repeated numeric semantic groups and 156 disagreements; retain original vintages. 254 local printed province/month annual total residuals (2024–2025), Annuario 2026 regional cohort ambiguity excluded from typed geography. Auto-Trend one missing month (2022-12) targeted in final gate. [Candidate](gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md).

@@ -42,3 +42,5 @@ Acquired flow-support files, non-stock international tables, interactive OPV exp
 Historical delivery package inventory: [R3 recovery evidence](../archive_recovery_checkpoint.json) records 11 names / seven distinct ZIP hashes. Originals and five frozen exports already published; all seven distinct historical delivery packages uploaded and freshly downloaded with SHA-256 and ZIP CRC checks; [ordered part manifest](processed/historical_delivery_manifest.json).
 
 **Post-S09 P01–P04:** [bounded stock/turnover review](gap-recovery/POST_S09_REVIEW_20261202.md). Frozen stock scope unchanged; targeted annual deregistration and Auto-Trend acquisition, direct owner audit pending. No new data/DDL certified.
+
+**ACI post-S09 S06 candidate:** [turnover final candidate](gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). 49 original objects verified, 409 selected sheets, local provisional 87,110 typed counts including 9,250 Auto-Trend positions; actual SQL and final reader census pending. Baseline S09 unchanged.

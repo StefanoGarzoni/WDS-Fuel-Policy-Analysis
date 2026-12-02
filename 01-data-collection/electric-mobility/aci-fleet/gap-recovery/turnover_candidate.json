@@ -1,0 +1,79 @@
+{
+  "status": "S06_CANDIDATE_REAL_SQL_PENDING",
+  "base": "2c88e6df969370356d990f00c1843610715999ce",
+  "owner_acquisition": {
+    "name": "WDS_ACI_POST_S09_20261202-162950.zip",
+    "bytes": 18076339,
+    "sha256": "36097f4730b22b5a0185ea3a7801dc91c3cc9a88fbaa569c062ba353f84733f3",
+    "objects": 49,
+    "crc": true
+  },
+  "baseline_stock_audit": {
+    "facts": 30485,
+    "physical_duplicates": 0,
+    "semantic_repeat_groups": 2677,
+    "differing_value_groups": 156,
+    "missing_pra_years": [
+      1970,
+      1972,
+      1973,
+      1974,
+      1976,
+      1977
+    ]
+  },
+  "local_reader": {
+    "xls": "FreeXL; owner uses xlrd 2.0.2; cached values may differ",
+    "xlsx": "openpyxl 3.1.5",
+    "pdf": "PyMuPDF 1.26.7",
+    "books_inventoried": 93,
+    "sheets_inventoried": 1289,
+    "selected_members": 86,
+    "selected_sheets": 409,
+    "snapshots": 48,
+    "source_rows": 28197,
+    "source_cells": 278493,
+    "typed_workbook_facts": 77860,
+    "pdf_facts": 9250,
+    "typed_total": 87110,
+    "local_exact_workbook_locators": 77860,
+    "pdf_annual_checks": 650,
+    "pdf_residuals": 0,
+    "pdf_vintage_disagreement_groups": 98,
+    "pdf_missing_month": [
+      202212
+    ],
+    "provincial_annual_residuals": {
+      "2024": 127,
+      "2025": 127
+    },
+    "replay_decoded_sha256": {
+      "rows": "b4dbd91ab8bd0eab4af2d2c155f1168d6f684bab546569bfe48b4eb86a1881ae",
+      "facts": "46552264429836d5803628e02f2c7c0b983bc3725dffb13f07c05599ae034e0d",
+      "snapshots": "0e19d29b244a1fcd0991eb947556986b42bb4da9a41f2745f1ddef866c3b8c56"
+    },
+    "pdf_count_sha256": "4bd70d0711eebec37bc2657891f0557ab2b40465125a1975413a593727226aad"
+  },
+  "supplement": {
+    "url": "https://aci.gov.it/app/uploads/2024/05/autotrend_01-24.pdf",
+    "status": "owner_single_fetch_pending",
+    "expected_pdf_facts": 975
+  },
+  "handoff": {
+    "name": "WDS_ACI_TURNOVER_FINAL_HANDOFF.zip",
+    "bytes": 20310,
+    "sha256": "c69ebc0177200de019ec75989674a3ad325cdc0aef220a24d0fef12f4ac89766",
+    "members": {
+      "turnover.py": "ce4daf64c4ccf3059d33f5a0f0de82faaee906ddb72e881a1635b0f9fb6550fa",
+      "aci_final.py": "478df2a955c7c71d224e0a0d27ca24dbc0a0c2fe03492dd2bb71e4e753552b5d",
+      "selection.json": "46a9ab0f7820a942aa709faf5fe58d06d1b1fad399ce56f0f9a7d48562a71ae7"
+    },
+    "publication": "Owner gate publishes exact handoff, original, supplement, normalized ZIP to private GitHub Releases after real SQL."
+  },
+  "migrations": [
+    "062_aci_turnover.sql",
+    "063_aci_turnover_views.sql"
+  ],
+  "full_baseline_reload": false,
+  "real_sql": false
+}

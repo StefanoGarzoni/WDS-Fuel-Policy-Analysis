@@ -31,3 +31,7 @@ The 2004 DOC and 2006 PDF table 3 are now transcribed (140 source positions, 199
 ## Post-S09 bounded continuation — 2026-12-02
 
 [Review and consolidated owner acquisition](POST_S09_REVIEW_20261202.md). Reuse archived annual radiazioni and Annuario chapter 4, acquire selected Auto-Trend reports. Six early gaps remain, no imputation. Direct owner core audit and actual source inspection pending; no S09 increment.
+
+## ACI turnover candidate
+
+[Final scope and SQL gate](TURNOVER_FINAL_CANDIDATE_20261202.md). 49/49 objects verified; local 409-sheet selected normalization complete, owner xlrd replay and actual SQL pending. One exact Auto-Trend supplement attempted in same final gate. Six historical PRA gaps retained.

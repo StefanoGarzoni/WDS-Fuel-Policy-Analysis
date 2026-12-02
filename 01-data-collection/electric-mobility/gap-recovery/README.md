@@ -108,3 +108,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Electricity P07 closed:** [certificate](../electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). 688,683 additions, 927,768 total; all selected acquisitions and SQL complete, early modern gaps retained. Next ACI fleet.
 
 **ACI P01–P04 checkpoint:** [review](../aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Existing stock S09 unchanged. Material turnover/radiazioni selection and Auto-Trend acquisition in one batch; six historic gaps retained. Direct owner audit and source review pending.
+
+**ACI P05 frozen:** [final turnover candidate](../aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). One final owner gate includes targeted December 2022 gap, two canonical reader replays, additive SQL and private Release. No further acquisition planned.

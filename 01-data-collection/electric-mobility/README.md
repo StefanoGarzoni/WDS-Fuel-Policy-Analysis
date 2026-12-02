@@ -100,3 +100,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **Electricity P07 closed:** [additive certificate](electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md), 927,768 source cells, six snapshots; 056/057 verified. Next ACI fleet. Historical overlap and source limits retained.
 
 **ACI P01–P04:** [bounded review](aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Existing stock coverage 30,485 typed positions; six earlier gaps retained, targeted annual/monthly turnover sources for policy analysis. One owner acquisition and stock audit pending.
+
+**ACI P05 candidate:** [turnover](aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md), 87,110 provisional typed counts / 278,493 native positions, 409 selected sheets. SQL and exact final reader census pending; stock S09 unchanged.

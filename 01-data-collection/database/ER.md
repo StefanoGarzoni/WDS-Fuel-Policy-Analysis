@@ -864,3 +864,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## ACI turnover post-S09 design review — 2026-12-02
 
 [Scope and acquisition](../electric-mobility/aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Preserve 037/038 stock/source-native facts; prospective annual/monthly registration and deregistration flow grain requires source-specific period, category, geography, cause/basis and vintage. No assumption that all deregistrations are scrappage. Actual table/key design after original review; no DDL change yet.
+
+## ACI turnover S06 candidate — 2026-12-02
+
+[Scope and pins](../electric-mobility/aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). 062/063 candidate only. `wds.aci_turnover_source_rows`: source snapshot × member hash × original sheet × row, JSON cells and payload hash. `wds.aci_turnover_observations`: unique source/member/sheet/row/column, event metric, original labels and period (0=annual; 1–12=month), original token and nonnegative count. Separate source IDs, snapshot FK and exact native workbook locator validation; PDF locator in sheet/page/table and logical count column. `v_aci_autotrend_national` retains all vintages; `v_aci_turnover_counts` excludes specifically flagged printed totals, not a fully harmonized panel. Stock facts and overlapping native/typed rows must not be summed. Existing 001/037/038 unchanged; actual SQL pending.
