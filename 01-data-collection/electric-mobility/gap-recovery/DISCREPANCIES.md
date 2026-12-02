@@ -179,3 +179,5 @@ IEA Trends IEA-01/06/09: [review](../global-ev-trends/gap-recovery/POST_S09_REVI
 IEA Trends: 2025/26 native key revisions, legacy scope, source-native chart signs/ranges, estimated vs historical and periodic measures preserved; no forced harmonization. [Cumulative candidate](../global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md).
 
 IEA Trends selected recovery closed: preserve annual source vintages, native chart axes/signs and model/periodic labels. Annual 2026 empty, no full monthly feed, selected PDF extraction. [Certificate](../global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md).
+
+Vehicle Affordability: [cumulative candidate](../vehicle-affordability/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). TCO duplicate Slovakia/missing Estonia preserved, original/corrected energy-cost values retained, price coverage gaps not inferred.

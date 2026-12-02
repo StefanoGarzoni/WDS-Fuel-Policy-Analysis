@@ -892,3 +892,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## IEA supplementary trend additive S09 — 2026-12-02
 
 065 certified: snapshot registry → iea_trend_supplement_documents → iea_trend_supplement_cells (PK source/snapshot/locator). 176 documents, 35,051 cells; native workbook/annex/printed/assumption/periodic/chart coordinates and decimal(38,23); five views. 043/045 unchanged. [Certificate](../electric-mobility/global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md).
+
+## IEA affordability supplementary P05 candidate — 2026-12-02
+
+[Review](../electric-mobility/vehicle-affordability/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). Proposed 066: shared snapshot registry → iea_affordability_supplement_documents → iea_affordability_supplement_cells (source/snapshot/locator PK). 20 documents, 985 positions, five views incl. 624 references to existing 065. Existing 043/045/065 unchanged; real SQL pending.
