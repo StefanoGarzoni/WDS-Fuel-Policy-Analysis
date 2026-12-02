@@ -837,3 +837,7 @@ Existing 001/044, 15 snapshots/reports and 4,188 facts, exact readback twice and
 ## Eurostat electricity post-S09 scope review — 2026-12-02
 
 [Source audit and acquisition plan](../electric-mobility/electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md). Existing 030/031 household semantics unchanged; proposed separate consumer category and annual component dimensions for complementary data, distinct source IDs/frequencies and price versus component measures. Actual schema decision after payload audit; no DDL modification yet.
+
+## Electricity complementary S06 — proposed extension (2026-12-02)
+
+[Candidate](../electric-mobility/electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md). 287,133 non-household semester positions and 267,750 annual component positions; separate non-household fact and shared annual component fact with source-specific consumer class/keys. Preserve 030/031 household semantics including TOT_KWH; no cross-consumer view pollution. No migration applied or reserved yet. Historic annex review and cumulative SQL pending.

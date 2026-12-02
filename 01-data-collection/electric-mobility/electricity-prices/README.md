@@ -48,3 +48,5 @@ SQL test requires Linux Docker, ODBC 18 and pyodbc; it creates and removes an is
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 1/1 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 **Post-S09 P01–P04:** [audit and consolidated acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). 900/900 modern EUR target observations across IT/DE/FR/ES in 2019-S1–2026-S1; 40 earlier Italian gaps only. Official historical review and three complementary price/component datasets targeted; no new data or DDL yet.
+
+**Post-S09 S06 candidate:** [complementary normalization](gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md). Three datasets, 554,883 new physical cells / 240,378 numeric; household refresh unchanged. Historical annex recovery and cumulative SQL pending.

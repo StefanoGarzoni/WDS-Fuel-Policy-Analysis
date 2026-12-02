@@ -64,7 +64,7 @@ def annex_links(data,base):
         if not allowed(url) or not re.search(r'histor|prior to 2007|until 2007|before 2007|pre.2007|nrg_pc_20[45]_h',s):continue
         if not re.search(r'electric|household|domestic|industrial|nrg_prc_e|nrg_pc_20[45]_h',s):continue
         if re.search(r'transmission|distribution|natural gas',s) and not re.search(r'household|domestic|industrial',s):continue
-        if re.search(r'\.(?:xls[xmb]?|zip|csv|tsv|pdf)(?:\?|$)',url,re.I) or 'download' in url.lower():out[url]=label
+        if re.search(r'\.(?:xls[xmb]?|zip|csv|tsv|pdf|gz)(?:\?|$)',url,re.I) or 'download' in url.lower():out[url]=label
     require(len(out)<=12,'too many annex candidates')
     return list(out.items())
 

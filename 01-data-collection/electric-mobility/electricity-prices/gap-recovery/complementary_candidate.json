@@ -1,0 +1,99 @@
+{
+  "status": "S06_COMPLEMENTARY_NORMALIZED_HISTORICAL_ANNEX_GATE_PENDING",
+  "package": {
+    "sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d",
+    "bytes": 547554,
+    "crc_pass": true,
+    "original_objects_verified": 4
+  },
+  "household_refresh": "identical gzip and decoded payload; 239085 cells,83925 numeric; no duplicate source",
+  "datasets": {
+    "nrg_pc_205": {
+      "series": 3729,
+      "cells": 287133,
+      "numeric": 95895,
+      "missing": 191238,
+      "negative": 0,
+      "zero": 534,
+      "periods": "1985-S1–2026-S1",
+      "flags": {
+        "": 283208,
+        "@C": 1920,
+        "e": 1538,
+        "p": 253,
+        "d": 205,
+        "n": 9
+      },
+      "source_sha256": "cf234afbcd75af473ddca034fa6397e55a43a7e9510c633901195f7b69ce2ee7",
+      "csv_sha256": "85be5b891250bcd0916a0e54c81bf85c776bfbe065966d9ec0da277657ab2853"
+    },
+    "nrg_pc_204_c": {
+      "series": 12704,
+      "cells": 114336,
+      "numeric": 65486,
+      "missing": 48850,
+      "negative": 1479,
+      "zero": 27103,
+      "periods": "2017–2025",
+      "flags": {
+        "": 112921,
+        "e": 644,
+        "d": 498,
+        "n": 210,
+        "u": 63
+      },
+      "source_sha256": "2aad16511efad1b82fb56e6e055683e5c575bc8178816dbde20a9643fc563ade",
+      "csv_sha256": "76b0360ef55cf4447dbbdb3dd57d94777c982982e916956cb564ea7609e6c06c"
+    },
+    "nrg_pc_205_c": {
+      "series": 17046,
+      "cells": 153414,
+      "numeric": 78997,
+      "missing": 74417,
+      "negative": 755,
+      "zero": 31389,
+      "periods": "2017–2025",
+      "flags": {
+        "": 148984,
+        "@C": 2167,
+        "e": 1264,
+        "d": 684,
+        "n": 252,
+        "u": 63
+      },
+      "source_sha256": "df096b6c6c1b16291599298633bd11761a0270e9b2d5c26fa7a9e87690dad24b",
+      "csv_sha256": "897e50e8e898b3ec83ffe36e2e0e7d9858398f4d0462705ec190b4a678e309b9"
+    }
+  },
+  "new_cells": 554883,
+  "new_numeric": 240378,
+  "new_missing": 314505,
+  "new_zero": 59026,
+  "new_negative": 2234,
+  "geographies_each": 43,
+  "normalizer_git_blob": "5c54b3649017aceafa25274204d4e76fadbfc6ba",
+  "normalizer_sha256": "ecbf2dd173a70d06350442f5d25135e14de44a74b5612872017ff3f908dd7383",
+  "local_replays": 2,
+  "reverse_locator_checks": 554883,
+  "source_hash_mutation_rejected": 3,
+  "sql_executed": false,
+  "focus_nonhousehold": {
+    "nominal": 1260,
+    "numeric": 1257,
+    "missing": "DE MWH_GE150000 2019-S1, all three tax bases"
+  },
+  "focus_components": {
+    "energy_network": "all 36 medium-band EUR year-country cells each for both consumer classes",
+    "vat_missing": "DE 2017/2018, both consumer classes"
+  },
+  "annex": {
+    "legacy_api_404": 2,
+    "metadata_sha256": "0d435e9c7207a57b174455a2d79cc105dd518ac61165d48ec1fbedb3312e3a03",
+    "missed_due_to_collector_extension_filter": true,
+    "reviewer_direct_fetch": "DNS failure",
+    "urls": [
+      "https://ec.europa.eu/eurostat/cache/metadata/Annexes/nrg_prc_e_sims_an_Historical_data_(prior_to_2007.gz",
+      "https://ec.europa.eu/eurostat/cache/metadata/Annexes/nrg_prc_e_sims_an_Historical_data_(_prior_to_200.gz"
+    ]
+  }
+}

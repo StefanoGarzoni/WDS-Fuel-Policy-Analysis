@@ -75,3 +75,5 @@ Motus-E post-S09 S09: include additive [facts, documents and snapshots](../elect
 MIMIT October P05 candidate: after S09 include the one new source/report and 45 October observations on frozen baseline (4,188 facts / 15 reports/snapshots). [Replay and SQL gate](../electric-mobility/public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). No new DDL; do not load candidate as certified before final review.
 
 MIMIT October S09: load the three additive [exports](../electric-mobility/public-charging-costs/gap-recovery/october_20261202/october/) on frozen baseline (15/15/4188 cumulative); existing 001/044. [Certificate and replay](../electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 distinct.
+
+Electricity complementary S06: 554,883 candidate source cells normalized, expected 793,968 cumulative physical cells before historical annex review. Separate semester non-household/annual component facts proposed; do not load candidate as certified. [Review](../electric-mobility/electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md).

@@ -100,3 +100,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **MIMIT P07 closed:** [certificate](../public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). 4,188 facts / 15 reports; 32 complete 24-month series. 40 repeated vintages deferred; November and historic access limits retained. Next Eurostat electricity prices.
 
 **Eurostat electricity P01–P04:** [review](../electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md). 239,085 cells / 3,105 series audited; 900/900 focus observations, 40 earlier Italian gaps. One batch of official refresh, legacy and three complementary targets, owner acquisition pending.
+
+**Eurostat electricity P05 checkpoint:** [candidate](../electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md). 554,883 additional source cells normalized; targeted two historical annexes and cumulative SQL remain.

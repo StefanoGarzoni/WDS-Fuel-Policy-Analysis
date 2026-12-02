@@ -92,3 +92,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **MIMIT P07 closed (selected scope):** [additive certificate](public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md), 4,188 facts / 15 reports, 32 x 24 months. Real SQL and replay PASS; no new DDL. Next Eurostat electricity prices.
 
 **Eurostat electricity P01–P04:** [post-S09 review](electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md); complete 900/900 target EUR cells from 2019, earlier Italian gaps only. One consolidated official refresh, historical comparison and material complementary acquisition pending.
+
+**Electricity P05 candidate:** [three complementary sources](electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md), 554,883 cells / 240,378 numeric; exact double replay. Historical annex disposition and one cumulative SQL pending; baseline S09 unchanged.

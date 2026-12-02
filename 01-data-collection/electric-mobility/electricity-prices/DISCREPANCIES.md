@@ -15,3 +15,5 @@
 
 | ELEC-007 | Direct raw audit: 60 focus series, 900/900 study-period cells, 40 earlier Italian modern-band nulls (2007-S2 and X_TAX through 2010-S1) | [Post-S09 audit](gap-recovery/POST_S09_REVIEW_20261202.md). Probe official merged historic annexes; preserve absent source values and distinct methodology; no substitute tariffs. |
 | ELEC-008 | Complementary household/non-household price components and non-household prices identified | [One acquisition batch](gap-recovery/POST_S09_REVIEW_20261202.md); preserve consumer type, tax, frequency, scope; no new DDL until actual payload review. |
+
+ELEC-007/008 update: two legacy APIs 404; methodology HTML includes two historical `.gz` links missed by extension filter. Targeted retry pending. Three complementary datasets normalized; 3 missing DE high-band semester values, DE VAT 2017/18 missing, source-specific zeros/negatives and flags retained. [Evidence](gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md).
