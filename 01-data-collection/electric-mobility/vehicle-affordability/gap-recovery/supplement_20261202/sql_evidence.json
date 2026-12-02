@@ -1,0 +1,165 @@
+{
+  "archive_sha256": "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2",
+  "baseline": "a7c51df615a7ce0188e41a3b8de338c2f0520ae5",
+  "candidate_manifest_sha256": "6228a4e0057853d63e166824dcbf702f83fc0780fa960f0ff4661f9eca682f44",
+  "checks": {
+    "check_constraints_trusted": true,
+    "constraint_preflight": {
+      "cells": {
+        "exact_typed_readback": true,
+        "rows": 985,
+        "violations": {
+          "CK_iea_aff_supp_cell_domain": 0,
+          "CK_iea_aff_supp_cell_json": 0,
+          "CK_iea_aff_supp_cell_signed": 0,
+          "CK_iea_aff_supp_cell_state": 0
+        }
+      },
+      "documents": {
+        "exact_typed_readback": true,
+        "rows": 20,
+        "violations": {
+          "CK_iea_aff_supp_doc_json": 0,
+          "CK_iea_aff_supp_doc_kind": 0,
+          "CK_iea_aff_supp_doc_source": 0
+        }
+      }
+    },
+    "corrigendum_pairs": [
+      12,
+      8
+    ],
+    "decimal_wire": {
+      "fixed_point_exact": true,
+      "numeric_values": 137684,
+      "scientific_tokens_converted": 6,
+      "sql_probe_cases": 6
+    },
+    "foreign_keys_trusted": true,
+    "negative_numeric": 45,
+    "negative_rollbacks": 6,
+    "new_views": {
+      "v_iea_affordability_corrigendum_values": 24,
+      "v_iea_affordability_printed_claims": 27,
+      "v_iea_affordability_supplement_native_chart_positions": 934,
+      "v_iea_affordability_tco_country": 27,
+      "v_iea_affordability_trend_chart_references": 624
+    },
+    "old_view_definitions_unchanged": true,
+    "old_views_exact_regression": {
+      "v_iea_affordability_annual": 26007,
+      "v_iea_affordability_price_means": 3072,
+      "v_iea_chart_numeric_positions": 1346,
+      "v_iea_ev_2025_vintage": 16424,
+      "v_iea_ev_2026_canonical": 26778,
+      "v_iea_ev_historical": 25512,
+      "v_iea_ev_legacy": 3615,
+      "v_iea_ev_legacy_supplement": 5282,
+      "v_iea_ev_model_assumptions": 54,
+      "v_iea_ev_periodic_supplement": 12,
+      "v_iea_ev_projections": 1261,
+      "v_iea_trend_chart_native_positions": 7968
+    },
+    "post_rollback_exact_all_tables": true,
+    "representations": {
+      "chart_csv": 832,
+      "chart_options": 102,
+      "corrigendum_value": 24,
+      "pdf_claim": 27
+    },
+    "states": {
+      "blank": 90,
+      "explicit_missing": 56,
+      "numeric": 822,
+      "ragged_absent": 9,
+      "text": 8
+    },
+    "tco_duplicate_labels": 2,
+    "tco_focus": {
+      "France": [
+        "1745.00000000000000000000000",
+        "6.60000000000000000000000"
+      ],
+      "Germany": [
+        "3736.00000000000000000000000",
+        "9.50000000000000000000000"
+      ],
+      "Italy": [
+        "5545.00000000000000000000000",
+        "12.30000000000000000000000"
+      ],
+      "Spain": [
+        "4889.00000000000000000000000",
+        "10.40000000000000000000000"
+      ]
+    },
+    "trend_replay_exact": true,
+    "zero_numeric": 29
+  },
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "043_iea_ev_observations.sql": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad",
+    "045_iea_affordability.sql": "e26eb2309e6eec2375824e66cdfec498dfadfa82c298e06ede9e86c9728dfd5e",
+    "065_iea_trend_supplement.sql": "65415f545b02648be2a9d43e1c292a0396bfe34689e788c59332f8adba45b995",
+    "066_iea_affordability_supplement.sql": "163a5bbebb1d6f812f558d585cca96adba9a2928af02f9104d2223bb1bff47ed"
+  },
+  "image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "normalizer_sha256": "7c655a1a5f14c4fa7b542ae8defc2812cf9f34282b17b8846214bf503cde7822",
+  "persistent_database": false,
+  "runner_sha256": "1470f589dd0a6a73baabf92430ea49b800d427b5654e8719c11ef913e57d6226",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real_sql_evidence_pending_S09_review",
+  "tables": {
+    "baseline_annual": {
+      "exact_all_fields_twice": true,
+      "first_load": 108874,
+      "second_load": 0
+    },
+    "baseline_chart_cells": {
+      "exact_all_fields_twice": true,
+      "first_load": 1551,
+      "second_load": 0
+    },
+    "baseline_chart_documents": {
+      "exact_all_fields_twice": true,
+      "first_load": 33,
+      "second_load": 0
+    },
+    "baseline_snapshots": {
+      "exact_all_fields_twice": true,
+      "first_load": 41,
+      "second_load": 0
+    },
+    "new_cells": {
+      "exact_all_fields_twice": true,
+      "first_load": 985,
+      "second_load": 0
+    },
+    "new_documents": {
+      "exact_all_fields_twice": true,
+      "first_load": 20,
+      "second_load": 0
+    },
+    "new_snapshots": {
+      "exact_all_fields_twice": true,
+      "first_load": 20,
+      "second_load": 0
+    },
+    "trend_cells": {
+      "exact_all_fields_twice": true,
+      "first_load": 35051,
+      "second_load": 0
+    },
+    "trend_documents": {
+      "exact_all_fields_twice": true,
+      "first_load": 176,
+      "second_load": 0
+    },
+    "trend_snapshots": {
+      "exact_all_fields_twice": true,
+      "first_load": 176,
+      "second_load": 0
+    }
+  }
+}

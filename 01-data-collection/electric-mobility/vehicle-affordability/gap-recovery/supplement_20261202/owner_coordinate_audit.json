@@ -1,0 +1,21 @@
+{
+  "check_predicate_violations": {
+    "CK_iea_aff_supp_cell_domain": 0,
+    "CK_iea_aff_supp_cell_json": 0,
+    "CK_iea_aff_supp_cell_signed": 0,
+    "CK_iea_aff_supp_cell_state": 0,
+    "CK_iea_aff_supp_doc_json": 0,
+    "CK_iea_aff_supp_doc_kind": 0,
+    "CK_iea_aff_supp_doc_source": 0
+  },
+  "corrigendum_visually_transcribed_positions": 24,
+  "documents": 20,
+  "exact_declared_widths_and_decimal_capacity": true,
+  "independent_chart_coordinates": 934,
+  "limits": "Independent chart coordinate replay from HTML, exact source tokens and options; PDF claims anchor-checked by normalizer, corrigendum printed values visually checked against pp1–2. Local SQLite equivalent CHECK evaluation, not real SQL Server.",
+  "negative_predicate_fixtures": 4,
+  "pdf_printed_claims": 27,
+  "positions": 985,
+  "snapshots": 20,
+  "status": "PASS"
+}

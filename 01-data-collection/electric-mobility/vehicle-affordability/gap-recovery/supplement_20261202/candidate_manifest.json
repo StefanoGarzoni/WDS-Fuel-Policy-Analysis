@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2",
+  "baseline": "a7c51df615a7ce0188e41a3b8de338c2f0520ae5",
+  "by_representation": {
+    "chart_csv": 832,
+    "chart_options": 102,
+    "corrigendum_value": 24,
+    "pdf_claim": 27
+  },
+  "documents": 20,
+  "files": {
+    "aff_supp_cells.csv": "57efb29463db47e4ee642690b61b10d9cc9a17ca06161c7be30617249d7a1943",
+    "aff_supp_documents.csv": "b8e02e1cd8fa2499742803026aaed99c2ebe579ad3240dfe269e1e6b750cff09",
+    "aff_supp_qa.json": "a590a0e2dfeac85489a69fd00f5f5df2a9eac3eb72033b3698f82eb44eb6ccbf",
+    "aff_supp_snapshots.csv": "7420ba5b4b784a306f75f94c06d02c04684f3eca8cc21abac0995a7024a893cf"
+  },
+  "positions": 985,
+  "snapshots": 20,
+  "states": {
+    "blank": 90,
+    "explicit_missing": 56,
+    "numeric": 822,
+    "ragged_absent": 9,
+    "text": 8
+  }
+}

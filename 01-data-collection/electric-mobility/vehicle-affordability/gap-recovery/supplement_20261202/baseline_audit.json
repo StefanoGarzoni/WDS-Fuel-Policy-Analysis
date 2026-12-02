@@ -1,0 +1,127 @@
+{
+  "api": 26007,
+  "common_keys": 22582,
+  "coverage": {
+    "": {
+      "parameter_counts": {
+        "price_mean_2025USD": 154,
+        "price_p0_2025USD": 154,
+        "price_p100_2025USD": 154,
+        "price_p25_2025USD": 154,
+        "price_p50_2025USD": 154,
+        "price_p75_2025USD": 154,
+        "price_p95_2025USD": 154,
+        "sales-historical-price-data": 160
+      },
+      "rows": 1238,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022
+      ]
+    },
+    "France": {
+      "parameter_counts": {
+        "price_mean_2025USD": 194,
+        "price_p0_2025USD": 194,
+        "price_p100_2025USD": 194,
+        "price_p25_2025USD": 194,
+        "price_p50_2025USD": 194,
+        "price_p75_2025USD": 194,
+        "price_p95_2025USD": 194,
+        "sales-historical-price-data": 196
+      },
+      "rows": 1554,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022
+      ]
+    },
+    "Germany": {
+      "parameter_counts": {
+        "price_mean_2025USD": 261,
+        "price_p0_2025USD": 261,
+        "price_p100_2025USD": 261,
+        "price_p25_2025USD": 261,
+        "price_p50_2025USD": 261,
+        "price_p75_2025USD": 261,
+        "price_p95_2025USD": 261,
+        "sales-historical-price-data": 271
+      },
+      "rows": 2098,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "Italy": {
+      "parameter_counts": {
+        "price_mean_2025USD": 190,
+        "price_p0_2025USD": 190,
+        "price_p100_2025USD": 190,
+        "price_p25_2025USD": 190,
+        "price_p50_2025USD": 190,
+        "price_p75_2025USD": 190,
+        "price_p95_2025USD": 190,
+        "sales-historical-price-data": 193
+      },
+      "rows": 1523,
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022
+      ]
+    },
+    "Spain": {
+      "parameter_counts": {},
+      "rows": 0,
+      "years": []
+    }
+  },
+  "numeric": 48589,
+  "physical_duplicates": 0,
+  "positions": 48589,
+  "xlsx": 22582,
+  "zeros": 0
+}

@@ -1,0 +1,623 @@
+{
+  "by_representation": {
+    "chart_csv": 832,
+    "chart_options": 102,
+    "corrigendum_value": 24,
+    "pdf_claim": 27
+  },
+  "charts": [
+    {
+      "chart_id": "total-cost-of-ownership-difference-between-bev-and-ice-cars-and-bev-payback-period",
+      "matrix_present": 54,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 54,
+      "states": {
+        "numeric": 54
+      },
+      "unit_label": ""
+    },
+    {
+      "chart_id": "average-annual-running-cost-savings-of-a-battery-electric-car-compared-to-a-gasoline-internal-combustion-engine-car-in-select-markets-2020-2025",
+      "matrix_present": 18,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 18,
+      "states": {
+        "numeric": 18
+      },
+      "unit_label": "USD/year"
+    },
+    {
+      "chart_id": "payback-periods-for-road-vehicles",
+      "matrix_present": 8,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 8,
+      "states": {
+        "text": 8
+      },
+      "unit_label": "Year"
+    },
+    {
+      "chart_id": "battery-price-index-by-selected-region-2020-2023",
+      "matrix_present": 16,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 16,
+      "states": {
+        "numeric": 16
+      },
+      "unit_label": "Index (China = 100)"
+    },
+    {
+      "chart_id": "car-model-availability-by-powertrain-2015-2027",
+      "matrix_present": 39,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 39,
+      "states": {
+        "numeric": 39
+      },
+      "unit_label": "Number of models"
+    },
+    {
+      "chart_id": "electric-car-model-availability-in-selected-countries-by-size-2018-2022",
+      "matrix_present": 110,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 110,
+      "states": {
+        "numeric": 110
+      },
+      "unit_label": "models available"
+    },
+    {
+      "chart_id": "global-consumer-and-government-spending-on-electric-cars-2017-2024",
+      "matrix_present": 24,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 24,
+      "states": {
+        "numeric": 24
+      },
+      "unit_label": "billion USD (2024)"
+    },
+    {
+      "chart_id": "number-of-electric-hdvs-models-available-by-segment-and-year-2020-2023",
+      "matrix_present": 64,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 64,
+      "states": {
+        "numeric": 64
+      },
+      "unit_label": "models"
+    },
+    {
+      "chart_id": "price-and-installed-capacity-of-li-ion-batteries-2010-2017",
+      "matrix_present": 4,
+      "matrix_ragged": 0,
+      "option_points": 40,
+      "options_scalar_components": 80,
+      "positions": 84,
+      "states": {
+        "numeric": 84
+      },
+      "unit_label": ""
+    },
+    {
+      "chart_id": "price-of-selected-battery-materials-and-lithium-ion-batteries-2015-2023",
+      "matrix_present": 210,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 210,
+      "states": {
+        "numeric": 210
+      },
+      "unit_label": ""
+    },
+    {
+      "chart_id": "total-cost-of-ownership-of-heavy-freight-trucks-by-powertrain-in-china-2025",
+      "matrix_present": 15,
+      "matrix_ragged": 0,
+      "option_points": 3,
+      "options_scalar_components": 6,
+      "positions": 21,
+      "states": {
+        "numeric": 21
+      },
+      "unit_label": "USD/km"
+    },
+    {
+      "chart_id": "value-retention-of-electric-cars-compared-to-overall-car-market-for-major-regions-2021-2025",
+      "matrix_present": 135,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 135,
+      "states": {
+        "blank": 90,
+        "explicit_missing": 1,
+        "numeric": 44
+      },
+      "unit_label": "%"
+    },
+    {
+      "chart_id": "weighted-average-truck-battery-pack-size-and-cost-2020-2024",
+      "matrix_present": 8,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 8,
+      "states": {
+        "numeric": 8
+      },
+      "unit_label": "kWh/vehicle"
+    },
+    {
+      "chart_id": "battery-electric-car-price-premium-over-conventional-cars-versus-share-of-chinese-imports-in-domestic-electric-car-sales-in-selected-emerging-markets-2023-2024",
+      "matrix_present": 63,
+      "matrix_ragged": 9,
+      "option_points": 8,
+      "options_scalar_components": 16,
+      "positions": 88,
+      "states": {
+        "explicit_missing": 55,
+        "numeric": 24,
+        "ragged_absent": 9
+      },
+      "unit_label": ""
+    },
+    {
+      "chart_id": "potential-for-cost-competitive-electrification-of-residential-electric-cars-at-different-electricity-to-oil-products-price-ratios-2025",
+      "matrix_present": 55,
+      "matrix_ragged": 0,
+      "option_points": 0,
+      "options_scalar_components": 0,
+      "positions": 55,
+      "states": {
+        "numeric": 55
+      },
+      "unit_label": "price ratio"
+    }
+  ],
+  "corrigendum": {
+    "archived_report_p109_and_p209_corrected": true,
+    "before_after_printed_positions": 24,
+    "no_annual_replacement": true,
+    "notice_pages": 9,
+    "report_pages": [
+      18,
+      26,
+      85,
+      108,
+      109,
+      209
+    ]
+  },
+  "cross_category_trend_snapshot_references": [
+    "480eb1e1bfebbf7b26d026135bf685238fec01e024eef51098a480dfee1aba2c",
+    "4a7cda58c9ffc2db7c710145f2daa564a26f3dbbc416f2e69c41bb8736b1cc20",
+    "70f2d62307eec860ce1c2914d2426703b17369b95d3f0af53a3b4d2a449311df",
+    "7d85d475b22a5689be64b1f782d9ac5da293dd586e79bea70669679b3cfd8a5a",
+    "814a394b0e722580f0ef2af81ece432afa4d43ce08521be03c268d772a4617b9",
+    "a18eede9e81c7170a98682019a30976c0b313c99f75d0a5cf2505b349f958435",
+    "b0fe3bc5e7b4231677c31293e9759a914140b7d12106ea154ab9cd9c9562ebb7"
+  ],
+  "documents": 20,
+  "limitations": "Source native charts and selected printed claims. No MSRP gaps imputed; no figure pixel estimates; incomplete PDF transcription; chart values not harmonized.",
+  "numeric_negative": 45,
+  "numeric_zero": 29,
+  "pdf_screening": [
+    {
+      "candidate_pages": [
+        2,
+        7,
+        21,
+        23,
+        31,
+        36,
+        37,
+        38,
+        51,
+        52,
+        54,
+        55,
+        58,
+        60,
+        77
+      ],
+      "edition": 2021,
+      "pages": 101,
+      "sha256": "af0823c7993e53d8d40a5984446fb63f1746049d8b6292a04d034218e486cbc5"
+    },
+    {
+      "candidate_pages": [
+        2,
+        7,
+        9,
+        20,
+        23,
+        25,
+        26,
+        27,
+        28,
+        31,
+        34,
+        38,
+        62,
+        64,
+        66,
+        73,
+        74,
+        75,
+        102,
+        106,
+        142,
+        144,
+        146,
+        181,
+        214
+      ],
+      "edition": 2022,
+      "pages": 221,
+      "sha256": "6e5839293c51c4682119587383796bd2cd0af548e6531d8b94c94466bcb8b8dd"
+    },
+    {
+      "candidate_pages": [
+        2,
+        3,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        18,
+        24,
+        27,
+        28,
+        30,
+        39,
+        40,
+        41,
+        43,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        59,
+        60,
+        62,
+        63,
+        66,
+        68,
+        69,
+        71,
+        72,
+        77,
+        78,
+        85,
+        88,
+        89,
+        93,
+        112,
+        120,
+        124,
+        127,
+        136,
+        137,
+        138,
+        139,
+        141,
+        142,
+        144,
+        157,
+        158,
+        164,
+        170
+      ],
+      "edition": 2025,
+      "pages": 173,
+      "sha256": "7522f23a3844c6a51190d6a6b70dd348ff1cc8061b1f5d8be2eecb25d6c20ce6"
+    },
+    {
+      "candidate_pages": [
+        2,
+        3,
+        7,
+        8,
+        12,
+        13,
+        32,
+        33,
+        34,
+        35,
+        37,
+        39,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        80,
+        82,
+        84,
+        85,
+        87,
+        88,
+        93,
+        94,
+        95,
+        100,
+        104,
+        107,
+        108,
+        114,
+        124,
+        136,
+        160,
+        168,
+        183,
+        184,
+        192,
+        194,
+        195,
+        196,
+        204,
+        207,
+        209,
+        210,
+        212,
+        219,
+        225,
+        226,
+        233,
+        237,
+        248,
+        274,
+        282,
+        290
+      ],
+      "edition": 2026,
+      "pages": 295,
+      "sha256": "7f0e1575fa3679fe195c24b6adfd036c28ac90f7d0680ef127d62b4f481e8300"
+    }
+  ],
+  "positions": 985,
+  "snapshots": 20,
+  "states": {
+    "blank": 90,
+    "explicit_missing": 56,
+    "numeric": 822,
+    "ragged_absent": 9,
+    "text": 8
+  },
+  "tco": [
+    {
+      "cost_difference_eur_2025_mer": "-1053",
+      "country_label": "Malta",
+      "payback_years": "3.3",
+      "quality_flag": "",
+      "row": 2
+    },
+    {
+      "cost_difference_eur_2025_mer": "-546",
+      "country_label": "Netherlands",
+      "payback_years": "4.4",
+      "quality_flag": "",
+      "row": 3
+    },
+    {
+      "cost_difference_eur_2025_mer": "-78",
+      "country_label": "Denmark",
+      "payback_years": "4.9",
+      "quality_flag": "",
+      "row": 4
+    },
+    {
+      "cost_difference_eur_2025_mer": "1441",
+      "country_label": "Austria",
+      "payback_years": "6.3",
+      "quality_flag": "",
+      "row": 5
+    },
+    {
+      "cost_difference_eur_2025_mer": "1817",
+      "country_label": "Finland",
+      "payback_years": "6.4",
+      "quality_flag": "",
+      "row": 6
+    },
+    {
+      "cost_difference_eur_2025_mer": "1745",
+      "country_label": "France",
+      "payback_years": "6.6",
+      "quality_flag": "",
+      "row": 7
+    },
+    {
+      "cost_difference_eur_2025_mer": "2614",
+      "country_label": "Croatia",
+      "payback_years": "6.7",
+      "quality_flag": "",
+      "row": 8
+    },
+    {
+      "cost_difference_eur_2025_mer": "1603",
+      "country_label": "Poland",
+      "payback_years": "6.9",
+      "quality_flag": "",
+      "row": 9
+    },
+    {
+      "cost_difference_eur_2025_mer": "2620",
+      "country_label": "Sweden",
+      "payback_years": "7.1",
+      "quality_flag": "",
+      "row": 10
+    },
+    {
+      "cost_difference_eur_2025_mer": "2053",
+      "country_label": "Lithuania",
+      "payback_years": "7.1",
+      "quality_flag": "",
+      "row": 11
+    },
+    {
+      "cost_difference_eur_2025_mer": "2014",
+      "country_label": "Portugal",
+      "payback_years": "7.1",
+      "quality_flag": "",
+      "row": 12
+    },
+    {
+      "cost_difference_eur_2025_mer": "3953",
+      "country_label": "Latvia",
+      "payback_years": "8.0",
+      "quality_flag": "",
+      "row": 13
+    },
+    {
+      "cost_difference_eur_2025_mer": "3198",
+      "country_label": "Luxembourg",
+      "payback_years": "8.1",
+      "quality_flag": "",
+      "row": 14
+    },
+    {
+      "cost_difference_eur_2025_mer": "5392",
+      "country_label": "Hungary",
+      "payback_years": "8.4",
+      "quality_flag": "",
+      "row": 15
+    },
+    {
+      "cost_difference_eur_2025_mer": "3649",
+      "country_label": "Belgium",
+      "payback_years": "8.6",
+      "quality_flag": "",
+      "row": 16
+    },
+    {
+      "cost_difference_eur_2025_mer": "4811",
+      "country_label": "Bulgaria",
+      "payback_years": "8.8",
+      "quality_flag": "",
+      "row": 17
+    },
+    {
+      "cost_difference_eur_2025_mer": "3343",
+      "country_label": "Greece",
+      "payback_years": "9.0",
+      "quality_flag": "",
+      "row": 18
+    },
+    {
+      "cost_difference_eur_2025_mer": "6281",
+      "country_label": "Slovakia",
+      "payback_years": "9.0",
+      "quality_flag": "duplicate_country_label",
+      "row": 19
+    },
+    {
+      "cost_difference_eur_2025_mer": "3736",
+      "country_label": "Germany",
+      "payback_years": "9.5",
+      "quality_flag": "",
+      "row": 20
+    },
+    {
+      "cost_difference_eur_2025_mer": "5612",
+      "country_label": "Slovakia",
+      "payback_years": "9.6",
+      "quality_flag": "duplicate_country_label",
+      "row": 21
+    },
+    {
+      "cost_difference_eur_2025_mer": "5599",
+      "country_label": "Romania",
+      "payback_years": "9.7",
+      "quality_flag": "",
+      "row": 22
+    },
+    {
+      "cost_difference_eur_2025_mer": "4370",
+      "country_label": "Ireland",
+      "payback_years": "9.8",
+      "quality_flag": "",
+      "row": 23
+    },
+    {
+      "cost_difference_eur_2025_mer": "5057",
+      "country_label": "Slovenia",
+      "payback_years": "9.8",
+      "quality_flag": "",
+      "row": 24
+    },
+    {
+      "cost_difference_eur_2025_mer": "4571",
+      "country_label": "Cyprus",
+      "payback_years": "10.2",
+      "quality_flag": "",
+      "row": 25
+    },
+    {
+      "cost_difference_eur_2025_mer": "4889",
+      "country_label": "Spain",
+      "payback_years": "10.4",
+      "quality_flag": "",
+      "row": 26
+    },
+    {
+      "cost_difference_eur_2025_mer": "5545",
+      "country_label": "Italy",
+      "payback_years": "12.3",
+      "quality_flag": "",
+      "row": 27
+    },
+    {
+      "cost_difference_eur_2025_mer": "6629",
+      "country_label": "Czechia",
+      "payback_years": "12.5",
+      "quality_flag": "",
+      "row": 28
+    }
+  ]
+}
