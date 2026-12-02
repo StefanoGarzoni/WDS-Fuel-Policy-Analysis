@@ -114,3 +114,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **IEA Trends P01–P04:** [review](global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). Legacy editions and H1 2026 update selected; baseline audit and owner acquisition pending.
 
 IEA Trends first batch verified: [review](global-ev-trends/gap-recovery/FIRST_BATCH_REVIEW_20261202.md); 2025 workbook, 36 legacy tables and 52 charts profiled, no new SQL yet.
+
+IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 35,051 new native positions, 176 snapshots, all selected acquisition links recovered; real SQL and P07 pending.

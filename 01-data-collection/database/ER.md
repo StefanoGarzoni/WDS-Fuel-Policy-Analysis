@@ -884,3 +884,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## Eurostat regional transport additive S09 — 2026-12-02
 
 064 certified; wds.eurostat_regional_transport references shared snapshot registry. PK source/snapshot/code/flat_index; unique native axes; frequency, geo, year, unit, access, power, vehicle, original token, flag, state and nullable decimal(38,12). Two numeric views (163,452 / 159,338); 042 unchanged. [Certificate](../electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md).
+
+## IEA supplementary trend P05 candidate — 2026-12-02
+
+[Candidate](../electric-mobility/global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). Proposed 065: `wds.iea_trend_supplement_documents` (snapshot FK) and `wds.iea_trend_supplement_cells` (document FK, physical locator, representation, edition, optional native year, native labels, token/state/decimal and JSON context). 176 new snapshots/documents, 35,051 positions. Separate workbook vintage, legacy, model assumption, periodic and native chart views; no changes to 043/045. Real SQL pending.

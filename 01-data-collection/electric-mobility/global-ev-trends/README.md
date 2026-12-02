@@ -46,3 +46,5 @@ Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), ret
 **Post-S09 P01–P04:** [review and consolidated acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Existing S09 unchanged; targeted legacy editions, 2025 workbook, 2026 H1 update, relevant chart data and baseline full census pending.
 
 **First batch verified; P05 partial:** [review](gap-recovery/FIRST_BATCH_REVIEW_20261202.md). 16,436 2025 workbook rows, 9,835 native annex cells from 2017–2019, 52 chart pages, two exact replays. Final acquisition frontier and SQL pending.
+
+**Cumulative P05 candidate:** [review](gap-recovery/CUMULATIVE_CANDIDATE_20261202.md), 35,051 new source-native positions, 176 snapshots, 168 charts; two exact replays and coordinate audit PASS. Both old IEA scopes remain unchanged; proposed 065, real SQL, archive publication pending.

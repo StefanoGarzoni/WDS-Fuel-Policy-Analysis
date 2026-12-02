@@ -175,3 +175,5 @@ Eurostat Charging EC-07/09: national refresh unchanged; five regional cubes reco
 Eurostat Charging EC-07/09 selected disposition: S09 additive regional scope certified; nine national gaps and EV stock 2011 retained; travel-time deferred. [Certificate](../eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md).
 
 IEA Trends IEA-01/06/09: [review](../global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). Source-limited legacy years, separate annual vintage and 2026 subannual evidence targeted; no fabricated years or overwritten vintages.
+
+IEA Trends: 2025/26 native key revisions, legacy scope, source-native chart signs/ranges, estimated vs historical and periodic measures preserved; no forced harmonization. [Cumulative candidate](../global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md).
