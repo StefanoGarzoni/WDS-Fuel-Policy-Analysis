@@ -120,3 +120,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Eurostat Charging P07 closed:** [certificate](../eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md). 596,808 additional cells, 601,078 combined; nine national country-years remain missing. Next IEA Global EV Trends. B01–B06 pending.
 
 **IEA Global EV Trends P01–P04 staged:** [review](../global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). 60,285 frozen physical positions; full census, historical editions, workbook 2025 and latest H1 update candidates in one bounded batch. No new S09 yet.
+
+IEA Trends first acquisition and partial native profile verified: [review](../global-ev-trends/gap-recovery/FIRST_BATCH_REVIEW_20261202.md); final material acquisition and one cumulative SQL gate pending.

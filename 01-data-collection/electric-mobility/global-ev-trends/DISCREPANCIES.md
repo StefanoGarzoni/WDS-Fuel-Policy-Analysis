@@ -15,3 +15,5 @@ Frozen November 2026 owner acquisition; S09 review complete for the defined tren
 | IEA-09 | Policy PDF and prices outside trend fact scope; report bodies/other editions/monthly 2026 not fully surveyed | Keep originals local; separate recovery scopes and category ownership. No complete historical or redistribution-rights claim. |
 
 IEA-01/06/09 post-S09 review: [bounded acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Historical edition, 2025 workbook and July 2026 update candidates; no correction or new source coverage claimed. Price scope remains separate.
+
+IEA-01/06/09 first batch: annual refresh unchanged, 2026 annual empty. 2025 workbook 12 identical duplicate occurrences; legacy Italy/Spain aggregated in Others. Signed chart oil displacement and mixed units retained. [Review](gap-recovery/FIRST_BATCH_REVIEW_20261202.md).

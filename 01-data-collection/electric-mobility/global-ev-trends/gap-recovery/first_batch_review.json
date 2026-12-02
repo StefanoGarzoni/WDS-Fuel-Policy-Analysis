@@ -1,0 +1,87 @@
+{
+  "status": "PARTIAL_NATIVE_PROFILE_NOT_SQL_CERTIFIED",
+  "archive_sha256": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+  "archive_bytes": 36218496,
+  "verified_objects": 93,
+  "baseline": {
+    "positions": 60285,
+    "numeric": 57201,
+    "blanks": 3084,
+    "zeros": 162,
+    "focus_series": 190,
+    "physical_duplicates": 0,
+    "owner_census": true
+  },
+  "workbook": {
+    "positions": 16436,
+    "historical": 14616,
+    "projection": 1820,
+    "distinct_keys": 16424,
+    "duplicate_occurrences": 12,
+    "conflicts": 0,
+    "version": "1.2",
+    "published": "2025-07-25",
+    "sha256": "309c6342bb730d1b565553b6f57f6ef7a5f436d164af81dbcc6a2dc8ab35699d",
+    "regions": 63,
+    "focus_historical": {
+      "Italy": 300,
+      "Germany": 379,
+      "France": 440,
+      "Spain": 325
+    }
+  },
+  "annexes": {
+    "2017": {
+      "tables": 9,
+      "positions": 1512,
+      "numeric": 950,
+      "pre2010": 167,
+      "zeros": 14
+    },
+    "2018": {
+      "tables": 12,
+      "positions": 3549,
+      "numeric": 1833,
+      "pre2010": 198,
+      "zeros": 5
+    },
+    "2019": {
+      "tables": 15,
+      "positions": 4774,
+      "numeric": 2453,
+      "pre2010": 234,
+      "zeros": 28
+    }
+  },
+  "charts": {
+    "primary": 52,
+    "matrices": 51,
+    "positions": 3115,
+    "options_points": 33,
+    "options_only": 1
+  },
+  "replay": {
+    "runs": 2,
+    "exact": true,
+    "script_sha256": "f7eae61f9a15663c6321e9ea4c7e89498eb3f19b000df8f5b609c36e8bd63001",
+    "exports": {
+      "workbook_2025_rows.json": "058cee87ffb09e5ee843a1b55cedaf7601481d66bb253790aa995b13f4cb8f73",
+      "legacy_annex_cells.json": "4d30ae2e2d9c4cbcb74f03009488fdd3910ac0a93ace3aff06de1ccaa437089a",
+      "charts_native.json": "45b79cdd19199f225b73d827914e188fa4a30942bd5443ef3db96777445aaebb",
+      "profile.json": "597534f858343ae8af49c8c508d0b8d059712a08fc7c9a757e50f4b1e701fbc7"
+    }
+  },
+  "policy": {
+    "sha256": "0ddae81b603b6b4741183106d11b8d39353fc8eb02e57b8adca90f7f60021521",
+    "pages": 34,
+    "bytes": 693990,
+    "category2_reference_only": true
+  },
+  "residual": {
+    "pdf_variants": 2,
+    "chapters": 11,
+    "charts": 75,
+    "additional_cap": 100
+  },
+  "sql": false
+}

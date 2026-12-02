@@ -112,3 +112,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **Eurostat Charging P07 closed:** [certificate](eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md), 596,808 additional cells, 601,078 combined; national unchanged. Next IEA Global EV Trends.
 
 **IEA Trends P01–P04:** [review](global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). Legacy editions and H1 2026 update selected; baseline audit and owner acquisition pending.
+
+IEA Trends first batch verified: [review](global-ev-trends/gap-recovery/FIRST_BATCH_REVIEW_20261202.md); 2025 workbook, 36 legacy tables and 52 charts profiled, no new SQL yet.
