@@ -98,3 +98,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **Electricity final P05 candidate:** [review](electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). 688,683 new cells; 927,768 cumulative physical source positions across six snapshots; distinct historical and modern grains. Cumulative SQL and publication pending.
 
 **Electricity P07 closed:** [additive certificate](electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md), 927,768 source cells, six snapshots; 056/057 verified. Next ACI fleet. Historical overlap and source limits retained.
+
+**ACI P01–P04:** [bounded review](aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Existing stock coverage 30,485 typed positions; six earlier gaps retained, targeted annual/monthly turnover sources for policy analysis. One owner acquisition and stock audit pending.

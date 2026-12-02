@@ -27,3 +27,7 @@ MIT CNIT 2004 original failed TLS certificate verification; [official publicatio
 The 2004 DOC and 2006 PDF table 3 are now transcribed (140 source positions, 1995–2004 and 1997–2006). Six printed total residuals retained. The 2005 image-only note is not extracted. Six PRA-year gaps remain; no artificial splice. See [normalization](../NORMALIZATION_REVIEW.md).
 
 **S09 closure:** [certificate](../CERTIFICATION.md) covers the defined stock subset only. Earlier PRA gaps and omitted complementary tables remain open as documented, not imputed. Keep the three original ZIPs (exact filenames and SHA-256 in [manifest](../processed/sql_candidate_manifest.json)) in durable project storage and retain the verified normalized exports separately. No additional dataset count.
+
+## Post-S09 bounded continuation — 2026-12-02
+
+[Review and consolidated owner acquisition](POST_S09_REVIEW_20261202.md). Reuse archived annual radiazioni and Annuario chapter 4, acquire selected Auto-Trend reports. Six early gaps remain, no imputation. Direct owner core audit and actual source inspection pending; no S09 increment.

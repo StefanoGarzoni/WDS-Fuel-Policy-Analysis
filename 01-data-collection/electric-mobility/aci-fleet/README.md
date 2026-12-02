@@ -40,3 +40,5 @@ Acquired flow-support files, non-stock international tables, interactive OPV exp
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 8/8 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 Historical delivery package inventory: [R3 recovery evidence](../archive_recovery_checkpoint.json) records 11 names / seven distinct ZIP hashes. Originals and five frozen exports already published; all seven distinct historical delivery packages uploaded and freshly downloaded with SHA-256 and ZIP CRC checks; [ordered part manifest](processed/historical_delivery_manifest.json).
+
+**Post-S09 P01–P04:** [bounded stock/turnover review](gap-recovery/POST_S09_REVIEW_20261202.md). Frozen stock scope unchanged; targeted annual deregistration and Auto-Trend acquisition, direct owner audit pending. No new data/DDL certified.

@@ -857,3 +857,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## Eurostat electricity additive S09 — 2026-12-02
 
 056/057 verified in same disposable SQL DB as 001/030/031. Three physical fact tables: 287,133 semester non-household, 267,750 annual component, 133,800 historical; six sources/snapshots, 927,768 total cells. Exact readback twice, zero repeat inserts, views 28,309/50,027 and household 7,805, 444 MASE comparisons, six mutation rollbacks and three FK negatives. [Certificate](../electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Source catalog extended with five IDs; historic codes and modern bands remain distinct. No integrated deployment claim.
+
+## ACI turnover post-S09 design review — 2026-12-02
+
+[Scope and acquisition](../electric-mobility/aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Preserve 037/038 stock/source-native facts; prospective annual/monthly registration and deregistration flow grain requires source-specific period, category, geography, cause/basis and vintage. No assumption that all deregistrations are scrappage. Actual table/key design after original review; no DDL change yet.

@@ -33,3 +33,5 @@
 | ACI-025 | Tested 001 provenance SQL uses CRLF, Git canonical uses LF | Same text after line-ending normalization; stager accepts only exact frozen SHA-256. Canonical DDL unchanged. |
 
 [OPV definitions](https://opv.aci.it/WEBDMCircolante/noteOPV.html) · [Autoritratto](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/) · [Open Data](https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/open-data/).
+
+ACI-015/020/023 post-S09 disposition: six early stock years remain source-limited (tax-paid comparison not equivalent); retain known residuals and missing/negative source values. Defer redundant note and exhaustive ancillary mappings. Material turnover/radiazioni acquisition and direct stock audit pending; [review](gap-recovery/POST_S09_REVIEW_20261202.md).

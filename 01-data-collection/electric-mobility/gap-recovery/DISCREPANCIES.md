@@ -161,3 +161,5 @@ Eurostat electricity ELEC-007/008: three complementary sources acquired and norm
 Eurostat electricity ELEC-007/008: two historical annexes recovered, modern gaps not imputed; legacy duplicates/vintages retained separately and diagnostic comparisons documented. [Final candidate](../electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). No further marginal acquisition intended.
 
 Eurostat ELEC-007/008 closed for selected scope; annexes preserved, overlap diagnostic 29,907 equal, no differing matched values. Early Italian modern-band gaps remain source limitations, no imputation. [Certificate](../electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md).
+
+ACI C3-GAP-12/13/23: preserve early tax-paid/PRA distinction and documented anomalies. Bounded historical search yielded no verified equivalent gap-filling source; defer redundant notes/ancillary harmonization. [Targeted turnover acquisition](../aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md) pending; no closure yet.

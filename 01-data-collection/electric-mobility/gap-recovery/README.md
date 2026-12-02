@@ -106,3 +106,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Eurostat electricity P05 frozen:** [final candidate](../electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). Historical annex recovery complete; 688,683 additional cells replayed and checked. One cumulative SQL gate and original publication pending.
 
 **Electricity P07 closed:** [certificate](../electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). 688,683 additions, 927,768 total; all selected acquisitions and SQL complete, early modern gaps retained. Next ACI fleet.
+
+**ACI P01–P04 checkpoint:** [review](../aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Existing stock S09 unchanged. Material turnover/radiazioni selection and Auto-Trend acquisition in one batch; six historic gaps retained. Direct owner audit and source review pending.
