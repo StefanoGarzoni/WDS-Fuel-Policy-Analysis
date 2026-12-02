@@ -872,3 +872,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## ACI turnover additive S09 — 2026-12-02
 
 062/063 certified: source-native rows 28,197 / 294,195 populated cells, typed facts 93,031, 49 snapshots, views 10,225 Auto-Trend and 92,777 filtered counts. 27 stock-flow pairs, exact readback twice, zero repeat inserts, three negative rollbacks. Existing stock preserved; no integrated database claim. [Certificate](../electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md).
+
+## Eurostat Charging post-S09 design review — 2026-12-02
+
+[Scope and acquisition](../electric-mobility/eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). Preserve 042 national grain. Prospective separate native regional charging and stock facts (NUTS code/version, access, class, vehicle category, unit and time as present). Determine exact schema and source registry only after payload audit. Do not blend geographic levels or source vintages. No DDL changes yet.

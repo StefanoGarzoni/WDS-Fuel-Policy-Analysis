@@ -104,3 +104,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **ACI P05 candidate:** [turnover](aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md), 87,110 provisional typed counts / 278,493 native positions, 409 selected sheets. SQL and exact final reader census pending; stock S09 unchanged.
 
 **ACI P07 closed:** [certificate](aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). 93,031 typed additions, 294,195 native cells, complete Auto-Trend series; stock unchanged. Next Eurostat Charging.
+
+**Eurostat Charging P01–P04:** [review](eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). National baseline unchanged; targeted national refresh and regional charging/vehicle-stock acquisition in one batch.

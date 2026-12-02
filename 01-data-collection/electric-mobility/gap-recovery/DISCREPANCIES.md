@@ -167,3 +167,5 @@ ACI C3-GAP-12/13/23: preserve early tax-paid/PRA distinction and documented anom
 ACI C3-GAP-12/13/23: owner stock audit and 49 turnover originals reviewed; local printed province/month total residuals retained/flagged, ambiguous Annuario 2026 cohort labels not typed. Six PRA gaps retained; December 2022 Auto-Trend supplemental PDF targeted in final gate. [Candidate](../aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md).
 
 ACI C3-GAP-12/13/23 selected disposition: certified turnover addition; December 2022 recovered, six PRA years unresolved, 254 flagged totals and 366 differing Auto-Trend vintage groups preserved. [Certificate](../aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md).
+
+Eurostat Charging EC-07/09: national 19/28 focus totals, source limits retained. [Post-S09 review](../eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md) targets official refresh and separate regional scope; GISCO fine-grid deferred with rationale.

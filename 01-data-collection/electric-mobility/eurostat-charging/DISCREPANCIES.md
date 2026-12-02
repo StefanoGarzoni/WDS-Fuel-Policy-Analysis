@@ -16,3 +16,5 @@ Frozen unfiltered JSON-stat snapshots acquired 2026-11-29; SQL and S09 review co
 | EC-10 | Original power category labels have ambiguous boundary wording | Preserve provider codes and labels; no reinterpretation of thresholds; consult AFIR definitions separately |
 
 The official [methodology](https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm) documents voluntary collection, imputation, comparability and potential confusion between pools/stations/points/connectors. No exact-key independent correction evidence has been established. The regional statistics under development use a separate methodology and are not used to fill national series.
+
+EC-07/09 post-S09: nine focus country-year gaps across IT/DE/FR/ES, both original cubes agree on available total series. Preserve existing source residuals/flags; bounded refresh and regional experimental charging/vehicle-stock acquisition pending, not equivalent national fill. [Review](gap-recovery/POST_S09_REVIEW_20261202.md).

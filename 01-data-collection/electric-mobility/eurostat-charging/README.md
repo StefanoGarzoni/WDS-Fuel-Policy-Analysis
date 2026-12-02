@@ -31,3 +31,5 @@ Source: Eurostat, acquired 2026-11-29. Normalized data and QA are project transf
 
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.
+
+**Post-S09 P01–P04:** [coverage audit and consolidated acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). 4,270 physical positions, no duplicates; 19/28 focus country-year point totals. Target one national refresh and regional charging/stock complementary sources; no national backfill or new S09 yet.

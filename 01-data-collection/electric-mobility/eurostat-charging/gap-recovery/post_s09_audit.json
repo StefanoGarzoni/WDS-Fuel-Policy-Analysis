@@ -1,0 +1,117 @@
+{
+  "status": "P01_COMPLETE_P02_P04_ACQUISITION_PENDING",
+  "baseline": "c4bd91e14d8d8d7503b2521f96c5871a806e22cc",
+  "sources": [
+    {
+      "code": "road_if_rchev",
+      "sha256": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b",
+      "positions": 1960,
+      "numeric": 486,
+      "missing": 1474,
+      "zeros": 29,
+      "unique": 1960
+    },
+    {
+      "code": "road_if_rchevpow",
+      "sha256": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc",
+      "positions": 2310,
+      "numeric": 1181,
+      "missing": 1129,
+      "zeros": 100,
+      "unique": 2310
+    }
+  ],
+  "total": {
+    "positions": 4270,
+    "numeric": 1667,
+    "missing": 2603,
+    "zeros": 129,
+    "negative": 0,
+    "physical_duplicates": 0
+  },
+  "focus_total_point_series": {
+    "period": "2019–2025",
+    "expected": 28,
+    "numeric": 19,
+    "missing": 9,
+    "geographies": {
+      "IT": {
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          51347,
+          66501
+        ]
+      },
+      "DE": {
+        "values": [
+          31195,
+          45073,
+          63898,
+          90783,
+          129456,
+          163410,
+          null
+        ]
+      },
+      "FR": {
+        "values": [
+          null,
+          null,
+          53667,
+          82107,
+          118009,
+          154694,
+          185501
+        ]
+      },
+      "ES": {
+        "values": [
+          null,
+          5741,
+          8591,
+          22090,
+          30372,
+          45213,
+          46902
+        ],
+        "flags": [
+          "",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      }
+    },
+    "both_cubes_same": true
+  },
+  "frozen_reconciliation": {
+    "cross_cube_equal": 158,
+    "source_residuals": 28,
+    "fractional_swiss_count": 22,
+    "flagged_missing": 2
+  },
+  "new_targets": [
+    "road_if_rchtot",
+    "road_if_rchcat",
+    "road_if_rchtrat",
+    "road_if_rchden",
+    "tran_r_vehst",
+    "tran_r_evehst (fallback tran_r_elvehst)"
+  ],
+  "acquisition": {
+    "script_sha256": "c2400d8865a6fc0a1636012a7d48df61a9220ba1f84a5ce6d9ae15d5d28e2668",
+    "git_blob": "04c974ea74f5ccb0e9651a65b113ec1992b8223a",
+    "fixture_self_test": true,
+    "compile": true,
+    "live_reviewer": "DNS failure",
+    "owner_pending": true
+  },
+  "ddl_changed": false
+}
