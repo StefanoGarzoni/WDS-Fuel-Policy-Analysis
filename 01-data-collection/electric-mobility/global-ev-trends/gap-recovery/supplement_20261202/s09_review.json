@@ -1,0 +1,45 @@
+{
+  "status": "S09_SELECTED_SUPPLEMENT_SCOPE_VERIFIED",
+  "baseline": "870721b2dc68f72d6f8380d6a82098b20004be41",
+  "reviewed_commit": "285c984120d3238ce92c43473d458f9381a8efd1",
+  "remote_text_sha256_verified": {
+    "candidate_manifest.json": "c70b58482d113ed6d4b24717259d2bcc15d35a97b02b479f752fccbc3bbeb1d0",
+    "sql_evidence.json": "06b43cb843e2c369225d946278624a12495306312467f6ae9dd5a3a9fa5e08dc",
+    "normalize_supplement.py": "7b89ae7cf3b9e2ebbcd6731d673da1cc2d54d376787e1ceca1d8c8e8d63cf2bb",
+    "run_supplement_sql.py": "5dd0e149a68cf58829272d5a79d71c314f4eb10ef3877ad577f4505e19e5b74e",
+    "065_iea_trend_supplement.sql": "65415f545b02648be2a9d43e1c292a0396bfe34689e788c59332f8adba45b995",
+    "reviewer_audit.json": "ea0b92b4857c39958b5a956ae11ed13cf2adcb098c0f2b9e348e390e12f58831",
+    "supplement_qa.json": "449f0202fc8c97cb0e29c17553dcebf7a70bc47a8ae2c19d6bfb59bf33381213",
+    "supplement_snapshots.csv": "0d7b77a9c7dfb34580fe43eaed632946b4442477d9a4e127b661cfd011140afd",
+    "acquisition_manifest_first.json": "81bb8d2629e3b2a93f789707f8ec9ce1c49c7af1d66453130e566f667b628356"
+  },
+  "assets": [
+    {
+      "id": 823857777,
+      "bytes": 36218496,
+      "sha256": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151"
+    },
+    {
+      "id": 823857768,
+      "bytes": 53915016,
+      "sha256": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf"
+    },
+    {
+      "id": 823857764,
+      "bytes": 818979,
+      "sha256": "4137b43edf8eed63a93b271559d990399b046c903618714fb2fdd045d132cf65"
+    }
+  ],
+  "owner_sql": true,
+  "owner_fresh_download": true,
+  "second_pass_inserts": 0,
+  "negative_rollbacks": 6,
+  "old_views_exact": 7,
+  "positions": 35051,
+  "total_trend_positions": 95336,
+  "reviewer_repeat_sql": false,
+  "reviewer_second_binary_download": false,
+  "owner_evidence_zip_reported_sha256": "4da138f607ee14ff1579cb23f1dce4d75b3822ade755940bd969e38c883de8e8",
+  "owner_evidence_zip_independently_received": false,
+  "integrated_build_restore": false
+}

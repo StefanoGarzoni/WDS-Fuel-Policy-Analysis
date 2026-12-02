@@ -44,3 +44,5 @@ All four original files and five export hashes are pinned in the [candidate mani
 - Five UAE van shares exceed 100% and are excluded from valid historical view, not corrected. Legacy vintage discrepancies remain explicit.
 - Price rows (26,007 CSV / 22,582 XLSX) reserved for vehicle affordability. Policy Explorer retained for Category 2. Other annual editions, separate monthly 2026 products and report body/figure data beyond the 23 annex tables are outside this certificate.
 - Owner executed real SQL; review independently replays original extraction and preflight, not a second SQL server run. Comparison uses frozen certified reference values, not full simultaneous source integration. No first-publication timestamps, permanent deployment or blanket redistribution rights claimed.
+
+**Additive supplementary scope:** [post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md), 35,051 positions and 065 certified. Original baseline unchanged.

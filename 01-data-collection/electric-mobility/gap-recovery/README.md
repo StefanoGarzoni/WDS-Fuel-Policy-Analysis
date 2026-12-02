@@ -124,3 +124,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 IEA Trends first acquisition and partial native profile verified: [review](../global-ev-trends/gap-recovery/FIRST_BATCH_REVIEW_20261202.md); final material acquisition and one cumulative SQL gate pending.
 
 IEA Trends P01–P05 selected scope: [cumulative candidate](../global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 176 contributing originals, 35,051 native positions; two exact replays; one cumulative real SQL gate and private publication pending.
+
+**IEA Global EV Trends P07 closed:** [certificate](../global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new positions, 176 snapshots, 065 real SQL PASS with joint 043/045 regression. Next Vehicle Affordability; B01–B06 pending.

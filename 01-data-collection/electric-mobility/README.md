@@ -116,3 +116,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 IEA Trends first batch verified: [review](global-ev-trends/gap-recovery/FIRST_BATCH_REVIEW_20261202.md); 2025 workbook, 36 legacy tables and 52 charts profiled, no new SQL yet.
 
 IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 35,051 new native positions, 176 snapshots, all selected acquisition links recovered; real SQL and P07 pending.
+
+**IEA Global EV Trends P07 closed:** [certificate](global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new positions, 95,336 trend total; 065 certified. Next Vehicle Affordability.
