@@ -1,0 +1,28 @@
+{
+    "status":  "PASS",
+    "release_url":  "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/iea-trends-supplement-20261202",
+    "tag":  "iea-trends-supplement-20261202",
+    "release_target_commit":  "88232899ac53bd262249c909133906b48daf9ee7",
+    "retrieved_utc":  "2026-12-02T20:03:51.1658622Z",
+    "assets":  [
+                   {
+                       "name":  "WDS_IEA_TRENDS_POST_S09_20261202-190016.zip",
+                       "sha256":  "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+                       "bytes":  36218496,
+                       "role":  "first_immutable_original_acquisition"
+                   },
+                   {
+                       "name":  "WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip",
+                       "sha256":  "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf",
+                       "bytes":  53915016,
+                       "role":  "residual_immutable_original_acquisition_and_pinned_transfer_copies"
+                   },
+                   {
+                       "name":  "WDS_IEA_TRENDS_NORMALIZED_20261202.zip",
+                       "sha256":  "4137b43edf8eed63a93b271559d990399b046c903618714fb2fdd045d132cf65",
+                       "bytes":  818979,
+                       "role":  "normalized_documents_cells_snapshots_qa_and_sql_evidence"
+                   }
+               ],
+    "independent_fresh_download_sha256_verified":  true
+}
