@@ -1,3 +1,6 @@
 
 # Recovered immutable artifact bytes
 "/replay/history/handoffs/electricity-handoff.zip" -text -filter -working-tree-encoding
+
+/gap-recovery/electricity_final.py -text -filter -working-tree-encoding
+/gap-recovery/final_candidate.json -text -filter -working-tree-encoding

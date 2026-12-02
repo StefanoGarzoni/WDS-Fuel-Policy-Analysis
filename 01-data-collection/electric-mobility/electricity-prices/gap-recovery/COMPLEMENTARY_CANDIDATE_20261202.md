@@ -20,3 +20,7 @@ Two fresh local normalizations byte-identical; reverse source locator checks 554
 Both legacy API codes returned 404. The downloaded methodology HTML does contain two direct historical price annex links ending in .gz; collector's extension filter missed them (annex_candidates=0). Correct filter; acquire only these two exact links with original archive validation, no repeat of other downloads. Direct reviewer request failed DNS. Historical transmission/distribution allocation remains deferred as low materiality. Compare historical originals against merged baseline before claiming closure; no assumption of new coverage. One cumulative actual SQL gate after annex disposition. No certification or original Release publication claimed yet.
 
 Targeted [annex collector](recover_historical_annexes.py): local fixture tests passed (gzip success, 404, 429 stop), SHA-256 `1c3059031884d583a1d836f2cbfdaf2f4be7d1650d890ba2dcd8afbabf2f0ca5`. Exact two links, no other downloads; original package hash required. Live acquisition pending.
+
+## Subsequent outcome
+
+Both historic annexes were recovered. [Final cumulative candidate](FINAL_CANDIDATE_20261202.md) supersedes this preliminary scope and records the three-table design and final SQL gate.

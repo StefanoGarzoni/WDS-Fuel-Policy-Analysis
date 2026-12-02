@@ -94,3 +94,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **Eurostat electricity P01–P04:** [post-S09 review](electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md); complete 900/900 target EUR cells from 2019, earlier Italian gaps only. One consolidated official refresh, historical comparison and material complementary acquisition pending.
 
 **Electricity P05 candidate:** [three complementary sources](electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md), 554,883 cells / 240,378 numeric; exact double replay. Historical annex disposition and one cumulative SQL pending; baseline S09 unchanged.
+
+**Electricity final P05 candidate:** [review](electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). 688,683 new cells; 927,768 cumulative physical source positions across six snapshots; distinct historical and modern grains. Cumulative SQL and publication pending.

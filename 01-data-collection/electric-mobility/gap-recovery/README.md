@@ -102,3 +102,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Eurostat electricity P01–P04:** [review](../electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md). 239,085 cells / 3,105 series audited; 900/900 focus observations, 40 earlier Italian gaps. One batch of official refresh, legacy and three complementary targets, owner acquisition pending.
 
 **Eurostat electricity P05 checkpoint:** [candidate](../electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md). 554,883 additional source cells normalized; targeted two historical annexes and cumulative SQL remain.
+
+**Eurostat electricity P05 frozen:** [final candidate](../electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). Historical annex recovery complete; 688,683 additional cells replayed and checked. One cumulative SQL gate and original publication pending.

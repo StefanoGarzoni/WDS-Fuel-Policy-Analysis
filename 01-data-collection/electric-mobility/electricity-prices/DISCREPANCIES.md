@@ -17,3 +17,5 @@
 | ELEC-008 | Complementary household/non-household price components and non-household prices identified | [One acquisition batch](gap-recovery/POST_S09_REVIEW_20261202.md); preserve consumer type, tax, frequency, scope; no new DDL until actual payload review. |
 
 ELEC-007/008 update: two legacy APIs 404; methodology HTML includes two historical `.gz` links missed by extension filter. Targeted retry pending. Three complementary datasets normalized; 3 missing DE high-band semester values, DE VAT 2017/18 missing, source-specific zeros/negatives and flags retained. [Evidence](gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md).
+
+ELEC-007/008: historical annexes both recovered (133,800 cells); preserve legacy codes/currencies, retired geos and variant scope. Non-household diagnostic 13,608 exact matches, 14,646 absent corresponding numeric values, 3,654 variants; not an automatic merge. Household comparison pending owner replay. Modern IT gaps and other source limits retained. [Final candidate](gap-recovery/FINAL_CANDIDATE_20261202.md).
