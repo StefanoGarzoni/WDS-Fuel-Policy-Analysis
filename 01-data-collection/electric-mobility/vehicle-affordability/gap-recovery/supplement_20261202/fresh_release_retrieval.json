@@ -1,0 +1,22 @@
+{
+    "status":  "PASS",
+    "release_url":  "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/iea-affordability-supplement-20261202",
+    "tag":  "iea-affordability-supplement-20261202",
+    "release_target_commit":  "81b4a65f11605b9832f47095e5521155d21d69c5",
+    "retrieved_utc":  "2026-12-02T20:33:14.1842290Z",
+    "assets":  [
+                   {
+                       "name":  "WDS_IEA_AFFORDABILITY_POST_S09_20261202-211353.zip",
+                       "sha256":  "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2",
+                       "bytes":  53688419,
+                       "role":  "immutable_original_acquisition_with_pinned_existing_git_transfer_copies"
+                   },
+                   {
+                       "name":  "WDS_IEA_AFFORDABILITY_NORMALIZED_20261202.zip",
+                       "sha256":  "e2ba7b22d6dd2bd9f215b8ba8be63682b065d349e81e4456e619062a3cea0d28",
+                       "bytes":  43349,
+                       "role":  "normalized_documents_cells_snapshots_qa_and_sql_evidence"
+                   }
+               ],
+    "independent_fresh_download_sha256_verified":  true
+}
