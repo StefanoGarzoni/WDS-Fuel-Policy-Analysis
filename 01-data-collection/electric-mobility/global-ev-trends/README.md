@@ -42,3 +42,5 @@ The real runner additionally requires `--repo`, `--ddl`, `--evidence`; it create
 Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.
 
 **Joint regression (2026-11-30):** [045](../../database/schema/045_iea_affordability.sql) explicitly isolates the trend canonical and legacy views when sharing 043 with affordability. All four original trend views matched full contents before/after the new 48,589 annual rows; counts 26,778 / 25,512 / 1,261 / 3,615 unchanged. [Joint SQL evidence](../vehicle-affordability/processed/sql_integration_evidence.json).
+
+**Post-S09 P01–P04:** [review and consolidated acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Existing S09 unchanged; targeted legacy editions, 2025 workbook, 2026 H1 update, relevant chart data and baseline full census pending.

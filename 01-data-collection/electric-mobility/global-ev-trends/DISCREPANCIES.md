@@ -13,3 +13,5 @@ Frozen November 2026 owner acquisition; S09 review complete for the defined tren
 | IEA-07 | 2026 workbook notes specify two significant figures, version 2 and revisions | Do not treat rounded values as exact national counts. First release dates unknown. |
 | IEA-08 | IEA vs Ember/EAFO/Motus/Eurostat differences; provider dependencies and charging class definitions | Compare only explicitly scoped indicators; no forced agreement, no aggregate double counting. |
 | IEA-09 | Policy PDF and prices outside trend fact scope; report bodies/other editions/monthly 2026 not fully surveyed | Keep originals local; separate recovery scopes and category ownership. No complete historical or redistribution-rights claim. |
+
+IEA-01/06/09 post-S09 review: [bounded acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Historical edition, 2025 workbook and July 2026 update candidates; no correction or new source coverage claimed. Price scope remains separate.

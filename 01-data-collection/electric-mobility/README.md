@@ -110,3 +110,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **Eurostat Charging P05:** [regional candidate](eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md), 596,808 new native positions, 322,790 numeric; national baseline unchanged. Real SQL and publication pending.
 
 **Eurostat Charging P07 closed:** [certificate](eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md), 596,808 additional cells, 601,078 combined; national unchanged. Next IEA Global EV Trends.
+
+**IEA Trends P01–P04:** [review](global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). Legacy editions and H1 2026 update selected; baseline audit and owner acquisition pending.

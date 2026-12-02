@@ -173,3 +173,5 @@ Eurostat Charging EC-07/09: national 19/28 focus totals, source limits retained.
 Eurostat Charging EC-07/09: national refresh unchanged; five regional cubes recovered, travel-time 404 and non-focus scope deferred. Native geography/flagged gaps preserved; no national backfill. [Candidate](../eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md).
 
 Eurostat Charging EC-07/09 selected disposition: S09 additive regional scope certified; nine national gaps and EV stock 2011 retained; travel-time deferred. [Certificate](../eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md).
+
+IEA Trends IEA-01/06/09: [review](../global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). Source-limited legacy years, separate annual vintage and 2026 subannual evidence targeted; no fabricated years or overwritten vintages.
