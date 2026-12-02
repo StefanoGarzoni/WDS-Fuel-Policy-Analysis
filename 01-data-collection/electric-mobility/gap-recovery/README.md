@@ -132,3 +132,5 @@ IEA Trends P01–P05 selected scope: [cumulative candidate](../global-ev-trends/
 Vehicle Affordability P01–P05 selected candidate: [review](../vehicle-affordability/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 20 snapshots, 985 new positions and 624 shared references; no MSRP imputation. One cumulative real SQL gate pending.
 
 **IEA Vehicle Affordability P07 closed:** [certificate](../vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md), 985 additive positions, 20 snapshots, 624 shared 065 references. Joint 043/045/065/066 real SQL PASS. Next Ember; B01–B06 pending.
+
+**Final three combined P01–P04:** [review](FINAL_THREE_REVIEW_20261202.md). Ember/EAFO/UNRAE one acquisition batch, material residual selection and one combined owner SQL invocation. Existing certified scope unchanged.
