@@ -1,0 +1,138 @@
+{
+  "baseline": "870721b2dc68f72d6f8380d6a82098b20004be41",
+  "candidate_manifest_sha256": "c70b58482d113ed6d4b24717259d2bcc15d35a97b02b479f752fccbc3bbeb1d0",
+  "checks": {
+    "check_constraints_trusted": true,
+    "constraint_preflight": {
+      "cells": {
+        "exact_typed_readback": true,
+        "rows": 35051,
+        "violations": {
+          "CK_iea_trend_supp_cell_json": 0,
+          "CK_iea_trend_supp_cell_period": 0,
+          "CK_iea_trend_supp_cell_sign": 0,
+          "CK_iea_trend_supp_cell_state": 0
+        }
+      },
+      "documents": {
+        "exact_typed_readback": true,
+        "rows": 176,
+        "violations": {
+          "CK_iea_trend_supp_doc_json": 0,
+          "CK_iea_trend_supp_doc_kind": 0,
+          "CK_iea_trend_supp_doc_source": 0
+        }
+      }
+    },
+    "cross_vintage_pairs": [
+      10904,
+      2152,
+      1338,
+      276
+    ],
+    "decimal_wire": {
+      "fixed_point_exact": true,
+      "numeric_values": 136862,
+      "scientific_tokens_converted": 6,
+      "sql_probe_cases": 6
+    },
+    "foreign_keys_trusted": true,
+    "negative_numeric": 198,
+    "negative_rollbacks": 6,
+    "new_views": {
+      "v_iea_ev_2025_vintage": 16424,
+      "v_iea_ev_legacy_supplement": 5282,
+      "v_iea_ev_model_assumptions": 54,
+      "v_iea_ev_periodic_supplement": 12,
+      "v_iea_trend_chart_native_positions": 7968
+    },
+    "old_view_definitions_unchanged": true,
+    "old_views_exact_regression": {
+      "v_iea_affordability_annual": 26007,
+      "v_iea_affordability_price_means": 3072,
+      "v_iea_chart_numeric_positions": 1346,
+      "v_iea_ev_2026_canonical": 26778,
+      "v_iea_ev_historical": 25512,
+      "v_iea_ev_legacy": 3615,
+      "v_iea_ev_projections": 1261
+    },
+    "post_rollback_exact_all_tables": true,
+    "projection_year_counts": {
+      "2020": 281,
+      "2021": 296,
+      "2022": 293,
+      "2023": 289,
+      "2024": 315,
+      "2030": 346
+    },
+    "representations": {
+      "chart_csv": 8492,
+      "chart_options": 174,
+      "pdf_annex": 9835,
+      "pdf_assumption": 54,
+      "pdf_periodic": 12,
+      "pdf_printed": 48,
+      "workbook": 16436
+    },
+    "states": {
+      "blank": 5263,
+      "explicit_missing": 30,
+      "numeric": 29726,
+      "ragged_absent": 25,
+      "text": 7
+    },
+    "zero_numeric": 1262
+  },
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "043_iea_ev_observations.sql": "f7423640e3689e5f569d3e8a471b69a0425bf352cbc958865019d155acbed8ad",
+    "045_iea_affordability.sql": "e26eb2309e6eec2375824e66cdfec498dfadfa82c298e06ede9e86c9728dfd5e",
+    "065_iea_trend_supplement.sql": "65415f545b02648be2a9d43e1c292a0396bfe34689e788c59332f8adba45b995"
+  },
+  "first_archive_sha256": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+  "image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "normalizer_sha256": "7b89ae7cf3b9e2ebbcd6731d673da1cc2d54d376787e1ceca1d8c8e8d63cf2bb",
+  "persistent_database": false,
+  "residual_archive_sha256": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf",
+  "runner_sha256": "5dd0e149a68cf58829272d5a79d71c314f4eb10ef3877ad577f4505e19e5b74e",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real_sql_evidence_pending_S09_review",
+  "tables": {
+    "baseline_annual": {
+      "exact_all_fields_twice": true,
+      "first_load": 108874,
+      "second_load": 0
+    },
+    "baseline_chart_cells": {
+      "exact_all_fields_twice": true,
+      "first_load": 1551,
+      "second_load": 0
+    },
+    "baseline_chart_documents": {
+      "exact_all_fields_twice": true,
+      "first_load": 33,
+      "second_load": 0
+    },
+    "baseline_snapshots": {
+      "exact_all_fields_twice": true,
+      "first_load": 41,
+      "second_load": 0
+    },
+    "new_cells": {
+      "exact_all_fields_twice": true,
+      "first_load": 35051,
+      "second_load": 0
+    },
+    "new_documents": {
+      "exact_all_fields_twice": true,
+      "first_load": 176,
+      "second_load": 0
+    },
+    "new_snapshots": {
+      "exact_all_fields_twice": true,
+      "first_load": 176,
+      "second_load": 0
+    }
+  }
+}

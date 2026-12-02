@@ -1,0 +1,33 @@
+{
+  "archives": {
+    "WDS_IEA_TRENDS_POST_S09_20261202-190016.zip": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+    "WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf"
+  },
+  "baseline": "870721b2dc68f72d6f8380d6a82098b20004be41",
+  "by_representation": {
+    "chart_csv": 8492,
+    "chart_options": 174,
+    "pdf_annex": 9835,
+    "pdf_assumption": 54,
+    "pdf_periodic": 12,
+    "pdf_printed": 48,
+    "workbook": 16436
+  },
+  "documents": 176,
+  "files": {
+    "supplement_cells.csv": "0d0287c65e9bec51d9b5e3c3d0a7f6986e484a3d5a5e308f606abdf5929f253e",
+    "supplement_documents.csv": "1e4d257c78198202645f1029d84c8d059f2e79afb1e56512cadc817b957ee956",
+    "supplement_qa.json": "449f0202fc8c97cb0e29c17553dcebf7a70bc47a8ae2c19d6bfb59bf33381213",
+    "supplement_snapshots.csv": "0d7b77a9c7dfb34580fe43eaed632946b4442477d9a4e127b661cfd011140afd",
+    "vintage_differences.json": "c80946b34fe139082f945ac1e0ae75e90fea2dd807d5170b82531f2311fbfc52"
+  },
+  "positions": 35051,
+  "snapshots": 176,
+  "states": {
+    "blank": 5263,
+    "explicit_missing": 30,
+    "numeric": 29726,
+    "ragged_absent": 25,
+    "text": 7
+  }
+}

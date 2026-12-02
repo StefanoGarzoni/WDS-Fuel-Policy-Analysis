@@ -1,0 +1,6372 @@
+{
+  "archives": {
+    "WDS_IEA_TRENDS_POST_S09_20261202-190016.zip": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+    "WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf"
+  },
+  "baseline": "870721b2dc68f72d6f8380d6a82098b20004be41",
+  "by_representation": {
+    "chart_csv": 8492,
+    "chart_options": 174,
+    "pdf_annex": 9835,
+    "pdf_assumption": 54,
+    "pdf_periodic": 12,
+    "pdf_printed": 48,
+    "workbook": 16436
+  },
+  "charts": {
+    "csv_present": 8467,
+    "documents": 168,
+    "matrices": 163,
+    "options_points": 174,
+    "profiles": [
+      {
+        "chart_id": "annual-public-charging-point-additions-by-region-needed-to-reach-the-stock-in-the-stated-policies-scenario-2030",
+        "csv_present": 10,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 10,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e198fdc14cc4af7abc12bb2efa5fe4db0431a7a4c3cf3e13181f1c58452c42de",
+        "states": {
+          "numeric": 10
+        }
+      },
+      {
+        "chart_id": "battery-demand-by-mode-2015-2020",
+        "csv_present": 18,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 18,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "f52709eee4d57bd31e7e9331c74692a436d6cb0f820b893da84fac01e2515626",
+        "states": {
+          "numeric": 18
+        }
+      },
+      {
+        "chart_id": "battery-demand-by-mode-2016-2022",
+        "csv_present": 21,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 21,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "4b6d107b197ce36853faac766090eab7a92c44e30db5454e8e65b9ee5ab3c597",
+        "states": {
+          "numeric": 21
+        }
+      },
+      {
+        "chart_id": "battery-demand-by-region-2015-2020",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "854782d86b46f62aab466626de9152cf97627d65caf59def21663ac0e5aaed60",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "battery-demand-by-region-2016-2022",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "2dc8166d1ef17016d2824a8389224705a2a6700605bf0e55f624799f68a798d3",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "breakdown-of-available-cars-by-powertrain-and-segment-2022",
+        "csv_present": 25,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 25,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "2422183cccfaf39a5de1ae4d48da591bc49a892a9dbb27f1d6f4d7f81c90f92f",
+        "states": {
+          "numeric": 25
+        }
+      },
+      {
+        "chart_id": "breakdown-of-battery-electric-car-sales-in-selected-countries-and-regions-by-segment-2018-2023",
+        "csv_present": 120,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 120,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "da4db0a506ccc6dcc2b5ce85263b9c487c5f6ee7ef152d764ab574fb61deed0a",
+        "states": {
+          "numeric": 120
+        }
+      },
+      {
+        "chart_id": "changes-in-tariffs-on-chinese-ev-imports-in-selected-regions-announced-since-1-january-2024",
+        "csv_present": 70,
+        "matrix": true,
+        "options_points": 4,
+        "positions": 74,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "8699a3441354fef287598ea58fd6bec06091f75d01dea1f9c35ea7872caccb5f",
+        "states": {
+          "explicit_missing": 23,
+          "numeric": 51
+        }
+      },
+      {
+        "chart_id": "charging-outlets-taxonomy-2010-2017",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b8b52c5a9c0b5071327fb94865cc9147e967405b731bf46b0bbae069e100ff1f",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "charging-point-per-bev-relative-to-the-bev-ldv-stock-in-selected-countries",
+        "csv_present": 0,
+        "matrix": false,
+        "options_points": 28,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "f01d27a575d818fc8fd444c563cde230854750c6b1b33277f54d2e33b4699031",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "charging-points-per-ev-and-kw-per-electric-ldv-in-selected-countries-2021",
+        "csv_present": 64,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 64,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b88f468f390a68d869486871fcd2c3b51218c3476ce7dbb5f55f25ceac0d1f46",
+        "states": {
+          "numeric": 64
+        }
+      },
+      {
+        "chart_id": "comparison-of-global-average-lifecycle-emissions-by-powertrain-in-the-stated-policies-and-announced-pledges-scenarios-2023-2035",
+        "csv_present": 60,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 60,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a1387e0cac811e84a40f21a7579df9e7fc3f2123007d7975bf5417982b49d0b8",
+        "states": {
+          "numeric": 60
+        }
+      },
+      {
+        "chart_id": "distribution-of-charging-speed-for-heavy-duty-vehicle-charging-points-in-selected-european-countries-2025",
+        "csv_present": 8,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 8,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "79ed9e5490a5e744525cee8c3652f3c48e478032cd875cf97d6999b71162d8d7",
+        "states": {
+          "numeric": 8
+        }
+      },
+      {
+        "chart_id": "domestic-car-sales-and-exports-from-china-2025-q2-2026",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "31ea19b773dd0068ca5b1dd878ef3035ecaffe8597e6eaaf2d685f12f1bc6db6",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "electric-bus-registrations-and-sales-share-by-region-2015-2022",
+        "csv_present": 56,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 56,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "36e2029b6d6589e40aaa537da18749151677af93d589f3d41bcc0dc8a3a94572",
+        "states": {
+          "numeric": 56
+        }
+      },
+      {
+        "chart_id": "electric-bus-registrations-and-sales-share-by-region-2015-2023",
+        "csv_present": 72,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 72,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1e98b92164376330693a2e1837eec23fabfcfc89d3f58c5f28302c28cec59ad0",
+        "states": {
+          "numeric": 72
+        }
+      },
+      {
+        "chart_id": "electric-bus-registrations-and-sales-shares-by-region-2015-2021",
+        "csv_present": 56,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 56,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "90015ae7338abdfeb6b0503dd0e9c68d6fe998528572c05b44aae414c1f4658f",
+        "states": {
+          "numeric": 56
+        }
+      },
+      {
+        "chart_id": "electric-bus-registrations-by-region-2015-2020",
+        "csv_present": 18,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 18,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a2601d93e65dde931c435f6de7411fc0a759249e1eaeb802a3dc1ea184cc5b3f",
+        "states": {
+          "numeric": 18
+        }
+      },
+      {
+        "chart_id": "electric-bus-sales-by-region-2016-2024",
+        "csv_present": 54,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 54,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ab874d8b77a4cd9dd2bc056fec48ef0de7487a2dcbc09293e5a7b5067444e234",
+        "states": {
+          "numeric": 54
+        }
+      },
+      {
+        "chart_id": "electric-bus-sales-by-region-2020-2025",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "af59abc66448f8cd4c58f78bb3c9805b9edf34dd109ffb153508543021c7bc99",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-bus-sales-share-by-region-2016-2024",
+        "csv_present": 63,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 63,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1eab357908eeaec9dc5ca99550ee8f81aedbb008c22c59540834f4283992b460",
+        "states": {
+          "numeric": 63
+        }
+      },
+      {
+        "chart_id": "electric-car-deployment-in-selected-countries-2013-2018",
+        "csv_present": 54,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 54,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "37836d65847f29cfe9aefdd63ee6b98768f63790a33e05bc13ef33e6b359e73b",
+        "states": {
+          "numeric": 54
+        }
+      },
+      {
+        "chart_id": "electric-car-exports-from-china-and-overseas-sales-by-region-2025-h1-2026",
+        "csv_present": 21,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 21,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "6c2791ec5585f788ea7907af33c2114ceec67ad82ba0413f211f106dfe10c53d",
+        "states": {
+          "numeric": 21
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-market-share-in-north-western-european-region-2015-2020",
+        "csv_present": 54,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 54,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "320dccfd1c7274fe6ea69500b64be4fbad03a4b2ef41a346efcce5222e7db3f4",
+        "states": {
+          "numeric": 54
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-market-share-in-selected-countries-2015-2020",
+        "csv_present": 107,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 108,
+        "ragged_absent": 1,
+        "scope": "trend_native_chart",
+        "source_sha256": "b4d4d206646a4147b226b9502dd74268ad71b9f88f55ce38d4e8c3728dee34ac",
+        "states": {
+          "numeric": 107,
+          "ragged_absent": 1
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-china-united-states-and-europe-2018-2022",
+        "csv_present": 60,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 60,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "c8bdf138f46178d1db3c6d1f4072a920a70f751b86ef79fad2d9f8aa27134c53",
+        "states": {
+          "numeric": 60
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-china-united-states-and-europe-2018-2023",
+        "csv_present": 72,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 72,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "5c47b12d8c563ebef8537114b1a303216848029c78dbb7313f4c37fb2c5eef60",
+        "states": {
+          "numeric": 72
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-china-united-states-europe-and-other-regions-2016-2021",
+        "csv_present": 72,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 72,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e84303ef53508ccee2076fe3ca8d4fd814a88d2f3c18a6e386a2a3e0a8ac1bbc",
+        "states": {
+          "numeric": 72
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-north-western-european-regions-2016-2021",
+        "csv_present": 54,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 54,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "f305ffc96bc9e1edf18f25295e8a185537b13749b0bd961f50b7ea391b7d6003",
+        "states": {
+          "numeric": 54
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-selected-countries-2016-2021",
+        "csv_present": 108,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 108,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a7222d78efef74a9081bab9703f827bb9a5995a09ea94730d12e7e7a5deff5eb",
+        "states": {
+          "numeric": 108
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-selected-countries-2018-2022",
+        "csv_present": 75,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 75,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d1d1880268613cf7a7e70297042f459af53d92ec6bb060a740426db0f3ee7549",
+        "states": {
+          "numeric": 75
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-selected-countries-2020-2024",
+        "csv_present": 75,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 75,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "f93bf4188d9f93d62ffee0d166d6eba16b2fa60f471e282e7c04372169ba6459",
+        "states": {
+          "numeric": 75
+        }
+      },
+      {
+        "chart_id": "electric-car-registrations-and-sales-share-in-selected-european-countries-2018-2022",
+        "csv_present": 60,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 60,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d524c9d174840ef53dcf8dfb118d2ac54fe47c75bb9254453a90a57b5aae49cf",
+        "states": {
+          "numeric": 60
+        }
+      },
+      {
+        "chart_id": "electric-car-sales-2012-2024",
+        "csv_present": 52,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 52,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "db1b47b9bbeb1d1d942d7131880db15cc4362c3d9b47128d450f09eb87dd9723",
+        "states": {
+          "numeric": 52
+        }
+      },
+      {
+        "chart_id": "electric-car-sales-by-powertrain-and-available-models-by-car-size-in-selected-countries-2018-2022",
+        "csv_present": 150,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 150,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "b0fe3bc5e7b4231677c31293e9759a914140b7d12106ea154ab9cd9c9562ebb7",
+        "states": {
+          "blank": 60,
+          "numeric": 90
+        }
+      },
+      {
+        "chart_id": "electric-car-sales-by-powertrain-and-available-models-by-car-size-in-selected-regions-2018-2022",
+        "csv_present": 240,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 240,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "70f2d62307eec860ce1c2914d2426703b17369b95d3f0af53a3b4d2a449311df",
+        "states": {
+          "blank": 120,
+          "numeric": 120
+        }
+      },
+      {
+        "chart_id": "electric-car-sales-by-region-during-the-first-half-of-the-year-2025-2026",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 1,
+        "positions": 37,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1b025bde051700cb4f87c53d5e1652302b0b9d0b4844a5bfda9e8f2c23a7e21f",
+        "states": {
+          "explicit_missing": 2,
+          "numeric": 35
+        }
+      },
+      {
+        "chart_id": "electric-car-sales-in-selected-countries-by-origin-of-carmaker-2021-2023",
+        "csv_present": 96,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 96,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e5102b306ebc9617160bcbd646058b0c1d830a119d805e58c5778fe46160c66f",
+        "states": {
+          "numeric": 96
+        }
+      },
+      {
+        "chart_id": "electric-car-sales-share-for-countries-exceeding-10-2020-and-2025",
+        "csv_present": 336,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 336,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "3668aa46251312018f926a706c269f376a12b11e9727645fa6e2635ed13eff51",
+        "states": {
+          "blank": 288,
+          "numeric": 48
+        }
+      },
+      {
+        "chart_id": "electric-lcv-registrations-by-type-and-market-2015-2021",
+        "csv_present": 126,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 126,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "f561fb741431d5c4d68a7fab8972e95aa41f3926f5849c9a233c84c90c5ba0e2",
+        "states": {
+          "blank": 84,
+          "numeric": 42
+        }
+      },
+      {
+        "chart_id": "electric-lcvs-registrations-by-region-2015-2020",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e5180621732dad904adafc11403564168e17fea36db329f954d86cdece74eadb",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-ldv-per-charging-point-in-selected-countries-2010-2021",
+        "csv_present": 84,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 84,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "68ff4f25afe7a5b86e07436fbcc014449dbab0cb3018f80a190d34c0673250ee",
+        "states": {
+          "blank": 18,
+          "numeric": 66
+        }
+      },
+      {
+        "chart_id": "electric-ldv-sales-share-by-mode-region-and-scenario-2035",
+        "csv_present": 12,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 12,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "427107654903845467ca544b344abd652400a22520502398fc79846bf969d23b",
+        "states": {
+          "numeric": 12
+        }
+      },
+      {
+        "chart_id": "electric-light-commercial-vehicle-lcv-sales-and-sales-shares-2018-2022",
+        "csv_present": 80,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 80,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "12d076fd537a7a86047a5e94c429a361ce99efeaeff163e853c1685688a5f5a2",
+        "states": {
+          "numeric": 80
+        }
+      },
+      {
+        "chart_id": "electric-light-commercial-vehicle-sales-and-sales-shares-2018-2023",
+        "csv_present": 72,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 72,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "cd0adfb6470d07eba32d3e5547d0b9b009407c5a683798d2932bbdabef8fd22f",
+        "states": {
+          "numeric": 72
+        }
+      },
+      {
+        "chart_id": "electric-light-commercial-vehicle-sales-and-sales-shares-2019-2024",
+        "csv_present": 90,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 90,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e8d67254c3026eb0c93429db9561d4b15b7ab4f2768de96dd301e8f39e5eadcb",
+        "states": {
+          "numeric": 90
+        }
+      },
+      {
+        "chart_id": "electric-three-wheeler-new-registrations-and-sales-by-region-2015-2023",
+        "csv_present": 63,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 63,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "2f1f66b5b75addcf1433ecd0135f6c218ed514e96ce864de38077e645333e50f",
+        "states": {
+          "numeric": 63
+        }
+      },
+      {
+        "chart_id": "electric-three-wheeler-sales-by-region-2016-2024",
+        "csv_present": 27,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 27,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "33accb0b6020d1c1e4de9471ba5d3ba31d349b4ffa031b01a9e576e966ffaf78",
+        "states": {
+          "numeric": 27
+        }
+      },
+      {
+        "chart_id": "electric-three-wheeler-sales-share-by-region-2015-2023",
+        "csv_present": 63,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 63,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "acdda01d5401a8446b8af21766590d7985c1f496d08761ec7292f1375da0e184",
+        "states": {
+          "numeric": 63
+        }
+      },
+      {
+        "chart_id": "electric-three-wheeler-sales-share-by-region-2016-2024",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "0a0c555700de665d26015a74a6263c9dfed51c24954405cbbf08dd558014a7d1",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-three-wheeler-sales-shares-by-region-2020-2025",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "7bbcf7a697d7d5e4d130d7d5df2c844a6314810b52057a8dcb6faf5b44bb96d4",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "electric-truck-registrations-and-sales-share-by-region-2015-2022",
+        "csv_present": 56,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 56,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a8930db0c27e6f3b3fc675d74443c062690f356fbd1fc5066189ed8eecd9b207",
+        "states": {
+          "numeric": 56
+        }
+      },
+      {
+        "chart_id": "electric-truck-registrations-and-sales-share-by-region-2015-2023",
+        "csv_present": 72,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 72,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "8060833b3d924afd33319d1489e5a57b83f7baca6a08c804499164187d1dec9f",
+        "states": {
+          "numeric": 72
+        }
+      },
+      {
+        "chart_id": "electric-truck-registrations-and-sales-shares-by-region-2015-2021",
+        "csv_present": 56,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 56,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b69a5016a36eacbf417b7ea0670d26dc91f85dc65e7ed6f84ce62c7005d3867b",
+        "states": {
+          "numeric": 56
+        }
+      },
+      {
+        "chart_id": "electric-truck-registrations-by-region-2015-2020",
+        "csv_present": 18,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 18,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "5483d4d1b90ec5abb22ab1e9adc90a1ebc62981e472a69fde8e7f4a023e897e5",
+        "states": {
+          "numeric": 18
+        }
+      },
+      {
+        "chart_id": "electric-truck-sales-by-region-2016-2024",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "39176b72dd13edb939207be8f4863f7f991a42532141f39ca46aea2119b18bd5",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-truck-sales-by-region-2020-2025",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "9886f93638649b3f5807f81f22d700bc168c8c025b4425eb192b3dbde2bb58c8",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "electric-truck-sales-share-by-region-2016-2024",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "78bb101094f108c74273fdcdbef90c978155f0f2c44c8d40848037aefad7c117",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-two-three-wheelers-stock-in-the-stated-policies-scenario-2024-2030",
+        "csv_present": 7,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 7,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "3cc21e3f354b59ec6772f6ad2cc3525c31b467f682b598aaf0a064914ff381ee",
+        "states": {
+          "numeric": 7
+        }
+      },
+      {
+        "chart_id": "electric-two-wheeler-new-registrations-and-sales-by-region-2015-2023",
+        "csv_present": 63,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 63,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "08983255e3819518b87490f04fbb428ad8638c9bf5e7854283ea374ea6fe1ec6",
+        "states": {
+          "numeric": 63
+        }
+      },
+      {
+        "chart_id": "electric-two-wheeler-sales-by-region-2016-2024",
+        "csv_present": 53,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 54,
+        "ragged_absent": 1,
+        "scope": "trend_native_chart",
+        "source_sha256": "098730bb33bfcb87db8d583cd96676045e318f27cfbe6453222927f7e3891dd1",
+        "states": {
+          "numeric": 52,
+          "ragged_absent": 1,
+          "text": 1
+        }
+      },
+      {
+        "chart_id": "electric-two-wheeler-sales-share-by-region-2015-2023",
+        "csv_present": 63,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 63,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e658ddf4c96aca45f9b3346862d195a48827ed1ff0302fcf163b1b21d1424e0b",
+        "states": {
+          "numeric": 63
+        }
+      },
+      {
+        "chart_id": "electric-two-wheeler-sales-share-by-region-2016-2024",
+        "csv_present": 63,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 63,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a54868cee820f305b1805738ce6b10c74aaae9b5b34dd6f8a1db213f7a4a6bee",
+        "states": {
+          "numeric": 63
+        }
+      },
+      {
+        "chart_id": "electric-two-wheeler-sales-shares-by-region-2020-2025",
+        "csv_present": 42,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 42,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "0823a4a549794509eecf7ff8bd4a5d827ddabb8eed7573325ff8203a9c95c00d",
+        "states": {
+          "numeric": 42
+        }
+      },
+      {
+        "chart_id": "electric-twothree-wheeler-sales-share-by-region-2015-2021",
+        "csv_present": 49,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 49,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "34bc4753706af9ac40eac5f13d7386e1ea975721551841fa78933653c1292aeb",
+        "states": {
+          "numeric": 49
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-battery-demand-by-mode-2018-2024",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "c79d6e3af73bb7842cd75c6aa7637296ac2cab77abcfd0423ebcf47d09be1dfd",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-battery-demand-by-region-2016-2023",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a58486777e58f6f75cc7d744384ebffe486975be0017a278aa6367bff63b8636",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-battery-demand-by-region-2018-2024",
+        "csv_present": 35,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 35,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "809cb1012f0c58183889e63a14cb52ace026b0e783b6058ca9b292cf81907036",
+        "states": {
+          "numeric": 35
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-battery-deployment-by-mode-and-scenario-2025-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "7f8400855365aa9bfb8403b28986e19c1b90addd00893f4fae3d0e8b23f0674e",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-battery-sales-share-by-chemistry-and-region-2022-2024",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ea54208330450a0fffd725de8f9b39696b82783ba3a0ae94eee365da3d054dcc",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-battery-sales-share-by-chemistry-and-region-2023-2025",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ce9499babcea5e1b01023b2ca947508d50ccd82a5a13716c3249ff6ecacf409e",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-by-mode-in-the-stated-policies-scenario-2024-and-2030",
+        "csv_present": 8,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 8,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "7fbe7488d917f0127d50803bbf694965e1720580077a3bb31a2fa12150cfff01",
+        "states": {
+          "numeric": 8
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-by-region-and-scenario-2030-and-2035",
+        "csv_present": 49,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 49,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "c0f53f5bae2694f13f40314c7a1b3bfde535004d755f0b0babeb049c046bd07d",
+        "states": {
+          "blank": 17,
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-and-scenario-2030",
+        "csv_present": 16,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 16,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "7356e0c29d8f59d9c7e94fd43c814c9b710438962417ce5ab9ef59c5ff79a59e",
+        "states": {
+          "numeric": 16
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-and-scenario-2035",
+        "csv_present": 16,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 16,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "fcaf5bac32c30b2ee4be2db8042152b3ceacd9cd6d1b2ebe001741c81645d96f",
+        "states": {
+          "numeric": 16
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-in-china-2035",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "25f0a1547f0f48b5bc744fed3332117982fcf298cf730261aff4bc1de5682e8b",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-in-europe-2035",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "5512cc5c7e43776709d56a005a8c1fa1c8f42e3460f9f75d08fc3ab2fdd74915",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-in-india-2035",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "19b4d59fb7877b000f8266f66f7f4cfa1a075d56bf431606d00bb4c8849f0bfa",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-in-japan-2035",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "cfab28841e28b64ac8cbef780e5c3cb6d3c2709ab6921cfd0af590f59edb82c2",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-share-by-mode-in-united-states-2035",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "2607913255c87c9cf3445df8d53fd06a2ffc54d0e207d0ae8fab8d7d87282905",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-sales-shares-by-mode-in-the-stated-policies-and-the-announced-pledges-scenarios-in-the-rest-of-the-world-2030",
+        "csv_present": 32,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "7e23e70406f3d5469a9df09253af0390b10cf6f0eaa3d16e41364bb2f12f012f",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-stock-by-mode-in-the-announced-pledges-scenario-2023-2035",
+        "csv_present": 104,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 104,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b68954d4afbefab3433bf9954b0506529b99fa5dfb2ce5dd667bbb7eee01bffc",
+        "states": {
+          "numeric": 104
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-stock-by-mode-in-the-current-policies-and-stated-policies-scenarios-2025-2035",
+        "csv_present": 40,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 40,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ac0f9f39060d00711463d0dbe7088560e89edcfc1da10f3e34e2bc386cf1fdb3",
+        "states": {
+          "numeric": 40
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-stock-by-mode-in-the-stated-policies-scenario-2023-2035",
+        "csv_present": 104,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 104,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "0444da4f7d229953eac55e5f76f9b1bf133fa62ce13a116e9695c73fbbef25ab",
+        "states": {
+          "numeric": 104
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-stock-in-the-ev30-at-30-scenario-2018-2030",
+        "csv_present": 104,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 104,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "61410d33a9a217338cab39e6ec8b825c894f9d0e98a9b32161b69ef9dc6899b6",
+        "states": {
+          "numeric": 104
+        }
+      },
+      {
+        "chart_id": "electric-vehicle-stock-share-by-mode-in-the-stated-policies-scenario-2024-and-2030",
+        "csv_present": 8,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 8,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ff67632f5550edcf673d69a8a848a272004e483874c64018b75bde8b5a1eb2db",
+        "states": {
+          "numeric": 8
+        }
+      },
+      {
+        "chart_id": "electric-vehicles-battery-demand-by-region-2023-2035",
+        "csv_present": 35,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 35,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "24315ef081104ab8b051a7b5bec39f580031105e5e01a437cc7cd327d0703abd",
+        "states": {
+          "blank": 13,
+          "numeric": 22
+        }
+      },
+      {
+        "chart_id": "electricity-demand-by-mode-2023-2035",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "f1aa7ad4865f1da6ae05b13700812e2a8fae3dff381a41e2c0aaae95b36e9380",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "electricity-demand-by-mode-and-scenario-2025-2030-and-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "9d3bacc9d7af3f6a85229b03208ef49a91d126523f8d4ce55eb0ea352e212ebd",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "electricity-demand-by-mode-in-the-stated-policies-scenario-2024-2030",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "acad698950b119ceb626d1d6a92e4d9e8a1ea7943e875983ae1318f95f76f28b",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "evolution-of-average-range-of-electric-vehicles-by-powertrain-2010-2021",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "7d85d475b22a5689be64b1f782d9ac5da293dd586e79bea70669679b3cfd8a5a",
+        "states": {
+          "blank": 2,
+          "numeric": 22
+        }
+      },
+      {
+        "chart_id": "fast-publicly-available-chargers-2015-2021",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "32dea84a481e7e7f5b684b800b8ab12ccae8edd0d9e793178cfe777f881a0afa",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "fuel-cell-electric-vehicle-fcev-stock-by-region-and-by-mode-2022",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "60d6103e59c13e5cc23ecdd739a19d367c908e45c70cdf069cb6ea8ef6f729d0",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "fuel-cell-electric-vehicle-stock-and-hydrogen-refuelling-stations-by-region-2021",
+        "csv_present": 0,
+        "matrix": false,
+        "options_points": 12,
+        "positions": 12,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "3f59a0f8713e2861b0d52e968930e62365f4eaea4138cab40d4afb9ff761abaa",
+        "states": {
+          "numeric": 12
+        }
+      },
+      {
+        "chart_id": "fuel-cell-electric-vehicle-stock-by-region-and-by-mode-2021",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "5de92d093b05f4574f6efe09fadcba0d077127a47a5e2422c7ef3727e9706865",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "fuel-cell-electric-vehicles-stock-by-region-and-by-mode-2020",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "6d3d7eb24838ee1c4ea8361039dffec02f6a937883b7c5ebad57fe748719b1f0",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "fuel-cell-vehicles-and-hydrogen-refueling-station-stock-by-region-2020",
+        "csv_present": 0,
+        "matrix": false,
+        "options_points": 12,
+        "positions": 12,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "bf678778a4cd35d780bace542268c4a1d3b081a2bc2ea1104df0c27aa36bf82f",
+        "states": {
+          "numeric": 12
+        }
+      },
+      {
+        "chart_id": "global-electric-car-registrations-and-market-share-2015-2020",
+        "csv_present": 72,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 72,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d57cbf45096f11309274d4d6d692e56d121f59a702a0f4f48c426ee4f7cd5737",
+        "states": {
+          "numeric": 72
+        }
+      },
+      {
+        "chart_id": "global-electric-car-sales-2014-2024",
+        "csv_present": 88,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 88,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "40034d08296b397202d33360fb71c047fda094bb4d706968cf1c4cd32a481014",
+        "states": {
+          "numeric": 88
+        }
+      },
+      {
+        "chart_id": "global-electric-car-sales-2020-2026",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "cead2742379a27396b5b6e054130b39a4c75c5465a2312ed00d99b689b1f2bcd",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "global-electric-car-stock-2010-2021",
+        "csv_present": 96,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 96,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "384872b16a22afe5bcd24fb592c375b3fcfd9ce8a2b9011a7b11e5bc41338575",
+        "states": {
+          "numeric": 96
+        }
+      },
+      {
+        "chart_id": "global-electric-car-stock-2010-2022",
+        "csv_present": 104,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 104,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "41818bbbd8f8de77c43a7ebb3e6cdbf0c55111225b8a8cb1653e40e76155fed9",
+        "states": {
+          "numeric": 104
+        }
+      },
+      {
+        "chart_id": "global-electric-car-stock-2013-2023",
+        "csv_present": 88,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 88,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "0fc585f55f70152dba29634e8b28aaf305588b3951ad1df69e852c961339acd6",
+        "states": {
+          "numeric": 88
+        }
+      },
+      {
+        "chart_id": "global-electric-passenger-car-stock-2010-2020",
+        "csv_present": 88,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 88,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "8b909332900ceab9fbd3f92bdf757117099e58ab275b3f60bf89a5d562756acb",
+        "states": {
+          "numeric": 88
+        }
+      },
+      {
+        "chart_id": "global-electric-vehicle-stock-by-region-2010-2020",
+        "csv_present": 44,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 44,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "74923ed303ec9fe28bf9cda94ec119cb724c3885b8aa8a4ebe846a749df6e07d",
+        "states": {
+          "numeric": 44
+        }
+      },
+      {
+        "chart_id": "global-electric-vehicle-stock-by-transport-mode-2010-2020",
+        "csv_present": 44,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 44,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1b1ea24550051e4de1879ea268c5dff69ba5b0bf691af674628e9e0e12ee438a",
+        "states": {
+          "numeric": 44
+        }
+      },
+      {
+        "chart_id": "global-ev-chargers-in-the-ev30-at-30-scenario-2017-2030",
+        "csv_present": 16,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 16,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "97c53884e3dd443a87e33498ac8bf6e757f55570ef58ce09686a253257e13438",
+        "states": {
+          "numeric": 16
+        }
+      },
+      {
+        "chart_id": "global-ev-deployment-in-the-new-policies-scenario-2017-2030",
+        "csv_present": 112,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 112,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e943d6ba2e0786506f2fb6bf21a19f6c29cd3f459fa860441b7c83a79bcb74f5",
+        "states": {
+          "numeric": 112
+        }
+      },
+      {
+        "chart_id": "global-ev-deployment-to-2030-in-the-ev30-at-30-scenario-2017-2030",
+        "csv_present": 112,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 112,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "413e316133389e21f706a28fd35d51c5cb099524fd4da9b46fc78bca1fd2caa8",
+        "states": {
+          "numeric": 112
+        }
+      },
+      {
+        "chart_id": "global-heavy-duty-vehicle-charger-stock-by-type-and-scenario-2025-2035",
+        "csv_present": 9,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 9,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ec85077592d9a93976b872acd737930527b038fc0094bf83554f7acdb7ac3a30",
+        "states": {
+          "numeric": 9
+        }
+      },
+      {
+        "chart_id": "global-installation-of-electric-ldv-chargers-2013-2018",
+        "csv_present": 18,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 18,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ec26c6453bcc762b0d3d21e05162b318734160c0ffabc00298bea21649a3a9a3",
+        "states": {
+          "numeric": 18
+        }
+      },
+      {
+        "chart_id": "global-light-duty-vehicle-charger-capacity-by-type-and-scenario-2025-2035",
+        "csv_present": 15,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 15,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "fbc8f54af0b3168debb6adaa39a3bb3ef9a6d112cd3f5123bb41e921e51b2f24",
+        "states": {
+          "numeric": 15
+        }
+      },
+      {
+        "chart_id": "global-light-duty-vehicle-charger-stock-by-type-and-scenario-2025-2035",
+        "csv_present": 15,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 15,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d756fb1ea9fcc2b184790a6ea5e8ad63803689e7d4510ffc306fa00616ff8b5b",
+        "states": {
+          "numeric": 15
+        }
+      },
+      {
+        "chart_id": "global-new-car-sales-by-powertrain-2000-2026",
+        "csv_present": 135,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 135,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "3e60f176bf5f0113ee02f680bba73f4dd7fc29d6ca0b11c654441da4cb76e9bc",
+        "states": {
+          "numeric": 135
+        }
+      },
+      {
+        "chart_id": "global-stock-of-public-charging-points-by-region-2018-2024",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "187b35103eba2a35f77f33729b9f13c4fda5cd8efd0d477458b46fee90148983",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "global-stock-of-public-charging-points-by-speed-2018-2024",
+        "csv_present": 21,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 21,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "de10425c6392b1e1c37c47620a794da922fa490f662a70fea8bd1c10f94e39b8",
+        "states": {
+          "numeric": 21
+        }
+      },
+      {
+        "chart_id": "global-stock-of-public-charging-points-by-speed-2020-2025",
+        "csv_present": 18,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 18,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a5e8334237ecf7d6c3432114b69190f4d7e2a2212ed48373c04b24d54d0d80d8",
+        "states": {
+          "numeric": 18
+        }
+      },
+      {
+        "chart_id": "heavy-duty-electric-vehicles-sales-share-by-mode-and-region-in-the-stated-policies-scenario-2030",
+        "csv_present": 16,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 16,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b49196c4a0533ff70ff21192e86aa87b7e6013b99c29143e0147f0d3556ca46c",
+        "states": {
+          "numeric": 16
+        }
+      },
+      {
+        "chart_id": "heavy-duty-vehicle-charger-capacity-in-the-stated-policies-and-announced-pledges-scenarios-2023-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b3bd5ebffec47e289bd9cdeffe2bd73e5b1d0f829f9cca9ae1fe887d3beedf51",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "heavy-duty-vehicle-charger-stock-in-the-stated-policies-and-announced-pledges-scenarios-2023-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "746cd480a84eb3d22126181a4c71fbed894a40f1d9a625f09ab44eab4e5ae462",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "heavy-truck-sales-shares-by-powertrain-in-china-2020-2025",
+        "csv_present": 30,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 30,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "eb6ce06841aef119fcf6066000a5b614bcd2e5d55b7cd7a24599ec9db994e3f0",
+        "states": {
+          "numeric": 30
+        }
+      },
+      {
+        "chart_id": "light-duty-electric-vehicles-sales-share-by-mode-and-region-in-the-stated-policies-scenario-2030",
+        "csv_present": 16,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 16,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "664771a19d2b0783679a52effd6ef5c940f1ee2f901ef8a67575028ef6101166",
+        "states": {
+          "numeric": 16
+        }
+      },
+      {
+        "chart_id": "light-duty-vehicle-charger-capacity-2023-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "07d9ffd825a3003e01bb0d467c3378ba46a1a0e70406e186e259212650d99e2f",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "light-duty-vehicle-charger-stock-2023-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1b71019d4c7e2f323c5db7916bc83121b7d486da1cbbc2758778a0adae20cee6",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "monthly-new-electric-car-registrations-in-china-2020-2023",
+        "csv_present": 60,
+        "matrix": true,
+        "options_points": 15,
+        "positions": 75,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "b49e1353d2f10bef4e7b7beb54b80f41086a538c3034afa05bf3d22eec0884bb",
+        "states": {
+          "numeric": 75
+        }
+      },
+      {
+        "chart_id": "monthly-new-electric-car-registrations-in-the-united-states-2020-2023",
+        "csv_present": 60,
+        "matrix": true,
+        "options_points": 15,
+        "positions": 75,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "a4d0a91db9adff4b97c14c4bf96c9afba3a2a35ce07848bee86472d5ff642906",
+        "states": {
+          "numeric": 75
+        }
+      },
+      {
+        "chart_id": "net-avoided-greenhouse-gas-emissions-from-ev-deployment-2025-2035",
+        "csv_present": 9,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 9,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "07922ef2fd11cd547e4a657f8150d3bec98f747a61ca050dff4669def2d4614f",
+        "states": {
+          "numeric": 9
+        }
+      },
+      {
+        "chart_id": "net-avoided-well-to-wheel-greenhouse-gas-emissions-from-electric-vehicle-deployment-2023-2035",
+        "csv_present": 39,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 39,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "bc5e25668410a3e26396867fd1cfa75f6f666420f365c39dfd06f1b0a22c3824",
+        "states": {
+          "numeric": 39
+        }
+      },
+      {
+        "chart_id": "number-of-available-ev-models-relative-to-ev-sales-share-in-selected-countries-2016-and-2021",
+        "csv_present": 0,
+        "matrix": false,
+        "options_points": 28,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "814a394b0e722580f0ef2af81ece432afa4d43ce08521be03c268d772a4617b9",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "number-of-commerical-vehicle-sales-and-vehicle-registration-in-china-reported-by-various-sources-2020-2022",
+        "csv_present": 30,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 30,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "64b36dfeb5a859c7a7fdad8ae1f7a11d8bc2a7be1402dc5587364de18a2c71cd",
+        "states": {
+          "numeric": 30
+        }
+      },
+      {
+        "chart_id": "number-of-electric-ldvs-per-public-charging-point-and-kw-per-electric-ldv-2022",
+        "csv_present": 128,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 128,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "384de2bff30f6efd854cdeaaa3bd9b0856dbb507fd9cd58f523adadcd391443b",
+        "states": {
+          "numeric": 128
+        }
+      },
+      {
+        "chart_id": "number-of-electric-light-duty-vehicles-per-public-charging-point-and-kilowatt-per-electric-light-duty-vehicle-2024",
+        "csv_present": 128,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 128,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1d26b0043587da6bc7fb0882ce82e19015003f2f1afe31d7740dd0392cf33801",
+        "states": {
+          "numeric": 128
+        }
+      },
+      {
+        "chart_id": "number-of-electric-light-duty-vehicles-per-public-charging-point-and-kilowatt-per-electric-light-duty-vehicle-2025",
+        "csv_present": 128,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 128,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1a0b5dfde8c6b8c03c44cacc4fd29fc1f1634e521e4c9e0bc0cb614926c067e6",
+        "states": {
+          "numeric": 128
+        }
+      },
+      {
+        "chart_id": "number-of-electric-light-duty-vehicles-per-public-charging-point-and-kw-per-electric-light-duty-vehicle-2023",
+        "csv_present": 128,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 128,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "22e1178fd9ca9a966fe8369a3a0e99a9d39990e2950c61a46c8a701190dcff1a",
+        "states": {
+          "numeric": 128
+        }
+      },
+      {
+        "chart_id": "number-of-heavy-duty-vehicle-charging-points-and-stations-in-selected-european-countries-2025",
+        "csv_present": 21,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 21,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "56a6da0275567d55747b774f4d515d16bcbc046cb5cf8629d801ba18f42664a5",
+        "states": {
+          "numeric": 21
+        }
+      },
+      {
+        "chart_id": "number-of-passenger-car-sales-and-insurance-registration-in-china-reported-by-various-sources-2020-2022",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "396e17c286ba49f0168b7979308ba2fb384bc3d4ecc54f0090705119234dfac9",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "number-of-public-light-duty-vehicle-charging-points-by-region-in-the-stated-policies-scenario-2024-2030",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "9a6c3cfdc1df3de855eea3112901fb659cdbeb37b601306f4fb08b30ff400b5c",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "number-of-public-light-duty-vehicle-fast-chargers-installed-by-region-2023-2035",
+        "csv_present": 35,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 35,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "aa77aa4cae722efe7a8a2c25cf0ec0635c04014ce07d4946e6c4bf64baf241a4",
+        "states": {
+          "numeric": 35
+        }
+      },
+      {
+        "chart_id": "number-of-public-light-duty-vehicle-slow-chargers-installed-by-region-2023-2035",
+        "csv_present": 35,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 35,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "245131f115f90f13e8cb20f26839ed7a5bd3be03b88c91d28896fdc524a3be45",
+        "states": {
+          "numeric": 35
+        }
+      },
+      {
+        "chart_id": "number-of-vehicles-and-chargers-committed-by-ev100-members-2017-2021",
+        "csv_present": 12,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 12,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "1556b05f7d7bd2e5f7604d6bf56c2d3daaa33304aec2a8c7ba344243f3557c5f",
+        "states": {
+          "blank": 6,
+          "numeric": 6
+        }
+      },
+      {
+        "chart_id": "oems-announcements-compared-to-electric-ldvs-stock-projections-2021-2025",
+        "csv_present": 33,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 33,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "480eb1e1bfebbf7b26d026135bf685238fec01e024eef51098a480dfee1aba2c",
+        "states": {
+          "blank": 5,
+          "numeric": 22,
+          "text": 6
+        }
+      },
+      {
+        "chart_id": "oil-displacement-by-mode-2023-2035",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "4040157bfe6c57e1ab13569ed9079865b908f4bfe74a9614b809e78b11de9473",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "oil-displacement-by-mode-and-scenario-2025-2035",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "69696ed9d97180e0aeb508de120d7e087267792201fc02c1c76f2bd5f9a3f479",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "oil-displacement-by-mode-in-the-stated-policies-scenario-2024-2030",
+        "csv_present": 8,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 8,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "6b15b428316868ca1bd071887b7742ee5eb3be2b809df8ee91a4bea56730bcf8",
+        "states": {
+          "numeric": 8
+        }
+      },
+      {
+        "chart_id": "oil-displacement-by-region-2023-2035",
+        "csv_present": 49,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 49,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "afb186da5cd920d161b60bc1537716fe6bd2923cd71ae06a65c5df194a7d94b6",
+        "states": {
+          "blank": 17,
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "origin-of-electric-cars-sold-in-selected-markets-2024-and-share-of-total-imports-from-china-2023-and-2024",
+        "csv_present": 136,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 136,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "da534496a2071c5a6b531f9303d33ca5fbf066363d4b9750b3ca5f50796316eb",
+        "states": {
+          "numeric": 136
+        }
+      },
+      {
+        "chart_id": "percentage-of-highways-that-are-covered-by-a-fast-or-ultra-fast-charger-andor-petrol-stations-for-selected-regions-2024",
+        "csv_present": 75,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 75,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "7599884d999c035ad2df63cae0dbd5378f7afd1104c90982c3c3a109ec950699",
+        "states": {
+          "numeric": 75
+        }
+      },
+      {
+        "chart_id": "percentage-of-highways-that-are-covered-by-a-fast-or-ultra-fast-charger-andor-petrol-stations-for-selected-road-networks-2024",
+        "csv_present": 35,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 35,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ae81cfe4af442e3b258a3dbb6cd0ac0e5eddbbcecc457b103d0da099df13e9f0",
+        "states": {
+          "numeric": 35
+        }
+      },
+      {
+        "chart_id": "public-and-private-installed-light-duty-vehicle-charging-points-by-power-rating-and-by-type-2015-2023",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "00f61a7f0a287b38f725fe88f3ed3d3c0358538be69b751be7a6d0d9feb55369",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "public-charging-point-per-battery-electric-ldv-ratio-in-selected-countries-against-battery-electric-ldv-stock-share-2015-2022",
+        "csv_present": 0,
+        "matrix": false,
+        "options_points": 32,
+        "positions": 32,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "3a6a7ecb60ad6e78aaf45487548ced58874591f1a8d45886a537491a6cc7433b",
+        "states": {
+          "numeric": 32
+        }
+      },
+      {
+        "chart_id": "publicly-installed-accessible-light-duty-vehicle-charging-points-by-fast-chargers-and-region-2015-2023",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "fe4bea80bbdc37126057f7e768088a7ae5c584696189a2b35c28bda2a0266cec",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "publicly-installed-accessible-light-duty-vehicle-charging-points-by-slow-chargers-and-region-2015-2023",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d35efe69174c26e4f07379b17aac33815ab8bf13c37a4f6d8b40bd38d657fec2",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "quarterly-electric-car-sales-2022-2025-q1",
+        "csv_present": 68,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 68,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "eb31074d467f63a65a61419fc2c2b9600584e224cd7b39c81b6600ea6a8e296a",
+        "states": {
+          "numeric": 68
+        }
+      },
+      {
+        "chart_id": "quarterly-electric-car-sales-by-region-2021-2024",
+        "csv_present": 52,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 52,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "6f28ea548ad1f4b3ab9c80dbf5634b4d0d59bb54cb3581fa6c0c2fa1a99feb56",
+        "states": {
+          "numeric": 52
+        }
+      },
+      {
+        "chart_id": "ratio-of-public-chargers-per-ev-stock-by-country-2020",
+        "csv_present": 66,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 66,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "9af23d3ab21be5c069d328e0872b012a5611cf835fea7d1f588a06280bad7537",
+        "states": {
+          "blank": 31,
+          "numeric": 35
+        }
+      },
+      {
+        "chart_id": "sales-and-models-available-by-region-2016-2021",
+        "csv_present": 49,
+        "matrix": true,
+        "options_points": 27,
+        "positions": 99,
+        "ragged_absent": 23,
+        "scope": "cross_category_reference",
+        "source_sha256": "a18eede9e81c7170a98682019a30976c0b313c99f75d0a5cf2505b349f958435",
+        "states": {
+          "blank": 1,
+          "explicit_missing": 3,
+          "numeric": 72,
+          "ragged_absent": 23
+        }
+      },
+      {
+        "chart_id": "sales-of-chinese-made-electric-cars-outside-china-by-region-2021-2025",
+        "csv_present": 40,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 40,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d27500465a24191866042d9dafbba34d29d289903eca5ff7ebc3fe8c40c3b67f",
+        "states": {
+          "numeric": 40
+        }
+      },
+      {
+        "chart_id": "sales-weighted-average-range-of-battery-electric-cars-by-segment-2015-2024",
+        "csv_present": 50,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 50,
+        "ragged_absent": 0,
+        "scope": "cross_category_reference",
+        "source_sha256": "4a7cda58c9ffc2db7c710145f2daa564a26f3dbbc416f2e69c41bb8736b1cc20",
+        "states": {
+          "numeric": 50
+        }
+      },
+      {
+        "chart_id": "share-of-battery-capacity-of-electric-vehicle-sales-by-chemistry-and-region-2021-2023",
+        "csv_present": 36,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 36,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "d85cf7c9536650646ab6b51afcafa7a34c9672a81ecbf21124cc234248729658",
+        "states": {
+          "numeric": 36
+        }
+      },
+      {
+        "chart_id": "share-of-electric-car-battery-sales-by-battery-manufacturers-headquarters-2022-2024",
+        "csv_present": 48,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 48,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "5db4ae12f0896f1693ddc4152e701bcc1db16ec932a2ba7173b8e0e51682a3d3",
+        "states": {
+          "numeric": 48
+        }
+      },
+      {
+        "chart_id": "share-of-fuel-cell-electric-vehicle-fcev-and-hydrogen-refuelling-station-hrs-stock-by-region-2022",
+        "csv_present": 16,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 16,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "94031c22798f051401fc4a2b75bdd0a2cdae699f597a779302e6bd8189665429",
+        "states": {
+          "blank": 2,
+          "numeric": 14
+        }
+      },
+      {
+        "chart_id": "slow-publicly-available-chargers-2015-2021",
+        "csv_present": 28,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 28,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "aea2ad9932e2021aff1c3038afd2e7c9bcc5837a833a2a6061a64885d6ed439f",
+        "states": {
+          "numeric": 28
+        }
+      },
+      {
+        "chart_id": "stock-of-fast-public-electric-light-duty-vehicles-chargers-2015-2020",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "e1f93423b456c7eea08f831e61370b9ad9261209d6557b3c1a9d9e43c816a6f8",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "stock-of-other-electric-vehicles-in-the-stated-policies-scenario-2024-2030",
+        "csv_present": 64,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 64,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "4d1fe39f50f6d8ec45589586b835b600ce0fee086d494cdaa9503ab654cba8b8",
+        "states": {
+          "numeric": 64
+        }
+      },
+      {
+        "chart_id": "stock-of-slow-public-electric-light-duty-vehicles-chargers-2015-2020",
+        "csv_present": 24,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 24,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "85a01f9752be00f71b8514126e67000bfdf0d2fe2cb7c49dbb9a707c2c8ba38f",
+        "states": {
+          "numeric": 24
+        }
+      },
+      {
+        "chart_id": "total-car-sales-in-china-per-segment-and-powertrain-2024",
+        "csv_present": 20,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 20,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "ac96b32972fdbee6f0e3ac6d750b066a49bf3c9323193b2d1bbee6956be426cd",
+        "states": {
+          "numeric": 20
+        }
+      },
+      {
+        "chart_id": "type-and-location-of-public-charging-in-selected-regions-and-countries-and-the-share-of-population-living-within-1-kilometre-of-a-charger-2024",
+        "csv_present": 99,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 99,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "197f63ef543cb2326ca50fd0e10f5bf34a858aa666ceb8236ec1348fe81f1268",
+        "states": {
+          "numeric": 99
+        }
+      },
+      {
+        "chart_id": "well-to-wheel-net-and-avoided-ghg-emissions-from-ev-fleets-by-mode-and-total-ghg-emissions-form-the-transport-sector-in-the-ev30-at-30-scenario",
+        "csv_present": 130,
+        "matrix": true,
+        "options_points": 0,
+        "positions": 130,
+        "ragged_absent": 0,
+        "scope": "trend_native_chart",
+        "source_sha256": "02a343106fa3d3fb5cf54765285a274ac1d48f016c0ca7875b5739b3a9398331",
+        "states": {
+          "numeric": 130
+        }
+      }
+    ],
+    "ragged_absent": 25,
+    "scopes": {
+      "cross_category_reference": 8,
+      "trend_native_chart": 160
+    }
+  },
+  "documents": 176,
+  "legacy_annexes": {
+    "2017": {
+      "focus_numeric": {
+        "France": 73,
+        "Germany": 73,
+        "Italy": 0,
+        "Spain": 0
+      },
+      "numeric": 950,
+      "positions": 1512,
+      "pre2010_numeric": 167,
+      "regions": [
+        "Canada",
+        "China",
+        "France",
+        "Germany",
+        "India",
+        "Japan",
+        "Korea",
+        "Netherlands",
+        "Norway",
+        "Others",
+        "Sweden",
+        "Total",
+        "United Kingdom",
+        "United States"
+      ],
+      "sha256": "01a025380b5b719021cc76f2e8c8635eecdc195892076d2af172ff63ae18d4a7",
+      "tables": 9,
+      "zeros": 14
+    },
+    "2018": {
+      "focus_numeric": {
+        "France": 104,
+        "Germany": 101,
+        "Italy": 0,
+        "Spain": 0
+      },
+      "numeric": 1833,
+      "positions": 3549,
+      "pre2010_numeric": 198,
+      "regions": [
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Chile",
+        "China",
+        "Finland",
+        "France",
+        "Germany",
+        "India",
+        "Japan",
+        "Korea",
+        "Mexico",
+        "Netherlands",
+        "New Zealand",
+        "Norway",
+        "Others",
+        "Portugal",
+        "South Africa",
+        "Sweden",
+        "Thailand",
+        "Total",
+        "United Kingdom",
+        "United States"
+      ],
+      "sha256": "9fb4033c26e17e40ffba07c3d5f208bb1941c850f4faa152f4d5573a377eeab7",
+      "tables": 12,
+      "zeros": 5
+    },
+    "2019": {
+      "focus_numeric": {
+        "France": 150,
+        "Germany": 148,
+        "Italy": 0,
+        "Spain": 0
+      },
+      "numeric": 2453,
+      "positions": 4774,
+      "pre2010_numeric": 234,
+      "regions": [
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Chile",
+        "China",
+        "Finland",
+        "France",
+        "Germany",
+        "India",
+        "Japan",
+        "Korea",
+        "Mexico",
+        "Netherlands",
+        "New Zealand",
+        "Norway",
+        "Others",
+        "Portugal",
+        "South Africa",
+        "Sweden",
+        "Thailand",
+        "Total",
+        "United Kingdom",
+        "United States"
+      ],
+      "sha256": "bea510339016d2a9a613897c3ea3ee7ec010e0c45fab0c3be0fd1f3f786f9ecc",
+      "tables": 15,
+      "zeros": 28
+    }
+  },
+  "limits": [
+    "Source-native chart values, not a harmonized panel; mixed units, period and scenario labels remain in original metadata.",
+    "No inferred monthly country feed or geographic disaggregation.",
+    "2013 figures include different EV definition and approximate values.",
+    "Model assumptions not measurements.",
+    "Report body text screening not exhaustive; unprinted chart geometry not digitized.",
+    "No policy certification; policy PDF retained as category 2 reference.",
+    "No permanent database or integrated restore claim."
+  ],
+  "numeric_negative": 198,
+  "numeric_zero": 1262,
+  "pdf_inventory": [
+    {
+      "candidate_pages": [
+        {
+          "page": 7,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 22,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 27,
+          "terms": [
+            "charging points",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 32,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 33,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV Outlook 2025 Policy Explorer\nRegion\nCountry / Economy\nPolicy Level\nPolicy Type\nKey policy measures and targets\nCategory\nYear\nSource\nEurope\nAlbania\nNational\nProposal\nThrough the national Action Plan for Energy and Climate, the Albanian \ngove",
+      "label": "policy_explorer_2025",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 34,
+      "sha256": "0ddae81b603b6b4741183106d11b8d39353fc8eb02e57b8adca90f7f60021521"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 5,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 6,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 7,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 29,
+          "terms": [
+            "electric car sales",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 30,
+          "terms": [
+            "electric car sales"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV Outlook 2023 \n27 April 2023\n",
+      "label": "report_2023_variant_1",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 34,
+      "sha256": "647fb05385a094d586c40613f6e2b1cdf90c9e637f9487e0ad93b7f02d44d1d1"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 3,
+          "terms": [
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 9,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 22,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 27,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 28,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 30,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 31,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 33,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 34,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 43,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 44,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 46,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 47,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 50,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 55,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 56,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 63,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 64,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 73,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 84,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 97,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 98,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 104,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 107,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 111,
+          "terms": [
+            "electric car sales",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 112,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 115,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 117,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 118,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 119,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 124,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 125,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 126,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 127,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 128,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 129,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 130,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 131,
+          "terms": [
+            "fuel consumption",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 132,
+          "terms": [
+            "fuel consumption",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 133,
+          "terms": [
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 134,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 136,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV \nOutlook 2023\nCatching up with climate ambitions\n",
+      "label": "report_2023_variant_2",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 142,
+      "sha256": "6f09aa806d52310c26f58364f307f6c6c9a5b93503a76955a4f901c760af2aba"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 4,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 5,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 6,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 7,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 9,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 10,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 12,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 13,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 21,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Electric Car Markets \nin a Time of Uncertainty\nAn update to the Global EV Outlook 2026\n",
+      "label": "report_pdf_electric-car-markets-in-a-time-of-uncertainty",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 35,
+      "sha256": "4e7388e4d5e846fe5aceaee8f8650200dba702ad003ade48685849b75092f0ac"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 6,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 31,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 33,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 34,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 38,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "GLOBAL \nEV \nOUTLOOK \nUnderstanding the Electric Vehicle Landscape to 2020\n April 2013\n",
+      "label": "report_pdf_global-ev-outlook-2013",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 41,
+      "sha256": "a02fea847bb2d315713615d0147da13685cb58b757acdcb58d6d99b0341c9259"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 3,
+          "terms": [
+            "electric car stock",
+            "statistical annex"
+          ]
+        },
+        {
+          "page": 4,
+          "terms": [
+            "electric car sales",
+            "electric car stock",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 7,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 9,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 13,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 22,
+          "terms": [
+            "annual mileage",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales",
+            "electric car stock",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 28,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 33,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 34,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 35,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 38,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 40,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 41,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 42,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 43,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 44,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 45,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 46,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 48,
+          "terms": [
+            "charging points",
+            "electric car stock",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 50,
+          "terms": [
+            "statistical annex"
+          ]
+        },
+        {
+          "page": 51,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 55,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 56,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 57,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 59,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 61,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 62,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 64,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 66,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 67,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV Outlook 2017\nTwo million and counting\n",
+      "label": "report_pdf_global-ev-outlook-2017",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 71,
+      "sha256": "01a025380b5b719021cc76f2e8c8635eecdc195892076d2af172ff63ae18d4a7"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 6,
+          "terms": [
+            "electric car sales",
+            "electric car stock",
+            "statistical annex"
+          ]
+        },
+        {
+          "page": 9,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 21,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 22,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 30,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 32,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 33,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 41,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 43,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 44,
+          "terms": [
+            "charging points",
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 45,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 50,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 52,
+          "terms": [
+            "annual mileage",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 53,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 55,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 56,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 64,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 65,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 66,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 67,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 69,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 70,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 75,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 80,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 85,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 87,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 88,
+          "terms": [
+            "electricity demand",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 89,
+          "terms": [
+            "electricity demand",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 91,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 94,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 97,
+          "terms": [
+            "charging points",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 99,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 100,
+          "terms": [
+            "charging points",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 104,
+          "terms": [
+            "electric car stock",
+            "statistical annex"
+          ]
+        },
+        {
+          "page": 106,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 118,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 120,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 123,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 126,
+          "terms": [
+            "fuel consumption"
+          ]
+        }
+      ],
+      "first_page_text": "Towards cross-modal electrification\nGlobal EV Outlook 2018\n",
+      "label": "report_pdf_global-ev-outlook-2018",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 139,
+      "sha256": "9fb4033c26e17e40ffba07c3d5f208bb1941c850f4faa152f4d5573a377eeab7"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 5,
+          "terms": [
+            "electric car sales",
+            "electricity demand",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 7,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 9,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 10,
+          "terms": [
+            "electric car sales",
+            "electric car stock",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 12,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 13,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car stock",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "annual mileage",
+            "electricity demand",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 21,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 27,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 30,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 33,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 34,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 35,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 36,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 37,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 39,
+          "terms": [
+            "charging points",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 40,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 41,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 51,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 52,
+          "terms": [
+            "electricity demand",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 55,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 59,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 60,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 61,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 70,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 71,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 74,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 77,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 78,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 79,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 80,
+          "terms": [
+            "charging points",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 81,
+          "terms": [
+            "charging points",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 82,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 84,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 85,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 86,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 94,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 95,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 96,
+          "terms": [
+            "charging points",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 102,
+          "terms": [
+            "charging points",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 104,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 105,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 110,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 111,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 113,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 115,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 116,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 119,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 120,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 124,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 125,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 126,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 127,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 128,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 129,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 136,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 137,
+          "terms": [
+            "charging points",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 139,
+          "terms": [
+            "charging points",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 140,
+          "terms": [
+            "charging points",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 141,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 142,
+          "terms": [
+            "annual mileage",
+            "electricity demand",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 143,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 146,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 149,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 154,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 156,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 160,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 162,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 165,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 166,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 167,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 168,
+          "terms": [
+            "annual mileage",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 184,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 185,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 188,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 193,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 204,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 210,
+          "terms": [
+            "statistical annex"
+          ]
+        },
+        {
+          "page": 211,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 213,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 226,
+          "terms": [
+            "electric car sales",
+            "electric car stock",
+            "electricity demand",
+            "statistical annex"
+          ]
+        },
+        {
+          "page": 227,
+          "terms": [
+            "electricity demand",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 228,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        }
+      ],
+      "first_page_text": "Scaling-up the transition\nto electric mobility\nM a y\n2 0 1 9\nGlobal EV Outlook 2019\n",
+      "label": "report_pdf_global-ev-outlook-2019",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 232,
+      "sha256": "bea510339016d2a9a613897c3ea3ee7ec010e0c45fab0c3be0fd1f3f786f9ecc"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 5,
+          "terms": [
+            "charging points",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 7,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 21,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 28,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 35,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 46,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 47,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 51,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 52,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 54,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 55,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 60,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 61,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 62,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 66,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 71,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 78,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 80,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 81,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 82,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 85,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 86,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 89,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 90,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 95,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV Outlook 2021\nAccelerating ambitions despite the pandemic\n",
+      "label": "report_pdf_global-ev-outlook-2021",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 101,
+      "sha256": "af0823c7993e53d8d40a5984446fb63f1746049d8b6292a04d034218e486cbc5"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 5,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 7,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 21,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 29,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 31,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 46,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 47,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 49,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 50,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 52,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 53,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 60,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 62,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 69,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 70,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 71,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 74,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 75,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 81,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 82,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 83,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 85,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 86,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 87,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 88,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 91,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 93,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 102,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 105,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 106,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 113,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 114,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 115,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 121,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 123,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 124,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 125,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 130,
+          "terms": [
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 133,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 137,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 195,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 207,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 208,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 211,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 212,
+          "terms": [
+            "electricity demand",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 213,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV Outlook 2022\nSecuring supplies for an electric future\n",
+      "label": "report_pdf_global-ev-outlook-2022",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 221,
+      "sha256": "6e5839293c51c4682119587383796bd2cd0af548e6531d8b94c94466bcb8b8dd"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 7,
+          "terms": [
+            "electric car sales",
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "charging points",
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 9,
+          "terms": [
+            "charging points",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 10,
+          "terms": [
+            "electric car sales",
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 13,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car sales",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 22,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "charging points",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 27,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 28,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 29,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 31,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 32,
+          "terms": [
+            "charging points",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 34,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 38,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 41,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 44,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 45,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 47,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 48,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 49,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 57,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 59,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 69,
+          "terms": [
+            "charging points",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 70,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 75,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 76,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 78,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 91,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 92,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 93,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 105,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 106,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 111,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 113,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 114,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 115,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 117,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 119,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 120,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 122,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 123,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 125,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 126,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 127,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 128,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 132,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 135,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 136,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 148,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 149,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 150,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 151,
+          "terms": [
+            "fuel consumption",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 154,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 155,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 158,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 162,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 164,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 165,
+          "terms": [
+            "annual mileage",
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV \nOutlook 2024\nMoving towards increased affordability\n",
+      "label": "report_pdf_global-ev-outlook-2024",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 174,
+      "sha256": "21ef29ff66c6e13d705e041caafdb755f17f5b0194793fbc8023bb2c79229438"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 7,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 10,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 12,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 13,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 20,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 27,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 29,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 46,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 62,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 76,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 85,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 86,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 87,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 88,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 89,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 90,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 91,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 92,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 93,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 94,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 95,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 96,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 97,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 98,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 99,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 100,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 101,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 102,
+          "terms": [
+            "charging points",
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 104,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 108,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 110,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 111,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 112,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 113,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 114,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 115,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 116,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 117,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 118,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 119,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 120,
+          "terms": [
+            "charging points",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 125,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 126,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 129,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 147,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 152,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 153,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 154,
+          "terms": [
+            "fuel consumption",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 162,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 163,
+          "terms": [
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV  \nOutlook 2025\nExpanding sales in diverse markets\n",
+      "label": "report_pdf_global-ev-outlook-2025",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 173,
+      "sha256": "7522f23a3844c6a51190d6a6b70dd348ff1cc8061b1f5d8be2eecb25d6c20ce6"
+    },
+    {
+      "candidate_pages": [
+        {
+          "page": 7,
+          "terms": [
+            "battery deployment",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 8,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 10,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 11,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 12,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 13,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 14,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 15,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 16,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 17,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 18,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 19,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 21,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 22,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 23,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 24,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 25,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 26,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 27,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 28,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 29,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 30,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 31,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 35,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 37,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 38,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 40,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 41,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 42,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 43,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 44,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 45,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 46,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 47,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 55,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 56,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 57,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 58,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 60,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 63,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 64,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 65,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 66,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 67,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 68,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 80,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 82,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 85,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 92,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 93,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 95,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 96,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 104,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 109,
+          "terms": [
+            "electric car stock"
+          ]
+        },
+        {
+          "page": 110,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 111,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 112,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 113,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 114,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 115,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 116,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 117,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 118,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 119,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 120,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 121,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 122,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 130,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 131,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 132,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 144,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 149,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 151,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 153,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 154,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 176,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 178,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 186,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 191,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 196,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 197,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 201,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 203,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 204,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 206,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 207,
+          "terms": [
+            "charging points",
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 208,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 209,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 210,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 212,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 213,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 214,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 215,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 217,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 218,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 219,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 220,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 221,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 223,
+          "terms": [
+            "battery deployment"
+          ]
+        },
+        {
+          "page": 230,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 233,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 234,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 235,
+          "terms": [
+            "electric car sales"
+          ]
+        },
+        {
+          "page": 237,
+          "terms": [
+            "charging points",
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 238,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 239,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 240,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 241,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 242,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 243,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 244,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 245,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 246,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 247,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 249,
+          "terms": [
+            "charging points"
+          ]
+        },
+        {
+          "page": 251,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 253,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 256,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 257,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 258,
+          "terms": [
+            "electricity demand"
+          ]
+        },
+        {
+          "page": 259,
+          "terms": [
+            "electricity demand",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 260,
+          "terms": [
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 263,
+          "terms": [
+            "electric car sales",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 265,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 266,
+          "terms": [
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 267,
+          "terms": [
+            "fuel consumption",
+            "oil displacement"
+          ]
+        },
+        {
+          "page": 268,
+          "terms": [
+            "fuel consumption",
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 269,
+          "terms": [
+            "annual mileage"
+          ]
+        },
+        {
+          "page": 276,
+          "terms": [
+            "fuel economy"
+          ]
+        },
+        {
+          "page": 277,
+          "terms": [
+            "annual mileage",
+            "fuel consumption"
+          ]
+        },
+        {
+          "page": 278,
+          "terms": [
+            "charging points",
+            "fuel economy"
+          ]
+        }
+      ],
+      "first_page_text": "Global EV \nOutlook 2026\nGrowing sales amid an energy crisis\n",
+      "label": "report_pdf_global-ev-outlook-2026",
+      "note": "Text screening, not exhaustive quantitative transcription; policy/affordability excluded.",
+      "pages": 295,
+      "sha256": "7f0e1575fa3679fe195c24b6adfd036c28ac90f7d0680ef127d62b4f481e8300"
+    }
+  ],
+  "positions": 35051,
+  "snapshots": 176,
+  "states": {
+    "blank": 5263,
+    "explicit_missing": 30,
+    "numeric": 29726,
+    "ragged_absent": 25,
+    "text": 7
+  },
+  "status": "candidate_pending_real_sql",
+  "vintage_comparison": {
+    "comparison_note": "Exact native labels and units only; differences include source revisions and precision. No replacement or inferred semantic equivalence.",
+    "different_values": 2152,
+    "focus_differences": 276,
+    "focus_overlap": 1338,
+    "historical_keys_2025": 14616,
+    "historical_keys_2026": 25517,
+    "identical_values": 8752,
+    "matching_native_keys": 10904,
+    "only_2025": 3712,
+    "only_2026": 14613
+  },
+  "workbook": {
+    "categories": {
+      "Historical": 14616,
+      "Projection-STEPS": 1820
+    },
+    "distinct_keys": 16424,
+    "focus_historical": {
+      "France": 440,
+      "Germany": 379,
+      "Italy": 300,
+      "Spain": 325
+    },
+    "identical_duplicate_occurrences": 12,
+    "invalid_share": 0,
+    "numeric": 16436,
+    "parameters": {
+      "Battery demand": 557,
+      "EV charging points": 899,
+      "EV sales": 4306,
+      "EV sales share": 2502,
+      "EV stock": 4573,
+      "EV stock share": 2414,
+      "Electricity demand": 59,
+      "Oil displacement Mbd": 563,
+      "Oil displacement, million lge": 563
+    },
+    "positions": 16436,
+    "published": "2025-07-25",
+    "regions": 63,
+    "sha256": "309c6342bb730d1b565553b6f57f6ef7a5f436d164af81dbcc6a2dc8ab35699d",
+    "version": "1.2",
+    "years": {
+      "2010": 400,
+      "2011": 502,
+      "2012": 646,
+      "2013": 707,
+      "2014": 778,
+      "2015": 935,
+      "2016": 984,
+      "2017": 1032,
+      "2018": 1094,
+      "2019": 1154,
+      "2020": 1485,
+      "2021": 1576,
+      "2022": 1569,
+      "2023": 1597,
+      "2024": 1631,
+      "2030": 346
+    },
+    "zeros": 0
+  }
+}
