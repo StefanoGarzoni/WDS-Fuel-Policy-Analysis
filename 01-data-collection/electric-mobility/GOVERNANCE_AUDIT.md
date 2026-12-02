@@ -116,3 +116,5 @@ MIMIT charging P01–P07 closed (selected scope): 15 snapshots, 4,188 facts, exa
 Eurostat electricity P01–P07 closed (selected scope), 927,768 source positions including historical vintages. [Certificate](electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Two independent additive replays, real SQL, releases PASS; integrated build still pending.
 
 ACI turnover P01–P07 closed in selected scope: 93,031 facts, 49 snapshots, real SQL exact twice and zero repeat inserts. [Certificate](aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Full stock reload and integrated build separate.
+
+Eurostat Charging P01–P07 closed (selected scope): 596,808 added, 601,078 total, seven snapshots. Real SQL exact twice, zero repeat inserts, three rollbacks, 30,801 regional comparisons PASS; [certificate](eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md). Integrated build pending.

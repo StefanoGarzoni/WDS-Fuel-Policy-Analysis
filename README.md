@@ -60,3 +60,5 @@ MIMIT public charging costs [post-S09 closure](01-data-collection/electric-mobil
 Eurostat electricity [post-S09 closure](01-data-collection/electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md): 927,768 source positions, 381,537 numeric; category integration pending.
 
 ACI turnover [post-S09 closure](01-data-collection/electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md): 93,031 typed additions, 25 complete monthly series; integrated build pending.
+
+Eurostat Charging [post-S09 closure](01-data-collection/electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md): 596,808 regional additions, national scope unchanged; integrated build pending.

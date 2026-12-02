@@ -171,3 +171,5 @@ ACI C3-GAP-12/13/23 selected disposition: certified turnover addition; December 
 Eurostat Charging EC-07/09: national 19/28 focus totals, source limits retained. [Post-S09 review](../eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md) targets official refresh and separate regional scope; GISCO fine-grid deferred with rationale.
 
 Eurostat Charging EC-07/09: national refresh unchanged; five regional cubes recovered, travel-time 404 and non-focus scope deferred. Native geography/flagged gaps preserved; no national backfill. [Candidate](../eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md).
+
+Eurostat Charging EC-07/09 selected disposition: S09 additive regional scope certified; nine national gaps and EV stock 2011 retained; travel-time deferred. [Certificate](../eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md).

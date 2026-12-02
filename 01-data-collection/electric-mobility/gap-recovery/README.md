@@ -116,3 +116,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **Eurostat Charging P01 complete:** [review](../eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). Nine missing target country-years, preserve original definitions; regional charging and stock sources selected, owner acquisition pending.
 
 **Eurostat Charging P05 candidate:** [regional recovery](../eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md). 596,808 native additions / 322,790 numeric, five source cubes; national unchanged; two exact replays and independent original census PASS. One cumulative SQL gate and private publication pending.
+
+**Eurostat Charging P07 closed:** [certificate](../eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md). 596,808 additional cells, 601,078 combined; nine national country-years remain missing. Next IEA Global EV Trends. B01–B06 pending.

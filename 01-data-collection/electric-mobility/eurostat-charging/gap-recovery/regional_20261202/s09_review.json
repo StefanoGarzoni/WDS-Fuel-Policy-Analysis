@@ -1,0 +1,36 @@
+{
+  "status": "S09_SELECTED_REGIONAL_SCOPE_VERIFIED",
+  "baseline": "6dce5a0464c1f8642404c4c6a7a18dec07f0f117",
+  "reviewed_commit": "a6f5f347f4fec793b3a987e42b7aa705b634c839",
+  "remote_text_sha256_verified": {
+    "candidate_manifest.json": "f75617a5b992212ab4d5c1f65a8c70ce817d83cc4697763ab782ce0ec0f3ee0a",
+    "regional_qa.json": "0bc463cabeac828bf6a03574b7a99a5119e0768a81897068b18d5d17e05483e1",
+    "regional_snapshots.csv": "f56d3e46888ef8d7f55656f13f346d631d9c8465fed864e22c764c451bd3a132",
+    "sql_evidence.json": "864376b0cb2186fddf1f72b630dd20965c622e6c70b080e2148a938b2bca4c42",
+    "run_regional_sql.py": "9a523dcd793b26500572e92566e174def44e146a5515b46f0f072d1888b3a249",
+    "064_eurostat_regional_transport.sql": "a587aa4a481ff53cb5b312ba95f4e22ced4ef12c8301b5dabfc261c7e15b318d"
+  },
+  "release_assets": [
+    {
+      "id": 823352975,
+      "bytes": 1571898,
+      "sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964"
+    },
+    {
+      "id": 823352976,
+      "bytes": 4771030,
+      "sha256": "6a705f5e93b04a88334dc06e6813f58b68beed30c9cf86aa2896b07ebf3e4669"
+    }
+  ],
+  "owner_fresh_retrieval": true,
+  "owner_real_sql": true,
+  "second_pass_inserts": 0,
+  "negative_rollbacks": 3,
+  "regional_positions": 596808,
+  "combined_positions": 601078,
+  "reviewer_repeat_sql": false,
+  "reviewer_second_binary_download": false,
+  "owner_evidence_zip_reported_sha256": "ac89e2f9f263aa07add8b3452192609444ed9df1991c949d990bd461d7f0c033",
+  "owner_evidence_zip_independently_received": false,
+  "integrated_build_restore": false
+}

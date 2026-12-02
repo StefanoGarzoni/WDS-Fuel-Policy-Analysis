@@ -173,3 +173,7 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 | [062](schema/062_aci_turnover.sql) / [063](schema/063_aci_turnover_views.sql) | ACI turnover source-native rows and typed count facts; **S09; actual SQL passed**. [Scope](../electric-mobility/aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). Existing 037/038 unchanged. |
 
 | [062](schema/062_aci_turnover.sql) / [063](schema/063_aci_turnover_views.sql) | **S09 verified**: 93,031 typed counts, 28,197 native rows, 49 snapshots; [certificate](../electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Existing 037/038 unchanged. |
+
+## Eurostat regional transport — DDL 064 (2026-12-02)
+
+[064](schema/064_eurostat_regional_transport.sql) adds native regional transport fact and charging/vehicle-stock numeric views; 042 unchanged. S09 596,808 additions, seven total snapshots, 601,078 combined cells; real SQL PASS. [Certificate](../electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md). No persistent deployment.

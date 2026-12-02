@@ -36,3 +36,5 @@
 - 28 inconsistent decompositions, fractional counts and missing positions remain explicit; exclude affected additive analyses until independently resolved. No imputation of absent values or inferred precision.
 - Eurostat may use EAFO imputation; cross-provider comparisons are not proof of independent agreement. No pre-2019 national source history or verified first-publication dates. Not a forecasting-time availability guarantee.
 - SQL evidence is owner-executed on disposable SQL Server, reviewed independently but not rerun on a second server. Cross-source values came from frozen certified Motus-E evidence, not a full simultaneous load. No permanent database deployment. Regional experimental statistics are outside this national scope.
+
+**Additive regional scope:** [post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md), 596,808 new positions, 064 certified. The original national scope above remains unchanged.

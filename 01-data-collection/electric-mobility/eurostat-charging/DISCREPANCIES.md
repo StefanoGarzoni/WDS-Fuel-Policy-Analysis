@@ -20,3 +20,5 @@ The official [methodology](https://ec.europa.eu/eurostat/cache/metadata/en/road_
 EC-07/09 post-S09: nine focus country-year gaps across IT/DE/FR/ES, both original cubes agree on available total series. Preserve existing source residuals/flags; bounded refresh and regional experimental charging/vehicle-stock acquisition pending, not equivalent national fill. [Review](gap-recovery/POST_S09_REVIEW_20261202.md).
 
 EC-07/09 post-S09 acquisition: both national refreshes byte-identical; nine missing country-years retained. Five territorial cubes recovered; seven request 404s include successful EV alias fallback and shared metadata coverage. Travel-time table historically limited to BE/NL/SK 2021, deferred. Preserve NUTS vintage, nested geography and flags; no national substitution. [Candidate evidence](gap-recovery/REGIONAL_CANDIDATE_20261202.md).
+
+EC-07/09 disposition: selected regional addition S09 verified; nine missing national country-years and EV stock 2011 axis gap retained, travel-time deferred. No new national correction. [Certificate](gap-recovery/CERTIFICATION_POST_S09.md).
