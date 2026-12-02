@@ -876,3 +876,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## Eurostat Charging post-S09 design review — 2026-12-02
 
 [Scope and acquisition](../electric-mobility/eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). Preserve 042 national grain. Prospective separate native regional charging and stock facts (NUTS code/version, access, class, vehicle category, unit and time as present). Determine exact schema and source registry only after payload audit. Do not blend geographic levels or source vintages. No DDL changes yet.
+
+## Eurostat regional transport P05 candidate — 2026-12-02
+
+[Candidate](../electric-mobility/eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md). Proposed additive 064 native regional fact with source/snapshot/dataset/index and distinct native key; access, power and vehicle axes remain separate, absent axes explicitly empty, original flags and nullable decimal(38,12). Five new snapshots; 596,808 positions; 163,452 charging and 159,338 stock numeric view rows expected. 042 unchanged. No actual schema change on main yet; real SQL and S09 pending.

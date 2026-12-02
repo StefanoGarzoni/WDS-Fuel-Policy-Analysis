@@ -114,3 +114,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **ACI P07 closed:** [certificate](../aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). 93,031 additional facts; 25 × 322 months, no Auto-Trend gaps. Early PRA and vintage limits retained. Next Eurostat Charging.
 
 **Eurostat Charging P01 complete:** [review](../eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). Nine missing target country-years, preserve original definitions; regional charging and stock sources selected, owner acquisition pending.
+
+**Eurostat Charging P05 candidate:** [regional recovery](../eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md). 596,808 native additions / 322,790 numeric, five source cubes; national unchanged; two exact replays and independent original census PASS. One cumulative SQL gate and private publication pending.

@@ -89,3 +89,5 @@ ACI turnover S06 candidate: after certification apply 062/063 and load two addit
 ACI turnover additive S09: apply 062/063 and load three canonical exports from [Release manifest](../electric-mobility/aci-fleet/gap-recovery/final_20261202/release_evidence.json); two source IDs, 49 snapshots, 28,197 native rows, 93,031 typed counts. Preserve vintage and baseline stock; see [certificate](../electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). B01–B06 separate.
 
 Eurostat Charging post-S09: [national and regional review](../electric-mobility/eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). 042 frozen, new sources pending; integrate distinct regional grains only after actual SQL certification. B01–B06 separate.
+
+Eurostat Charging regional P05 candidate: [evidence](../electric-mobility/eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md). After real SQL certification, load five original snapshots and 596,808 additive native cells using proposed 064; retain national 042. Candidate release publication pending; no integrated B01–B06 claim.

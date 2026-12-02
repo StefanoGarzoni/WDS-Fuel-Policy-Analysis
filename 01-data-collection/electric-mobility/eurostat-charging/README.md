@@ -33,3 +33,5 @@ Source: Eurostat, acquired 2026-11-29. Normalized data and QA are project transf
 Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.
 
 **Post-S09 P01–P04:** [coverage audit and consolidated acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). 4,270 physical positions, no duplicates; 19/28 focus country-year point totals. Target one national refresh and regional charging/stock complementary sources; no national backfill or new S09 yet.
+
+**Post-S09 P05 candidate:** [regional recovery](gap-recovery/REGIONAL_CANDIDATE_20261202.md). National refresh unchanged; five original regional cubes, 596,808 physical cells / 322,790 numeric; two deterministic replays and independent reverse-index verification PASS. Candidate real SQL and private archive publication pending; 042 unchanged.

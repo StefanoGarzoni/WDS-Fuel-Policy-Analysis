@@ -106,3 +106,5 @@ All ten datasets now have S09 for defined source scopes. Begin systematic gap re
 **ACI P07 closed:** [certificate](aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). 93,031 typed additions, 294,195 native cells, complete Auto-Trend series; stock unchanged. Next Eurostat Charging.
 
 **Eurostat Charging P01–P04:** [review](eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). National baseline unchanged; targeted national refresh and regional charging/vehicle-stock acquisition in one batch.
+
+**Eurostat Charging P05:** [regional candidate](eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md), 596,808 new native positions, 322,790 numeric; national baseline unchanged. Real SQL and publication pending.
