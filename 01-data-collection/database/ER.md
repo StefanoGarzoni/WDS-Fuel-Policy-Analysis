@@ -900,3 +900,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## IEA affordability supplementary additive S09 — 2026-12-02
 
 066 certified: snapshot registry → iea_affordability_supplement_documents → iea_affordability_supplement_cells (PK source/snapshot/locator); 20 documents, 985 cells; five views incl. 624 shared 065 references. 043/045/065 unchanged. [Certificate](../electric-mobility/vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md).
+
+## Final three category 3 P05 candidate (2026-12-02)
+
+[Review](../electric-mobility/gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). Existing tables support new Ember vintages, EAFO workbook/CSV and UNRAE observations; proposed 067 native UNRAE November token table references report snapshots, with page/line/bbox and no analytical aggregation. SQL pending.

@@ -37,3 +37,5 @@ From this directory: `python normalize_eafo.py --archives <R1.zip> <R2.zip> --ou
 **Current certified scope (2026-11-30):** original 11,583 + R3 extension 5,841 + residual 136 = 17,560 physical positions; 483 documents, 449 snapshots. [Residual S09](gap-recovery/CERTIFICATION_RESIDUAL.md) · [Recovery disposition](gap-recovery/RECOVERY_DISPOSITION_20261130.md). No additional schema change. Remaining source acquisition and offline extraction limits explicit.
 
 **Post-S09 combined review:** [plan](../gap-recovery/FINAL_THREE_REVIEW_20261202.md). HDV workbook, fresh focus routes and bounded R4 continuation staged; existing 17,560 positions unchanged.
+
+**Post-S09 P05 candidate:** [review](../gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). November 2025 HDV workbook and French AC vintage, 177 new positions and 217 reused. 11 HTTP404, 38 deferred routes; SQL pending.

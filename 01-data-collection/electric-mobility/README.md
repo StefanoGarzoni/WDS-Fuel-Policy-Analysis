@@ -126,3 +126,5 @@ IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CAN
 **IEA Vehicle Affordability P07 closed:** [certificate](vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md), 985 new positions and 624 shared references; 066 certified. Next Ember.
 
 **Final three combined recovery:** [review](gap-recovery/FINAL_THREE_REVIEW_20261202.md). Ember, EAFO and UNRAE staged together; seven of ten post-S09 reviews closed, remaining three not yet certified.
+
+**Final three P05 candidate:** [review](gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). Ember 93,625, EAFO 17,737, UNRAE 65,720 expected physical rows; one cumulative SQL and P07 pending.

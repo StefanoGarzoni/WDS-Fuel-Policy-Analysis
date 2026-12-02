@@ -134,3 +134,5 @@ Vehicle Affordability P01–P05 selected candidate: [review](../vehicle-affordab
 **IEA Vehicle Affordability P07 closed:** [certificate](../vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md), 985 additive positions, 20 snapshots, 624 shared 065 references. Joint 043/045/065/066 real SQL PASS. Next Ember; B01–B06 pending.
 
 **Final three combined P01–P04:** [review](FINAL_THREE_REVIEW_20261202.md). Ember/EAFO/UNRAE one acquisition batch, material residual selection and one combined owner SQL invocation. Existing certified scope unchanged.
+
+**Final three P05 candidate:** [cumulative review](FINAL_THREE_CANDIDATE_20261202.md), 48,023 additional structured positions and 10,879 separate native UNRAE tokens. One real SQL gate pending; prior certificates unchanged.

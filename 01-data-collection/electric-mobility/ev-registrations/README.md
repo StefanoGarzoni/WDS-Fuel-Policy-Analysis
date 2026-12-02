@@ -32,3 +32,5 @@ From repository root, `python 01-data-collection/electric-mobility/ev-registrati
 **Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 1/1 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 **Post-S09 combined review:** [plan](../gap-recovery/FINAL_THREE_REVIEW_20261202.md). Full refresh and exact native-key revision comparison staged; existing 47,075 rows unchanged.
+
+**Post-S09 P05 candidate:** [review](../gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). 46,550 new rows; Brazil scope changed, 655 removed keys in new vintage retained in previous one. Italy November 2026 added. SQL pending.

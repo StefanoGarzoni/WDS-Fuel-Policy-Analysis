@@ -85,3 +85,5 @@ Source ID `ELECTRIC_MOBILITY__ITALY_REGISTRATIONS`; existing `wds.data_sources` 
 **R16 additive S09 — current certified scope:** [Credit demographics and monthly series](gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md) · [Frozen contract](gap-recovery/recovery_20261130/r16_contract.json). 794 positions, 44 pages, five existing snapshots; 177 native, 617 visual. 103/104 reconciliations conform; one original 97.3% price-share sum retained. Verified 64,169 domestic + 255 comparative = 64,424 / 229. [Certificate](gap-recovery/CERTIFICATION_R16.md). 127 credit pages selected, 42 context, 72 residual at R16 freeze. R17A separate candidate; no new DDL.
 
 **Post-S09 combined review:** [plan](../gap-recovery/FINAL_THREE_REVIEW_20261202.md). November 2026 official attachments, credit review queue and full baseline census staged; R16 remains authoritative (64,424), R17A not certified.
+
+**Post-S09 P05 candidate:** [review](../gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). November 2026: 1,296 structured cells and 10,879 separate native tokens, proposed 067. Four share anomalies flagged; real SQL pending.
