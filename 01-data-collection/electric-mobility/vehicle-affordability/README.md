@@ -50,3 +50,5 @@ Global EV Trends supplementary 065 joint SQL regression confirms all existing af
 **Post-S09 P01–P04 staged:** [review](gap-recovery/POST_S09_REVIEW_20261202.md). Targeted 2020 and focus-country gaps, TCO/payback, model and operating-cost evidence, official 2026 corrigenda; existing 043/045/065 unchanged.
 
 **Current post-S09 P05 candidate:** [cumulative review](gap-recovery/CUMULATIVE_CANDIDATE_20261202.md), 985 new source-native positions, 20 snapshots, 624 shared 065 references. Four focus-country TCO pairs, selected 2020/2021 report claims, 2026 corrigendum evidence. No MSRP imputation; real SQL and P07 pending.
+
+**Current post-S09 status: P07 closed (selected scope).** [Certificate](gap-recovery/CERTIFICATION_POST_S09.md). 985 additive positions, 51,125 physically stored affordability positions, 624 shared references, 20 new snapshots, 066 certified. Earlier candidate statuses historical.

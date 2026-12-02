@@ -19,3 +19,5 @@ Open recovery issues AFF-03–08 remain scientifically relevant; no complete 197
 AFF-03–08 post-S09 review: [selected acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Preserve missing MSRP keys and separate TCO and modelled savings; investigate official 2026 corrigenda. No new certification.
 
 AFF-03–08 selected candidate: 2020/IT/FR/ES native MSRP gaps remain; TCO chart duplicate Slovakia, absent Estonia, no reassignment; eight corrected operating-cost labels retained alongside originals, signed plotting placeholders flagged. [Review](gap-recovery/CUMULATIVE_CANDIDATE_20261202.md).
+
+AFF-03–08 selected recovery closed: MSRP gaps remain, TCO duplicate Slovakia/missing Estonia preserved, original/corrected operating-cost pairs and native chart scope retained. [Certificate](gap-recovery/CERTIFICATION_POST_S09.md).

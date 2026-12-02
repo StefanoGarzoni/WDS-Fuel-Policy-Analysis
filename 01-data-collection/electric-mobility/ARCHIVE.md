@@ -161,3 +161,5 @@ ACI turnover [Release manifest](aci-fleet/gap-recovery/final_20261202/release_ev
 Eurostat regional [Release manifest](eurostat-charging/gap-recovery/regional_20261202/release_manifest.json): assets 823352975 and 823352976, both server digest/size and owner fresh retrieval verified. Six remote text SHA-256 checks PASS; canonical proof in Git, no independently received outer evidence ZIP. [Review](eurostat-charging/gap-recovery/regional_20261202/s09_review.json).
 
 IEA Trends supplement [Release manifest](global-ev-trends/gap-recovery/supplement_20261202/release_manifest.json): assets 823857777, 823857768, 823857764; all server digest/size and owner fresh retrieval verified. Nine text SHA-256 pins match. [Review](global-ev-trends/gap-recovery/supplement_20261202/s09_review.json).
+
+IEA Affordability supplement [Release manifest](vehicle-affordability/gap-recovery/supplement_20261202/release_manifest.json): assets 823975700 and 823975699, server sizes/digests and owner fresh retrieval verified. Nine text SHA-256 pins match. [Review](vehicle-affordability/gap-recovery/supplement_20261202/s09_review.json).

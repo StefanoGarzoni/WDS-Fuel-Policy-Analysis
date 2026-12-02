@@ -120,3 +120,5 @@ ACI turnover P01–P07 closed in selected scope: 93,031 facts, 49 snapshots, rea
 Eurostat Charging P01–P07 closed (selected scope): 596,808 added, 601,078 total, seven snapshots. Real SQL exact twice, zero repeat inserts, three rollbacks, 30,801 regional comparisons PASS; [certificate](eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md). Integrated build pending.
 
 IEA Global EV Trends P01–P07 closed for selected scope: 35,051 additive native positions, 176 snapshots, 065, real SQL exact twice with six negative rollbacks and seven old views unchanged. [Certificate](global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). Integrated restore pending.
+
+IEA Vehicle Affordability P01–P07 closed for selected scope: 985 additive native positions, 20 snapshots, 624 references, 066 real SQL exact twice, six rollbacks and 12 old views unchanged. [Certificate](vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md). Integrated restore pending.

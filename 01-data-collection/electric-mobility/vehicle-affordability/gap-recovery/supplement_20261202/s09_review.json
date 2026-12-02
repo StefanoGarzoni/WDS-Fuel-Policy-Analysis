@@ -1,0 +1,42 @@
+{
+  "status": "S09_SELECTED_SUPPLEMENT_SCOPE_VERIFIED",
+  "baseline": "a7c51df615a7ce0188e41a3b8de338c2f0520ae5",
+  "reviewed_commit": "e307a890d62b46a1b65e9bf126386839d35cb18a",
+  "remote_text_sha256_verified": {
+    "candidate_manifest.json": "6228a4e0057853d63e166824dcbf702f83fc0780fa960f0ff4661f9eca682f44",
+    "sql_evidence.json": "7f940e525e70ed143e3f61e890243780917c868dd3b89c4af69af48ac135a50e",
+    "normalize_affordability_supplement.py": "7c655a1a5f14c4fa7b542ae8defc2812cf9f34282b17b8846214bf503cde7822",
+    "run_affordability_supplement_sql.py": "1470f589dd0a6a73baabf92430ea49b800d427b5654e8719c11ef913e57d6226",
+    "066_iea_affordability_supplement.sql": "163a5bbebb1d6f812f558d585cca96adba9a2928af02f9104d2223bb1bff47ed",
+    "verify_affordability_candidate.py": "8b15e8ed3d6ca80ec4d8923ab49a037de16c428982e5025279fec99c5d7ecd9e",
+    "reviewer_audit.json": "3721be36d267f1794885600383932f3dc6733648708022dcb050ab7ea775f8ff",
+    "aff_supp_qa.json": "a590a0e2dfeac85489a69fd00f5f5df2a9eac3eb72033b3698f82eb44eb6ccbf",
+    "aff_supp_snapshots.csv": "7420ba5b4b784a306f75f94c06d02c04684f3eca8cc21abac0995a7024a893cf"
+  },
+  "assets": [
+    {
+      "id": 823975700,
+      "bytes": 53688419,
+      "sha256": "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2"
+    },
+    {
+      "id": 823975699,
+      "bytes": 43349,
+      "sha256": "e2ba7b22d6dd2bd9f215b8ba8be63682b065d349e81e4456e619062a3cea0d28"
+    }
+  ],
+  "owner_sql": true,
+  "owner_fresh_download": true,
+  "second_pass_inserts": 0,
+  "negative_rollbacks": 6,
+  "old_views_exact": 12,
+  "new_positions": 985,
+  "total_affordability_positions": 51125,
+  "shared_references": 624,
+  "reviewer_repeat_sql": false,
+  "reviewer_second_binary_download": false,
+  "uploaded_handoff_sha256": "7498d664d77e80012107d7fc1bdd11fb9420ffd4a21cbd36f297c0840a3c1b0a",
+  "owner_evidence_zip_reported_sha256": "395b84c91b68d96cf8c85aac4327514de35163910dc5d605415aba2204bccd91",
+  "owner_evidence_zip_independently_received": false,
+  "integrated_build_restore": false
+}

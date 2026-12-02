@@ -181,3 +181,7 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 ## IEA supplementary trend 065 (2026-12-02)
 
 [065](schema/065_iea_trend_supplement.sql) certified additive: 176 new documents/snapshots, 35,051 positions, five supplementary views. 043/045 unchanged. [Certificate](../electric-mobility/global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). Persistent integrated load pending.
+
+## IEA supplementary affordability 066 (2026-12-02)
+
+[066](schema/066_iea_affordability_supplement.sql) certified additive: 20 snapshots/documents, 985 cells, five views including 624 existing 065 references. 043/045/065 unchanged. [Certificate](../electric-mobility/vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md). Persistent integration pending.
