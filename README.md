@@ -56,3 +56,5 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 Motus-E [post-S09 closure](01-data-collection/electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md): 1,849 selected positions; category-wide closure remains open.
 
 MIMIT public charging costs [post-S09 closure](01-data-collection/electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md): 4,188 positions / 15 reports; category integration pending.
+
+Eurostat electricity [post-S09 closure](01-data-collection/electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md): 927,768 source positions, 381,537 numeric; category integration pending.

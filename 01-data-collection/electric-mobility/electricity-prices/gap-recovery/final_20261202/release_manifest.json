@@ -1,0 +1,29 @@
+{
+  "tag": "electric-mobility-electricity-post-s09-20261202",
+  "assets": [
+    {
+      "asset_id": 822174129,
+      "bytes": 547554,
+      "name": "WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-electricity-post-s09-20261202/WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "remote_metadata_match": true
+    },
+    {
+      "asset_id": 822174245,
+      "bytes": 105688,
+      "name": "WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "sha256": "344c9be85a70b5cc6dec1990c6894137a7a23fdf7ed54ea19f090338d8578d4b",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-electricity-post-s09-20261202/WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "remote_metadata_match": true
+    },
+    {
+      "asset_id": 822174343,
+      "bytes": 3979620,
+      "name": "WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+      "sha256": "479273fe0ed2a4152559ce95bcb8abf1fd913406ae960ace26b99704345609e8",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-electricity-post-s09-20261202/WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+      "remote_metadata_match": true
+    }
+  ]
+}

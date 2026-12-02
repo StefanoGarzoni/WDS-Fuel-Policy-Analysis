@@ -1,0 +1,121 @@
+{
+  "status": "S09_ADDITIVE_PASS_POST_S09_CLOSED_SELECTED_SCOPE",
+  "review_date": "2026-12-02",
+  "tested_commit": "df698a4c203b458622eceab40961d37f05a18006",
+  "previous_main": "039cc61d4f89203d5d17bc368fa95573ee40716b",
+  "owner_evidence": {
+    "file": "WDS_ELECTRICITY_FINAL_20261202-132947_EVIDENCE.zip",
+    "bytes": 13453,
+    "sha256": "58c00a28305bf74ff20299ca58a6476de4de48a9e1bd09f3ff4e6c85dcc993f7",
+    "git_blob": "c86a5939dd1c91ce70a120072daedfc1a286fac0",
+    "crc_pass": true,
+    "members": [
+      {
+        "name": "additive_sql.json",
+        "bytes": 1309,
+        "sha256": "234c51d06c395bf4fa0bf6fb1e47ea6918235db8d232e09d926c0f9742e23661"
+      },
+      {
+        "name": "baseline_sql.json",
+        "bytes": 1634,
+        "sha256": "ded8473f6426787f5ee09faf68904069f5d9f571471bcc64b627d9a1af3254f1"
+      },
+      {
+        "name": "generated_sql_runner.py",
+        "bytes": 9925,
+        "sha256": "43a6d75681229a893f53447915c2fd5d901577fcec31bdb6612d3bc84d05b270"
+      },
+      {
+        "name": "historical_overlap.json",
+        "bytes": 109990,
+        "sha256": "81907f721074baeb502ec40b26c31d833a6571c9e069b9b32c55f9bcdb1a4961"
+      },
+      {
+        "name": "qa.json",
+        "bytes": 7533,
+        "sha256": "ee43d17ed949b065646def94ec6cc85593c2aa5e0bf8d814579ead54929750cf"
+      },
+      {
+        "name": "release_evidence.json",
+        "bytes": 1150,
+        "sha256": "1ff8e6b64008a97525b7b6b5407cae7d9de6520703ad219f6556a6602721318d"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "asset_id": 822174129,
+      "bytes": 547554,
+      "name": "WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-electricity-post-s09-20261202/WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "remote_metadata_match": true
+    },
+    {
+      "asset_id": 822174245,
+      "bytes": 105688,
+      "name": "WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "sha256": "344c9be85a70b5cc6dec1990c6894137a7a23fdf7ed54ea19f090338d8578d4b",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-electricity-post-s09-20261202/WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "remote_metadata_match": true
+    },
+    {
+      "asset_id": 822174343,
+      "bytes": 3979620,
+      "name": "WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+      "sha256": "479273fe0ed2a4152559ce95bcb8abf1fd913406ae960ace26b99704345609e8",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-electricity-post-s09-20261202/WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+      "remote_metadata_match": true
+    }
+  ],
+  "review": {
+    "independent_additive_replays": 2,
+    "all_five_decoded_csv_hashes_match": true,
+    "qa_exact_byte_match": true,
+    "nonhouse_overlap_exact": true,
+    "household_overlap_owner_verified": true,
+    "household_overlap_detail_counts_reconciled": true,
+    "independent_household_overlap_replay": false,
+    "independent_remote_asset_download": false,
+    "independent_real_sql_rerun": false
+  },
+  "sql": {
+    "snapshots": 6,
+    "baseline": 239085,
+    "additive": 688683,
+    "total": 927768,
+    "numeric": 381537,
+    "missing": 546231,
+    "second_inserts": 0,
+    "exact_fields_twice": true,
+    "views": {
+      "household": 7805,
+      "nonhousehold": 28309,
+      "components": 50027
+    },
+    "mase_pairs": 444,
+    "mutation_rollbacks": 6,
+    "fk_negative_checks": 3,
+    "persistent_database": false
+  },
+  "overlap": {
+    "household": {
+      "equal": 16299,
+      "absent_numeric": 9027
+    },
+    "non_household": {
+      "equal": 13608,
+      "absent_numeric": 14646,
+      "unmapped_variant": 3654
+    },
+    "different": 0,
+    "diagnostic_only": true
+  },
+  "limits": [
+    "Do not treat 927768 physical source positions as independent observations",
+    "40 Italian early modern-band gaps retained, no imputation",
+    "Historic overlap is diagnostic and not a normative mapping",
+    "Negative/zero values and flags preserved",
+    "Category-wide integrated build and backup/restore not executed"
+  ]
+}

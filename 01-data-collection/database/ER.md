@@ -841,3 +841,19 @@ Existing 001/044, 15 snapshots/reports and 4,188 facts, exact readback twice and
 ## Electricity complementary S06 — proposed extension (2026-12-02)
 
 [Candidate](../electric-mobility/electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md). 287,133 non-household semester positions and 267,750 annual component positions; separate non-household fact and shared annual component fact with source-specific consumer class/keys. Preserve 030/031 household semantics including TOT_KWH; no cross-consumer view pollution. No migration applied or reserved yet. Historic annex review and cumulative SQL pending.
+
+## Eurostat electricity final S06 candidate — 2026-12-02
+
+[Final candidate](../electric-mobility/electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). Candidate 056/057 preserve 030/031 and the original source registry; each of five added snapshots has its own source ID. All new tables have composite source-snapshot + original dimension + period keys and unique physical locator, nullable decimal and raw flags/tokens. Separate historical standard-consumer codes, no automatic mapping.
+
+| Entity | Grain | Candidate cells |
+| --- | --- | ---: |
+| electricity_nonhousehold_prices | snapshot × frequency/siec/consumption/unit/tax/currency/geo × semester | 287,133 |
+| electricity_price_components | snapshot × frequency/consumption/component/currency/geo × year; consumer class via source ID | 267,750 |
+| electricity_historical_annex | snapshot × frequency/product/consom/unit/tax/currency/geo × semester | 133,800 |
+
+New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshots 1→6, physical positions 239,085→927,768 including legacy vintages. SQL/Release pending; no deployment claim.
+
+## Eurostat electricity additive S09 — 2026-12-02
+
+056/057 verified in same disposable SQL DB as 001/030/031. Three physical fact tables: 287,133 semester non-household, 267,750 annual component, 133,800 historical; six sources/snapshots, 927,768 total cells. Exact readback twice, zero repeat inserts, views 28,309/50,027 and household 7,805, 444 MASE comparisons, six mutation rollbacks and three FK negatives. [Certificate](../electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Source catalog extended with five IDs; historic codes and modern bands remain distinct. No integrated deployment claim.

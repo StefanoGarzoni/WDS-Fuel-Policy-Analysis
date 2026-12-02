@@ -1,0 +1,93 @@
+{
+  "status": "S06_FROZEN_CUMULATIVE_SQL_PENDING",
+  "base": "039cc61d4f89203d5d17bc368fa95573ee40716b",
+  "packages": {
+    "complementary": {
+      "name": "WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "bytes": 547554,
+      "sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d"
+    },
+    "historical": {
+      "name": "WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "bytes": 105688,
+      "sha256": "344c9be85a70b5cc6dec1990c6894137a7a23fdf7ed54ea19f090338d8578d4b"
+    }
+  },
+  "history": {
+    "household": {
+      "series": 1461,
+      "cells": 58440,
+      "numeric": 25326,
+      "missing": 33114,
+      "sha256": "fffad0236f7dd3d4332b9e1739f5e4c74020cf7c769c54df27a7dc22d4f213a1"
+    },
+    "non_household": {
+      "series": 1884,
+      "cells": 75360,
+      "numeric": 31908,
+      "missing": 43452,
+      "sha256": "1e6dee4fb9a8b8733e88dacdac56183bff0acf8311da2808ed44e2bea6cd4f39"
+    }
+  },
+  "historical_nonhouse_diagnostic": {
+    "equal": 13608,
+    "absent_numeric": 14646,
+    "unmapped_variant": 3654,
+    "different": 0,
+    "scope": "suffix-0 historical standard-consumer correspondence only, not a normative mapping or coalescing rule"
+  },
+  "historical_household_diagnostic": "Owner runner computes against pinned household raw; not independently executed in this checkpoint",
+  "new_cells": 688683,
+  "new_numeric": 297612,
+  "new_missing": 391071,
+  "total_cells": 927768,
+  "total_numeric": 381537,
+  "total_missing": 546231,
+  "offline": {
+    "replays": 2,
+    "reverse_locator_checks": 688683,
+    "source_hash_negatives": 5,
+    "compile": true,
+    "baseline_patch_anchors": [
+      1,
+      1
+    ],
+    "sql_executed": false
+  },
+  "csv_sha256": {
+    "household": "6b45cfd786461378c903f0a836923a6fe274ffb58c50637e0eac53c3f23912f3",
+    "non_household": "4a2be74b69ffd31a27f29630771f38b606aa881246d66bf55453651563622331",
+    "nrg_pc_204_c": "8db7ef82c74075441b49ce7fa8347d8e2128594c03c0a8ca8047fca523ba0f96",
+    "nrg_pc_205": "2255f583090561d592726d2f11cbbe79ec19be010410f7e7a499928e08e28b68",
+    "nrg_pc_205_c": "5f0b24ca3beee43485a8bbbabfa9504da2bd40e94d623a2b281babdba97e3baf"
+  },
+  "expected_sql": {
+    "household": 239085,
+    "nonhousehold": 287133,
+    "components": 267750,
+    "historical": 133800,
+    "snapshots": 6,
+    "views": {
+      "household": 7805,
+      "nonhousehold": 28309,
+      "components": 50027
+    },
+    "mase_pairs": 444,
+    "repeat_inserts": 0
+  },
+  "artifacts": {
+    "runner": {
+      "git_blob": "71432bb59739a5d2632a05e3f6f3b316d5ff6a8f",
+      "sha256": "454fd0f3bcd5bf32005e328657c85adc51e3f1c97bc108c5afa999dc10462ab4"
+    },
+    "ddl056": {
+      "git_blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920",
+      "sha256": "cea754311d480c6a247ca8f216260b32c9276cdf836c49803d2aa1a2d9da3395"
+    },
+    "ddl057": {
+      "git_blob": "583cff4dbe2aaf2aa4c661bdc0fd59b9e395cafc",
+      "sha256": "568cade0f2ebcec07c712d0062d9caa87a0fa9d89f75f04a4c05264047031eff"
+    }
+  },
+  "publication": "owner final runner publishes two pinned source packages and deterministic normalized archive after real SQL PASS; no release claimed yet"
+}

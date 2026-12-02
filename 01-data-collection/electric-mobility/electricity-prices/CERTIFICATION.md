@@ -37,3 +37,7 @@
 The [official methodology](https://ec.europa.eu/eurostat/cache/metadata/en/nrg_prc_e_sims.htm) distinguishes historical standard consumers and modern consumption bands. The [October 2026 navigation note](https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_NRG_20260917.pdf) lists `nrg_pc_204` in the new tree, not the previous historic code; exact equality to legacy annexes was not independently checked. No fabricated 1970–1984 values. Geography aggregates, currencies, tax basis, negative observations and flags remain source-defined. The MASE join is retrospective and does not establish historical publication availability. No persistent database or new hosted CI execution.
 
 Canonical [030](../../database/schema/030_electricity_prices.sql) and [031](../../database/schema/031_electricity_prices_view.sql) are byte-identical copies of the tested local DDL, retained in place for reproducibility. The owner proof is immutable; its pending-review stage describes the execution date, not the current certification status. New snapshots require separate acquisition, diff and recertification.
+
+## Additive certificate — 2026-12-02
+
+[Post-S09 closure](gap-recovery/CERTIFICATION_POST_S09.md), 927,768 physical positions / six snapshots. Original certificate remains immutable in scope; additive proof and Release manifest linked separately.

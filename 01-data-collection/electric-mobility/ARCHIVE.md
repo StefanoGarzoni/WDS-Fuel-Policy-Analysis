@@ -151,3 +151,7 @@ Three new originals: [Release asset evidence](motus-e-charging/gap-recovery/post
 ## MIMIT October source and evidence — 2026-12-02
 
 [Original Release evidence](public-charging-costs/gap-recovery/october_20261202/release_evidence.json) and [SQL evidence ZIP](public-charging-costs/gap-recovery/october_20261202/WDS_MIMIT_OCT_20261202-082136_EVIDENCE.zip) retained; remote original digest and all eight local evidence member pins verified. [Review](public-charging-costs/gap-recovery/october_20261202/s09_review.json).
+
+## Eurostat electricity additive preservation — 2026-12-02
+
+[Release manifest](electricity-prices/gap-recovery/final_20261202/release_manifest.json): two original packages and one normalized archive, all remote digests verified. Exact [owner evidence ZIP](electricity-prices/gap-recovery/final_20261202/WDS_ELECTRICITY_FINAL_20261202-132947_EVIDENCE.zip) and [review](electricity-prices/gap-recovery/final_20261202/s09_review.json) retained in Git. Baseline original unchanged.
