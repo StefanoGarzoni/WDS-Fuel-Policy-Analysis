@@ -7,7 +7,7 @@
 | 1 | [EAFO](../charging-infrastructure/README.md) | 25 CSV links with repeated 404; source-native chart endpoints; EU aggregate configurations; HDV and other unresolved exports. |
 | 2 | [UNRAE](../italy-registrations/README.md) | 21 legacy hints, nine missing months, 25 unknown contributor dates; all 229 archived PDF identities contribute selected data; 72 residual credit pages at R16 freeze, other Book contents and full baseline replay open. |
 | 3 | [Motus-E](../motus-e-charging/README.md) | P07 closed for selected scope; 1,849 facts, territorial/paid/404 limits retained. |
-| 4 | [MIMIT charging](../public-charging-costs/README.md) | 36 intermediate raster price charts, four raster cost charts, earlier/unindexed reports, official machine-readable data. |
+| 4 | [MIMIT charging](../public-charging-costs/README.md) | P07 closed; 40 repeated vintages deferred, October certified, source limits retained. |
 | 5 | [Eurostat electricity](../electricity-prices/README.md) | Historical annex reconciliation and non-equivalent tariff definitions. |
 | 6 | [ACI](../aci-fleet/README.md) | Missing PRA 1970/1972–74/1976–77, unprocessed stock material and historical definitions. |
 | 7 | [Eurostat charging](../eurostat-charging/README.md) | Missing national observations and separate regional sources; no invented zero values. |
@@ -17,7 +17,7 @@
 
 For each dataset: inspect existing discrepancy/coverage evidence; acquire exact originals or document exhausted official/archive routes; retain original bytes and distinguish new vintages; profile and reconcile; use existing canonical tables wherever compatible; test additions and regressions against old certified scope; publish code, originals, outputs and proof in the dataset folder or indexed Releases; update parent/child docs, ER and source catalog together. No paid/restricted-source bypass and no imputation of missing source observations. Repeat S09 only for newly verified scopes. Closure requires full artifact/replay audit and integrated database build, backup and independently restored instance.
 
-Next: MIMIT charging costs; finish high-value UNRAE gaps and residual EAFO disposition in bounded rounds. [Mandatory post-S09 protocol](../../POST_S09_RECOVERY.md). No category 4 work before completion of the recovery and integration gates.
+Next: Eurostat household electricity prices; finish high-value UNRAE gaps and residual EAFO disposition in bounded rounds. [Mandatory post-S09 protocol](../../POST_S09_RECOVERY.md). No category 4 work before completion of the recovery and integration gates.
 
 ## Current recovery checkpoint — 2026-11-30
 
@@ -96,3 +96,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **MIMIT P01–P05:** [review](../public-charging-costs/gap-recovery/POST_S09_REVIEW_20261201.md). 4,143 physical positions, no duplicates or internal gaps; 32 complete 23-month series. Bounded fresh acquisition and conditional final SQL pending. Defer 40 additional raster vintages; no new data yet.
 
 **MIMIT October P05:** [selected recovery](../public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). New October report, 45 positions; two exact local replays PASS. Expected 4,188 / 15; single cumulative real SQL and original archive publication pending.
+
+**MIMIT P07 closed:** [certificate](../public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). 4,188 facts / 15 reports; 32 complete 24-month series. 40 repeated vintages deferred; November and historic access limits retained. Next Eurostat electricity prices.

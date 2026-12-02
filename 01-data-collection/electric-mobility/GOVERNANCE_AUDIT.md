@@ -110,3 +110,5 @@ Reviewed Category 1 recovery documentation and 13 source discrepancy ledgers; Ca
 64,424 / 229; owner real SQL, independent remote review, original input replay and owner double canonical replay PASS. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R16.md). No new DDL; R17A separate candidate. Integrated build pending.
 
 Motus-E post-S09 selected recovery closed: 1,849 / 329, 192 additions, original Release verified, two independent replays and real SQL PASS. [Review](motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md); category-wide build/restore still open.
+
+MIMIT charging P01–P07 closed (selected scope): 15 snapshots, 4,188 facts, exact baseline and October replay, real SQL PASS. [Certificate](public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Category build/restore still open.

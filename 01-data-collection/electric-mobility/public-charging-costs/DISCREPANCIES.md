@@ -18,3 +18,5 @@ Category recovery: complete the outstanding raster scope, seek primary structure
 MIMIT-04/05 post-S09 disposition: 40 series, no internal calendar gaps, 32 complete 23-month target series, six complete exact mean-price series, 477 repeat groups (324 differing values; vintages/methods retained), no exact mean-price conflicts. Defer redundant raster vintages; originals preserved. [Audit and final conditional gate](gap-recovery/POST_S09_REVIEW_20261201.md).
 
 MIMIT-01/02 bounded refresh: October 2026 original recovered; five old live URLs and both November probes still 404. Prior archived captures retained; absence of indexed November is not proof of no publication. MIMIT-04/05 October-only selection: 45 physical positions, repeated historic vintages deferred; [candidate](gap-recovery/OCTOBER_CANDIDATE_20261201.md). SQL pending.
+
+MIMIT-01/02/04/05 post-S09 selected disposition: October added; November and five archived URLs 404, 40 repeated raster vintages deferred, approximate values and provenance flags retained. [Certificate](gap-recovery/CERTIFICATION_POST_S09.md). No further marginal search intended.

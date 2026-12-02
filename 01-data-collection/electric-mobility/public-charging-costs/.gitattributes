@@ -11,3 +11,5 @@
 "/replay/history/handoffs/WDS_MIMIT_CHARGING_S06_SQL_HANDOFF.zip" -text -filter -working-tree-encoding
 
 /gap-recovery/WDS_MIMIT_OCTOBER_SQL_HANDOFF.zip -text -filter -working-tree-encoding
+
+/gap-recovery/october_20261202/** -text -filter -working-tree-encoding

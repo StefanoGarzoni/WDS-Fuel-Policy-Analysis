@@ -147,3 +147,7 @@ Three existing private credit archives verified by SHA-256/CRC; six exact PDF id
 ## Motus-E post-S09 preservation — 2026-12-01
 
 Three new originals: [Release asset evidence](motus-e-charging/gap-recovery/post_s09_20261201/release_evidence.json); remote digest and local regenerated archive agree. Twenty originals reused. All eight owner evidence ZIP members retained exactly as separate Git files, with [pins](motus-e-charging/gap-recovery/post_s09_20261201/s09_review.json); no duplicate ZIP container required. [Certificate](motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md).
+
+## MIMIT October source and evidence — 2026-12-02
+
+[Original Release evidence](public-charging-costs/gap-recovery/october_20261202/release_evidence.json) and [SQL evidence ZIP](public-charging-costs/gap-recovery/october_20261202/WDS_MIMIT_OCT_20261202-082136_EVIDENCE.zip) retained; remote original digest and all eight local evidence member pins verified. [Review](public-charging-costs/gap-recovery/october_20261202/s09_review.json).

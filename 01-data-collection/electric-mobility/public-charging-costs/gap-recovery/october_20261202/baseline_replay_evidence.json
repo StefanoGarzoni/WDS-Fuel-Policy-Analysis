@@ -1,0 +1,10 @@
+{
+  "exact": true,
+  "exports": {
+    "mimit_observations.csv": "7b940bcf8bb517ecfe0ab794ddcdf86e400346cd42e2069a6d5f13d6f868a1a7",
+    "mimit_report_metadata.csv": "ebba849cb22846cb76d8aa320f2d6468e7e0b0a6b1c5fd35940991466811ce24",
+    "mimit_snapshots.csv": "ef6e585a614cd5ee0aac09b5d855a6ea5cfec2d107de02d4d20435ebed88e253",
+    "qa_summary.json": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5",
+    "source_inventory.json": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68"
+  }
+}

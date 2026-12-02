@@ -73,3 +73,5 @@ Motus-E post-S09 P05: 192 selected additions, expected 1,849 observations / 329 
 Motus-E post-S09 S09: include additive [facts, documents and snapshots](../electric-mobility/motus-e-charging/gap-recovery/post_s09_20261201/candidate/) on top of frozen baseline; cumulative counts 1,849 / 241 / 329, native 1,207. [Certificate and replay](../electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). Existing DDL 001/039/041. Do not treat dataset SQL as B01–B06 proof.
 
 MIMIT October P05 candidate: after S09 include the one new source/report and 45 October observations on frozen baseline (4,188 facts / 15 reports/snapshots). [Replay and SQL gate](../electric-mobility/public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). No new DDL; do not load candidate as certified before final review.
+
+MIMIT October S09: load the three additive [exports](../electric-mobility/public-charging-costs/gap-recovery/october_20261202/october/) on frozen baseline (15/15/4188 cumulative); existing 001/044. [Certificate and replay](../electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 distinct.

@@ -1,0 +1,112 @@
+{
+  "status": "S09_ADDITIVE_PASS_POST_S09_CLOSED_SELECTED_SCOPE",
+  "review_date": "2026-12-02",
+  "tested_candidate": "93afaaaf789f59541c3f856790f89aae8bbbe0ed",
+  "integration_base": "bcd05733f2f952ec5e7cf042e1b8675a831b19f4",
+  "owner_evidence": {
+    "file": "WDS_MIMIT_OCT_20261202-082136_EVIDENCE.zip",
+    "bytes": 13210,
+    "sha256": "847780e126d1500325de1e26bcf6677393f988d8b38e1941e76910ba5e4de108",
+    "git_blob": "8a92d5afc4f1f083e6ae40fc427baf1952f5f5a3",
+    "crc_pass": true,
+    "members": [
+      {
+        "path": "baseline_replay_evidence.json",
+        "git_blob": "aebd63970e3d30cb47ca15ba2d59d19dd2be71e1",
+        "sha256": "51ae34f93aee95b38ef8d6e7d4dbeef84ac694e8b0b61c9235e204c7f0d86879",
+        "bytes": 521
+      },
+      {
+        "path": "generated_sql_runner.py",
+        "git_blob": "88156a2d966d1fad9b31fe33efbd91986ca6d1e7",
+        "sha256": "a1f8a6a7cd88a38c1807dfa0c78e53c24b8de08321c38ac6c4057c5f0e2697c8",
+        "bytes": 17305
+      },
+      {
+        "path": "october/october_observations.csv",
+        "git_blob": "ae1f7dbd0039cbc720eaea9237ffe06f79ce86b9",
+        "sha256": "8304325b33741887bb499bead472aa89f30278b04870fd59e6ab455292ed3b8e",
+        "bytes": 17664
+      },
+      {
+        "path": "october/october_qa.json",
+        "git_blob": "d7bf28f4165521ff8d399330609ae3a0645301f4",
+        "sha256": "3d1bdf9bd1de822b93ed08514104acafa38b2b244aa10eb69b4fa4567bf97af1",
+        "bytes": 473
+      },
+      {
+        "path": "october/october_reports.csv",
+        "git_blob": "149c0415e1579527a9f969f565f94476bfc56884",
+        "sha256": "80221ac232b2d4cf9fae3994e45a330d3ff69a5f961ab651e3ffe9ec9c0578cb",
+        "bytes": 668
+      },
+      {
+        "path": "october/october_snapshots.csv",
+        "git_blob": "5ace76612e4058412582c60022cd7456590c32e0",
+        "sha256": "7dff4beadcdc5363ac50a41f7156a3919c23acad9ced493990386aa8488398fd",
+        "bytes": 315
+      },
+      {
+        "path": "release_evidence.json",
+        "git_blob": "dc4c4e7dbb3a6fb8e87713f8cafc8b2e1312a696",
+        "sha256": "3166843f5ba338353cf39f9012d0dc6950f397856039b1d6a6ae981b0ddde695",
+        "bytes": 431
+      },
+      {
+        "path": "sql_integration_evidence.json",
+        "git_blob": "1c3edfb5a19bd6676f6826f61c86e3d8a7e38f33",
+        "sha256": "5af2d3f852f7cb1f8880e1746818d022cf1887206a1f88231a0a9d6833385bc7",
+        "bytes": 11085
+      }
+    ]
+  },
+  "original_release": {
+    "asset_id": 821114966,
+    "bytes": 683113,
+    "sha256": "49c09c81fcc36e3b800ab7b1068c5623bc775d543fa02ebfcb04c4112671adb5",
+    "remote_digest_match": true,
+    "local_original_package_verified": true,
+    "independent_remote_download": false
+  },
+  "replay": {
+    "owner_baseline_exact": true,
+    "owner_october_replays": 2,
+    "independent_october_replays": 2,
+    "all_four_october_files_exact": true,
+    "pymupdf": "1.26.7"
+  },
+  "sql": {
+    "snapshots": 15,
+    "reports": 15,
+    "facts": 4188,
+    "second_inserts": 0,
+    "exact_fields_twice": true,
+    "views": [
+      174,
+      696,
+      75,
+      79
+    ],
+    "geometry": 90,
+    "pun": 228,
+    "extrema": 192,
+    "mase": 48,
+    "negative_rollback": true,
+    "independent_sql_rerun": false,
+    "persistent_database": false
+  },
+  "scope": {
+    "new_physical": 45,
+    "main_series": 32,
+    "months": 24,
+    "range": "202411–202610",
+    "ddl_changed": false,
+    "integrated_build_restore": false
+  },
+  "limits": [
+    "No second independent visual transcription",
+    "Five earlier official URLs and two November probes 404; not proof of no publication",
+    "40 repeated-vintage raster charts deferred; no exhaustive revision claim",
+    "Estimated values and source capture uncertainty preserved"
+  ]
+}

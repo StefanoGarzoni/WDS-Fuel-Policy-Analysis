@@ -1,0 +1,404 @@
+{
+  "checks": {
+    "geometry_outside_tolerance": 0,
+    "mase_cross_source_pairs": 48,
+    "negative_mutation_rejected_and_rolled_back": true,
+    "pun_replica_failures": 0,
+    "pun_replica_groups": 228,
+    "raster_extrema_failures": 0,
+    "raster_extrema_groups": 192,
+    "same_edition_geometry_pairs": 90
+  },
+  "contract_sha256": "68b0ee019352e67869c178989c53e8f104ba7c180fc191c6764cd3c314c1ed9f",
+  "ddl_normalized_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "044_mimit_charging.sql": "94c83712c3b2732f6c00a2c133530b0876d3e423286f461f59245362701d52f3"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "exports": {
+    "mimit_observations.csv": "7b940bcf8bb517ecfe0ab794ddcdf86e400346cd42e2069a6d5f13d6f868a1a7",
+    "mimit_report_metadata.csv": "ebba849cb22846cb76d8aa320f2d6468e7e0b0a6b1c5fd35940991466811ce24",
+    "mimit_snapshots.csv": "ef6e585a614cd5ee0aac09b5d855a6ea5cfec2d107de02d4d20435ebed88e253",
+    "qa_summary.json": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5",
+    "source_inventory.json": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68"
+  },
+  "fuel_comparison": [
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.367641",
+      "mase_eur_l": "1.64318",
+      "mimit_cost_eur_100km": "8.820000",
+      "month": "202411"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.116017",
+      "mase_eur_l": "1.75768",
+      "mimit_cost_eur_100km": "10.750000",
+      "month": "202411"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.366824",
+      "mase_eur_l": "1.65461",
+      "mimit_cost_eur_100km": "8.880000",
+      "month": "202412"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.121380",
+      "mase_eur_l": "1.75614",
+      "mimit_cost_eur_100km": "10.750000",
+      "month": "202412"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.368689",
+      "mase_eur_l": "1.71364",
+      "mimit_cost_eur_100km": "9.200000",
+      "month": "202501"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.115786",
+      "mase_eur_l": "1.81007",
+      "mimit_cost_eur_100km": "11.070000",
+      "month": "202501"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.367587",
+      "mase_eur_l": "1.72517",
+      "mimit_cost_eur_100km": "9.260000",
+      "month": "202502"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.120153",
+      "mase_eur_l": "1.82185",
+      "mimit_cost_eur_100km": "11.150000",
+      "month": "202502"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.373976",
+      "mase_eur_l": "1.68032",
+      "mimit_cost_eur_100km": "9.030000",
+      "month": "202503"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.123183",
+      "mase_eur_l": "1.78012",
+      "mimit_cost_eur_100km": "10.900000",
+      "month": "202503"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.389122",
+      "mase_eur_l": "1.61993",
+      "mimit_cost_eur_100km": "8.730000",
+      "month": "202504"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.147410",
+      "mase_eur_l": "1.72593",
+      "mimit_cost_eur_100km": "10.610000",
+      "month": "202504"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.365252",
+      "mase_eur_l": "1.58986",
+      "mimit_cost_eur_100km": "8.530000",
+      "month": "202505"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.129323",
+      "mase_eur_l": "1.69513",
+      "mimit_cost_eur_100km": "10.390000",
+      "month": "202505"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.354604",
+      "mase_eur_l": "1.62477",
+      "mimit_cost_eur_100km": "8.700000",
+      "month": "202506"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.116493",
+      "mase_eur_l": "1.71667",
+      "mimit_cost_eur_100km": "10.500000",
+      "month": "202506"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.370809",
+      "mase_eur_l": "1.66083",
+      "mimit_cost_eur_100km": "8.920000",
+      "month": "202507"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.131805",
+      "mase_eur_l": "1.72543",
+      "mimit_cost_eur_100km": "10.580000",
+      "month": "202507"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.382441",
+      "mase_eur_l": "1.63123",
+      "mimit_cost_eur_100km": "8.780000",
+      "month": "202508"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.134465",
+      "mase_eur_l": "1.70186",
+      "mimit_cost_eur_100km": "10.440000",
+      "month": "202508"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.362898",
+      "mase_eur_l": "1.63531",
+      "mimit_cost_eur_100km": "8.770000",
+      "month": "202509"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.121948",
+      "mase_eur_l": "1.71024",
+      "mimit_cost_eur_100km": "10.470000",
+      "month": "202509"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.375018",
+      "mase_eur_l": "1.62232",
+      "mimit_cost_eur_100km": "8.720000",
+      "month": "202510"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.131566",
+      "mase_eur_l": "1.69451",
+      "mimit_cost_eur_100km": "10.390000",
+      "month": "202510"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.357514",
+      "mase_eur_l": "1.68175",
+      "mimit_cost_eur_100km": "9.010000",
+      "month": "202511"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.119802",
+      "mase_eur_l": "1.71901",
+      "mimit_cost_eur_100km": "10.520000",
+      "month": "202511"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.397555",
+      "mase_eur_l": "1.65260",
+      "mimit_cost_eur_100km": "8.920000",
+      "month": "202512"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.140754",
+      "mase_eur_l": "1.69686",
+      "mimit_cost_eur_100km": "10.420000",
+      "month": "202512"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.361850",
+      "mase_eur_l": "1.66547",
+      "mimit_cost_eur_100km": "8.930000",
+      "month": "202601"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.140447",
+      "mase_eur_l": "1.63506",
+      "mimit_cost_eur_100km": "10.040000",
+      "month": "202601"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.356082",
+      "mase_eur_l": "1.70087",
+      "mimit_cost_eur_100km": "9.110000",
+      "month": "202602"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.114266",
+      "mase_eur_l": "1.65351",
+      "mimit_cost_eur_100km": "10.110000",
+      "month": "202602"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.353244",
+      "mase_eur_l": "1.98758",
+      "mimit_cost_eur_100km": "10.640000",
+      "month": "202603"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.134379",
+      "mase_eur_l": "1.76546",
+      "mimit_cost_eur_100km": "10.830000",
+      "month": "202603"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.381598",
+      "mase_eur_l": "2.09789",
+      "mimit_cost_eur_100km": "11.290000",
+      "month": "202604"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.112289",
+      "mase_eur_l": "1.76366",
+      "mimit_cost_eur_100km": "10.780000",
+      "month": "202604"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.371228",
+      "mase_eur_l": "2.00699",
+      "mimit_cost_eur_100km": "10.780000",
+      "month": "202605"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.141482",
+      "mase_eur_l": "1.93113",
+      "mimit_cost_eur_100km": "11.860000",
+      "month": "202605"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.395361",
+      "mase_eur_l": "1.95353",
+      "mimit_cost_eur_100km": "10.540000",
+      "month": "202606"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.164005",
+      "mase_eur_l": "1.86567",
+      "mimit_cost_eur_100km": "11.500000",
+      "month": "202606"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.347778",
+      "mase_eur_l": "2.02701",
+      "mimit_cost_eur_100km": "10.840000",
+      "month": "202607"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.105230",
+      "mase_eur_l": "1.90820",
+      "mimit_cost_eur_100km": "11.650000",
+      "month": "202607"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.370585",
+      "mase_eur_l": "2.10033",
+      "mimit_cost_eur_100km": "11.280000",
+      "month": "202608"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.112860",
+      "mase_eur_l": "2.00070",
+      "mimit_cost_eur_100km": "12.230000",
+      "month": "202608"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.365509",
+      "mase_eur_l": "2.24769",
+      "mimit_cost_eur_100km": "12.060000",
+      "month": "202609"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.128698",
+      "mase_eur_l": "2.10322",
+      "mimit_cost_eur_100km": "12.890000",
+      "month": "202609"
+    },
+    {
+      "fuel": "DIESEL",
+      "implied_l_100km": "5.381250",
+      "mase_eur_l": "2.24669",
+      "mimit_cost_eur_100km": "12.090000",
+      "month": "202610"
+    },
+    {
+      "fuel": "GASOLINE",
+      "implied_l_100km": "6.156178",
+      "mase_eur_l": "2.01911",
+      "mimit_cost_eur_100km": "12.430000",
+      "month": "202610"
+    }
+  ],
+  "october": {
+    "archive_sha256": "49c09c81fcc36e3b800ab7b1068c5623bc775d543fa02ebfcb04c4112671adb5",
+    "exports": {
+      "october_observations.csv": "8304325b33741887bb499bead472aa89f30278b04870fd59e6ab455292ed3b8e",
+      "october_reports.csv": "80221ac232b2d4cf9fae3994e45a330d3ff69a5f961ab651e3ffe9ec9c0578cb",
+      "october_snapshots.csv": "7dff4beadcdc5363ac50a41f7156a3919c23acad9ced493990386aa8488398fd"
+    },
+    "month": "202610",
+    "positions": 45,
+    "snapshot_sha256": "d640bfdde3d76478e4ccc7608298b64cdb608b09179b90ca1baaefb618e2ec01",
+    "target_series_24_months": 32
+  },
+  "persistent_database": false,
+  "reference_git_blob": "0bba4a43ce576f79089c01663062ef964eb9dd72",
+  "runner_sha256": "a1f8a6a7cd88a38c1807dfa0c78e53c24b8de08321c38ac6c4057c5f0e2697c8",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real SQL evidence; S09 review pending",
+  "tables": {
+    "wds.mimit_charging_observations": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 4188,
+      "second_load": 0
+    },
+    "wds.mimit_charging_reports": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 15,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 15,
+      "second_load": 0
+    }
+  },
+  "views": {
+    "wds.v_mimit_charging_estimates": 696,
+    "wds.v_mimit_charging_exact_prices": 174,
+    "wds.v_mimit_charging_headlines": 75,
+    "wds.v_mimit_charging_survey": 79
+  }
+}

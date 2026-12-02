@@ -43,3 +43,7 @@ R1 fixes only the temporary MASE text-key collation conflict (SQL error 468). DD
 - 36 intermediate raster price charts and four raster cost charts remain unextracted. Seek non-indexed reports and structured primary tables during category gap recovery; no complete source extraction claim.
 - Exact and approximate views overlap; do not sum vintages, survey groups, replicated PUN, or different tariff bases. MASE comparisons are retrospective implied consumption, not observed vehicle efficiency.
 - Originals and full CSVs remain local pending redistribution review; no permanent database, new CI, or blanket redistribution rights claimed.
+
+## Additive certificate — 2026-12-02
+
+[Post-S09 closure](gap-recovery/CERTIFICATION_POST_S09.md), 4,188 facts / 15 snapshots. This baseline certificate remains immutable in scope; October additive evidence is linked separately.

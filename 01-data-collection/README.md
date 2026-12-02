@@ -142,3 +142,5 @@ UNRAE R16 additive S09: 64,424 positions across domestic and European companion 
 After all datasets have scoped S09, apply the [mandatory P01–P07 recovery protocol](POST_S09_RECOVERY.md) before the next category: quality and temporal audit, consolidated gap and material complementary acquisition, scoped normalization and ER review, one cumulative real SQL gate per dataset, then certification and category-wide integration/restore. Explicitly document low-value, redundant, inaccessible or disproportionate additions rather than pursuing exhaustive transcription indefinitely.
 
 Motus-E post-S09 P01–P07 closed (selected scope): 1,849 observations, 329 source snapshots. [Certificate](electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). Next MIMIT public charging costs; UNRAE/EAFO residual disposition and integrated B01–B06 remain open.
+
+MIMIT charging post-S09 selected scope closed: 4,188 facts, 15 reports, 32 complete 24-month series. [Certificate](electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat household electricity prices; integrated category build/restore remains open.
