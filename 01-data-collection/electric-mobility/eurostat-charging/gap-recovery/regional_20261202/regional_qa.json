@@ -1,0 +1,204 @@
+{
+  "archive_sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+  "baseline": "6dce5a0464c1f8642404c4c6a7a18dec07f0f117",
+  "checks": {
+    "access_pairs": 5601,
+    "access_residuals": 0,
+    "car_share_outside_0_005_pp": 0,
+    "car_share_pairs": 3038,
+    "power_pairs": 16410,
+    "power_residuals": 0,
+    "stock_bound_pairs": 5752,
+    "stock_bound_violations": 0
+  },
+  "limits": [
+    "No national backfill; regional indicators experimental.",
+    "Native geo codes and labels retained; NUTS vintage harmonization not asserted.",
+    "No aggregation of geographic levels, units or overlapping access classes.",
+    "2011 absent from EV stock time axis; no fabricated year.",
+    "Travel time 404 in both representations; historically 2021 only BE/NL/SK, deferred.",
+    "Dataset updates not first-publication dates."
+  ],
+  "national_refresh_unchanged": true,
+  "sources": {
+    "road_if_rchcat": {
+      "absent": 4872,
+      "flagged_missing": 0,
+      "flags": {},
+      "focus_numeric": {
+        "DE": 32760,
+        "ES": 6168,
+        "FR": 9504,
+        "IT": 9648
+      },
+      "geo_codes": 1891,
+      "max_decimal_scale": 0,
+      "native_duplicates": 0,
+      "numeric": 131280,
+      "positions": 136152,
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "zeros": 47750
+    },
+    "road_if_rchden": {
+      "absent": 75,
+      "flagged_missing": 0,
+      "flags": {},
+      "focus_numeric": {
+        "DE": 4095,
+        "ES": 771,
+        "FR": 1188,
+        "IT": 1206
+      },
+      "geo_codes": 1716,
+      "max_decimal_scale": 6,
+      "native_duplicates": 0,
+      "numeric": 15369,
+      "positions": 15444,
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "zeros": 84
+    },
+    "road_if_rchtot": {
+      "absent": 729,
+      "flagged_missing": 0,
+      "flags": {},
+      "focus_numeric": {
+        "DE": 4095,
+        "ES": 774,
+        "FR": 1188,
+        "IT": 1206
+      },
+      "geo_codes": 1948,
+      "max_decimal_scale": 0,
+      "native_duplicates": 0,
+      "numeric": 16803,
+      "positions": 17532,
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "zeros": 625
+    },
+    "tran_r_elvehst": {
+      "absent": 34967,
+      "flagged_missing": 200,
+      "flags": {
+        "b": 50,
+        "d": 8,
+        "e": 12,
+        "i": 49,
+        "m": 188,
+        "p": 10,
+        "|C": 12
+      },
+      "focus_numeric": {
+        "DE": 2428,
+        "ES": 1024,
+        "FR": 1160,
+        "IT": 1134
+      },
+      "geo_codes": 432,
+      "max_decimal_scale": 2,
+      "native_duplicates": 0,
+      "numeric": 16673,
+      "positions": 51840,
+      "years": [
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "zeros": 1351
+    },
+    "tran_r_vehst": {
+      "absent": 232879,
+      "flagged_missing": 296,
+      "flags": {
+        "b": 1154,
+        "d": 2099,
+        "e": 2920,
+        "i": 33,
+        "m": 290,
+        "n": 55,
+        "p": 30,
+        "u": 126,
+        "|C": 6
+      },
+      "focus_numeric": {
+        "DE": 19479,
+        "ES": 9551,
+        "FR": 11197,
+        "IT": 9559
+      },
+      "geo_codes": 522,
+      "max_decimal_scale": 0,
+      "native_duplicates": 0,
+      "numeric": 142665,
+      "positions": 375840,
+      "years": [
+        "1990",
+        "1991",
+        "1992",
+        "1993",
+        "1994",
+        "1995",
+        "1996",
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "zeros": 257
+    }
+  },
+  "status": "candidate_no_real_sql"
+}

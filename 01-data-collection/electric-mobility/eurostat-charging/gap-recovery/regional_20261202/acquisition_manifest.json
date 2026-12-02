@@ -1,0 +1,423 @@
+{
+  "baseline_sha256": {
+    "road_if_rchev": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b",
+    "road_if_rchevpow": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc"
+  },
+  "limitations": [
+    "Regional charging indicators are experimental and may share EAFO/Eco-Movement inputs with national sources.",
+    "No national backfill from regional data. Do not mix NUTS levels, access classes, units or publication vintages.",
+    "JSON-stat and TSV are alternate representations, not independent observations."
+  ],
+  "requests": [
+    {
+      "bytes": 10180,
+      "content_type": "application/json",
+      "decoded_sha256": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchev?lang=EN",
+      "http_status": 200,
+      "label": "road_if_rchev",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "tra_infr",
+          "time",
+          "geo",
+          "unit"
+        ],
+        "numeric": 486,
+        "positions": 1960,
+        "sizes": [
+          1,
+          4,
+          7,
+          35,
+          2
+        ],
+        "updated": "2026-10-28T23:00:00+0100",
+        "years": [
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:09.638451+00:00",
+      "sha256": "61135b3a8d88e933603fcb83d6c99a6a691f5b0e16076599ab859f6e53fe241b",
+      "status": "same_baseline_payload",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchev?lang=EN"
+    },
+    {
+      "bytes": 18466,
+      "content_type": "application/json",
+      "decoded_sha256": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchevpow?lang=EN",
+      "http_status": 200,
+      "label": "road_if_rchevpow",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "power",
+          "time",
+          "geo",
+          "unit"
+        ],
+        "numeric": 1181,
+        "positions": 2310,
+        "sizes": [
+          1,
+          10,
+          7,
+          33,
+          1
+        ],
+        "updated": "2026-10-27T23:00:00+0100",
+        "years": [
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:12.014940+00:00",
+      "sha256": "839db49392fabe2ae3cd4d84b7c54ad6f3d3cb5ae8bfa80482bf34e74da377dc",
+      "status": "same_baseline_payload",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchevpow?lang=EN"
+    },
+    {
+      "bytes": 261323,
+      "content_type": "application/json",
+      "decoded_sha256": "dbae67ba6d4791ddf4172f39430d364f6511e23298efa222a89e2e1c6784704b",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchtot?lang=EN",
+      "http_status": 200,
+      "label": "road_if_rchtot",
+      "path": "objects/dbae67ba6d4791ddf4172f39430d364f6511e23298efa222a89e2e1c6784704b.json",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "unit",
+          "geo",
+          "time",
+          "acs"
+        ],
+        "numeric": 16803,
+        "positions": 17532,
+        "sizes": [
+          1,
+          1,
+          1948,
+          3,
+          3
+        ],
+        "updated": "2026-10-27T23:00:00+0100",
+        "years": [
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:14.841778+00:00",
+      "sha256": "dbae67ba6d4791ddf4172f39430d364f6511e23298efa222a89e2e1c6784704b",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchtot?lang=EN"
+    },
+    {
+      "bytes": 1484282,
+      "content_type": "application/json",
+      "decoded_sha256": "f8f96058347f0586b20e83a98f7e97a41318aee4c4f2df8cb91512077b2c98af",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchcat?lang=EN",
+      "http_status": 200,
+      "label": "road_if_rchcat",
+      "path": "objects/f8f96058347f0586b20e83a98f7e97a41318aee4c4f2df8cb91512077b2c98af.json",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "power",
+          "unit",
+          "geo",
+          "time",
+          "acs"
+        ],
+        "numeric": 131280,
+        "positions": 136152,
+        "sizes": [
+          1,
+          8,
+          1,
+          1891,
+          3,
+          3
+        ],
+        "updated": "2026-11-04T23:00:00+0100",
+        "years": [
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:17.621885+00:00",
+      "sha256": "f8f96058347f0586b20e83a98f7e97a41318aee4c4f2df8cb91512077b2c98af",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchcat?lang=EN"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "road_if_rchtrat",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchtrat?lang=EN"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "road_if_rchtrat_tsv",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/road_if_rchtrat?format=TSV&compressed=true"
+    },
+    {
+      "bytes": 312040,
+      "content_type": "application/json",
+      "decoded_sha256": "2ce4ae4d544e606aca18448dbda5935b015e0dcf666fa8c9fd6de286f2804f04",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchden?lang=EN",
+      "http_status": 200,
+      "label": "road_if_rchden",
+      "path": "objects/2ce4ae4d544e606aca18448dbda5935b015e0dcf666fa8c9fd6de286f2804f04.json",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "acs",
+          "unit",
+          "geo",
+          "time"
+        ],
+        "numeric": 15369,
+        "positions": 15444,
+        "sizes": [
+          1,
+          3,
+          1,
+          1716,
+          3
+        ],
+        "updated": "2026-10-22T23:00:00+0200",
+        "years": [
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:24.464340+00:00",
+      "sha256": "2ce4ae4d544e606aca18448dbda5935b015e0dcf666fa8c9fd6de286f2804f04",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_if_rchden?lang=EN"
+    },
+    {
+      "bytes": 2190326,
+      "content_type": "application/json",
+      "decoded_sha256": "92fc027ac3a8d0ffda806c73a8d3d28d591e58cadb7755e6810affebd421b905",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_vehst?lang=EN",
+      "http_status": 200,
+      "label": "tran_r_vehst",
+      "path": "objects/92fc027ac3a8d0ffda806c73a8d3d28d591e58cadb7755e6810affebd421b905.json",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "vehicle",
+          "unit",
+          "geo",
+          "time"
+        ],
+        "numeric": 142665,
+        "positions": 375840,
+        "sizes": [
+          1,
+          10,
+          2,
+          522,
+          36
+        ],
+        "updated": "2026-11-24T23:00:00+0100",
+        "years": [
+          "1990",
+          "1991",
+          "1992",
+          "1993",
+          "1994",
+          "1995",
+          "1996",
+          "1997",
+          "1998",
+          "1999",
+          "2000",
+          "2001",
+          "2002",
+          "2003",
+          "2004",
+          "2005",
+          "2006",
+          "2007",
+          "2008",
+          "2009",
+          "2010",
+          "2011",
+          "2012",
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:27.332782+00:00",
+      "sha256": "92fc027ac3a8d0ffda806c73a8d3d28d591e58cadb7755e6810affebd421b905",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_vehst?lang=EN"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "tran_r_evehst",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_evehst?lang=EN"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "tran_r_evehst_tsv",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tran_r_evehst?format=TSV&compressed=true"
+    },
+    {
+      "bytes": 223295,
+      "content_type": "application/json",
+      "decoded_sha256": "9f042087a766ab2f28bbc0fc1c345e16634cb732c05394c7ce79aaebf51d9bb4",
+      "final_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_elvehst?lang=EN",
+      "http_status": 200,
+      "label": "tran_r_elvehst",
+      "path": "objects/9f042087a766ab2f28bbc0fc1c345e16634cb732c05394c7ce79aaebf51d9bb4.json",
+      "profile": {
+        "dimensions": [
+          "freq",
+          "vehicle",
+          "unit",
+          "geo",
+          "time"
+        ],
+        "numeric": 16673,
+        "positions": 51840,
+        "sizes": [
+          1,
+          3,
+          2,
+          432,
+          20
+        ],
+        "updated": "2026-11-24T23:00:00+0100",
+        "years": [
+          "2005",
+          "2006",
+          "2007",
+          "2008",
+          "2009",
+          "2010",
+          "2012",
+          "2013",
+          "2014",
+          "2015",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ]
+      },
+      "retrieved_utc": "2026-12-02T17:20:34.597645+00:00",
+      "sha256": "9f042087a766ab2f28bbc0fc1c345e16634cb732c05394c7ce79aaebf51d9bb4",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_elvehst?lang=EN"
+    },
+    {
+      "bytes": 193324,
+      "content_type": "text/html",
+      "decoded_sha256": "98bb3bdedd092ef5a69e62f277c5086d9b9809cf6bad5aa04dab10cf832eaf7e",
+      "final_url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm",
+      "http_status": 200,
+      "label": "metadata_road_if",
+      "path": "objects/98bb3bdedd092ef5a69e62f277c5086d9b9809cf6bad5aa04dab10cf832eaf7e.html",
+      "profile": {},
+      "retrieved_utc": "2026-12-02T17:20:36.891218+00:00",
+      "sha256": "98bb3bdedd092ef5a69e62f277c5086d9b9809cf6bad5aa04dab10cf832eaf7e",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_esms.htm"
+    },
+    {
+      "bytes": 182850,
+      "content_type": "text/html",
+      "decoded_sha256": "44f4ffaa2e291522bf3b0582ceb2509938f09b8aec5f631b13822e1eabd33b75",
+      "final_url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_rchtot_esms.htm",
+      "http_status": 200,
+      "label": "metadata_road_if_rchtot",
+      "path": "objects/44f4ffaa2e291522bf3b0582ceb2509938f09b8aec5f631b13822e1eabd33b75.html",
+      "profile": {},
+      "retrieved_utc": "2026-12-02T17:20:39.217580+00:00",
+      "sha256": "44f4ffaa2e291522bf3b0582ceb2509938f09b8aec5f631b13822e1eabd33b75",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_rchtot_esms.htm"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "metadata_road_if_rchcat",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_rchcat_esms.htm"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "metadata_road_if_rchtrat",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_rchtrat_esms.htm"
+    },
+    {
+      "error": "HTTP Error 404: Not Found",
+      "http_status": 404,
+      "label": "metadata_road_if_rchden",
+      "status": "failed",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_if_rchden_esms.htm"
+    },
+    {
+      "bytes": 230167,
+      "content_type": "text/html",
+      "decoded_sha256": "d417a08d279a698fb57095072781182ccba30150a7b9dc3c921ca6cbe5afab9f",
+      "final_url": "https://ec.europa.eu/eurostat/cache/metadata/en/tran_r_esms.htm",
+      "http_status": 200,
+      "label": "metadata_tran_r",
+      "path": "objects/d417a08d279a698fb57095072781182ccba30150a7b9dc3c921ca6cbe5afab9f.html",
+      "profile": {},
+      "retrieved_utc": "2026-12-02T17:20:48.476490+00:00",
+      "sha256": "d417a08d279a698fb57095072781182ccba30150a7b9dc3c921ca6cbe5afab9f",
+      "status": "retrieved",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/tran_r_esms.htm"
+    }
+  ],
+  "scope": "unfiltered official datasets; acquisition only",
+  "unique_objects": 8
+}

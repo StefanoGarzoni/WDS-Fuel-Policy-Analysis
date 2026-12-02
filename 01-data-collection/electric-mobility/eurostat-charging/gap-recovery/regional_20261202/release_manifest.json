@@ -1,0 +1,22 @@
+{
+    "status":  "candidate_publication_pending_independent_review",
+    "repository":  "StefanoGarzoni/WDS-Fuel-Policy-Analysis",
+    "tag":  "eurostat-charging-regional-20261202",
+    "baseline":  "6dce5a0464c1f8642404c4c6a7a18dec07f0f117",
+    "assets":  [
+                   {
+                       "name":  "WDS_EUROSTAT_CHARGING_POST_S09_20261202-182006.zip",
+                       "sha256":  "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+                       "bytes":  1571898,
+                       "role":  "immutable_originals_and_acquisition_manifest"
+                   },
+                   {
+                       "name":  "WDS_EUROSTAT_REGIONAL_NORMALIZED_20261202.zip",
+                       "sha256":  "6a705f5e93b04a88334dc06e6813f58b68beed30c9cf86aa2896b07ebf3e4669",
+                       "bytes":  4771030,
+                       "role":  "normalized_cells_dimensions_qa_snapshots_sql_evidence"
+                   }
+               ],
+    "candidate_manifest_sha256":  "f75617a5b992212ab4d5c1f65a8c70ce817d83cc4697763ab782ce0ec0f3ee0a",
+    "sql_evidence_sha256":  "864376b0cb2186fddf1f72b630dd20965c622e6c70b080e2148a938b2bca4c42"
+}

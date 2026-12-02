@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+  "baseline": "6dce5a0464c1f8642404c4c6a7a18dec07f0f117",
+  "files": {
+    "regional_cells.csv": "d543c3fd6452c54c218a8d7b9ed28613dffbc9a33f188064d147e6df4659c09c",
+    "regional_dimensions.json": "9f7330015d81ad9f38e1570e94a5ec7cb94b3d83583c381654aca5cb27eb6087",
+    "regional_qa.json": "0bc463cabeac828bf6a03574b7a99a5119e0768a81897068b18d5d17e05483e1",
+    "regional_snapshots.csv": "f56d3e46888ef8d7f55656f13f346d631d9c8465fed864e22c764c451bd3a132"
+  },
+  "source_pins": {
+    "road_if_rchcat": "f8f96058347f0586b20e83a98f7e97a41318aee4c4f2df8cb91512077b2c98af",
+    "road_if_rchden": "2ce4ae4d544e606aca18448dbda5935b015e0dcf666fa8c9fd6de286f2804f04",
+    "road_if_rchtot": "dbae67ba6d4791ddf4172f39430d364f6511e23298efa222a89e2e1c6784704b",
+    "tran_r_elvehst": "9f042087a766ab2f28bbc0fc1c345e16634cb732c05394c7ce79aaebf51d9bb4",
+    "tran_r_vehst": "92fc027ac3a8d0ffda806c73a8d3d28d591e58cadb7755e6810affebd421b905"
+  }
+}

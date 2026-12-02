@@ -1,0 +1,57 @@
+{
+  "archive_sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+  "baseline": "6dce5a0464c1f8642404c4c6a7a18dec07f0f117",
+  "candidate_manifest_sha256": "f75617a5b992212ab4d5c1f65a8c70ce817d83cc4697763ab782ce0ec0f3ee0a",
+  "checks": {
+    "access_pairs": [
+      5601,
+      0
+    ],
+    "foreign_keys_trusted": true,
+    "national_view": 316,
+    "negative_rollbacks": 3,
+    "post_rollback_exact": true,
+    "power_pairs": [
+      16410,
+      0
+    ],
+    "regional_charging_view": 163452,
+    "regional_stock_view": 159338,
+    "share_pairs": [
+      3038,
+      0
+    ],
+    "stock_bounds": [
+      5752,
+      0
+    ]
+  },
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "042_eurostat_charging.sql": "7c0c0f762ac79cc12c92749f01680f491692f38f59c5801092a4e6a85cefbbc4",
+    "064_eurostat_regional_transport.sql": "a587aa4a481ff53cb5b312ba95f4e22ced4ef12c8301b5dabfc261c7e15b318d"
+  },
+  "image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "persistent_database": false,
+  "runner_sha256": "9a523dcd793b26500572e92566e174def44e146a5515b46f0f072d1888b3a249",
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real_sql_evidence_pending_S09_review",
+  "tables": {
+    "national": {
+      "exact_all_fields_twice": true,
+      "first_load": 4270,
+      "second_load": 0
+    },
+    "regional": {
+      "exact_all_fields_twice": true,
+      "first_load": 596808,
+      "second_load": 0
+    },
+    "snapshots": {
+      "exact_all_fields_twice": true,
+      "first_load": 7,
+      "second_load": 0
+    }
+  }
+}
