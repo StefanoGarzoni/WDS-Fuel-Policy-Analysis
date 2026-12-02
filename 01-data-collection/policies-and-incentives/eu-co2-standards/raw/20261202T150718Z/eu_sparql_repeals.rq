@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?celex ?k ?v WHERE { VALUES ?celex {"32009R0443"^^<http://www.w3.org/2001/XMLSchema#string> "32011R0510"^^<http://www.w3.org/2001/XMLSchema#string> "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?celex . VALUES (?p ?k) {(cdm:resource_legal_repeals_resource_legal "repealed_by")(cdm:resource_legal_implicitly_repeals_resource_legal "implicitly_repealed_by")} ?a ?p ?w ; cdm:resource_legal_id_celex ?v . }

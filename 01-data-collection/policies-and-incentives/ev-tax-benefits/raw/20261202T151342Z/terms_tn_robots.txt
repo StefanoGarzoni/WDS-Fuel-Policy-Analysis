@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /doc/clex_*.pdf
+Disallow: /doc/cost_*.pdf
+Disallow: /doc/cadaveri/
+Disallow: /doc/emen/
+Disallow: /doc-edit/
+Disallow: /gdoc/
+Disallow: /news/giornale-online/articoli/Documents/
+Disallow: /newsletter/
+Disallow: /shared/
+Disallow: /tmp/
+Disallow: /news/giornale-online/Pages/articolo.aspx?uid=180202 

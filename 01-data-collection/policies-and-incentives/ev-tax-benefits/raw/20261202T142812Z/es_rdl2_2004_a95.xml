@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<response>
+  <status>
+    <code>200</code>
+    <text>ok</text>
+  </status>
+  <data>
+    <bloque id="a95" tipo="precepto" titulo="Artículo 95">
+      <version id_norma="BOE-A-2004-4214" fecha_publicacion="20040309" fecha_vigencia="20040310">
+        <p class="articulo">Artículo 95. Cuota.</p>
+        <p class="parrafo">1. El Impuesto se exigirá con arreglo al siguiente cuadro de tarifas:</p>
+        <table class="tabla" border="0">
+          <tbody>
+            <tr>
+              <th>
+                <p class="cabeza_tabla">Potencia y clase de vehículo</p>
+              </th>
+              <th>
+                <p class="cabeza_tabla">Cuota<br/>–<br/>Euros</p>
+              </th>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">A) Turismos:</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro"> </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De menos de ocho caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">12,62</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 8 hasta 11,99 caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">34,08</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 12 hasta 15,99 caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">71,94</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 16 hasta 19,99 caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">89,61</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 20 caballos fiscales en adelante</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">112,00</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">B) Autobuses:</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro"> </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De menos de 21 plazas</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">83,30</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 21 a 50 plazas</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">118,64</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De más de 50 plazas</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">148,30</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">C) Camiones:</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro"> </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De menos de 1.000 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">42,28</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 1.000 a 2.999 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">83,30</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De más de 2.999 a 9.999 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">118,64</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De más de 9.999 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">148,30</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">D) Tractores:</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro"> </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De menos de 16 caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">17,67</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 16 a 25 caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">27,77</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De más de 25 caballos fiscales</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">83,30</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">E) Remolques y semirremolques arrastrados por vehículos de tracción mecánica:</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro"> </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De menos de 1.000 y más de 750 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">17,67</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De 1.000 a 2.999 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">27,77</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">De más de 2.999 kilogramos de carga útil</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">83,30</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">F) Vehículos:</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro"> </p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">Ciclomotores</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">4,42</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">Motocicletas hasta 125 centímetros cúbicos</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">4,42</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">Motocicletas de más de 125 hasta 250 centímetros cúbicos</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">7,57</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">Motocicletas de más de 250 hasta 500 centímetros cúbicos</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">15,15</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">Motocicletas de más de 500 hasta 1.000 centímetros cúbicos</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">30,29</p>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <p class="cuerpo_tabla_izq">Motocicletas de más de 1.000 centímetros cúbicos</p>
+              </td>
+              <td>
+                <p class="cuerpo_tabla_centro">60,58</p>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="parrafo">2. El cuadro de cuotas podrá ser modificado por la Ley de Presupuestos Generales del Estado.</p>
+        <p class="parrafo">3. Reglamentariamente se determinará el concepto de las diversas clases de vehículos y las reglas para la aplicación de las tarifas.</p>
+        <p class="parrafo">4. Los ayuntamientos podrán incrementar las cuotas fijadas en el apartado 1 de este artículo mediante la aplicación sobre ellas de un coeficiente, el cual no podrá ser superior a 2.</p>
+        <p class="parrafo">Los ayuntamientos podrán fijar un coeficiente para cada una de las clases de vehículos previstas en el cuadro de tarifas recogido en el apartado 1 de este artículo, el cual podrá ser, a su vez, diferente para cada uno de los tramos fijados en cada clase de vehículo, sin exceder en ningún caso el límite máximo fijado en el párrafo anterior.</p>
+        <p class="parrafo">5. En el caso de que los ayuntamientos no hagan uso de la facultad a que se refiere el apartado anterior, el impuesto se exigirá con arreglo a las cuotas del cuadro de tarifas.</p>
+        <p class="parrafo">6. Las ordenanzas fiscales podrán regular, sobre la cuota del impuesto, incrementada o no por la aplicación del coeficiente, las siguientes bonificaciones:</p>
+        <p class="parrafo_2">a) Una bonificación de hasta el 75 por ciento en función de la clase de carburante que consuma el vehículo, en razón a la incidencia de la combustión de dicho carburante en el medio ambiente.</p>
+        <p class="parrafo">b) Una bonificación de hasta el 75 por ciento en función de las características de los motores de los vehículos y su incidencia en el medio ambiente.</p>
+        <p class="parrafo">c) Una bonificación de hasta el 100 por cien para los vehículos históricos o aquellos que tengan una antigüedad mínima de veinticinco años, contados a partir de la fecha de su fabricación o, si ésta no se conociera, tomando como tal la de su primera matriculación o, en su defecto, la fecha en que el correspondiente tipo o variante se dejó de fabricar.</p>
+        <p class="parrafo_2">La regulación de los restantes aspectos sustantivos y formales de las bonificaciones a que se refieren los párrafos anteriores se establecerá en la ordenanza fiscal.</p>
+      </version>
+    </bloque>
+  </data>
+</response>

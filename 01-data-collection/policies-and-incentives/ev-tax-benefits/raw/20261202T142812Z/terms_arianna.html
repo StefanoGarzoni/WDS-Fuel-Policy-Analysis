@@ -1,0 +1,83 @@
+<html>
+<head>
+    <title>Struts Problem Report</title>
+    <style>
+    	pre {
+	    	margin: 0;
+	        padding: 0;
+	    }    
+    </style>
+</head>
+<body>
+    <h2>Struts Problem Report</h2>
+    <p>
+    Struts has detected an unhandled exception:
+    </p>
+
+
+<div id="exception-info">
+<table>
+    <tr>
+        <td><strong>Messages</strong>:</td>
+        <td>
+                    <li>There is no Action mapped for namespace [/] and action name [note_legali] associated with context path [/iterlegcoordweb].</li>
+        </td>
+    </tr>
+    
+</table>
+</div>
+
+
+<div id="stacktraces">
+<hr />
+<h3>Stacktraces</h3>
+<div class="stacktrace" style="padding-left: 0em">
+    <strong>There is no Action mapped for namespace [/] and action name [note_legali] associated with context path [/iterlegcoordweb]. - [unknown location]</strong>
+    <div>
+    <pre>
+    com.opensymphony.xwork2.DefaultActionProxy.prepare(DefaultActionProxy.java:185)
+    org.apache.struts2.impl.StrutsActionProxy.prepare(StrutsActionProxy.java:63)
+    org.apache.struts2.impl.StrutsActionProxyFactory.createActionProxy(StrutsActionProxyFactory.java:37)
+    com.opensymphony.xwork2.DefaultActionProxyFactory.createActionProxy(DefaultActionProxyFactory.java:58)
+    org.apache.struts2.dispatcher.Dispatcher.serviceAction(Dispatcher.java:565)
+    org.apache.struts2.dispatcher.ng.ExecuteOperations.executeAction(ExecuteOperations.java:81)
+    org.apache.struts2.dispatcher.ng.filter.StrutsPrepareAndExecuteFilter.doFilter(StrutsPrepareAndExecuteFilter.java:99)
+    org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:280)
+    org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:248)
+    org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:275)
+    org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:161)
+    org.jboss.modcluster.container.jbossweb.JBossWebContext$RequestListenerValve.event(JBossWebContext.java:67)
+    org.jboss.modcluster.container.jbossweb.JBossWebContext$RequestListenerValve.invoke(JBossWebContext.java:48)
+    org.jboss.as.web.security.SecurityContextAssociationValve.invoke(SecurityContextAssociationValve.java:169)
+    org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:155)
+    org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:102)
+    org.apache.catalina.valves.AccessLogValve.invoke(AccessLogValve.java:567)
+    org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:109)
+    org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:372)
+    org.apache.coyote.ajp.AjpProcessor.process(AjpProcessor.java:505)
+    org.apache.coyote.ajp.AjpProtocol$AjpConnectionHandler.process(AjpProtocol.java:453)
+    org.apache.tomcat.util.net.JIoEndpoint$SocketProcessor.run(JIoEndpoint.java:519)
+    org.jboss.threads.SimpleDirectExecutor.execute(SimpleDirectExecutor.java:33)
+    org.jboss.threads.QueueExecutor.runTask(QueueExecutor.java:801)
+    org.jboss.threads.QueueExecutor.access$100(QueueExecutor.java:45)
+    org.jboss.threads.QueueExecutor$Worker.run(QueueExecutor.java:842)
+    java.lang.Thread.run(Thread.java:662)
+    org.jboss.threads.JBossThread.run(JBossThread.java:122)
+    </pre>
+    </div>
+</div>
+</div>
+
+<div class="footer">
+<hr />
+<p>
+You are seeing this page because development mode is enabled.  Development mode, or devMode, enables extra
+debugging behaviors and reports to assist developers.  To disable this mode, set:
+<pre>
+  struts.devMode=false
+</pre>
+in your <code>WEB-INF/classes/struts.properties</code> file.
+</p>
+</div>
+</body>
+</html>

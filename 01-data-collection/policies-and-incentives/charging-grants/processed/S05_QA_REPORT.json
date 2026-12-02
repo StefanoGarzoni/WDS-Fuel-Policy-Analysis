@@ -1,0 +1,157 @@
+{
+ "row_counts": {
+  "snapshots": 68,
+  "programs": 4,
+  "events": 63,
+  "terms": 19,
+  "funding": 49,
+  "windows": 16
+ },
+ "checks": [
+  {
+   "check": "raw snapshots match manifest SHA-256 and size",
+   "passed": true,
+   "detail": "126 files"
+  },
+  {
+   "check": "every event date is in its proof file",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every gazette date has a proof",
+   "passed": true,
+   "detail": "set()"
+  },
+  {
+   "check": "every grant term is in its act",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every funding line is in its act",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "concession totals equal the printed figure",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "DD 222 concession figure confirmed by its Allegato 1 (CG-012)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "no archive event left unparsed (CG-006)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every application window is in its proof file",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "DM_20230112_10 annual lines add up to the stated total",
+   "passed": true,
+   "detail": "353159625 vs 353159625"
+  },
+  {
+   "check": "DM_20230112_11 annual lines add up to the stated total",
+   "passed": true,
+   "detail": "359943750 vs 359943750"
+  },
+  {
+   "check": "DM_20240318_109 annual lines add up to the stated total",
+   "passed": true,
+   "detail": "359943750 vs 359943750"
+  },
+  {
+   "check": "DM_20240318_110 annual lines add up to the stated total",
+   "passed": true,
+   "detail": "353159625 vs 353159625"
+  },
+  {
+   "check": "DD_20260911_OPEN annual lines add up to the stated total",
+   "passed": true,
+   "detail": "15000000 vs 15000000"
+  },
+  {
+   "check": "natural key unique: events",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "natural key unique: terms",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "natural key unique: funding",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "natural key unique: windows",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "every fact is tied to its act's snapshot",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "percent within 0-100 and stated caps positive",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2023 business-bonus call allocations add up to the stated EUR 87.5 M",
+   "passed": true,
+   "detail": "87500000 vs 87500000"
+  },
+  {
+   "check": "DM 358 resource shares add up to 100%",
+   "passed": true,
+   "detail": "100"
+  },
+  {
+   "check": "first 2024 window opening day corroborated by MIMIT press release (CG-005)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "validity and window order",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "dates fall within the 1970-to-present policy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "processed/ equals a fresh rebuild from raw",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no corrections applied (corrections.json empty)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "DPCM 4 agosto 2022 home-charger terms agree with ev-incentives",
+   "passed": true,
+   "detail": "[(80.0, 1500.0), (80.0, 8000.0)] vs [(80.0, 1500.0), (80.0, 8000.0)]"
+  },
+  {
+   "check": "f-bis 2022/2023 ceilings agree with ev-incentives",
+   "passed": true,
+   "detail": "{'2022': 40000000.0, '2023': 40000000.0} vs {('2022', 'f-bis'): 40000000.0, ('2023', 'f-bis'): 40000000.0, ('2024', 'f-bis'): 40000000.0}"
+  }
+ ]
+}

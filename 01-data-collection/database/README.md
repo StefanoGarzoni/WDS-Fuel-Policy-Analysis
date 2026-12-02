@@ -146,6 +146,18 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 
 [054](schema/054_access_restrictions.sql) stores vehicle restriction rules per legal act version, verbatim condition sections and dated zone municipality lists, with snapshot SHA lineage; it depends only on 001. Verified with `local-emission-zones/run_sql_validation.sh` in a disposable SQL Server 2022 container: 054 with 001 alone, double load, 67/23/560 rows reconciled, 25 checks, two loader negative checks ([report](../policies-and-incentives/local-emission-zones/processed/S08_INTEGRATION_VALIDATION.md)). **S09 for 48 rules, 17 condition texts and 560 list rows, Lombardy regional acts only** ([certificate](../policies-and-incentives/local-emission-zones/CERTIFICATION.md)); no persistent deployment.
 
+## Ownership tax benefits — DDL 058 + 060 (2026-12-02)
+
+[058](schema/058_policy_benefits.sql) adds `wds.policy_benefits` (one row per provision text version) and a publication-safe function; legal events reuse 049. [060](schema/060_policy_benefits_validity_basis.sql) only widens the validity-basis rule (regional version-history dates and entry-into-force computed from the act's own rule); no table or column change. Verified with `ev-tax-benefits/run_sql_validation.sh` in a disposable SQL Server 2022 container: double load, 22 benefit rows and 12 events reconciled, 26 checks incl. as-of join with ev-incentives, loader negative checks ([log](../policies-and-incentives/ev-tax-benefits/processed/S07_S08_SQL_RUN_v3.log)). **S09 v2 for a defined subset only** (IT national, Piemonte, Valle d'Aosta, Trento, DE current, ES) ([certificate](../policies-and-incentives/ev-tax-benefits/CERTIFICATION.md)); no persistent deployment.
+
+## Charging grant windows — DDL 059 (2026-12-02)
+
+[059](schema/059_incentive_application_windows.sql) adds `wds.incentive_application_windows`; programs, events, terms and funding reuse 048–051. Verified with `charging-grants/run_sql_validation.sh` in a disposable SQL Server 2022 container (001, 048–051, 059; loader twice; joint load with ev-incentives; altered-row negative check): 4 programs, 63 events, 19 terms, 49 funding lines, 16 windows ([log](../policies-and-incentives/charging-grants/processed/S07_S08_SQL_RUN_v3.log)). **S09 v2 for a defined subset only** ([certificate](../policies-and-incentives/charging-grants/CERTIFICATION.md)); no persistent deployment.
+
+## Fleet CO2 targets — DDL 061 (2026-12-02)
+
+[061](schema/061_fleet_co2_targets.sql) adds `wds.fleet_co2_targets` and `fleet_co2_targets_known_at(@as_of)`; legal events reuse 049. Verified with `eu-co2-standards/run_sql_validation.sh` in a disposable SQL Server 2022 container: double load (23 events, 27 targets), four negative checks, 28 checks alone and with ev-incentives, environmental-regulations and afir ([log](../policies-and-incentives/eu-co2-standards/processed/S07_S08_SQL_RUN_v2.log)). **S09 for a defined subset only** ([certificate](../policies-and-incentives/eu-co2-standards/CERTIFICATION.md)); no persistent deployment.
+
 Motus-E post-S09 additive S09: 1,849 facts, 241 sections, 329 snapshots, 1,207 native cells. [Certificate](../electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). No DDL change; integrated build pending.
 
 ## ev-incentives gap recovery - no new DDL (2026-12-02)

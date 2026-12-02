@@ -1,0 +1,1240 @@
+
+
+
+
+ <!DOCTYPE html>
+<html>
+	<head>
+	    
+		<meta charset="ISO-8859-15">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="viewport" content="width=device-width">
+        <title>Arianna Banca Dati Normativa</title>
+
+ 
+	  <!-- CSS -->
+	  <link href="/web/templates/purity_iii/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.bootstrap.less.css" type="text/css" />
+
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.t3.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.core.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.typography.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.typography.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.forms.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.navigation.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.navigation.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.navbar.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.modules.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.joomla.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.components.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.style.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.style.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.components-addons.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.template.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.template.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.off-canvas.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.off-canvas.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/web/templates/purity_iii/fonts/font-awesome/css/font-awesome.min.css" type="text/css" />
+	  <link rel="stylesheet" href="/web/media/system/css/modal.css" type="text/css" />
+	
+     <style type="text/css">
+			#outerMain {
+				opacity: 0;
+				transition: opacity .5s ease;
+			}						
+		</style> 
+
+		<!-- JQUERY -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery-1.11.1.min.js" ></script>
+
+		<!-- JQUERY UI - BLITZER THEME -->
+		<link type="text/css" rel="stylesheet" href="/applicativi/iterlegcoordweb/jquery/jquery-ui.min.css" 	media="screen" />
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery-ui.min.js" ></script>
+		<!-- JQUERY UI - ITALIAN I18N -->
+		<!-- script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery.ui.datepicker-it.js"></script -->
+
+		<!-- VIS TIMELINE -->
+		<script src="/applicativi/iterlegcoordweb/js/d3.v3.min.js" charset="utf-8"></script>
+		<script src="/applicativi/iterlegcoordweb/js/d3-timeline.js"></script>
+
+		<!-- OVERRIDE WITH FONT AWESOME 4.4.0 -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/font-awesome-4.4.0/css/font-awesome.min.css" type="text/css" />
+  
+		<!-- SCRIPT -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/bootstrap-select/js/bootstrap-select.min.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/bootstrap-select/js/i18n/defaults-it_IT.min.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/bootstrap.min.js?s2b=2.0.1"></script>
+
+		<!-- CSS -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/bootstrap-select/css/bootstrap-select.min.css" type="text/css" />
+		<!-- PREFIXER FREE -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/prefixfree.min.js" ></script>
+
+		<!-- MODERNIZR -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/modernizr.custom.54968.js"></script>
+
+		<!-- RESIZE SENSOR -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/ResizeSensor.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/ElementQueries.js"></script>
+
+
+		<!-- CSS CUSTOM -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/css.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/timeline.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/strutturatesto.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/print.css" type="text/css"  media="print" />
+		
+		<!-- JS CUSTOM -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/funzioni.js"></script>
+
+
+	<script type="text/javascript">
+
+		/*function getCurrentOffsetTop(){
+		   
+			return $('#stickyPagination').offset().top - ($("#headerBanner").height() + 20 + 1);
+		} */
+
+
+		
+		/* function isBodySmallerThanViewport(){
+			// navHeight = 60;
+			// footerHeight = 213;
+			// #outerMain's margin-top = 40; 
+			var height = $("#outerMain")[0].getBoundingClientRect().height + 60 + 213 + 40;
+			return (height <= (window.innerHeight || document.documentElement.clientHeight));
+		} */
+
+		
+		
+
+		/* var doPosition = function(e) {	
+			if (isBodySmallerThanViewport()){
+				$("#t3-footer").addClass("fixed");
+			} else {
+				$("#t3-footer").removeClass("fixed");
+			}
+			
+			if ($('#stickyPaginationWrapper').length > 0) {
+				$('#stickyPaginationWrapper').height($("#stickyPagination").height());
+				$('#stickyPagination').data('bs.affix').options.offset.top = getCurrentOffsetTop();			
+			}
+
+		}; */
+
+		/*
+		$(window).load(function(e) {
+			doPosition(e);
+		})
+		.smartresize(function(e){
+			doPosition(e);
+		});	
+		
+		*/
+		
+	</script>
+
+	<script type="text/javascript">
+		
+		var $buoop = {vs:{i:7,f:15,o:10.6,s:4,n:9}} 
+		$buoop.ol = window.onload; 
+		window.onload=function(){ 
+		 try {if ($buoop.ol) $buoop.ol();}catch (e) {} 
+		 var e = document.createElement("script"); 
+		 e.setAttribute("type", "text/javascript"); 
+		 e.setAttribute("src", "https://browser-update.org/update.js");
+		 document.body.appendChild(e); 
+		}
+	</script>  
+      
+ 
+	 <script type="text/javascript">
+	 	$( document ).ready(function() {
+			 // controllo esistenza div timeline
+			 if ( typeof datiTimeline !== 'undefined' && datiTimeline.length>0 && $('#timeline').length )
+		     {				 
+				 if(datiTimeline[0].times[0].selezionato!='true')
+				 {
+					 $('.formulainiziale').hide();
+					 $('.formulafinale').hide();
+					 $('.conclusione').hide();
+					 $('.bur').hide();
+				 }	 
+				 
+				 
+				 
+				// valorizzo dopo gli estremi legge il periodo di vigenza
+				 for(var i=0;i<datiTimeline.length;i++) { 	 
+					if(datiTimeline[i].times[0].selezionato=='true')
+					{
+						if(datiTimeline[i].times[0].nota.toLowerCase().indexOf(" al ") > 0) {
+							$('#periodoVigente').html(datiTimeline[i].times[0].nota.toLowerCase());
+						}
+						break;
+					}
+				 }	
+			}
+		 });
+	 </script>
+ </head>
+
+<body id="mainbody" class="applicativo" ontouchstart="">
+<a id="top"></a>
+<nav id="headerBanner" class="navbar navbar-inverse navbar-fixed-top">
+	<div class="container">
+        <div class="row">
+			<div class="col-xs-12 col-sm-3 col-md-3 navbar-header">
+			 <a class="navbar-brand" href="/"><img src="/applicativi/iterlegcoordweb/img/logo_crp.gif" /></a>
+			</div>
+		 <div class="col-xs-12 col-sm-6  col-md-5" id="navbar">
+				<h1>Banca Dati Normativa</h1>
+			</div> 
+		 <div class="col-xs-12 col-sm-3  col-md-3" id="navbar-header">	
+		     		<a href="/"><img src="/applicativi/iterlegcoordweb/img/negativo_h36.png"></a>
+   			</div> 
+			<!--/.nav-collapse -->
+            </div> <!-- chiude row-->
+	</div><!--chiude container -->
+</nav>
+
+<div id="outerMain" class="container">
+  <div class="noPrint">
+    <div class="module-ct">
+      <ol class="breadcrumb ">
+        <li class="active"><span class="hasTooltip"><i class="fa fa-map-marker"></i></span></li>
+        <li><a href="/">Home</a></li>
+        <li>Leggi Regionali</li>
+        
+          <li>
+            <span>
+              Legge regionale n. 23 del 23 settembre 2003
+            </span>
+            <a id="btnBack" href="javascript:history.back();" class="btn btn-default btn-back hide">
+              <i class="fa fa-hand-o-left"></i>
+              Torna indietro
+            </a>    
+          </li>
+                     
+      </ol>
+    </div>
+    </div>
+    
+    <!-- TIMELINE -->
+      <div class="noPrint">
+	      <div id="timeline">
+	        <div id="tooltip"></div>
+	      </div>
+      </div>
+        
+    
+    <!-- Gestione timeline e sommario -->
+      <script type="text/javascript">
+      
+		        var datiTimeline = new Array();
+		        
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 10/10/2003 al 17/05/2004",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2003-10-10",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V0",
+		        	         "starting_time":"1065736800000", 
+		        	         "ending_time":  "1084744800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 18/05/2004 al 06/12/2007",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2004-05-18",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V1",
+		        	         "starting_time":"1084831200000", 
+		        	         "ending_time":  "1196895600000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 07/12/2007 al 06/06/2008",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2007-12-07",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V2",
+		        	         "starting_time":"1196982000000", 
+		        	         "ending_time":  "1212703200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 07/06/2008 al 06/01/2010",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2008-06-07",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V3",
+		        	         "starting_time":"1212789600000", 
+		        	         "ending_time":  "1262732400000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 07/01/2010 al 28/08/2013",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2010-01-07",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V4",
+		        	         "starting_time":"1262818800000", 
+		        	         "ending_time":  "1377640800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 29/08/2013 al 17/05/2015",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2013-08-29",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V5",
+		        	         "starting_time":"1377727200000", 
+		        	         "ending_time":  "1431813600000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 18/05/2015 al 30/12/2015",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2015-05-18",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V6",
+		        	         "starting_time":"1431900000000", 
+		        	         "ending_time":  "1451430000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 31/12/2015 al 31/03/2016",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2015-12-31",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V7",
+		        	         "starting_time":"1451516400000", 
+		        	         "ending_time":  "1459375200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 01/04/2016 al 22/11/2017",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2016-04-01",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V8",
+		        	         "starting_time":"1459461600000", 
+		        	         "ending_time":  "1511305200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 23/11/2017 al 05/04/2018",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2017-11-23",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V9",
+		        	         "starting_time":"1511391600000", 
+		        	         "ending_time":  "1522879200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 06/04/2018 al 31/12/2022",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2018-04-06",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V10",
+		        	         "starting_time":"1522965600000", 
+		        	         "ending_time":  "1672441200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 01/01/2023 al 23/04/2023",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2023-01-01",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V11",
+		        	         "starting_time":"1672527600000", 
+		        	         "ending_time":  "1682200800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 24/04/2023 al 29/11/2023",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2023-04-24",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V12",
+		        	         "starting_time":"1682287200000", 
+		        	         "ending_time":  "1701212400000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 30/11/2023 al 31/12/2023",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2023-11-30",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V13",
+		        	         "starting_time":"1701298800000", 
+		        	         "ending_time":  "1703977200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 01/01/2024 al 26/03/2024",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2024-01-01",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V14",
+		        	         "starting_time":"1704063600000", 
+		        	         "ending_time":  "1711407600000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 27/03/2024 al 28/11/2024",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2024-03-27",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V15",
+		        	         "starting_time":"1711494000000", 
+		        	         "ending_time":  "1732748400000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 29/11/2024 al 26/02/2025",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2024-11-29",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V16",
+		        	         "starting_time":"1732834800000", 
+		        	         "ending_time":  "1740524400000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 27/02/2025 al 24/07/2025",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2025-02-27",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V17",
+		        	         "starting_time":"1740610800000", 
+		        	         "ending_time":  "1753308000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 25/07/2025 al 02/02/2026",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2025-07-25",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V18",
+		        	         "starting_time":"1753394400000", 
+		        	         "ending_time":  "1769986800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	  
+		                	   "nota":"dal 03/02/2026",
+		                	 
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2026-02-03",
+		                	  
+		                	     "color":"#c1392b",
+		                	     "selezionato":"true",
+		                	 
+		                	 
+		                	 "label":"V19",
+		        	         "starting_time":"1770073200000", 
+		        	         "ending_time":  "1796224450485"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		        
+		                           
+		        // renderizzazione timeline
+		        timelineRect(datiTimeline);
+        
+      </script>
+      <!-- FINE TIMELINE -->
+      
+		      <h5 id="titoloDoc"><i class="fa fa-caret-right"></i>
+		          <span class="lead">Legge regionale n. 23 del 23 settembre 2003
+		          
+		          
+		              &nbsp;( Versione vigente <span id="periodoVigente"></span>
+		              
+		          )</span>
+		      </h5>
+      
+      
+      <div class="noPrint" id="spinLoadPage">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+      </div>
+        
+      <div id="main">
+      <a id="boxTitolo"></a>
+      <div class="row">
+        <div class="col-md-12">
+          <div class="panel panel-default">
+              <div class="panel-body" id="titoloAtto">
+                
+                  "Disposizioni in materia di tasse automobilistiche". 
+                  <div class="bur">
+                      (B.U. 25 settembre 2003, n. 39)
+                  </div>
+                
+                  
+              </div>
+          </div>
+        </div>
+    </div>
+
+
+  <!-- blocco sommario dinamico -->
+    
+	    <div class="noPrint row">
+	      <div class="intestazioneSommario col-md-12">
+	      <p>
+          <i class="fa fa-list-alt iconsommario"></i> <a href="javascript:espandi('apri1')"><strong>Sommario</strong>:</a>
+          <span style="float: right;">
+            <span>
+              
+            </span>
+            <span>
+              
+                  <a class="fa fa-newspaper-o noevidenziato" target="_blank" title="Dossier Virtuale Post Vigenza" href="https://www.cr.piemonte.it/dvattivigfo?urn=urn:nir:regione.piemonte:legge:2003-09-23;23"></a>
+              
+            </span>
+            <span><a class="fa fa-expand noevidenziato" title="Riferimenti Attivati" href="riferimentiAttivati.do?numLegge=23&annoLegge=2003"></a></span>&nbsp;&nbsp;
+            <span><a class="fa fa-compress noevidenziato" title="Riferimenti Subiti" href="riferimentiSubiti.do?numLegge=23&annoLegge=2003"></a></span>&nbsp;&nbsp;
+            <span><a class="fa fa-info noevidenziato" title="Iter Legge" href="https://arianna.cr.piemonte.it/iterlegfo/datiiter.do?numLegge=23&amp;annoLegge=2003"></a></span>&nbsp;&nbsp;
+            
+               <span><a class="fa fa-file-text-o noevidenziato" title="Progetto licenziato" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioProgetto.do?urnProgetto=urn:nir:regione.piemonte;consiglio:testo.licenziato.commissione.pdl:7;488,1&amp;tornaIndietro=true&amp;progettoLicenziato=true"></a></span>&nbsp;&nbsp;
+            
+            <span><a class="fa fa-file-text-o noevidenziato" title="Progetto presentato" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioProgetto.do?urnProgetto=urn:nir:regione.piemonte;consiglio:testo.presentato.pdl:7;488&amp;tornaIndietro=true"></a></span>&nbsp;&nbsp;
+          </span> 
+        </p>
+	        <div style="display: none;" id="apri1" class="toc">
+	          <ul>
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art1"><strong><i class="fa fa-caret-down"></i>Art. 1.</strong> (Competenza territoriale ed identificazione del contribuente)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art2"><strong><i class="fa fa-caret-down"></i>Art. 2.</strong> (Modalità di pagamento della tassa automobilistica)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art3"><strong><i class="fa fa-caret-down"></i>Art. 3.</strong> (Perdita di possesso)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art4"><strong><i class="fa fa-caret-down"></i>Art. 4.</strong> (Variazioni di importi della tassa automobilistica)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art5"><strong><i class="fa fa-caret-down"></i>Art. 5.</strong> (Riduzioni ed esenzioni)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art6"><strong><i class="fa fa-caret-down"></i>Art. 6.</strong> (Tasse automobilistiche dovute in relazione alla massa rimorchiabile e tasse automobilistiche per trattori stradali)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art7"><strong><i class="fa fa-caret-down"></i>Art. 7.</strong> (Tassa automobilistica regionale per le targhe prova)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art8"><strong><i class="fa fa-caret-down"></i>Art. 8.</strong> (Tassa per le auto storiche e per particolari categorie di veicoli)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art9"><strong><i class="fa fa-caret-down"></i>Art. 9.</strong> (Interruzione dell'obbligo di pagamento)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art10"><strong><i class="fa fa-caret-down"></i>Art. 10.</strong> (Modalità di esenzione per i soggetti disabili)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art11"><strong><i class="fa fa-caret-down"></i>Art. 11.</strong> (Modalità di rimborso bonus fiscali ai soggetti beneficiari di cui alla legge regionale 23 aprile 2001, n. 9 , che non possono recuperarlo all'atto della presentazione della dichiarazione dei redditi)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art12"><strong><i class="fa fa-caret-down"></i>Art. 12.</strong> (Delega alla Giunta regionale per la gestione degli archivi e per l'attuazione del Protocollo d'intesa)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art13"><strong><i class="fa fa-caret-down"></i>Art. 13.</strong> (Definizione delle pendenze in materia di tassa automobilistica e ravvedimento operoso)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art14"><strong><i class="fa fa-caret-down"></i>Art. 14.</strong> (Norma transitoria)</a></span></li>
+	              
+	              
+	            
+	          </ul>
+	        </div>
+	      </div>
+	     </div>
+      
+
+<div class="NIR">
+      <a id="LR" name="LR"></a>
+      <div class="LeggeRegionale">
+      <p class="formulainiziale">
+                   <div class="formulainiziale">
+				<p><div class="formulainiziale">Il Consiglio regionale ha approvato.</div></p>
+				<p><div class="formulainiziale">Il Commissario del Governo ha apposto il</div></p>
+				<div class="preambolo"><div class="formulainiziale"><p><div class="formulainiziale">visto.</div></p> 
+<p><div class="formulainiziale">IL PRESIDENTE DELLA GIUNTA REGIONALE</div></p></div></div>
+				<p><div class="formulainiziale">promulga</div></p>
+				<p><div class="formulainiziale">la seguente legge:</div></p>
+			</div>
+      </p>
+      
+			<div class="articolato" id="articolato">
+			  <div id="tooltipnota"></div>
+			  <!-- id: 949081 --><a id="art1" name="art1"></a><div class="articolo">
+<div class="num">Art. 1.&nbsp;</div><div class="rubrica">(Competenza territoriale ed identificazione del contribuente)</div><!-- id: 949083 --><a id="art1-com1" name="art1-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione Piemonte è competente territorialmente per la tassa automobilistica regionale e la tassa di circolazione regionale dovute dai residenti intestatari dei veicoli nella Regione.</div>  
+</div>
+<!-- id: 1043998 --><a id="art1-com2" name="art1-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">La tassa di circolazione regionale è dovuta in misura fissa per anno solare. Non è ammesso il rimborso della tassa di circolazione regionale. E' fatto salvo, per i casi di mancanza del presupposto, duplicazione ed errore materiale, il diritto alla restituzione, disciplinato dall' articolo 2033 del codice civile e, per quanto applicabili, dalle vigenti disposizioni in materia di restituzione della tassa automobilistica.
+					</div><sup><a class="rifnota" href="#ndr1043998_0">[1]</a><a id="rndr1043998_0"></a></sup>  
+</div>
+<!-- id: 949087 --><a id="art1-com3" name="art1-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">L'archivio regionale delle tasse automobilistiche è costituito sulla base dei seguenti requisiti essenziali:</div><!-- id: 949089 --><a id="art1-com3-leta" name="art1-com3-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">la targa del veicolo;</div>  
+</div>
+<!-- id: 949091 --><a id="art1-com3-letb" name="art1-com3-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">il codice fiscale del proprietario.</div>  
+</div>
+  
+</div>
+<!-- id: 949093 --><a id="art1-com4" name="art1-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Dal 1° gennaio 2004 non sono accettati versamenti che non contengano entrambi i dati.</div>  
+</div>
+  
+</div>
+<!-- id: 949095 --><a id="art2" name="art2"></a><div class="articolo">
+<div class="num">Art. 2.&nbsp;</div><div class="rubrica">(Modalità di pagamento della tassa automobilistica)</div><!-- id: 949097 --><a id="art2-com1" name="art2-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2004 la tassa automobilistica regionale è corrisposta per 12 mesi a partire dal mese di immatricolazione del veicolo.</div>  
+</div>
+<!-- id: 949099 --><a id="art2-com2" name="art2-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Il termine per il pagamento della tassa automobilistica è stabilito nell'ultimo giorno del mese successivo a quello di immatricolazione. Per le scadenze successive alla prima il termine per il pagamento è fissato nell'ultimo giorno del mese successivo a quello di scadenza.</div>  
+</div>
+<!-- id: 1044000 --><a id="art2-com2bis" name="art2-com2bis"></a><div class="comma">
+<div class="num">2 bis.&nbsp;</div><div class="corpo">Ai veicoli provenienti da altra regione o provincia autonoma si conserva, fino a quando non si verificano condizioni che interrompono l'obbligo del versamento della tassa o l'uscita da un regime di riduzioni o di esenzioni ai sensi degli articoli 5, 9 e 10 e che comportano pertanto l'applicazione di quanto previsto dal comma 1, l'ultima scadenza attribuita ai medesimi nella regione o provincia autonoma di provenienza. </div><sup><a class="rifnota" href="#ndr1044000_0">[2]</a><a id="rndr1044000_0"></a></sup>  
+</div>
+<!-- id: 949101 --><a id="art2-com3" name="art2-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">L'assolvimento dell'obbligazione tributaria per tutti i veicoli, compresi quelli già immatricolati, avviene in un'unica soluzione con l'esclusione degli autocarri e dei complessi autotreni ed autoarticolati di peso complessivo a pieno carico pari o superiore a 12 tonnellate, per cui rimane in vigore la facoltà della periodicità quadrimestrale.</div>  
+</div>
+<!-- id: 998548 --><a id="art2-com3bis" name="art2-com3bis"></a><div class="comma">
+<div class="num">3 bis.&nbsp;</div><div class="corpo">La facoltà della periodicità quadrimestrale per i versamenti è altresì prevista per le autovetture e gli autoveicoli per trasporto promiscuo persone e cose, alimentati a gasolio e non conformi alla direttiva 91/441/CEE del Consiglio del 26 giugno 1991 , concernente il ravvicinamento delle legislazioni degli Stati membri relative alle misure da adottare contro l'inquinamento atmosferico con le emissioni dei veicoli a motore. </div><sup><a class="rifnota" href="#ndr998548_0">[3]</a><a id="rndr998548_0"></a></sup>  
+</div>
+<!-- id: 1100253 --><a id="art2-com3ter" name="art2-com3ter"></a><div class="comma">
+<div class="num">3 ter.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2023, la facoltà della periodicità quadrimestrale per i versamenti è altresì prevista per le autovetture e gli autoveicoli adibiti ad uso di noleggio a lungo termine senza conducente.</div><sup><a class="rifnota" href="#ndr1100253_0">[4]</a><a id="rndr1100253_0"></a></sup>  
+</div>
+<!-- id: 1121188 --><a id="art2-com3quater" name="art2-com3quater"></a><div class="comma">
+<div class="num">3 quater.&nbsp;</div><div class="corpo">Per i pagamenti da effettuare mediante domiciliazione bancaria riferiti a periodi d'imposta successivi all'anno 2025, la tassa automobilistica è ridotta del 5 per cento rispetto alla vigente tariffa ordinaria indicata nel tariffario regionale delle tasse automobilistiche. La domiciliazione bancaria non è consentita per un parco veicolare superiore a 10 veicoli appartenenti allo stesso soggetto alla data della richiesta di adesione al servizio. Il superamento di tale limite, alla data del 31 dicembre di ciascun anno, determina la decadenza dal beneficio, con revoca d'ufficio del mandato per domiciliazione dal periodo d'imposta successivo. Per l'espletamento delle attività a supporto della domiciliazione bancaria, la Regione si avvale del servizio reso dall'istituto tesoriere regionale. Con provvedimento del dirigente competente per materia sono definite le modalità applicative e gestionali per l'attuazione delle disposizioni di cui al presente comma.</div><sup><a class="rifnota" href="#ndr1121188_0">[5]</a><a id="rndr1121188_0"></a></sup>  
+</div>
+  
+</div>
+<!-- id: 949103 --><a id="art3" name="art3"></a><div class="articolo">
+<div class="num">Art. 3.&nbsp;</div><div class="rubrica">(Perdita di possesso)</div><!-- id: 949105 --><a id="art3-com1" name="art3-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2004 il contribuente, che si trovi nella condizione di registrare la perdita di possesso di un veicolo per furto o rottamazione in corso di validità della tassa automobilistica regionale versata, può richiedere la compensazione su una nuova targa o il rimborso di quota parte del pagamento effettuato in base alle modalità di seguito descritte:</div><!-- id: 949107 --><a id="art3-com1-leta" name="art3-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">è riconosciuto il diritto alla compensazione o al rimborso per il periodo nel quale non si è goduto del possesso del veicolo, purchè sia pari almeno ad un quadrimestre. La compensazione o il rimborso vengono riconosciuti in misura proporzionale al numero di mesi interi successivi a quello in cui si è verificato l'evento interruttivo del possesso, derivante da furto o demolizione del veicolo;</div>  
+</div>
+<!-- id: 949109 --><a id="art3-com1-letb" name="art3-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">qualora si abbia una nuova immatricolazione o fattispecie ad essa assimilabile, in sostituzione di un veicolo per cui lo stesso titolare ha perso il possesso per furto o demolizione, è riconosciuta al contribuente la facoltà di ridurre l'importo da versare a titolo di tassa automobilistica per il nuovo veicolo. L'importo della riduzione è pari alla quota parte di tassa pagata sul precedente veicolo per il periodo in cui non si è goduto del possesso. L'applicazione di tale riduzione è concessa nel caso in cui la nuova immatricolazione o assimilata avvenga entro e non oltre un quadrimestre dal verificarsi della perdita di possesso del veicolo precedente.</div>  
+</div>
+  
+</div>
+<!-- id: 949111 --><a id="art3-com2" name="art3-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Nel caso in cui il contribuente non intenda avvalersi della riduzione di cui al comma 1 o nel caso in cui il veicolo di cui si è perduto il possesso non venga sostituito si procede, comunque, al rimborso della quota parte di tassa automobilistica per il periodo di mancato godimento pari comunque ad almeno un quadrimestre.</div>  
+</div>
+  
+</div>
+<!-- id: 949113 --><a id="art4" name="art4"></a><div class="articolo">
+<div class="num">Art. 4.&nbsp;</div><div class="rubrica">(Variazioni di importi della tassa automobilistica)</div><!-- id: 949115 --><a id="art4-com1" name="art4-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2004 la tassa automobilistica regionale e quella di circolazione sono fissate in:</div><!-- id: 949117 --><a id="art4-com1-leta" name="art4-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">
+								20,00 euro per i ciclomotori, con esclusione dei quadricicli normati dall'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2002-12-27;289~art18-com2">articolo 18, comma 2, della legge 27 dicembre 2002, n. 289</a>
+								(Legge Finanziaria 2003);
+							</div>  
+</div>
+<!-- id: 949119 --><a id="art4-com1-letb" name="art4-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">22,00 euro per i motocicli, a cui deve aggiungersi 1,00 euro per ogni Kw per motocicli di potenza superiore a 11 Kw;</div>  
+</div>
+<!-- id: 949121 --><a id="art4-com1-letc" name="art4-com1-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">25,00 euro per le roulottes e i rimorchi speciali;</div>  
+</div>
+<!-- id: 998550 --><a id="art4-com1-letd" name="art4-com1-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">1,00 euro a Kw o 0,75 euro per Cv per autocaravan.
+						</div><sup><a class="rifnota" href="#ndr998550_0">[6]</a><a id="rndr998550_0"></a></sup>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 949125 --><a id="art5" name="art5"></a><div class="articolo">
+<div class="num">Art. 5.&nbsp;</div><div class="rubrica">(Riduzioni ed esenzioni)</div><!-- id: 949127 --><a id="art5-com1" name="art5-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2004 sono soppresse tutte le riduzioni attualmente in vigore ad eccezione di quelle per le seguenti categorie, la cui percentuale di riduzione rimane invariata:</div><!-- id: 949129 --><a id="art5-com1-leta" name="art5-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">autovetture adibite al servizio pubblico di piazza;</div>  
+</div>
+<!-- id: 949131 --><a id="art5-com1-letb" name="art5-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">autovetture adibite a scuola guida;</div>  
+</div>
+<!-- id: 949133 --><a id="art5-com1-letc" name="art5-com1-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">autoveicoli per il trasporto di cose muniti di sospensione pneumatica all'asse o agli assi motore, o di sospensione riconosciuta ad essi equivalente.</div>  
+</div>
+<!-- id: 998552 --><a id="art5-com1-letcbis" name="art5-com1-letcbis"></a><div class="el">
+<div class="num">c bis)&nbsp;</div><div class="corpo">autobus e autovetture adibite a servizio di noleggio con conducente (articolo 85 decreto legislativo 30 aprile 1992, n. 285 "Nuovo codice della strada")</div><sup><a class="rifnota" href="#ndr998552_0">[7]</a><a id="rndr998552_0"></a></sup>  
+</div>
+  
+</div>
+<!-- id: 949135 --><a id="art5-com2" name="art5-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Sono esentati dalla tassa automobilistica le seguenti categorie di veicoli:</div><!-- id: 949137 --><a id="art5-com2-leta" name="art5-com2-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">gli autoveicoli del Presidente della Repubblica e quelli in dotazione permanente del Segretario generale della Presidenza della Repubblica;</div>  
+</div>
+<!-- id: 998554 --><a id="art5-com2-letb" name="art5-com2-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">i veicoli di ogni specie in dotazione fissa dei Corpi armati civili e militari dello Stato e della Protezione civile, provvisti di speciali targhe di riconoscimento, e i veicoli esclusivamente destinati, per conto dello Stato, delle Regioni, delle Province e Comuni o di associazioni umanitarie, al servizio di estinzione incendi e di protezione civile;
+						</div><sup><a class="rifnota" href="#ndr998554_0">[8]</a><a id="rndr998554_0"></a></sup>  
+</div>
+<!-- id: 949141 --><a id="art5-com2-letc" name="art5-com2-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">gli autoveicoli degli agenti diplomatici e consolari, regolarmente accreditati in Italia, a condizione di reciprocità di trattamento;</div>  
+</div>
+<!-- id: 1114213 --><a id="art5-com2-letd" name="art5-com2-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">gli autobus adibiti a trasporto pubblico di linea e a decorrere dall'anno di imposta 2025 i veicoli che sono adibiti al trasporto scolastico di proprietà degli enti locali;</div><sup><a class="rifnota" href="#ndr1114213_0">[9]</a><a id="rndr1114213_0"></a></sup>  
+</div>
+<!-- id: 949145 --><a id="art5-com2-lete" name="art5-com2-lete"></a><div class="el">
+<div class="num">e)&nbsp;</div><div class="corpo">
+								le autoambulanze di cui alla tariffa I del
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1953-02-05;39">decreto del Presidente della Repubblica 5 febbraio 1953, n. 39</a>
+								(Testo unico delle leggi sulle tasse automobilistiche);
+							</div>  
+</div>
+<!-- id: 949147 --><a id="art5-com2-letf" name="art5-com2-letf"></a><div class="el">
+<div class="num">f)&nbsp;</div><div class="corpo">i veicoli atti al carico, scarico e compattazione dei rifiuti solidi urbani e/o adibiti allo spurgo dei pozzi neri, la cui attrezzatura deve essere fissa e permanente oppure, qualora scarrabili, in caso di intercambiabilità vincolata al caricamento di sola struttura con medesima caratteristica, per i quali si prevede l'esenzione dal pagamento sia della tassa di possesso che dell'integrazione dovuta per la massa rimorchiabile;</div>  
+</div>
+<!-- id: 1105405 --><a id="art5-com2-letg" name="art5-com2-letg"></a><div class="el">
+<div class="num">g)&nbsp;</div><div class="corpo">gli autoveicoli, i motoveicoli e ciclomotori elettrici e gli autoveicoli alimentati esclusivamente a gas metano e a gas di petrolio liquefatto (GPL) e, per cinque annualità a decorrere dalla data di immatricolazione, quelli a doppia alimentazione 	benzina/elettrica con potenza complessiva non superiore a 100 kilowatt, benzina/metano e benzina/GPL, già dotati di dispositivo per la circolazione con gas metano o GPL alla conclusione del ciclo di produzione e prima dell'immissione in commercio; per i veicoli provenienti da altra regione o provincia autonoma l'esenzione temporanea quinquennale opera limitatamente al periodo che intercorre tra la data di immatricolazione e il compimento del quinto anno; l'esenzione, in ogni caso, non è cumulabile con quella di cui alla lettera g bis); i veicoli che hanno beneficiato dell'esenzione temporanea quinquennale e per i quali, dal sesto anno, decorre l'obbligo di pagamento, sono assoggettati alla tassa automobilistica ordinaria, calcolata sulla base della tariffa fissa di euro 2,58 per kilowatt, ridotta a un quinto se dotati di dispositivo per la circolazione con gas metano e ad un quarto se dotati di dispositivo per la circolazione a GPL; i veicoli ad alimentazione ibrida continuano ad essere assoggettati alla tassa limitatamente alla potenza sviluppata dal motore termico; per l'anno di imposta 2024, la tassa automobilistica non è dovuta per i veicoli per i quali decorreva l'obbligo di pagamento in misura ridotta a un quinto se dotati di dispositivo per la circolazione con gas metano e a un quarto se dotati di dispositivo per la circolazione a GPL; per i veicoli ibridi benzina/elettrico che hanno già beneficiato dell'esenzione quinquennale, per l'anno di imposta 2024, il pagamento della tassa automobilistica è ridotto in misura pari al 50 per cento;</div><sup><a class="rifnota" href="#ndr1105405_0">[10]</a><a id="rndr1105405_0"></a></sup>  
+</div>
+<!-- id: 1044004 --><a id="art5-com2-letgbis" name="art5-com2-letgbis"></a><div class="el">
+<div class="num">g bis)&nbsp;</div><div class="corpo">nonché per cinque annualità, a decorrere dal primo periodo utile dopo l'entrata in vigore della presente legge, i veicoli di potenza non superiore ai 100 Kw conformi alla direttiva 94/12/CE del Parlamento europeo e del Consiglio del 23 marzo 1994 e seguenti, appartenenti alle categorie M1 e N1, su cui è installato un sistema di alimentazione a GPL od a metano, collaudato dopo l'entrata in vigore della legge di conversione del decreto legge 3 ottobre 2006, n. 262 (Disposizioni urgenti in materia tributaria e finanziaria), l'esenzione di cui alla presente lettera spetta una sola volta limitatamente alla prima installazione; tali veicoli, per i quali, dal sesto anno, decorre l'obbligo di pagamento, sono assoggettati alla tassa automobilistica ordinaria, calcolata sulla base della tariffa fissa di euro 2,58 per kilowatt;</div><sup><a class="rifnota" href="#ndr1044004_0">[11]</a><a id="rndr1044004_0"></a></sup>  
+</div>
+<!-- id: 1114221 --><a id="art5-com2-letgter" name="art5-com2-letgter"></a><div class="el">
+<div class="num">g ter)&nbsp;</div><div class="corpo">i veicoli ibridi benzina/elettrico immatricolati a decorrere dal 1° gennaio 2025 e con potenza inferiore o uguale a 100 kw, appartenenti alle categorie M1 e N1, compresi quelli a ricarica esterna, di classe almeno Euro 6 e immatricolati nuovi di fabbrica, sono assoggettati al pagamento della tassa automobilistica in misura ridotta pari al 50 per cento della tassa per le prime cinque annualità;</div><sup><a class="rifnota" href="#ndr1114221_0">[12]</a><a id="rndr1114221_0"></a></sup>  
+</div>
+<!-- id: 1110633 --><a id="art5-com2-leth" name="art5-com2-leth"></a><div class="el">
+<div class="num">h)&nbsp;</div><div class="corpo">i veicoli delle organizzazioni di volontariato, iscritte al Runts utilizzati esclusivamente per le attività statutarie di interesse generale, con esclusione delle autovetture di cilindrata pari o superiore a 2000 centimetri cubici se con motore a benzina e a 2800 centimetri cubici se con motore diesel, delle cooperative sociali iscritte all'apposito albo regionale, delle aziende pubbliche di servizio alla persona e degli Istituti Pubblici di Assistenza e Beneficenza (IPAB) che svolgono in via esclusiva attività nei confronti dei minori, degli anziani, dei portatori di handicap fisici e psichici, pena la decadenza dal diritto, le domande per la fruizione dei benefici di cui alla presente lettera devono essere inoltrate alla competente struttura regionale, anche per mezzo degli uffici individuati dall'Amministrazione regionale o in via telematica, entro novanta giorni dalla scadenza prevista per il pagamento della relativa tassa automobilistica.</div><sup><a class="rifnota" href="#ndr1110633_0">[13]</a><a id="rndr1110633_0"></a></sup>  
+</div>
+<!-- id: 1114214 --><a id="art5-com2-leth" name="art5-com2-leth"></a><div class="el">
+<div class="num">&nbsp;</div><div class="corpo"></div>  
+</div>
+  
+</div>
+<!-- id: 1042506 --><a id="art5-com2bis" name="art5-com2bis"></a><div class="comma">
+<div class="num">2 bis.&nbsp;</div><div class="corpo">Il fermo del veicolo disposto dai concessionari o dall'agente della riscossione, ai sensi dell' articolo 86 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602 (Disposizioni sulla riscossione delle imposte sul reddito), non rientra tra le fattispecie che fanno venir meno l'obbligo del pagamento della tassa automobilistica ordinaria. </div><sup><a class="rifnota" href="#ndr1042506_0">[14]</a><a id="rndr1042506_0"></a></sup>  
+</div>
+  
+</div>
+<!-- id: 949153 --><a id="art6" name="art6"></a><div class="articolo">
+<div class="num">Art. 6.&nbsp;</div><div class="rubrica">(Tasse automobilistiche dovute in relazione alla massa rimorchiabile e tasse automobilistiche per trattori stradali)</div><!-- id: 949155 --><a id="art6-com1" name="art6-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							A decorrere dal 1° gennaio 2004 le categorie di veicoli e gli importi fissati dalla tabella 2 bis di cui all'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-21;342~art61-com5">articolo 61, comma 5, della legge 21 novembre 2000, n. 342</a>
+							(Misure in materia fiscale) sono sostituiti dai seguenti:
+						</div><!-- id: 949157 --><a id="art6-com1-leta" name="art6-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">per autoveicoli di massa complessiva superiore a 6 tonnellate e fino a 17,99 tonnellate euro 258,00;</div>  
+</div>
+<!-- id: 949159 --><a id="art6-com1-letb" name="art6-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">per autoveicoli di massa complessiva pari o superiore a 18 tonnellate euro 568,00;</div>  
+</div>
+<!-- id: 949161 --><a id="art6-com1-letc" name="art6-com1-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">per trattori stradali a 2 assi euro 568,00;</div>  
+</div>
+<!-- id: 949163 --><a id="art6-com1-letd" name="art6-com1-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">per trattori stradali a 3 assi euro 801,00.</div>  
+</div>
+  
+</div>
+<!-- id: 949165 --><a id="art6-com2" name="art6-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Per gli anni 2001, 2002 e 2003 è data facoltà a tutti coloro che pur avendo l'annotazione della massa rimorchiabile sulla carta di circolazione erano oggettivamente nell'impossibilità di trainare oppure che si sono avvalsi della facoltà di richiedere l'annotazione come da circolare del Ministero delle Finanze n. 12 del 31 gennaio 2001 (Esenzione dal pagamento del tributo aggiuntivo per le automotrici la cui carta di circolazione rechi un'annotazione di inibizione al traino per motivi tecnici, ovvero amministrativi) di produrre autocertificazione o documentazione a comprova del fatto che la maggiorazione della tassa per la rimorchiabilità non era dovuta. Non è comunque ammesso il rimborso a favore di chi abbia eseguito il pagamento della maggiorazione.</div>  
+</div>
+  
+</div>
+<!-- id: 949167 --><a id="art7" name="art7"></a><div class="articolo">
+<div class="num">Art. 7.&nbsp;</div><div class="rubrica">(Tassa automobilistica regionale per le targhe prova)</div><!-- id: 949169 --><a id="art7-com1" name="art7-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2004 l'importo della tassa automobilistica regionale per le targhe prova è corrisposto per l'intero anno solare e preventivamente al rilascio delle targhe stesse.</div>  
+</div>
+<!-- id: 949171 --><a id="art7-com2" name="art7-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Gli importi della tassa di cui al comma 1 sono fissati in:</div><!-- id: 949173 --><a id="art7-com2-leta" name="art7-com2-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">210,00 euro per gli autoveicoli;</div>  
+</div>
+<!-- id: 949175 --><a id="art7-com2-letb" name="art7-com2-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">32,00 euro per i ciclomotori e per i motocicli.</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 1044013 --><a id="art8" name="art8"></a><div class="articolo">
+<div class="num">Art. 8.<sup><a class="rifnota" href="#ndr1044013_0">[15]</a><a id="rndr1044013_0"></a></sup>&nbsp;</div><div class="rubrica">(Tassa per le auto storiche e per particolari categorie di veicoli)
+					
+					
+					
+					
+					
+				</div><!-- id: 1044008 --><a id="art8-com1" name="art8-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Gli autoveicoli ed i motoveicoli che abbiano compiuto 30 anni dalla costruzione sono assoggettati alla tassa di circolazione nella misura fissa di euro 30,00 per le autovetture e di euro 20,00 per i motoveicoli, ad uso privato. Sono esclusi da tale agevolazione i veicoli adibiti ad uso professionale utilizzati nell'esercizio di attività di impresa o di arti e professioni.
+					</div><sup><a class="rifnota" href="#ndr1044008_0">[16]</a><a id="rndr1044008_0"></a></sup>  
+</div>
+<!-- id: 1044010 --><a id="art8-com1bis" name="art8-com1bis"></a><div class="comma">
+<div class="num">1 bis.&nbsp;</div><div class="corpo">Le autovetture e i motocicli che hanno compiuto venti anni dalla data di prima immatricolazione sono soggetti, fino al raggiungimento del requisito di cui al comma 1, al pagamento della tassa automobilistica ordinaria ridotta del 10 per cento. </div><sup><a class="rifnota" href="#ndr1044010_0">[17]</a><a id="rndr1044010_0"></a></sup>  
+</div>
+<!-- id: 1042508 --><a id="art8-com2" name="art8-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">(...)</div><sup><a class="rifnota" href="#ndr1042508_0">[18]</a><a id="rndr1042508_0"></a></sup>  
+</div>
+<!-- id: 1042510 --><a id="art8-com3" name="art8-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">La Giunta regionale provvede con propria deliberazione a definire le procedure per il conseguimento dell'agevolazione di cui al comma 1.
+					</div><sup><a class="rifnota" href="#ndr1042510_0">[19]</a><a id="rndr1042510_0"></a></sup>  
+</div>
+<!-- id: 949185 --><a id="art8-com4" name="art8-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">
+							Per gli anni 2001, 2002 e 2003 sono esentati dalla tassa di possesso i soggetti proprietari dei veicoli individuati dall'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000;342~art63">articolo 63 della l. 342/2000</a>
+							che producano idonea documentazione.
+						</div>  
+</div>
+<!-- id: 949187 --><a id="art8-com5" name="art8-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">
+							La Giunta regionale definisce con apposito provvedimento le disposizioni di cui all'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000;342~art63">articolo 63 della l. 342/2000</a>
+							.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1100258 --><a id="art9" name="art9"></a><div class="articolo">
+<div class="num">Art. 9.<sup><a class="rifnota" href="#ndr1100258_0">[20]</a><a id="rndr1100258_0"></a></sup>&nbsp;</div><div class="rubrica">(Interruzione dell'obbligo di pagamento)</div><!-- id: 1100259 --><a id="art9-com1" name="art9-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Gli elenchi previsti dall'articolo 5, commi 44 e 45, del decreto-legge 30 dicembre 1982, n. 953 (Misure in materia tributaria), convertito, con modificazioni, dalla legge 28 febbraio 1983, n. 53 , sono compilati dal sistema informativo regionale sulla base della trascrizione, nei pubblici registri, del titolo di proprietà a favore delle imprese autorizzate o comunque abilitate al commercio dei veicoli. La trascrizione nei pubblici registri, ai fini di cui al presente comma, deve essere richiesta e deve perfezionarsi entro il mese successivo a quello di pagamento della tassa automobilistica.</div>  
+</div>
+<!-- id: 1100260 --><a id="art9-com2" name="art9-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Gli elenchi di cui al comma 1 sono compilati dalla Regione e trasmessi in via telematica alle imprese interessate per il dovuto riscontro.</div>  
+</div>
+<!-- id: 1100261 --><a id="art9-com3" name="art9-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Contestualmente agli elenchi, il sistema informativo regionale mette a disposizione delle imprese interessate l'avviso per il pagamento del diritto fisso previsto dall' articolo 5, comma 47, del decreto-legge 953/1982 e dovuto per ciascun veicolo preso in carico. L'impresa è tenuta al pagamento del diritto fisso nel termine di sessanta giorni dal ricevimento dell'avviso.</div>  
+</div>
+<!-- id: 1100262 --><a id="art9-com4" name="art9-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Ai fini dell'interruzione dell'obbligo di pagamento i soggetti autorizzati o comunque abilitati al commercio e alla rivendita dei veicoli concessi in uso di noleggio senza conducente, di cui risultano proprietari, sono tenuti a variare la destinazione d'uso di tali veicoli, ai sensi dell' articolo 82 del decreto legislativo 30 aprile 1992, n. 285 (Nuovo codice della strada), da uso di terzi a uso proprio.</div>  
+</div>
+  
+</div>
+<!-- id: 949197 --><a id="art10" name="art10"></a><div class="articolo">
+<div class="num">Art. 10.&nbsp;</div><div class="rubrica">(Modalità di esenzione per i soggetti disabili)</div><!-- id: 1114544 --><a id="art10-com1" name="art10-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La persona disabile grave, secondo la definizione dell'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;104~art3-com3">articolo 3, comma 3, della legge 5 febbraio 1992, n. 104</a>
+							(Legge-quadro per l'assistenza, l'integrazione e i diritti delle persone handicappate), 	per ridotte o impedite capacità motorie permanenti, di cui all' articolo 8, della legge 27 dicembre 1997, n. 449 (Misure per la stabilizzazione della finanza pubblica), ovvero invalida con capacità di deambulazione sensibilmente ridotta, di cui all' articolo 381, del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495 (Regolamento di esecuzione e di attuazione del nuovo codice della strada), ovvero invalida con grave limitazione della capacità di deambulazione o affetta da pluriamputazioni, di cui all' articolo 30, comma 7, della legge 23 dicembre 2000, n. 388 (Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato - legge finanziaria 2001), ovvero il soggetto cui il disabile sia fiscalmente a carico, che risulti proprietaria di veicoli come individuati all'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1953;39~art17-com1-letfbis">articolo 17, comma 1, lettera f bis), del d.p.r. 39/1953</a>
+							, limitatamente ad un solo veicolo, non è tenuta al pagamento della tassa automobilistica regionale.</div><sup><a class="rifnota" href="#ndr1114544_0">[21]</a><a id="rndr1114544_0"></a></sup>  
+</div>
+<!-- id: 1022181 --><a id="art10-com2" name="art10-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">L'esenzione di cui al comma 1 è estesa alle persone con handicap psichico e mentale, in possesso di indennità di accompagnamento e alle persone non vedenti e ipovedenti gravi, come classificate all' articolo 4 della legge 3 aprile 2001, n. 138 (Classificazione e quantificazione delle minorazioni visive e norme in materia di accertamenti oculistici) o sordomute assolute. 
+					</div><sup><a class="rifnota" href="#ndr1022181_0">[22]</a><a id="rndr1022181_0"></a></sup>  
+</div>
+<!-- id: 949203 --><a id="art10-com3" name="art10-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">L'esenzione di cui al comma 1 è estesa alle persone invalide per ridotte o impedite capacità motorie limitatamente ai veicoli di proprietà degli stessi, adattati in funzione dell'invalidità accertata dalle competenti commissioni mediche pubbliche. L'adattamento del veicolo deve risultare dalla relativa carta di circolazione e viene ad esso equiparato l'adattamento del veicolo prodotto in serie che risponda alle prescrizioni di guida contenute nella patente speciale dell'invalido.</div>  
+</div>
+<!-- id: 949205 --><a id="art10-com4" name="art10-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">L'esenzione riconosciuta ai sensi dei commi 1, 2 e 3 può essere trasferita su altro veicolo di proprietà della medesima persona esclusivamente se il veicolo precedentemente esentato sia stato radiato, venduto con regolare voltura ovvero sia stata formalizzata la perdita di possesso.</div>  
+</div>
+<!-- id: 949207 --><a id="art10-com5" name="art10-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">A decorrere dal 1° gennaio 2004 le variazioni di natura soggettiva o oggettiva, rispetto all'esenzione riconosciuta ai sensi dei commi 1, 2, 3 e 4 sono comunicate alla Regione entro trenta giorni dal loro verificarsi o, in caso di decesso, entro novanta giorni dal verificarsi dell'evento. Il veicolo cessato dal regime di esenzione soggiace alle regole previste per i veicoli di nuova immatricolazione di cui all'articolo 2.</div>  
+</div>
+<!-- id: 949209 --><a id="art10-com6" name="art10-com6"></a><div class="comma">
+<div class="num">6.&nbsp;</div><div class="corpo">Pena la decadenza dal diritto, le domande per la fruizione dei benefici di cui ai precedenti commi, devono essere inoltrate, entro novanta giorni dalla scadenza prevista per il pagamento della relativa tassa automobilistica, alle competenti strutture tributarie regionali, ovvero agli uffici individuati dall'Amministrazione regionale.</div>  
+</div>
+  
+</div>
+<!-- id: 949211 --><a id="art11" name="art11"></a><div class="articolo">
+<div class="num">Art. 11.&nbsp;</div><div class="rubrica">
+						(Modalità di rimborso bonus fiscali ai soggetti beneficiari di cui alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2001-04-23;9@2026-02-03">legge regionale 23 aprile 2001, n. 9</a>
+						, che non possono recuperarlo all'atto della presentazione della dichiarazione dei redditi)
+					</div><!-- id: 949213 --><a id="art11-com1" name="art11-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Ai cittadini che usufruiscono dei benefici previsti dalla
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2001-04-23;9@2026-02-03">legge regionale 23 aprile 2001, n. 9</a>
+							(Disposizioni fiscali per l'acquisto delle benzine nei territori regionali di confine) è data facoltà, in alternativa alla compensazione fiscale mediante modello unico, di richiedere alla Regione il rimborso della quota di bonus fiscale maturato, eccedente la detrazione effettuata all'atto del pagamento della tassa automobilistica dovuta.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 949215 --><a id="art12" name="art12"></a><div class="articolo">
+<div class="num">Art. 12.&nbsp;</div><div class="rubrica">(Delega alla Giunta regionale per la gestione degli archivi e per l'attuazione del Protocollo d'intesa)</div><!-- id: 949217 --><a id="art12-com1" name="art12-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Giunta regionale adotta i provvedimenti volti ad attuare convenzioni ed intese con enti istituzionali e soggetti privati per:</div><!-- id: 949219 --><a id="art12-com1-leta" name="art12-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">favorire il raccordo con tutti gli archivi auto esistenti utili ad implementare e migliorare la gestione dell'archivio regionale;</div>  
+</div>
+<!-- id: 949221 --><a id="art12-com1-letb" name="art12-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">
+								attuare il Protocollo d'intesa in materia di tassa automobilistica previsto dall'articolo 5, commi 1 e 2, del decreto del Ministero delle Finanze 25 novembre 1998, n. 418 (Regolamento recante norme per il trasferimento alle Regioni a
+								 <a target="_blank" href="http://serviziweb.csi.it/solverweb/SolverServlet?urn=urn:nir:regione.piemonte:statuto:2005-03-04;1">Statuto</a>
+								ordinario delle funzioni in materia di riscossione, accertamento, recupero, rimborsi e contenzioso relative alle tasse automobilistiche non erariali);
+							</div>  
+</div>
+<!-- id: 949223 --><a id="art12-com1-letc" name="art12-com1-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">attuare ogni altro adempimento previsto dalla presente legge.</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 949225 --><a id="art13" name="art13"></a><div class="articolo">
+<div class="num">Art. 13.&nbsp;</div><div class="rubrica">(Definizione delle pendenze in materia di tassa automobilistica e ravvedimento operoso)</div><!-- id: 1118825 --><a id="art13-com1" name="art13-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Il contribuente può avviare il ravvedimento operoso con sanzione ridotta, sempre che la violazione non sia stata già constatata e comunque non siano iniziati accessi, ispezioni, verifiche o altre attività amministrative di accertamento delle quali l'autore o i soggetti solidalmente obbligati, abbiano avuto formale conoscenza. Le modalità attuative sono quelle delle disposizioni nazionali vigenti in materia.</div><sup><a class="rifnota" href="#ndr1118825_0">[23]</a><a id="rndr1118825_0"></a></sup>  
+</div>
+<!-- id: 949229 --><a id="art13-com2" name="art13-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Le pendenze in materia di tasse automobilistiche, relative ai periodi per i quali il pagamento doveva essere eseguito negli anni 1999, 2000 e 2001, possono essere definite dai soggetti nei confronti dei quali non siano in corso procedure di accertamento o procedimenti contenziosi mediante il versamento, entro il 30 novembre 2003, della tassa, o maggiore tassa non versata, maggiorata del 10 per cento.</div>  
+</div>
+<!-- id: 949231 --><a id="art13-com3" name="art13-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Le pendenze in materia di tasse automobilistiche, relative ai periodi per i quali il pagamento doveva essere eseguito negli anni 1999, 2000 e 2001, possono essere definite dai soggetti nei quali siano in corso procedure di accertamento o procedimenti contenziosi mediante il versamento, entro il 30 novembre 2003, della tassa, o maggiore tassa non versata maggiorata del 30 per cento.</div>  
+</div>
+<!-- id: 949233 --><a id="art13-com4" name="art13-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Le pendenze relative ai versamenti tardivi possono essere definite, per gli stessi periodi e nel termine di cui al comma 2 ed anche nei casi in cui siano in corso procedure di accertamento o procedimenti contenziosi, mediante il pagamento di una somma pari al 10 per cento della tassa tardivamente versata.</div>  
+</div>
+<!-- id: 949235 --><a id="art13-com5" name="art13-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">Il pagamento entro il 30 novembre 2003 da parte del contribuente della tassa o maggiore tassa di cui ai commi 1, 2, 3 e 4 comporta la sospensione dei procedimenti di accertamento in corso. Tale pagamento comporta la sospensione delle procedure di riscossione coattiva non ancora estinte.</div>  
+</div>
+<!-- id: 949237 --><a id="art13-com6" name="art13-com6"></a><div class="comma">
+<div class="num">6.&nbsp;</div><div class="corpo">Entro trenta giorni dall'entrata in vigore della presente legge la Giunta regionale stabilisce, con propria deliberazione, i criteri e le modalità operative di attuazione delle norme di cui al presente articolo.</div>  
+</div>
+<!-- id: 1066522 --><a id="art13-com6bis" name="art13-com6bis"></a><div class="comma">
+<div class="num">6 bis.&nbsp;</div><div class="corpo">Il ravvedimento operoso o il fermo amministrativo è riferito solamente al veicolo per il quale il contribuente ha omesso il pagamento, mentre altri veicoli di proprietà dello stesso contribuente non vengono computati in predetti ravvedimenti e non possono essere soggetti a fermo amministrativo.</div><sup><a class="rifnota" href="#ndr1066522_0">[24]</a><a id="rndr1066522_0"></a></sup>  
+</div>
+  
+</div>
+<!-- id: 949239 --><a id="art14" name="art14"></a><div class="articolo">
+<div class="num">Art. 14.&nbsp;</div><div class="rubrica">(Norma transitoria)</div><!-- id: 949241 --><a id="art14-com1" name="art14-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Le scadenze attualmente attribuite ai veicoli presenti in archivio restano in vigore fino a che non si verifichino condizioni che interrompano l'obbligo del versamento della tassa o l'uscita da un regime di riduzioni o di esenzioni, ai sensi degli articoli 5, 9 e 10, e che comportino pertanto l'applicazione di quanto previsto dall'articolo 2, comma 1.</div>  
+</div>
+  
+</div>
+
+			</div>
+			
+		<div class="formulafinale">
+      
+				<p>La presente legge regionale sarà pubblicata nel Bollettino Ufficiale della Regione. È fatto obbligo a chiunque spetti di osservarla e di farla osservare come legge della Regione Piemonte.</p>
+			
+    </div>
+		
+		<div class="conclusione">
+      <div class="dataeluogo">Data a Torino, addì 23 settembre 2003</div><div class="sottoscrizioni"><div class="sottoscrivente">p. Enzo Ghigo Il Vice Presidente William Casoni</div><div class="visto"></div></div>
+    </div>
+
+		
+		
+		<div class="col-xs-12"><hr></div>
+    
+    <!-- blocco note al testo -->
+    
+      <p>Note:</p>  
+	    <div class="notecoordinate">
+			  <p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1043998_0"><strong>[1]</strong></a></sup> <span id="ndr1043998_0">Nel comma 2 dell'articolo 1 le parole "E' fatto salvo, per i casi di mancanza del presupposto, duplicazione ed errore materiale, il diritto alla restituzione, disciplinato dall' articolo 2033 del codice civile e, per quanto applicabili, dalle vigenti disposizioni in materia di restituzione della tassa automobilistica" sono state aggiunte ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-30;31@2026-02-03#art3-com1">del comma 1 dell'articolo 3 della legge regionale 31 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1044000_0"><strong>[2]</strong></a></sup> <span id="ndr1044000_0">Il comma 2 bis dell'articolo 2 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-30;31@2026-02-03#art3-com2">dal comma 2 dell'articolo 3 della legge regionale 31 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998548_0"><strong>[3]</strong></a></sup> <span id="ndr998548_0">Il comma 3 bis dell'articolo 2 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2026-02-03#art4-com1">dal comma 1 dell'articolo 4 della legge regionale 9 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1100253_0"><strong>[4]</strong></a></sup> <span id="ndr1100253_0">Il comma 3 ter dell'articolo 2 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2023-04-24;5@2026-02-03#art4-com1">dal comma 1 dell'articolo 4 della legge regionale 5 del 2023.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1121188_0"><strong>[5]</strong></a></sup> <span id="ndr1121188_0">Il comma 3 quater dell'articolo 2 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2026-02-03;2@2026-02-03#art11-com1">dal comma 1 dell'articolo 11 della legge regionale 2 del 2026.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998550_0"><strong>[6]</strong></a></sup> <span id="ndr998550_0">Nella lettera d) del comma 1 dell'articolo 4 le parole "autoveicoli speciali" sono state sostituite dalle parole "autocaravan" ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2026-02-03#art4-com2">del comma 2 dell'articolo 4 della legge regionale 9 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998552_0"><strong>[7]</strong></a></sup> <span id="ndr998552_0">La lettera c bis) del comma 1 dell'articolo 5 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2026-02-03#art4-com3">dal comma 3 dell'articolo 4 della legge regionale 9 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998554_0"><strong>[8]</strong></a></sup> <span id="ndr998554_0">Nella lettera b del comma 2 dell'articolo 5 dopo la parola "incendi" sono state aggiunte le parole "e di protezione civile" ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2026-02-03#art4-com4">del comma 4 dell'articolo 4 della legge regionale 9 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1114213_0"><strong>[9]</strong></a></sup> <span id="ndr1114213_0">Nella lettera d) del comma 2 dell'articolo 5 le parole "e a decorrere dall'anno di imposta 2025 i veicoli che sono adibiti al trasporto scolastico di proprietà degli enti locali" sono state aggiunte ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2024-11-29;26@2026-02-03#art5-com1">del comma 1 dell'articolo 5 della legge regionale 26 del 2024.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1105405_0"><strong>[10]</strong></a></sup> <span id="ndr1105405_0">Nella lettera g) del comma 2 dell'articolo 5 le parole "per l'anno di imposta 2024, la tassa automobilistica non è dovuta per i veicoli per i quali decorreva l'obbligo di pagamento in misura ridotta a un quinto se dotati di dispositivo per la circolazione con gas metano e a un quarto se dotati di dispositivo per la circolazione a GPL; per i veicoli ibridi benzina/elettrico che hanno già beneficiato dell'esenzione quinquennale, per l'anno di imposta 2024, il pagamento della tassa automobilistica è ridotto in misura pari al 50 per cento" sono state aggiunte ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2023-11-30;33@2026-02-03#art26-com1">del comma 1 dell'articolo 26 della legge regionale 33 del 2023.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1044004_0"><strong>[11]</strong></a></sup> <span id="ndr1044004_0">Nella lettera g bis) del comma 2 dell'articolo 5 le parole "tali veicoli, per i quali, dal sesto anno, decorre l'obbligo di pagamento, sono assoggettati alla tassa automobilistica ordinaria, calcolata sulla base della tariffa fissa di euro 2,58 per kilowatt;" sono state aggiunte ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-30;31@2026-02-03#art3-com4">del comma 4 dell'articolo 3 della legge regionale 31 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1114221_0"><strong>[12]</strong></a></sup> <span id="ndr1114221_0">La lettera g ter) del comma 2 dell'articolo 5 è stata inserita <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2024-11-29;26@2026-02-03#art5-com2">dal comma 2 dell'articolo 5 della legge regionale 26 del 2024.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1110633_0"><strong>[13]</strong></a></sup> <span id="ndr1110633_0">Nella lettera h) del comma 2 dell'articolo 5 le parole "iscritte nei registri previsti dalla normativa vigente utilizzati esclusivamente per l'attività propria di volontariato" sono state sostituite dalle parole "iscritte al Runts utilizzati esclusivamente per le attività statutarie di interesse generale"  ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2024-03-26;8@2026-02-03#art17-com1">del comma 1 dell'articolo 17 della legge regionale 8 del 2024.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1042506_0"><strong>[14]</strong></a></sup> <span id="ndr1042506_0">Il comma 2 bis dell'articolo 5 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-05-14;9@2026-02-03#art13-com2">dal comma 2 dell'articolo 13 della legge regionale 9 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1044013_0"><strong>[15]</strong></a></sup> <span id="ndr1044013_0">Nell'articolo 8 la rubrica è stata sostituita ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-30;31@2026-02-03#art3-com8">dal comma 8 dell'articolo 3 della legge regionale 31 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1044008_0"><strong>[16]</strong></a></sup> <span id="ndr1044008_0">Nel comma 1 dell'articolo 8 le parole " Le autovetture" sono state sostituite dalle parole "Gli autoveicoli" e le parole " per trasporto persone" sono state soppresse ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-30;31@2026-02-03#art3-com6">del comma 6 dell'articolo 3 della legge regionale 31 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1044010_0"><strong>[17]</strong></a></sup> <span id="ndr1044010_0">Il comma 1 bis dell'articolo 8 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-30;31@2026-02-03#art3-com7">dal comma 7 dell'articolo 3 della legge regionale 31 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1042508_0"><strong>[18]</strong></a></sup> <span id="ndr1042508_0">Il comma 2 dell'articolo 8 è stato abrogato <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-05-14;9@2026-02-03#art13-com3">dal comma 3 dell'articolo 13 della legge regionale 9 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1042510_0"><strong>[19]</strong></a></sup> <span id="ndr1042510_0">Nel comma 3 dell'articolo 8 le parole "di cui ai commi 1 e 2" sono state sostituite dalle parole "di cui al comma 1" ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-05-14;9@2026-02-03#art13-com4">del comma 4 dell'articolo 13 della legge regionale 9 del 2015.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1100258_0"><strong>[20]</strong></a></sup> <span id="ndr1100258_0">L'articolo 9 è stato sostituito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2023-04-24;5@2026-02-03#art5-com1">dal comma 1 dell'articolo 5 della legge regionale 5 del 2023.</a> Il comma 2 dell' art. 5 della l.r. 5/2023 prevede che la sostituzione entri in vigore con decorrenza dal 1° gennaio 2024. </span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1114544_0"><strong>[21]</strong></a></sup> <span id="ndr1114544_0">Nel comma 1 dell'articolo 10 le parole "per ridotte o impedite capacità motorie permanenti" sono state sostituite dalle parole "	per ridotte o impedite capacità motorie permanenti, di cui all' articolo 8, della legge 27 dicembre 1997, n. 449 (Misure per la stabilizzazione della finanza pubblica), ovvero invalida con capacità di deambulazione sensibilmente ridotta, di cui all' articolo 381, del decreto del Presidente della Repubblica 16 dicembre 1992, n. 495 (Regolamento di esecuzione e di attuazione del nuovo codice della strada), ovvero invalida con grave limitazione della capacità di deambulazione o affetta da pluriamputazioni, di cui all' articolo 30, comma 7, della legge 23 dicembre 2000, n. 388 (Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato - legge finanziaria 2001)" ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2025-02-27;1@2026-02-03#art10-com1">del comma 1 dell'articolo 10 della legge regionale 1 del 2025.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1022181_0"><strong>[22]</strong></a></sup> <span id="ndr1022181_0">Il comma 2 dell'articolo 10 è stato sostituito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2009-12-30;36@2026-02-03#art1-com1">dal comma 1 dell'articolo 1 della legge regionale 36 del 2009.</a>
+<br>Le disposizioni contenute in questo comma si applicano a partire dall'anno solare 2009.</br></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1118825_0"><strong>[23]</strong></a></sup> <span id="ndr1118825_0">Il comma 1 dell'articolo 13 è stato sostituito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2025-07-08;9@2026-02-03#art67-com1">dal comma 1 dell'articolo 67 della legge regionale 9 del 2025.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1066522_0"><strong>[24]</strong></a></sup> <span id="ndr1066522_0">Il comma 6 bis dell'articolo 13 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2018-04-05;4@2026-02-03#art31-com1">dal comma 1 dell'articolo 31 della legge regionale 4 del 2018.</a></span></p>
+
+			</div>
+		    
+    
+    </div> <!-- fine Legge Regionale -->
+    </div> <!-- fine NIR -->
+    <div class="noPrint toTop"><a href="#top"><i style="color:white;" class="fa fa-caret-up"></i></a></div>
+    </div> <!-- fine div main -->
+  </div> <!-- fine outer main -->
+    
+			
+
+ 
+		<footer id="t3-footer" class="wrap t3-footer">
+			<section class="t3-copyright">
+				<div class="container">
+					<div class="custom"></div>
+				</div>
+			</section>
+		</footer>
+
+
+ 
+      <script type="text/javascript">
+        $(function(){
+          $("#outerMain").css('opacity','1');
+        });
+      </script> 
+    </body>
+</html>
