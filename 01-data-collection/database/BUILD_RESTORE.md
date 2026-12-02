@@ -85,3 +85,5 @@ Electricity additive S09: apply 056/057 and load five source snapshots and five 
 ACI post-S09 review: baseline 037/038 and existing certified exports unchanged; [targeted turnover acquisition](../electric-mobility/aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md) pending. Integrate selected flow facts separately only after real SQL certification. No integrated build claim.
 
 ACI turnover S06 candidate: after certification apply 062/063 and load two additive fact grains plus source snapshots, exact source and handoff/normalized Release pins pending. [Candidate](../electric-mobility/aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). Do not reload or alter frozen stock exports for the additive dataset-level gate; integrated B01–B06 separately required.
+
+ACI turnover additive S09: apply 062/063 and load three canonical exports from [Release manifest](../electric-mobility/aci-fleet/gap-recovery/final_20261202/release_evidence.json); two source IDs, 49 snapshots, 28,197 native rows, 93,031 typed counts. Preserve vintage and baseline stock; see [certificate](../electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). B01–B06 separate.

@@ -1,0 +1,38 @@
+{
+  "baseline_stock_sha256": "3a33948d573731cd13f395c52431bc96715dd8786eef97310777085c334da91b",
+  "clean_view": 92777,
+  "ddl_sha256": {
+    "001_provenance.sql": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+    "037_aci_vehicle_fleet.sql": "7527915c17131ba08a73caa2334677b848ab6918a6efe3660523313a918c2f73",
+    "038_aci_vehicle_fleet_views.sql": "83a6773fb88ff19ef0a8a5efab8b0d2d937d9315c957e59e10f698a7212f9d94",
+    "062_aci_turnover.sql": "2d819ae9f0725f4b225a2ab2dfbeaed4ec705d155179bc0865aae5068ad87f51",
+    "063_aci_turnover_views.sql": "6dcee1637bf29b3720124224d7bb54a54a958fbc8bb8491745e2c0a6081b55d2"
+  },
+  "docker_image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "exact_workbook_locators": 82806,
+  "full_baseline_reload": false,
+  "native_cells": 294195,
+  "negative_rollbacks": 3,
+  "pdf_view": 10225,
+  "persistent_database": false,
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stock_flow_pairs": 27,
+  "tables": {
+    "wds.aci_turnover_observations": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 93031,
+      "second_load": 0
+    },
+    "wds.aci_turnover_source_rows": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 28197,
+      "second_load": 0
+    },
+    "wds.source_snapshots": {
+      "exact_all_fields_verified_twice": true,
+      "first_load": 49,
+      "second_load": 0
+    }
+  }
+}

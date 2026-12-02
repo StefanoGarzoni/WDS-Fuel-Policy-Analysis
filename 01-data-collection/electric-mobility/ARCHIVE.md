@@ -155,3 +155,5 @@ Three new originals: [Release asset evidence](motus-e-charging/gap-recovery/post
 ## Eurostat electricity additive preservation — 2026-12-02
 
 [Release manifest](electricity-prices/gap-recovery/final_20261202/release_manifest.json): two original packages and one normalized archive, all remote digests verified. Exact [owner evidence ZIP](electricity-prices/gap-recovery/final_20261202/WDS_ELECTRICITY_FINAL_20261202-132947_EVIDENCE.zip) and [review](electricity-prices/gap-recovery/final_20261202/s09_review.json) retained in Git. Baseline original unchanged.
+
+ACI turnover [Release manifest](aci-fleet/gap-recovery/final_20261202/release_evidence.json) pins original acquisition, supplement, normalized archive and handoff. [Review](aci-fleet/gap-recovery/final_20261202/s09_review.json) preserves owner evidence ZIP hash and exact constituent identities; no duplicate outer envelope.

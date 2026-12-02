@@ -7,3 +7,5 @@
 "/processed/aci_sheets.csv" -text -filter -working-tree-encoding
 "/processed/aci_snapshots_final.csv" -text -filter -working-tree-encoding
 "/processed/aci_vehicle_fleet_final.csv" -text -filter -working-tree-encoding
+
+/gap-recovery/final_20261202/** -text -filter -working-tree-encoding

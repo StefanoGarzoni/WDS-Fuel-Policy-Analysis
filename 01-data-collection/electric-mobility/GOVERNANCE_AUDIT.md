@@ -114,3 +114,5 @@ Motus-E post-S09 selected recovery closed: 1,849 / 329, 192 additions, original 
 MIMIT charging P01–P07 closed (selected scope): 15 snapshots, 4,188 facts, exact baseline and October replay, real SQL PASS. [Certificate](public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Category build/restore still open.
 
 Eurostat electricity P01–P07 closed (selected scope), 927,768 source positions including historical vintages. [Certificate](electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Two independent additive replays, real SQL, releases PASS; integrated build still pending.
+
+ACI turnover P01–P07 closed in selected scope: 93,031 facts, 49 snapshots, real SQL exact twice and zero repeat inserts. [Certificate](aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Full stock reload and integrated build separate.

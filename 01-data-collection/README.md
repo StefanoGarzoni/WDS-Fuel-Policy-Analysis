@@ -146,3 +146,5 @@ Motus-E post-S09 P01–P07 closed (selected scope): 1,849 observations, 329 sour
 MIMIT charging post-S09 selected scope closed: 4,188 facts, 15 reports, 32 complete 24-month series. [Certificate](electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat household electricity prices; integrated category build/restore remains open.
 
 Eurostat electricity post-S09 closed (selected scope): 927,768 physical positions, 381,537 numeric, six snapshots. [Certificate](electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Next ACI fleet; category-wide B01–B06 pending.
+
+ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly series. [Certificate](electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat Charging.

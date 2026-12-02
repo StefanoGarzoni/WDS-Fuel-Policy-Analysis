@@ -1,0 +1,33 @@
+{
+  "assets": [
+    {
+      "asset_id": 823090553,
+      "bytes": 18076339,
+      "name": "WDS_ACI_POST_S09_20261202-162950.zip",
+      "sha256": "36097f4730b22b5a0185ea3a7801dc91c3cc9a88fbaa569c062ba353f84733f3",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-turnover-20261202/WDS_ACI_POST_S09_20261202-162950.zip"
+    },
+    {
+      "asset_id": 823091629,
+      "bytes": 664332,
+      "name": "WDS_ACI_AUTOTREND_JAN2024_20261202.zip",
+      "sha256": "e59606d792fef2437e715c42b94cffda6a2ec31309ebc59ac28c1d74b400d166",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-turnover-20261202/WDS_ACI_AUTOTREND_JAN2024_20261202.zip"
+    },
+    {
+      "asset_id": 823091751,
+      "bytes": 8982218,
+      "name": "WDS_ACI_TURNOVER_NORMALIZED_20261202.zip",
+      "sha256": "6d262731d22980538cfa853493fda715183925e5c787cb138f01d5d6ee9a1d73",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-turnover-20261202/WDS_ACI_TURNOVER_NORMALIZED_20261202.zip"
+    },
+    {
+      "asset_id": 823092343,
+      "bytes": 20310,
+      "name": "WDS_ACI_TURNOVER_FINAL_HANDOFF.zip",
+      "sha256": "c69ebc0177200de019ec75989674a3ad325cdc0aef220a24d0fef12f4ac89766",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/electric-mobility-aci-turnover-20261202/WDS_ACI_TURNOVER_FINAL_HANDOFF.zip"
+    }
+  ],
+  "tag": "electric-mobility-aci-turnover-20261202"
+}

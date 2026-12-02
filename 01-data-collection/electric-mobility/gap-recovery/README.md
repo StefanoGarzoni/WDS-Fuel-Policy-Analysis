@@ -110,3 +110,5 @@ UNRAE R11 selected candidate: [Credit & Mobility press claims](../italy-registra
 **ACI P01–P04 checkpoint:** [review](../aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Existing stock S09 unchanged. Material turnover/radiazioni selection and Auto-Trend acquisition in one batch; six historic gaps retained. Direct owner audit and source review pending.
 
 **ACI P05 frozen:** [final turnover candidate](../aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). One final owner gate includes targeted December 2022 gap, two canonical reader replays, additive SQL and private Release. No further acquisition planned.
+
+**ACI P07 closed:** [certificate](../aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). 93,031 additional facts; 25 × 322 months, no Auto-Trend gaps. Early PRA and vintage limits retained. Next Eurostat Charging.

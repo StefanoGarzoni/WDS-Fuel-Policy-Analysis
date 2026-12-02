@@ -58,3 +58,5 @@ Motus-E [post-S09 closure](01-data-collection/electric-mobility/motus-e-charging
 MIMIT public charging costs [post-S09 closure](01-data-collection/electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md): 4,188 positions / 15 reports; category integration pending.
 
 Eurostat electricity [post-S09 closure](01-data-collection/electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md): 927,768 source positions, 381,537 numeric; category integration pending.
+
+ACI turnover [post-S09 closure](01-data-collection/electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md): 93,031 typed additions, 25 complete monthly series; integrated build pending.

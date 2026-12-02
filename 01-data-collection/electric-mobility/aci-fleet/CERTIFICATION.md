@@ -48,3 +48,7 @@ Historical ACI 45 observation years 1921–2011; overlapping owner national tota
 - 30,485 typed core positions include blanks, dashes, whitespace and one negative source count. Counts in source-native matrices require table/period/geography/denominator review before aggregation; not all 26.8 million source cells are facts. 37 matrix residuals and earlier anomalies retained; do not silently correct.
 - Acquired flow-support material, additional non-stock tables, OPV export, image-only 2005 note, and further semantic mappings outside scope. Historical note and ISTAT manual transcriptions remain traceable; not independent double transcription. Publication dates unverified, retrospective analysis only.
 - Full second original-extraction replay not executed. Reviewer reassembled and revalidated frozen exports and code/evidence, not a second SQL execution. Originals and full exports remain local (retain durably); license applicability for historical/third-party material not asserted. No permanent DB or new CI.
+
+## Additive certificate — 2026-12-02
+
+[Post-S09 closure](gap-recovery/CERTIFICATION_POST_S09.md). Original stock certificate unchanged in scope.

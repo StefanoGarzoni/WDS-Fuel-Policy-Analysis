@@ -1,0 +1,57 @@
+{
+  "status": "S09_ADDITIVE_PASS_SELECTED_SCOPE",
+  "tested_commit": "f9f0f58b1df7cbf0b15b511a9d7866c016c64a24",
+  "previous_main": "2c88e6df969370356d990f00c1843610715999ce",
+  "owner_evidence": {
+    "file": "WDS_ACI_FINAL_20261202-165657_EVIDENCE.zip",
+    "sha256": "315f99a1ec3f8f29b1294e3126f334258eb343368fa891b77729511f252babfe",
+    "crc_pass": true,
+    "outer_zip_not_republished": true,
+    "all_four_members_preserved_in_git_or_release": true
+  },
+  "evidence_members": {
+    "sql_evidence": {
+      "sha256": "d7755e91fe77e2c6e4c96e4f9e59c3654c1056be52043e14e4a4e2941d180ca2",
+      "git_blob": "46b86c41dd8314ec658883c9c16f6537c49679b4"
+    },
+    "release_evidence": {
+      "sha256": "5294aaa705dbad1ad91dda1202e68b8608427b7142e8caa06311498ed83bb4b4",
+      "git_blob": "d74797b446b1f2df9067a8563f1b38cb42c81081"
+    },
+    "normalized_asset_id": 823091751,
+    "supplement_asset_id": 823091629
+  },
+  "decoded_csv_sha256": {
+    "turnover_facts.csv.gz": "ee7325f213b2452da3975e329e4251f14b659c5121dbd8f7e36303055e0281a9",
+    "turnover_rows.csv.gz": "e86389000d63a669ecbc71849381310ee933c4a0dc11c9d7305f1b5e6bbdc584",
+    "turnover_snapshots.csv": "7caeb8d4703fb6e1ec65cc73b34ae89d044ca7f04702fa1e80d32c52dce368ff"
+  },
+  "normalized_qa_sha256": "995fe37200e134d4c73b604f453dd26127cb7fb2b2fde4913b085fda5d51e765",
+  "stock_audit_sha256": "b88aaa7b2e3a6a85ffe921c3fdc953d6a87872f32ca93ae0b34c04a10d9c2807",
+  "facts": 93031,
+  "source_rows": 28197,
+  "source_cells": 294195,
+  "snapshots": 49,
+  "workbook_facts": 82806,
+  "pdf_facts": 10225,
+  "pdf_series": 25,
+  "months": 322,
+  "period": "2000-01–2026-10",
+  "annual_checks": 725,
+  "annual_failures": 0,
+  "pdf_vintage_disagreement_groups": 366,
+  "flagged_totals": 254,
+  "clean_view": 92777,
+  "stock_flow_pairs": 27,
+  "negative_rollbacks": 3,
+  "owner_double_replay": true,
+  "owner_sql_exact_twice": true,
+  "second_inserts": 0,
+  "independent_zip_and_export_hash_review": true,
+  "independent_full_xlrd_replay": false,
+  "independent_real_sql": false,
+  "remote_release_metadata_verified": true,
+  "independent_remote_download": false,
+  "full_stock_reload": false,
+  "integrated_build_restore": false
+}

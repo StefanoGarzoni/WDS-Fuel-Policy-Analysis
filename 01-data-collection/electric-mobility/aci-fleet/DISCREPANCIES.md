@@ -37,3 +37,5 @@
 ACI-015/020/023 post-S09 disposition: six early stock years remain source-limited (tax-paid comparison not equivalent); retain known residuals and missing/negative source values. Defer redundant note and exhaustive ancillary mappings. Material turnover/radiazioni acquisition and direct stock audit pending; [review](gap-recovery/POST_S09_REVIEW_20261202.md).
 
 ACI post-S09: owner stock audit 0 physical duplicates, 2,677 repeated numeric semantic groups and 156 disagreements; retain original vintages. 254 local printed province/month annual total residuals (2024–2025), Annuario 2026 regional cohort ambiguity excluded from typed geography. Auto-Trend one missing month (2022-12) targeted in final gate. [Candidate](gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md).
+
+ACI turnover final: 254 flagged territorial totals, 366 differing Auto-Trend overlap groups; no automatic correction. December 2022 recovered. Six PRA gaps retained and regional cohort ambiguity excluded from typed geography. [Certificate](gap-recovery/CERTIFICATION_POST_S09.md).

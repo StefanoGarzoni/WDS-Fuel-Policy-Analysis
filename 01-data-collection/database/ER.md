@@ -868,3 +868,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## ACI turnover S06 candidate — 2026-12-02
 
 [Scope and pins](../electric-mobility/aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). 062/063 candidate only. `wds.aci_turnover_source_rows`: source snapshot × member hash × original sheet × row, JSON cells and payload hash. `wds.aci_turnover_observations`: unique source/member/sheet/row/column, event metric, original labels and period (0=annual; 1–12=month), original token and nonnegative count. Separate source IDs, snapshot FK and exact native workbook locator validation; PDF locator in sheet/page/table and logical count column. `v_aci_autotrend_national` retains all vintages; `v_aci_turnover_counts` excludes specifically flagged printed totals, not a fully harmonized panel. Stock facts and overlapping native/typed rows must not be summed. Existing 001/037/038 unchanged; actual SQL pending.
+
+## ACI turnover additive S09 — 2026-12-02
+
+062/063 certified: source-native rows 28,197 / 294,195 populated cells, typed facts 93,031, 49 snapshots, views 10,225 Auto-Trend and 92,777 filtered counts. 27 stock-flow pairs, exact readback twice, zero repeat inserts, three negative rollbacks. Existing stock preserved; no integrated database claim. [Certificate](../electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md).

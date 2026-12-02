@@ -170,4 +170,6 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 
 | [056](schema/056_electricity_complementary.sql) / [057](schema/057_electricity_complementary_views.sql) | **S09 verified**: 688,683 additive cells, 927,768 total, three new fact tables and two exact EUR views; [certificate](../electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Integrated build pending. |
 
-| [062](schema/062_aci_turnover.sql) / [063](schema/063_aci_turnover_views.sql) | ACI turnover source-native rows and typed count facts; **candidate S06, actual SQL pending**. [Scope](../electric-mobility/aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). Existing 037/038 unchanged. |
+| [062](schema/062_aci_turnover.sql) / [063](schema/063_aci_turnover_views.sql) | ACI turnover source-native rows and typed count facts; **S09; actual SQL passed**. [Scope](../electric-mobility/aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). Existing 037/038 unchanged. |
+
+| [062](schema/062_aci_turnover.sql) / [063](schema/063_aci_turnover_views.sql) | **S09 verified**: 93,031 typed counts, 28,197 native rows, 49 snapshots; [certificate](../electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Existing 037/038 unchanged. |
