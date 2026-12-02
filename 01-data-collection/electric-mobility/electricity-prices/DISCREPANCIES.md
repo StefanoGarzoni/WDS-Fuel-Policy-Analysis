@@ -12,3 +12,6 @@
 | ELEC-006 | Historical first-publication times unknown | No retrospective same-semester join used as a prospective feature without publication-vintage evidence. |
 
 [Full QA](processed/source_quality.json) · [Certificate](CERTIFICATION.md).
+
+| ELEC-007 | Direct raw audit: 60 focus series, 900/900 study-period cells, 40 earlier Italian modern-band nulls (2007-S2 and X_TAX through 2010-S1) | [Post-S09 audit](gap-recovery/POST_S09_REVIEW_20261202.md). Probe official merged historic annexes; preserve absent source values and distinct methodology; no substitute tariffs. |
+| ELEC-008 | Complementary household/non-household price components and non-household prices identified | [One acquisition batch](gap-recovery/POST_S09_REVIEW_20261202.md); preserve consumer type, tax, frequency, scope; no new DDL until actual payload review. |

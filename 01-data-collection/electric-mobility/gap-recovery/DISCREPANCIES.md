@@ -153,3 +153,5 @@ MIMIT post-S09: [coverage audit and bounded gate](../public-charging-costs/gap-r
 MIMIT post-S09: October 2026 original verified, 45 new selected positions; five old 404s and two November 404s remain explicit. [Candidate](../public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). No arbitrary source correction or new S09 yet.
 
 MIMIT C3-GAP-09/10 disposition: selected post-S09 closed; October original added and certified, five old URLs and both November probes 404; 40 repeated raster vintages deferred with rationale. [Certificate](../public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Revisit only material new evidence.
+
+Eurostat electricity ELEC-007/008: 40 early Italian modern-band gaps; no study-period gaps across 60 EUR target series. [Review](../electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md); legacy annex reconciliation and complementary price/component acquisition pending.

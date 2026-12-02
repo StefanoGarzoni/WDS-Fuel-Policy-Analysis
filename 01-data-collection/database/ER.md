@@ -833,3 +833,7 @@ Reuse 001/044 without schema change: one report/snapshot and 45 new physical obs
 ## MIMIT October additive S09 — 2026-12-02
 
 Existing 001/044, 15 snapshots/reports and 4,188 facts, exact readback twice and zero repeat inserts; views 174/696/75/79, geometry/PUN/extrema 90/228/192 and 48 MASE comparisons PASS. [Certificate](../electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). No schema change or integrated build claim.
+
+## Eurostat electricity post-S09 scope review — 2026-12-02
+
+[Source audit and acquisition plan](../electric-mobility/electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md). Existing 030/031 household semantics unchanged; proposed separate consumer category and annual component dimensions for complementary data, distinct source IDs/frequencies and price versus component measures. Actual schema decision after payload audit; no DDL modification yet.

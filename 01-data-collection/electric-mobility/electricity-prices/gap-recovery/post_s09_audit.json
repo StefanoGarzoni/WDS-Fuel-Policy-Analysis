@@ -1,0 +1,331 @@
+{
+  "source_blob": "4e0668d2d1066b0dc9ef92f673810ec866d78ca4",
+  "series": 3105,
+  "cells": 239085,
+  "numeric": 83925,
+  "missing": 155160,
+  "negative": 102,
+  "zero": 0,
+  "bad": 0,
+  "flags": {
+    "": 236455,
+    "e": 1185,
+    "p": 1310,
+    "d": 135
+  },
+  "modern_periods": 38,
+  "focus_periods": 15,
+  "focus_series": 60,
+  "focus_missing": 0,
+  "modern_missing": 40,
+  "gapRows": [
+    {
+      "geo": "IT",
+      "band": "KWH1000-2499",
+      "tax": "I_TAX",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH1000-2499",
+      "tax": "X_TAX",
+      "gaps": [
+        "2007-S2",
+        "2008-S1",
+        "2008-S2",
+        "2009-S1",
+        "2009-S2",
+        "2010-S1"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH1000-2499",
+      "tax": "X_VAT",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH2500-4999",
+      "tax": "I_TAX",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH2500-4999",
+      "tax": "X_TAX",
+      "gaps": [
+        "2007-S2",
+        "2008-S1",
+        "2008-S2",
+        "2009-S1",
+        "2009-S2",
+        "2010-S1"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH2500-4999",
+      "tax": "X_VAT",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH5000-14999",
+      "tax": "I_TAX",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH5000-14999",
+      "tax": "X_TAX",
+      "gaps": [
+        "2007-S2",
+        "2008-S1",
+        "2008-S2",
+        "2009-S1",
+        "2009-S2",
+        "2010-S1"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH5000-14999",
+      "tax": "X_VAT",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH_GE15000",
+      "tax": "I_TAX",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH_GE15000",
+      "tax": "X_TAX",
+      "gaps": [
+        "2007-S2",
+        "2008-S1",
+        "2008-S2",
+        "2009-S1",
+        "2009-S2",
+        "2010-S1"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH_GE15000",
+      "tax": "X_VAT",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH_LT1000",
+      "tax": "I_TAX",
+      "gaps": [
+        "2007-S2"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH_LT1000",
+      "tax": "X_TAX",
+      "gaps": [
+        "2007-S2",
+        "2008-S1",
+        "2008-S2",
+        "2009-S1",
+        "2009-S2",
+        "2010-S1"
+      ]
+    },
+    {
+      "geo": "IT",
+      "band": "KWH_LT1000",
+      "tax": "X_VAT",
+      "gaps": [
+        "2007-S2"
+      ]
+    }
+  ],
+  "historical": [
+    {
+      "geo": "DE",
+      "band": "KWH1200",
+      "first": "2004-S1",
+      "last": "2007-S1",
+      "n": 7
+    },
+    {
+      "geo": "ES",
+      "band": "KWH1200",
+      "first": "2005-S1",
+      "last": "2007-S2",
+      "n": 6
+    },
+    {
+      "geo": "FR",
+      "band": "KWH1200",
+      "first": "2002-S2",
+      "last": "2007-S2",
+      "n": 11
+    },
+    {
+      "geo": "IT",
+      "band": "KWH1200",
+      "first": "1993-S1",
+      "last": "2007-S2",
+      "n": 29
+    },
+    {
+      "geo": "DE",
+      "band": "KWH20000",
+      "first": "2004-S1",
+      "last": "2007-S1",
+      "n": 7
+    },
+    {
+      "geo": "ES",
+      "band": "KWH20000",
+      "first": "2005-S1",
+      "last": "2007-S2",
+      "n": 6
+    },
+    {
+      "geo": "FR",
+      "band": "KWH20000",
+      "first": "2002-S2",
+      "last": "2007-S2",
+      "n": 11
+    },
+    {
+      "geo": "DE",
+      "band": "KWH3500",
+      "first": "1991-S1",
+      "last": "2007-S1",
+      "n": 33
+    },
+    {
+      "geo": "ES",
+      "band": "KWH3500",
+      "first": "1991-S1",
+      "last": "2007-S2",
+      "n": 33
+    },
+    {
+      "geo": "FR",
+      "band": "KWH3500",
+      "first": "1991-S1",
+      "last": "2007-S2",
+      "n": 34
+    },
+    {
+      "geo": "IT",
+      "band": "KWH3500",
+      "first": "1991-S1",
+      "last": "2007-S2",
+      "n": 34
+    },
+    {
+      "geo": "DE",
+      "band": "KWH600",
+      "first": "2004-S1",
+      "last": "2007-S1",
+      "n": 7
+    },
+    {
+      "geo": "ES",
+      "band": "KWH600",
+      "first": "2005-S1",
+      "last": "2007-S2",
+      "n": 6
+    },
+    {
+      "geo": "FR",
+      "band": "KWH600",
+      "first": "2002-S2",
+      "last": "2007-S2",
+      "n": 11
+    },
+    {
+      "geo": "IT",
+      "band": "KWH600",
+      "first": "1993-S1",
+      "last": "2007-S2",
+      "n": 29
+    },
+    {
+      "geo": "DE",
+      "band": "KWH7500",
+      "first": "2004-S1",
+      "last": "2007-S1",
+      "n": 7
+    },
+    {
+      "geo": "ES",
+      "band": "KWH7500",
+      "first": "2005-S1",
+      "last": "2007-S2",
+      "n": 6
+    },
+    {
+      "geo": "FR",
+      "band": "KWH7500",
+      "first": "2002-S2",
+      "last": "2007-S2",
+      "n": 11
+    },
+    {
+      "geo": "IT",
+      "band": "KWH7500",
+      "first": "1994-S1",
+      "last": "2007-S2",
+      "n": 28
+    },
+    {
+      "geo": "DE",
+      "band": "TOT_KWH",
+      "first": "2021-S2",
+      "last": "2026-S1",
+      "n": 10
+    },
+    {
+      "geo": "ES",
+      "band": "TOT_KWH",
+      "first": "2021-S2",
+      "last": "2026-S1",
+      "n": 10
+    },
+    {
+      "geo": "FR",
+      "band": "TOT_KWH",
+      "first": "2021-S2",
+      "last": "2026-S1",
+      "n": 10
+    },
+    {
+      "geo": "IT",
+      "band": "TOT_KWH",
+      "first": "2021-S2",
+      "last": "2026-S1",
+      "n": 10
+    }
+  ]
+}
