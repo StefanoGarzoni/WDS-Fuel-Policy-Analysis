@@ -1,0 +1,2764 @@
+{
+  "version": 1,
+  "freeze_date": "2026-12-03",
+  "repository": "StefanoGarzoni/WDS-Fuel-Policy-Analysis",
+  "base_commit": "6af98d24e3026a4698dde1df9d6cf500c663b886",
+  "base_tree": "9deeedb58e574a934f4778252c8a77440d5afff2",
+  "private": true,
+  "scope": "B01 inventory and B02 schema candidate, not full replay or integrated data",
+  "catalog": {
+    "path": "01-data-collection/database/source_catalog.csv",
+    "blob": "3e3e3c8dc0ec08c0e70dd85105b56bab4c2ba900",
+    "primary_datasets": 44,
+    "source_identifiers": 53,
+    "in_scope_primary": 31,
+    "in_scope_source_ids": 40,
+    "excluded_primary": 13
+  },
+  "trees": [
+    {
+      "path": "01-data-collection/database",
+      "tree": "b2b7d131e7e3b8464b76d27361e0afec5db5cbd2",
+      "files": 73,
+      "bytes": 322757
+    },
+    {
+      "path": "01-data-collection/electric-mobility",
+      "tree": "c5486f2eb94d05fd6dc0810274437a38aba3012e",
+      "files": 678,
+      "bytes": 188562005
+    },
+    {
+      "path": "01-data-collection/fuel-market",
+      "tree": "0ee2ea836c92f0af603324891311d1c976abf355",
+      "files": 275,
+      "bytes": 154176079
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives",
+      "tree": "c370c8553b0a384e4c2576b80086b4e45efc19fd",
+      "files": 845,
+      "bytes": 473646832
+    }
+  ],
+  "canonical_migrations": [
+    {
+      "path": "01-data-collection/database/schema/001_provenance.sql",
+      "blob": "0920446f1e0674812a7310d8033e1db436c5d79a",
+      "bytes": 1242
+    },
+    {
+      "path": "01-data-collection/database/schema/002_fuel_prices.sql",
+      "blob": "2b025ba5fc153c8b572bfd36036023ff4a3f424a",
+      "bytes": 2008
+    },
+    {
+      "path": "01-data-collection/database/schema/003_mase_source_seed.sql",
+      "blob": "213981d5912dee3087de190fdce3d29f55fffe2e",
+      "bytes": 1066
+    },
+    {
+      "path": "01-data-collection/database/schema/004_monthly_view.sql",
+      "blob": "b215f9515c7c18b05b483338210e1d1be27c069f",
+      "bytes": 670
+    },
+    {
+      "path": "01-data-collection/database/schema/005_weekly_source_report_date.sql",
+      "blob": "4a9fb33c531b8decf08e752e9c30ad5743c982d9",
+      "bytes": 322
+    },
+    {
+      "path": "01-data-collection/database/schema/006_weekly_view.sql",
+      "blob": "f1f2a52446228baab34b520eef004c9d2fb6bb54",
+      "bytes": 680
+    },
+    {
+      "path": "01-data-collection/database/schema/007_station_fuel_prices.sql",
+      "blob": "e0c8e5039d034c10d9503988c6fcc879ad4b6c2e",
+      "bytes": 2254
+    },
+    {
+      "path": "01-data-collection/database/schema/008_station_registry_snapshots.sql",
+      "blob": "1d39585ac5b60a83cf9a34681c04bd4af668550e",
+      "bytes": 2831
+    },
+    {
+      "path": "01-data-collection/database/schema/009_station_price_registry_view.sql",
+      "blob": "f37ad17c3575867c23440cc3dc19b4d091c21b2e",
+      "bytes": 1313
+    },
+    {
+      "path": "01-data-collection/database/schema/010_exchange_rates.sql",
+      "blob": "0c4ae27b9b0e06a3433522af325ec53a9e1e4fd7",
+      "bytes": 1280
+    },
+    {
+      "path": "01-data-collection/database/schema/011_exchange_rates_monthly_view.sql",
+      "blob": "183816fc0a1c81ff3c46e532a32e5702655f13db",
+      "bytes": 673
+    },
+    {
+      "path": "01-data-collection/database/schema/012_oil_market_prices.sql",
+      "blob": "85c993bc386df5a818716511411a046b4028f785",
+      "bytes": 1304
+    },
+    {
+      "path": "01-data-collection/database/schema/013_brent_fx_daily_view.sql",
+      "blob": "e43280df4bf6c21e6083a44f9d8b4269edb0df53",
+      "bytes": 1044
+    },
+    {
+      "path": "01-data-collection/database/schema/014_brent_monthly_view.sql",
+      "blob": "3e5d790fa86b09b57ba674f9624ae6201ba7652a",
+      "bytes": 858
+    },
+    {
+      "path": "01-data-collection/database/schema/015_eu_oil_bulletin_prices.sql",
+      "blob": "5396542cf10317ae897f83537a84663530d42663",
+      "bytes": 3206
+    },
+    {
+      "path": "01-data-collection/database/schema/016_eu_oil_bulletin_road_fuels_view.sql",
+      "blob": "137992b9cbc85ad713d3594dbf469544f85b8834",
+      "bytes": 1481
+    },
+    {
+      "path": "01-data-collection/database/schema/017_eurostat_oil_supply.sql",
+      "blob": "0b364de24c46b6855ba9682cbaa0f172f7624325",
+      "bytes": 4218
+    },
+    {
+      "path": "01-data-collection/database/schema/018_eurostat_oil_supply_view.sql",
+      "blob": "5fd75593be453b12e168fbb59a586507b95cf727",
+      "bytes": 1298
+    },
+    {
+      "path": "01-data-collection/database/schema/019_mimit_current_daily_join_view.sql",
+      "blob": "9221af61e04757409e994031e0bd72bd046015fe",
+      "bytes": 1233
+    },
+    {
+      "path": "01-data-collection/database/schema/020_eia_opec_crude_production.sql",
+      "blob": "2d1dc36e4366ff6fc52e063a48c25560bae5fed6",
+      "bytes": 3177
+    },
+    {
+      "path": "01-data-collection/database/schema/021_eia_opec_crude_production_view.sql",
+      "blob": "d73358049c5f189495b7542ded79ab510eacf758",
+      "bytes": 1324
+    },
+    {
+      "path": "01-data-collection/database/schema/022_undata_refinery_capacity.sql",
+      "blob": "d1dd957d817832db4bf2088a463de75da3d2e7bc",
+      "bytes": 2180
+    },
+    {
+      "path": "01-data-collection/database/schema/023_undata_refinery_capacity_view.sql",
+      "blob": "e00dbda1ceaf52a948d1204b586f3d5bfc3e6488",
+      "bytes": 1615
+    },
+    {
+      "path": "01-data-collection/database/schema/024_mimit_registry_original_manager_unbounded.sql",
+      "blob": "331a35deabb41d063d90a071374226ff5208264d",
+      "bytes": 699
+    },
+    {
+      "path": "01-data-collection/database/schema/025_mimit_price_original_fuel_binary_key.sql",
+      "blob": "c5d17f191a2a5ca4bd6e2308c4764d061c820b63",
+      "bytes": 2057
+    },
+    {
+      "path": "01-data-collection/database/schema/026_reported_fuel_market_observations.sql",
+      "blob": "7257bcc9b8b3be4078945dab7c437a110b87a62e",
+      "bytes": 2310
+    },
+    {
+      "path": "01-data-collection/database/schema/027_reported_fuel_market_views.sql",
+      "blob": "0b6bca89d403bd0671240b77b6dc11c4abbfc34d",
+      "bytes": 1716
+    },
+    {
+      "path": "01-data-collection/database/schema/028_reported_fuel_market_recovery.sql",
+      "blob": "c26b58d7f81b30b0e8177719b8c4314618729d26",
+      "bytes": 2894
+    },
+    {
+      "path": "01-data-collection/database/schema/029_reported_fuel_market_recovery_views.sql",
+      "blob": "e10e6cafcb50d02de90f28a0a84acd0ff5d446c0",
+      "bytes": 3513
+    },
+    {
+      "path": "01-data-collection/database/schema/030_electricity_prices.sql",
+      "blob": "f1c9c0d8c249abaad066e0871ed479e55f0b90b0",
+      "bytes": 1856
+    },
+    {
+      "path": "01-data-collection/database/schema/031_electricity_prices_view.sql",
+      "blob": "dd0bc178730e9826a729cf1a80ec615c73474eb0",
+      "bytes": 440
+    },
+    {
+      "path": "01-data-collection/database/schema/032_ev_registrations.sql",
+      "blob": "b3a0cba47a1a90cf921cecd02381150b60797f71",
+      "bytes": 2467
+    },
+    {
+      "path": "01-data-collection/database/schema/033_ev_fleet_impact.sql",
+      "blob": "9614490da15d0650e30a0b58cc9b0be93741aca1",
+      "bytes": 1248
+    },
+    {
+      "path": "01-data-collection/database/schema/034_ev_registrations_view.sql",
+      "blob": "f8fbf4e5b462a426c513ef2ccf8e5a5dda76f411",
+      "bytes": 653
+    },
+    {
+      "path": "01-data-collection/database/schema/035_unrae_registration_observations.sql",
+      "blob": "b70b20b25924f6cdcbb5e0b22cb0a4d7495480d4",
+      "bytes": 3700
+    },
+    {
+      "path": "01-data-collection/database/schema/036_unrae_registration_views.sql",
+      "blob": "748d347f1a0307dd8c28d1983dbde28e173f68d9",
+      "bytes": 1193
+    },
+    {
+      "path": "01-data-collection/database/schema/037_aci_vehicle_fleet.sql",
+      "blob": "4669848436baf0cd639b709cc78681bb3e187dd0",
+      "bytes": 5408
+    },
+    {
+      "path": "01-data-collection/database/schema/038_aci_vehicle_fleet_views.sql",
+      "blob": "3226d7fa85896292a360d85585dc4604c875452d",
+      "bytes": 1526
+    },
+    {
+      "path": "01-data-collection/database/schema/039_charging_infrastructure.sql",
+      "blob": "2d7d02d9bd70e6f55b3c4b9f6c73c2ae724315e1",
+      "bytes": 3957
+    },
+    {
+      "path": "01-data-collection/database/schema/040_charging_infrastructure_views.sql",
+      "blob": "24bcb444987360fbe650d1663be447705d4e886e",
+      "bytes": 1093
+    },
+    {
+      "path": "01-data-collection/database/schema/041_motus_workbook_native.sql",
+      "blob": "d02256bb57c43026022c85c7817880dbbdfe01df",
+      "bytes": 1534
+    },
+    {
+      "path": "01-data-collection/database/schema/042_eurostat_charging.sql",
+      "blob": "832372d31ae420b9c78fac8fb1747ff4e3a5f648",
+      "bytes": 2724
+    },
+    {
+      "path": "01-data-collection/database/schema/043_iea_ev_observations.sql",
+      "blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90",
+      "bytes": 3305
+    },
+    {
+      "path": "01-data-collection/database/schema/044_mimit_charging.sql",
+      "blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d",
+      "bytes": 4741
+    },
+    {
+      "path": "01-data-collection/database/schema/045_iea_affordability.sql",
+      "blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0",
+      "bytes": 5461
+    },
+    {
+      "path": "01-data-collection/database/schema/046_eafo_companion_precision.sql",
+      "blob": "6b3f73ba736086cca307def66194592004a553a8",
+      "bytes": 1184
+    },
+    {
+      "path": "01-data-collection/database/schema/047_unrae_european_market_observations.sql",
+      "blob": "0acd6d04b0f9a4607cc1e51cccf820112e36f76d",
+      "bytes": 3357
+    },
+    {
+      "path": "01-data-collection/database/schema/048_incentive_programs.sql",
+      "blob": "45d7e11747e143d33230a7bd76896405eb9a9d79",
+      "bytes": 626
+    },
+    {
+      "path": "01-data-collection/database/schema/049_policy_events.sql",
+      "blob": "7c164b1e08b2f99d9df9518fac6cbf61c6c4baf1",
+      "bytes": 1208
+    },
+    {
+      "path": "01-data-collection/database/schema/050_incentive_grant_terms.sql",
+      "blob": "c9d598115d9953e282e416df0b468a61d796b7ee",
+      "bytes": 2377
+    },
+    {
+      "path": "01-data-collection/database/schema/051_incentive_views.sql",
+      "blob": "c99145ad3dd250d78ec7f7e24d96a57966116366",
+      "bytes": 1578
+    },
+    {
+      "path": "01-data-collection/database/schema/052_incentive_utilization.sql",
+      "blob": "09fe4b204b937e5e5f9fa0f43ce701d4e0ba51cf",
+      "bytes": 2265
+    },
+    {
+      "path": "01-data-collection/database/schema/053_vehicle_regulation_obligations.sql",
+      "blob": "1b7a5cd2c5806fa34aa80b3e9a446b93fb25da47",
+      "bytes": 3355
+    },
+    {
+      "path": "01-data-collection/database/schema/054_access_restrictions.sql",
+      "blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a",
+      "bytes": 5533
+    },
+    {
+      "path": "01-data-collection/database/schema/055_charging_obligations.sql",
+      "blob": "b77e7e85426e4be47899a5890ae774793ee3e5ec",
+      "bytes": 4328
+    },
+    {
+      "path": "01-data-collection/database/schema/056_electricity_complementary.sql",
+      "blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920",
+      "bytes": 4677
+    },
+    {
+      "path": "01-data-collection/database/schema/057_electricity_complementary_views.sql",
+      "blob": "583cff4dbe2aaf2aa4c661bdc0fd59b9e395cafc",
+      "bytes": 925
+    },
+    {
+      "path": "01-data-collection/database/schema/058_policy_benefits.sql",
+      "blob": "09ad8c5868d86523957a168d74baf4791bbd4b4e",
+      "bytes": 3628
+    },
+    {
+      "path": "01-data-collection/database/schema/059_incentive_application_windows.sql",
+      "blob": "372d9604478cb78db851e4ef05955973a1a55b09",
+      "bytes": 1744
+    },
+    {
+      "path": "01-data-collection/database/schema/060_policy_benefits_validity_basis.sql",
+      "blob": "f696dd086c39b0d878fd1b68cdec6f688fa3569e",
+      "bytes": 980
+    },
+    {
+      "path": "01-data-collection/database/schema/061_fleet_co2_targets.sql",
+      "blob": "a40a699258b695e73e44ad0a324ff02da00f6d54",
+      "bytes": 4324
+    },
+    {
+      "path": "01-data-collection/database/schema/062_aci_turnover.sql",
+      "blob": "0557b743bb06f0b5eb5f386803dda8dc174f6366",
+      "bytes": 2903
+    },
+    {
+      "path": "01-data-collection/database/schema/063_aci_turnover_views.sql",
+      "blob": "2d0e1d4a21008115fb847b1a0542521dc374a748",
+      "bytes": 483
+    },
+    {
+      "path": "01-data-collection/database/schema/064_eurostat_regional_transport.sql",
+      "blob": "2aa1e31999dd915f23f7fee2a97318acfaad4c41",
+      "bytes": 3066
+    },
+    {
+      "path": "01-data-collection/database/schema/065_iea_trend_supplement.sql",
+      "blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a",
+      "bytes": 6267
+    },
+    {
+      "path": "01-data-collection/database/schema/066_iea_affordability_supplement.sql",
+      "blob": "a70cc474ad66ef334d48458f05be4f6e6d044686",
+      "bytes": 7080
+    },
+    {
+      "path": "01-data-collection/database/schema/067_unrae_november_native_tokens.sql",
+      "blob": "3f6ecbdd9c9f7c5e67782781ae2ef8d3eef9c498",
+      "bytes": 1246
+    }
+  ],
+  "datasets": [
+    {
+      "category": "fuel-market",
+      "dataset": "mase-monthly-prices",
+      "source_ids": [
+        "MASE_MONTHLY_FUEL_PRICES"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "MASE_MONTHLY_FUEL_PRICES",
+          "target": "wds.fuel_prices"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/mase-monthly-prices/CERTIFICATION.md",
+          "blob": "d7b377d3f6364855a9029fa003b02ca8e18f9326",
+          "bytes": 4951
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py",
+          "blob": "bea248c10fd273d4ef5d18b45e7bf2e855012448",
+          "bytes": 15301
+        },
+        {
+          "path": "01-data-collection/fuel-market/mase-monthly-prices/load_to_sqlserver.py",
+          "blob": "d700b937d3be7e56f25c4688a81fab5a0c182da6",
+          "bytes": 4324
+        },
+        {
+          "path": "01-data-collection/fuel-market/mase-monthly-prices/prepare_dataset.py",
+          "blob": "ea63a4c9f3dca4612baae2f12eee1d4ada7c51f7",
+          "bytes": 13875
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 4,
+      "git_files": 16,
+      "git_bytes": 907535,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mase-weekly-prices",
+      "source_ids": [
+        "FUEL_MARKET__MASE_WEEKLY_PRICES"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__MASE_WEEKLY_PRICES",
+          "target": "wds.fuel_prices"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/mase-weekly-prices/CERTIFICATION.md",
+          "blob": "7d55efe082f5c0fa89ad274b3a952360d0ac0b31",
+          "bytes": 5588
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.py",
+          "blob": "5f2707f07efa577ac6370f18c1ff6b59f8da0138",
+          "bytes": 10621
+        },
+        {
+          "path": "01-data-collection/fuel-market/mase-weekly-prices/prepare_weekly.py",
+          "blob": "04342c5ee6bd6b786b21beab062c335266985556",
+          "bytes": 10847
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 4,
+      "git_files": 14,
+      "git_bytes": 619309,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mimit-station-prices",
+      "source_ids": [
+        "FUEL_MARKET__MIMIT_STATION_PRICES"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__MIMIT_STATION_PRICES",
+          "target": "wds.station_fuel_prices"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-prices/CERTIFICATION.md",
+          "blob": "43943cf0c2aa688dfba99d6525ef3875ac4c4a7f",
+          "bytes": 6970
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-prices/normalize_full_original_price_quarter.py",
+          "blob": "4e3025328095e111890dfe2bf9c14d6b749f125f",
+          "bytes": 8786
+        },
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py",
+          "blob": "29ae8c23c3293a1ac98b5dfaf36f341bc5af5131",
+          "bytes": 8558
+        },
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-prices/run_mimit_missing_sql_local.py",
+          "blob": "00004aeba14484d5592ae5f07309ebc516582e8a",
+          "bytes": 27092
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 5,
+      "git_files": 41,
+      "git_bytes": 650000,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mimit-daily-prices",
+      "source_ids": [
+        "FUEL_MARKET__MIMIT_DAILY_PRICES"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__MIMIT_DAILY_PRICES",
+          "target": "wds.station_fuel_prices + wds.station_registry_snapshots"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/mimit-daily-prices/CERTIFICATION.md",
+          "blob": "19da2fa89985fe030b3a3ad386ecc521633e3147",
+          "bytes": 10073
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py",
+          "blob": "f65e09f1974661dcbb0d720f65382b966ebf65bd",
+          "bytes": 12347
+        },
+        {
+          "path": "01-data-collection/fuel-market/mimit-daily-prices/normalize_daily.py",
+          "blob": "087940bec0b34216649ff58d0593c501d711f65e",
+          "bytes": 10168
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 3,
+      "git_processed_count": 4,
+      "git_files": 14,
+      "git_bytes": 10233694,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mimit-station-registry",
+      "source_ids": [
+        "FUEL_MARKET__MIMIT_STATION_REGISTRY"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__MIMIT_STATION_REGISTRY",
+          "target": "wds.stations + wds.station_registry_snapshots"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-registry/CERTIFICATION.md",
+          "blob": "7f1789cd2c6ed359304f4aaff8e852cecae7e60d",
+          "bytes": 4255
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-registry/load_registry_sqlserver.py",
+          "blob": "e2bbecf873df66a99a9a722a1b99e28c94b77c44",
+          "bytes": 11249
+        },
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+          "blob": "d35a85c02a4951e10d45e7e07a9eb23fde995bc1",
+          "bytes": 8677
+        },
+        {
+          "path": "01-data-collection/fuel-market/mimit-station-registry/s05_validate_recovery.py",
+          "blob": "670e7dc5fd02fa7095ddfbe2c8740967e2309ae8",
+          "bytes": 9111
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 0,
+      "git_processed_count": 45,
+      "git_files": 73,
+      "git_bytes": 560055,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "eu-oil-bulletin",
+      "source_ids": [
+        "FUEL_MARKET__EU_OIL_BULLETIN"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__EU_OIL_BULLETIN",
+          "target": "wds.eu_oil_bulletin_prices"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/eu-oil-bulletin/CERTIFICATION.md",
+          "blob": "988ffe8683b6dc63e566b6012ed9ed529500fd13",
+          "bytes": 8011
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py",
+          "blob": "d00a488574df7e1f92e9f6423341d9326279106d",
+          "bytes": 15386
+        },
+        {
+          "path": "01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py",
+          "blob": "6527b954c329730e17e005190ab2360b8f674a1f",
+          "bytes": 16242
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 4,
+      "git_files": 12,
+      "git_bytes": 68621441,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "brent-crude",
+      "source_ids": [
+        "FUEL_MARKET__BRENT_CRUDE"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__BRENT_CRUDE",
+          "target": "wds.oil_market_prices"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/brent-crude/CERTIFICATION.md",
+          "blob": "d594ff1b9ad102e967eaa33ad109be40bb26374d",
+          "bytes": 6706
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/brent-crude/load_brent_sqlserver.py",
+          "blob": "1eb7bdc9179a0302a35e14546135ddcc3182728e",
+          "bytes": 10750
+        },
+        {
+          "path": "01-data-collection/fuel-market/brent-crude/prepare_brent.py",
+          "blob": "e19114f56506a343f6e80538d7fa91bd07d220f1",
+          "bytes": 8389
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 3,
+      "git_files": 10,
+      "git_bytes": 1786478,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "ecb-fx",
+      "source_ids": [
+        "FUEL_MARKET__ECB_FX"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__ECB_FX",
+          "target": "wds.exchange_rates"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/ecb-fx/CERTIFICATION.md",
+          "blob": "6a149be87ddf4409eb53350cc3f40de152c23c47",
+          "bytes": 4931
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py",
+          "blob": "eedadd2396866d9c62336be891298476ee64f851",
+          "bytes": 9929
+        },
+        {
+          "path": "01-data-collection/fuel-market/ecb-fx/prepare_ecb.py",
+          "blob": "3699d257deeb6eb1254605f910f529c1dc874e6b",
+          "bytes": 6580
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 2,
+      "git_files": 9,
+      "git_bytes": 1633004,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "refined-wholesale",
+      "source_ids": [
+        "FUEL_MARKET__REFINED_WHOLESALE"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__REFINED_WHOLESALE",
+          "target": "wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/refined-wholesale/CERTIFICATION.md",
+          "blob": "fa0313fe50bac02afa08433c5d609678c9cbc91e",
+          "bytes": 7397
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/refined-wholesale/extract_cif.py",
+          "blob": "097b66f02108052f574ffcd1d41846895b456547",
+          "bytes": 15469
+        },
+        {
+          "path": "01-data-collection/fuel-market/refined-wholesale/run_cif_sql_local.py",
+          "blob": "91bff47d9a75fdeda017a3cf7f87f201ffaca3d8",
+          "bytes": 15040
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/fuel-market/refined-wholesale/processed/source_manifest.json",
+          "blob": "3aab640bc61d524ee779d4ae2cb45f9a1d66b0d8",
+          "bytes": 73465
+        }
+      ],
+      "git_raw_count": 0,
+      "git_processed_count": 7,
+      "git_files": 16,
+      "git_bytes": 1105028,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "retail-margins",
+      "source_ids": [
+        "FUEL_MARKET__RETAIL_MARGINS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__RETAIL_MARGINS",
+          "target": "wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/retail-margins/CERTIFICATION.md",
+          "blob": "3b5e7f14d125b54a798176fdf433922d6167c7ef",
+          "bytes": 7309
+        }
+      ],
+      "candidate_loaders": [],
+      "manifests": [],
+      "git_raw_count": 0,
+      "git_processed_count": 2,
+      "git_files": 5,
+      "git_bytes": 497404,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "refinery-capacity",
+      "source_ids": [
+        "FUEL_MARKET__REFINERY_CAPACITY"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__REFINERY_CAPACITY",
+          "target": "wds.refinery_capacity"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/refinery-capacity/CERTIFICATION.md",
+          "blob": "5b1d9b5a062a9613aedcd3798dd19acd781cd656",
+          "bytes": 9912
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/refinery-capacity/load_to_sqlserver.py",
+          "blob": "cc49a543cfc87551a818271f23aa01472fec7a4c",
+          "bytes": 5821
+        },
+        {
+          "path": "01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py",
+          "blob": "01e3c753b3c1b961d1af2acee2087a0356f51709",
+          "bytes": 10255
+        },
+        {
+          "path": "01-data-collection/fuel-market/refinery-capacity/prepare_undata_refinery.py",
+          "blob": "8b867a3ffde0789bbe1544b4fab074dcf6df9b89",
+          "bytes": 8921
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/fuel-market/refinery-capacity/raw/undata_refinery_capacity_2026-11-23_manifest.json",
+          "blob": "8a19518c39c1eaec6fc0f657a39606cfbe29a60a",
+          "bytes": 1026
+        }
+      ],
+      "git_raw_count": 5,
+      "git_processed_count": 3,
+      "git_files": 16,
+      "git_bytes": 167505,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "oil-imports-stocks",
+      "source_ids": [
+        "FUEL_MARKET__OIL_IMPORTS_STOCKS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__OIL_IMPORTS_STOCKS",
+          "target": "wds.oil_supply_nonzero + wds.oil_supply_zero_runs"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/oil-imports-stocks/CERTIFICATION.md",
+          "blob": "26bb0d2ecdd1b6ae8deb947a458dfa1b83220b63",
+          "bytes": 8987
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver.py",
+          "blob": "1fb9214bb3c5455fc914eead1c8317988b6821d7",
+          "bytes": 16268
+        },
+        {
+          "path": "01-data-collection/fuel-market/oil-imports-stocks/prepare_eurostat.py",
+          "blob": "820973095cb253824f67c3a8e1017dbfb4224a31",
+          "bytes": 12866
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 2,
+      "git_processed_count": 6,
+      "git_files": 15,
+      "git_bytes": 40126256,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "opec-production",
+      "source_ids": [
+        "FUEL_MARKET__OPEC_PRODUCTION"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "FUEL_MARKET__OPEC_PRODUCTION",
+          "target": "wds.oil_production + wds.oil_production_series"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/fuel-market/opec-production/CERTIFICATION.md",
+          "blob": "1445e24cade04d480c4eca3ae998107ad45b1a96",
+          "bytes": 9084
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/fuel-market/opec-production/load_eia_production_sqlserver.py",
+          "blob": "2c87a044743968580eaf438ab5752edfe905e69b",
+          "bytes": 11936
+        },
+        {
+          "path": "01-data-collection/fuel-market/opec-production/prepare_eia_production.py",
+          "blob": "d257db12cdc1f92d83a4d4543bc1d03df426c458",
+          "bytes": 10118
+        }
+      ],
+      "manifests": [],
+      "git_raw_count": 1,
+      "git_processed_count": 4,
+      "git_files": 11,
+      "git_bytes": 26287199,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "ev-incentives",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+        "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+          "target": "wds.incentive_programs"
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+          "target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md",
+          "blob": "2ee35f1014264563b48e54523ee47c89752845dc",
+          "bytes": 7387
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "blob": "23fb40ae22e42266e0f6fabbdf12d681013bda6a",
+          "bytes": 8241
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/build_gap_recovery.py",
+          "blob": "cc6be2a2b648cf8c6f36eafb4140e54dda901a80",
+          "bytes": 18018
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "blob": "8f80a36bdfc6d36c4145a311917f9c33ccf31d25",
+          "bytes": 26859
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "blob": "0414d1c87cf7603141dd1e3a71069912ea37247e",
+          "bytes": 3523
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/validate_ev_incentives_s08_source_filtered.sql",
+          "blob": "9c8611b1fadb55c6cbf447c144e80e24ff6e4e23",
+          "bytes": 3981
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/validate_gap_recovery.sql",
+          "blob": "32544688da039f74d362f3dc9213d4d0fc91960a",
+          "bytes": 4482
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/load_ev_incentives_sqlserver.sql",
+          "blob": "db8918ccc399676a71e89b62e0dd4df533782b3f",
+          "bytes": 125027
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/normalize_ev_incentives.py",
+          "blob": "752bdad12514ec04f9a7317fe920d020753368b9",
+          "bytes": 27621
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/run_sql_validation.sh",
+          "blob": "2ba9020a8be6141ae50c32722ef184f221874270",
+          "bytes": 2318
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/validate_ev_incentives_s08.sql",
+          "blob": "b7ede52d7e9adef4a65b394575440d16ba785cd6",
+          "bytes": 3722
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST.csv",
+          "blob": "e7465e66be4ea63e32bcd7b02e0133bb5a04c120",
+          "bytes": 252
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T145812Z.csv",
+          "blob": "794de31955f7107c7d73b186edf8add28951db43",
+          "bytes": 27096
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T151023Z.csv",
+          "blob": "45ec362a748f13611a8627dddc3678bf538a7613",
+          "bytes": 1168
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T152746Z.csv",
+          "blob": "88755f2497502487949a0d09a12303a8867d3f43",
+          "bytes": 9095
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T153545Z.csv",
+          "blob": "620d66c38301dd1e90652c3d8d1e3a571e7cbf6e",
+          "bytes": 2550
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv",
+          "blob": "d572a83d4c9828b94bfb6dd7c2dc9b5bf5e31bd7",
+          "bytes": 4014
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv",
+          "blob": "e9e645244f13d79a2b713890bc7ce329471a09da",
+          "bytes": 14069
+        }
+      ],
+      "git_raw_count": 167,
+      "git_processed_count": 12,
+      "git_files": 212,
+      "git_bytes": 320327119,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "ecobonus-bookings",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS",
+          "target": "wds.incentive_utilization"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md",
+          "blob": "5ed4ffb301883c678aa0954bd9b2a95431eed93d",
+          "bytes": 4358
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/load_ecobonus_bookings_sqlserver.sql",
+          "blob": "e14ae3bec94a3b1b68570ee1c35e4def3195eeff",
+          "bytes": 34710
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/normalize_ecobonus_bookings.py",
+          "blob": "a19ca6156434eeff9935f29eb7a39eb5473b74ee",
+          "bytes": 6611
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/run_sql_validation.sh",
+          "blob": "f005ba431015f122ec2d226345bbfee4177482c1",
+          "bytes": 2280
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/validate_ecobonus_bookings_s08.sql",
+          "blob": "b8ce66607af2592c13c9b6498492e05341705a13",
+          "bytes": 3368
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/raw/SNAPSHOT_MANIFEST.csv",
+          "blob": "6000cdad17ee6d2a4867085b2159a4e0b58ccf5f",
+          "bytes": 1091
+        }
+      ],
+      "git_raw_count": 5,
+      "git_processed_count": 6,
+      "git_files": 21,
+      "git_bytes": 1077798,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "environmental-regulations",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+          "target": "wds.policy_events + wds.vehicle_regulation_obligations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md",
+          "blob": "d1c7ae8a7323381bdbc5bfff8d74b11bbe58b565",
+          "bytes": 7244
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/load_environmental_regulations_sqlserver.sql",
+          "blob": "00437675e97b5dfd987da6b88144af477fc9eef7",
+          "bytes": 667900
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/normalize_environmental_regulations.py",
+          "blob": "d31ccf1461a06d3489666416ade55349edf229e8",
+          "bytes": 35976
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/run_sql_validation.sh",
+          "blob": "72df82dfeeedf4ddd329be62b429c8fc9e025653",
+          "bytes": 2820
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/validate_environmental_regulations_s08.sql",
+          "blob": "803d333c6f1d73a16f1a46a7aff19df93a37e10a",
+          "bytes": 5186
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261201T171649Z.csv",
+          "blob": "1171ea0eca92145d7b29f0b0d5817409e671d7c5",
+          "bytes": 27678
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261201T171929Z.csv",
+          "blob": "4cb1f70da08acdc108ecbda37fb848364f3a5a42",
+          "bytes": 533
+        }
+      ],
+      "git_raw_count": 76,
+      "git_processed_count": 9,
+      "git_files": 96,
+      "git_bytes": 23563984,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "local-emission-zones",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES",
+          "target": "wds.access_restrictions"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md",
+          "blob": "881b26b4c3ab6c86b5ae1e0becd0b47dfcfc1cb2",
+          "bytes": 7165
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/load_local_emission_zones_sqlserver.sql",
+          "blob": "257944f97579f096036fd4214119b49e33dd9726",
+          "bytes": 226457
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/normalize_local_emission_zones.py",
+          "blob": "988eb0215e0f1f101687f806a9506631168efcb6",
+          "bytes": 22142
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/run_sql_validation.sh",
+          "blob": "f1e4c583640a536015896cd1153f56ba4d771e95",
+          "bytes": 3358
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/validate_local_emission_zones_s08.sql",
+          "blob": "bcbefe91284a6f98e80da294a9c61e26c32b4b5c",
+          "bytes": 5952
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/raw/SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+          "blob": "633d09f4119296314b32fc56d99fb4ca897fa10d",
+          "bytes": 31954
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/raw/SNAPSHOT_MANIFEST_20261201T171201Z.csv",
+          "blob": "021262bd6da6641aaa67041b1f3f93a1e37bccc2",
+          "bytes": 415
+        }
+      ],
+      "git_raw_count": 49,
+      "git_processed_count": 8,
+      "git_files": 68,
+      "git_bytes": 52153133,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "ev-tax-benefits",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+          "target": "wds.policy_benefits + wds.policy_events"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/CERTIFICATION.md",
+          "blob": "f98d3183e93ec911cb11d10db4a7d19c03978be8",
+          "bytes": 6648
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/load_ev_tax_benefits_sqlserver.sql",
+          "blob": "50464f6ffc98f4285d2698bcddfce56af40c3b0b",
+          "bytes": 52591
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/normalize_ev_tax_benefits.py",
+          "blob": "f58e6b2494030ac9c00bd7d3f88bdb0028cb897a",
+          "bytes": 28634
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/run_sql_validation.sh",
+          "blob": "e5d2a450a33f554da758cf5215bd959986a35b3d",
+          "bytes": 3264
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/validate_ev_tax_benefits_s08.sql",
+          "blob": "d4419016db1bb6b5e8789fbee365b8ab89635174",
+          "bytes": 6550
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/raw/SNAPSHOT_MANIFEST_20261202T142812Z.csv",
+          "blob": "dfffb5f83ab01e1780921ad4f5c30b6423a46493",
+          "bytes": 12880
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/raw/SNAPSHOT_MANIFEST_20261202T151342Z.csv",
+          "blob": "41f36d4e57ef7d71d178dca41b519c8aec90588b",
+          "bytes": 12032
+        }
+      ],
+      "git_raw_count": 66,
+      "git_processed_count": 6,
+      "git_files": 83,
+      "git_bytes": 3765574,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "eu-co2-standards",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+          "target": "wds.policy_events + wds.fleet_co2_targets"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/CERTIFICATION.md",
+          "blob": "aba1a16f86c43923b376202f4e9a53e176dc6333",
+          "bytes": 4934
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/load_eu_co2_standards_sqlserver.sql",
+          "blob": "e48d73f42963529bcd6063c1948faadcc86a7e04",
+          "bytes": 284110
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/normalize_eu_co2_standards.py",
+          "blob": "afef5fe3e264007c89f0e82e1ca63aef024a076c",
+          "bytes": 21822
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/run_sql_validation.sh",
+          "blob": "9a3c0e12aab472d5ad26ff2fe9bafbbdf72aea28",
+          "bytes": 4350
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/validate_eu_co2_standards_s08.sql",
+          "blob": "2d277f5fdc5a0aa43707718cbf46ec2d0148043c",
+          "bytes": 8209
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/raw/SNAPSHOT_MANIFEST_EU_20261202T150718Z.csv",
+          "blob": "107198224f88debd1622b0eb637df9997a22e39b",
+          "bytes": 7075
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/raw/SNAPSHOT_MANIFEST_EU_20261202T151407Z.csv",
+          "blob": "70fc494e06628e809cabe47d0730f0a8ec2bfeab",
+          "bytes": 1382
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/raw/SNAPSHOT_MANIFEST_EU_20261202T151445Z.csv",
+          "blob": "067367a1a1612384c9dfbd827fcf60a426371126",
+          "bytes": 371
+        }
+      ],
+      "git_raw_count": 41,
+      "git_processed_count": 5,
+      "git_files": 56,
+      "git_bytes": 4066462,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "afir-charging-mandates",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+          "target": "wds.policy_events + wds.charging_obligations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md",
+          "blob": "8625a1992ac452e1d18a7ff60a77c168418a0475",
+          "bytes": 7646
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/load_afir_charging_mandates_sqlserver.sql",
+          "blob": "f8b9b294069949e0fdc89671eb93666cd109567f",
+          "bytes": 706234
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/normalize_afir_charging_mandates.py",
+          "blob": "bc1047e2d8247d2f9628b69beec5de482b0e100d",
+          "bytes": 47796
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/run_sql_validation.sh",
+          "blob": "2e00232febf86d488650c602a6e2f36b0fe3e075",
+          "bytes": 4329
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/validate_afir_charging_mandates_s08.sql",
+          "blob": "3bf099c6bf60364441838a557b4e2477f329b3e9",
+          "bytes": 8250
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_EU_20261201T224430Z.csv",
+          "blob": "d96c33f728ce30013f10f12ea1ed6cab5fe54a35",
+          "bytes": 6497
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_EU_20261201T225100Z.csv",
+          "blob": "fe4da3ae89494027a50a510b6013bfd09f9c2e28",
+          "bytes": 366
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_IT_20261201T224350Z.csv",
+          "blob": "f39ec9c4079ed93b5e7bcca1d202dfb3c9562492",
+          "bytes": 33073
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_IT_20261201T224622Z.csv",
+          "blob": "e39e901babe868a7919a83c0c6cc0d6d51736647",
+          "bytes": 17638
+        }
+      ],
+      "git_raw_count": 138,
+      "git_processed_count": 9,
+      "git_files": 160,
+      "git_bytes": 7526923,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "charging-grants",
+      "source_ids": [
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms + wds.incentive_funding + wds.incentive_application_windows"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/CERTIFICATION.md",
+          "blob": "237ccead9e22e48d26b0e4c9afeb79b04ce4f688",
+          "bytes": 5544
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/load_charging_grants_sqlserver.sql",
+          "blob": "af0ccd123b0d1ece5f32d4261bb32f12e932c999",
+          "bytes": 106237
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/normalize_charging_grants.py",
+          "blob": "5f52a9df12145b9b988cb652c52e3855ecacdbc6",
+          "bytes": 45351
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/run_sql_validation.sh",
+          "blob": "30fca943d2ddcc173f07d76298eb61328c76a8de",
+          "bytes": 3281
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/validate_charging_grants_s08.sql",
+          "blob": "f7b474bfa42a7ab6592ee181268baa5f7c72c7cb",
+          "bytes": 3698
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T142548Z.csv",
+          "blob": "cdcae62e3a8608ac567d2c1f68049ac1bfe5e29f",
+          "bytes": 41206
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T143111Z.csv",
+          "blob": "a02b53d8f64917cad392c4509ad1c917ea2110ca",
+          "bytes": 1634
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T143240Z.csv",
+          "blob": "25bdff95f7bb354b34152caa4c0abf6ab0ce067e",
+          "bytes": 303
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T151359Z.csv",
+          "blob": "a94f45cd1265cc2f79f260a5362a5f06925dd3f4",
+          "bytes": 3596
+        }
+      ],
+      "git_raw_count": 130,
+      "git_processed_count": 8,
+      "git_files": 148,
+      "git_bytes": 61159588,
+      "status": "S09_documented_subset_pending_integrated_adapter_review"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "ev-registrations",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__EV_REGISTRATIONS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__EV_REGISTRATIONS",
+          "target": "wds.ev_registrations + wds.ev_fleet_impact"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/ev-registrations/CERTIFICATION.md",
+          "blob": "5693121a48ce8cfe52c7808723baa1c1154876b6",
+          "bytes": 4290
+        },
+        {
+          "path": "01-data-collection/electric-mobility/ev-registrations/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "bda861ba0f54be079436c7a3e9bbfc34f216f913",
+          "bytes": 1007
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/ev-registrations/prepare_ember.py",
+          "blob": "0abbbe01fba13c4d10dd9072d66e09e071f3a549",
+          "bytes": 9768
+        },
+        {
+          "path": "01-data-collection/electric-mobility/ev-registrations/run_ember_sql_local.py",
+          "blob": "1f1740c9fbbbfe4561f82c457af38fc5252f6844",
+          "bytes": 9833
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/ev-registrations/processed/github_archive_manifest.json",
+          "blob": "dde9eaf872b8b794949ee315def1b860350db2c0",
+          "bytes": 995
+        }
+      ],
+      "git_raw_count": 3,
+      "git_processed_count": 6,
+      "git_files": 20,
+      "git_bytes": 12155342,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "italy-registrations",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__ITALY_REGISTRATIONS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__ITALY_REGISTRATIONS",
+          "target": "wds.unrae_registration_observations + wds.unrae_report_snapshots + wds.unrae_european_market_observations + wds.unrae_november_native_tokens"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/CERTIFICATION.md",
+          "blob": "d784fd5d45911692b3c3c97e2127fca146b38ae1",
+          "bytes": 4710
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "5cc601a018307f384383b28472069a5e7448baaa",
+          "bytes": 1058
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R10.md",
+          "blob": "da7c4ad7fbd1c00c1a45b298c95ad5306fb6838f",
+          "bytes": 3721
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R11.md",
+          "blob": "1c8e5417df72297bc98623ea1011357ad4f52b55",
+          "bytes": 3530
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R12.md",
+          "blob": "1815597c5a9850ef601da02b2956d98eea4662f2",
+          "bytes": 3227
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R13.md",
+          "blob": "1d5753c851feed3830682613f8f049bbb44d3d64",
+          "bytes": 2177
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R14.md",
+          "blob": "44926cda1d2435c1b7d1a276f755dbe0b632cc43",
+          "bytes": 2503
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R15.md",
+          "blob": "d666e3a88adef47f72bbe84c03bc3b1a9775300b",
+          "bytes": 2440
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R16.md",
+          "blob": "2a41214059c7185d35eec676868c936a22dff481",
+          "bytes": 1867
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R3.md",
+          "blob": "49a06bd42e8825d68037dd3a657089f7b45381b8",
+          "bytes": 3704
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R4.md",
+          "blob": "efa17d4277dffeaa1d8d30a1cfe164620ca9c8f2",
+          "bytes": 3477
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R5.md",
+          "blob": "12181c4f2e0a283d244ba5eba794f292349e0dca",
+          "bytes": 4043
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R6.md",
+          "blob": "69ef0a10ef8fa75c7db25d70365839493a3f5dde",
+          "bytes": 3305
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R7.md",
+          "blob": "ff2696be679f4f1dce2bfa450f5fd34a83c94e5e",
+          "bytes": 2958
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R8.md",
+          "blob": "e431367013218aafc041dcb7cc7cbd0261b1f843",
+          "bytes": 3588
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R9.md",
+          "blob": "f6488d506720836b6311a623d2a356e084961d7f",
+          "bytes": 3257
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r10.py",
+          "blob": "b30d01b27e43aed3fb3407c346273c6c873e5e98",
+          "bytes": 9474
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r11.py",
+          "blob": "36dcdde340cd094c3f59d8ecd62f842b866163d6",
+          "bytes": 7749
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r12.py",
+          "blob": "f65cd461d8911aba7beebcb0304665767737bbc3",
+          "bytes": 9878
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r13.py",
+          "blob": "620e195fc36676e62fb6b54da22bb55cdc7db0b6",
+          "bytes": 13608
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r14.py",
+          "blob": "709e9a5332dd8eb4c1cefd11d899d7a21242542b",
+          "bytes": 16701
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r15.py",
+          "blob": "a474975f54f7aba1fd3c56ea5c88d1738e9d989e",
+          "bytes": 23943
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r16.py",
+          "blob": "cd9e863f48caccf7351f4c8156e9df078ad5606d",
+          "bytes": 20731
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r3.py",
+          "blob": "c4d814536a9e7a76d3999e444d9f4f5a4fbf294c",
+          "bytes": 14933
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r4.py",
+          "blob": "5398349edd217dc2e1853c4197c4fc46d50c3ce6",
+          "bytes": 10249
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r5.py",
+          "blob": "11bdd66003234e09b43f683487c400d59275ddb5",
+          "bytes": 16086
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r6.py",
+          "blob": "b83a0489d0cf376fe05c43138ecacc3d54ac5e16",
+          "bytes": 11434
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r7.py",
+          "blob": "fb50924beaa7dfeffc23ff5ce2e9979b62417e7e",
+          "bytes": 8749
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r8.py",
+          "blob": "4aa10d5c39e6219df726cd3b4e5dc92e066a2261",
+          "bytes": 11766
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/normalize_unrae_r9.py",
+          "blob": "e292c1c57c0efbe89fff41c6eba58b4d9761f4ec",
+          "bytes": 15771
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r10_sql.py",
+          "blob": "7fbb58da9323e98481ef7c4392451002131b5425",
+          "bytes": 20521
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r11_sql.py",
+          "blob": "1c44cb06c22f9acd7cf013d198280b613d450de3",
+          "bytes": 24526
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r12_sql.py",
+          "blob": "5e9cc016f3af5486e75f0e598a8abb110bd71f87",
+          "bytes": 28277
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r13_sql.py",
+          "blob": "42fef94ef34ab6a30f8713426a604cd2265064dc",
+          "bytes": 32142
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r14_sql.py",
+          "blob": "8d0bcecbf5adee6a2be9ad0e273644af2667fe2e",
+          "bytes": 37930
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r15_sql.py",
+          "blob": "c234901b178ad749f0022089c0b756a87fc5a546",
+          "bytes": 39273
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r16_sql.py",
+          "blob": "82e44454484a461976f74fba96f8956680891cd7",
+          "bytes": 42842
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r3_sql.py",
+          "blob": "4613574fe7b1a83730e6bbe78958f75435814f08",
+          "bytes": 11397
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r4_sql.py",
+          "blob": "4e0a9ca7f301317aa43137a30bd603be59b3d6e3",
+          "bytes": 12035
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r5_sql.py",
+          "blob": "c4289283561f25732b3b4c226c13f7066c0e0cf0",
+          "bytes": 13054
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r6_sql.py",
+          "blob": "f56b4cff5696e4114b04d9f3c7d5c3d63fd264a3",
+          "bytes": 13917
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r7_sql.py",
+          "blob": "f57f1e711568f01730ba90d3e8780fd12703c75c",
+          "bytes": 14548
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r8_sql.py",
+          "blob": "b78d6f5d9c1ba07099308d4446c7d984df9ed30e",
+          "bytes": 20297
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/run_unrae_r9_sql.py",
+          "blob": "c2d37ad58fca44c1f4a88e2fb8fa89aada0a8190",
+          "bytes": 16767
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r10.py",
+          "blob": "a07874ea25d38cd5bec23503b7ebb7cac404f455",
+          "bytes": 7181
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r11.py",
+          "blob": "740b5e6d04e04da5574adb33cb0cf4c76308fc4e",
+          "bytes": 6179
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r12.py",
+          "blob": "b2ae2fdcf56ec54f51cd12e035ffdd699c8c7efa",
+          "bytes": 4571
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r13.py",
+          "blob": "ad0480dabe0bf7233b31a425aedae7d95eb3e590",
+          "bytes": 5501
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r14.py",
+          "blob": "2c8c154b1654ae508c9f25195e3dac7eed8ad81b",
+          "bytes": 6648
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r15.py",
+          "blob": "f082b0a1e44db6dbe509209f27e1a873bc35d568",
+          "bytes": 7876
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r16.py",
+          "blob": "b198180e4ca677473013dc74f9e3860215bbd34b",
+          "bytes": 8916
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/validate_unrae_r9.py",
+          "blob": "e26f307eedc2f14ffeb047a5ef7a7f3786668387",
+          "bytes": 8741
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/prepare_unrae.py",
+          "blob": "b3b0575fc7d0106ad7ce190805d1459c711694af",
+          "bytes": 14811
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/run_unrae_sql_local.py",
+          "blob": "0a9f7098b060a3749914d117e7f15d2f6cc66402",
+          "bytes": 15310
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r10/artifact_manifest.json",
+          "blob": "85916cd583a3c9bb74139a9f2da2a6cc9cc12487",
+          "bytes": 3768
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r10_contract.json",
+          "blob": "1e529ed5df6efaa02b3e41574b38fc3157e8f274",
+          "bytes": 2630
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r11/artifact_manifest.json",
+          "blob": "b0e0746dc272f9178c1369bd7d21cb93b28475d8",
+          "bytes": 3767
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r11_contract.json",
+          "blob": "2aee82c89722acbffc3bd25c740e12bb819c23d4",
+          "bytes": 3099
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r12/artifact_manifest.json",
+          "blob": "e6410b84e59e5a090045b09916e2b800cf416d78",
+          "bytes": 3768
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r12_contract.json",
+          "blob": "1059cbb311e282fd82504aa46e458bba120f238c",
+          "bytes": 2875
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/artifact_manifest.json",
+          "blob": "2868dde9d789cfe74fbec5702ccf5e76889aa61e",
+          "bytes": 4086
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/credit_release_manifest.json",
+          "blob": "8f649d3b0aa21841fb930e3d52e7c3b9441496eb",
+          "bytes": 542
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13_contract.json",
+          "blob": "99cf2bb185984c0bc3ed0c0ef3a02bfc413cbb7c",
+          "bytes": 4017
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r14/artifact_manifest.json",
+          "blob": "789aebfe3b3f45b288d0c923232a7e1ae7375b76",
+          "bytes": 3773
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r14_contract.json",
+          "blob": "ca5991a1171c3ffe2a58f552ae8b50364c2cb52f",
+          "bytes": 3137
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r15/artifact_manifest.json",
+          "blob": "b8f748f3087729bca6017537076c637e52819ea2",
+          "bytes": 3771
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r15_contract.json",
+          "blob": "0036b2f0169082934f777c6ed347a977d8eb87d5",
+          "bytes": 3477
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r16/artifact_manifest.json",
+          "blob": "f23602cf9421313ad5b5f0cde35e80b99f76422f",
+          "bytes": 3771
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r16_contract.json",
+          "blob": "44c4bc11db281aca730d69cf63335c6317b102bd",
+          "bytes": 3524
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r3/artifact_manifest.json",
+          "blob": "3a3060a8f8c9c420d84c62e32b2c1f0f79e919e2",
+          "bytes": 3474
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r3/github_review_archive_manifest.json",
+          "blob": "31c82bc0a73f340e86525d301fb0d478e5d32423",
+          "bytes": 635
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r3_contract.json",
+          "blob": "decec6d71b6cf349b044b02bc8cbd68460e1eb8d",
+          "bytes": 1286
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r4/artifact_manifest.json",
+          "blob": "722f5485876982a9082b9bfb41ab3f478cabbcc2",
+          "bytes": 3469
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r4_contract.json",
+          "blob": "3dd6665cd60ac91eb6e5631a0d6d41a3f5291889",
+          "bytes": 1496
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r5/artifact_manifest.json",
+          "blob": "17b4b176b29c462379c10e5f69f359bd358b70c9",
+          "bytes": 3469
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r5_contract.json",
+          "blob": "47c8b710bb49acd1039f12e16329180ed60abdf4",
+          "bytes": 1759
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r6/artifact_manifest.json",
+          "blob": "48c9c30daa6542672548fc15103d72ab09de16e3",
+          "bytes": 3466
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r6_contract.json",
+          "blob": "e840ecee83d50282e36c6423afa2452a4dd5a749",
+          "bytes": 2408
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r7/artifact_manifest.json",
+          "blob": "b5e41e63b66af4c5e5418e1c796c4087abdb4eda",
+          "bytes": 3467
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r7_contract.json",
+          "blob": "35c01a82806ee97ea043801a09ddf37bbcd6f408",
+          "bytes": 2231
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/artifact_manifest.json",
+          "blob": "3fd0465afdffd70f55d51179ba0f47794254434c",
+          "bytes": 4342
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8_contract.json",
+          "blob": "2fb10b5385f8f48ef3f528f6ae028ea8474786dc",
+          "bytes": 2518
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r9/artifact_manifest.json",
+          "blob": "74aaedfbe2dc0fb08d4340b270cb08b3156a739f",
+          "bytes": 3755
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r9_contract.json",
+          "blob": "6bdd9f28b987efe551cd1007fc583b42b4fa22af",
+          "bytes": 2296
+        },
+        {
+          "path": "01-data-collection/electric-mobility/italy-registrations/processed/github_archive_manifest.json",
+          "blob": "dc385bd480c54d2c7ec43363ec1db468223f05c1",
+          "bytes": 3709
+        }
+      ],
+      "git_raw_count": 3,
+      "git_processed_count": 6,
+      "git_files": 253,
+      "git_bytes": 36562097,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "aci-fleet",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__ACI_FLEET",
+        "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON",
+        "ELECTRIC_MOBILITY__ACI_TURNOVER",
+        "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_FLEET",
+          "target": "wds.vehicle_fleet + wds.aci_source_sheets + wds.aci_source_rows + wds.aci_stock_matrix_rows + wds.aci_snapshot_metadata"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON",
+          "target": "wds.vehicle_fleet"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER",
+          "target": "wds.aci_turnover_source_rows + wds.aci_turnover_observations"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND",
+          "target": "wds.aci_turnover_source_rows + wds.aci_turnover_observations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/CERTIFICATION.md",
+          "blob": "2c447e9a912362ae1e98ea0ec4020c70b6d7de27",
+          "bytes": 4825
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "ca2a8ffcd179eae470a20592beb91784c2cb1f0f",
+          "bytes": 3178
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/build_aci_sql_exports.py",
+          "blob": "ba9bce942e9de5f66ddcb9e99004e8cd548d18bb",
+          "bytes": 12302
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/finish_aci_exports.py",
+          "blob": "efd99c151846fe42015a0f053bd6f75c72f0de9e",
+          "bytes": 5009
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/prepare_aci_full.py",
+          "blob": "b72249b371ee8df4717144b735d716964cfad6a3",
+          "bytes": 8889
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/run_aci_sql_local.py",
+          "blob": "92cb64e8fb73b135ea415bc60a686e50e735d4f7",
+          "bytes": 16150
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/gap-recovery/final_20261202/release_evidence.json",
+          "blob": "d74797b446b1f2df9067a8563f1b38cb42c81081",
+          "bytes": 1604
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/processed/github_archive_manifest.json",
+          "blob": "9a0e51a092fcd6e264ec6fdd979c05a592f6ddaa",
+          "bytes": 5240
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/processed/historical_delivery_manifest.json",
+          "blob": "5eac46dfa8074f873d308b154546000b01ab805c",
+          "bytes": 10171
+        },
+        {
+          "path": "01-data-collection/electric-mobility/aci-fleet/processed/sql_candidate_manifest.json",
+          "blob": "1eb548f4f4c349e958510236d7bd9533dd6640f1",
+          "bytes": 1609
+        }
+      ],
+      "git_raw_count": 2,
+      "git_processed_count": 17,
+      "git_files": 54,
+      "git_bytes": 21149220,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "charging-infrastructure",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+          "target": "wds.charging_infrastructure + wds.charging_source_documents + wds.eafo_companion_observations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/CERTIFICATION.md",
+          "blob": "7df144c560042b1843481295d4d9738c6177837d",
+          "bytes": 4685
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "4b60ea91466dd60c4dfa30c2242dfeaa6efdfb11",
+          "bytes": 984
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/CERTIFICATION_R3_EXTENSION.md",
+          "blob": "05743f38f6b454cff86eb9ef7c363f2e2268dbfd",
+          "bytes": 3851
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/CERTIFICATION_RESIDUAL.md",
+          "blob": "321936273d912641d894e7fa97b321847255f2ee",
+          "bytes": 3615
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/normalize_eafo_extension.py",
+          "blob": "77628be2a72bc8534e5d3eebbd2251348f797b83",
+          "bytes": 7736
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/normalize_eafo_residual.py",
+          "blob": "f5fbf9bf4693d5969611bca7dbee9a4ef04a9370",
+          "bytes": 14565
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/run_eafo_extension_sql.py",
+          "blob": "830e6e0406822bb1cc8f1c937fdbf656ea13224d",
+          "bytes": 13308
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/run_eafo_residual_sql.py",
+          "blob": "aac955dccda4b93c92e42676115c48f289f5ce6c",
+          "bytes": 17101
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/normalize_eafo.py",
+          "blob": "38b31c6a0b14b4b03417777ba669490ada9acbf5",
+          "bytes": 11466
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/run_eafo_sql_local.py",
+          "blob": "7f5244ded5c36923a27d2c5b039b4fa7af14004f",
+          "bytes": 11278
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/artifact_manifest.json",
+          "blob": "c7681f495a06cd545ba6862a35a89121b88c87d2",
+          "bytes": 3851
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension_contract.json",
+          "blob": "82c02201cf4554369db8e893faff1f6c5c1af42b",
+          "bytes": 1344
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/r3_r4_archive_manifest.json",
+          "blob": "52bd2da3fad0b79199a4c13249461e49a78b29ed",
+          "bytes": 2074
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/residual/artifact_manifest.json",
+          "blob": "a5b509f72fc9467678a57cc1277ef7ad34543868",
+          "bytes": 3567
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/residual_contract.json",
+          "blob": "11790982d7dbc9d838e815fcbcddd2407a247a31",
+          "bytes": 869
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/processed/github_archive_manifest.json",
+          "blob": "9d6323fd349fdc748e452a92d4e445725d302be6",
+          "bytes": 2267
+        },
+        {
+          "path": "01-data-collection/electric-mobility/charging-infrastructure/processed/sql_candidate_manifest.json",
+          "blob": "a2723578d57e5224093de01ecaf8a3d843b8199d",
+          "bytes": 5781
+        }
+      ],
+      "git_raw_count": 4,
+      "git_processed_count": 7,
+      "git_files": 60,
+      "git_bytes": 13094475,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "motus-e-charging",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__MOTUS_E_CHARGING"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__MOTUS_E_CHARGING",
+          "target": "wds.charging_infrastructure + wds.charging_source_documents + wds.motus_workbook_cells"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/CERTIFICATION.md",
+          "blob": "90db0167b921fd29428abf4d71c917f0ab45753c",
+          "bytes": 4409
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "bfabf7872496ccff381375d26ae18b3328190c1a",
+          "bytes": 3927
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/normalize_motus.py",
+          "blob": "0bf2733485a45adac3e957fa65883eda23d76a33",
+          "bytes": 9141
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/run_motus_sql_local.py",
+          "blob": "0f9e3052b7109f881a342c5511930eb0f227c838",
+          "bytes": 13148
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/gap-recovery/post_s09_20261201/post_s09_contract.json",
+          "blob": "7d45aba63020364a6f30a396086932693632b4cc",
+          "bytes": 1681
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/gap-recovery/post_s09_20261201/release_evidence.json",
+          "blob": "3725b5183edf7a1ef366ff8418b7347bb3e1f8c5",
+          "bytes": 442
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/gap-recovery/post_s09_20261201/review_manifest.json",
+          "blob": "95f029b3eeb1ebb4225fa74f40eb806e856cfdab",
+          "bytes": 12441
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/processed/github_archive_manifest.json",
+          "blob": "6348872319134cb28081e563d12288ba7c3124e8",
+          "bytes": 7969
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/processed/manifest.json",
+          "blob": "cdafa7e798202ea555cb61c25cd77eb8376327f5",
+          "bytes": 1731
+        },
+        {
+          "path": "01-data-collection/electric-mobility/motus-e-charging/processed/sql_candidate_manifest.json",
+          "blob": "1b7c96982cad8ad4b3266b2c895bd217872d8f26",
+          "bytes": 3020
+        }
+      ],
+      "git_raw_count": 1,
+      "git_processed_count": 17,
+      "git_files": 57,
+      "git_bytes": 6719669,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "eurostat-charging",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__EUROSTAT_CHARGING"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__EUROSTAT_CHARGING",
+          "target": "wds.eurostat_charging_observations + wds.eurostat_regional_transport"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/CERTIFICATION.md",
+          "blob": "5a8626f9760da1036428324778fd503e644d350d",
+          "bytes": 3649
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "12939938f321ddf655d39bbc4b4e8268a97538d8",
+          "bytes": 4613
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/regional_20261202/run_regional_sql.py",
+          "blob": "e8b00e58b6c209fe9a266520915bb452f362a948",
+          "bytes": 22322
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/normalize_eurostat.py",
+          "blob": "25d2824238ac4316f2c81bd573d0f11dec367aac",
+          "bytes": 7475
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/run_eurostat_sql_local.py",
+          "blob": "2e71dfc9c44a206d32ba13a0835fab7bcb66516e",
+          "bytes": 12431
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/regional_20261202/acquisition_manifest.json",
+          "blob": "f32ca595a0cbbf0c1493f0da9e4a0bc083540b41",
+          "bytes": 13389
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/regional_20261202/candidate_manifest.json",
+          "blob": "bc3202d36ddc281768f173a2551adefd46a77b6b",
+          "bytes": 1021
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/regional_20261202/release_manifest.json",
+          "blob": "291054ab2aca63af85596dff09767abcc274dbca",
+          "bytes": 1184
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/processed/github_archive_manifest.json",
+          "blob": "7571b2df750fedaa07b68d911661acf669199696",
+          "bytes": 1473
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/processed/sql_candidate_manifest.json",
+          "blob": "e3163e0aa324f95e45d1bd4f3bfb0db5d5fe7413",
+          "bytes": 1262
+        },
+        {
+          "path": "01-data-collection/electric-mobility/eurostat-charging/raw/acquisition_manifest.json",
+          "blob": "de96009ba66356c795bf0c8a6ce99109f6ccc6db",
+          "bytes": 4331
+        }
+      ],
+      "git_raw_count": 6,
+      "git_processed_count": 8,
+      "git_files": 38,
+      "git_bytes": 1139567,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "electricity-prices",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__ELECTRICITY_PRICES",
+        "ELECTRIC_MOBILITY__ELEC_205",
+        "ELECTRIC_MOBILITY__ELEC_204_C",
+        "ELECTRIC_MOBILITY__ELEC_205_C",
+        "ELECTRIC_MOBILITY__ELEC_204_H",
+        "ELECTRIC_MOBILITY__ELEC_205_H"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELECTRICITY_PRICES",
+          "target": "wds.electricity_prices"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205",
+          "target": "wds.electricity_nonhousehold_prices"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_204_C",
+          "target": "wds.electricity_price_components"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205_C",
+          "target": "wds.electricity_price_components"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_204_H",
+          "target": "wds.electricity_historical_annex"
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205_H",
+          "target": "wds.electricity_historical_annex"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/CERTIFICATION.md",
+          "blob": "42be0a08604dc88d271e7a9732c881277ec28927",
+          "bytes": 4149
+        },
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "8d1ece65dbed2fd162432e2855100f3a48ec350c",
+          "bytes": 3488
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/prepare_complementary.py",
+          "blob": "5c54b3649017aceafa25274204d4e76fadbfc6ba",
+          "bytes": 3888
+        },
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/prepare_electricity.py",
+          "blob": "5d260e3edaad2b30f875bfa61e991706058dcf7e",
+          "bytes": 4249
+        },
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/run_electricity_sql_local.py",
+          "blob": "4e5d7283515eea063664c3d66d415a147b7942c9",
+          "bytes": 9421
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/final_20261202/release_manifest.json",
+          "blob": "23168be02a447e8526ba814715f0c0886607143d",
+          "bytes": 1381
+        },
+        {
+          "path": "01-data-collection/electric-mobility/electricity-prices/processed/github_archive_manifest.json",
+          "blob": "dda92e54385cdd74fc387db338f13710cb7e6bad",
+          "bytes": 1020
+        }
+      ],
+      "git_raw_count": 1,
+      "git_processed_count": 5,
+      "git_files": 29,
+      "git_bytes": 3924598,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "public-charging-costs",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS",
+          "target": "wds.mimit_charging_reports + wds.mimit_charging_observations"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/CERTIFICATION.md",
+          "blob": "bacdd6ee714a8ac5df01d52cbe8e6860ea2136da",
+          "bytes": 3987
+        },
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "3f7384b858eda01f5327214abb06b451ebde9090",
+          "bytes": 3280
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/normalize_mimit.py",
+          "blob": "3be9867d66db9f6e168e18fa95a0b111a41e45e8",
+          "bytes": 18993
+        },
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/run_mimit_sql_local.py",
+          "blob": "29807004c973ea62ef3c785ba263b5bb5a1c05c1",
+          "bytes": 14374
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/gap-recovery/october_20261202/release_evidence.json",
+          "blob": "dc4c4e7dbb3a6fb8e87713f8cafc8b2e1312a696",
+          "bytes": 431
+        },
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/processed/github_archive_manifest.json",
+          "blob": "6676054c0933c51cb090a4590c5b26a48d0987c2",
+          "bytes": 4624
+        },
+        {
+          "path": "01-data-collection/electric-mobility/public-charging-costs/processed/sql_candidate_manifest.json",
+          "blob": "98d28aa1131c210a2043f9c31e13cbf925397756",
+          "bytes": 1160
+        }
+      ],
+      "git_raw_count": 2,
+      "git_processed_count": 9,
+      "git_files": 39,
+      "git_bytes": 10899093,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "global-ev-trends",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS",
+          "target": "wds.iea_ev_observations + wds.iea_trend_supplement_documents + wds.iea_trend_supplement_cells"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/CERTIFICATION.md",
+          "blob": "80ec493a81662381084fdccc05de294a186f366c",
+          "bytes": 4075
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "f324bbd02a5bd0e4f15d6e0d49d47d186e4ed4cd",
+          "bytes": 5014
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/extract_legacy.py",
+          "blob": "fc3c9a4ea3202f8322206404a581b29bb32c6ee2",
+          "bytes": 2198
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/normalize_supplement.py",
+          "blob": "396ff5e208f1c70dc40bb6e8968581cad9e2976a",
+          "bytes": 23876
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/run_supplement_sql.py",
+          "blob": "521df7532a6930a0363e35982e1f52c141189de5",
+          "bytes": 21677
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/normalize_iea.py",
+          "blob": "3960e8bd69b0c062fe7502f166cdc794a7ff56a2",
+          "bytes": 11737
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/run_iea_sql_local.py",
+          "blob": "e01ba2803015a7e5d5174370cfa50822b64d7140",
+          "bytes": 10706
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/acquisition_manifest_first.json",
+          "blob": "cab1825636200ce1b23a620e947d45f01d65d4e2",
+          "bytes": 134688
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/acquisition_manifest_residual.json",
+          "blob": "7fa7c1b6649c90944be5615256ae7f307e415d51",
+          "bytes": 186999
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/candidate_manifest.json",
+          "blob": "a8bf5aa2c7f4764f0c3e37c9438bfb622533b58f",
+          "bytes": 1212
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/release_manifest.json",
+          "blob": "d129e0f82d659ee2b77864320cbc96827c7d2d9c",
+          "bytes": 1528
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/processed/github_archive_manifest.json",
+          "blob": "69f3b87930a1278780901f1e7b74b73364794377",
+          "bytes": 4960
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/processed/manifest.json",
+          "blob": "2745acabd23f3af358b521b689d51c13a6c9b846",
+          "bytes": 850
+        },
+        {
+          "path": "01-data-collection/electric-mobility/global-ev-trends/processed/sql_candidate_manifest.json",
+          "blob": "0fe51aba21af7cd8d9e350ea5645f4b851ef3ab1",
+          "bytes": 1225
+        }
+      ],
+      "git_raw_count": 4,
+      "git_processed_count": 10,
+      "git_files": 49,
+      "git_bytes": 29172791,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "vehicle-affordability",
+      "source_ids": [
+        "ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY"
+      ],
+      "sql_targets": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY",
+          "target": "wds.iea_ev_observations + wds.iea_chart_documents + wds.iea_chart_observations + wds.iea_affordability_supplement_documents + wds.iea_affordability_supplement_cells"
+        }
+      ],
+      "certificates": [
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/CERTIFICATION.md",
+          "blob": "5b46b9fdde38d052dd4c7c62acb734c3f97f6310",
+          "bytes": 4399
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md",
+          "blob": "8e272cde60213283ee05e28ec4ff9e4476b54ef1",
+          "bytes": 4272
+        }
+      ],
+      "candidate_loaders": [
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/normalize_affordability_supplement.py",
+          "blob": "952177fc580a0427533ee3bdd72ecd1d7885cda9",
+          "bytes": 20279
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/run_affordability_supplement_sql.py",
+          "blob": "2695ebb80efd28b0749b3275580a0d74da57d21a",
+          "bytes": 13891
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/normalize_affordability.py",
+          "blob": "bef49aa239bfda5871f177541ebc84f8b797d1bc",
+          "bytes": 13875
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/run_affordability_sql_local.py",
+          "blob": "e446029aa82b35a045a618431c092ce1a628e842",
+          "bytes": 16213
+        }
+      ],
+      "manifests": [
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/acquisition_manifest.json",
+          "blob": "ca24e168403e0f2fc12d1befd5f9c0bb65c002de",
+          "bytes": 82076
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/candidate_manifest.json",
+          "blob": "b482a80688894fab95b398975d5441a85f52748f",
+          "bytes": 855
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/release_manifest.json",
+          "blob": "0eaec18bd9f32b7fb12b0046ab3ba8d55bc4b951",
+          "bytes": 1473
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/github_archive_manifest.json",
+          "blob": "fb7e63c935f7812d4d08e37245aa3f852812673d",
+          "bytes": 1620
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/s06_artifact_manifest.json",
+          "blob": "89180a408e7db637f80a7cb85236318ed256082b",
+          "bytes": 4455
+        },
+        {
+          "path": "01-data-collection/electric-mobility/vehicle-affordability/processed/sql_candidate_manifest.json",
+          "blob": "15795bb46ce10ddf47e91aebd148733195a282df",
+          "bytes": 1757
+        }
+      ],
+      "git_raw_count": 1,
+      "git_processed_count": 12,
+      "git_files": 43,
+      "git_bytes": 53297567,
+      "status": "S09_certified_scope_pending_integrated_adapter"
+    }
+  ],
+  "companion_map": [
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "catalog_slug": "ev-incentives-gap-recovery",
+      "parent_dataset": "ev-incentives"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON",
+      "category": "electric-mobility",
+      "catalog_slug": "aci-fleet/gap-recovery/istat-tax-paid",
+      "parent_dataset": "aci-fleet"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_205",
+      "category": "electric-mobility",
+      "catalog_slug": "electricity-prices-nrg_pc_205",
+      "parent_dataset": "electricity-prices"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_204_C",
+      "category": "electric-mobility",
+      "catalog_slug": "electricity-prices-nrg_pc_204_c",
+      "parent_dataset": "electricity-prices"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_205_C",
+      "category": "electric-mobility",
+      "catalog_slug": "electricity-prices-nrg_pc_205_c",
+      "parent_dataset": "electricity-prices"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_204_H",
+      "category": "electric-mobility",
+      "catalog_slug": "electricity-prices-household",
+      "parent_dataset": "electricity-prices"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_205_H",
+      "category": "electric-mobility",
+      "catalog_slug": "electricity-prices-non_household",
+      "parent_dataset": "electricity-prices"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER",
+      "category": "electric-mobility",
+      "catalog_slug": "aci-turnover",
+      "parent_dataset": "aci-fleet"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND",
+      "category": "electric-mobility",
+      "catalog_slug": "aci-turnover-autotrend",
+      "parent_dataset": "aci-fleet"
+    }
+  ],
+  "shared_workspaces": [
+    "01-data-collection/fuel-market/gap-recovery",
+    "01-data-collection/electric-mobility/gap-recovery",
+    "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery"
+  ],
+  "extra_git_archive": {
+    "status": "PASS",
+    "review_date": "2026-11-25",
+    "storage": "private Git repository, dedicated unrelated-root archive branch",
+    "branch": "archive/cif-med-gap-recovery-20261125",
+    "commit": "9cdd2804edeac8c4aa2e7a49238c847a6254ae41",
+    "archive_filename": "WDS_CIF_MED_GAP_RECOVERY.zip",
+    "archive_bytes": 228289667,
+    "archive_sha256": "2013a6f03188f42d2a62b604a70cf8e4695ac36c90823f8656c90d7dd72c3375",
+    "manifest_git_blob": "62160490b9fffa7e488d38939ce564310252f26d",
+    "parts": [
+      {
+        "name": "part-001.bin",
+        "bytes": 33554432,
+        "sha256": "6190eb4646b3414b6072b47f5117827e53141f580129c4c99b45f77e698cbebf",
+        "git_blob": "973ee434072f0670f18879a49a634e4ec4b973a4"
+      },
+      {
+        "name": "part-002.bin",
+        "bytes": 33554432,
+        "sha256": "3388110f1df21b4977700c1f0a4d500d5a31fdefd4ab267dbe3a30a3fde6a785",
+        "git_blob": "c4b88b7c9ab450ef65be5a6ce80f392d6a233933"
+      },
+      {
+        "name": "part-003.bin",
+        "bytes": 33554432,
+        "sha256": "203fb72b7e8dbc3b9a05564cdf21da9b206eecddc7bf225b5f8f24291683af4f",
+        "git_blob": "7f15523eec5a5ec3e0b8533196ece210c987bf5b"
+      },
+      {
+        "name": "part-004.bin",
+        "bytes": 33554432,
+        "sha256": "6684e27387b1b48dbb44721aa430dc3fa72fee772bac77be017bbef936ddfa52",
+        "git_blob": "7b4dc1bf936bc0c480767f292c4636e137fe13f9"
+      },
+      {
+        "name": "part-005.bin",
+        "bytes": 33554432,
+        "sha256": "135b6b8abfa88b2c633140458bf4ff6a3fbf4f0973d307b373bbc905201948b4",
+        "git_blob": "cb6819de7a4cabee6266a1d4dd5c8f5edf08a54f"
+      },
+      {
+        "name": "part-006.bin",
+        "bytes": 33554432,
+        "sha256": "542910dbced319525cf9d8d6c49238c3c37008cfd27a818c7eaa1377de1a9a80",
+        "git_blob": "2e5ecceb79681aceff3a2dc95443fb540ce885b3"
+      },
+      {
+        "name": "part-007.bin",
+        "bytes": 26963075,
+        "sha256": "ecbd45a502b27dc87f16952cc279127ec35e4624819af855096a48338e725d0e",
+        "git_blob": "dd9024aaf51f530735a2f26eb69616f9d944c29f"
+      }
+    ],
+    "owner_console": {
+      "self_test_pass": true,
+      "archive_git_pass": true,
+      "fresh_remote_checkout_verified": true,
+      "main_modified": false
+    },
+    "independent_review": {
+      "live_ref_verified": true,
+      "remote_tree_sizes_verified": true,
+      "all_7_original_byte_slice_sha256_equal_remote_manifest": true,
+      "all_7_original_byte_slice_git_blob_ids_equal_remote_tree": true,
+      "original_zip_sha256_recomputed": true,
+      "remote_binary_redownload_by_assistant": false
+    },
+    "release": {
+      "status": "failed; superseded by git archive",
+      "historical_tag": "cif-med-gap-recovery-20261125"
+    },
+    "notes": "Owner actually cloned from GitHub and checked every part and whole reassembly. Reviewer independently recomputed SHA-256 and Git blob IDs from the uploaded original ZIP and matched live remote metadata. Archive branch is deliberately not merged into main; pin commit, not mutable branch name. No new S09 observations certified.",
+    "proof_path": "01-data-collection/fuel-market/gap-recovery/recovery_20261125/archive_retention_evidence.json",
+    "proof_blob": "d0b114521fbd9ede9067cab7055d763de09bcfb5",
+    "tree": "963344d7d2430cae97a32cf3b7d109a7d9fd617b"
+  },
+  "notes": [
+    "Category 2 includes documented S09 subsets only; full loaded counts can exceed certified counts; preserve flags, exclusions and known_at semantics.",
+    "Category 4/5 data not included; their DDL candidates not loaded.",
+    "Loader paths are discovery candidates, not integrated adapters. Full replay and B03/B04 pending.",
+    "All 129 Release asset names/bytes/sha256 matched with independent repository references at freeze; actual fresh download pending."
+  ]
+}
