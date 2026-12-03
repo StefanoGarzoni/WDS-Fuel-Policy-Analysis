@@ -1,0 +1,41 @@
+{
+  "archive_sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0",
+  "baseline": "7a5d4552c67e5bf2ea41e04b7364cb743d952e56",
+  "exports": {
+    "eafo_cells.csv": {
+      "rows": 177,
+      "sha256": "11e3f03c467e42011ace6612cf7fa8d3af2560fbef85c8975ba733b999cd0252"
+    },
+    "eafo_documents.csv": {
+      "rows": 4,
+      "sha256": "eda69faf319dce69bc0439f64fa30373de2f94701c028e7409b53f02c760e74a"
+    },
+    "ember_impact.csv": {
+      "rows": 61,
+      "sha256": "1ae1dd8f8b88093bd177045d2e0e1763223f2d2f2a757e446d8fdcd566b709d9"
+    },
+    "ember_sales.csv": {
+      "rows": 46489,
+      "sha256": "0cb4e3f9b39600969aa9458d26bea9906a26919374f5acae4c0dde838c96b779"
+    },
+    "qa.json": {
+      "sha256": "0e932832caea709260c9c840a083d27e058b25baf80e3b93b10afbc98259ac8b"
+    },
+    "snapshots.csv": {
+      "rows": 17,
+      "sha256": "37e4c08bc37d8973d97dbf83613eee976eaedc42c06515f378d7ad47259731a9"
+    },
+    "unrae_cells.csv": {
+      "rows": 1296,
+      "sha256": "42acd98a593fdefa56af22d50cb7bbfb73295dfeb30e3f13b4560508b1214a91"
+    },
+    "unrae_native_tokens.csv": {
+      "rows": 10879,
+      "sha256": "1489767af10ce1e4e034a1ba8bbf5b9350598799bc8b9e389ec39bba61e6345e"
+    },
+    "unrae_snapshots.csv": {
+      "rows": 12,
+      "sha256": "efef5e959c508789d3021cdc195984160ee5665753876391114c3a1c91de9f82"
+    }
+  }
+}

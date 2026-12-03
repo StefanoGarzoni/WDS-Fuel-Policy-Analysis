@@ -1,0 +1,299 @@
+{
+  "archive_sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0",
+  "baseline": "7a5d4552c67e5bf2ea41e04b7364cb743d952e56",
+  "baseline_export_pins": {
+    "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/eafo_r3_documents.csv": "cb13110137a838d9da7ff7cf1899be10a58fb4546882c1a4f42579bbf452ac76",
+    "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/extension/eafo_r3_observations.csv": "36b1524c01234938530d8a2817bfdaefbda87de4501dc6f9847c1ef7df8785d2",
+    "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/residual/eafo_residual_documents.csv": "252f7a5f4df71a83dbc81f3f922497c664581efedaac2e66db87dd5112b9cf87",
+    "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/recovery_20261130/residual/eafo_residual_observations.csv": "fcee8613115a6df3c0f08129b156b67e05426083f2d7385ea5eddab105a6ea1c",
+    "01-data-collection/electric-mobility/charging-infrastructure/processed/eafo_documents.csv": "0acb31d419ba0d9aade8e4797a465f70cbfc7ac36541289eb8de574abeb5ac52",
+    "01-data-collection/electric-mobility/charging-infrastructure/processed/eafo_observations.csv": "425558dc2d932242e416c92d68d7f81b4f1a0cc0155635dd6e4a4db2c0af630d",
+    "01-data-collection/electric-mobility/ev-registrations/processed/ev_fleet_impact_all.csv.gz": "c3c2899bf7f660f7029df69d916e73c45e31ba1214c22ea39a9ed1a9a3b657ad",
+    "01-data-collection/electric-mobility/ev-registrations/processed/ev_registrations_all.csv.gz": "3d124fcecf250eddc64d9784e031a43ad2c6db7ecd8122070d3d8ef9ddc5d303",
+    "01-data-collection/electric-mobility/ev-registrations/raw/ember_ev_sales_methodology.pdf": "529973b02b488b19812f16c8942d25713fdedb6fe3ab804e99e2156610433827",
+    "01-data-collection/electric-mobility/ev-registrations/raw/monthly_ev_fleet_impact.csv": "1c790f2b3330643666e91ca981a38d15e3151149a79e8d1a8d027bbabb686ac5",
+    "01-data-collection/electric-mobility/ev-registrations/raw/monthly_ev_sales.csv": "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r10/unrae_r10_cells.csv": "590ec935645d5d4212fbc05234d96fa7d04728fd1fd2acb69aa5d964fad9014d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r10/unrae_r10_snapshots.csv": "3c0b1136907dec0214e6a034dbbd1586e09e8582d16ee8ec064048eaa6242ebf",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r11/unrae_r11_cells.csv": "2c6a52214a936b0849946328cc4cd2fcff5cb2d2bbe9f0429048b9063b87ce00",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r11/unrae_r11_snapshots.csv": "6490358b7948d93e7db5aa934cd5d4db8a096e885825ebbe1a474ee86000c197",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r12/unrae_r12_cells.csv": "e5cbfc222aa5efb44b92b0232ee1cb918b1064c835d9acdc1dd49e590f56aaad",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r12/unrae_r12_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/unrae_r13_cells.csv": "68504b3a653f207025d4c678986c08de002000dcefe6abbab04833c56294407f",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/unrae_r13_snapshots.csv": "b2f49f00cd68ed2f0d1a940c0f5858f2fa68fb6f1b9a6bcde6849c9fb4e9dc10",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r14/unrae_r14_cells.csv": "44593ada7ac1e983d99b163b9a2951993c1f28a7dd4f812768dab577b27ae775",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r14/unrae_r14_snapshots.csv": "22ea4501aac5876bfa7abcc300eb7c32fb460088abdcdd8f6a38de22fc6c6abb",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r15/unrae_r15_cells.csv": "276ea988021932b7f0075aaa949621c69dc075184fb53934fd0664de05c56cdf",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r15/unrae_r15_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r16/unrae_r16_cells.csv": "c218e4e6a4f427d961664245246bc93d2479ac2f948143b4443ebfea9ab4e711",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r16/unrae_r16_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r3/unrae_r3_cells.csv": "c46fd5af06c2448bff053d1c508cfa046c21ad3586b21a1969bcc793ad0b2310",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r3/unrae_r3_snapshots.csv": "bf0731ad982cebdc5111f932210fe76307a599ed3ded625a0834ee36e2eb9178",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r4/unrae_r4_cells.csv": "3e4fb0040dcd1723fca0dbfd5a96b8152b76aa15070125b479fe66401c1bbc9d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r4/unrae_r4_snapshots.csv": "2fb6ba46d1051435a904d6259c0cb7be534b732c08b458705bc1a032e5ae9b2f",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r5/unrae_r5_cells.csv": "ad5a66225db568ba289ac7b828eb591068ea448ef99a6aee25044ee314eb73ab",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r5/unrae_r5_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r6/unrae_r6_cells.csv": "77ec525e7a9184333ea89f62f23b64307bc33cae70ae18bab1fe1ac46ad657c4",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r6/unrae_r6_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r7/unrae_r7_cells.csv": "73ac3a3ae9d77a9e692f89e67f46763f2b97f263ccfac4dcbe3c97ad749f6e1f",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r7/unrae_r7_snapshots.csv": "382a4ba4588adcbe159d04f591dc0c012e70dd76c5df5a10ecb8063a39b52c8d",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r8/unrae_r8_europe_cells.csv": "c481e037aaa3c032a0035b4b1add1f355cb7080ad4f91c1d8918d3a76eb232bd",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r9/unrae_r9_cells.csv": "755ad69add806f7cf209ab855ec3e82615d134d854906a564f901e1115749c2a",
+    "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r9/unrae_r9_snapshots.csv": "de044022213b868e7af555542e51e6272293d5ea096f6c171e571066858355c7",
+    "01-data-collection/electric-mobility/italy-registrations/processed/unrae_cells.csv": "d2fecd4fa8e7f860606a7c176780b1a3ff061fa1aec2588f3efb7f117c3a90a8",
+    "01-data-collection/electric-mobility/italy-registrations/processed/unrae_snapshots.csv": "87448c5a87fea620af12b9d03698f2d42bc39d6dd3c4434e3e76072f7a03355f",
+    "01-data-collection/fuel-market/mase-monthly-prices/processed/fuel_prices_monthly_all.csv": "2ee56b6032567a65d3535fef7a7ad0bfc2409c11d9d74d9939b364b2728714dd"
+  },
+  "candidate_manifest_sha256": "404451861135f2ac677d2a2fcffe38664e17813581397a46e4e50151dc27a722",
+  "constraint_preflight": {
+    "eafo": {
+      "exact_readback": true,
+      "rows": 12339,
+      "violations": {
+        "CK_charging_infrastructure_cell": 0,
+        "CK_charging_infrastructure_sign": 0
+      }
+    },
+    "eafo_comp": {
+      "exact_readback": true,
+      "rows": 5398,
+      "violations": {
+        "CK_eafo_companion_cell": 0,
+        "CK_eafo_companion_share_fraction": 0
+      }
+    },
+    "eafo_docs": {
+      "exact_readback": true,
+      "rows": 487,
+      "violations": {
+        "CK_charging_document_shape": 0
+      }
+    },
+    "ember": {
+      "exact_readback": true,
+      "rows": 93503,
+      "violations": {
+        "CK_wds_ev_registrations_counts": 0,
+        "CK_wds_ev_registrations_period": 0,
+        "CK_wds_ev_registrations_row": 0,
+        "CK_wds_ev_registrations_shares": 0
+      }
+    },
+    "europe": {
+      "exact_readback": true,
+      "rows": 255,
+      "violations": {
+        "CK_wds_unrae_european_area": 0,
+        "CK_wds_unrae_european_basis": 0,
+        "CK_wds_unrae_european_cell": 0,
+        "CK_wds_unrae_european_metric": 0,
+        "CK_wds_unrae_european_source": 0,
+        "CK_wds_unrae_european_value": 0,
+        "CK_wds_unrae_european_year": 0
+      }
+    },
+    "impact": {
+      "exact_readback": true,
+      "rows": 122,
+      "violations": {
+        "CK_wds_ev_fleet_impact_values": 0
+      }
+    },
+    "native": {
+      "exact_readback": true,
+      "rows": 10879,
+      "violations": {
+        "CK_unrae_november_native_content": 0,
+        "CK_unrae_november_native_coordinates": 0,
+        "CK_unrae_november_native_source": 0
+      }
+    },
+    "snap": {
+      "exact_readback": true,
+      "rows": 698,
+      "violations": {
+        "CK_wds_snapshot_sha": 0
+      }
+    },
+    "unrae": {
+      "exact_readback": true,
+      "rows": 65465,
+      "violations": {
+        "CK_wds_unrae_cell": 0,
+        "CK_wds_unrae_cell_state": 0,
+        "CK_wds_unrae_count": 0,
+        "CK_wds_unrae_report_month": 0
+      }
+    },
+    "unrae_docs": {
+      "exact_readback": true,
+      "rows": 241,
+      "violations": {
+        "CK_wds_unrae_archive_sha": 0,
+        "CK_wds_unrae_publication_date": 0
+      }
+    }
+  },
+  "counts": {
+    "eafo": 12339,
+    "eafo_comp": 5398,
+    "eafo_docs": 487,
+    "ember": 93503,
+    "europe": 255,
+    "impact": 122,
+    "native": 10879,
+    "snap": 698,
+    "unrae": 65465,
+    "unrae_docs": 241
+  },
+  "ddl_sha256": {
+    "001_provenance.sql": "d8f7917a8c18a14b456273b6415e251076daae023ea291641eed1089be7f64e7",
+    "032_ev_registrations.sql": "1eee2dacf68bf5b5a1f9401f655b780bc74d43ab1d79db906dbf5b196df3d9e9",
+    "033_ev_fleet_impact.sql": "d923aaad325377f7a66ecf170a944e7d241ae3f467b692062671561ce8eaee94",
+    "034_ev_registrations_view.sql": "9b55cafb506f96af042134d2dc46fa3fccc4a8a5365528d69229b750ae681e75",
+    "035_unrae_registration_observations.sql": "ef2289d8d6f7bd9a85b7860560fdc3e646e40a51e29ab6fd590780e39ad84a1a",
+    "036_unrae_registration_views.sql": "4e870c380c98cd1f8596c48e1e0b6306b3b85f09c602165b730a9f21dae3eff9",
+    "039_charging_infrastructure.sql": "ee13c56c9d9b21921186e6d31f07611bef4675a95933894fb9f7239dbc6bff3f",
+    "040_charging_infrastructure_views.sql": "cc72433bdb4c50bc7d648b9f8a972092231c9156b11259dddd460c6a2368478e",
+    "046_eafo_companion_precision.sql": "7e04fb12efc12426cd975774d4aab1c6f8e7333f2e33d45a696946c76edd45ec",
+    "047_unrae_european_market_observations.sql": "74e682f5d430a139947fcff6255a8b39c5ccc4b24db04fe2eccebf3d3a919cf3",
+    "067_unrae_november_native_tokens.sql": "f793df679fdacd687488063cb25f432e8a90e008b79899bf11fb32341d7ff38c"
+  },
+  "fleet_latest_date_matches": 61,
+  "france_ac_differences": [],
+  "france_ac_exact_native_pairs": 21,
+  "image_id": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "jan_nov_2026_cross_source_pairs": 44,
+  "mase_retrospective_pairs_by_vintage": {
+    "3b118fc2f7c5c9016057d7a7d8b80378c2fc43cbf4ef13a87a4e1b77bf0dcad2": 188,
+    "901e40e7037a7dfa0900d8bca3823d700ac5a7b5bc4d43ee89ff7d31511cfd10": 188
+  },
+  "negative_rollbacks": 6,
+  "new_view_counts": {
+    "v_eafo_quarterly_public_points": 952,
+    "v_ember_monthly_ev_share": 12667,
+    "v_unrae_monthly_ev_counts": 468
+  },
+  "november_cross_source": [
+    [
+      "Plug-in hybrid",
+      16708,
+      "16708.0000"
+    ],
+    [
+      "Battery electric",
+      9760,
+      "9760.0000"
+    ],
+    [
+      "Electric vehicle (BEV+PHEV)",
+      26468,
+      "26468.0000"
+    ],
+    [
+      "All drivetrains",
+      132474,
+      "132474.0000"
+    ]
+  ],
+  "old_view_counts": {
+    "v_eafo_quarterly_public_points": 952,
+    "v_ember_monthly_ev_share": 6355,
+    "v_unrae_monthly_ev_counts": 464
+  },
+  "old_view_definitions_unchanged": true,
+  "old_vintage_views_exact": true,
+  "persistent_database": false,
+  "post_rollback_all_fields_exact": true,
+  "server_edition": "Developer Edition (64-bit)",
+  "server_version": "16.0.4325.4",
+  "stage": "real_sql_evidence_pending_independent_review",
+  "tables": {
+    "baseline_eafo": {
+      "exact_all_fields_twice": true,
+      "first_load": 12162,
+      "second_load": 0
+    },
+    "baseline_eafo_comp": {
+      "exact_all_fields_twice": true,
+      "first_load": 5398,
+      "second_load": 0
+    },
+    "baseline_eafo_docs": {
+      "exact_all_fields_twice": true,
+      "first_load": 483,
+      "second_load": 0
+    },
+    "baseline_ember": {
+      "exact_all_fields_twice": true,
+      "first_load": 47014,
+      "second_load": 0
+    },
+    "baseline_europe": {
+      "exact_all_fields_twice": true,
+      "first_load": 255,
+      "second_load": 0
+    },
+    "baseline_impact": {
+      "exact_all_fields_twice": true,
+      "first_load": 61,
+      "second_load": 0
+    },
+    "baseline_snap": {
+      "exact_all_fields_twice": true,
+      "first_load": 681,
+      "second_load": 0
+    },
+    "baseline_unrae": {
+      "exact_all_fields_twice": true,
+      "first_load": 64169,
+      "second_load": 0
+    },
+    "baseline_unrae_docs": {
+      "exact_all_fields_twice": true,
+      "first_load": 229,
+      "second_load": 0
+    },
+    "new_eafo": {
+      "exact_all_fields_twice": true,
+      "first_load": 177,
+      "second_load": 0
+    },
+    "new_eafo_docs": {
+      "exact_all_fields_twice": true,
+      "first_load": 4,
+      "second_load": 0
+    },
+    "new_ember": {
+      "exact_all_fields_twice": true,
+      "first_load": 46489,
+      "second_load": 0
+    },
+    "new_impact": {
+      "exact_all_fields_twice": true,
+      "first_load": 61,
+      "second_load": 0
+    },
+    "new_native": {
+      "exact_all_fields_twice": true,
+      "first_load": 10879,
+      "second_load": 0
+    },
+    "new_snap": {
+      "exact_all_fields_twice": true,
+      "first_load": 17,
+      "second_load": 0
+    },
+    "new_unrae": {
+      "exact_all_fields_twice": true,
+      "first_load": 1296,
+      "second_load": 0
+    },
+    "new_unrae_docs": {
+      "exact_all_fields_twice": true,
+      "first_load": 12,
+      "second_load": 0
+    }
+  },
+  "trusted_constraints": true
+}

@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "co2_channel_totals": 22,
+    "co2_shares": 132,
+    "eafo_coordinates": 177,
+    "eafo_hdv_present_value_total": 6,
+    "ember_source_rows": 46550,
+    "unrae_native_tokens": 10879,
+    "unrae_structure_change": 173,
+    "unrae_structure_share": 356,
+    "unrae_structure_totals": 28,
+    "unrae_structured_coordinates": 1296
+  },
+  "limits": "Reverse native text coordinates, not independent full manual table transcription. Credit pages screened by native text; remaining raster labels deferred.",
+  "native_tokens_not_analytic_facts": true,
+  "physical_keys_unique": true,
+  "source_arithmetic_discrepancies": [
+    {
+      "cell_id": "437d0cb969e5a97e2cc1038116eb851cb59ff6a3a75c22d3d40b54d5a54d4458",
+      "column": 7,
+      "delta": "0.05021362682488639280160635",
+      "kind": "share_rounding",
+      "label": "Ibride elettriche (HEV)",
+      "page": "1",
+      "row_no": "5",
+      "table": "powertrain"
+    },
+    {
+      "cell_id": "12dbf916ae45e684f89c3b1e04e5c35ee11307cc5e68a407619342623f4ddcb8",
+      "column": 10,
+      "delta": "0.06093515277282858560239238",
+      "kind": "share_rounding",
+      "label": "benzina+elettrica",
+      "page": "1",
+      "row_no": "6",
+      "table": "powertrain"
+    },
+    {
+      "cell_id": "6ea3c944b240a011230b110af9e5fa41225dd1a6525e047e4d21084038ac1504",
+      "column": 10,
+      "delta": "0.051188155476834287071778425",
+      "kind": "share_rounding",
+      "label": "benzina+elettrica",
+      "page": "1",
+      "row_no": "12",
+      "table": "powertrain"
+    },
+    {
+      "cell_id": "630b974c3fb3e9f910084ee9a8047b07af5da1346b37d87756071b3b23a77039",
+      "column": 9,
+      "delta": "0.05702617533334925860335812",
+      "kind": "share_rounding",
+      "label": "Totale ECV (BEV+PHEV+REx)",
+      "page": "1",
+      "row_no": "15",
+      "table": "powertrain"
+    }
+  ],
+  "source_fk_census": true,
+  "status": "PASS"
+}

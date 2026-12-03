@@ -1,0 +1,14 @@
+{
+  "limitations": "Declared SQL types replicated locally; actual constraints evaluated on SQL Server by owner runner.",
+  "status": "PASS",
+  "typed_candidate_rows": {
+    "eafo": 177,
+    "eafo_docs": 4,
+    "ember": 46489,
+    "impact": 61,
+    "native": 10879,
+    "snap": 17,
+    "unrae": 1296,
+    "unrae_docs": 12
+  }
+}

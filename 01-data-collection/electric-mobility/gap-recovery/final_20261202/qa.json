@@ -1,0 +1,756 @@
+{
+  "eafo": {
+    "blank": 28,
+    "deferred": 38,
+    "documents": 4,
+    "hdv_aggregate_rows_per_sheet": 1,
+    "hdv_country_labels": 25,
+    "map_references": 87,
+    "numeric": 149,
+    "positions": 177,
+    "refresh": [
+      {
+        "current_sha256": "8afa282af67fed7bdd3dabc5ba89e8705619040db8f9c8be419a4d01b74f5f17",
+        "identical": true,
+        "key": "european-union-eu27/eu_27_hdv",
+        "positions": 8,
+        "previous_sha256": "8afa282af67fed7bdd3dabc5ba89e8705619040db8f9c8be419a4d01b74f5f17"
+      },
+      {
+        "current_sha256": "82407ab92c788bdbb55b647710f000c0734b8bb08d32b94ef288666130bdfa06",
+        "identical": true,
+        "key": "france/eu_27_hdv",
+        "positions": 8,
+        "previous_sha256": "82407ab92c788bdbb55b647710f000c0734b8bb08d32b94ef288666130bdfa06"
+      },
+      {
+        "current_sha256": "f62dfd47713c21a2b7b4a4118cb4b1e5461f55b1399e04bd25a6d01f4ed0e06f",
+        "identical": true,
+        "key": "germany/eu_27_hdv",
+        "positions": 8,
+        "previous_sha256": "f62dfd47713c21a2b7b4a4118cb4b1e5461f55b1399e04bd25a6d01f4ed0e06f"
+      },
+      {
+        "current_sha256": "1fd5a325b71c81079269e385d19d05d8bf9eac240b64e538bf8bb01aac6eb86a",
+        "identical": true,
+        "key": "italy/eu_27_hdv",
+        "positions": 8,
+        "previous_sha256": "1fd5a325b71c81079269e385d19d05d8bf9eac240b64e538bf8bb01aac6eb86a"
+      },
+      {
+        "current_sha256": "0174269d39a195a98540121680cb60d998e67fb186eb3c3b45d15c8dcb125d60",
+        "identical": true,
+        "key": "spain/eu_27_hdv",
+        "positions": 8,
+        "previous_sha256": "0174269d39a195a98540121680cb60d998e67fb186eb3c3b45d15c8dcb125d60"
+      },
+      {
+        "current_sha256": "61eccd2083ea5af2596989e021338997b55e072a863a0d79240b3a08d7719707",
+        "identical": true,
+        "key": "european-union-eu27/ac_public_recharging_points_afir",
+        "positions": 21,
+        "previous_sha256": "61eccd2083ea5af2596989e021338997b55e072a863a0d79240b3a08d7719707"
+      },
+      {
+        "current_sha256": "b9689edc61eab3c23d53cd4d4006b6f9d1d7a96f9a2bc3919391b92b934a42ab",
+        "identical": true,
+        "key": "european-union-eu27/dc_public_recharging_points_afir",
+        "positions": 28,
+        "previous_sha256": "b9689edc61eab3c23d53cd4d4006b6f9d1d7a96f9a2bc3919391b92b934a42ab"
+      },
+      {
+        "current_sha256": "5ea2ad7c353e622c839ccec9fcfbbeb25607e24ccc9d2ff228baacfc851c9359",
+        "identical": true,
+        "key": "european-union-eu27/growth_recharging_points_afir",
+        "positions": 56,
+        "previous_sha256": "5ea2ad7c353e622c839ccec9fcfbbeb25607e24ccc9d2ff228baacfc851c9359"
+      },
+      {
+        "current_sha256": "3238102ae188256f52d4dd104215e662ec722b44866c65bc6e9b8cdaf432f5f3",
+        "identical": true,
+        "key": "european-union-eu27/growth_recharging_points_old",
+        "positions": 8,
+        "previous_sha256": "3238102ae188256f52d4dd104215e662ec722b44866c65bc6e9b8cdaf432f5f3"
+      },
+      {
+        "current_sha256": "43170ca2bd288183aa533095f0267d1a79b2e42677d2e7127c2acc0f3b1c48ab",
+        "identical": true,
+        "key": "european-union-eu27/recharging_points_afir",
+        "positions": 56,
+        "previous_sha256": "43170ca2bd288183aa533095f0267d1a79b2e42677d2e7127c2acc0f3b1c48ab"
+      },
+      {
+        "current_sha256": "e6f1c7dbb051ff9b16953f73bc92e094158fe618808d2abefab3932f58479132",
+        "identical": true,
+        "key": "european-union-eu27/recharging_points_old",
+        "positions": 8,
+        "previous_sha256": "e6f1c7dbb051ff9b16953f73bc92e094158fe618808d2abefab3932f58479132"
+      },
+      {
+        "current_sha256": "8a8311cec65b66fd89034d678abe5368add5eb538ddb6f4e03c9c3a9143a3f89",
+        "identical": false,
+        "key": "france/ac_public_recharging_points_afir",
+        "positions": 21,
+        "previous_sha256": "569db38f22c2715f1842babe84984752de7244a0141659b7936a0842e10ba485"
+      }
+    ],
+    "remaining_404": 11,
+    "unchanged_positions_referenced": 217
+  },
+  "ember": {
+    "checks": {
+      "complete_month_window_11": 45853,
+      "complete_month_window_13": 45215,
+      "complete_month_window_15": 41319,
+      "ev": 24629,
+      "share": 179858,
+      "total": 24629,
+      "yoy_count": 40911,
+      "yoy_pct": 38059
+    },
+    "coverage_focus": {
+      "EU": "2026-10-01",
+      "France": "2026-10-01",
+      "Germany": "2026-10-01",
+      "Italy": "2026-11-01",
+      "Spain": "2026-10-01",
+      "World": "2026-10-01"
+    },
+    "fleet_links": 61,
+    "italy_november": {
+      "All drivetrains": [
+        132474,
+        1547542
+      ],
+      "Battery electric": [
+        9760,
+        120110
+      ],
+      "Diesel": [
+        7088,
+        96606
+      ],
+      "Electric vehicle (BEV+PHEV)": [
+        26468,
+        279409
+      ],
+      "Hybrid": [
+        63521,
+        760349
+      ],
+      "Other": [
+        12524,
+        115848
+      ],
+      "Petrol": [
+        22873,
+        295330
+      ],
+      "Plug-in hybrid": [
+        16708,
+        159299
+      ]
+    },
+    "methodology_change": "Brazil cars and light commercial vehicles -> car sales. Both vintages retained.",
+    "revisions": {
+      "added": 130,
+      "changed": 1617,
+      "changed_areas": {
+        "Brazil": 920,
+        "EU": 8,
+        "India": 8,
+        "Nepal": 17,
+        "Netherlands": 4,
+        "Portugal": 8,
+        "South Africa": 12,
+        "World": 640
+      },
+      "removed": 655,
+      "removed_areas": {
+        "Brazil": 655
+      }
+    },
+    "source_arithmetic_discrepancies": []
+  },
+  "november_cross_source": {
+    "All drivetrains": {
+      "ember_ytd": 1547542,
+      "monthly": 132474,
+      "unrae_ytd": 1548901,
+      "ytd_delta_ember_minus_unrae": -1359
+    },
+    "Battery electric": {
+      "ember_ytd": 120110,
+      "monthly": 9760,
+      "unrae_ytd": 120136,
+      "ytd_delta_ember_minus_unrae": -26
+    },
+    "Electric vehicle (BEV+PHEV)": {
+      "ember_ytd": 279409,
+      "monthly": 26468,
+      "unrae_ytd": 276370,
+      "ytd_delta_ember_minus_unrae": 3039
+    },
+    "Plug-in hybrid": {
+      "ember_ytd": 159299,
+      "monthly": 16708,
+      "unrae_ytd": 156234,
+      "ytd_delta_ember_minus_unrae": 3065
+    }
+  },
+  "scope": "selected structured cells + separate native table tokens, not exhaustive historical recovery",
+  "unrae": {
+    "credit_pages_screened": 72,
+    "documents": 12,
+    "focus": {
+      "Elettriche (BEV)": [
+        "9760",
+        "120136"
+      ],
+      "Ibride elettriche plug-in (PHEV+REx)": [
+        "16708",
+        "156234"
+      ],
+      "Totale ECV (BEV+PHEV+REx)": [
+        "26468",
+        "276370"
+      ],
+      "Totale mercato": [
+        "132474",
+        "1548901"
+      ]
+    },
+    "legacy_missing_months": [
+      "2010-01",
+      "2010-02",
+      "2010-06",
+      "2010-08",
+      "2010-09",
+      "2011-01",
+      "2011-07",
+      "2011-09",
+      "2011-11"
+    ],
+    "native_table_tokens": 10879,
+    "review": [
+      {
+        "file_number": 1,
+        "native_tokens": 0,
+        "pages": 7,
+        "publication_date": "2026-12-01",
+        "structured_cells": 4
+      },
+      {
+        "file_number": 2,
+        "native_tokens": 669,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 3,
+        "native_tokens": 799,
+        "pages": 1,
+        "publication_date": null,
+        "structured_cells": 0
+      },
+      {
+        "file_number": 4,
+        "native_tokens": 0,
+        "pages": 2,
+        "publication_date": "2026-12-01",
+        "structured_cells": 896
+      },
+      {
+        "file_number": 5,
+        "native_tokens": 0,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 396
+      },
+      {
+        "file_number": 7,
+        "native_tokens": 561,
+        "pages": 2,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 8,
+        "native_tokens": 380,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 9,
+        "native_tokens": 380,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 10,
+        "native_tokens": 1664,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 11,
+        "native_tokens": 1433,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 12,
+        "native_tokens": 1071,
+        "pages": 4,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "file_number": 15,
+        "native_tokens": 3922,
+        "pages": 1,
+        "publication_date": "2026-12-01",
+        "structured_cells": 0
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1870,
+        "page": 3
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1003,
+        "page": 4
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 6
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 7
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 8
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 9
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 16
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 17
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 18
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 188,
+        "page": 22
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 188,
+        "page": 23
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 28
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 29
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 30
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 34
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 35
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 36
+      },
+      {
+        "credit_sha256": "190684e2f6d00819acca3dd604ac17331be040ac8c1ac7258cb968d20f9d550c",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 37
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1821,
+        "page": 3
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1633,
+        "page": 4
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 6
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 7
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 8
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 9
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 16
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 17
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 18
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 188,
+        "page": 22
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 188,
+        "page": 23
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 28
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 29
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 30
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 34
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 35
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 36
+      },
+      {
+        "credit_sha256": "576a88a792dccb74f533f988e90e78b5be94669cdc4bad14fd02c1a42e4025de",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 37
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1703,
+        "page": 3
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1486,
+        "page": 4
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 6
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 7
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 8
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 9
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 16
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 17
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 18
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 22
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 23
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 28
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 29
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 30
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 34
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 35
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 36
+      },
+      {
+        "credit_sha256": "99b7bf0eb91a9d5a329d092a1dfae7e84458df8ea8442c3c33b6ddc576f0e9b1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 37
+      },
+      {
+        "credit_sha256": "ad5e47f8c3294d63b56956c022aeb0af7942def2029dac703a67a57d2f39f2e4",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1724,
+        "page": 3
+      },
+      {
+        "credit_sha256": "ad5e47f8c3294d63b56956c022aeb0af7942def2029dac703a67a57d2f39f2e4",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1081,
+        "page": 4
+      },
+      {
+        "credit_sha256": "ad5e47f8c3294d63b56956c022aeb0af7942def2029dac703a67a57d2f39f2e4",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 14
+      },
+      {
+        "credit_sha256": "ad5e47f8c3294d63b56956c022aeb0af7942def2029dac703a67a57d2f39f2e4",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 76,
+        "page": 25
+      },
+      {
+        "credit_sha256": "ad5e47f8c3294d63b56956c022aeb0af7942def2029dac703a67a57d2f39f2e4",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 32
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1946,
+        "page": 3
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 1007,
+        "page": 4
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 6
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 7
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 8
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 197,
+        "page": 9
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 12
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 544,
+        "page": 14
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 17
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 95,
+        "page": 18
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 29
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 86,
+        "page": 30
+      },
+      {
+        "credit_sha256": "fc3b0fe11ac19b155b8b94893bd00bddce60f412b0a011522393f8ce9afc1ed1",
+        "disposition": "summary_context_or_raster_chart_retained; no additional semantic mapping in selected final scope",
+        "native_text_chars": 85,
+        "page": 37
+      }
+    ],
+    "structured_cells": 1296,
+    "unknown_baseline_publication_dates": 25
+  }
+}

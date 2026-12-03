@@ -1,0 +1,20 @@
+{
+  "assets": [
+    {
+      "bytes": 20559998,
+      "name": "WDS_C3_FINAL_ACQUISITION_20261202-220303.zip",
+      "sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0"
+    },
+    {
+      "bytes": 1836833,
+      "name": "WDS_C3_FINAL_NORMALIZED_20261202.zip",
+      "sha256": "4ac584deba6b4deb0d2bd1d4b087b9e13386c6eb92ab1833db5dab5acf3ab438"
+    }
+  ],
+  "baseline": "7a5d4552c67e5bf2ea41e04b7364cb743d952e56",
+  "candidate_manifest_sha256": "404451861135f2ac677d2a2fcffe38664e17813581397a46e4e50151dc27a722",
+  "repository": "StefanoGarzoni/WDS-Fuel-Policy-Analysis",
+  "sql_evidence_sha256": "7d914a4f32e616f7e2d22c71d1205346d956bcbe71343cc0f16d891cf807c4ec",
+  "status": "candidate_pending_independent_review",
+  "tag": "electric-mobility-final-three-20261202"
+}
