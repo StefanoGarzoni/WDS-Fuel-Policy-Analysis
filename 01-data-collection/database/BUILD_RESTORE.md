@@ -107,3 +107,7 @@ Final three category 3 P05 [candidate](../electric-mobility/gap-recovery/FINAL_T
 ## Current integration checkpoint — 2026-12-03
 
 All ten mobility selected P01–P07 dispositions complete. [Joint certificate](../electric-mobility/gap-recovery/CERTIFICATION_FINAL_THREE.md). Include both Ember vintages, EAFO 177 additive positions and UNRAE 1,296 additive cells plus 10,879 native tokens (067), via [private release manifest](../electric-mobility/gap-recovery/final_20261202/release_manifest.json). 67 contiguous migrations; no integrated database yet. Next [integration readiness](../electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md) and B01; preserve Category 2 verified scope separately.
+
+## B01/B02 staged — 2026-12-03
+
+[Metadata inventory](B01_METADATA_INVENTORY_20261203.md), [scope](build_scope_20261203.json), [asset pins](build_assets_20261203.json), [combined owner gate](verify_build_inputs.py). 31 primary S09 documents (Category 2 subsets conditional on their exact certifications), 40 in-scope source IDs, 129 private assets, additional CIF branch archive, 67 frozen migrations. Metadata checks complete, fresh byte retrieval and real schema bootstrap pending. B03 adapters and raw replay, B04 integrated data checks, B05/B06 backup/restore remain separate.
