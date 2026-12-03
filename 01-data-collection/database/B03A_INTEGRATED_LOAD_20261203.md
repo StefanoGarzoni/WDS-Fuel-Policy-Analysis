@@ -14,7 +14,7 @@
 | EIA crude + condensate (OPEC aggregate) | 118,049 | oil_production_series (522), oil_production (117,527) |
 | UNSD refinery capacity | 4,045 | refinery_capacity |
 | Eurostat oil stocks/imports | 3,771,237 | oil_supply_nonzero (2,938,609), oil_supply_zero_runs (832,628) |
-| **Total** | **4,232,015** | 9 analytical/series tables |
+| **Total** | **4,232,015** | 10 analytical/series tables |
 
 Eight source registry rows, nine snapshot rows and 392 month calendar rows expected, counted separately (4,232,424 total physical rows). The Eurostat zero-run storage reconstructs 32,320,255 published numeric cells; missing observations are not filled. OPEC is the EIA-defined aggregate, not OPEC-published crude-only data. Other 23 primary datasets remain unloaded; do not query partial build as complete.
 
@@ -29,3 +29,5 @@ Eight source registry rows, nine snapshot rows and 392 month calendar rows expec
 ## Subsequent blocks
 
 B03B: implement CIF wholesale/margins and other mobility/policy adapters and shared-table regression, preserve source-vintage provenance and separate certified policy subset masks. MIMIT current and historical require partitioned load, measured storage/log pilot, no whole-table memory sets, verified archive members, exact corrections, binary label keys. With 207 GiB initial host free and 15.54 GiB Docker RAM, final capacity must be measured before loading approximately 481 million MIMIT facts/registry rows. B03 remains open until all selected sources are integrated. B04-B06 follow.
+
+The current B03A owner invocation consumes the exact existing B02 evidence ZIP from Downloads. Its digest and independent review are versioned, but the complete binary evidence ZIP has not yet been published; retain it and archive it privately together with subsequent build evidence before claiming GitHub-only replay. B03A payloads themselves use only the verified Git cache.
