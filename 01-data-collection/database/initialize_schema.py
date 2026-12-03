@@ -50,11 +50,17 @@ def plan(repo, ref):
         meta, path = item.split(b'\t', 1)
         mode, kind, blob = meta.decode().split()
         path = path.decode('utf-8')
-        if kind != 'blob' or not re.fullmatch(PREFIX+r'\d{3}_[A-Za-z0-9_]+\.sql', path):
+        # Only the root Git attributes file is metadata, not executable SQL.
+        # Verify its original bytes too; reject every other unexpected artifact.
+        if kind != 'blob' or mode not in ('100644', '100755'):
+            raise ValueError('Unexpected schema object: '+path)
+        if path != PREFIX+'.gitattributes' and not re.fullmatch(PREFIX+r'\d{3}_[A-Za-z0-9_]+\.sql', path):
             raise ValueError('Unexpected schema artifact: '+path)
         raw = git(repo, 'cat-file', 'blob', blob)
         if hashlib.sha1(('blob %d\0' % len(raw)).encode()+raw).hexdigest() != blob:
             raise ValueError('Git object mismatch: '+path)
+        if path == PREFIX+'.gitattributes':
+            continue
         batches = split_batches(raw.decode('utf-8-sig'))
         entries.append((dict(path=path, blob=blob, sha256=hashlib.sha256(raw).hexdigest(), batches=len(batches)), batches))
     entries.sort(key=lambda x:x[0]['path'])

@@ -177,16 +177,51 @@ def verify_assets(bare,scope,inventory_,cache,out):
     put(out/'asset_audit.json',{'status':'PASS','live_metadata_assets':live,'verified':results,'bytes':sum(x['identity']['bytes'] for x in results),'modes':dict(Counter(x['mode'] for x in results)),'errors':[]})
     print('B01_RELEASES_PASS',len(results),inventory_['total_bytes'],flush=True)
 
-def schema_gate(bare,scope,out):
+PRIOR_EVIDENCE_SHA = '4f0376269fcadce75878e2c42ffae9600f52c4d2f3e6d0a713582fb18ec6d1a9'
+INITIALIZER_BLOB = 'cf101b04cfc0d400fb500d1ded709da22030ec4b'
+
+
+def resume_b01(cache,scope,assets,prior,out):
+    # Resume ONLY the reviewed B01 execution. Do not fetch or rehash Release
+    # payloads here: B01 proved their bytes, B03 must verify before consuming.
+    req(sha_file(prior)[1]==PRIOR_EVIDENCE_SHA,'prior evidence ZIP pin mismatch')
+    with zipfile.ZipFile(prior) as z:
+        req(z.testzip() is None and sorted(z.namelist())==['asset_audit.json','capacity.json','git_audit.json','summary.json'],'prior evidence shape')
+        summary=json.loads(z.read('summary.json')); ga=json.loads(z.read('git_audit.json')); aa=json.loads(z.read('asset_audit.json'))
+    req(summary['inventory_commit']==INVENTORY_REF and summary['gates']['git']=='PASS' and summary['gates']['releases']=='PASS','prior B01 status')
+    ex=scope['extra_git_archive']; base=scope['base_commit']
+    req(ga['status']=='PASS' and ga['base_commit']==base and ga['extra_commit']==ex['commit'] and ga['cif_archive_sha256']==ex['archive_sha256'],'prior Git identity')
+    req(len(ga['files'])==1980 and sum(x['bytes'] for x in ga['files'])==817135457 and not any(x['lfs_pointer'] for x in ga['files']),'prior Git census')
+    fields=('tag','asset_id','name','bytes','sha256')
+    expected={a['asset_id']:{k:a[k] for k in fields} for a in assets['assets']}
+    received={r['identity']['asset_id']:r for r in aa['verified']}
+    req(aa['status']=='PASS' and aa['errors']==[] and aa['bytes']==assets['total_bytes'] and len(aa['verified'])==len(received)==len(expected)==129,'prior asset census')
+    req({i:r['identity'] for i,r in received.items()}==expected,'prior asset identity mismatch')
+    req(read(cache/'cache_identity.json')=={'repository':REPO,'base_commit':base,'inventory_commit':INVENTORY_REF},'cache identity mismatch')
+    bare=cache/'git_objects'
+    for label,commit,tree in [('base',base,scope['base_tree']),('archive',ex['commit'],ex['tree'])]:
+        req(oid(bare,'refs/wds/'+label)==commit and oid(bare,commit+'^{tree}')==tree,'cached Git identity mismatch '+label)
+    cif=cache/ex['archive_filename']; req(cif.is_file() and cif.stat().st_size==ex['archive_bytes'],'CIF cache absent or size changed')
+    for i,a in expected.items():
+        dest=cache/'releases'/a['tag']/a['name']; receipt=dest.with_name(dest.name+'.receipt.json')
+        req(dest.is_file() and dest.stat().st_size==a['bytes'] and receipt.is_file(),'cached asset absent or size changed '+a['name'])
+        r=read(receipt); req(r=={'identity':a,'retrieved_utc':received[i]['retrieved_utc']},'cache receipt mismatch '+a['name'])
+    put(out/'prior_b01_receipt.json',{'status':'PASS','prior_evidence_sha256':PRIOR_EVIDENCE_SHA,'prior_git_files':1980,'prior_release_assets':129,'prior_release_bytes':aa['bytes'],'cache_receipts_and_sizes_checked':129,'release_payloads_rehashed_this_run':False,'release_downloads_this_run':0,'cached_git_refs_checked':True,'scope':'B01 historical verified retrieval, B02 resume only; rehash payloads before B03 consumption'})
+    print('B01_PRIOR_EVIDENCE_PASS 1980 Git files, 129 assets; no repeat download',flush=True)
+    return bare
+
+
+def schema_gate(bare,scope,out,initializer_raw):
     import pyodbc
     req('ODBC Driver 18 for SQL Server' in pyodbc.drivers(),'ODBC Driver 18 missing')
     req(cmd('docker','info','--format','{{.OSType}}').decode().strip()=='linux','Linux Docker required')
     image='mcr.microsoft.com/mssql/server:2022-latest'; image_id=cmd('docker','image','inspect',image,'--format','{{.Id}}').decode().strip()
     base=scope['base_commit']; m=types.ModuleType('wds_frozen_initializer'); m.__file__='initialize_schema.py'
-    exec(compile(git_bytes(bare,base,DB+'initialize_schema.py'),m.__file__,'exec'),m.__dict__)
+    req(blob_id(initializer_raw)==INITIALIZER_BLOB,'corrected initializer blob mismatch')
+    exec(compile(initializer_raw,m.__file__,'exec'),m.__dict__)
     commit,entries=m.plan(bare,base); req(commit==base and [(i['path'],i['blob']) for i,_ in entries]==[(i['path'],i['blob']) for i in scope['canonical_migrations']],'full migration plan mismatch')
     req(sum(len(b) for _,b in entries)==116,'frozen SQL batch census')
-    put(out/'schema_plan.json',{'commit':commit,'migrations':[i for i,_ in entries],'batch_count':sum(len(b) for _,b in entries)})
+    put(out/'schema_plan.json',{'commit':commit,'initializer_blob':INITIALIZER_BLOB,'migrations':[i for i,_ in entries],'batch_count':sum(len(b) for _,b in entries)})
     print('B02_DDL_PLAN_PASS',len(entries),sum(len(b) for _,b in entries),flush=True)
     name='wds-integrated-schema-'+secrets.token_hex(6); db='WDS_build_'+secrets.token_hex(8); pwd='Wds!A9'+secrets.token_urlsafe(24); env=os.environ.copy(); env['MSSQL_SA_PASSWORD']=pwd; conn=None; started=False
     try:
@@ -252,25 +287,38 @@ def self_test():
     print('B01_B02_SELF_TEST_PASS',flush=True)
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--repo',type=Path); p.add_argument('--cache',type=Path); p.add_argument('--out',type=Path); p.add_argument('--self-test',action='store_true'); q=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--repo',type=Path); p.add_argument('--cache',type=Path); p.add_argument('--out',type=Path); p.add_argument('--self-test',action='store_true'); p.add_argument('--prior-evidence',type=Path,help='Resume B02 from exact reviewed B01 evidence'); q=p.parse_args()
     if q.self_test: self_test(); return
     req(q.repo and q.cache and q.out and not q.out.exists(),'repo, dedicated cache and fresh out required'); q.out.mkdir(parents=True); status={}
     try:
-        self_test(); scope,assets=inventory(q.repo); init_cache(q.cache,scope)
-        have=sum(a['bytes'] for a in assets['assets'] if (q.cache/'releases'/a['tag']/a['name']).is_file() and (q.cache/'releases'/a['tag']/a['name']).stat().st_size==a['bytes'] and (q.cache/'releases'/a['tag']/(a['name']+'.receipt.json')).is_file())
-        reserve=assets['total_bytes']-have+2*scope['extra_git_archive']['archive_bytes']+sum(t['bytes'] for t in scope['trees'])+1024**3
-        free=shutil.disk_usage(q.cache).free; put(q.out/'capacity.json',{'cache_free_bytes':free,'release_bytes':assets['total_bytes'],'size_matching_receipted_cache_bytes':have,'conservative_cache_reserve_bytes':reserve,'not_a_database_capacity_estimate':True}); req(free>=reserve,'insufficient free disk for frozen retrieval cache')
-        bare=verify_git(q.cache,scope,q.out); status['git']='PASS'
-        with ThreadPoolExecutor(max_workers=2) as pool:
-            futures={'releases':pool.submit(verify_assets,bare,scope,assets,q.cache,q.out),'schema':pool.submit(schema_gate,bare,scope,q.out)}
-            for name,f in futures.items():
-                try: f.result(); status[name]='PASS'
-                except Exception as e: status[name]={'status':'FAIL','error':str(e)}; print('GATE_FAIL',name,str(e),flush=True)
+        scope,assets=inventory(q.repo)
+        initializer_raw=git(q.repo,'cat-file','blob',INITIALIZER_BLOB)
+        req(blob_id(initializer_raw)==INITIALIZER_BLOB,'corrected initializer unavailable or corrupt')
+        if q.prior_evidence:
+            bare=resume_b01(q.cache,scope,assets,q.prior_evidence,q.out)
+            status['git']='PASS'; status['releases']='PASS'
+            try:
+                schema_gate(bare,scope,q.out,initializer_raw); status['schema']='PASS'
+            except Exception as e:
+                status['schema']={'status':'FAIL','error':str(e)}; print('GATE_FAIL schema',str(e),flush=True)
+        else:
+            self_test(); init_cache(q.cache,scope)
+            have=sum(a['bytes'] for a in assets['assets'] if (q.cache/'releases'/a['tag']/a['name']).is_file() and (q.cache/'releases'/a['tag']/a['name']).stat().st_size==a['bytes'] and (q.cache/'releases'/a['tag']/(a['name']+'.receipt.json')).is_file())
+            reserve=assets['total_bytes']-have+2*scope['extra_git_archive']['archive_bytes']+sum(t['bytes'] for t in scope['trees'])+1024**3
+            free=shutil.disk_usage(q.cache).free; put(q.out/'capacity.json',{'cache_free_bytes':free,'release_bytes':assets['total_bytes'],'size_matching_receipted_cache_bytes':have,'conservative_cache_reserve_bytes':reserve,'not_a_database_capacity_estimate':True}); req(free>=reserve,'insufficient free disk for frozen retrieval cache')
+            bare=verify_git(q.cache,scope,q.out); status['git']='PASS'
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                futures={'releases':pool.submit(verify_assets,bare,scope,assets,q.cache,q.out),'schema':pool.submit(schema_gate,bare,scope,q.out,initializer_raw)}
+                for name,f in futures.items():
+                    try: f.result(); status[name]='PASS'
+                    except Exception as e: status[name]={'status':'FAIL','error':str(e)}; print('GATE_FAIL',name,str(e),flush=True)
     except Exception as e: status['preflight']={'status':'FAIL','error':str(e)}; print('PREFLIGHT_FAIL',str(e),flush=True)
     passed=all(status.get(k)=='PASS' for k in ('git','releases','schema')); put(q.out/'summary.json',{'status':'PASS' if passed else 'PARTIAL','scope':'B01 byte retrieval and B02 schema only; B03/B04 full replay and loading not performed','inventory_commit':INVENTORY_REF,'gates':status,'finished_utc':now()})
     zpath=q.out/'WDS_B01_B02_EVIDENCE.zip'
     with zipfile.ZipFile(zpath,'x',zipfile.ZIP_DEFLATED) as z:
         for f in sorted(q.out.glob('*.json')): z.write(f,f.name)
+        if q.prior_evidence and status.get('git')=='PASS' and status.get('releases')=='PASS':
+            z.write(q.prior_evidence,'prior_B01_EVIDENCE.zip')
     with zipfile.ZipFile(zpath) as z: req(z.testzip() is None,'evidence ZIP CRC')
     print('B01_B02_EVIDENCE',zpath,sha_file(zpath)[1],flush=True); print('B01_B02_PASS' if passed else 'B01_B02_PARTIAL',flush=True)
     if not passed: sys.exit(2)

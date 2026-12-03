@@ -111,3 +111,7 @@ All ten mobility selected P01–P07 dispositions complete. [Joint certificate](.
 ## B01/B02 staged — 2026-12-03
 
 [Metadata inventory](B01_METADATA_INVENTORY_20261203.md), [scope](build_scope_20261203.json), [asset pins](build_assets_20261203.json), [combined owner gate](verify_build_inputs.py). 31 primary S09 documents (Category 2 subsets conditional on their exact certifications), 40 in-scope source IDs, 129 private assets, additional CIF branch archive, 67 frozen migrations. Metadata checks complete, fresh byte retrieval and real schema bootstrap pending. B03 adapters and raw replay, B04 integrated data checks, B05/B06 backup/restore remain separate.
+
+## B01 retrieval checkpoint — 2026-12-03
+
+[Independent review](b01_retrieval_review_20261203.json): 1,980 Git files, 129 Release assets, CIF reconstruction verified from owner evidence and remote pins. B01 retrieval complete; full raw replay still pending. B02 retry only (corrected initializer; no DDL change) via `verify_build_inputs.py --prior-evidence <reviewed ZIP>`. B03–B06 remain open.
