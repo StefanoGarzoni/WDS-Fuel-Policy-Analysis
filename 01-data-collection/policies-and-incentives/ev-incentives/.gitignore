@@ -1,0 +1,3 @@
+# SQL run logs are certification evidence (EVI-023); the root .gitignore excludes *.log.
+!processed/S07_S08_SQL_RUN.log
+!gap-recovery/processed/S07_S08_GAP_RECOVERY_SQL_RUN.log

@@ -1,0 +1,141 @@
+ 
+-
+Microsoft SQL Server 2025 (RTM-CU11) (KB5129223) - 17.0.5065.9 (X64) 
+	Nov  4 2026 14:59:40 
+	Copyright (C) 2025 Microsoft Corporation
+	Enterprise Developer Edition (64-bit) on Linux (Ubuntu 24.04.5 LTS) <X64>
+=== base v1: schema, loader twice, S08 (unchanged certified scripts)
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+check_name actual expected result
+---------- ------ -------- ------
+policy_events 28 28 PASS
+grant_terms 171 171 PASS
+funding_lines 110 110 PASS
+view_keeps_term_grain 171 171 PASS
+events_without_snapshot 0 0 PASS
+date_evidence_not_in_acquisition 0 0 PASS
+unsupported_announced_dates 0 0 PASS
+overlap_2022_2024 0 0 PASS
+overlap_2024_2026 0 0 PASS
+replaced_wording_still_applies 0 0 PASS
+2022_terms_active_before_2022 0 0 PASS
+certified_grant_terms 105 105 PASS
+certified_funding_lines 87 87 PASS
+known_before_first_publication 0 0 PASS
+future_decree_visible_20240524 0 0 PASS
+old_terms_shortened_too_early 0 0 PASS
+old_terms_not_shortened_after 0 0 PASS
+decree_2026_visible_20260625 0 0 PASS
+funding_2022_decree_2024_total 650000000 650000000 PASS
+=== base cross-dataset join with Italian BEV registrations (before the additive set)
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name actual expected result
+---------- ------ -------- ------
+join_keeps_registration_grain 94 94 PASS
+join_keeps_registration_total 497994 497994 PASS
+months_before_first_act_with_terms 0 0 PASS
+months_mixing_replaced_and_new 0 0 PASS
+yr months months_with_terms
+-- ------ -----------------
+2019 12 10
+2020 12 12
+2021 12 12
+2022 12 7
+2023 12 12
+2024 12 12
+2025 12 0
+2026 10 0
+=== additive set: loader twice (second run must change nothing)
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 4 rows
+reconciled wds.incentive_grant_terms: 18 rows
+reconciled wds.incentive_funding: 9 rows
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 4 rows
+reconciled wds.incentive_grant_terms: 18 rows
+reconciled wds.incentive_funding: 9 rows
+=== gap-recovery checks and base regression
+check_name actual expected result
+---------- ------ -------- ------
+gr_policy_events 4 4 PASS
+gr_grant_terms 18 18 PASS
+gr_funding_lines 9 9 PASS
+gr_view_keeps_term_grain 18 18 PASS
+gr_snapshots_registered 5 5 PASS
+gr_events_without_snapshot 0 0 PASS
+gr_date_evidence_missing 0 0 PASS
+gr_announced_dates 0 0 PASS
+gr_wording_overlap 0 0 PASS
+gr_first_wording_never_applies 0 0 PASS
+gr_replaced_wording_still_applies 0 0 PASS
+gr_known_before_first_publication 0 0 PASS
+gr_l164_not_visible_20141110 0 0 PASS
+gr_l164_visible_20141111 6 6 PASS
+gr_l228_terms_end_before_l164 0 0 PASS
+gr_funding_2013_split 50000000 50000000 PASS
+base_policy_events 28 28 PASS
+base_grant_terms 171 171 PASS
+base_funding_lines 110 110 PASS
+base_certified_grant_terms 105 105 PASS
+additional_certified_grant_terms 21 21 PASS
+additional_certified_funding_lines 23 23 PASS
+=== base loader again with the additive set present (must still reconcile)
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+=== base cross join again with the additive set present
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name actual expected result
+---------- ------ -------- ------
+join_keeps_registration_grain 94 94 PASS
+join_keeps_registration_total 497994 497994 PASS
+months_before_first_act_with_terms 0 0 PASS
+months_mixing_replaced_and_new 0 0 PASS
+yr months months_with_terms
+-- ------ -----------------
+2019 12 10
+2020 12 12
+2021 12 12
+2022 12 7
+2023 12 12
+2024 12 12
+2025 12 0
+2026 10 0
+=== combined database: source-filtered copy of the v1 S08 (all checks must pass; the unmodified v1 S08 applies only before the additive load)
+check_name actual expected result
+---------- ------ -------- ------
+policy_events 28 28 PASS
+grant_terms 171 171 PASS
+funding_lines 110 110 PASS
+view_keeps_term_grain 171 171 PASS
+events_without_snapshot 0 0 PASS
+date_evidence_not_in_acquisition 0 0 PASS
+unsupported_announced_dates 0 0 PASS
+overlap_2022_2024 0 0 PASS
+overlap_2024_2026 0 0 PASS
+replaced_wording_still_applies 0 0 PASS
+2022_terms_active_before_2022 0 0 PASS
+certified_grant_terms 105 105 PASS
+certified_funding_lines 87 87 PASS
+known_before_first_publication 0 0 PASS
+future_decree_visible_20240524 0 0 PASS
+old_terms_shortened_too_early 0 0 PASS
+old_terms_not_shortened_after 0 0 PASS
+decree_2026_visible_20260625 0 0 PASS
+funding_2022_decree_2024_total 650000000 650000000 PASS
+gr_terms_visible_20181230
+-------------------------
+18
+=== negative check: an altered stored percent must make the additive loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+ALL CHECKS PASSED

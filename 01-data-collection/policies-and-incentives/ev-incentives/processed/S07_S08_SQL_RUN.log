@@ -1,0 +1,61 @@
+ 
+-
+Microsoft SQL Server 2025 (RTM-CU11) (KB5129223) - 17.0.5065.9 (X64) 
+	Nov  4 2026 14:59:40 
+	Copyright (C) 2025 Microsoft Corporation
+	Enterprise Developer Edition (64-bit) on Linux (Ubuntu 24.04.5 LTS) <X64>
+=== pass 1: schema + load
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+=== pass 2: schema + load
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+=== S08 checks
+check_name actual expected result
+---------- ------ -------- ------
+policy_events 28 28 PASS
+grant_terms 171 171 PASS
+funding_lines 110 110 PASS
+view_keeps_term_grain 171 171 PASS
+events_without_snapshot 0 0 PASS
+date_evidence_not_in_acquisition 0 0 PASS
+unsupported_announced_dates 0 0 PASS
+overlap_2022_2024 0 0 PASS
+overlap_2024_2026 0 0 PASS
+replaced_wording_still_applies 0 0 PASS
+2022_terms_active_before_2022 0 0 PASS
+certified_grant_terms 105 105 PASS
+certified_funding_lines 87 87 PASS
+known_before_first_publication 0 0 PASS
+future_decree_visible_20240524 0 0 PASS
+old_terms_shortened_too_early 0 0 PASS
+old_terms_not_shortened_after 0 0 PASS
+decree_2026_visible_20260625 0 0 PASS
+funding_2022_decree_2024_total 650000000 650000000 PASS
+=== S08 cross-dataset join with Italian BEV registrations
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name actual expected result
+---------- ------ -------- ------
+join_keeps_registration_grain 94 94 PASS
+join_keeps_registration_total 497994 497994 PASS
+months_before_first_act_with_terms 0 0 PASS
+months_mixing_replaced_and_new 0 0 PASS
+yr months months_with_terms
+-- ------ -----------------
+2019 12 10
+2020 12 12
+2021 12 12
+2022 12 7
+2023 12 12
+2024 12 12
+2025 12 0
+2026 10 0
+=== negative check: an altered stored amount must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+ALL CHECKS PASSED
