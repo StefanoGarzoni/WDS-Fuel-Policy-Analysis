@@ -10,6 +10,8 @@
 
 **Current stage:** S02 · source inventory and acquisition runner staged (2026-12-03); original bytes and coverage review pending. [Source assessment and acquisition procedure](S02_SOURCE_ASSESSMENT_20261203.md).
 
+**R2 recovery (2026-12-03):** R1 partial; 131 originals verified; [recovery findings and R2 procedure](R2_ACQUISITION_20261203.md). S03 completeness pending.
+
 ## What this directory contains
 
 | File / folder | Contents |
@@ -18,7 +20,9 @@
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 | [S02_SOURCE_ASSESSMENT_20261203.md](S02_SOURCE_ASSESSMENT_20261203.md) | Selected original-source families, historical candidates and acquisition procedure |
 | [collect_mase_consumption.py](collect_mase_consumption.py) | Browser-based acquisition and immutable evidence ZIP |
-| [requirements-acquisition.txt](requirements-acquisition.txt) | Pinned acquisition dependencies |
+| [requirements-acquisition.txt](requirements-acquisition.txt) | Pinned R1 acquisition dependencies |
+| [collect_mase_consumption_r2.py](collect_mase_consumption_r2.py) | R2 verified-cache direct HTTP collector |
+| [R2_ACQUISITION_20261203.md](R2_ACQUISITION_20261203.md) | R1 audit, limitations and R2 gate |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

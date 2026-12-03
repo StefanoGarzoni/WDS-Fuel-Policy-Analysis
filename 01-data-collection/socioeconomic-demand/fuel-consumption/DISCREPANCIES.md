@@ -19,3 +19,7 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+## R1 acquisition failure — 2026-12-03
+
+FC-A05: R1 primary page was captured with loading overlay; 2 filename-template labels were falsely selected. R1 final archive 131 verified originals, 271 failed receipts. Archived 2016–2026 bulletin HTML contains 434 selected distinct URLs, 303 not downloaded. R2 direct-link recovery staged; no inferred replacement data, no S03 closure.
