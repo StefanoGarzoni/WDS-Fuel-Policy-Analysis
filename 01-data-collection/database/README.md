@@ -185,3 +185,7 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 ## IEA supplementary affordability 066 (2026-12-02)
 
 [066](schema/066_iea_affordability_supplement.sql) certified additive: 20 snapshots/documents, 985 cells, five views including 624 existing 065 references. 043/045/065 unchanged. [Certificate](../electric-mobility/vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md). Persistent integration pending.
+
+## Final three mobility scope — 2026-12-03
+
+[067](schema/067_unrae_november_native_tokens.sql) certified: 10,879 separate native PDF tokens, 177,082 combined structured positions across Ember/EAFO/UNRAE, 698 snapshots. Existing 032–036/039–040/046–047 unchanged; 67 canonical migrations. [Certificate](../electric-mobility/gap-recovery/CERTIFICATION_FINAL_THREE.md). Integrated load pending.

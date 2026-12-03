@@ -163,3 +163,5 @@ Eurostat regional [Release manifest](eurostat-charging/gap-recovery/regional_202
 IEA Trends supplement [Release manifest](global-ev-trends/gap-recovery/supplement_20261202/release_manifest.json): assets 823857777, 823857768, 823857764; all server digest/size and owner fresh retrieval verified. Nine text SHA-256 pins match. [Review](global-ev-trends/gap-recovery/supplement_20261202/s09_review.json).
 
 IEA Affordability supplement [Release manifest](vehicle-affordability/gap-recovery/supplement_20261202/release_manifest.json): assets 823975700 and 823975699, server sizes/digests and owner fresh retrieval verified. Nine text SHA-256 pins match. [Review](vehicle-affordability/gap-recovery/supplement_20261202/s09_review.json).
+
+Final three [Release manifest](gap-recovery/final_20261202/release_manifest.json): assets 826165218/826165215. Uploaded original and normalized bytes, nine export hashes, 13 candidate blobs, server sizes/digests, owner fresh retrieval and evidence ZIP verified. [Review](gap-recovery/final_20261202/s09_review.json). Final release-wide B01 pending.

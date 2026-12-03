@@ -122,3 +122,7 @@ Eurostat Charging P01–P07 closed (selected scope): 596,808 added, 601,078 tota
 IEA Global EV Trends P01–P07 closed for selected scope: 35,051 additive native positions, 176 snapshots, 065, real SQL exact twice with six negative rollbacks and seven old views unchanged. [Certificate](global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). Integrated restore pending.
 
 IEA Vehicle Affordability P01–P07 closed for selected scope: 985 additive native positions, 20 snapshots, 624 references, 066 real SQL exact twice, six rollbacks and 12 old views unchanged. [Certificate](vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md). Integrated restore pending.
+
+## Current checkpoint — 2026-12-03
+
+10/10 scoped S09 and selected P01–P07 dispositions. [Final three certificate](gap-recovery/CERTIFICATION_FINAL_THREE.md), [integration readiness](gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Seven previous post-S09 certificates independently located, 67 contiguous migration files including 067. This is a document/migration inventory checkpoint, not final archive/replay or integrated SQL certification.

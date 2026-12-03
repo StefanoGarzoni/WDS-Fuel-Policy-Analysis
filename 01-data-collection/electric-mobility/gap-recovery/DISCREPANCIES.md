@@ -183,3 +183,5 @@ IEA Trends selected recovery closed: preserve annual source vintages, native cha
 Vehicle Affordability: [cumulative candidate](../vehicle-affordability/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). TCO duplicate Slovakia/missing Estonia preserved, original/corrected energy-cost values retained, price coverage gaps not inferred.
 
 Vehicle Affordability selected recovery closed: retain MSRP gaps, TCO modelled scope, duplicate country labels and original/corrected figure values. [Certificate](../vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md).
+
+Final three selected recovery disposition closed 2026-12-03: Ember Brazil scope change, removed keys and both vintages retained; EAFO distinct HDV workbook and French AC bytes (no numeric differences), 11 404 and 38 deferred, 87 map references; UNRAE November acquired, 4 flagged share discrepancies, nine missing historical months, 21 hints, unknown dates, 72 screened credit pages and separate native tokens. [Certificate](CERTIFICATION_FINAL_THREE.md). Limits remain; no further marginal round. B01–B06 pending.

@@ -103,3 +103,7 @@ IEA Vehicle Affordability supplement P05: [review](../electric-mobility/vehicle-
 IEA Affordability supplementary S09: apply 066 after 043/045/065; load 20 snapshots/documents and 985 native cells from [Release manifest](../electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/release_manifest.json). Reuse 624 existing 065 positions without duplication. Integrated B01–B06 pending. [Certificate](../electric-mobility/vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md).
 
 Final three category 3 P05 [candidate](../electric-mobility/gap-recovery/FINAL_THREE_CANDIDATE_20261202.md): pinned binary Git baseline and selected additive normalization; combined real SQL and private publication pending. Proposed 067 separate native token table. B01–B06 raw replay and integrated backup/restore remain separate.
+
+## Current integration checkpoint — 2026-12-03
+
+All ten mobility selected P01–P07 dispositions complete. [Joint certificate](../electric-mobility/gap-recovery/CERTIFICATION_FINAL_THREE.md). Include both Ember vintages, EAFO 177 additive positions and UNRAE 1,296 additive cells plus 10,879 native tokens (067), via [private release manifest](../electric-mobility/gap-recovery/final_20261202/release_manifest.json). 67 contiguous migrations; no integrated database yet. Next [integration readiness](../electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md) and B01; preserve Category 2 verified scope separately.

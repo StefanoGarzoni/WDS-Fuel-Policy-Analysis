@@ -904,3 +904,7 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 ## Final three category 3 P05 candidate (2026-12-02)
 
 [Review](../electric-mobility/gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). Existing tables support new Ember vintages, EAFO workbook/CSV and UNRAE observations; proposed 067 native UNRAE November token table references report snapshots, with page/line/bbox and no analytical aggregation. SQL pending.
+
+## Final three mobility — additive S09 (2026-12-03)
+
+067 `wds.unrae_november_native_tokens` references `wds.unrae_report_snapshots` (source/snapshot), preserves native token/coordinate identity; 10,879 rows separate from 65,720 structured UNRAE positions. Existing Ember and EAFO tables retain distinct vintages. [Joint certificate](../electric-mobility/gap-recovery/CERTIFICATION_FINAL_THREE.md). 67 migrations; integrated B01–B06 pending.

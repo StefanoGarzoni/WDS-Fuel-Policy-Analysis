@@ -1,6 +1,6 @@
 # Category 3 — systematic recovery checkpoint
 
-**Status:** all ten datasets S09 for defined scopes; recovery and category closure pending. [Central discrepancy and outstanding work register](DISCREPANCIES.md) · [Recovery evidence protocol](RECOVERY_PROTOCOL.md). [Category inventory](../README.md) · [Governance](../GOVERNANCE_AUDIT.md) · [Database build/restore](../../database/BUILD_RESTORE.md).
+**Status (2026-12-03):** all ten datasets S09 and P01–P07 closed for selected scopes; category closure pending final integrated audit and B01–B06. [Central discrepancy and outstanding work register](DISCREPANCIES.md) · [Recovery evidence protocol](RECOVERY_PROTOCOL.md). [Category inventory](../README.md) · [Governance](../GOVERNANCE_AUDIT.md) · [Database build/restore](../../database/BUILD_RESTORE.md).
 
 | Order | Dataset | Known recovery targets (not yet claimed recovered) |
 | ---: | --- | --- |
@@ -136,3 +136,7 @@ Vehicle Affordability P01–P05 selected candidate: [review](../vehicle-affordab
 **Final three combined P01–P04:** [review](FINAL_THREE_REVIEW_20261202.md). Ember/EAFO/UNRAE one acquisition batch, material residual selection and one combined owner SQL invocation. Existing certified scope unchanged.
 
 **Final three P05 candidate:** [cumulative review](FINAL_THREE_CANDIDATE_20261202.md), 48,023 additional structured positions and 10,879 separate native UNRAE tokens. One real SQL gate pending; prior certificates unchanged.
+
+## Current checkpoint — 2026-12-03
+
+[Final three P07 certificate](CERTIFICATION_FINAL_THREE.md). Ember 93,625, EAFO 17,737, UNRAE 65,720 structured positions and 10,879 separate UNRAE native tokens. 10/10 selected P01–P07 dispositions complete. [Category integration readiness](CATEGORY_INTEGRATION_READINESS_20261203.md). All earlier next-step entries are historical; no additional marginal recovery planned unless material evidence emerges.

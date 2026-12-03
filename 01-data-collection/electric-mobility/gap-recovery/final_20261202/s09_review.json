@@ -1,0 +1,36 @@
+{
+  "status": "S09_SELECTED_SCOPE_VERIFIED_ALL_THREE",
+  "reviewed_commit": "e19f3beb1e7a49a63915921519f2f234f8b07ba1",
+  "baseline": "7a5d4552c67e5bf2ea41e04b7364cb743d952e56",
+  "received_evidence_sha256": "450c152b162a3edb48e01dcda8bfdacda74693d62f63face5bb993fd20378f7a",
+  "received_archive_checks": true,
+  "received_normalized_checks": true,
+  "normalized_export_pins_verified": 9,
+  "remote_git_blob_pins_verified": 13,
+  "remote_assets": [
+    {
+      "id": 826165218,
+      "bytes": 20559998,
+      "sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0"
+    },
+    {
+      "id": 826165215,
+      "bytes": 1836833,
+      "sha256": "4ac584deba6b4deb0d2bd1d4b087b9e13386c6eb92ab1833db5dab5acf3ab438"
+    }
+  ],
+  "sql_evidence_sha256": "7d914a4f32e616f7e2d22c71d1205346d956bcbe71343cc0f16d891cf807c4ec",
+  "owner_sql": true,
+  "owner_fresh_download": true,
+  "checks": 27,
+  "predicate_evaluations": 707557,
+  "load_groups": 17,
+  "second_pass_inserts": 0,
+  "negative_rollbacks": 6,
+  "structured_positions": 177082,
+  "native_tokens": 10879,
+  "snapshots": 698,
+  "reviewer_repeat_sql": false,
+  "reviewer_second_binary_download": false,
+  "integrated_build_restore": false
+}
