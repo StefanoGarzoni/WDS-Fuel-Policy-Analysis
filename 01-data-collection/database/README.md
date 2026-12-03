@@ -205,3 +205,7 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 ## B03B staged — 2026-12-03
 
 [Six-source candidate](B03B_INTEGRATED_LOAD_20261203.md): MIMIT daily, CIF wholesale/margins, Ember, EAFO, UNRAE. 307,914 added analytical rows/cells and 10,879 separate native tokens, expected cumulative 4,539,929 facts/series and 4,576,830 physical rows. Reuse exact B03A container/volume and cached source inputs; no new DDL or downloads. Actual SQL pending. Earlier mobility raw baseline replay and remaining adapters/mass load/B04–B06 open.
+
+## B03B certified — 2026-12-03
+
+[Independent evidence review](b03b_review_20261203.json): actual persistent instance PASS; ZIP SHA/CRC and all nine members verified; eight asset identities and 40 baseline export/source pins matched B01. All 63 table counts match expectation, prior nonzero analytical table counts, six joins and schema preserved, exact same instance. Six further sources integrated; 14/31 primary selected datasets, 4,539,929 analytical facts/series, 4,576,830 total physical rows, 10,879 distinct native UNRAE tokens. Zero second inserts; all reported typed checks zero. Daily and CIF original replay and latest mobility replay PASS. Mobility baseline full raw replay still pending. Data/log allocated 2,170,880/3,678,208 KiB. No new downloads or reviewer SQL rerun. B03C+ and B04–B06 open. Preserve instance, volume, cache and original evidence; binary evidence retention pending.
