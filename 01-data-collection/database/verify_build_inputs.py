@@ -211,7 +211,33 @@ def resume_b01(cache,scope,assets,prior,out):
     return bare
 
 
+def reconcile_objects(objects,proof,tables_direct,views_direct):
+    tables={x['name'] for x in objects if x['type'].strip()=='U'}
+    views={x['name'] for x in objects if x['type'].strip()=='V'}
+    req(tables and views,'empty table/view census')
+    req(tables=={x['name'] for x in objects if x['type_desc'].strip()=='USER_TABLE'},'table type/type_desc mismatch')
+    req(views=={x['name'] for x in objects if x['type_desc'].strip()=='VIEW'},'view type/type_desc mismatch')
+    req(tables==set(tables_direct) and views==set(views_direct),'sys.tables/sys.views mismatch')
+    req(tables=={x['name'] for x in proof['objects'] if x['type'].strip()=='USER_TABLE'} and views=={x['name'] for x in proof['objects'] if x['type'].strip()=='VIEW'},'initializer vs fresh connection census mismatch')
+    return tables,sorted(views)
+
+
+def metadata_self_test():
+    t={'name':'data_sources','type':'U ','type_desc':'USER_TABLE'}; v={'name':'v_example','type':'V ','type_desc':'VIEW'}; f={'name':'known_at','type':'IF','type_desc':'SQL_INLINE_TABLE_VALUED_FUNCTION'}
+    proof={'objects':[{'name':'data_sources','type':'USER_TABLE'},{'name':'v_example','type':'VIEW'}]}
+    for pad in (True,False):
+        rows=[dict(x,type=x['type'] if pad else x['type'].strip()) for x in (t,v,f)]
+        req(reconcile_objects(rows,proof,['data_sources'],['v_example'])==({'data_sources'},['v_example']),'metadata fixture')
+    negatives=[([],proof,[],[]),([dict(t,type_desc='VIEW'),v],proof,['data_sources'],['v_example']),([t,v],proof,['other'],['v_example']),([t,v],{'objects':[]},['data_sources'],['v_example'])]
+    for args in negatives:
+        try: reconcile_objects(*args)
+        except ValueError: pass
+        else: raise AssertionError('metadata negative accepted')
+    print('B02_METADATA_SELF_TEST_PASS 2 positive, 4 negative',flush=True)
+
+
 def schema_gate(bare,scope,out,initializer_raw):
+    metadata_self_test()
     import pyodbc
     req('ODBC Driver 18 for SQL Server' in pyodbc.drivers(),'ODBC Driver 18 missing')
     req(cmd('docker','info','--format','{{.OSType}}').decode().strip()=='linux','Linux Docker required')
@@ -238,7 +264,14 @@ def schema_gate(bare,scope,out,initializer_raw):
         def query(sql):
             c=cur.execute(sql); keys=[x[0] for x in c.description]; return [dict(zip(keys,r)) for r in c.fetchall()]
         objects=query("SELECT name,type,type_desc FROM sys.objects WHERE schema_id=SCHEMA_ID('wds') AND type IN ('U','V','FN','IF','TF','P') ORDER BY name")
-        tables={x['name'] for x in objects if x['type']=='U'}; views=sorted(x['name'] for x in objects if x['type']=='V')
+        database_actual=cur.execute('SELECT DB_NAME()').fetchone()[0]
+        tables_direct=[x['name'] for x in query("SELECT name FROM sys.tables WHERE schema_id=SCHEMA_ID('wds') ORDER BY name")]
+        views_direct=[x['name'] for x in query("SELECT name FROM sys.views WHERE schema_id=SCHEMA_ID('wds') ORDER BY name")]
+        probe=query("SELECT CAST('U' AS char(2)) AS table_code, CAST('V' AS char(2)) AS view_code")
+        put(out/'schema_metadata_raw.json',{'database_expected':db,'database_actual':database_actual,'initializer':proof,'objects':objects,'tables_direct':tables_direct,'views_direct':views_direct,'char_probe':probe})
+        req(database_actual==db,'unexpected database connection')
+        tables,views=reconcile_objects(objects,proof,tables_direct,views_direct)
+        print('B02_METADATA_CENSUS_PASS',len(tables),'tables',len(views),'views',flush=True)
         catalog=list(csv.DictReader(io.StringIO(git_bytes(bare,base,scope['catalog']['path'],scope['catalog']['blob']).decode('utf-8-sig')))); required={t.strip().removeprefix('wds.') for r in catalog if r['design_status']=='ddl_defined' for t in r['sql_target'].split('+')}; req(required<=tables,'missing catalog targets '+str(sorted(required-tables)))
         def ident(s): req(re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*',s),'unexpected SQL identifier'); return '[wds].['+s+']'
         counts={t:cur.execute('SELECT COUNT_BIG(*) FROM '+ident(t)).fetchone()[0] for t in sorted(tables)}
@@ -288,7 +321,7 @@ def self_test():
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--repo',type=Path); p.add_argument('--cache',type=Path); p.add_argument('--out',type=Path); p.add_argument('--self-test',action='store_true'); p.add_argument('--prior-evidence',type=Path,help='Resume B02 from exact reviewed B01 evidence'); q=p.parse_args()
-    if q.self_test: self_test(); return
+    if q.self_test: self_test(); metadata_self_test(); return
     req(q.repo and q.cache and q.out and not q.out.exists(),'repo, dedicated cache and fresh out required'); q.out.mkdir(parents=True); status={}
     try:
         scope,assets=inventory(q.repo)

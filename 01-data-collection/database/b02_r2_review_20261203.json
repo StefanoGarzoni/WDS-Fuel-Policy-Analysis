@@ -1,0 +1,24 @@
+{
+  "status": "B02_R2_DDL_EXECUTED_METADATA_GATE_FAILED",
+  "review_date": "2026-12-03",
+  "owner_evidence_sha256": "cde59e228bb6cdee7ded56b63f8b92a1bf23a8bf7674c6776c11d4ea95d55a08",
+  "outer_crc_pass": true,
+  "nested_crc_pass": true,
+  "prior_b01_sha256": "4f0376269fcadce75878e2c42ffae9600f52c4d2f3e6d0a713582fb18ec6d1a9",
+  "ddl_plan_migrations": 67,
+  "ddl_plan_batches": 116,
+  "ddl_plan_path_blob_projection_sha256": "8008c6c17686c41102ce260bce58d09b83ace1861f967bcc731cd17cb8a1ff8a",
+  "owner_log_migration_executed": 67,
+  "owner_log_metadata_gate": "missing catalog targets",
+  "cleanup_verified": true,
+  "release_downloads": 0,
+  "probable_cause": "sys.objects.type CHAR(2) right-padding was not stripped before Python equality; raw metadata absent in R2, confirmation pending",
+  "r3_runner_blob": "f08a7f11b201b9dd7be765ec604e36a5ae190781",
+  "metadata_fixture": {
+    "positive": 2,
+    "negative": 4,
+    "result": "PASS"
+  },
+  "r3_actual_sql_pending": true,
+  "ddl_changed": false
+}
