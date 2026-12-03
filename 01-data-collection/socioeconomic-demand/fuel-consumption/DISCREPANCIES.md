@@ -37,3 +37,7 @@ FC-A06: Two real direct HTTP samples passed, but the obsolete 33-document floor 
 - FC-A11: older indexes contain sparse selected tables in 2010/2013; determine actual coverage from workbook/table dates. Historic complementary series retain different measures and rights.
 
 See [R3 audit/R4](R3_AUDIT_R4_RECOVERY_20261203.md). No numeric corrections or certification.
+
+## R4 evidence and primary review — 2026-12-03
+
+FC-A09/A10 recovery executed: 34/34 originals and 3/3 rendered references, 715/715 profiles. FC-A08 July 2023 Tab.11 alias proven May by internal date; July remains missing. FC-A12 2022 workbook unit header absent, same-year 2023 comparison header corroborates unit; 13 row35 lubricant values differ (no overwrite). FC-A13 2014 row9 C18/C24 numeric 123/108 without source labels, quarantine. FC-A14 2024 FLUIDO 3/5 cumulative Aug–Nov #VALUE!, retain nonnumeric state. FC-A15 995 primary native keys multiple numeric values; 24 mixed-state keys; no assumed latest value or precision correction. See [R4 candidate](R4_PRIMARY_CANDIDATE_20261203.md). Legacy/history, publication and SQL pending.

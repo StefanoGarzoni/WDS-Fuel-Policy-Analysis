@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S03 partial — R3 acquired 684/684 selected URLs, 681 unique originals; exact CRC/hash audit passed. [R3 audit and R4 recovery/profile gate](R3_AUDIT_R4_RECOVERY_20261203.md). Additional source links, 2026 test placeholder, source aliases and methodology pages under review; no S04 or S09 claim.
+**Current stage:** S04 / partial S06 candidate — R4 verified (715/715 originals); 496 primary original workbooks normalized, 893,159 value/state candidates and 980,502 evidence links. [R4 audit and candidate](R4_PRIMARY_CANDIDATE_20261203.md) · [Artifact manifest](primary_r4_artifacts.json). Legacy/history and conflicts, publication, real SQL and S09 pending.
 
 ## What this directory contains
 
@@ -25,6 +25,11 @@
 | [R3_ACQUISITION_20261203.md](R3_ACQUISITION_20261203.md) | R3 acquisition gate and source inventory |
 | [R3_AUDIT_R4_RECOVERY_20261203.md](R3_AUDIT_R4_RECOVERY_20261203.md) | Verified R3 census, targeted recovery, ER and overlap review |
 | [recover_profile_mase_r4.py](recover_profile_mase_r4.py) | R4 recovery and native-position profiling |
+| [R4_PRIMARY_CANDIDATE_20261203.md](R4_PRIMARY_CANDIDATE_20261203.md) | Verified source audit, candidate counts, ER and reproduction |
+| [primary_r4_artifacts.json](primary_r4_artifacts.json) | Immutable original and candidate package pins, upload pending |
+| [build_sisen_archive.py](build_sisen_archive.py) | Canonical SISEN package builder |
+| [normalize_mase_primary.py](normalize_mase_primary.py) | Annual and modern-bulletin normalization |
+| [deduplicate_primary_mase.py](deduplicate_primary_mase.py) | Native-scope distinct candidates and lineage links |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -41,8 +46,8 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.fuel_demand` — **candidate**, finalized after S04 profiling |
-| Natural record key | source, reference month, country and fuel product |
+| SQL destination | `wds.fuel_demand` — **logical draft**, paired with `wds.fuel_demand_evidence`; DDL pending |
+| Natural record key | source, native family, interval/grain, geography, product/channel, unit; value/state versions and separate physical evidence |
 | Proposed fields | month, fuel product, delivered/consumed volume or mass, unit and revisions. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
 | Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |

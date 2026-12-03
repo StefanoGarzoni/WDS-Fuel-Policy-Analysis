@@ -1,0 +1,42 @@
+{
+  "status": "LOCAL_VERIFIED_PUBLICATION_PENDING",
+  "release_tag": "cat4-mase-r4-primary-20261203",
+  "assets": [
+    {
+      "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+      "size_bytes": 25393732,
+      "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059"
+    },
+    {
+      "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+      "size_bytes": 132426525,
+      "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996"
+    }
+  ],
+  "candidate_exports": {
+    "primary_native_cells_csv": "2518889fe0c4b72032d38c7105633149639dba7afa05c0e2c75a91f9b6ea8c72",
+    "core_monthly_csv": "5bab254b36c5f50f153e8ccb9f55aa7309a66bcc118672431b1f0421119917c2",
+    "fuel_demand_candidates_csv": "5f732c694d364230c8e2b9002091f6d78392b483874a5d444bf45ad37c39f312",
+    "fuel_demand_evidence_csv": "fde305f1d239a68947f554c0eca72bcd63201b7d278eb8aa985b552a22568612"
+  },
+  "scope": {
+    "owner_originals": 715,
+    "canonical_originals": 712,
+    "external_excluded": 3,
+    "selected_originals": 496,
+    "native_positions_owner": 1764141,
+    "native_positions_canonical": 1763428,
+    "physical_evidence_rows": 980502,
+    "numeric_positions": 956170,
+    "observation_keys": 892140,
+    "candidate_rows": 893159,
+    "numeric_candidates": 870501,
+    "repeated_positions": 87343,
+    "numeric_conflict_keys": 995,
+    "mixed_state_keys": 24,
+    "core_monthly_rows": 864
+  },
+  "release_asset_ids": null,
+  "sql_status": "NOT_TESTED",
+  "certification": "NONE"
+}
