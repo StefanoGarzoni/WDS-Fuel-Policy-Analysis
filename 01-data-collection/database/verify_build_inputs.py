@@ -111,6 +111,7 @@ def verify_git(cache,scope,out,remote=REMOTE):
     base=scope['base_commit']; ex=scope['extra_git_archive']
     modes={'base':fetch_ref(bare,remote,base,scope['base_tree'],'base'),'archive':fetch_ref(bare,remote,ex['commit'],ex['tree'],'archive')}
     rows=audit_blobs(bare,tree_entries(bare,base)); index={r['path']:r for r in rows}
+    if base=='6af98d24e3026a4698dde1df9d6cf500c663b886': req(len(rows)==1980 and sum(r['bytes'] for r in rows)==817135457,'frozen root census')
     for t in scope['trees']:
         sub=[r for r in rows if r['path'].startswith(t['path']+'/')]
         req(oid(bare,base+':'+t['path'])==t['tree'] and len(sub)==t['files'] and sum(r['bytes'] for r in sub)==t['bytes'],'subtree census '+t['path'])
@@ -184,6 +185,7 @@ def schema_gate(bare,scope,out):
     base=scope['base_commit']; m=types.ModuleType('wds_frozen_initializer'); m.__file__='initialize_schema.py'
     exec(compile(git_bytes(bare,base,DB+'initialize_schema.py'),m.__file__,'exec'),m.__dict__)
     commit,entries=m.plan(bare,base); req(commit==base and [(i['path'],i['blob']) for i,_ in entries]==[(i['path'],i['blob']) for i in scope['canonical_migrations']],'full migration plan mismatch')
+    req(sum(len(b) for _,b in entries)==116,'frozen SQL batch census')
     put(out/'schema_plan.json',{'commit':commit,'migrations':[i for i,_ in entries],'batch_count':sum(len(b) for _,b in entries)})
     print('B02_DDL_PLAN_PASS',len(entries),sum(len(b) for _,b in entries),flush=True)
     name='wds-integrated-schema-'+secrets.token_hex(6); db='WDS_build_'+secrets.token_hex(8); pwd='Wds!A9'+secrets.token_urlsafe(24); env=os.environ.copy(); env['MSSQL_SA_PASSWORD']=pwd; conn=None; started=False
@@ -226,7 +228,7 @@ def schema_gate(bare,scope,out):
 
 def self_test():
     with tempfile.TemporaryDirectory() as d:
-        root=Path(d); r=root/'repo'; cmd('git','init',r); git(r,'config','user.name','WDS fixture'); git(r,'config','user.email','fixture@example.invalid'); b=b'abc\r\n\x00\xff'; (r/'raw.bin').write_bytes(b); (r/'a.txt').write_bytes(b'alpha\n'); git(r,'add','.'); git(r,'commit','-m','fixture'); c=oid(r,'HEAD'); tree=oid(r,c+'^{tree}')
+        root=Path(d); r=root/'repo'; cmd('git','init',r); git(r,'config','core.autocrlf','false'); git(r,'config','commit.gpgsign','false'); (root/'empty_attributes').write_bytes(b''); git(r,'config','core.attributesFile',root/'empty_attributes'); git(r,'config','user.name','WDS fixture'); git(r,'config','user.email','fixture@example.invalid'); b=b'abc\r\n\x00\xff'; (r/'raw.bin').write_bytes(b); (r/'a.txt').write_bytes(b'alpha\n'); git(r,'add','.'); git(r,'commit','-m','fixture'); c=oid(r,'HEAD'); tree=oid(r,c+'^{tree}')
         bare=root/'bare'; cmd('git','init','--bare',bare); req(fetch_ref(bare,str(r),c,tree,'fixture')=='fresh_remote','fresh Git fixture'); req(fetch_ref(bare,str(r),c,tree,'fixture')=='verified_cache','resume Git fixture'); rows=audit_blobs(bare,tree_entries(bare,c)); req(len(rows)==2 and next(x for x in rows if x['path']=='raw.bin')['sha256']==hashlib.sha256(b).hexdigest(),'binary Git fixture')
         a={'tag':'fixture','asset_id':1,'name':'file.bin','bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}; req(manifest_match(jb({'assets':[a]}),'m.json',a),'manifest fixture'); req(not manifest_match(jb({'assets':[{**a,'bytes':99}]}),'m.json',a),'bad manifest fixture'); hits=[]
         def dl(a,t): hits.append(1); (t/a['name']).write_bytes(b)
