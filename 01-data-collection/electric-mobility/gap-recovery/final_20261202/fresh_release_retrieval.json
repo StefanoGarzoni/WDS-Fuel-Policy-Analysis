@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "bytes": 20559998,
+      "name": "WDS_C3_FINAL_ACQUISITION_20261202-220303.zip",
+      "sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0"
+    },
+    {
+      "bytes": 1836833,
+      "name": "WDS_C3_FINAL_NORMALIZED_20261202.zip",
+      "sha256": "4ac584deba6b4deb0d2bd1d4b087b9e13386c6eb92ab1833db5dab5acf3ab438"
+    }
+  ],
+  "fresh_download_hashes_verified": true,
+  "server_asset_ids": {
+    "WDS_C3_FINAL_ACQUISITION_20261202-220303.zip": 826165218,
+    "WDS_C3_FINAL_NORMALIZED_20261202.zip": 826165215
+  },
+  "status": "PASS",
+  "tag": "electric-mobility-final-three-20261202",
+  "target_commit": "b05deb8221569fb0ee67373278cac912ce37605c"
+}
