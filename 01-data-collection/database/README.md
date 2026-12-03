@@ -197,3 +197,7 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 ## B03A staged — 2026-12-03
 
 [First integrated source-load candidate](B03A_INTEGRATED_LOAD_20261203.md): eight fuel sources, 4,232,015 physical fact/series rows, exact source replay and two loads on a dedicated persistent local candidate instance. Actual SQL pending. B03B+ must add the other certified scopes; do not claim a complete project database. B02 DDL remains unchanged.
+
+## B03A certified — 2026-12-03
+
+[Independent review](b03a_review_20261203.json): R2 evidence ZIP CRC/SHA and all eight duplicate first-result JSONs match; nine snapshot path/hashes match original B01 Git audit; persistent instance identity unchanged from R1. Eight frozen raw replays and source loads PASS, 2,946 earlier facts plus 4,229,069 new facts/series, zero second inserts, 4,232,015 fact/series rows and 4,232,424 total physical rows. All six integrated join/census checks PASS; 32,320,255 Eurostat numeric cells reconstructed. B02 schema before/after equal. Data/log allocated 1,908,736/3,678,208 KiB; not a MIMIT capacity estimate. No new download; no reviewer rerun of SQL. B03A selected subset complete; B03B+ and B04–B06 open. Preserve the instance, named volume, cache and original evidence ZIPs; complete binary evidence publication pending.
