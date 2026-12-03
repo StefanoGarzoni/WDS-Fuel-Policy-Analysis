@@ -8,11 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S02 · source inventory and acquisition runner staged (2026-12-03); original bytes and coverage review pending. [Source assessment and acquisition procedure](S02_SOURCE_ASSESSMENT_20261203.md).
-
-**R2 recovery (2026-12-03):** R1 partial; 131 originals verified; [recovery findings and R2 procedure](R2_ACQUISITION_20261203.md). S03 completeness pending.
-
-**R3 checkpoint (2026-12-03):** R2 real HTTP sample passed; 133 original files verified; 25 annual documents 2002–2026 and 434 bulletin URLs identified. [R3 acquisition and evidence](R3_ACQUISITION_20261203.md). S03 pending.
+**Current stage:** S02 / partial S03 acquisition (2026-12-03); R2 HTTP gate passed, 133 originals verified, 459 distinct URLs. [R3 procedure and evidence](R3_ACQUISITION_20261203.md) · [R2 recovery](R2_ACQUISITION_20261203.md) · [S02 source assessment](S02_SOURCE_ASSESSMENT_20261203.md). Original archive publication and full coverage review pending; no S03 completion.
 
 ## What this directory contains
 
@@ -22,9 +18,11 @@
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 | [S02_SOURCE_ASSESSMENT_20261203.md](S02_SOURCE_ASSESSMENT_20261203.md) | Selected original-source families, historical candidates and acquisition procedure |
 | [collect_mase_consumption.py](collect_mase_consumption.py) | Browser-based acquisition and immutable evidence ZIP |
-| [requirements-acquisition.txt](requirements-acquisition.txt) | Pinned R1 acquisition dependencies |
+| [requirements-acquisition.txt](requirements-acquisition.txt) | Pinned acquisition dependencies (R1–R3) |
 | [collect_mase_consumption_r2.py](collect_mase_consumption_r2.py) | R2 verified-cache direct HTTP collector |
 | [R2_ACQUISITION_20261203.md](R2_ACQUISITION_20261203.md) | R1 audit, limitations and R2 gate |
+| [collect_mase_consumption_r3.py](collect_mase_consumption_r3.py) | R3 exact archive recovery and direct acquisition |
+| [R3_ACQUISITION_20261203.md](R3_ACQUISITION_20261203.md) | Current acquisition gate, source inventory and run instructions |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
