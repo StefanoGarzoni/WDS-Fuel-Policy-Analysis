@@ -141,3 +141,7 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 ## B03B certified — 2026-12-03
 
 [Independent evidence review](b03b_review_20261203.json): actual persistent instance PASS; ZIP SHA/CRC and all nine members verified; eight asset identities and 40 baseline export/source pins matched B01. All 63 table counts match expectation, prior nonzero analytical table counts, six joins and schema preserved, exact same instance. Six further sources integrated; 14/31 primary selected datasets, 4,539,929 analytical facts/series, 4,576,830 total physical rows, 10,879 distinct native UNRAE tokens. Zero second inserts; all reported typed checks zero. Daily and CIF original replay and latest mobility replay PASS. Mobility baseline full raw replay still pending. Data/log allocated 2,170,880/3,678,208 KiB. No new downloads or reviewer SQL rerun. B03C+ and B04–B06 open. Preserve instance, volume, cache and original evidence; binary evidence retention pending.
+
+## B03C staged - 2026-12-03
+
+[Four mobility scopes](B03C_INTEGRATED_LOAD_20261203.md): electricity, Motus-E, MIMIT public charging costs, Eurostat charging/regional transport. 1,534,883 analytical positions and 1,536,712 total physical rows added if the gate passes. Reuse B03B instance; real SQL pending.
