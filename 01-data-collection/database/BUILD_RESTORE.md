@@ -117,3 +117,7 @@ All ten mobility selected P01–P07 dispositions complete. [Joint certificate](.
 [Independent review](b01_retrieval_review_20261203.json): 1,980 Git files, 129 Release assets, CIF reconstruction verified from owner evidence and remote pins. B01 retrieval complete; full raw replay still pending. B02 retry only (corrected initializer; no DDL change) via `verify_build_inputs.py --prior-evidence <reviewed ZIP>`. B03–B06 remain open.
 
 B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review](b02_r2_review_20261203.json). R3 corrects object classification and adds independent censuses and raw diagnostics. B02 remains open pending actual SQL evidence; B01 retrieval remains verified.
+
+## B02 certified — 2026-12-03
+
+[Independent evidence review](b02_schema_review_20261203.json). All 67 migrations / 116 batches executed together on fixed Windows PC, real SQL Server 2022 Developer 16.0.4325.4. 63 tables, 54 views bound, eight inline table-valued functions, 159 trusted CHECKs, 67 trusted FKs, all 57 catalog table targets present. One source and one snapshot seed only; zero source facts. Actual CHAR(2) probe confirms trailing spaces caused R2 metadata error. Disposable container removed. B01 retrieval remains certified; no new downloads. B03 source replay and integrated load, B04 joins, B05/B06 backup/restore remain pending. No DDL change.

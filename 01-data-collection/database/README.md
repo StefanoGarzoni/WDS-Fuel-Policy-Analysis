@@ -189,3 +189,7 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 ## Final three mobility scope — 2026-12-03
 
 [067](schema/067_unrae_november_native_tokens.sql) certified: 10,879 separate native PDF tokens, 177,082 combined structured positions across Ember/EAFO/UNRAE, 698 snapshots. Existing 032–036/039–040/046–047 unchanged; 67 canonical migrations. [Certificate](../electric-mobility/gap-recovery/CERTIFICATION_FINAL_THREE.md). Integrated load pending.
+
+## B02 certified — 2026-12-03
+
+[Independent evidence review](b02_schema_review_20261203.json). All 67 migrations / 116 batches executed together on fixed Windows PC, real SQL Server 2022 Developer 16.0.4325.4. 63 tables, 54 views bound, eight inline table-valued functions, 159 trusted CHECKs, 67 trusted FKs, all 57 catalog table targets present. One source and one snapshot seed only; zero source facts. Actual CHAR(2) probe confirms trailing spaces caused R2 metadata error. Disposable container removed. B01 retrieval remains certified; no new downloads. B03 source replay and integrated load, B04 joins, B05/B06 backup/restore remain pending. No DDL change.
