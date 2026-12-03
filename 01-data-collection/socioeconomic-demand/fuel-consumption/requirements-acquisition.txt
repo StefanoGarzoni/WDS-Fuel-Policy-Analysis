@@ -3,3 +3,5 @@ openpyxl==3.1.5
 xlrd==2.0.1
 beautifulsoup4==4.12.3
 soupsieve==2.10
+pyxlsb==1.0.10
+PyMuPDF==1.26.7

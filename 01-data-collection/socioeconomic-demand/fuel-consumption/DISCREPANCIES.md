@@ -27,3 +27,13 @@ FC-A05: R1 primary page was captured with loading overlay; 2 filename-template l
 ## R2 inventory gate — 2026-12-03
 
 FC-A06: Two real direct HTTP samples passed, but the obsolete 33-document floor stopped acquisition. Actual fully rendered index contains 25 annual documents 2002–2026; preliminary monthly data is linked to bulletin Tav. 9. R3 verifies annual years and reference rather than imposing a fixed count. Bulletin navigation advertises 2003–2026; earlier historical discovery remains open. 133/133 original hashes verified; no inference on numeric coverage or certification.
+
+## R3 independent audit — 2026-12-03
+
+- FC-A07: 2026 definitive XLSX is test placeholder; retain original, exclude from analysis; use actual preliminary cells after review.
+- FC-A08: three exact-byte alias pairs; 2025 same-month October/December, 2023 May/July Tab.11 potential mislabel, no presumed replacement.
+- FC-A09: 10 additional 2006/2008 direct URLs found by rescanning frozen indexes; R4 recovery pending.
+- FC-A10: three reference URLs yielded identical JavaScript shell; no verified rendered methodology; R4 recapture with distinct names and heading checks.
+- FC-A11: older indexes contain sparse selected tables in 2010/2013; determine actual coverage from workbook/table dates. Historic complementary series retain different measures and rights.
+
+See [R3 audit/R4](R3_AUDIT_R4_RECOVERY_20261203.md). No numeric corrections or certification.

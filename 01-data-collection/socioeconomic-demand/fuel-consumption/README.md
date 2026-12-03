@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S02 / partial S03 acquisition (2026-12-03); R2 HTTP gate passed, 133 originals verified, 459 distinct URLs. [R3 procedure and evidence](R3_ACQUISITION_20261203.md) · [R2 recovery](R2_ACQUISITION_20261203.md) · [S02 source assessment](S02_SOURCE_ASSESSMENT_20261203.md). Original archive publication and full coverage review pending; no S03 completion.
+**Current stage:** S03 partial — R3 acquired 684/684 selected URLs, 681 unique originals; exact CRC/hash audit passed. [R3 audit and R4 recovery/profile gate](R3_AUDIT_R4_RECOVERY_20261203.md). Additional source links, 2026 test placeholder, source aliases and methodology pages under review; no S04 or S09 claim.
 
 ## What this directory contains
 
@@ -22,7 +22,9 @@
 | [collect_mase_consumption_r2.py](collect_mase_consumption_r2.py) | R2 verified-cache direct HTTP collector |
 | [R2_ACQUISITION_20261203.md](R2_ACQUISITION_20261203.md) | R1 audit, limitations and R2 gate |
 | [collect_mase_consumption_r3.py](collect_mase_consumption_r3.py) | R3 exact archive recovery and direct acquisition |
-| [R3_ACQUISITION_20261203.md](R3_ACQUISITION_20261203.md) | Current acquisition gate, source inventory and run instructions |
+| [R3_ACQUISITION_20261203.md](R3_ACQUISITION_20261203.md) | R3 acquisition gate and source inventory |
+| [R3_AUDIT_R4_RECOVERY_20261203.md](R3_AUDIT_R4_RECOVERY_20261203.md) | Verified R3 census, targeted recovery, ER and overlap review |
+| [recover_profile_mase_r4.py](recover_profile_mase_r4.py) | R4 recovery and native-position profiling |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
