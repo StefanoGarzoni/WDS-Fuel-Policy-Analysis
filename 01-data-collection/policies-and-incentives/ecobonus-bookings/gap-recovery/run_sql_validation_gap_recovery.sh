@@ -21,7 +21,7 @@ sql -Q "SET NOCOUNT ON; SELECT @@VERSION"
 sql -Q "CREATE DATABASE wds_check"
 docker exec "$NAME" mkdir -p /tmp/check
 S=../../../database/schema
-for f in $S/001_provenance.sql $S/04[89]_*.sql $S/05[012]_*.sql $S/069_incentive_utilization_reported.sql \
+for f in $S/001_provenance.sql $S/04[89]_*.sql $S/05[012]_*.sql $S/068_incentive_utilization_reported.sql \
          ../../ev-incentives/load_ev_incentives_sqlserver.sql ../load_ecobonus_bookings_sqlserver.sql \
          ../validate_ecobonus_bookings_s08.sql load_gap_recovery_sqlserver.sql validate_gap_recovery_s08.sql; do
   docker cp "$f" "$NAME:/tmp/check/$(basename "$f")"
@@ -29,7 +29,7 @@ done
 for pass in 1 2; do
   echo "=== pass $pass: schema + load"
   for f in 001_provenance 048_incentive_programs 049_policy_events 050_incentive_grant_terms 051_incentive_views \
-           052_incentive_utilization 069_incentive_utilization_reported load_ev_incentives_sqlserver \
+           052_incentive_utilization 068_incentive_utilization_reported load_ev_incentives_sqlserver \
            load_ecobonus_bookings_sqlserver load_gap_recovery_sqlserver; do
     echo "--- $f"
     sql -d wds_check -i "/tmp/check/$f.sql"

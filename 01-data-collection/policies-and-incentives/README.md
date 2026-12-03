@@ -28,7 +28,7 @@ Every dataset in this category has its [P01-P07](../POST_S09_RECOVERY.md) dispos
 | Dataset | Additive certificate | P06 SQL proof |
 | --- | --- | --- |
 | ev-incentives | [GR1](ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md) | [log](ev-incentives/gap-recovery/processed/S07_S08_GAP_RECOVERY_SQL_RUN.log) |
-| ecobonus-bookings | [GR1](ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md) (same `source_id`, new table 069) | [log](ecobonus-bookings/gap-recovery/processed/GR_S07_S08_SQL_RUN.log) |
+| ecobonus-bookings | [GR1](ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md) (same `source_id`, new table 068) | [log](ecobonus-bookings/gap-recovery/processed/GR_S07_S08_SQL_RUN.log) |
 | environmental-regulations | [GR1](environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md) | [log](environmental-regulations/gap-recovery/processed/P06_SQL_RUN.log) |
 | local-emission-zones | [GR1](local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md) | [log](local-emission-zones/gap-recovery/processed/P06_SQL_RUN.log) |
 | ev-tax-benefits | [GR1](ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md) | [log](ev-tax-benefits/gap-recovery/processed/P06_SQL_RUN.log) |
@@ -44,7 +44,7 @@ This classification reads the status column of each register as of 2026-12-03. T
 
 | Class | Issues | Effect |
 | --- | --- | --- |
-| Owner decision | AFIR-009 (building and smart-charging scope; Gazzetta Ufficiale reuse basis, which also concerns charging-grants), CG-023 (ARERA ARG/elt 242/10), DISC-EVT-012 (national decree-law of 17 September 2026), EUC-014 (Art. 4 phase-in key), LEZ-003, LEZ-015, LEZ-016 (owner handoffs: BURL start dates, history before 2020-09-27, publication dates), LEZ-013 (reuse terms) | Rows are not created, or dates stay null, until the owner decides |
+| Accepted by owner decision (2026-12-03) | AFIR-009 (building and smart-charging scope; Gazzetta Ufficiale reuse basis, which also concerns charging-grants), CG-023 (ARERA ARG/elt 242/10), DISC-EVT-012 (national decree-law of 17 September 2026), EUC-014 (Art. 4 phase-in key), LEZ-003, LEZ-015, LEZ-016 (owner handoffs: BURL start dates, history before 2020-09-27, publication dates), LEZ-013 (reuse terms) | Closed without additions: the owner closed the category as is. No rows are created and the dates stay null |
 | Access blocked or source unavailable | AFIR-003 (consolidated texts HTTP 404), AFIR-IT-002 (PNIRE plan texts), DISC-EVT-002 (BGBl HTTP 403), DISC-EVT-005 (Lombardia), LEZ-001 (Comune di Milano), EBB-001 (dashboard export) | No bypass attempted; the affected values are absent |
 | Authenticity or version of the text | AFIR-IT-001, ENV-001 (non-authentic Normattiva texts, flagged), ENV-002 (v1 decree rows excluded; shares certified additively from the authentic Gazzetta), AFIR-IT-004 (one update window uncovered, Gazzetta check blocked), LEZ-017 (municipal republication of the annex), EUC-008 (cross-folder evidence) | Rows are flagged; use them with the flag |
 | Conflicting or ambiguous sources | EUC-011, EUC-012, EVI-003, EVI-011, EVI-013, EVI-014, EVI-015, LEZ-004, LEZ-009, LEZ-010, CG-014 | Loaded as printed, or with an explicit flag; NULL is never imputed |
@@ -53,7 +53,9 @@ This classification reads the status column of each register as of 2026-12-03. T
 | By design, no missing value | AFIR-IT-006, AFIR-010, ENV-004, ENV-008, EBB-002, EBB-004, EBB-005, DISC-EVT-001, LEZ-012 | Documented modelling choices |
 | Documentation or repository | CG-018, DISC-EVT-008 (byte form of v1 fingerprints), ENV-013, EBB-010 (cross-dataset review with ev-incentives) | No data value affected |
 
-**Category close is still open:** the owner decisions above; GitHub-first retrieval, full replay, integrated SQL build, backup and independent restore per the [database contract](../database/BUILD_RESTORE.md).
+**Integration:** the whole block (68 canonical migrations, 16 loaders twice, 19 validators) passed on a disposable full schema ([proof](integration/processed/POLICY_BLOCK_SQL_RUN.log)). The persistent-build step is staged as [B03D](../database/B03D_INTEGRATED_LOAD_20261203.md), for the owner to run after B03C R2.
+
+**Category close is still open:** the B03D real SQL run, GitHub-first retrieval, full replay, integrated SQL build, backup and independent restore per the [database contract](../database/BUILD_RESTORE.md).
 
 ## What each child directory contains
 

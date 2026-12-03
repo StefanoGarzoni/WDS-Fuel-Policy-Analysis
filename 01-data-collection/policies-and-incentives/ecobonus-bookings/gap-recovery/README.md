@@ -9,7 +9,7 @@ The HTTP part of the plan below has been executed and is certified as an additiv
 | Stage | Evidence |
 | --- | --- |
 | S03 | `raw/20261203T155510Z/`, 7 files, HTTP 200, [manifest](../raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv) with SHA-256, size, UTC retrieval time, URL, final URL and content type. Script: [acquire_gap_recovery.py](acquire_gap_recovery.py). No existing raw file touched |
-| S04 | [Profile and design](processed/GR_S04_PROFILE.md). New table `wds.incentive_utilization_reported` ([069](../../../database/schema/069_incentive_utilization_reported.sql)). P1 is not loaded (allocation table; avoids double counting with ev-incentives, EBB-010) |
+| S04 | [Profile and design](processed/GR_S04_PROFILE.md). New table `wds.incentive_utilization_reported` ([068](../../../database/schema/068_incentive_utilization_reported.sql)). P1 is not loaded (allocation table; avoids double counting with ev-incentives, EBB-010) |
 | S05 | [QA](processed/GR_S05_QA_REPORT.md): 9 tests pass ([JSON](processed/GR_S05_QA_REPORT.json)); v1 suite still 8/8 |
 | S06 | [Normalization](processed/GR_S06_NORMALIZATION_NOTES.md): [34 rows](processed/gr_utilization_reported.csv); no correction |
 | S07-S08 | [Validation](processed/GR_S08_INTEGRATION_VALIDATION.md): disposable SQL Server 2022, double load, 16/16 gap checks, 14/14 v1 checks, three negative checks ([log](processed/GR_S07_S08_SQL_RUN.log)) |

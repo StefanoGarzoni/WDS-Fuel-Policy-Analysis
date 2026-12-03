@@ -18,7 +18,7 @@ The S02 research treated P1 as possible "remaining budget". The archived page pr
 
 **Option B is chosen** because it avoids double counting. The differences found are recorded as EBB-010.
 
-## Logical model: `wds.incentive_utilization_reported` (DDL [069](../../../../database/schema/069_incentive_utilization_reported.sql))
+## Logical model: `wds.incentive_utilization_reported` (DDL [068](../../../../database/schema/068_incentive_utilization_reported.sql))
 
 The new table is needed because 052 stores only integer counts. Printed figures here carry EUR, EUR million, percentages, words and approximation words. 052 is not changed.
 

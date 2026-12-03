@@ -1,6 +1,6 @@
 # Ecobonus bookings: additive S09 certification (gap recovery)
 
-**Status: S09 · Analysis Ready (2026-12-03), version `ecobonus-bookings-S09-gr1`, additive to [`ecobonus-bookings-S09-v1`](../CERTIFICATION.md), only for the 34 rows defined below.** v1 is unchanged: its eight fingerprints are re-checked by [test_gap_recovery.py](test_gap_recovery.py), and its SQL checks pass in the same run.
+**Status: S09 · Analysis Ready (2026-12-03), version `ecobonus-bookings-S09-gr1-r2` (revision of `gr1`, same 34 rows; see [Revision r2](#revision-r2-2026-12-03)), additive to [`ecobonus-bookings-S09-v1`](../CERTIFICATION.md), only for the 34 rows defined below.** v1 is unchanged: its eight fingerprints are re-checked by [test_gap_recovery.py](test_gap_recovery.py), and its SQL checks pass in the same run.
 
 **Source.** Source ID `POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS` (reused; no new registry entry). The two MIMIT releases are:
 - [R1](https://www.mimit.gov.it/it/notizie-stampa/ecobonus-dopo-un-mese-utilizzate-il-61-delle-risorse-stanziate-l80-delle-prenotazioni-prevede-una-rottamazione), 2024-07-05;
@@ -39,15 +39,16 @@ WHERE source_id='POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS';
 | --- | --- |
 | S01-S02 / P01-P02 | [Requirements](../README.md#requirements-s01). Research and decisions in [gap-recovery/README.md](README.md): terms, robots.txt, 60 listed items, 8 searches |
 | S03 | `raw/20261203T155510Z/`, 7 files, HTTP 200, [manifest](../raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv). Re-hashed on build |
-| S04 | [Profile and design](processed/GR_S04_PROFILE.md); DDL [069](../../../database/schema/069_incentive_utilization_reported.sql); ER, database README and catalog updated |
+| S04 | [Profile and design](processed/GR_S04_PROFILE.md); DDL [068](../../../database/schema/068_incentive_utilization_reported.sql) (numbered 069 in r1); ER, database README and catalog updated |
 | S05-S06 | [QA](processed/GR_S05_QA_REPORT.md): 9 tests pass, including a verbatim-fragment test of all 34 rows and cross-source checks with ev-incentives. [Normalization](processed/GR_S06_NORMALIZATION_NOTES.md); no corrections |
-| S07-S08 / P06 | SQL Server 2022 16.0.4325.4 in a disposable container: double load (34 inserted, then 0); full reconciliation; 16/16 gap checks; v1 14/14; three negative checks ([report](processed/GR_S08_INTEGRATION_VALIDATION.md), [log](processed/GR_S07_S08_SQL_RUN.log)) |
+| S07-S08 / P06 | SQL Server 2022 16.0.4325.4 in a disposable container: double load (34 inserted, then 0); full reconciliation; 16/16 gap checks; v1 14/14; three negative checks ([report](processed/GR_S08_INTEGRATION_VALIDATION.md), [r1 log](processed/GR_S07_S08_SQL_RUN.log)). r2 re-run with 068: exit 0, output identical to r1 except the migration name ([r2 log](processed/GR_S07_S08_SQL_RUN_r2.log)) |
 | S09 / P07 | Regression rerun on 2026-12-03 after all edits: gap suite 9/9, v1 suite 8/8. Open issues are excluded or stated |
 
 ## Review limits and conditions
 
 - Transcription and review were done by an AI agent. **No independent human review.** The fragment test proves that each value is printed in the archived page, not that the scope and segment labels are the right reading of the prose.
-- **Storage: not yet committed.** The [storage contract](../../../README.md#large-immutable-source-archives) is met only once the raw snapshot, manifest, code, CSV and log are in the project GitHub repository with these bytes. The `.gitattributes` and `.gitignore` in this folder keep the bytes and un-ignore the log.
+- **Storage:** the r1 bytes were committed in `c6d132e` and pushed. The r2 changes meet the [storage contract](../../../README.md#large-immutable-source-archives) only once they are committed. The `.gitattributes` and `.gitignore` in this folder keep the bytes and un-ignore the logs.
+- Migration fingerprints are those of the git blob (LF). With `core.autocrlf=true` a Windows working copy can hold CRLF bytes; `initialize_schema.py` reads the blob.
 - Any change to the files below, or a new snapshot, requires a new version.
 
 ## Version fingerprints
@@ -57,13 +58,25 @@ WHERE source_id='POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS';
 | [SNAPSHOT_MANIFEST_20261203T155510Z.csv](../raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv) | `f7e1e4ca5328dd9375180da71423b67bbe93c18319c1be10fb19c96d2e00e9b1` |
 | [gr_utilization_reported.csv](processed/gr_utilization_reported.csv) | `45b36648420770f08d0a812d5c1de2d506103b8bb498f4f729197cea78c23115` |
 | [acquire_gap_recovery.py](acquire_gap_recovery.py) | `786839b8fa5e4a7a9fe0fe9ea9e209b184aa9c3730abb6832d2067be11582dc0` |
-| [build_gap_recovery.py](build_gap_recovery.py) | `563fb9d6156871376bd7b705d6a5201f59f5cff95d8bc1f1f0299d01b2606183` |
+| [build_gap_recovery.py](build_gap_recovery.py) | `ce63bfccecd459050f71688dd72dbc264a69505cc19cafb8bb1ef93f55023fd5` |
 | [test_gap_recovery.py](test_gap_recovery.py) | `476be450ccad1099e0827c89a9bd450194441c9822540e4ffe0962b767a22718` |
-| [load_gap_recovery_sqlserver.sql](load_gap_recovery_sqlserver.sql) | `75131d4e1925727e7866f95397f34ad73d2a26380d9e8e2ac9230c23d1b43184` |
+| [load_gap_recovery_sqlserver.sql](load_gap_recovery_sqlserver.sql) | `84baedca11098e2e7355f3642b035cc1eb875b4485a2a6b3095a4d5e6e857c45` |
 | [validate_gap_recovery_s08.sql](validate_gap_recovery_s08.sql) | `aa8ba8b81c2da313f09ceb85a3843d44467b29c8a985a1574df9cdc3ebbd9332` |
-| [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) | `c43c16cd78c37bc8343e145ebd276cb53a3e30fdfd05aa64ee2b6ebdc938ddf8` |
-| [069_incentive_utilization_reported.sql](../../../database/schema/069_incentive_utilization_reported.sql) | `22de49c9a4a5aad4ca844280f6f8d5775ed7f0bbd75dc6f5255b7cb90a854089` |
-| [GR_S07_S08_SQL_RUN.log](processed/GR_S07_S08_SQL_RUN.log) | `8f3c9fe30221568939143a9b17095c7ce867d59a7e8992555bf312947a1c5d5a` |
+| [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) | `84c955586c5123e0c1ff534e1a14aa074b7baa9fcad0026c6003acec2d84fc2c` |
+| [068_incentive_utilization_reported.sql](../../../database/schema/068_incentive_utilization_reported.sql) (git blob) | `22de49c9a4a5aad4ca844280f6f8d5775ed7f0bbd75dc6f5255b7cb90a854089` |
+| [GR_S07_S08_SQL_RUN.log](processed/GR_S07_S08_SQL_RUN.log) (r1) | `8f3c9fe30221568939143a9b17095c7ce867d59a7e8992555bf312947a1c5d5a` |
+| [GR_S07_S08_SQL_RUN_r2.log](processed/GR_S07_S08_SQL_RUN_r2.log) | `3d945beb3234cbde385fec8ff91954e6bfde89ac66c1aca7dba93a4bf7f23d4a` |
+
+## Revision r2 (2026-12-03)
+
+The migration `069_incentive_utilization_reported.sql` is renamed `068_incentive_utilization_reported.sql`, by owner decision. Reason: `database/initialize_schema.py` accepts only a contiguous sequence 001..N, and 068, reserved for afir-charging-mandates, was never used (EBB-011). The DDL bytes are unchanged (git blob `22de49c9…`).
+
+What changed:
+- the comment "Needs 001 and 068" in the generator and the generated loader;
+- the file names in the SQL runner;
+- the new r2 log.
+
+The 34 rows (`gr_utilization_reported.csv`, `45b36648…`) and every other fingerprint are unchanged. Re-run results: tests 17/17 (gap suite and v1 suite); SQL gate exit 0, with a log identical to r1 except the migration name. The r1 fingerprints of the three changed files were: generator `563fb9d6…`, loader `75131d4e…`, runner `c43c16cd…`.
 
 ## What the owner must capture to extend coverage (new snapshot folder, manual)
 

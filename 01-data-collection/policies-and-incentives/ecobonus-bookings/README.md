@@ -108,11 +108,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.incentive_utilization` and function `wds.incentive_utilization_known_at` ([052](../../database/schema/052_incentive_utilization.sql)): screenshot counts. `wds.incentive_utilization_reported` and `wds.incentive_utilization_reported_known_at` ([069](../../database/schema/069_incentive_utilization_reported.sql)): figures printed in releases, with original unit, approximation word and publication date |
+| SQL destination | `wds.incentive_utilization` and function `wds.incentive_utilization_known_at` ([052](../../database/schema/052_incentive_utilization.sql)): screenshot counts. `wds.incentive_utilization_reported` and `wds.incentive_utilization_reported_known_at` ([068](../../database/schema/068_incentive_utilization_reported.sql)): figures printed in releases, with original unit, approximation word and publication date |
 | Natural record key | source, snapshot, program, report scope, geography level and name, dimension, entity, status and measure ([profile](processed/S04_PROFILE.md)) |
 | Fields | funding year, count, unit, printed share, report update time and its basis, retrieval time, extraction method, quality flag |
 | Source lineage | `source_id` and the SHA-256 of the screenshot that prints the value |
-| Database state | Verified only in disposable SQL Server 2022 containers, on 2026-12-01 (052) and 2026-12-03 (052 + 069); **no persistent deployment** |
+| Database state | Verified only in disposable SQL Server 2022 containers, on 2026-12-01 (052) and 2026-12-03 (052 + 069, renumbered 068 on 2026-12-03 and re-run); **no persistent deployment** |
 
 The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
 
