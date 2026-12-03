@@ -1,0 +1,43 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + load
+reconciled wds.incentive_programs: 2 rows
+reconciled wds.policy_events: 54 rows
+reconciled wds.incentive_grant_terms: 14 rows
+reconciled wds.incentive_funding: 32 rows
+reconciled wds.incentive_application_windows: 11 rows
+=== pass 2: schema + load
+reconciled wds.incentive_programs: 2 rows
+reconciled wds.policy_events: 54 rows
+reconciled wds.incentive_grant_terms: 14 rows
+reconciled wds.incentive_funding: 32 rows
+reconciled wds.incentive_application_windows: 11 rows
+=== row counts
+   
+- -
+snapshots 58
+programs 2
+events 54
+terms 14
+funding 32
+windows 11
+=== S08: load ev-incentives into the same shared tables, then cross-dataset checks
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+S08 shared acts with ev-incentives, dates equal: 2
+S08 DPCM 4 agosto 2022 home-charger terms equal across sources
+S08 no window opens before its act; every term has a dated act
+S08 month x open-window rows: 9
+S08 MASE annual allocations reconcile to stated totals
+S08 ALL CHECKS PASSED
+=== negative check: an altered stored percent must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+ALL CHECKS PASSED

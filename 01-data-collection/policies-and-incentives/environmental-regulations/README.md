@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **environmental-regulations**
 
-**Stage: S09 · Analysis Ready for a defined subset only** (63 of 65 obligation wordings, 35 legal events), stating what the cited texts say, **not which rules apply today**. Read [CERTIFICATION.md](CERTIFICATION.md) before use; completeness is not claimed.
+**Stage: S09 · Analysis Ready for a defined subset only** (63 of 65 obligation wordings, 35 legal events), stating what the cited texts say, **not which rules apply today**. Read [CERTIFICATION.md](CERTIFICATION.md) before use; completeness is not claimed. **Post-S09 reviewed (P01-P07, 2026-12-03):** additive certificate [environmental-regulations-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds 14 events and 33 obligations under a companion source (EU amending acts with obligations from 1975, Regulation 692/2008 PM dates, authentic D.Lgs. 187/2021 shares); not committed yet.
 
 ## Source and purpose
 
@@ -86,7 +86,8 @@ The base acts were chosen by the curator. **No systematic search of EU or Italia
 | [normalize_environmental_regulations.py](normalize_environmental_regulations.py) | Builds `processed/` and the SQL loader from `raw/` |
 | [test_environmental_regulations.py](test_environmental_regulations.py) | S05/S06 checks; `--report` writes the QA JSON |
 | [run_sql_validation.sh](run_sql_validation.sh), [S08 queries](validate_environmental_regulations_s08.sql) | S07/S08 in a disposable SQL Server 2022 container |
-| `raw/` | Immutable snapshots and manifests |
+| `raw/` | Immutable snapshots and manifests; `ACQUISITION_ATTEMPTS_*.csv` logs every post-S09 request |
+| [gap-recovery/](gap-recovery/README.md) | Post-S09 P01-P07: baseline, search log, acquisition, additive rows, SQL gate, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 | [processed/](processed/) | Events, obligations, act inventory, certified row IDs and stage reports |
 
 ## Data fields and processing
@@ -109,7 +110,7 @@ The base acts were chosen by the curator. **No systematic search of EU or Italia
 - **Do not count rows as policy shocks:** the 2005/55/EC rows restate 1999/96/EC dates, and one provision yields several rows by vehicle class. Keep one wording per obligation (use the function).
 - `application_date` is the date a published text states, including future ones. Check `act_repeal_date` for acts later repealed, and `quality_flag` and `condition_note` for derogations that are not encoded.
 - A national mandate on regions (D.L. 121/2023) is not a local ban: implementing measures belong to [local-emission-zones](../local-emission-zones/README.md).
-- **Database state:** verified only in a disposable SQL Server 2022 container on 2026-12-01; no persistent deployment is claimed.
+- **Database state:** verified only in a disposable SQL Server 2022 container on 2026-12-01; no persistent deployment is claimed. Companion source `POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY` (14 events, 33 obligations) verified the same way on 2026-12-03; filter by `source_id` (ENV-017).
 
 ## Integration
 

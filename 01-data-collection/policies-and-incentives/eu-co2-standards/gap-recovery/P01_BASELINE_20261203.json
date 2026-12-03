@@ -1,0 +1,576 @@
+{
+ "dataset": "eu-co2-standards",
+ "built_at_utc": "2026-12-03T16:10:45Z",
+ "git_head": "47b0372e0b7a7c5b09d270a336394820ffbdd783",
+ "certificate_version": "eu-co2-standards-S09-v1",
+ "files": [
+  {
+   "path": "CERTIFICATION.md",
+   "sha256_working_tree": "b346e48065db4134c8f4483ab678f52a4c5b7538f878354baf5678e1c307d926",
+   "bytes_working_tree": 4980,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b08ae8e99a7f71cd5780a4c2724eb4fc46b0797c579b4c84c4379d803eb7df31",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "DISCREPANCIES.md",
+   "sha256_working_tree": "9ae13a80ab599126077bec524a66db5979eb6dba60514b008714b74b4e2e5fb5",
+   "bytes_working_tree": 3868,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "e603eeea4c0d18b0f04de219d05a999c28f313f69cb19bd71a191a40217d19bf",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "README.md",
+   "sha256_working_tree": "c9ae8eb774198400b5cffaf6866c4c3a4fe9e71a50de8945de210f3fff905e26",
+   "bytes_working_tree": 8528,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "546ef523a05dc30301bc35066fd9738a357332803203881c6097bceae258da73",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "corrections.json",
+   "sha256_working_tree": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+   "bytes_working_tree": 4,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "acquire_eu_co2_standards.py",
+   "sha256_working_tree": "c78a3cd831fa2c17f39496d5e3ce2de06bd954d382d95d4ebc6ed1e28e7b21f4",
+   "bytes_working_tree": 10114,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "8c93bc0230fb1b98649251164517d1fb271fe51538d47cb34616d1f0f433b563",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "normalize_eu_co2_standards.py",
+   "sha256_working_tree": "7a2b4e96136889936a4b75b9acd38436bd08cd8fe86cd24f1e2eb2e10d3a59ba",
+   "bytes_working_tree": 22194,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "a632e6f627df09a1c7bfa75ad72ae099ef37d740e388120409aa68907452afba",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "test_eu_co2_standards.py",
+   "sha256_working_tree": "98fa6d7865b0643f1e80000655e1da374c14147a1aaebaeac218aa3b73828d31",
+   "bytes_working_tree": 9392,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "ee68844d64a8987802304e3c64fe5466e7afae1927d9dc623b7a3228d07b3a50",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "load_eu_co2_standards_sqlserver.sql",
+   "sha256_working_tree": "d1a248dd99786c1b3b6b0da7cada7ebc1310b2d570de786954732288c7c39bf2",
+   "bytes_working_tree": 284370,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "0a1b571429b5409a2f72db78ce6561ae169dcc7392ca9c4a1f3a64d4dbf49e13",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true,
+   "certified_sha256": "0a1b571429b5409a2f72db78ce6561ae169dcc7392ca9c4a1f3a64d4dbf49e13",
+   "working_tree_matches_certificate": false,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "validate_eu_co2_standards_s08.sql",
+   "sha256_working_tree": "40febef049aa6ca391a107dc974c2b8909e97706b2c139b34acdf1376fbf258d",
+   "bytes_working_tree": 8299,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "399911d1001289673a1dc88d6abbf84f7ab589aaeac83bff4667d3b7e0b69c40",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true,
+   "certified_sha256": "40febef049aa6ca391a107dc974c2b8909e97706b2c139b34acdf1376fbf258d",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": false
+  },
+  {
+   "path": "run_sql_validation.sh",
+   "sha256_working_tree": "9322bb8ab0990a30d55a40abfa9623a9974451e074b14c063516090e00162596",
+   "bytes_working_tree": 4426,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "c54ab4d474306a53dbf910019e64c2bc41da380f4abd08c42a3c7e782a113515",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "processed/eu_co2_events.csv",
+   "sha256_working_tree": "ea84098258d89d23cd901b95d32a54eddd4b967a906adf5cfbfcc8635b144694",
+   "bytes_working_tree": 15654,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "6165b9c2a15106487286ee06bfbec36f1eb9325f085526a2e6862f95e5da660f",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true,
+   "certified_sha256": "6165b9c2a15106487286ee06bfbec36f1eb9325f085526a2e6862f95e5da660f",
+   "working_tree_matches_certificate": false,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/eu_co2_fleet_targets.csv",
+   "sha256_working_tree": "edd0ef33fe0964af3fa80e9cf3972f917f1e7a01edf8e376ce04cf7f8c5e03d7",
+   "bytes_working_tree": 21228,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "efe36bcd4337444b78e2400bbed422c2833c09c67f8445dc1ae3da40839aa072",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true,
+   "certified_sha256": "efe36bcd4337444b78e2400bbed422c2833c09c67f8445dc1ae3da40839aa072",
+   "working_tree_matches_certificate": false,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/act_inventory.csv",
+   "sha256_working_tree": "d6aae19989bdcbf468cc8368d5127bc198222eb595836a8b99d1abfe74cdea27",
+   "bytes_working_tree": 9587,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "1eac29ffdc8b20829520563d93e87bba5e6009f698517a2a60a4e2dff1deebb7",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true,
+   "certified_sha256": "1eac29ffdc8b20829520563d93e87bba5e6009f698517a2a60a4e2dff1deebb7",
+   "working_tree_matches_certificate": false,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/S04_PROFILE.md",
+   "sha256_working_tree": "1cb185380be24e737b20ae87c824ece107f320a4449e7d3e714cc6e66e48cbf7",
+   "bytes_working_tree": 2547,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "406c61a2acb55661ebeace0e9754243e92cc0f2e0872af3e0f15a0407b84ea5e",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "processed/S05_QA_REPORT.md",
+   "sha256_working_tree": "f2dca2c6d6c1488da7ecc7b82ef86350c86d49606180de1dd1f31e8356b5cf59",
+   "bytes_working_tree": 1981,
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "28b9690c11c62d0555930795ef3639402450657ba96b87554a5f9676b4d47c40",
+   "working_tree_differs": true,
+   "differs_only_in_line_endings": true
+  },
+  {
+   "path": "processed/S07_S08_SQL_RUN.log",
+   "sha256_working_tree": "70ababe46070e6488ae728b85bdd6c3c3e6d9e0377ce152a15cc64c74803a1dc",
+   "bytes_working_tree": 7276,
+   "tracked_in_git": false,
+   "git_check_ignore": ".gitignore:16:*.log\tprocessed/S07_S08_SQL_RUN.log"
+  },
+  {
+   "path": "processed/S07_S08_SQL_RUN_v2.log",
+   "sha256_working_tree": "f6724ca2b3e70a9b339eba69ab6333f9a70d62a2260f9c49bfc8cc0b7ab28cb8",
+   "bytes_working_tree": 7276,
+   "tracked_in_git": false,
+   "git_check_ignore": ".gitignore:16:*.log\tprocessed/S07_S08_SQL_RUN_v2.log"
+  },
+  {
+   "path": "../../database/schema/061_fleet_co2_targets.sql",
+   "sha256_working_tree": "8fd16b122a28655f835e1c6c0a8421e05e14ac482f10467a5d3caac356d18ed0",
+   "certified_sha256": "8fd16b122a28655f835e1c6c0a8421e05e14ac482f10467a5d3caac356d18ed0",
+   "working_tree_matches_certificate": true
+  }
+ ],
+ "raw_manifests": [
+  {
+   "manifest": "SNAPSHOT_MANIFEST_EU_20261202T150718Z.csv",
+   "manifest_sha256": "4bd33297f6a6ee9459b359397cc7544af8314e690ddb4659cbb30b184b889d80",
+   "rows": 32,
+   "ok": 32,
+   "hash_mismatches": [],
+   "retrieved_min": "2026-12-02T15:07:18Z",
+   "retrieved_max": "2026-12-02T15:08:07Z",
+   "bytes": 2594017
+  },
+  {
+   "manifest": "SNAPSHOT_MANIFEST_EU_20261202T151407Z.csv",
+   "manifest_sha256": "ee538e22804576b06242ec980da6c4ca4eec8cdd7a5dca2e134ead04ae12f9e3",
+   "rows": 5,
+   "ok": 5,
+   "hash_mismatches": [],
+   "retrieved_min": "2026-12-02T15:14:07Z",
+   "retrieved_max": "2026-12-02T15:14:11Z",
+   "bytes": 923126
+  },
+  {
+   "manifest": "SNAPSHOT_MANIFEST_EU_20261202T151445Z.csv",
+   "manifest_sha256": "3e64d72a5c96ae1cc9d8322fda498a8036c01ad6359939eb3df8285b9f5d9589",
+   "rows": 1,
+   "ok": 1,
+   "hash_mismatches": [],
+   "retrieved_min": "2026-12-02T15:14:45Z",
+   "retrieved_max": "2026-12-02T15:14:45Z",
+   "bytes": 134722
+  }
+ ],
+ "counts": {
+  "events": 23,
+  "targets": 27,
+  "inventory": 23,
+  "acts_with_targets": 7,
+  "targets_by_event": {
+   "CELEX_32009R0443": 3,
+   "CELEX_32014R0333": 1,
+   "CELEX_32011R0510": 2,
+   "CELEX_32014R0253": 1,
+   "CELEX_32019R0631": 12,
+   "CELEX_32023R0851": 6,
+   "CELEX_32025R1214": 2
+  },
+  "targets_by_metric": {
+   "M1 FLEET_OBJECTIVE": 1,
+   "M1 FLEET_AVERAGE": 3,
+   "N1 FLEET_AVERAGE": 3,
+   "M1 FLEET_WIDE_TARGET": 1,
+   "N1 FLEET_WIDE_TARGET": 1,
+   "M1 REDUCTION_VS_2021_TARGET": 4,
+   "N1 REDUCTION_VS_2021_TARGET": 4,
+   "M1 ZLEV_BENCHMARK_SHARE": 3,
+   "N1 ZLEV_BENCHMARK_SHARE": 3,
+   "M1 EXCESS_EMISSIONS_PREMIUM": 1,
+   "N1 EXCESS_EMISSIONS_PREMIUM": 1,
+   "M1 COMPLIANCE_AVERAGING_PERIOD": 1,
+   "N1 COMPLIANCE_AVERAGING_PERIOD": 1
+  }
+ },
+ "coverage": {
+  "enacted_min": "2009-04-23",
+  "enacted_max": "2025-06-17",
+  "target_years_written": [
+   2020,
+   2025,
+   2030,
+   2035
+  ],
+  "vehicle_categories": [
+   "M1",
+   "N1"
+  ],
+  "units": {
+   "g CO2/km": 9,
+   "% reduction of the EU fleet-wide target in 2021": 8,
+   "% share of the fleet of new vehicles (zero- and low-emission vehicles' benchmark)": 6,
+   "EUR per g CO2/km of excess emissions per newly registered vehicle": 2,
+   "calendar years": 2
+  }
+ },
+ "nulls": {
+  "events": {
+   "source_id": 0,
+   "source_snapshot_sha256": 0,
+   "event_code": 0,
+   "event_type": 0,
+   "event_title": 0,
+   "event_url": 0,
+   "document_date": 0,
+   "announced_date": 23,
+   "enacted_date": 0,
+   "effective_date": 0,
+   "gazette_publication_date": 0,
+   "public_known_date": 0,
+   "public_date_basis": 0,
+   "date_evidence_sha256": 0,
+   "effective_evidence_sha256": 0
+  },
+  "targets": {
+   "source_id": 0,
+   "source_snapshot_sha256": 0,
+   "target_id": 0,
+   "act_code": 0,
+   "event_code": 0,
+   "event_snapshot_sha256": 0,
+   "provision": 0,
+   "vehicle_category": 0,
+   "metric_code": 0,
+   "target_value": 0,
+   "target_unit": 0,
+   "target_text": 0,
+   "period_code": 0,
+   "applies_from_year": 5,
+   "applies_to_year": 23,
+   "wording_valid_from": 0,
+   "wording_valid_to": 14,
+   "wording_ended_known_date": 14,
+   "public_known_date": 0,
+   "quote_original": 0,
+   "condition_note": 7,
+   "quality_flag": 0
+  }
+ },
+ "zeros": 0,
+ "physical_duplicates": {
+  "events": [],
+  "targets": []
+ },
+ "natural_key_duplicates": {
+  "events": [],
+  "targets": []
+ },
+ "semantic_repeats_same_content_other_ids": [
+  [
+   "FCT_e3b95e9a52087564d0da",
+   "FCT_b169ca3907e10c0c74fd"
+  ],
+  [
+   "FCT_04107d9a21a4ac7bd19e",
+   "FCT_398d544362fda3eda3fd"
+  ]
+ ],
+ "wording_vintages_same_key": [
+  {
+   "key": [
+    "CELEX_32009R0443",
+    "Art. 1 (second paragraph)",
+    "M1",
+    "FLEET_AVERAGE",
+    "Y2020"
+   ],
+   "versions": [
+    {
+     "event_code": "CELEX_32009R0443",
+     "target_text": "95 g CO 2 /km",
+     "wording_valid_from": "2009-06-08",
+     "wording_valid_to": "2014-04-07"
+    },
+    {
+     "event_code": "CELEX_32014R0333",
+     "target_text": "95 g CO 2 /km",
+     "wording_valid_from": "2014-04-08",
+     "wording_valid_to": "2019-12-31"
+    }
+   ],
+   "value_changed": false
+  },
+  {
+   "key": [
+    "CELEX_32011R0510",
+    "Art. 1(2)",
+    "N1",
+    "FLEET_AVERAGE",
+    "Y2020"
+   ],
+   "versions": [
+    {
+     "event_code": "CELEX_32011R0510",
+     "target_text": "147 g CO 2 /km",
+     "wording_valid_from": "2011-06-03",
+     "wording_valid_to": "2014-03-22"
+    },
+    {
+     "event_code": "CELEX_32014R0253",
+     "target_text": "147 g CO 2 /km",
+     "wording_valid_from": "2014-03-23",
+     "wording_valid_to": "2019-12-31"
+    }
+   ],
+   "value_changed": false
+  },
+  {
+   "key": [
+    "CELEX_32019R0631",
+    "Art. 1(5)",
+    "M1",
+    "REDUCTION_VS_2021_TARGET",
+    "Y2030"
+   ],
+   "versions": [
+    {
+     "event_code": "CELEX_32019R0631",
+     "target_text": "37,5 %",
+     "wording_valid_from": "2019-05-15",
+     "wording_valid_to": "2023-05-14"
+    },
+    {
+     "event_code": "CELEX_32023R0851",
+     "target_text": "55 %",
+     "wording_valid_from": "2023-05-15",
+     "wording_valid_to": ""
+    }
+   ],
+   "value_changed": true
+  },
+  {
+   "key": [
+    "CELEX_32019R0631",
+    "Art. 1(5)",
+    "N1",
+    "REDUCTION_VS_2021_TARGET",
+    "Y2030"
+   ],
+   "versions": [
+    {
+     "event_code": "CELEX_32019R0631",
+     "target_text": "31 %",
+     "wording_valid_from": "2019-05-15",
+     "wording_valid_to": "2023-05-14"
+    },
+    {
+     "event_code": "CELEX_32023R0851",
+     "target_text": "50 %",
+     "wording_valid_from": "2023-05-15",
+     "wording_valid_to": ""
+    }
+   ],
+   "value_changed": true
+  },
+  {
+   "key": [
+    "CELEX_32019R0631",
+    "Art. 1(6)",
+    "M1",
+    "ZLEV_BENCHMARK_SHARE",
+    "Y2025"
+   ],
+   "versions": [
+    {
+     "event_code": "CELEX_32019R0631",
+     "target_text": "15 %",
+     "wording_valid_from": "2019-05-15",
+     "wording_valid_to": "2023-05-14"
+    },
+    {
+     "event_code": "CELEX_32023R0851",
+     "target_text": "25 %",
+     "wording_valid_from": "2023-05-15",
+     "wording_valid_to": ""
+    }
+   ],
+   "value_changed": true
+  },
+  {
+   "key": [
+    "CELEX_32019R0631",
+    "Art. 1(6)",
+    "N1",
+    "ZLEV_BENCHMARK_SHARE",
+    "Y2025"
+   ],
+   "versions": [
+    {
+     "event_code": "CELEX_32019R0631",
+     "target_text": "15 %",
+     "wording_valid_from": "2019-05-15",
+     "wording_valid_to": "2023-05-14"
+    },
+    {
+     "event_code": "CELEX_32023R0851",
+     "target_text": "17 %",
+     "wording_valid_from": "2023-05-15",
+     "wording_valid_to": ""
+    }
+   ],
+   "value_changed": true
+  }
+ ],
+ "same_figure_in_several_acts": [
+  {
+   "key": [
+    "M1",
+    "95",
+    "g CO2/km",
+    "Y2020"
+   ],
+   "acts": [
+    "CELEX_32009R0443",
+    "CELEX_32019R0631"
+   ]
+  },
+  {
+   "key": [
+    "N1",
+    "147",
+    "g CO2/km",
+    "Y2020"
+   ],
+   "acts": [
+    "CELEX_32011R0510",
+    "CELEX_32019R0631"
+   ]
+  }
+ ],
+ "arithmetic_and_date_checks": {
+  "checked": 50,
+  "passed": 50
+ },
+ "corrections_json": "[]",
+ "ledger_status": {
+  "EUC-001": "Open: NULL, never imputed",
+  "EUC-002": "Resolved in migration 061: `wording_ended_known_date` (= 2023-04-25, OJ publication of 2023/851) hides them from that date; S08 check `deleted_zlev_2030_benchmarks_dropped_when_2023_851_published` passes",
+  "EUC-003": "Scope limit",
+  "EUC-004": "Scope limit: values kept as printed (%)",
+  "EUC-005": "Excluded; candidate separate dataset",
+  "EUC-006": "Scope limit; no rows fabricated",
+  "EUC-008": "Accepted: cross-folder evidence; re-fetch in a later snapshot",
+  "EUC-007": "Re-run acquisition to detect later adopted acts; proposals are not acts"
+ },
+ "gaps": {
+  "EUC-001": {
+   "announced_date_null": 23,
+   "events": 23,
+   "by_event_type": {
+    "eu_regulation": 7,
+    "eu_delegated_act": 15,
+    "eu_commission_regulation": 1
+   },
+   "note": "Proposal dates exist only for acts adopted by Parliament and Council (ordinary legislative procedure); Commission delegated/own regulations are adopted directly (signature date already stored)."
+  },
+  "EUC-003": {
+   "provisions_not_normalized": [
+    "443/2009 Art. 4 phase-in",
+    "443/2009 Art. 5 super-credits",
+    "443/2009 Art. 9 tiered premium 2012-2018",
+    "510/2011 Art. 4 phase-in",
+    "510/2011 Art. 5 super-credits",
+    "510/2011 Art. 9 tiered premium 2014-2018",
+    "333/2014 Art. 5a super-credits 2020-2022",
+    "2019/631 Art. 5 super-credits",
+    "Annex I formulas",
+    "eco-innovation caps",
+    "derogations"
+   ],
+   "raw_already_holds_texts": true
+  },
+  "EUC-004": {
+   "rows_in_percent_of_2021_target": 8,
+   "absolute_g_co2_km_2025_2030_2035": 0
+  },
+  "EUC-006": {
+   "first_event": "2009-04-23",
+   "years_1970_to_2008_without_rows": 39
+  },
+  "EUC-007": {
+   "latest_act_signed": "2025-06-17",
+   "latest_publication": "2025-06-19",
+   "amender_query_retrieved": "2026-12-02T15:08:07Z",
+   "days_since_query_on_baseline_date": 1
+  },
+  "EUC-008": {
+   "legal_notice_snapshot_is_bot_check": true
+  },
+  "logs_not_in_git": [
+   "processed/S07_S08_SQL_RUN.log",
+   "processed/S07_S08_SQL_RUN_v2.log"
+  ],
+  "working_tree_byte_form": [
+   "CERTIFICATION.md",
+   "DISCREPANCIES.md",
+   "README.md",
+   "corrections.json",
+   "acquire_eu_co2_standards.py",
+   "normalize_eu_co2_standards.py",
+   "test_eu_co2_standards.py",
+   "load_eu_co2_standards_sqlserver.sql",
+   "validate_eu_co2_standards_s08.sql",
+   "run_sql_validation.sh",
+   "processed/eu_co2_events.csv",
+   "processed/eu_co2_fleet_targets.csv",
+   "processed/act_inventory.csv",
+   "processed/S04_PROFILE.md",
+   "processed/S05_QA_REPORT.md"
+  ]
+ }
+}

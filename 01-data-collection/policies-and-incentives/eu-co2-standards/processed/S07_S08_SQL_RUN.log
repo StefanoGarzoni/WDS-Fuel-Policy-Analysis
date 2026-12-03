@@ -1,0 +1,185 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+##### STAGE A: this source alone
+=== pass 1: schema + load
+--- 001_provenance
+--- 049_policy_events
+--- 060_fleet_co2_targets
+--- load_eu_co2_standards_sqlserver
+LOADED events=23 targets=27
+=== pass 2: schema + load
+--- 001_provenance
+--- 049_policy_events
+--- 060_fleet_co2_targets
+--- load_eu_co2_standards_sqlserver
+LOADED events=23 targets=27
+=== S08 checks (stage A)
+check_name result
+---------- ------
+asof_join_other_source_events_no_fanout PASS
+car_2030_reduction_37_5_until_2023_851_published_then_55 PASS
+car_95g_wording_switches_to_333_2014_on_publication PASS
+deleted_zlev_2030_benchmarks_dropped_when_2023_851_published PASS
+ended_wordings_end_on_publication_of_a_loaded_act PASS
+event_dates_ordered_announced_null PASS
+every_target_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2009-06-04 PASS
+known_rows_at_2009-06-05 PASS
+known_rows_at_2011-05-31 PASS
+known_rows_at_2019-04-24 PASS
+known_rows_at_2019-04-25 PASS
+known_rows_at_2023-04-24 PASS
+known_rows_at_2023-04-25 PASS
+known_rows_at_2025-06-18 PASS
+known_rows_at_2025-06-19 PASS
+known_rows_at_2026-12-02 PASS
+latest_view_one_row_per_open_target_key PASS
+no_target_attached_to_another_source_event PASS
+no_target_year_before_the_setting_act_year PASS
+repealed_443_510_wordings_dropped_when_2019_631_published PASS
+repealed_regulations_end_2019_12_31 PASS
+row_counts PASS
+shared_celex_codes_have_equal_dates_across_sources PASS
+wording_intervals_do_not_overlap PASS
+wording_starts_at_entry_into_force_and_known_at_publication PASS
+vehicle_category metric_code rows_loaded first_published last_published
+---------------- ----------- ----------- --------------- --------------
+M1 COMPLIANCE_AVERAGING_PERIOD 1 2025-06-19 2025-06-19
+M1 EXCESS_EMISSIONS_PREMIUM 1 2019-04-25 2019-04-25
+M1 FLEET_AVERAGE 3 2009-06-05 2014-04-05
+M1 FLEET_OBJECTIVE 1 2009-06-05 2009-06-05
+M1 FLEET_WIDE_TARGET 1 2019-04-25 2019-04-25
+M1 REDUCTION_VS_2021_TARGET 4 2019-04-25 2023-04-25
+M1 ZLEV_BENCHMARK_SHARE 3 2019-04-25 2023-04-25
+N1 COMPLIANCE_AVERAGING_PERIOD 1 2025-06-19 2025-06-19
+N1 EXCESS_EMISSIONS_PREMIUM 1 2019-04-25 2019-04-25
+N1 FLEET_AVERAGE 3 2011-05-31 2014-03-20
+N1 FLEET_WIDE_TARGET 1 2019-04-25 2019-04-25
+N1 REDUCTION_VS_2021_TARGET 4 2019-04-25 2023-04-25
+N1 ZLEV_BENCHMARK_SHARE 3 2019-04-25 2023-04-25
+source_id events_joined_asof event_target_pairs
+--------- ------------------ ------------------
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS 23
+S08 checks passed: 28
+##### STAGE B: shared wds.policy_events with the other certified policy sources
+=== pass 1: schema + loads
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 053_vehicle_regulation_obligations
+--- 055_charging_obligations
+--- 060_fleet_co2_targets
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_environmental_regulations_sqlserver
+LOADED events=35 obligations=65
+--- load_afir_charging_mandates_sqlserver
+LOADED events=17 obligations=87
+--- load_eu_co2_standards_sqlserver
+LOADED events=23 targets=27
+=== pass 2: schema + loads
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 053_vehicle_regulation_obligations
+--- 055_charging_obligations
+--- 060_fleet_co2_targets
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_environmental_regulations_sqlserver
+LOADED events=35 obligations=65
+--- load_afir_charging_mandates_sqlserver
+LOADED events=17 obligations=87
+--- load_eu_co2_standards_sqlserver
+LOADED events=23 targets=27
+=== S08 checks (stage B)
+check_name result
+---------- ------
+asof_join_other_source_events_no_fanout PASS
+car_2030_reduction_37_5_until_2023_851_published_then_55 PASS
+car_95g_wording_switches_to_333_2014_on_publication PASS
+deleted_zlev_2030_benchmarks_dropped_when_2023_851_published PASS
+ended_wordings_end_on_publication_of_a_loaded_act PASS
+event_dates_ordered_announced_null PASS
+every_target_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2009-06-04 PASS
+known_rows_at_2009-06-05 PASS
+known_rows_at_2011-05-31 PASS
+known_rows_at_2019-04-24 PASS
+known_rows_at_2019-04-25 PASS
+known_rows_at_2023-04-24 PASS
+known_rows_at_2023-04-25 PASS
+known_rows_at_2025-06-18 PASS
+known_rows_at_2025-06-19 PASS
+known_rows_at_2026-12-02 PASS
+latest_view_one_row_per_open_target_key PASS
+no_target_attached_to_another_source_event PASS
+no_target_year_before_the_setting_act_year PASS
+repealed_443_510_wordings_dropped_when_2019_631_published PASS
+repealed_regulations_end_2019_12_31 PASS
+row_counts PASS
+shared_celex_codes_have_equal_dates_across_sources PASS
+wording_intervals_do_not_overlap PASS
+wording_starts_at_entry_into_force_and_known_at_publication PASS
+vehicle_category metric_code rows_loaded first_published last_published
+---------------- ----------- ----------- --------------- --------------
+M1 COMPLIANCE_AVERAGING_PERIOD 1 2025-06-19 2025-06-19
+M1 EXCESS_EMISSIONS_PREMIUM 1 2019-04-25 2019-04-25
+M1 FLEET_AVERAGE 3 2009-06-05 2014-04-05
+M1 FLEET_OBJECTIVE 1 2009-06-05 2009-06-05
+M1 FLEET_WIDE_TARGET 1 2019-04-25 2019-04-25
+M1 REDUCTION_VS_2021_TARGET 4 2019-04-25 2023-04-25
+M1 ZLEV_BENCHMARK_SHARE 3 2019-04-25 2023-04-25
+N1 COMPLIANCE_AVERAGING_PERIOD 1 2025-06-19 2025-06-19
+N1 EXCESS_EMISSIONS_PREMIUM 1 2019-04-25 2019-04-25
+N1 FLEET_AVERAGE 3 2011-05-31 2014-03-20
+N1 FLEET_WIDE_TARGET 1 2019-04-25 2019-04-25
+N1 REDUCTION_VS_2021_TARGET 4 2019-04-25 2023-04-25
+N1 ZLEV_BENCHMARK_SHARE 3 2019-04-25 2023-04-25
+source_id events_joined_asof event_target_pairs
+--------- ------------------ ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17 162
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 24 275
+POLICIES_AND_INCENTIVES__EV_INCENTIVES 28 326
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 35
+POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS 23
+POLICIES_AND_INCENTIVES__EV_INCENTIVES 28
+S08 checks passed: 28
+##### NEGATIVE CHECKS
+=== negative check 1: an altered stored value must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+rows_after_rollback
+-------------------
+27
+=== negative check 2: a non-positive target must violate the constraint
+PASS: non-positive target rejected
+=== negative check 3: a period code that disagrees with the year must violate the constraint
+PASS: inconsistent period rejected
+=== negative check 4: a target without its setting event must violate the foreign key
+PASS: unknown event rejected
+ALL CHECKS PASSED

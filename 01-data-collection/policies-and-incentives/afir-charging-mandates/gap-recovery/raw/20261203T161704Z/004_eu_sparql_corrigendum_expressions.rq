@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?lang ?title ?mtype WHERE { ?w cdm:resource_legal_id_celex "32023R1804R(01)"^^<http://www.w3.org/2001/XMLSchema#string> . ?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language ?lang . OPTIONAL { ?e cdm:expression_title ?title } OPTIONAL { ?m cdm:manifestation_manifests_expression ?e ; cdm:manifestation_type ?mtype } } ORDER BY ?mtype

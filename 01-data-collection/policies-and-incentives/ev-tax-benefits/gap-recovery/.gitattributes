@@ -1,0 +1,6 @@
+# Hashed and byte-compared files keep their exact bytes on every OS (DISC-EVT-008); the shell script must not get CRLF.
+processed/* -text
+*.json -text
+*.py -text
+*.sql -text
+*.sh text eol=lf

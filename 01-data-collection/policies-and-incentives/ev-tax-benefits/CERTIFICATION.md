@@ -79,3 +79,5 @@ Any of the following:
 - a decision on DISC-EVT-001.
 
 **Migration renumbering (2026-12-02):** the migrations were renumbered before the first push because `origin/main` had meanwhile taken 056/057 (electricity): 056_policy_benefits → 058, 058_policy_benefits_validity_basis → 060. Only file names and number references changed; no table, column, constraint or data change. Tests and `run_sql_validation.sh` were re-run after renaming with identical results ([log](processed/S07_S08_SQL_RUN_v3.log)); earlier logs keep the old numbers.
+
+**Post-S09 recovery note (2026-12-03):** additive certificate [`ev-tax-benefits-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) (Campania, 2 rows, 2 events; 9 unapplied date fills for the Piemonte events); this v2 certificate and its files are unchanged.

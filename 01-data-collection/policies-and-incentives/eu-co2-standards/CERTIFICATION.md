@@ -44,3 +44,5 @@
 - SQL executed only in a disposable container; **no persistent database deployment is implied**.
 
 **Migration renumbering (2026-12-02):** the migrations were renumbered before the first push because `origin/main` had meanwhile taken 056/057 (electricity): 060_fleet_co2_targets → 061. Only file names and number references changed; no table, column, constraint or data change. Tests and `run_sql_validation.sh` were re-run after renaming with identical results ([log](processed/S07_S08_SQL_RUN_v2.log)); earlier logs keep the old numbers.
+
+**Post-S09 note (2026-12-03):** additive certificate `eu-co2-standards-GR1` for 10 events and 28 target rows under a companion source, without changing this scope: [gap-recovery/CERTIFICATION_GAP_RECOVERY.md](gap-recovery/CERTIFICATION_GAP_RECOVERY.md).

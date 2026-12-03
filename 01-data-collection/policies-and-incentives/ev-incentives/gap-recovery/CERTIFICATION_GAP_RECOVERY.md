@@ -48,7 +48,7 @@ EVI-011 (rental clause), EVI-013, EVI-014, EVI-015 (date conflicts of 2020-2021)
 - SQL Server 2025, not 2022. The additive source ID is a companion of `ev-incentives` created only because the v1 loader and S08 script assert exact counts per ID.
 - Gazette reuse terms are not verified; Normattiva pages are non-authentic and support in-force dates only (art. 17-decies version 2, 1 January 2013).
 - `enacted_date` equals the document date printed in each act's heading; this is the promulgation date of a law, the date of emanation of a decree-law and the signature date of a decree. `announced_date` is empty everywhere.
-- Artifacts are not committed. Any change to a file below, or a new vintage, requires a new version.
+- Artifacts were not committed at certification; they are now committed (bcd0573). Any change to a file below, or a new vintage, requires a new version.
 
 ## Version fingerprints
 

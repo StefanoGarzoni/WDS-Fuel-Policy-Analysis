@@ -50,7 +50,7 @@ No loaded row is excluded. Rows with no date or no numeric target carry flags (`
 - Extraction and this review were done by the same AI agent. **No independent human review was performed.** In particular, the assignment of lead-in sentences (deadline, distance) to sub-points of AFIR Art. 3 and 4 should be spot-checked, as should the choice of Italian provisions.
 - Open discrepancies: AFIR-003, AFIR-005, AFIR-006, AFIR-IT-001 to AFIR-IT-004, AFIR-IT-006 ([register](DISCREPANCIES.md)).
 - The SQL run used the loaders of the other policy sources as present in the working tree on 2026-12-01; their counts were not asserted.
-- Artifacts were not committed at certification. The [storage contract](../../README.md#large-immutable-source-archives) is met only once the bytes are pushed unchanged.
+- Artifacts were not committed at certification. They were committed later in `bcd0573` (2026-12-02), which is on `origin/main`. `raw/` and `processed/` are unchanged since that commit, and on 2026-12-03 all 134 raw files matched their manifest SHA-256 and every fingerprint below matched, so the [storage contract](../../README.md#large-immutable-source-archives) is met for this version.
 - Any change to the files below, a new source vintage, or a change in the law requires a new version and recertification.
 
 ## Version fingerprints

@@ -1,0 +1,71 @@
+# P02 discovery log (2026-12-03, UTC). Endpoint SPARQL = http://publications.europa.eu/webapi/rdf/sparql (POST, Accept text/csv); GET = http://publications.europa.eu/resource/celex/<CELEX> with the Accept header shown. User agent research-data-collector. Discovery copies were kept outside the repository; the values used are re-acquired in P04 and hashed in gap-recovery/raw/.
+2026-12-03T16:11:12Z amenders_now HTTP 200 21 lines
+2026-12-03T16:11:13Z precursors HTTP 200 5 lines
+2026-12-03T16:11:19Z links631 HTTP 200 77 lines
+2026-12-03T16:11:21Z dossier631 HTTP 200 9 lines
+2026-12-03T16:11:27Z proposals HTTP 200 8 lines
+2026-12-03T16:11:29Z proposals_to_amend HTTP 200 8 lines
+2026-12-03T16:11:57Z based_on_631 HTTP 200 40 lines
+2026-12-03T16:12:03Z GET celex/32023D1623 HTTP 200 609123 bytes
+2026-12-03T16:12:05Z GET celex/32024D0865 HTTP 200 587299 bytes
+2026-12-03T16:12:15Z GET celex/32022D2087 HTTP 200 778963 bytes
+2026-12-03T16:12:16Z GET celex/32024D3098 HTTP 200 616082 bytes
+2026-12-03T16:12:18Z GET celex/32026D1907 HTTP 200 700078 bytes
+2026-12-03T16:12:26Z GET celex/31999H0125 xhtml HTTP 404  214 bytes
+2026-12-03T16:12:28Z GET celex/32000H0303 xhtml HTTP 404  214 bytes
+2026-12-03T16:12:30Z GET celex/32000H0304 xhtml HTTP 404  214 bytes
+2026-12-03T16:12:32Z GET celex/32000D1753 xhtml HTTP 404  214 bytes
+2026-12-03T16:12:34Z GET celex/52017PC0676 xhtml HTTP 300 application/xhtml+xml;charset=UTF-8 1193 bytes
+2026-12-03T16:12:35Z GET celex/52025PC0995 xhtml HTTP 404  214 bytes
+2026-12-03T16:12:37Z GET celex/52007PC0856 xhtml HTTP 404  214 bytes
+2026-12-03T16:12:44Z GET celex/31999H0125 text/html HTTP 200 text/html;charset=UTF-8 7230 bytes
+2026-12-03T16:12:46Z GET celex/31999H0125 application/pdf HTTP 200 application/pdf;charset=UTF-8 33105 bytes
+2026-12-03T16:12:48Z GET celex/32000H0303 text/html HTTP 200 text/html;charset=UTF-8 7475 bytes
+2026-12-03T16:12:50Z GET celex/32000H0303 application/pdf HTTP 200 application/pdf;charset=UTF-8 97614 bytes
+2026-12-03T16:12:53Z GET celex/32000H0304 text/html HTTP 200 text/html;charset=UTF-8 7467 bytes
+2026-12-03T16:12:55Z GET celex/32000H0304 application/pdf HTTP 200 application/pdf;charset=UTF-8 97627 bytes
+2026-12-03T16:12:58Z GET celex/32000D1753 text/html HTTP 200 text/html;charset=UTF-8 30412 bytes
+2026-12-03T16:13:00Z GET celex/32000D1753 application/pdf HTTP 200 application/pdf;charset=UTF-8 201127 bytes
+2026-12-03T16:13:03Z GET celex/52025PC0995 text/html HTTP 300 application/xhtml+xml;charset=UTF-8 1364 bytes
+2026-12-03T16:13:05Z GET celex/52025PC0995 application/pdf HTTP 300 application/xhtml+xml;charset=UTF-8 1358 bytes
+2026-12-03T16:13:07Z GET celex/52007PC0856 text/html HTTP 200 text/html;charset=UTF-8 84979 bytes
+2026-12-03T16:13:09Z GET celex/52007PC0856 application/pdf HTTP 200 application/pdf;charset=UTF-8 292442 bytes
+## query amenders_now
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?base ?amender ?d WHERE { VALUES ?base {"32009R0443"^^<http://www.w3.org/2001/XMLSchema#string> "32011R0510"^^<http://www.w3.org/2001/XMLSchema#string> "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?base . ?a cdm:resource_legal_amends_resource_legal ?w ; cdm:resource_legal_id_celex ?amender . OPTIONAL {?a cdm:work_date_document ?d} } ORDER BY ?base ?d
+## query precursors
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?celex ?d ?t WHERE { VALUES ?celex {"31999H0125"^^<http://www.w3.org/2001/XMLSchema#string> "32000H0303"^^<http://www.w3.org/2001/XMLSchema#string> "32000H0304"^^<http://www.w3.org/2001/XMLSchema#string> "32000D1753"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?celex . OPTIONAL {?w cdm:work_date_document ?d} }
+## query links631
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?p ?dir ?c WHERE { ?w cdm:resource_legal_id_celex "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string> . { ?w ?p ?o . ?o cdm:resource_legal_id_celex ?c . BIND("out" AS ?dir) } UNION { ?o ?p ?w . ?o cdm:resource_legal_id_celex ?c . BIND("in" AS ?dir) } FILTER(STRSTARTS(STR(?c),"5")) }
+## query dossier631
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?d ?p ?x WHERE { ?w cdm:resource_legal_id_celex "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string> . ?d ?p ?w . ?d a cdm:dossier . } LIMIT 20
+## query proposals
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?act ?prop ?d WHERE { VALUES ?act {"32009R0443"^^<http://www.w3.org/2001/XMLSchema#string> "32011R0510"^^<http://www.w3.org/2001/XMLSchema#string> "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string> "32014R0253"^^<http://www.w3.org/2001/XMLSchema#string> "32014R0333"^^<http://www.w3.org/2001/XMLSchema#string> "32023R0851"^^<http://www.w3.org/2001/XMLSchema#string> "32025R1214"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?act ; cdm:resource_legal_adopts_resource_legal ?p . ?p cdm:resource_legal_id_celex ?prop . OPTIONAL {?p cdm:work_date_document ?d} } ORDER BY ?act
+## query proposals_to_amend
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?base ?prop ?d WHERE { VALUES ?base {"32009R0443"^^<http://www.w3.org/2001/XMLSchema#string> "32011R0510"^^<http://www.w3.org/2001/XMLSchema#string> "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?base . ?p cdm:resource_legal_proposes_to_amend_resource_legal ?w ; cdm:resource_legal_id_celex ?prop . OPTIONAL {?p cdm:work_date_document ?d} } ORDER BY ?base ?d
+## query based_on_631
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?c ?d ?t WHERE { ?b cdm:resource_legal_id_celex "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string> . ?w cdm:resource_legal_based_on_resource_legal ?b ; cdm:resource_legal_id_celex ?c . OPTIONAL {?w cdm:work_date_document ?d} OPTIONAL {?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?t} FILTER(STRSTARTS(STR(?c),"3")) } ORDER BY ?d
+## result proposals
+"act","prop","d"
+"32009R0443","52007PC0856",2007-12-19
+"32011R0510","52009PC0593",2009-09-30
+"32014R0253","52012PC0394",2012-07-11
+"32014R0333","52012PC0393",2012-07-11
+"32019R0631","52017PC0676",2017-11-08
+"32023R0851","52021PC0556",2021-07-14
+"32025R1214","52025PC0136",2025-04-01
+## result proposals_to_amend
+"base","prop","d"
+"32009R0443","52012PC0393",2012-07-11
+"32009R0443","52017PC0676",2017-11-08
+"32011R0510","52012PC0394",2012-07-11
+"32011R0510","52017PC0676",2017-11-08
+"32019R0631","52021PC0556",2021-07-14
+"32019R0631","52025PC0136",2025-04-01
+"32019R0631","52025PC0995",2025-12-16

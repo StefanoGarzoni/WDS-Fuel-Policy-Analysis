@@ -1,0 +1,22 @@
+{
+  "command": "python -I gap-recovery/test_gap_recovery.py -v",
+  "tests_run": 10,
+  "passed": [
+    "__main__.Certified.test_v2_files_unchanged",
+    "__main__.Outputs.test_counts_keys_and_lineage",
+    "__main__.Outputs.test_mutation_is_detected",
+    "__main__.Outputs.test_outputs_are_reproducible",
+    "__main__.Resolutions.test_fills_are_exact_key_and_quoted",
+    "__main__.Snapshot.test_manifest_hashes_sizes_and_blocks",
+    "__main__.Values.test_campania_chain_is_contiguous_and_evidenced",
+    "__main__.Values.test_event_dates_ordered_and_in_range",
+    "__main__.Values.test_every_text_part_is_in_its_snapshot",
+    "__main__.Values.test_typed_values_are_stated"
+  ],
+  "failed": [],
+  "row_counts": {
+    "gr_policy_benefits": 2,
+    "gr_policy_events": 2,
+    "gr_date_resolutions": 9
+  }
+}

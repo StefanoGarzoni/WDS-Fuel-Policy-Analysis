@@ -59,6 +59,18 @@ Uptake (reservations, used and remaining budget) belongs to [ecobonus-bookings](
 | [Normattiva](https://www.normattiva.it/) | Primary laws | Consolidated texts, declared non-authentic | [Notice](https://www.normattiva.it/staticPage/legal): reuse citing source and non-authentic nature | Article-version pages by HTTP in one session; `robots.txt` allows act pages | Selected for amendment history only |
 | Press releases | Context only | Ministry statements | As MIMIT | HTTP download | Evidence only, never the source of a legal value |
 
+### Gap search for 1970-2006 and 2016-2018 (S02, 2026-12-03)
+
+A bounded, read-only search; nothing was downloaded into `raw/`. All pages were read on 2026-12-03. Decisions per source are in [gap-recovery/README.md](gap-recovery/README.md#d-source-assessment-for-1970-2006-and-2016-2018-s02-2026-12-03).
+
+| Source | Use | Authority and coverage seen | Reuse terms seen | Method | Decision |
+| --- | --- | --- | --- | --- | --- |
+| [Gazzetta Ufficiale home](https://www.gazzettaufficiale.it/home) | Reuse terms of the Gazette | Official gazette | The home page body reads "La riproduzione dei testi forniti nel formato elettronico è consentita purché venga menzionata la fonte", with the non-authentic, free nature indicated; "l'unico testo definitivo è quello pubblicato sulla Gazzetta Ufficiale a mezzo stampa". No separate legal-notes page is linked in the footer | HTTP read | Terms **seen** (2026-12-03): reproduction allowed with source citation |
+| DM Ambiente 27 marzo 1998 "Mobilità sostenibile nelle aree urbane", GU n. 179 of 3 August 1998 | Candidate pre-2007 national measure: art. 6 earmarks "9 miliardi di lire per l'acquisto da parte di cittadini di veicoli elettrici su due ruote" and 5 billion lire for the extra cost of electric, natural-gas or LPG fleet vehicles | Read only in a secondary copy ([University of Pavia](https://web.unipv.it/mobilita/950003947decreto_27_marzo)); the Gazette issue is not acquired | As Gazette once acquired | Gazette PDF of GU n. 179/1998 | Candidate; acquisition needs a separate approved S03 step |
+| [Alternative Fuels Observatory, Italy incentives](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/incentives-legislations) | Context for 2016-2018 | European Commission observatory; the visible timeline starts with the 2019 Ecobonus | Not assessed | HTTP read | Context only: no national purchase grant listed before 2019, which is not proof that none existed |
+| [Commission competition case search](https://competition-cases.ec.europa.eu/search) | State aid decision for c. 79-bis of L 178/2020 (EVI-022) | Official Commission register of State aid cases | Not assessed | Interactive search; the page did not render for the automated reader | Selected as the source of record for EVI-022; search not yet executed |
+| [Registro Nazionale Aiuti (RNA)](https://www.incentivitalia.gov.it/rna) | Italian register of authorised aid measures, cross-check for EVI-022 | MIMIT; its transparency section is public without login | Open-data section states some datasets have no reuse restriction; exact terms not read | Public transparency search | Selected as the secondary check for EVI-022; search not yet executed |
+
 ## Acquisition (S03)
 
 - 2026-11-29: landing page, [first manifest](raw/SNAPSHOT_MANIFEST.csv).

@@ -103,3 +103,16 @@ No correction to `corrections.json` is proposed: none of these needs a value ove
 - Relations table lets forecasts at date t use only acts published on or before t (RQ4): use OJ publication date as publication time and retrieval time `2026-12-01` as separate columns.
 - Directive 2014/94 obligations use "appropriate number" wording with no numeric target; they must be stored as qualitative obligations with the original text, target value null.
 - Source catalog and ER: source_id `POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES` already exists; no database file was changed in this step.
+
+## Coverage follow-up (S02, 2026-12-03)
+
+**Status: drafted by an AI agent on 2026-12-03 after a step approval relayed by the coordinating agent; not reviewed by the dataset owner.** Assessment only: nothing was written to `raw/`; probe results were kept outside the repository.
+
+| Route (URL, retrieval UTC) | What was seen | Decision |
+| --- | --- | --- |
+| Cellar SPARQL `http://publications.europa.eu/webapi/rdf/sparql`, works related to `32023R1804` by `amends`, `based_on`, `corrects`, `implements`, `repeals` or `cites` (2026-12-03T10:45:31Z) | 83 rows. Amending or based-on acts: only 32025R0645, 32025R0655, 32025R0656, 32025R0671 (all already acquired). **New: corrigendum `32023R1804R(01)` (2023-11-29), not in the inventory.** Citing legal acts not in the inventory: 32023R1805, 32023L2413, 32023R2405, 32023L2661, 32024L1275, 32024R1610, 32024R1679, 32024R1866, 32024R2754, 32025R1914, 32025L2482; plus C-series notices, staff working documents (5xxxx) and one Advocate General opinion | **Selected as the systematic enumeration route.** S03 acquires the corrigendum and the citing acts; S04 decides, per act, whether it sets a charging obligation (most cite AFIR only for definitions) and records exclusions with a reason |
+| Same endpoint, consolidated versions `02023R1804*`, `02014L0094*` (2026-12-03T10:45:37Z) | Same six versions as on 2026-12-01; none newer than 02023R1804-20260108 | No new consolidated text to acquire |
+| `http://publications.europa.eu/resource/celex/02023R1804-20230922` and `.../02014L0094-20141117` (2026-12-03) | HTTP 404 again | AFIR-003 stays open |
+| EUR-Lex web service page `https://eur-lex.europa.eu/content/help/data-reuse/webservice.html` (2026-12-03T10:47:12Z) | HTTP 202 with an empty body for the automated client | Not assessed; no other client tried. The EUR-Lex expert search is not needed while Cellar SPARQL answers |
+
+Limits: SPARQL relations depend on Publications Office metadata. Acts that touch charging infrastructure without citing AFIR (for example Commission implementing decisions or standardisation requests) are found only if they cite it. Completeness is still **not claimed**. The earliest EU act remains Directive 2014/94/EU; no earlier act surfaced.

@@ -67,6 +67,14 @@ They refine the project question "How do fiscal and EV policies relate to prices
 
 **Blocks and unproven items:** two EU consolidated versions (02023R1804-20230922, 02014L0094-20141117) return HTTP 404, and a retry on 2026-12-01 as a new snapshot returned 404 again ([AFIR-003](DISCREPANCIES.md)); Gazzetta Ufficiale not acquired; PNIRE DPCM texts of 2014 and 2016 not acquired ([AFIR-IT-002](DISCREPANCIES.md)); no Italian act implementing Regulation (EU) 2023/1804 was found, which is **not proven** ([AFIR-IT-003](DISCREPANCIES.md)).
 
+**Coverage follow-up (S02, 2026-12-03; not reviewed by the owner).** Assessment only, nothing added to `raw/`; details, URLs and retrieval times in the [EU](S02_EU_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03) and [Italy](S02_IT_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03) notes.
+
+- **Enumeration routes selected:** Cellar SPARQL relations for EU acts; the Normattiva Open Data API (`dati.normattiva.it`, CC BY 4.0 from 2026-01-01, synchronous endpoints only) for Italy. EUR-Lex web service not assessed (HTTP 202, empty body).
+- **EU candidates for S03:** the AFIR corrigendum `32023R1804R(01)` and 11 legal acts that cite AFIR; no new amending act or consolidated version after 2026-01-08.
+- **Italian candidates for S03:** articles mentioning "2023/1804" in D.Lgs. 5/2026, D.Lgs. 199/2021 (current text) and D.Lgs. 187/2025 (preamble), screened for charging obligations; D.Lgs. 10/2026 and 81/2025 (tax) to be excluded unless they state one. The absence of an implementing act is still unproven.
+- **D.Lgs. 257/2016:** Normattiva still shows its last update as 11/12/2021, so no later version is to be acquired. S03 confirms this with the update search.
+- **Gazzetta Ufficiale:** the legal notice was rejected again on 2026-12-03 ("Request Rejected"); the source stays blocked and no bypass was tried. The open-data host also rejected a `robots.txt` request, so S03 must stop at the first rejection.
+
 ## Acquisition (S03, 2026-12-01)
 
 Immutable snapshots under `raw/`, each with a manifest (`snapshot_file, source_url, kind, linked_from, retrieved_at_utc, sha256, bytes, content_type, status`). Retrieval time is taken immediately before each request.
@@ -87,8 +95,9 @@ Reproduction: [acquire_afir_charging_mandates.py](acquire_afir_charging_mandates
 | [README.md](README.md) | Requirements, source assessment, acquisition, pipeline and navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, evidence and decisions (no source corrections) |
 | [CERTIFICATION.md](CERTIFICATION.md) | S09 certificate for the defined scope, limits and SHA-256 fingerprints |
+| [gap-recovery/](gap-recovery/README.md) | Post-S09 P01-P07 workspace: additive snapshots, companion rows, P06 SQL log and [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 | [S02_EU_SOURCE_ASSESSMENT.md](S02_EU_SOURCE_ASSESSMENT.md), [S02_IT_SOURCE_ASSESSMENT.md](S02_IT_SOURCE_ASSESSMENT.md) | Source assessments |
-| `raw/` | 4 immutable snapshot folders (134 files) and 5 manifests, including the retry that stored nothing |
+| `raw/` | 3 immutable snapshot folders (134 files) and 4 manifests; the fourth manifest records the retry, which stored no file and has no folder |
 | [acquire_afir_charging_mandates.py](acquire_afir_charging_mandates.py) | Acquisition and offline `verify` of manifests and request URLs |
 | [normalize_afir_charging_mandates.py](normalize_afir_charging_mandates.py) | Builds `processed/` and the loader from `raw/` |
 | [test_afir_charging_mandates.py](test_afir_charging_mandates.py) | 16 tests (S05) |
@@ -124,3 +133,5 @@ EU public charging deployment obligations and national implementation. The integ
 ## Status (2026-12-01)
 
 **S09 for the defined scope only** ([CERTIFICATION.md](CERTIFICATION.md)): 17 legal events and 87 obligation rows from the EU texts as adopted and acquired non-authentic Normattiva versions. No independent human review; the owner did not review the S01 text. Open: AFIR-003, AFIR-005, AFIR-006, AFIR-IT-001 to AFIR-IT-004 and AFIR-IT-006 in [DISCREPANCIES.md](DISCREPANCIES.md).
+
+**Post-S09 (2026-12-03): P01-P07 reviewed, additive S09 `afir-charging-mandates-GR1`** ([certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md)): companion source `POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY` adds 1 event and 4 obligation rows from TEN-T Regulation (EU) 2024/1679 (HDV recharging at freight terminals, bus recharging at urban-node hubs, both by 2030-12-31; redefinition of AFIR network references). Real SQL in a disposable SQL Server 2022 container. AFIR-006 is resolved as a condition of use, not in SQL; AFIR-008 is resolved; AFIR-007 is resolved locally. Still open: AFIR-003, -005, -IT-001 to -IT-004, -IT-006, -009 (owner decisions), -010. Filter by `source_id`.

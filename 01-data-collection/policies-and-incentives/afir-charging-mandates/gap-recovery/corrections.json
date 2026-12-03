@@ -1,0 +1,21 @@
+{
+  "corrections": [
+    {
+      "issue": "AFIR-006",
+      "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+      "source_snapshot_sha256": "f209c24cff8eefe115581263938a584bf0ed7375389e3c48ceadf9cef0f67ccd",
+      "key": {
+        "obligation_id": "OBL_2fa424a04e7ee6f39189"
+      },
+      "field": "application_date",
+      "original_value": "",
+      "corrected_value": "2021-11-12",
+      "evidence_sha256": [
+        "f209c24cff8eefe115581263938a584bf0ed7375389e3c48ceadf9cef0f67ccd",
+        "aabad302bc4055a33df3db223c127929b5216a864dff22c3bdfa8cf2368a2559"
+      ],
+      "applied_in_sql": false,
+      "note": "Additive date resolution; the v1 row keeps its stored value"
+    }
+  ]
+}

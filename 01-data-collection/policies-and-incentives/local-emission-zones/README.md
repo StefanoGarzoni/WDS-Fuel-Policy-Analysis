@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **local-emission-zones**
 
-**Stage: S09 · Analysis Ready for a defined subset only** (48 of 67 rule rows, 17 of 23 condition texts, 560 list rows as printed; [certificate](CERTIFICATION.md)). It does **not** include the 2026 annex or say which rules apply today. The data are the Regione Lombardia regional vehicle limitations as written in five Giunta acts (2020, 2023, 2024, 2025 partially, 2026). They are **not** an in-force history, and **no** city ZTL or LEZ is covered (including Milan Area B and Area C), nor any other region. The S04 ER entry and the shared database documents were synchronized on 2026-12-01. Read the [open issues](DISCREPANCIES.md) before use.
+**Stage: S09 · Analysis Ready for a defined subset only** (48 of 67 rule rows, 17 of 23 condition texts, 560 list rows as printed; [certificate](CERTIFICATION.md)). It does **not** include the 2026 annex or say which rules apply today. The data are the Regione Lombardia regional vehicle limitations as written in five Giunta acts (2020, 2023, 2024, 2025 partially, 2026). They are **not** an in-force history, and **no** city ZTL or LEZ is covered (including Milan Area B and Area C), nor any other region. The S04 ER entry and the shared database documents were synchronized on 2026-12-01. Read the [open issues](DISCREPANCIES.md) before use. **Post-S09 (2026-12-03):** P01-P07 reviewed; additive [`local-emission-zones-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) certifies 3 more rows (DGR 4843/2025 Euro 5 calendar; 16 rules and 6 condition texts loaded, not certified) in the [gap-recovery workspace](gap-recovery/README.md). Open: BURL publication dates and acts before 2020 (owner handoff).
 
 ## Source and purpose
 
@@ -13,6 +13,8 @@
 ## Requirements (S01)
 
 **Status: drafted on 2026-12-01 under the dataset owner's blanket authorization to run all stages without per-step approval. The owner has not individually reviewed or confirmed these requirements.** They are derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories); they are requirements, not claims about acquired data.
+
+**Owner scope decision (2026-12-03):** the owner accepted the scope "Lombardy regional acts only". Municipal ZTL/LEZ (including Milan Area B and Area C) and other regions are out of scope for this dataset and are not covered; their absence is not evidence of no restriction. The geography line and RQ1–RQ4 below apply within this scope. The owner did not individually review the rest of the requirements text, which is unchanged.
 
 ### Research questions
 
@@ -69,14 +71,15 @@ National and EU vehicle policy acts belong to [environmental-regulations](../env
 
 - Run 1: 47 files stored, 0 failed, 11 page links excluded as out of scope ([manifest](raw/SNAPSHOT_MANIFEST_20261201T170940Z.csv) with URL, referrer, retrieval time, SHA-256, size and server `Last-Modified`).
 - Run 2: one request for Annex 1 of DGR 4843 failed; nothing stored ([manifest](raw/SNAPSHOT_MANIFEST_20261201T171201Z.csv), LEZ-002).
-- Script: [acquire_local_emission_zones.py](acquire_local_emission_zones.py); each run writes a new folder. The files are local until committed.
+- Script: [acquire_local_emission_zones.py](acquire_local_emission_zones.py); each run writes a new folder. The files are committed (3b5ba97); the pushed state has not been verified (see [certificate](CERTIFICATION.md)).
 
 ## What this directory contains
 
 | File / folder | Contents |
 | --- | --- |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Issues LEZ-001 to LEZ-013; [corrections.json](corrections.json) is empty |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Issues LEZ-001 to LEZ-017; [corrections.json](corrections.json) is empty |
 | [CERTIFICATION.md](CERTIFICATION.md) | S09 version, certified rows, exclusions and limits |
+| [gap-recovery/](gap-recovery/README.md) | Post-S09 P01-P07: baseline, search log, snapshot `20261203T161508Z`, companion rows, SQL gate, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 | `raw/` | Immutable snapshots and manifests (about 50 MB) |
 | `processed/` | [S04 profile](processed/S04_PROFILE.md), [S05 QA](processed/S05_QA_REPORT.md), [S06 notes](processed/S06_NORMALIZATION_NOTES.md), [S07/S08 report](processed/S08_INTEGRATION_VALIDATION.md), three normalized CSV files |
 | [normalize_local_emission_zones.py](normalize_local_emission_zones.py) | Transcription, extraction, CSV and loader generation (needs `pdftotext`) |

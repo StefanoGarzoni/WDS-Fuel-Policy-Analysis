@@ -1,0 +1,104 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== 054 depends only on 001
+--- 001_provenance
+--- 054_access_restrictions
+--- load_local_emission_zones_sqlserver
+access_restrictions inserted=67
+access_restrictions reconciled=67
+access_restriction_conditions inserted=23
+access_restriction_conditions reconciled=23
+access_restriction_zone_municipalities inserted=560
+access_restriction_zone_municipalities reconciled=560
+=== pass 1: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 052_incentive_utilization
+--- 054_access_restrictions
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ecobonus_bookings_sqlserver
+inserted=79
+reconciled=79
+--- load_local_emission_zones_sqlserver
+access_restrictions inserted=67
+access_restrictions reconciled=67
+access_restriction_conditions inserted=23
+access_restriction_conditions reconciled=23
+access_restriction_zone_municipalities inserted=560
+access_restriction_zone_municipalities reconciled=560
+=== pass 2: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 052_incentive_utilization
+--- 054_access_restrictions
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ecobonus_bookings_sqlserver
+inserted=0
+reconciled=79
+--- load_local_emission_zones_sqlserver
+access_restrictions inserted=0
+access_restrictions reconciled=67
+access_restriction_conditions inserted=0
+access_restriction_conditions reconciled=23
+access_restriction_zone_municipalities inserted=0
+access_restriction_zone_municipalities reconciled=560
+=== S08 checks
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name actual expected result
+---------- ------ -------- ------
+rule_rows 67 67 PASS
+condition_rows 23 23 PASS
+zone_rows 560 560 PASS
+rules_DGR_1008_2023 16 16 PASS
+rules_DGR_2634_2024 19 19 PASS
+rules_DGR_3606_2020 12 12 PASS
+rules_DGR_4843_2025 3 3 PASS
+rules_DGR_6846_2026 17 17 PASS
+untrusted_or_disabled_constraints 0 0 PASS
+announced_dates_stored 0 0 PASS
+rules_with_unknown_effective_date 16 16 PASS
+replacement_enacted_before_replaced_act 0 0 PASS
+euro5_schedule_rows 7 7 PASS
+municipality_in_both_zones 0 0 PASS
+known_before_first_retrieval 0 0 PASS
+known_after_retrieval 67 67 PASS
+old_act_not_backdated_to_enactment 0 0 PASS
+ecobonus_lombardy_rows_present 1 1 PASS
+region_join_no_fanout 3 3 PASS
+naive_join_fans_out_by_67 201 201 PASS
+no_rules_leak_into_earlier_booking_snapshot 0 0 PASS
+bad_updates_rejected 4 4 PASS
+certified_rules 48 48 PASS
+certified_conditions 17 17 PASS
+certified_rules_without_effective_date 0 0 PASS
+checks=25 failed=0
+=== negative checks: an altered or extra stored row must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected: altered hour
+
+(1 rows affected)
+
+(1 rows affected)
+PASS: loader rejected: extra municipality
+
+(1 rows affected)
+ALL CHECKS PASSED

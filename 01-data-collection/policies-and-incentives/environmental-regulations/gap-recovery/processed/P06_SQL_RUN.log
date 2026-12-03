@@ -1,0 +1,153 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + ev-incentives and S09 v1 loaders
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+LOADED events=35 obligations=65
+=== pass 2: schema + ev-incentives and S09 v1 loaders
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+LOADED events=35 obligations=65
+=== S09 v1 S08 checks before the additive rows (regression)
+check_name result
+---------- ------
+bus_euro2_known_at_2022-12-28 PASS
+bus_euro2_known_at_2022-12-29 PASS
+bus_euro2_known_at_2023-12-29 PASS
+bus_euro2_known_at_2023-12-30 PASS
+euro5_plan_known_at_2023-09-11 PASS
+euro5_plan_known_at_2023-09-12 PASS
+euro5_plan_known_at_2025-07-18 PASS
+euro5_plan_known_at_2025-07-19 PASS
+euro5_plan_known_at_2026-09-27 PASS
+euro5_plan_known_at_2026-09-28 PASS
+euro5_plan_known_at_2026-12-01 PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+known_at_never_leaks_future_publication PASS
+latest_view_one_row_per_obligation PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+nothing_known_before_first_publication PASS
+row_counts PASS
+shared_policy_events_sources_isolated PASS
+wording_intervals_do_not_overlap PASS
+jurisdiction rows_loaded first_application last_application
+------------ ----------- ----------------- ----------------
+EU 51 1992-07-01 2031-07-01
+IT 14 2019-01-01 2027-10-01
+S08 checks passed: 21
+=== additive loader pass 1
+LOADED snapshots=17 events=14 obligations=33
+=== additive loader pass 2
+LOADED snapshots=17 events=14 obligations=33
+=== additive checks
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name result
+---------- ------
+additive_known_at_1974-06-14 PASS
+additive_known_at_1974-06-15 PASS
+additive_known_at_1991-08-29 PASS
+additive_known_at_2021-11-28 PASS
+additive_known_at_2021-11-29 PASS
+additive_known_at_never_leaks_future_publication PASS
+additive_row_counts PASS
+cross_source_dlgs187_event_dates_equal PASS
+cross_source_dlgs187_shares_equal_directive_2019_1161 PASS
+cross_source_owner_act_joins_v1_event PASS
+earliest_additive_application_1975_10_01 PASS
+every_additive_obligation_joins_its_setting_event PASS
+foreign_keys_and_checks_trusted PASS
+repeal_after_application PASS
+v1_and_ev_incentives_counts_unchanged PASS
+v1_latest_view_unchanged_by_companion PASS
+jurisdiction obligation_type n first_application last_application
+------------ --------------- - ----------------- ----------------
+EU EEC_TYPE_APPROVAL_DOCUMENT_REFUSAL 11 1975-10-01 1994-10-01
+EU LIMIT_APPLIES_NEW_TYPES 1 2011-09-01 2011-09-01
+EU LIMIT_APPLIES_NEW_VEHICLES 1 2013-01-01 2013-01-01
+EU NEW_TYPE_APPROVAL_REFUSAL 6 1993-10-01 2003-07-01
+EU NEW_VEHICLE_FIRST_REGISTRATION_BAN 1 1994-10-01 1994-10-01
+EU NEW_VEHICLE_REGISTRATION_SALE_BAN 7 1997-10-01 2007-01-01
+IT PUBLIC_PROCUREMENT_MIN_SHARE 6 2026-01-01 2026-01-01
+Gap-recovery checks passed: 16
+=== S09 v1 loader rerun with the additive rows present
+LOADED events=35 obligations=65
+=== interaction: unfiltered v1 S08 with the additive rows present (expected to fail on its three unfiltered checks)
+check_name result
+---------- ------
+bus_euro2_known_at_2022-12-28 PASS
+bus_euro2_known_at_2022-12-29 PASS
+bus_euro2_known_at_2023-12-29 PASS
+bus_euro2_known_at_2023-12-30 PASS
+euro5_plan_known_at_2023-09-11 PASS
+euro5_plan_known_at_2023-09-12 PASS
+euro5_plan_known_at_2025-07-18 PASS
+euro5_plan_known_at_2025-07-19 PASS
+euro5_plan_known_at_2026-09-27 PASS
+euro5_plan_known_at_2026-09-28 PASS
+euro5_plan_known_at_2026-12-01 PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+known_at_never_leaks_future_publication PASS
+latest_view_one_row_per_obligation PASS
+no_obligation_attached_to_another_source FAIL
+no_wording_known_before_its_setting_event PASS
+nothing_known_before_first_publication FAIL
+row_counts PASS
+shared_policy_events_sources_isolated FAIL
+wording_intervals_do_not_overlap PASS
+jurisdiction rows_loaded first_application last_application
+------------ ----------- ----------------- ----------------
+EU 51 1992-07-01 2031-07-01
+IT 14 2019-01-01 2027-10-01
+Msg 52000, Level 16, State 1, Server 3d21eb772705, Line 63
+S08 check failed
+MEASURED: unfiltered v1 S08 failed as expected
+=== v1 S08 (source-filtered copy) with the additive rows present
+check_name result
+---------- ------
+bus_euro2_known_at_2022-12-28 PASS
+bus_euro2_known_at_2022-12-29 PASS
+bus_euro2_known_at_2023-12-29 PASS
+bus_euro2_known_at_2023-12-30 PASS
+euro5_plan_known_at_2023-09-11 PASS
+euro5_plan_known_at_2023-09-12 PASS
+euro5_plan_known_at_2025-07-18 PASS
+euro5_plan_known_at_2025-07-19 PASS
+euro5_plan_known_at_2026-09-27 PASS
+euro5_plan_known_at_2026-09-28 PASS
+euro5_plan_known_at_2026-12-01 PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+known_at_never_leaks_future_publication PASS
+latest_view_one_row_per_obligation PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+nothing_known_before_first_publication PASS
+row_counts PASS
+shared_policy_events_sources_isolated PASS
+wording_intervals_do_not_overlap PASS
+jurisdiction rows_loaded first_application last_application
+------------ ----------- ----------------- ----------------
+EU 51 1992-07-01 2031-07-01
+IT 14 2019-01-01 2027-10-01
+S08 checks passed: 21
+=== negative check 1: an altered additive application date must make the additive loader fail
+
+(1 rows affected)
+PASS: additive loader rejected the altered row
+additive_rows_after_rollback
+----------------------------
+33
+=== negative check 2: an obligation whose setting event is missing must violate the foreign key
+PASS: dangling setting event rejected
+ALL CHECKS PASSED

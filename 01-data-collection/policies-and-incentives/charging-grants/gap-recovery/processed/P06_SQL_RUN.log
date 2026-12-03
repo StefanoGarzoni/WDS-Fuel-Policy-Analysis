@@ -1,0 +1,90 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + S09 v2 loader
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+=== pass 2: schema + S09 v2 loader
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+=== additive loader pass 1
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 2 rows
+reconciled wds.incentive_grant_terms: 1 rows
+reconciled wds.incentive_funding: 57 rows
+reconciled wds.incentive_application_windows: 1 rows
+=== additive loader pass 2
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 2 rows
+reconciled wds.incentive_grant_terms: 1 rows
+reconciled wds.incentive_funding: 57 rows
+reconciled wds.incentive_application_windows: 1 rows
+=== additive checks
+GR counts 2/1/2/1/57/1; v1 counts 68/4/63/19/49/16 unchanged
+GR DPCM 1 febbraio 2018 dates equal to the S09 v2 row
+GR PNIRE 19 regions, Fondi MIT 27716455.61; row differences only Campania +45.00 and Sicilia -0.92 (CG-021)
+GR term known from 2001-04-05 only
+GR ALL CHECKS PASSED
+=== S09 v2 loader rerun with the additive rows present
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+=== S08: ev-incentives into the same tables, v1 cross-dataset checks, additive checks again
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+S08 shared acts with ev-incentives, dates equal: 3
+S08 DPCM 4 agosto 2022 home-charger terms equal across sources
+S08 no window opens before its act; every term has a dated act
+S08 month x open-window rows: 9
+S08 MASE annual allocations reconcile to stated totals
+S08 ALL CHECKS PASSED
+GR counts 2/1/2/1/57/1; v1 counts 68/4/63/19/49/16 unchanged
+GR DPCM 1 febbraio 2018 dates equal to the S09 v2 row
+GR PNIRE 19 regions, Fondi MIT 27716455.61; row differences only Campania +45.00 and Sicilia -0.92 (CG-021)
+GR term known from 2001-04-05 only
+GR ALL CHECKS PASSED
+=== ev-incentives S08 (source-filtered copy) with the charging-grants additive rows present
+check_name actual expected result
+---------- ------ -------- ------
+policy_events 28 28 PASS
+grant_terms 171 171 PASS
+funding_lines 110 110 PASS
+view_keeps_term_grain 171 171 PASS
+events_without_snapshot 0 0 PASS
+date_evidence_not_in_acquisition 0 0 PASS
+unsupported_announced_dates 0 0 PASS
+overlap_2022_2024 0 0 PASS
+overlap_2024_2026 0 0 PASS
+replaced_wording_still_applies 0 0 PASS
+2022_terms_active_before_2022 0 0 PASS
+certified_grant_terms 105 105 PASS
+certified_funding_lines 87 87 PASS
+known_before_first_publication 0 0 PASS
+future_decree_visible_20240524 0 0 PASS
+old_terms_shortened_too_early 0 0 PASS
+old_terms_not_shortened_after 0 0 PASS
+decree_2026_visible_20260625 0 0 PASS
+funding_2022_decree_2024_total 650000000 650000000 PASS
+=== interaction: rows the unfiltered ev-incentives check known_before_first_publication (2018-12-30) would count, by source
+source_id n
+--------- -
+POLICIES_AND_INCENTIVES__CHARGING_GRANTS 1
+POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 1
+=== negative check: an altered additive amount must make the additive loader fail
+
+(1 rows affected)
+PASS: additive loader rejected the altered row
+ALL CHECKS PASSED

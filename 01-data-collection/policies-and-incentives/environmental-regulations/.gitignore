@@ -1,0 +1,3 @@
+# S07/S08 and P06 SQL run logs are certification evidence (ENV-012); the root .gitignore excludes *.log.
+!processed/*.log
+!gap-recovery/processed/*.log

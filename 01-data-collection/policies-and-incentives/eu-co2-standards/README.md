@@ -4,6 +4,8 @@
 
 **Status: S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `eu-co2-standards-S09-v1` (2026-12-02): 23 legal events and 27 fleet-target rows from the Official Journal texts of Regulations (EC) No 443/2009, (EU) No 510/2011, (EU) 2019/631 and every act Cellar records as amending them. Limits are listed in the certificate and in [DISCREPANCIES.md](DISCREPANCIES.md).
 
+**Post-S09 reviewed (P01-P07, 2026-12-03):** additive certificate [`eu-co2-standards-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md), companion source `POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY`: 10 events and 28 targets (absolute 2025/2030 EU fleet-wide targets of Implementing Decision 2023/1623, 1999-2000 ACEA/KAMA/JAMA recommendations, super-credits) and 4 Commission-proposal `announced_date` resolutions not applied to v1 rows. Workspace: [gap-recovery/](gap-recovery/README.md).
+
 ## Source and purpose
 
 - **Official source:** Publications Office of the EU (Cellar / EUR-Lex): [Regulation (EU) 2019/631](https://eur-lex.europa.eu/eli/reg/2019/631/oj), [Regulation (EC) No 443/2009](https://eur-lex.europa.eu/eli/reg/2009/443/oj), [Regulation (EU) No 510/2011](https://eur-lex.europa.eu/eli/reg/2011/510/oj) and their amending acts.
@@ -40,7 +42,7 @@
 | File / folder | Contents |
 | --- | --- |
 | [README.md](README.md) | This description |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Issues EUC-001…EUC-008, decisions and limits |
+| [DISCREPANCIES.md](DISCREPANCIES.md) | Issues EUC-001…EUC-016, decisions and limits |
 | [CERTIFICATION.md](CERTIFICATION.md) | S09 certificate, fingerprints and limits |
 | [acquire_eu_co2_standards.py](acquire_eu_co2_standards.py) | S03 acquisition (`eu`, `cons`, `text`) and offline `verify` |
 | `raw/` | 3 immutable snapshots (38 files, 3.6 MB) with `SNAPSHOT_MANIFEST_EU_*.csv` (SHA-256, bytes, UTC retrieval time, status) |
@@ -55,6 +57,8 @@
 | [load_eu_co2_standards_sqlserver.sql](load_eu_co2_standards_sqlserver.sql) | Generated transactional, idempotent loader with full-row reconciliation |
 | [validate_eu_co2_standards_s08.sql](validate_eu_co2_standards_s08.sql) · [run_sql_validation.sh](run_sql_validation.sh) | S07/S08 in a disposable SQL Server container |
 | [processed/S07_S08_SQL_RUN.log](processed/S07_S08_SQL_RUN.log) | Full SQL run output |
+| [.gitignore](.gitignore) · [.gitattributes](.gitattributes) | Un-ignore the SQL logs (EUC-009); keep certified bytes (EUC-010) |
+| [gap-recovery/](gap-recovery/README.md) | Post-S09 P01-P07 workspace: baseline, search log, `gap-recovery/raw/` snapshots, additive build, tests, loader, P06 SQL log, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 
 ## Data fields and processing
 

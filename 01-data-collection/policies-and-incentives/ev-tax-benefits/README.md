@@ -4,7 +4,7 @@
 
 ## Source and purpose
 
-- **Status:** **S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `ev-tax-benefits-S09-v2` (2026-12-02): Italian national ownership-tax rules 1953 → present; Piemonte 2004 → present; Valle d'Aosta 2019 → present; Trento (from 2025); Germany (current text); Spain. No France, Lombardia, Bolzano or other region, no parking.
+- **Status:** **S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `ev-tax-benefits-S09-v2` (2026-12-02): Italian national ownership-tax rules 1953 → present; Piemonte 2004 → present; Valle d'Aosta 2019 → present; Trento (from 2025); Germany (current text); Spain. No France, Lombardia, Bolzano or other region, no parking. **Post-S09 reviewed (2026-12-03):** additive [`ev-tax-benefits-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds Campania 2020 → present (2 rows, companion source `POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY`); [recovery workspace](gap-recovery/README.md).
 - **Official sources:** [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1953-02-05;39) (DPR 39/1953, L. 449/1997), [Bollettino Ufficiale Regione Piemonte](https://www.regione.piemonte.it/governo/bollettino/abbonati/2015/corrente/attach/l201531_auto.pdf) and [Arianna](http://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23), [gesetze-im-internet.de](https://www.gesetze-im-internet.de/kraftstg/__3d.html) (KraftStG § 3d), [BOE](https://www.boe.es/eli/es/rdlg/2004/03/05/2/con) (RDL 2/2004 art. 95). Assessment: [S02_SOURCE_ASSESSMENT.md](S02_SOURCE_ASSESSMENT.md). The ACI homepage formerly listed here is not a source.
 - **Original temporal grain:** Event-based legal text versions with validity intervals
 - **Role in the study:** Bollo exemptions, parking advantages and other purchase/ownership benefits.
@@ -71,7 +71,7 @@ Purchase grants belong to [ev-incentives](../ev-incentives/README.md) and charge
 | [normalize_ev_tax_benefits.py](normalize_ev_tax_benefits.py) | S04–S06 transcription to `processed/` and generation of the SQL loader |
 | [test_ev_tax_benefits.py](test_ev_tax_benefits.py) | S05 regression tests (`python -I test_ev_tax_benefits.py -v`) |
 | [corrections.json](corrections.json) | Exact-key correction manifest (empty) |
-| `processed/` | `policy_benefits.csv`, `policy_events.csv`, S04/S05/S06/S08 reports and the SQL run logs (v1, v2) |
+| `processed/` | `policy_benefits.csv`, `policy_events.csv`, S04/S05/S06/S08 reports and the SQL run logs (v1, v2, v3 = current; DISC-EVT-009) |
 | [load_ev_tax_benefits_sqlserver.sql](load_ev_tax_benefits_sqlserver.sql) | Generated insert-only, reconciling loader |
 | [validate_ev_tax_benefits_s08.sql](validate_ev_tax_benefits_s08.sql), [run_sql_validation.sh](run_sql_validation.sh) | S07/S08 in a disposable SQL Server container |
 
@@ -94,7 +94,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Natural record key | source, jurisdiction code, act, provision, text version and powertrain (`UQ_policy_benefits_natural`); PK adds the snapshot SHA |
 | Fields | see [S04 profile](processed/S04_PROFILE.md): payable share or reduction ceiling, duration, eligibility window, cap, validity interval and basis, verbatim text, quality flag |
 | Source lineage | `source_id` + `source_snapshot_sha256` → `wds.source_snapshots` on every row |
-| Database state | Executed in a **disposable** SQL Server 2022 container on 2026-12-02 (v2: [log](processed/S07_S08_SQL_RUN_v2.log); v1: [log](processed/S07_S08_SQL_RUN.log)); no persistent deployment |
+| Database state | Executed in a **disposable** SQL Server 2022 container on 2026-12-02 (current: [v3 log](processed/S07_S08_SQL_RUN_v3.log), re-run after the 058/060 renumbering; earlier: [v2](processed/S07_S08_SQL_RUN_v2.log), [v1](processed/S07_S08_SQL_RUN.log)); no persistent deployment |
 
 The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
 

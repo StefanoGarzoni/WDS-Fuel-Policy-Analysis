@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?c ?d ?t WHERE { ?b cdm:resource_legal_id_celex "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string> . ?w cdm:resource_legal_based_on_resource_legal ?b ; cdm:resource_legal_id_celex ?c . OPTIONAL {?w cdm:work_date_document ?d} OPTIONAL {?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?t} FILTER(STRSTARTS(STR(?c),"3")) } ORDER BY ?d

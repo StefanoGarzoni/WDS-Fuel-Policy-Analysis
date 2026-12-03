@@ -5,3 +5,4 @@ load_ecobonus_bookings_sqlserver.sql -text
 validate_ecobonus_bookings_s08.sql -text
 *.py -text
 run_sql_validation.sh text eol=lf
+processed/*.log -text

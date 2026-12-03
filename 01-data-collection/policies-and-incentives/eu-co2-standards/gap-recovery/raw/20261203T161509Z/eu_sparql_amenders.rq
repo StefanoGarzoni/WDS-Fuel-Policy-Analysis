@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?base ?amender ?d WHERE { VALUES ?base {"32009R0443"^^<http://www.w3.org/2001/XMLSchema#string> "32011R0510"^^<http://www.w3.org/2001/XMLSchema#string> "32019R0631"^^<http://www.w3.org/2001/XMLSchema#string>} ?w cdm:resource_legal_id_celex ?base . ?a cdm:resource_legal_amends_resource_legal ?w ; cdm:resource_legal_id_celex ?amender . OPTIONAL {?a cdm:work_date_document ?d} } ORDER BY ?base ?d

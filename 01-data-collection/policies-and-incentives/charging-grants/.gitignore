@@ -1,0 +1,3 @@
+# S07/S08 SQL run logs are certification evidence (CG-017); the root .gitignore excludes *.log.
+!processed/S07_S08_SQL_RUN*.log
+!gap-recovery/processed/P06_SQL_RUN.log

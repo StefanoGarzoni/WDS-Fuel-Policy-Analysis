@@ -1,0 +1,12 @@
+{
+  "dataset": "local-emission-zones gap recovery",
+  "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY",
+  "command": "python -B gap-recovery/test_gap_recovery.py --report",
+  "tests_run": 15,
+  "tests_failed": 0,
+  "rows": {
+    "access_restrictions": 19,
+    "access_restriction_conditions": 6
+  },
+  "corrections_applied": 0
+}

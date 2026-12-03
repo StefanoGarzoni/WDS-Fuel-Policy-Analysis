@@ -1,0 +1,94 @@
+{
+ "row_counts": {
+  "snapshots": 2,
+  "programs": 1,
+  "events": 2,
+  "terms": 1,
+  "funding": 57,
+  "windows": 1,
+  "resolutions": 18,
+  "corrections": 39
+ },
+ "checks": [
+  {
+   "check": "S09 v2 fingerprinted files unchanged",
+   "passed": true,
+   "detail": "7 files"
+  },
+  {
+   "check": "v1 corrections.json still empty",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "P04 snapshot files match manifest",
+   "passed": true,
+   "detail": "9 files"
+  },
+  {
+   "check": "rebuild identical to written outputs",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "every resolution quote found in its evidence",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "30% charging-column term found in GU 80/2001",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "90-day application rule found in GU 80/2001",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "corrections match exactly one v1 row and its original value",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no correction key repeated",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every correction has an issue ID in DISCREPANCIES.md",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "funding natural key unique",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every additive row tied to a registered snapshot",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "PNIRE row totals = MIT + other sources, except the two printed differences (CG-021)",
+   "passed": true,
+   "detail": "{'Campania': Decimal('45.00'), 'Sicilia': Decimal('-0.92')}"
+  },
+  {
+   "check": "every printed PNIRE amount found in the GU table",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "public-known dates after resolution",
+   "passed": true,
+   "detail": "43"
+  },
+  {
+   "check": "no resolved date later than 2026-12-03 or earlier than 1970-01-01",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

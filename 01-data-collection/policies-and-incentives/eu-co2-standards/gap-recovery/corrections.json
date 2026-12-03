@@ -1,0 +1,78 @@
+[
+ {
+  "issue_id": "EUC-001",
+  "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+  "source_snapshot_sha256": "6ca8895583eec13049af11fdd60c06400817b54873961298f3c73a24fff86a4a",
+  "table": "wds.policy_events",
+  "key": {
+   "event_code": "CELEX_32009R0443"
+  },
+  "field": "announced_date",
+  "original_value": null,
+  "new_value": "2007-12-19",
+  "applied_in_sql": false,
+  "evidence": {
+   "file": "gap-recovery/raw/20261203T161509Z/eu_52007PC0856.html",
+   "sha256": "0f43a2f0ba7ba3675cccb64f0625d06c0efc2266924cf0fd0adb7b652566890c",
+   "printed_date": "2007-12-19",
+   "cellar_document_date": "2007-12-19"
+  }
+ },
+ {
+  "issue_id": "EUC-001",
+  "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+  "source_snapshot_sha256": "1673651c90cca24449a1b678668fac73e9aae02b43a6cfdd7ecfa0da57c039e5",
+  "table": "wds.policy_events",
+  "key": {
+   "event_code": "CELEX_32019R0631"
+  },
+  "field": "announced_date",
+  "original_value": null,
+  "new_value": "2017-11-08",
+  "applied_in_sql": false,
+  "evidence": {
+   "file": "gap-recovery/raw/20261203T161630Z/eu_52017PC0676_DOC_1.xhtml",
+   "sha256": "0c6e960ac3b531d7de1f912d2c0017c9b05dfa1456c8f30c2fe43ed1c37808f2",
+   "printed_date": "2017-11-08",
+   "cellar_document_date": "2017-11-08"
+  }
+ },
+ {
+  "issue_id": "EUC-001",
+  "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+  "source_snapshot_sha256": "a0fa5153192a845b4ee555589a1e802d8400b02e5acc13b821c6102f76b99cf5",
+  "table": "wds.policy_events",
+  "key": {
+   "event_code": "CELEX_32023R0851"
+  },
+  "field": "announced_date",
+  "original_value": null,
+  "new_value": "2021-07-14",
+  "applied_in_sql": false,
+  "evidence": {
+   "file": "gap-recovery/raw/20261203T161630Z/eu_52021PC0556_DOC_1.xhtml",
+   "sha256": "221b8f2f0ac9bc37a03b5f05054cbf959448e7b4514b631981bd034d44475377",
+   "printed_date": "2021-07-14",
+   "cellar_document_date": "2021-07-14"
+  }
+ },
+ {
+  "issue_id": "EUC-001",
+  "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+  "source_snapshot_sha256": "c1994c48cfed909366f0054f722c0a6252e83b89abb7a644392202c64a317e6e",
+  "table": "wds.policy_events",
+  "key": {
+   "event_code": "CELEX_32025R1214"
+  },
+  "field": "announced_date",
+  "original_value": null,
+  "new_value": "2025-04-01",
+  "applied_in_sql": false,
+  "evidence": {
+   "file": "gap-recovery/raw/20261203T161509Z/eu_52025PC0136.html",
+   "sha256": "6320f9b14a74b5da6919f38b402e5db79dc2975f9cba31a4dce757bfd62d10a9",
+   "printed_date": "2025-04-01",
+   "cellar_document_date": "2025-04-01"
+  }
+ }
+]
