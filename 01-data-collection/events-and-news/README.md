@@ -17,6 +17,8 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | [`opec-decisions/`](./opec-decisions/README.md) | [OPEC production decisions and communications](https://www.opec.org/) | Oil supply decisions and expectations affecting Brent, refinery feedstock. | Announcements / monthly | S02 · Catalogued | `wds.market_events` (candidate) |
 | [`eu-sanctions/`](./eu-sanctions/README.md) | [EU energy-sanctions and policy communications](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/) | EU-wide restrictions on Russian energy trade, dates and scope. | Event-based | S02 · Catalogued | `wds.policy_events` (candidate) |
 
+**S01/S02 desk assessment (2026-12-03):** reuse terms, coverage and access per dataset, plus open decisions D1–D4 that block S03: [S02_CATEGORY_ASSESSMENT_20261203.md](S02_CATEGORY_ASSESSMENT_20261203.md). No data acquired yet.
+
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
 ## What each child directory contains
