@@ -145,3 +145,7 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 ## B03C staged - 2026-12-03
 
 [Four mobility scopes](B03C_INTEGRATED_LOAD_20261203.md): electricity, Motus-E, MIMIT public charging costs, Eurostat charging/regional transport. 1,534,883 analytical positions and 1,536,712 total physical rows added if the gate passes. Reuse B03B instance; real SQL pending.
+
+## B03C R1 partial / R2 correction — 2026-12-03
+
+[Evidence review](b03c_r1_review_20261203.json): Motus-E, MIMIT charging, Eurostat national/regional committed and exact readback twice with zero repeat inserts and reported CHECK violations; same instance, prior 63-table scope, schema and shared old-scope fingerprints preserved. 17/31 primary selected datasets, 5,185,762 physical rows. Electricity replay and table loads passed but its final MASE join raised SQL 468; transaction rolled back all 927,768 facts and six sources/six snapshots. R2 explicitly uses the existing binary collation on MASE.country_code at the comparison only, validates live collation metadata and binds the join before any load; no DDL/data edits. Reverify all four groups; three committed groups must have zero first and second inserts, then require 6,113,542 total rows. Local compilation/self-test (positive and negative metadata fixtures) PASS; real R2 SQL pending. No new download; preserve cache and instance. R2 runner blob `3ff5669714e1e763b10e0f3940587cbe238da761`.

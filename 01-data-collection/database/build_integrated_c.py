@@ -71,6 +71,15 @@ def merge(b,m,c,keys,t,rows,sids):
 def census(c,query,n):
     got=c.execute(query).fetchone()[0];req(got==n,'SQL census expected '+str(n)+' got '+str(got)+' '+query[:120]);return got
 
+ELECTRICITY_JOIN="SELECT COUNT_BIG(*) FROM wds.v_fuel_prices_monthly p JOIN wds.v_household_electricity_eur_kwh e ON e.geo=p.country_code COLLATE Latin1_General_100_BIN2 AND e.period_start=DATEFROMPARTS(YEAR(p.period_start),CASE WHEN MONTH(p.period_start)<=6 THEN 1 ELSE 7 END,1) AND e.consumption='KWH2500-4999' WHERE p.source_id='MASE_MONTHLY_FUEL_PRICES' AND p.country_code='IT'"
+
+def electricity_join_preflight(c):
+    q="SELECT OBJECT_NAME(object_id),name,collation_name FROM sys.columns WHERE (object_id=OBJECT_ID('wds.v_fuel_prices_monthly') AND name='country_code') OR (object_id=OBJECT_ID('wds.v_household_electricity_eur_kwh') AND name='geo')"
+    actual={(x[0],x[1]):x[2] for x in c.execute(q)}
+    req(actual=={('v_fuel_prices_monthly','country_code'):'SQL_Latin1_General_CP1_CI_AS',('v_household_electricity_eur_kwh','geo'):'Latin1_General_100_BIN2'},'unexpected join collation')
+    c.execute(ELECTRICITY_JOIN.replace('SELECT COUNT_BIG(*)','SELECT TOP (0) p.country_code,e.geo',1));req(c.fetchall()==[],'join binding probe')
+    return {'collations':{'MASE.country_code':actual[('v_fuel_prices_monthly','country_code')],'Electricity.geo':actual[('v_household_electricity_eur_kwh','geo')]},'explicit_collation':'Latin1_General_100_BIN2','query_bound':True}
+
 def electricity(a,b,m,c,keys,root,ar,out):
     p=root/M/'electricity-prices';prep=a.module(p/'prepare_electricity.py');rr,qa=prep.parse();compressed,qa=prep.export(rr,qa);old=(p/'processed/electricity_prices_all.csv.gz').read_bytes();req(gzip.decompress(compressed)==gzip.decompress(old),'household CSV replay');qa['gzip_sha256']=sha(old);req(qa==read(p/'processed/source_quality.json'),'household QA replay');baseline=[dict(zip(prep.COLS,x)) for x in rr];del rr,compressed
     ext=a.module(p/'gap-recovery/electricity_final.py');folder=out/'electricity_replay';q,_=ext.build(ar[ext.PACKAGE],ar[ext.HIST],folder,prep.RAW);member_equal(ar['479273fe0ed2a4152559ce95bcb8abf1fd913406ae960ace26b99704345609e8'],folder,[x.name for x in folder.iterdir()]);overlap=read(folder/'historical_overlap.json');req(overlap['household']['counts']=={'equal':16299,'absent_numeric':9027},'household overlap');src=[source(prep.SID,'electricity-prices',prep.URL)];ss=[snap(prep.SID,prep.SHA,prep.RAW.relative_to(root).as_posix())]
@@ -83,7 +92,7 @@ def electricity(a,b,m,c,keys,root,ar,out):
             if v['table']==t: rows+=csvrows(folder/(code+'.csv.gz'));ids.add(v['source_id'])
         req(len(rows)==ADD[t],'electricity source count '+t);proof[t]=merge(b,m,c,keys,t,rows,ids);del rows
     views={v:census(c,'SELECT COUNT_BIG(*) FROM wds.'+v,n) for v,n in [('v_household_electricity_eur_kwh',7805),('v_nonhousehold_electricity_eur_kwh',28309),('v_electricity_components_eur',50027)]}
-    pairs=census(c,"SELECT COUNT_BIG(*) FROM wds.v_fuel_prices_monthly p JOIN wds.v_household_electricity_eur_kwh e ON e.geo=p.country_code AND e.period_start=DATEFROMPARTS(YEAR(p.period_start),CASE WHEN MONTH(p.period_start)<=6 THEN 1 ELSE 7 END,1) AND e.consumption='KWH2500-4999' WHERE p.source_id='MASE_MONTHLY_FUEL_PRICES' AND p.country_code='IT'",444)
+    pairs=census(c,ELECTRICITY_JOIN,444)
     return dict(raw_replay=True,tables=proof,views=views,mase_pairs=pairs,overlap_counts={k:v['counts'] for k,v in overlap.items()})
 
 def motus(a,b,m,c,keys,root,ar,out):
@@ -155,6 +164,18 @@ def self_test():
         try:member_equal(z,p,['x.csv.gz'])
         except ValueError:pass
         else:raise AssertionError('mutated normalized payload accepted')
+    req('e.geo=p.country_code COLLATE Latin1_General_100_BIN2 AND' in ELECTRICITY_JOIN,'exact binary country join')
+    class Probe:
+        def __init__(self,bad=False):self.bad=bad;self.calls=[]
+        def execute(self,q):
+            self.calls.append(q)
+            if len(self.calls)==1:return iter([('v_fuel_prices_monthly','country_code','wrong' if self.bad else 'SQL_Latin1_General_CP1_CI_AS'),('v_household_electricity_eur_kwh','geo','Latin1_General_100_BIN2')])
+            return self
+        def fetchall(self):return []
+    probe=Probe();req(electricity_join_preflight(probe)['query_bound'] and 'COLLATE Latin1_General_100_BIN2' in probe.calls[1],'join preflight fixture')
+    try:electricity_join_preflight(Probe(True))
+    except ValueError:pass
+    else:raise AssertionError('unexpected collation accepted')
     print('B03C_SELF_TEST_PASS',flush=True)
 
 def main():
@@ -176,12 +197,12 @@ def main():
             except pyodbc.Error:time.sleep(2)
         req(con is not None,'existing DB unavailable')
         try:
-            c=con.cursor();v=c.execute("SELECT DB_NAME(),CONVERT(nvarchar(128),SERVERPROPERTY('ProductVersion')),CONVERT(nvarchar(128),SERVERPROPERTY('Edition'))").fetchone();req(tuple(v)==(st['database'],e['server_version'],e['edition']),'instance database/version');schema=a.schema_check(c,e);before=regression(a,b,m,c,prior_a,prior,keys);a.put(q.out/'prior_regression.json',before);a.put(q.out/'instance.json',st)
+            c=con.cursor();v=c.execute("SELECT DB_NAME(),CONVERT(nvarchar(128),SERVERPROPERTY('ProductVersion')),CONVERT(nvarchar(128),SERVERPROPERTY('Edition'))").fetchone();req(tuple(v)==(st['database'],e['server_version'],e['edition']),'instance database/version');schema=a.schema_check(c,e);before=regression(a,b,m,c,prior_a,prior,keys);a.put(q.out/'prior_regression.json',before);a.put(q.out/'instance.json',st);a.put(q.out/'electricity_join_preflight.json',electricity_join_preflight(c));print('B03C_COLLATION_PREFLIGHT_PASS',flush=True)
         finally:con.close()
         for name,fn in [('electricity',electricity),('motus',motus),('mimit_charging',mimit),('eurostat',eurostat)]:
             t=time.monotonic();con=connect()
             try:
-                proof=fn(a,b,m,con.cursor(),keys,root,ar,q.out);con.commit();a.put(q.out/(name+'.json'),{'proof':proof,'seconds':round(time.monotonic()-t,2)});status[name]='PASS';print('B03C_GROUP_PASS',name,flush=True)
+                proof=fn(a,b,m,con.cursor(),keys,root,ar,q.out);req(name=='electricity' or all(v['first_inserted']==0 for v in proof['tables'].values()),'previously committed group unexpectedly inserted rows');con.commit();a.put(q.out/(name+'.json'),{'proof':proof,'seconds':round(time.monotonic()-t,2)});status[name]='PASS';print('B03C_GROUP_PASS',name,flush=True)
             except Exception as exc:
                 import traceback
                 con.rollback();error=str(exc).replace(pwd,'[REDACTED]');status[name]={'status':'FAIL','error':error};a.put(q.out/(name+'_error.json'),{**status[name],'traceback':traceback.format_exc().replace(pwd,'[REDACTED]')});print('B03C_GROUP_FAIL',name,error,flush=True)
