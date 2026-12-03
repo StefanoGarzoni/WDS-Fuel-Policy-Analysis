@@ -34,3 +34,7 @@
 - [Canonical 032](../../database/schema/032_ev_registrations.sql), [033](../../database/schema/033_ev_fleet_impact.sql) and [034](../../database/schema/034_ev_registrations_view.sql) are byte-identical to tested local DDL. Tested base `88dcb9c34df93bbcb4b776bf1cc389a3567c11c6` plus handoff files; SQL evidence is immutable and its pending-review label is historical. No persistent database or new hosted CI.
 
 New source vintages require separate acquisition, revision comparison, SQL verification and recertification.
+
+## Current supplementary disposition — 2026-12-03
+
+93,625 physical rows across two vintages (93,503 registrations + 122 fleet estimates); Italy through November 2026, other focus countries October. Keep source snapshot in joins and do not sum overlapping vintages. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 pending.

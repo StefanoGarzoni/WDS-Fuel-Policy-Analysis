@@ -19,3 +19,7 @@ Source estimates are not certified as physical measurements. External comparison
 [Certification and SQL gate results](CERTIFICATION.md). EV-008 remains a documented cross-source discrepancy, not an unresolved ingestion error.
 
 **EV-008 follow-up (2026-11-26):** [UNRAE profiling/normalization review](../italy-registrations/NORMALIZATION_REVIEW.md) confirms 40/40 January–October 2026 monthly counts agree; Ember cumulatives equal the sum of original monthly releases, whereas UNRAE's current YTD figures differ following revisions. Administrative origin unknown; retain both vintages, no source-value correction.
+
+## Current supplementary disposition — 2026-12-03
+
+655 removed Brazilian keys and 1,617 changed keys retained through both source vintages; native Brazil definition changed to passenger cars. Four November monthly UNRAE matches; YTD differences preserved. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 pending.

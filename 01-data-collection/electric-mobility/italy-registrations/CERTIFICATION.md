@@ -38,3 +38,7 @@
 ## R4 additive S09 — 2026-11-30
 
 [Separate certificate](gap-recovery/CERTIFICATION_R4.md): 1,635 additional positions and five new snapshots, combined 53,320 / 211. Full real SQL regression, lineage, idempotence and rollback PASS; unchanged 035/036. Original certificate remains scoped to 50,755 cells. Further recovery open.
+
+## Current supplementary disposition — 2026-12-03
+
+65,720 structured cells (65,465 domestic, 255 European), 241 contributing reports and 10,879 separate native PDF tokens under 067. Indexed coverage now through November 2026. Monthly view 468. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 pending.

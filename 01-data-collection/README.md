@@ -129,7 +129,7 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 
 ## Global Database ER & SQL Table Inventory
 
-The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps all 44 dataset folders, plus 2 gap-recovery sources registered under their parent datasets, to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
+The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 44 primary dataset folders, plus nine companion source identifiers (53 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
 
 ## Category 1 closure — 2026-11-26
 

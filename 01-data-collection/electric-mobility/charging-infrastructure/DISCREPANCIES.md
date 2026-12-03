@@ -58,3 +58,7 @@
 | EAFO-033 | 44 PDF pages and 313 numeric paragraph occurrences inventoried; other vehicle/price charts, country prose and unlabelled graphs not fully mapped | Route separate domains, preserve originals and record residual limits. No bar-height estimates or ambiguous price-unit conversion. |
 
 [Residual S09](gap-recovery/CERTIFICATION_RESIDUAL.md): 136 selected observations certified. [Current disposition](gap-recovery/RECOVERY_DISPOSITION_20261130.md). Other acquisition/extraction issues remain open.
+
+## Current supplementary disposition — 2026-12-03
+
+11 renewed HTTP404, 38 cap-deferred routes, 87 map references; no exhaustive recovery claim. French AC has distinct source bytes but identical native values; 217 positions in eleven identical CSVs referenced, not duplicated. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 pending.

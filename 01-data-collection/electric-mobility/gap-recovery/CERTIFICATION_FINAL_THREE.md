@@ -20,10 +20,26 @@ UNRAE also retains 10,879 separate native PDF tokens under 067; not harmonized o
 
 ## Reproduction
 
-Retrieve both private [Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/electric-mobility-final-three-20261202) with authenticated GitHub CLI and check the manifest and SHA-256. From a repository checkout run the versioned runner with Python 3.11, PyMuPDF 1.26.7, openpyxl 3.1.5, pyodbc 5.5.0, Docker Linux and ODBC 18:
+Retrieve both private [Release assets](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/electric-mobility-final-three-20261202) with authenticated GitHub CLI and check the manifest and SHA-256. Stage the exact certified runner files and adjacent 067 migration from raw Git objects (no CRLF conversion), then execute with Python 3.11, PyMuPDF 1.26.7, openpyxl 3.1.5, pyodbc 5.5.0, Docker Linux and ODBC 18:
 
 ```powershell
-python 01-data-collection/electric-mobility/gap-recovery/final_20261202/run_final_three_sql.py --repo $repo --archive $archive --out $freshOutput --no-publish
+@'
+import sys, subprocess, tempfile, hashlib
+from pathlib import Path
+repo, archive, out = sys.argv[1:]
+ref = "e19f3beb1e7a49a63915921519f2f234f8b07ba1"
+base = "01-data-collection/electric-mobility/gap-recovery/final_20261202/"
+names = ["run_final_three_sql.py", "normalize_final_three.py", "verify_final_three.py", "check_local_types.py", "candidate_manifest.json", "reviewer_audit.json", "local_type_audit.json"]
+paths = [base+n for n in names] + ["01-data-collection/database/schema/067_unrae_november_native_tokens.sql"]
+with tempfile.TemporaryDirectory() as tmp:
+    for p in paths:
+        spec = ref+":"+p
+        b = subprocess.check_output(["git","-C",repo,"cat-file","blob",spec])
+        oid = subprocess.check_output(["git","-C",repo,"rev-parse",spec]).decode().strip()
+        assert hashlib.sha1(b"blob "+str(len(b)).encode()+b"\x00"+b).hexdigest()==oid
+        (Path(tmp)/Path(p).name).write_bytes(b)
+    subprocess.run([sys.executable,"-B",str(Path(tmp)/names[0]),"--repo",repo,"--archive",archive,"--out",out,"--no-publish"],check=True)
+'@ | python -B - $repo $archive $freshOutput
 ```
 
 The runner reads pinned baseline Git objects directly and verifies the candidate; no duplicate release publication. The 067 DDL is in canonical schema. Full raw-to-baseline replay and persistent source-scoped integrated load remain B01–B06 work.

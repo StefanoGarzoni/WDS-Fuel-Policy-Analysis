@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
+**Current status (2026-12-03): S09 and P01–P07 closed for selected scope.** 65,720 structured cells (65,465 domestic, 255 European), 241 contributing reports and 10,879 separate native PDF tokens under 067. Indexed coverage now through November 2026. Monthly view 468. [Current certificate](gap-recovery/CERTIFICATION_POST_S09.md). Prior scope details and dated checkpoints below are historical.
+
 **S09 · Analysis Ready (2026-11-30), defined national-registration and selected R3–R16 scopes.** [Base certificate](CERTIFICATION.md) · [Latest additive certificate](gap-recovery/CERTIFICATION_R16.md) · [Latest SQL evidence](gap-recovery/recovery_20261130/r16/sql_integration_evidence.json) · [Gap recovery](gap-recovery/README.md).
 
 ## Sources and coverage

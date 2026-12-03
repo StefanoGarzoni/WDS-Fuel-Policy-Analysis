@@ -9,7 +9,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | Artifact | Purpose |
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
-| [source_catalog.csv](source_catalog.csv) | Registry of 45 dataset source identifiers (plus one gap-recovery companion of `ev-incentives`), dataset paths and table destinations |
+| [source_catalog.csv](source_catalog.csv) | Registry of 53 source identifiers (44 primary dataset folders and nine companion source identifiers), dataset paths and table destinations |
 | [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |

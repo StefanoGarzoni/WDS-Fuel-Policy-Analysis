@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
+**Current status (2026-12-03): S09 and P01–P07 closed for selected scope.** 93,625 physical rows across two vintages (93,503 registrations + 122 fleet estimates); Italy through November 2026, other focus countries October. Keep source snapshot in joins and do not sum overlapping vintages. [Current certificate](gap-recovery/CERTIFICATION_POST_S09.md). Prior scope details and dated checkpoints below are historical.
+
 **S09 · Analysis Ready (2026-11-26)** for the complete acquired Ember sales and latest-area impact snapshot. [Certification](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [independent review](processed/s09_review.json).
 
 ## Scope

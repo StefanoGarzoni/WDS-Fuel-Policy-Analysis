@@ -58,3 +58,7 @@ Legacy annual 2012–2019; AFIR quarterly 2020 Q1–2026 Q4 (latest partial), an
 ## Selected residual extension — 2026-11-30
 
 [Residual S09](gap-recovery/CERTIFICATION_RESIDUAL.md): 136 additional positions, combined EAFO 17,560. Full real SQL regression PASS; original certificate scope unchanged. [Remaining limitations](gap-recovery/RECOVERY_DISPOSITION_20261130.md).
+
+## Current supplementary disposition — 2026-12-03
+
+17,737 physical positions (12,339 infrastructure, 5,398 companion), 487 documents, 451 snapshots. New HDV workbook (156 positions) and French AC document vintage (21 identical numeric pairs). Quarterly view remains 952. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). Integrated B01–B06 pending.

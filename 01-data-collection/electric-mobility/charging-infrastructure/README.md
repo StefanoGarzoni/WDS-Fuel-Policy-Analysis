@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
+**Current status (2026-12-03): S09 and P01–P07 closed for selected scope.** 17,737 physical positions (12,339 infrastructure, 5,398 companion), 487 documents, 451 snapshots. New HDV workbook (156 positions) and French AC document vintage (21 identical numeric pairs). Quarterly view remains 952. [Current certificate](gap-recovery/CERTIFICATION_POST_S09.md). Prior scope details and dated checkpoints below are historical.
+
 **S09 · Analysis Ready: original CSV scope (2026-11-29) + selected R3 native extension (2026-11-30).** [Additive certificate](gap-recovery/CERTIFICATION_R3_EXTENSION.md). [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json). [Acquisition](ACQUISITION_REVIEW.md) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
 | Source / family | Coverage |
