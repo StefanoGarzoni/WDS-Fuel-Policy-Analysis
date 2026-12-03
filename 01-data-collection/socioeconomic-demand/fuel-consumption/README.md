@@ -12,6 +12,8 @@
 
 **R2 recovery (2026-12-03):** R1 partial; 131 originals verified; [recovery findings and R2 procedure](R2_ACQUISITION_20261203.md). S03 completeness pending.
 
+**R3 checkpoint (2026-12-03):** R2 real HTTP sample passed; 133 original files verified; 25 annual documents 2002–2026 and 434 bulletin URLs identified. [R3 acquisition and evidence](R3_ACQUISITION_20261203.md). S03 pending.
+
 ## What this directory contains
 
 | File / folder | Contents |

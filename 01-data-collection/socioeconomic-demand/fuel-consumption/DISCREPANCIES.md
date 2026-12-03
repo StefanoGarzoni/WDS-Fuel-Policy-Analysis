@@ -23,3 +23,7 @@
 ## R1 acquisition failure — 2026-12-03
 
 FC-A05: R1 primary page was captured with loading overlay; 2 filename-template labels were falsely selected. R1 final archive 131 verified originals, 271 failed receipts. Archived 2016–2026 bulletin HTML contains 434 selected distinct URLs, 303 not downloaded. R2 direct-link recovery staged; no inferred replacement data, no S03 closure.
+
+## R2 inventory gate — 2026-12-03
+
+FC-A06: Two real direct HTTP samples passed, but the obsolete 33-document floor stopped acquisition. Actual fully rendered index contains 25 annual documents 2002–2026; preliminary monthly data is linked to bulletin Tav. 9. R3 verifies annual years and reference rather than imposing a fixed count. Bulletin navigation advertises 2003–2026; earlier historical discovery remains open. 133/133 original hashes verified; no inference on numeric coverage or certification.
