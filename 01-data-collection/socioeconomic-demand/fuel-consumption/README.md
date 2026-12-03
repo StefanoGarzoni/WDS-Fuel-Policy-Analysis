@@ -8,12 +8,17 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
+**Current stage:** S02 · source inventory and acquisition runner staged (2026-12-03); original bytes and coverage review pending. [Source assessment and acquisition procedure](S02_SOURCE_ASSESSMENT_20261203.md).
+
 ## What this directory contains
 
 | File / folder | Contents |
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [S02_SOURCE_ASSESSMENT_20261203.md](S02_SOURCE_ASSESSMENT_20261203.md) | Selected original-source families, historical candidates and acquisition procedure |
+| [collect_mase_consumption.py](collect_mase_consumption.py) | Browser-based acquisition and immutable evidence ZIP |
+| [requirements-acquisition.txt](requirements-acquisition.txt) | Pinned acquisition dependencies |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
