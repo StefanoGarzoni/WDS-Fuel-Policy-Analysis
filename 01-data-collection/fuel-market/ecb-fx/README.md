@@ -53,3 +53,7 @@ python 01-data-collection/fuel-market/ecb-fx/load_ecb_sqlserver.py --check
 ```
 
 The certified SQL execution was in an **ephemeral container** and does not assert deployment of a persistent project DB. For later ECB publications acquire an additional immutable dated snapshot, investigate revisions and rerun S05–S09.
+
+### Frozen-vintage replay correction (2026-12-03)
+
+The known original ZIP SHA-256 binds default replay to its acquisition date 2026-11-22; the final published quote is 2026-11-20. Unknown ZIPs retain wall-clock acquisition freshness checks and explicit `today` overrides remain available. No original, derived or SQL fact changed; all value, duplicate, future-date and freshness guards are retained. The integrated B03A loader pins the same date and original SHA in its frozen adapter.

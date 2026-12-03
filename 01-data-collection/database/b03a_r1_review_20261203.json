@@ -1,0 +1,55 @@
+{
+  "status": "B03A_R1_PARTIAL",
+  "review_date": "2026-12-03",
+  "owner_evidence_sha256": "666e64f1043e5a5d57f3ae3f696d3f593d51f36686ab75997d25989cdd479500",
+  "zip_crc_pass": true,
+  "runner_r1_blob": "a1c906c1279794e379dee5b0e8d14d24c21277e0",
+  "staged_files": 103,
+  "staged_bytes": 140148727,
+  "schema_before": {
+    "checks": 159,
+    "columns": 1724,
+    "foreign_key_columns": 140,
+    "foreign_keys": 67,
+    "keys": 416,
+    "modules": 62,
+    "objects": 125
+  },
+  "successful_sources": [
+    {
+      "source": "MASE_MONTHLY_FUEL_PRICES",
+      "first": 740,
+      "second": 0,
+      "source_sha256": "272950f39020a0a9894a7786c3300d7eaaf4316b77bfbc75a20b4e42c370ddc0"
+    },
+    {
+      "source": "FUEL_MARKET__MASE_WEEKLY_PRICES",
+      "first": 2206,
+      "second": 0,
+      "source_sha256": "b10ad6d1bdeb9ad885f857cb4af82f142bb6b72b420f4605fcc63e6a4b9b41fa"
+    }
+  ],
+  "facts_committed": 2946,
+  "instance": {
+    "token": "34712ce7e1de7ec3",
+    "database": "WDS_build_34712ce7e1de7ec3",
+    "container_id": "7ab6bb9b0a9b48579d0c3161528dce9dceca8b03461216fdeb50a6dcdfdbf4b2",
+    "volume": "wds-build-34712ce7e1de7ec3-data"
+  },
+  "failure": "ECB original snapshot stale relative to download date",
+  "cause": "Frozen source 2026-11-22 vintage, last quote 2026-11-20; unbound date.today() at replay 2026-12-03 exceeds ten-day acquisition freshness check.",
+  "runner_r2_blob": "aab765cb6dc9449ff0c98a41bb115709e1a055d3",
+  "runner_r2_sha256": "4ed4e2fb9d82dc1ff2b7b7e9e028ccef058bd356922fce231eff266fc69293d8",
+  "standalone_ecb_parser_blob": "3e4acfe6626491b365563fd3f337d27b30b256a7",
+  "local_tests": {
+    "exact_original_parser_blob": "3699d257deeb6eb1254605f910f529c1dc874e6b",
+    "synthetic_full_history_fixture_cases": 8,
+    "passed": 8,
+    "runner_full_source_compile": true,
+    "runner_self_test": true,
+    "real_source_sql_r2": false
+  },
+  "ddl_changed": false,
+  "release_consumed": 0,
+  "final_integration_pending": true
+}

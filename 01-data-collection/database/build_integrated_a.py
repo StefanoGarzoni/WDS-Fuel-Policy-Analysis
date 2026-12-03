@@ -127,6 +127,14 @@ def compare_replay(original,replayed):
         with gzip.open(original,'rb') as a,gzip.open(replayed,'rb') as b: req(sha_stream(a)==sha_stream(b),'decompressed CSV differs '+original.name)
     else: req(read(original)==read(replayed),'source QA differs '+original.name)
 
+def frozen_replay_parser(parser, expected_sha, acquired_on):
+    from datetime import date
+    reference=date.fromisoformat(acquired_on)
+    def replay(original):
+        req(hashlib.sha256(original).hexdigest()==expected_sha,'frozen parser input SHA mismatch')
+        return parser(original,today=reference)
+    return replay
+
 def adapter(root,spec):
     slug,filename,source,targets=spec; path=root/FUEL/slug; m=module(path/filename); req(m.SOURCE_ID==source,'adapter source identity')
     # Full schema is already verified. Only disable legacy per-source DDL installation.
@@ -137,6 +145,12 @@ def adapter(root,spec):
         with m.CSV_FILE.open(encoding='utf-8-sig',newline='') as f: req(list(csv.DictReader(f))==want,'MASE monthly raw replay')
         rows,saved=m.validated_rows(); req({k:v for k,v in saved.items() if k!='generated_at_utc'}=={k:v for k,v in qa.items() if k!='generated_at_utc'},'MASE monthly QA replay'); args=(rows,); fn=m.run_database
     elif slug in ('mase-weekly-prices','ecb-fx','brent-crude'):
+        # Frozen loaders retain all their original validations. Bind the clock
+        # only to the independently certified SHA and original acquisition day.
+        if slug=='ecb-fx':
+            m.parse_zip=frozen_replay_parser(m.parse_zip,'e9eb14dc6b891d182675809374bcc34f2afb3418d1142a3e05fa0bd13637804e','2026-11-22')
+        elif slug=='brent-crude':
+            m.analyze=frozen_replay_parser(m.analyze,'099cc50c88f3f28452b597744ca4c79147211cf15f9bbe3d7e232107d4e94672','2026-11-22')
         rows,_=m.validated_rows(); args=(rows,); fn=m.run_database
     elif slug=='eu-oil-bulletin':
         prices,fx,_=m.validated_rows(); args=(prices,fx); fn=m.run_database
@@ -207,6 +221,16 @@ def self_test():
         except ValueError: pass
         else: raise AssertionError('invalid insert count accepted')
     k={'table_name':'example','name':'PK__example__1234567890ABCDEF','is_primary_key':True,'column_name':'id'}; other=dict(k,name='PK__example__8765432112345678'); g=generated_keys([k]); req(normalize_keys([k],g)==normalize_keys([other],generated_keys([other])),'generated PK rename'); req(normalize_keys([k],g)!=normalize_keys([dict(k,column_name='wrong')],g),'generated PK column mutation'); req(normalize_keys([k],g)!=normalize_keys([other],set()),'explicit PK rename')
+    from datetime import date
+    raw=b'frozen fixture'; calls=[]
+    def parser(original,*,today):
+        calls.append((original,today)); return ('rows','qa')
+    replay=frozen_replay_parser(parser,hashlib.sha256(raw).hexdigest(),'2026-11-22')
+    req(replay(raw)==('rows','qa') and calls==[(raw,date(2026,11,22))],'frozen parser clock fixture')
+    try: replay(raw+b'changed')
+    except ValueError: pass
+    else: raise AssertionError('mutated frozen parser bytes accepted')
+    req(len(calls)==1,'mutated bytes reached parser')
     print('B03A_SELF_TEST_PASS',flush=True)
 
 def main():
@@ -220,10 +244,43 @@ def main():
         e,plan,ga=load_evidence(a.evidence); bare=a.cache/'git_objects'; req(oid(bare,'refs/wds/base')==BASE,'cached Git commit'); root=a.out/'staged'; put(a.out/'staging.json',stage(bare,ga,root)); st,port,pwd=instance(a.cache,e); connect=bootstrap(a.repo,bare,e,plan,st,port,pwd); os.environ.update(WDS_DB_SERVER='127.0.0.1,'+port,WDS_DB_NAME=st['database'],WDS_DB_USER='sa',WDS_DB_PASSWORD=pwd,WDS_DB_DRIVER='ODBC Driver 18 for SQL Server',WDS_DB_ENCRYPT='yes',WDS_DB_TRUST_SERVER_CERTIFICATE='yes')
         con=connect(st['database']); put(a.out/'schema_before.json',schema_check(con.cursor(),e)); con.close(); put(a.out/'instance.json',st)
         for spec in SPECS:
-            slug=spec[0]; t0=time.monotonic(); fn,args=adapter(root,spec); con=connect(st['database']); before=count_scope(con.cursor(),spec); con.close(); req(all(before[k] in (0,v) for k,v in spec[3].items()),'partial source rows '+slug)
-            first=fn('apply',*args); put(a.out/(slug+'_first.json'),{'first':first,'expected_counts':spec[3],'before':before}); second=fn('apply',*args); req(insertion_counts(first)==sum(spec[3].values())-sum(before.values()) and insertion_counts(second)==0,'idempotence '+slug)
-            con=connect(st['database']); req(count_scope(con.cursor(),spec)==spec[3],'source counts '+slug); con.close(); status[slug]='PASS'; put(a.out/(slug+'.json'),{'first':first,'second':second,'expected_counts':spec[3],'before':before,'seconds':round(time.monotonic()-t0,2)}); print('B03_SOURCE_PASS',slug,sum(spec[3].values()),'second_inserted=0',flush=True); del args,fn
-        con=connect(st['database']); c=con.cursor(); result=final_checks(c,e,ga); result['schema_after']=schema_check(c,e); result['database_files']=qrows(c,'SELECT name,type_desc,size*8 AS allocated_kib,FILEPROPERTY(name,\'SpaceUsed\')*8 AS used_kib FROM sys.database_files'); result['table_space']=qrows(c,"SELECT OBJECT_NAME(p.object_id) AS table_name,SUM(p.reserved_page_count)*8 AS reserved_kib,SUM(p.used_page_count)*8 AS used_kib FROM sys.dm_db_partition_stats p WHERE OBJECT_SCHEMA_NAME(p.object_id)='wds' GROUP BY p.object_id ORDER BY table_name"); con.close(); put(a.out/'integrated_a.json',result); status['integration']='PASS'
+            slug=spec[0]; t0=time.monotonic(); phase='raw_replay'; fn=args=None
+            try:
+                fn,args=adapter(root,spec); phase='before_census'
+                con=connect(st['database'])
+                try: before=count_scope(con.cursor(),spec)
+                finally: con.close()
+                req(all(before[k] in (0,v) for k,v in spec[3].items()),'partial source rows '+slug)
+                phase='apply_first'; first=fn('apply',*args); put(a.out/(slug+'_first.json'),{'first':first,'expected_counts':spec[3],'before':before})
+                phase='apply_second'; second=fn('apply',*args); req(insertion_counts(first)==sum(spec[3].values())-sum(before.values()) and insertion_counts(second)==0,'idempotence '+slug)
+                phase='postverify'; con=connect(st['database'])
+                try: req(count_scope(con.cursor(),spec)==spec[3],'source counts '+slug)
+                finally: con.close()
+                status[slug]='PASS'; put(a.out/(slug+'.json'),{'first':first,'second':second,'expected_counts':spec[3],'before':before,'seconds':round(time.monotonic()-t0,2)}); print('B03_SOURCE_PASS',slug,sum(spec[3].values()),'second_inserted=0',flush=True)
+            except Exception as exc:
+                import traceback
+                error=str(exc).replace(pwd,'[REDACTED]'); trace=traceback.format_exc().replace(pwd,'[REDACTED]')
+                status[slug]={'status':'FAIL','phase':phase,'error':error}
+                put(a.out/(slug+'_error.json'),{**status[slug],'traceback':trace,'seconds':round(time.monotonic()-t0,2)})
+                print('B03_SOURCE_FAIL',slug,phase,error,flush=True)
+                # Continue only if the isolated database and its canonical schema
+                # remain available and unchanged. Otherwise stop the shared build.
+                con=connect(st['database'])
+                try: schema_check(con.cursor(),e)
+                finally: con.close()
+            finally: del fn,args
+        if all(status.get(x[0])=='PASS' for x in SPECS):
+            con=connect(st['database']); c=con.cursor()
+            try:
+                result=final_checks(c,e,ga); result['schema_after']=schema_check(c,e); result['database_files']=qrows(c,'SELECT name,type_desc,size*8 AS allocated_kib,FILEPROPERTY(name,\'SpaceUsed\')*8 AS used_kib FROM sys.database_files'); result['table_space']=qrows(c,"SELECT OBJECT_NAME(p.object_id) AS table_name,SUM(p.reserved_page_count)*8 AS reserved_kib,SUM(p.used_page_count)*8 AS used_kib FROM sys.dm_db_partition_stats p WHERE OBJECT_SCHEMA_NAME(p.object_id)='wds' GROUP BY p.object_id ORDER BY table_name")
+            finally: con.close()
+            put(a.out/'integrated_a.json',result); status['integration']='PASS'
+        else:
+            status['integration']='NOT_RUN_SOURCE_FAILURE'
+            con=connect(st['database'])
+            try:
+                put(a.out/'partial_counts.json',{x[0]:count_scope(con.cursor(),x) for x in SPECS})
+            finally: con.close()
     except Exception as exc:
         error=str(exc); error=error.replace(pwd,'[REDACTED]') if pwd else error; status['error']=error; print('B03A_FAIL',error,flush=True)
     finally:

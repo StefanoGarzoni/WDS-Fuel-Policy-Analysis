@@ -125,3 +125,7 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 ## B03A staged — 2026-12-03
 
 [First integrated source-load candidate](B03A_INTEGRATED_LOAD_20261203.md): eight fuel sources, 4,232,015 physical fact/series rows, exact source replay and two loads on a dedicated persistent local candidate instance. Actual SQL pending. B03B+ must add the other certified scopes; do not claim a complete project database. B02 DDL remains unchanged.
+
+## B03A R1 outcome / R2 correction — 2026-12-03
+
+[Owner evidence review](b03a_r1_review_20261203.json): schema and exact source replay/load for both MASE sources PASS, 2,946 facts committed, both reimports zero. ECB stopped before load because frozen 2026-11-22 acquisition was incorrectly assessed against wall clock. R2 binds original certified hashes and acquisition date for ECB and Brent, keeps all original freshness/future-date/value/QA checks and preserves the 103-file frozen staging inventory. Standalone ECB parser also fixes the default clock only for its known immutable hash. No source data or DDL changed. Exact original parser verified by Git blob and eight synthetic regression cases PASS; corrected complete integrated runner compiled and self-test PASS. R2 continues independent sources after source-scoped failure only if canonical schema remains unchanged, records phase and traceback, and refuses integrated PASS if any source fails. Resume same persistent container and volume, preserve all successful facts. Real SQL R2 pending; no fresh Release download.
