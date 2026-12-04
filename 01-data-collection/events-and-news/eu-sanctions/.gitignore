@@ -1,0 +1,5 @@
+# The S07 SQL run log is certification evidence; the root .gitignore excludes *.log.
+!processed/*.log
+# Generated loaders (load_*: about 10 MB; partner_s08_*: S08 only); their SHA-256 are in processed/S0x_SQL_RUN.log.
+load_eu_sanctions_sqlserver.sql
+partner_s08_loader.sql

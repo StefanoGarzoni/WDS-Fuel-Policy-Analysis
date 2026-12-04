@@ -1,6 +1,9 @@
 """S04: profile every stored act text (offline). Writes processed/s04_act_profile.csv; no database write.
 
 usage: python -I profile_eu_sanctions.py
+Reads every raw/SNAPSHOT_MANIFEST_*.csv: rows of kind eu_text_base, eu_text_related, eu_text_corrigendum with status ok
+(act texts) and, for corrigenda without a stored text, the eu_metadata result of their language query
+(processed/s04_metadata_only_corrigenda.csv: metadata only, no text row is created for them).
 Fields are read from the act text (OJ header, title, signature, entry-into-force clause). Energy terms are a
 screening aid for S04/S05, not a relevance decision.
 """
@@ -16,8 +19,9 @@ MONTHS = {m: i for i, m in enumerate("January February March April May June July
 ENERGY = ["crude oil", "petroleum products", "2709", "2710", "price cap", "natural gas", "liquefied natural gas",
           "coal", "oil and gas", "refin", "tanker", "maritime transport", "insurance", "pipeline",
           r"\boil\b", r"\bgas\b", r"\benergy\b"]  # whole words: recall over precision at screening
-COLS = ("celex,regime,kind,linked_from,snapshot_file,sha256,bytes,act_label,oj_reference,oj_date,adoption_date,"
+COLS = ("celex,regime,relation_regimes,kind,linked_from,snapshot_file,sha256,bytes,act_label,oj_reference,oj_date,adoption_date,"
         "signature_place,signature_date,entry_into_force_clause,energy_terms").split(",")
+META_COLS = "celex,regime,linked_from,languages,language_result_file,language_result_sha256,text_status".split(",")
 
 
 def text_of(b):
@@ -49,8 +53,7 @@ def profile(row):
     eif = re.search(r"[^.]*(?:(?:shall|will) enter into force|shall take effect)[^.]*\.", flat)
     low = flat.lower()
     celex = Path(row["source_url"]).name.replace("%28", "(").replace("%29", ")")
-    base = celex if celex in BASES else row["linked_from"]
-    return dict(celex=celex, regime=BASES.get(base, ""), kind=row["kind"], linked_from=row["linked_from"],
+    return dict(celex=celex, regime="", relation_regimes="", kind=row["kind"], linked_from=row["linked_from"],
                 snapshot_file=row["snapshot_file"], sha256=row["sha256"], bytes=row["bytes"], act_label=label,
                 oj_reference=oj_ref, oj_date=oj_date, adoption_date=adoption,
                 signature_place=(done[1] or "") if done else "", signature_date=long_date(done[2]) if done else "",
@@ -59,13 +62,57 @@ def profile(row):
 
 
 def main():
-    rows = []
+    rows, man = [], []
     for m in sorted(RAW.glob("SNAPSHOT_MANIFEST_*.csv")):
-        rows += [r for r in csv.DictReader(m.open(encoding="utf-8", newline=""))
-                 if r["status"] == "ok" and r["kind"].startswith("eu_text")]
+        man += [(m.name, r) for r in csv.DictReader(m.open(encoding="utf-8", newline=""))]
+    rows = [r for _, r in man if r["status"] == "ok" and r["kind"].startswith("eu_text")]
     out = [profile(r) for r in rows]
+    # regime: a base act's own; otherwise that of the act it was acquired from (linked_from), followed up to a base act
+    link = {o["celex"]: o["linked_from"] for o in out}
+    def regime(c, seen=()):
+        if c in BASES:
+            return BASES[c]
+        return regime(link[c], seen + (c,)) if c in link and c not in seen and link[c] else ""
+    # relation_regimes: regimes of every base act whose stored relation list names the act (EUS-008: noted, not resolved)
+    rel = {}
+    for _, r in man:
+        if r["status"] == "ok" and r["kind"] == "eu_metadata" and "sparql_relations_" in r["snapshot_file"]:
+            act = r["snapshot_file"].split("sparql_relations_")[1][:-4]
+            if act in BASES:
+                for x in csv.DictReader((RAW / r["snapshot_file"]).open(encoding="utf-8")):
+                    rel.setdefault(x["other"], set()).add(BASES[act])
+    for o in out:
+        o["regime"] = regime(o["celex"])
+        o["relation_regimes"] = ";".join(sorted(rel.get(o["celex"], set()) | ({BASES[o["celex"]]} if o["celex"] in BASES else set())))
+    # corrigenda with no stored text: language metadata only
+    qarg = {}
+    for mname, r in man:
+        if r["kind"] == "query":
+            qarg[(mname, r["snapshot_file"].split("/")[-1])] = r["linked_from"]
+    stored = {o["celex"] for o in out}
+    meta = {}
+    for mname, r in man:
+        if r["status"] == "ok" and r["kind"] == "eu_metadata" and "sparql_languages_" in r["snapshot_file"]:
+            c = qarg[(mname, r["linked_from"])]
+            langs = sorted(x["lang"].rsplit("/", 1)[1] for x in csv.DictReader((RAW / r["snapshot_file"]).open(encoding="utf-8")))
+            assert "ENG" not in langs and c not in stored, c
+            failed = [x for _, x in man if x["kind"] == "eu_text_corrigendum" and x["status"] != "ok"
+                      and x["source_url"].rsplit("/", 1)[1].replace("%28", "(").replace("%29", ")") == c]
+            meta[c] = dict(celex=c, regime=regime(failed[0]["linked_from"]), linked_from=failed[0]["linked_from"], languages=";".join(langs),
+                           language_result_file=r["snapshot_file"], language_result_sha256=r["sha256"],
+                           text_status=failed[-1]["status"])
     assert len({o["celex"] for o in out}) == len(out), "one stored text per CELEX"
     assert all(o["regime"] in ("RU", "IR") for o in out), "every act traced to a base act"
+    assert all(m["regime"] in ("RU", "IR") for m in meta.values()), "every metadata-only corrigendum traced to a base act"
+    with (OUT.parent / "s04_metadata_only_corrigenda.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=META_COLS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(sorted(meta.values(), key=lambda m: (m["regime"], m["celex"])))
+    from collections import Counter
+    print("texts by kind and regime:", dict(Counter((o["kind"], o["regime"]) for o in out)))
+    print("metadata-only corrigenda:", len(meta), dict(Counter(m["regime"] for m in meta.values())))
+    print("acts named in relation lists of both regimes (EUS-008):", sorted(o["celex"] for o in out if ";" in o["relation_regimes"]))
+    print("regime differs from a relation regime:", sorted(o["celex"] for o in out if o["relation_regimes"] and o["regime"] not in o["relation_regimes"]))
     OUT.parent.mkdir(exist_ok=True)
     with OUT.open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")

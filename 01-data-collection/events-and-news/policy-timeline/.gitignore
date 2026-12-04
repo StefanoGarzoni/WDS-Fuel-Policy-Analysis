@@ -1,0 +1,2 @@
+# The S07 SQL run log is certification evidence; the root .gitignore excludes *.log.
+!processed/*.log

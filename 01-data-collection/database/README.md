@@ -235,3 +235,45 @@ MIMIT charging current selected S09: 15 reports, 4,188 facts, four verified view
 ## B03D policy block staged — 2026-12-03
 
 [build_integrated_d.py](build_integrated_d.py) loads the Fiscal Policies & Incentives block (15 source IDs, 2,008 rows) on the persistent B03 instance after B03C and applies 068 additively. Details and the owner command: [B03D](B03D_INTEGRATED_LOAD_20261203.md). The canonical sequence is now 001-068, contiguous.
+
+## Italian fuel excise rates — DDL 069 (2026-12-04)
+
+[069](schema/069_fuel_excise_rates.sql) adds `wds.fuel_excise_rates`: excise rate phrases exactly as printed in Italian legal provisions, with no unit or lire/euro conversion. Key: source, snapshot SHA-256, event_code, rate_index. It has foreign keys to the setting event in 049 and to `wds.source_snapshots`. Legal events reuse 049 without change. Source: `EVENTS_AND_NEWS__POLICY_TIMELINE`, with 359 snapshots, 290 events and 421 rates (rerun of 2026-12-04, after decision D7; first proof: 340 / 276 / 380). Since S08, 069 also defines `wds.policy_timeline_events_known_at(@as_of)`, `wds.fuel_excise_rates_known_at(@as_of)` and `wds.v_policy_timeline_monthly_excise` (MASE monthly prices joined by publication date only).
+
+Verified with `events-and-news/policy-timeline/run_sql_validation.sh` in a disposable SQL Server 2022 (RTM-CU28) container. Rerun on 2026-12-04:
+- all 70 migrations applied in order;
+- baseline: the 16 Category 2 loaders and 19 validators, giving exactly the 8 allowed failures listed in B03D, plus the eu-sanctions 070 loader and its 14 S07 checks;
+- the policy-timeline loader run twice, the second pass inserting 0 rows;
+- 12 S07 checks;
+- unchanged after the load: Category 2 and eu-sanctions validator results, row checksums, the 051 views, and the 070 tables, functions and module definitions;
+- a 12-row round-trip sample;
+- three negative checks.
+
+The loader's row comparison now also compares `DATALENGTH` of text columns. SQL Server ignores trailing spaces in string comparison, a gap in the first proof ([PT-016](../events-and-news/policy-timeline/DISCREPANCIES.md)). A trailing-space negative check confirms the THROW and the rollback.
+
+See the [log](../events-and-news/policy-timeline/processed/S07_SQL_RUN.log). `initialize_schema.py` on a throwaway local clone plans 001-070: PLAN_ONLY, 70 migrations, 130 batches. S08 (`run_sql_validation.sh s08`, rerun on 2026-12-04) passed: no leakage at every publication date, separate times, and the MASE monthly join through an S08-only SQL loader of the certified CSV (740 rows). Category 2 and eu-sanctions were unchanged. See the [S08 log](../events-and-news/policy-timeline/processed/S08_SQL_RUN.log). No persistent deployment, and the B03 integrated load does not include this source.
+
+**S09 (2026-12-04):** both runs were repeated for the certification, with the current eu-sanctions loader (307 / 466 / 310) as baseline; all checks pass and both logs are byte-identical to the rerun after D7. The source is certified as `policy-timeline-S09-v1` for 191 of 290 events and 287 of 421 rates; see the [certificate](../events-and-news/policy-timeline/CERTIFICATION.md). The other 99 events and 134 rates stay loaded but are excluded: Normattiva serves the current consolidated article, and for them that version starts after the act's entry into force, so the as-of objects would show later wording on the publication date ([PT-017](../events-and-news/policy-timeline/DISCREPANCIES.md)). The certified rows are listed in `processed/s09_certified_rows.csv`; no database column marks them. The database objects are unchanged (069 `60cd440e…c47`).
+
+## EU energy-sanctions provisions and act regimes — DDL 070 (2026-12-04)
+
+[070](schema/070_sanction_energy_provisions.sql) adds two tables for `EVENTS_AND_NEWS__EU_SANCTIONS`. Both have foreign keys to the act event in 049; legal acts reuse `wds.policy_events` (049) without change.
+- `wds.sanction_energy_provisions`: energy-trade provisions of EU sanctions acts, with the text, product terms, CN codes and dated phrases as printed (`quoted_text nvarchar(max)`). `application_date` and `transition_end_date` are each stored only with the verbatim phrase they come from (CHECK). Key: source, snapshot SHA-256, event_code, provision_ref.
+- `wds.sanction_act_regimes`: one row per act event and sanctions regime (EUS-008, owner decision 2026-12-04). A filtered unique index allows one principal regime per event.
+
+Source: 307 snapshots, 307 events, 466 provisions, 310 regime rows.
+
+Verified with `events-and-news/eu-sanctions/run_sql_validation.sh` in a disposable SQL Server 2022 (RTM-CU28) container on 2026-12-04:
+- all 70 migrations applied in order;
+- the baseline was the 16 Category 2 loaders and 19 validators (exactly the 8 allowed B03D failures), plus the policy-timeline 069 loader and its 12 S07 checks;
+- 0 acts shared with the 487 events of other sources, checked before loading;
+- the eu-sanctions loader run twice, the second pass inserting 0 rows;
+- 14 S07 checks;
+- Category 2 and policy-timeline validator results, row checksums, the 051 views and `policy_timeline_events_known_at` unchanged after the load;
+- the eu-sanctions rows unchanged when the Category 2 loaders run again (B03D fingerprint);
+- a 12-row round-trip sample;
+- four negative checks.
+
+See the [log](../events-and-news/eu-sanctions/processed/S07_SQL_RUN.log). `initialize_schema.py` plans 001-070: PLAN_ONLY, 70 migrations, 130 batches (after the S08 objects; S07 re-proven), on a throwaway local clone. Since S08, 070 (SHA-256 `b422a8c1…8318`) also defines `wds.sanction_events_known_at(@as_of)`, `wds.sanction_energy_provisions_known_at(@as_of)`, `wds.sanction_act_regimes_known_at(@as_of)` (visibility by OJ publication date only, never `effective_date`), `wds.v_sanction_events_brent` (EIA Brent quotes before and on or after each OJ date, descriptive) and `wds.v_sanction_monthly_mase` (MASE monthly join by publication date). S08 (`run_sql_validation.sh s08`) passed: no leakage at all 179 publication dates for events, provisions and regimes, separate times, and both join views equal to values computed from the certified Brent and MASE CSVs, loaded by an S08-only SQL loader (9,132 and 740 rows). Category 2 and policy-timeline were unchanged. See the [S08 log](../events-and-news/eu-sanctions/processed/S08_SQL_RUN.log). **The canonical sequence is now 001-070, contiguous.** No persistent deployment, and the B03 integrated load does not include this source.
+
+**S09 (2026-12-04):** both runs were repeated for the certification, with the current policy-timeline loader (290 events) as baseline and 0 acts shared with 501 other-source events; all checks pass. The source is certified as `eu-sanctions-S09-v1`; see the [certificate](../events-and-news/eu-sanctions/CERTIFICATION.md). The database objects are unchanged (070 `b422a8c1…8318`).

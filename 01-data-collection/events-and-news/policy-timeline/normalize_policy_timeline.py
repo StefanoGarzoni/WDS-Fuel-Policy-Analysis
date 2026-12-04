@@ -72,7 +72,7 @@ def main():
                            event_title=f'{a["act_title"]} ({sub.strip()}) {head[1] if head else "Art. " + a["id_articolo"]}'.strip()[:1024],
                            event_url=url, document_date=a["act_date"], announced_date="", enacted_date=a["act_date"],
                            effective_date=act["entry_into_force_date"], gazette_publication_date=a["gu_date"], public_known_date=a["gu_date"],
-                           public_date_basis="GAZZETTA_UFFICIALE", date_evidence_sha256=a["sha256"],
+                           public_date_basis="OFFICIAL_JOURNAL", date_evidence_sha256=a["sha256"],
                            effective_evidence_sha256=act["eif_evidence_sha256"] if act["entry_into_force_date"] else ""))
         for k, m in enumerate(re.finditer(RATE, t), 1):
             rates.append(dict(source_id=SID, source_snapshot_sha256=a["sha256"], event_code=code, rate_index=k,

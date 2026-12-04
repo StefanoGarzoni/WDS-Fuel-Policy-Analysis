@@ -1,0 +1,3 @@
+snapshot_file,source_url,kind,linked_from,retrieved_at_utc,sha256,bytes,content_type,status
+20261204T101831Z/sparql_day_2016-01-16.rq,http://publications.europa.eu/webapi/rdf/sparql,query,2016-01-16,2026-12-04T10:18:31Z,c1473b7875f00d6e57d69db56eb02186ad99956bec3e8b9ab44f2986f57598c1,408,application/sparql-query,ok
+20261204T101831Z/sparql_day_2016-01-16.csv,http://publications.europa.eu/webapi/rdf/sparql,eu_metadata,sparql_day_2016-01-16.rq,2026-12-04T10:18:31Z,64e4ae0c01612ae41b5dfcce0499902e0c75bbfe443aa4f997d7182b7b290ed6,3413,text/csv,ok

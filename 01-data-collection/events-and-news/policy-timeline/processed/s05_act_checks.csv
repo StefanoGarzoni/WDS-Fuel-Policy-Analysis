@@ -1,5 +1,5 @@
 codice_redazionale,act_title,act_date,gu_date,articles,fuel_articles,gu_check,entry_into_force_rule,entry_into_force_date,eif_evidence_sha256,category2_overlap
-095G0523,"DECRETO LEGISLATIVO 26 ottobre 1995, n. 504",1995-10-26,1995-11-29,118,81,ok,not_found,,,no
+095G0523,"DECRETO LEGISLATIVO 26 ottobre 1995, n. 504",1995-10-26,1995-11-29,119,82,ok,not_found,,,no
 007G0264,"LEGGE 24 dicembre 2007, n. 244",2007-12-24,2007-12-28,3,2,ok,other_wording,,5a5b29e07bbbc1a66ab584b0729bd4aef1d2ed5ab0b983ae0bcb3d7a6f39dc12,no
 22G00032,"DECRETO-LEGGE 21 marzo 2022, n. 21",2022-03-21,2022-03-21,89,18,ok,day_following,2022-03-22,49eed72a79c39f97522d2161be6f296b38846c0d16dd604f7298198e41fbf2b9,no
 22G00061,"LEGGE 20 maggio 2022, n. 51",2022-05-20,2022-05-20,1,0,ok,day_following,2022-05-21,49f3073c51a35783dd842b4b95e94580d9f5e4c561df11bde0036a45726dea2a,no
@@ -186,7 +186,7 @@ codice_redazionale,act_title,act_date,gu_date,articles,fuel_articles,gu_check,en
 097G0413,"DECRETO 18 settembre 1997, n. 383",1997-09-18,1997-11-05,5,3,ok,not_found,,,no
 099G0435,"DECRETO DEL PRESIDENTE DELLA REPUBBLICA 30 settembre 1999, n. 361",1999-09-30,1999-10-19,3,2,ok,day_of_publication,1999-10-19,2f40e3365014c863b5fedb63a91fa7745a78fd861f56ebefe74c3f536dd7e462,no
 099G0470,"DECRETO-LEGGE 29 ottobre 1999, n. 383",1999-10-29,1999-10-30,4,3,ok,day_of_publication,1999-10-30,7f9a9e32dd7def149e63a1f4b9d7fc066dfd47913b3125d79fd539598c542dac,no
-000G0325,"DECRETO-LEGGE 30 settembre 2000, n. 268",2000-09-30,2000-10-02,10,5,ok,day_following,2000-10-03,b44aafb47e9b141d9873b888d0bf2cc5fe8bb839e34c00c94ecf24833cd400fc,no
+000G0325,"DECRETO-LEGGE 30 settembre 2000, n. 268",2000-09-30,2000-10-02,11,6,ok,day_following,2000-10-03,b44aafb47e9b141d9873b888d0bf2cc5fe8bb839e34c00c94ecf24833cd400fc,no
 000G0345,"LEGGE 11 ottobre 2000, n. 290",2000-10-11,2000-10-19,6,2,ok,day_following,2000-10-20,bce253395991fcce57aa248f8eda0140f77f36b78f7cc884848dcf19dd7334f1,no
 000G0395,"LEGGE 23 novembre 2000, n. 354",2000-11-23,2000-11-30,1,1,ok,day_following,2000-12-01,799f9625a98a9192afcfab0372b929c4b4e339fe6c56dc9f98bd2bf8729b7700,no
 000G0428,"DECRETO 11 dicembre 2000, n. 375",2000-12-11,2000-12-16,11,8,ok,not_found,,,no
@@ -224,3 +224,13 @@ codice_redazionale,act_title,act_date,gu_date,articles,fuel_articles,gu_check,en
 26G00173,"DECRETO-LEGGE 26 agosto 2026, n. 153",2026-08-26,2026-08-26,4,0,ok,not_found,,,no
 26G00184,"LEGGE 25 settembre 2026, n. 166",2026-09-25,2026-09-25,1,0,ok,day_following,2026-09-26,1c25d397365f44f1916a10396a7ebc17862a385e088657c665b31b088716b849,no
 26G00222,"LEGGE 6 novembre 2026, n. 202",2026-11-06,2026-11-09,1,0,ok,day_following,2026-11-10,a00aeccdf4b2e6957ce82b9d3225e93521d020a449b453d8e742d14908b4c6eb,no
+011G0247,"DECRETO-LEGGE 6 dicembre 2011, n. 201",2011-12-06,2011-12-06,58,11,ok,day_of_publication,2011-12-06,628cdb6e2f26baf84bb0530227200b3a92550bfc86833d8bb1489edb5f451a34,no
+006G0282,"DECRETO-LEGGE 3 ottobre 2006, n. 262",2006-10-03,2006-10-03,48,2,ok,day_of_publication,2006-10-03,8bb4cc0b0fb9b5d338583fb6ce389fa56ae524688e1585d6d41be9d0786a36a5,no
+007G0042,"DECRETO LEGISLATIVO 2 febbraio 2007, n. 26",2007-02-02,2007-03-22,9,7,ok,other_wording,,bb8c227cbc843025a4f86d3c842fb7db4b60ef3c4bc708bfb325080691fc519e,no
+005G0036,"DECRETO-LEGGE 21 febbraio 2005, n. 16",2005-02-21,2005-02-21,2,1,ok,day_following,2005-02-22,6da935961e68f954a53d6c62170bc362acb6d48299fae397a4b0af41d7601d6c,no
+012G0096,"DECRETO-LEGGE 6 giugno 2012, n. 74",2012-06-06,2012-06-07,29,2,ok,day_following,2012-06-08,5094fdab0886f71642da7a26f7c4143bfcd5beeaf768a0d9a751299b18a1e4a3,no
+14G00023,"LEGGE 21 febbraio 2014, n. 9",2014-02-21,2014-02-21,1,0,ok,day_following,2014-02-22,2e325efe0385dfa001f0931740bf0fcc85abad1e859e832e9e503e976e99095d,no
+14G00203,"LEGGE 23 dicembre 2014, n. 190",2014-12-23,2014-12-29,1,1,ok,other_wording,,9c842640bb357f26f8deee18e3ad8a022a437548a3cf8da2edbea5dc93687c0d,yes
+095G0612,"LEGGE 28 dicembre 1995, n. 549",1995-12-28,1995-12-29,3,3,ok,not_found,,,no
+003G0383,"LEGGE 24 dicembre 2003, n. 350",2003-12-24,2003-12-27,4,3,ok,other_wording,,034f1a738aa35e7a8cfaec04dba89abb8116b7c4ecb68636bfff071e60a42be1,no
+003G0388,"DECRETO-LEGGE 24 dicembre 2003, n. 355",2003-12-24,2003-12-29,41,2,ok,day_of_publication,2003-12-29,d9ae135da4e9d0de76c3238dd3a55260b6902639fd5729085e5988baec364191,no

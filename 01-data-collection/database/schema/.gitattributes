@@ -1,5 +1,3 @@
-# Fingerprinted in ev-incentives/CERTIFICATION.md: keep exact bytes.
-04[89]_*.sql -text
-05[01]_*.sql -text
-# Fingerprinted by later policy datasets: keep exact bytes.
-05[2345]_*.sql -text
+# Fingerprinted in the Category 5 S09 certificates: keep exact bytes on every OS (as the root rule for 047).
+069_fuel_excise_rates.sql -text
+070_sanction_energy_provisions.sql -text

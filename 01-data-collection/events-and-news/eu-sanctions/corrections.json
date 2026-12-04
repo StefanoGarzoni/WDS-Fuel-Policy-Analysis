@@ -1,0 +1,20 @@
+{
+  "dataset": "eu-sanctions",
+  "source_id": "EVENTS_AND_NEWS__EU_SANCTIONS",
+  "note": "Exact-key corrections applied by normalize_eu_sanctions.py to processed outputs only; raw files are never changed. Each entry has an issue in DISCREPANCIES.md.",
+  "corrections": [
+    {
+      "issue_id": "EUS-010",
+      "action": "exclude",
+      "key": {
+        "celex": "32023R2465R(02)",
+        "source_snapshot_sha256": "774663b935112210d4c14c360deb6508b22a687e5fd3d65e17e91457782a2368",
+        "snapshot_file": "raw/20261204T102941Z/eu_32023R2465R_02.xhtml"
+      },
+      "original": "Cellar relation list of 32024R2465 gives corrected_by 32023R2465R(02) (raw/20261204T102428Z/sparql_relations_32024R2465.csv); acquired as a corrigendum of 32024R2465",
+      "evidence": "The corrigendum's own text (OJ L 2025/90097, 31.1.2025): \"Corrigendum to Commission Delegated Regulation (EU) 2023/2465 of 17 August 2023 supplementing Regulation (EU) No 1308/2013 of the European Parliament and of the Council as regards marketing standards for eggs ...\"; it corrects neither 32024R2465 nor any act of the Russia or Iran regimes",
+      "effect": "no policy_events row and no provision rows for this text; the raw file and its manifest row stay as received",
+      "decided": "2026-12-04, S06"
+    }
+  ]
+}
