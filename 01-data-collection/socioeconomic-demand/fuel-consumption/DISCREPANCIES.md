@@ -71,3 +71,5 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 
 - FC-A20: 75 Istat values included under two companion identities, exact PDFs with noncommercial/attribution scope. UNEM 138 values excluded from canonical redistributable scope pending permission; URL/SHA retained. No extension of MASE monthly core from unlike annual measures.
 - R8 unresolved source-level differences and BEN quality exclusions retain explicit original/analysis dispositions. R9 SQL gate prepared; 8 local mock/contract tests and Istat exact PDF replay PASS. No actual SQL, cumulative assembly or delta release publication yet. See [R9](R9_SQL_GATE_20261204.md).
+
+- R9 owner gate first attempt: publication/readback PASS; stopped before replay and SQL due to missing runner module in test directory. R2 materializes runner from pinned Git commit; retain original release tag target and cache. Evidence and release pins in [R9 QA](r9_gate_qa.json).

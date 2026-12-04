@@ -1,12 +1,12 @@
 {
-  "status": "R9_OWNER_GATE_STAGED_NOT_EXECUTED",
+  "status": "R9_R2_OWNER_GATE_STAGED_NOT_EXECUTED",
   "date": "2026-12-04",
   "main_schema_commit": "d173156968dd85803712bc2b99265874a11e0c21",
   "canonical_migrations": 68,
   "branch_base": "95ef26c6ec7ce33aba8e3dfeb91a555808e8e712",
   "assets": {
     "release_tag": "cat4-mase-r8-delta-20261204",
-    "publication_status": "PENDING",
+    "publication_status": "PUBLISHED_OWNER_READBACK_AND_API_DIGEST_VERIFIED",
     "handoff": {
       "name": "WDS_MASE_R9_SQL_HANDOFF.zip",
       "sha256": "cca97f866d33dc6ce9809e620552875521abd022e38bca63708c8728646b17e6",
@@ -14,7 +14,9 @@
     },
     "delta": {
       "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
-      "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d"
+      "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+      "id": 831824460,
+      "size_bytes": 469005
     },
     "istat": {
       "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
@@ -31,7 +33,17 @@
         "raw/b95adcd3ff0102b9322851e2f71657e20044e81182b704d58a660b3a185ffb56.pdf": "b95adcd3ff0102b9322851e2f71657e20044e81182b704d58a660b3a185ffb56",
         "snapshots.csv": "8a3cdf693e529369ff57c3327cee620323282591f1e8e97b7e861b6f58ef5dd1",
         "sources.csv": "4f534e04d8f4fe8e1e061f9518dfaebacbecbf50f828fa6f4c32cfa0a869de27"
-      }
+      },
+      "id": 831824599
+    },
+    "release_id": 469058250,
+    "release_target_commit": "e35356d89183ef725cbc90dd98de9978c110fabb",
+    "publication_verification": {
+      "owner_evidence_sha256": "525efc82be2ecaceaca6febdfb7e867af57fe433c66c644907381e2115c46df8",
+      "owner_fresh_readback": "PASS",
+      "reviewer_zip_crc": "PASS",
+      "reviewer_api_digests": "MATCH",
+      "reviewer_remote_binary_readback": "NOT_RUN"
     }
   },
   "scripts": {
@@ -44,8 +56,9 @@
       "sha256": "d04bd9330f3209be23e4771e48b81b5a2dd93525546cf41188b0490eef89c7cb"
     },
     "run_mase_r9_gate": {
-      "blob": "ff7535deeb621624ced95ae3bd1e4b5565c43d19",
-      "sha256": "62be25b47d8538beee6ca9221f810e33d07e086422c2d1d921e54940a748493c"
+      "blob": "721c56dab2d298b8e4274cfcfcc38550449c8ce5",
+      "sha256": "0ed6063809df975665250fe711003be73a839264b9edb721c0645e0130d82355",
+      "previous_blob": "ff7535deeb621624ced95ae3bd1e4b5565c43d19"
     },
     "test_mase_r9": {
       "blob": "631b711c776efa0dae484724f51ce27b8b19cf88",
@@ -81,6 +94,12 @@
     "unem": {
       "positions": 138,
       "disposition": "not redistributable until permission verified; external private research comparison only, original URL and SHA retained"
+    },
+    "owner_first_attempt": {
+      "status": "FAILED_BEFORE_REPLAY_AND_SQL",
+      "reason": "test_mase_r9 imports run_mase_r9_gate, which was omitted from materialization list",
+      "fix": "materialize the pinned runner alongside the test and loader",
+      "r2_verification": "source diff and dependency list checked; actual Windows retry pending"
     }
   }
 }

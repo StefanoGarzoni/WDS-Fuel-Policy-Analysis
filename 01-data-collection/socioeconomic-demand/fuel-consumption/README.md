@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S05 / partial S06 candidate — [R9 selected-scope gate](R9_SQL_GATE_20261204.md) staged. R8 delta verified, 75 Istat comparison values packaged with separate source IDs and original rights/attribution. Expected 983,925 candidates, 1,074,148 evidence rows, 724 snapshots after full replay. [R9 QA pins](r9_gate_qa.json). Cumulative assembly, new asset publication and real SQL pending; no S09 claim.
+**Current stage:** S05 / partial S06 candidate — [R9 selected-scope gate](R9_SQL_GATE_20261204.md) staged. R8 delta verified, 75 Istat comparison values packaged with separate source IDs and original rights/attribution. Expected 983,925 candidates, 1,074,148 evidence rows, 724 snapshots after full replay. [R9 QA pins](r9_gate_qa.json). New delta/Istat assets published and owner readback verified. R9 R2 corrects owner test import failure; cumulative assembly and real SQL pending; no S09 claim.
 
 ## What this directory contains
 

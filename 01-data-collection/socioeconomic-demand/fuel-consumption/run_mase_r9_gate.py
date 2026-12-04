@@ -134,7 +134,7 @@ def main():
    for n,h in DELTA.items():b=z.read(n);check(sha(b)==h,'handoff asset '+n);(uploads/n).write_bytes(b)
   # The delta and Istat original assets are independently retrieved from GitHub after publication.
   pub=[release(a.repo,R4TAG,R4COMMIT,R4,assets),release(a.repo,TAG,a.release_ref,DELTA,assets,uploads)];save(a.evidence/'publication.json',pub)
-  names=['normalize_mase_legacy.py','review_mase_r6.py','prepare_mase_r7.py','normalize_mase_delta_r8.py','assemble_mase_r8.py','build_istat_comparison.py','load_mase_r9.py','test_mase_r9.py','legacy_r5_qa.json','r6_review_qa.json','r7_consolidation_qa.json','r8_delta_qa.json','sql/fuel_demand_draft.sql']
+  names=['normalize_mase_legacy.py','review_mase_r6.py','prepare_mase_r7.py','normalize_mase_delta_r8.py','assemble_mase_r8.py','build_istat_comparison.py','load_mase_r9.py','run_mase_r9_gate.py','test_mase_r9.py','legacy_r5_qa.json','r6_review_qa.json','r7_consolidation_qa.json','r8_delta_qa.json','sql/fuel_demand_draft.sql']
   for n in names:materialize(a.repo,a.ref,D+n,code)
   for path in [DB+'initialize_schema.py',*[DB+'schema/'+x for x in ('001_provenance.sql','002_fuel_prices.sql','003_mase_source_seed.sql','004_monthly_view.sql')],PRICE+'load_canonical_sqlserver.py',PRICE+'raw/prezzi_carburanti_mensili_dati_completi_dal_1996_a_20261118.json',PRICE+'processed/fuel_prices_monthly_all.csv',PRICE+'processed/validation_report.json']:materialize(a.repo,MAIN,path,code)
   src=code/D;originals=assets/list(R4)[0];primary=assets/list(R4)[1];delta=assets/list(DELTA)[0];istat=assets/list(DELTA)[1]
