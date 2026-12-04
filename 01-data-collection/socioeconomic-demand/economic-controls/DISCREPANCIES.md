@@ -23,3 +23,5 @@
 - EC-A05: owner self-test WinError 32/267 before acquisition; R2 explicit XML stream ownership and invalid-input file handle regression checks. Local extracted functions tested; Windows retry pending. See [R2 note](S02_ACQUISITION_20261204.md).
 
 - EC-A06: connection interruption recovered via cache; R2 second acquisition 17/18 flows, 9/9 history. Monthly employment rate observations timed out; metadata already present. Exact archive and raw integrity checked, one targeted retry pending. No new numeric discrepancy claim.
+
+- EC-A07: repeated full monthly employment-rate timeout with otherwise intact cache; five nonoverlapping time windows staged, native dimension census verified from actual DSD; delta-only recovery. No complete source scope claim until live responses reviewed.
