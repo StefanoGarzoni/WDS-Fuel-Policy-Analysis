@@ -1,0 +1,2 @@
+-r requirements-acquisition.txt
+pyodbc==5.2.0

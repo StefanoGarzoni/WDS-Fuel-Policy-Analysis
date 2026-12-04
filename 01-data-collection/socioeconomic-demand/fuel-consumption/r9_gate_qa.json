@@ -1,0 +1,86 @@
+{
+  "status": "R9_OWNER_GATE_STAGED_NOT_EXECUTED",
+  "date": "2026-12-04",
+  "main_schema_commit": "d173156968dd85803712bc2b99265874a11e0c21",
+  "canonical_migrations": 68,
+  "branch_base": "95ef26c6ec7ce33aba8e3dfeb91a555808e8e712",
+  "assets": {
+    "release_tag": "cat4-mase-r8-delta-20261204",
+    "publication_status": "PENDING",
+    "handoff": {
+      "name": "WDS_MASE_R9_SQL_HANDOFF.zip",
+      "sha256": "cca97f866d33dc6ce9809e620552875521abd022e38bca63708c8728646b17e6",
+      "size_bytes": 4652087
+    },
+    "delta": {
+      "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+      "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d"
+    },
+    "istat": {
+      "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+      "sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a",
+      "size_bytes": 4182744,
+      "source_count": 2,
+      "snapshot_count": 2,
+      "fact_count": 75,
+      "evidence_count": 75,
+      "member_sha256": {
+        "evidence.csv": "08e0c04e86fd60103baf22409e581d53c595b1a74e524da9ba4fbb0e1ddceac9",
+        "facts.csv": "0d440a6e31d8b286431ac9376e121e3b6b24c093bce5757bbd2cd0501be2e2bb",
+        "raw/64c281ff370e21a347e302a8946d78c139905942440c9cb7688015e9950771ea.pdf": "64c281ff370e21a347e302a8946d78c139905942440c9cb7688015e9950771ea",
+        "raw/b95adcd3ff0102b9322851e2f71657e20044e81182b704d58a660b3a185ffb56.pdf": "b95adcd3ff0102b9322851e2f71657e20044e81182b704d58a660b3a185ffb56",
+        "snapshots.csv": "8a3cdf693e529369ff57c3327cee620323282591f1e8e97b7e861b6f58ef5dd1",
+        "sources.csv": "4f534e04d8f4fe8e1e061f9518dfaebacbecbf50f828fa6f4c32cfa0a869de27"
+      }
+    }
+  },
+  "scripts": {
+    "build_istat_comparison": {
+      "blob": "ed43b232a0a839d44d97dacb1126e7c1a8c57673",
+      "sha256": "282a786e286a97413327ace8bef0b14a1300e3fa66cc3b4f99e70959b528741f"
+    },
+    "load_mase_r9": {
+      "blob": "aa3b9dbde8d4f0f5cc1ed13f492a7d4008e3b8f8",
+      "sha256": "d04bd9330f3209be23e4771e48b81b5a2dd93525546cf41188b0490eef89c7cb"
+    },
+    "run_mase_r9_gate": {
+      "blob": "ff7535deeb621624ced95ae3bd1e4b5565c43d19",
+      "sha256": "62be25b47d8538beee6ca9221f810e33d07e086422c2d1d921e54940a748493c"
+    },
+    "test_mase_r9": {
+      "blob": "631b711c776efa0dae484724f51ce27b8b19cf88",
+      "sha256": "71cf07bd3ef69c43ce72f390acdc0c9fdc134a7bce4760c3f281ab60b839e5b8"
+    }
+  },
+  "expected_combined": {
+    "source_ids": 3,
+    "snapshots": 724,
+    "facts": 983925,
+    "numeric_facts": 935318,
+    "blank_facts": 48437,
+    "non_numeric_facts": 170,
+    "observation_keys": 982902,
+    "evidence": 1074148,
+    "decisions": 1023,
+    "core_map": 1353,
+    "study_price_demand_join": 168
+  },
+  "verification": {
+    "local_python_compilation": "PASS",
+    "offline_contract_tests": {
+      "passed": 8,
+      "failed": 0,
+      "scope": "mock transaction and typed readback contract, not SQL Server"
+    },
+    "istat_original_replay": "PASS_BYTE_EQUAL_FACTS_AND_EVIDENCE_75",
+    "asset_pins": "PASS",
+    "r8_typed_rows": "PASS",
+    "annual_core_max_scale": 1,
+    "full_r7_r8_assembly": "PENDING_OWNER",
+    "sql": "PENDING_OWNER",
+    "unem": {
+      "positions": 138,
+      "disposition": "not redistributable until permission verified; external private research comparison only, original URL and SHA retained"
+    }
+  }
+}

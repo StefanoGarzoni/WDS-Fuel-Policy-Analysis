@@ -1,5 +1,5 @@
 -- DESIGN DRAFT ONLY. Not a numbered migration. Never apply to the existing B01-B06 database.
--- Requires canonical 001_provenance.sql. R8 preliminary delta scope added; final assembly and real SQL Server 2022 validation pending.
+-- Requires canonical 001_provenance.sql. R9 SISEN + Istat selected scope; full assembly and real SQL Server 2022 validation pending.
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 GO
@@ -127,9 +127,9 @@ GO
 CREATE OR ALTER VIEW wds.v_fuel_demand_core_monthly AS
 SELECT c.source_id,c.[month],c.product,c.family,c.series_role,c.fact_value_id,
        f.source_unit,f.[value] AS original_value_text,
-       CONVERT(decimal(28,6),f.[value])*CONVERT(decimal(4,0),c.conversion_multiplier) AS value_tonnes,
+       CASE WHEN f.value_scale<=6 THEN TRY_CONVERT(decimal(28,6),f.[value])*CONVERT(decimal(4,0),c.conversion_multiplier) END AS value_tonnes,
        f.selection_basis
 FROM wds.fuel_demand_core_map c
 JOIN wds.v_fuel_demand_native_resolved f ON f.source_id=c.source_id AND f.fact_value_id=c.fact_value_id
-WHERE f.family=c.family AND f.source_unit=c.unit AND f.reference_start=c.[month] AND f.grain='month' AND f.geo_level='country' AND f.geo_code='IT';
+WHERE f.family=c.family AND f.source_unit=c.unit AND f.reference_start=c.[month] AND f.grain='month' AND f.geo_level='country' AND f.geo_code='IT' AND f.value_scale<=6;
 GO

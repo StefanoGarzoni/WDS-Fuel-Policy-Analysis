@@ -66,3 +66,8 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 - FC-A25: 2,880 bilingual quantity pairs identical; preserve both physical cells, one candidate; percentages remain in originals, not separate quantity facts. Source-estimated # rows flagged.
 - FC-A26: 2025 comparison differs from annual definitive for Jan diesel (-3), Feb diesel (-4) and Feb gasoline (-10), all THS_T; no overwrite. 34/60 cumulative diagnostics differ (max 58 THS_T); no recomputed source values.
 - FC-A27: petrol and diesel monthly total vs network/extranetwork parts differs in 20/20 comparisons per product; native labels preserved, not certified additive components. [R8 QA](r8_delta_qa.json). Full assembly, publication, external companion review and SQL pending.
+
+## R9 historical disposition and gate — 2026-12-04
+
+- FC-A20: 75 Istat values included under two companion identities, exact PDFs with noncommercial/attribution scope. UNEM 138 values excluded from canonical redistributable scope pending permission; URL/SHA retained. No extension of MASE monthly core from unlike annual measures.
+- R8 unresolved source-level differences and BEN quality exclusions retain explicit original/analysis dispositions. R9 SQL gate prepared; 8 local mock/contract tests and Istat exact PDF replay PASS. No actual SQL, cumulative assembly or delta release publication yet. See [R9](R9_SQL_GATE_20261204.md).

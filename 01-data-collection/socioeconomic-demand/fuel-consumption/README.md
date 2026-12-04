@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S05 / partial S06 candidate — [R8 preliminary delta](R8_PRELIMINARY_DELTA_20261204.md) verified 10 additional originals, 2,880 numeric candidates and 5,760 evidence rows. [R7 consolidation](R7_CONSOLIDATION_20261204.md) · [R8 QA](r8_delta_qa.json) · [Publication pins](primary_r4_artifacts.json). Combined assembly, external historical disposition, delta publication and final SQL pending.
+**Current stage:** S05 / partial S06 candidate — [R9 selected-scope gate](R9_SQL_GATE_20261204.md) staged. R8 delta verified, 75 Istat comparison values packaged with separate source IDs and original rights/attribution. Expected 983,925 candidates, 1,074,148 evidence rows, 724 snapshots after full replay. [R9 QA pins](r9_gate_qa.json). Cumulative assembly, new asset publication and real SQL pending; no S09 claim.
 
 ## What this directory contains
 
@@ -46,6 +46,12 @@
 | [assemble_mase_r8.py](assemble_mase_r8.py) | Pinned streaming cumulative assembly and collision guard |
 | [R8_PRELIMINARY_DELTA_20261204.md](R8_PRELIMINARY_DELTA_20261204.md) | Live delta findings, diagnostics, reproduction and next gate |
 | [r8_delta_qa.json](r8_delta_qa.json) | Exact delta/script/export pins and expected combined census |
+| [build_istat_comparison.py](build_istat_comparison.py) | Original Istat companion package and exact replay |
+| [load_mase_r9.py](load_mase_r9.py) | Scoped typed SQL loader, exact readback and repeat-zero |
+| [run_mase_r9_gate.py](run_mase_r9_gate.py) | Single publication/replay/SQL owner gate |
+| [test_mase_r9.py](test_mase_r9.py) | Offline contract tests |
+| [R9_SQL_GATE_20261204.md](R9_SQL_GATE_20261204.md) | Historical source dispositions and selected gate |
+| [r9_gate_qa.json](r9_gate_qa.json) | R9 archive/code pins, actual local tests and expected SQL census |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -61,7 +67,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 | Property | Mapping |
 | --- | --- |
-| Source ID | `SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION` ([registry](../../database/source_catalog.csv)) |
+| Source ID | `SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION` + `_ISTAT_ENV` and `_ISTAT_HISTORY` companion suffixes ([registry](../../database/source_catalog.csv)) |
 | SQL destination | `wds.fuel_demand` — **logical draft**, paired with `wds.fuel_demand_evidence`; DDL pending |
 | Natural record key | source, native family, interval/grain, geography, product/channel, unit; value/state versions and separate physical evidence |
 | Proposed fields | month, fuel product, delivered/consumed volume or mass, unit and revisions. |
