@@ -1,5 +1,5 @@
 {
-  "status": "R9_R2_OWNER_GATE_STAGED_NOT_EXECUTED",
+  "status": "R9_R3_OWNER_GATE_STAGED_NOT_EXECUTED",
   "date": "2026-12-04",
   "main_schema_commit": "d173156968dd85803712bc2b99265874a11e0c21",
   "canonical_migrations": 68,
@@ -56,13 +56,14 @@
       "sha256": "d04bd9330f3209be23e4771e48b81b5a2dd93525546cf41188b0490eef89c7cb"
     },
     "run_mase_r9_gate": {
-      "blob": "721c56dab2d298b8e4274cfcfcc38550449c8ce5",
-      "sha256": "0ed6063809df975665250fe711003be73a839264b9edb721c0645e0130d82355",
-      "previous_blob": "ff7535deeb621624ced95ae3bd1e4b5565c43d19"
+      "blob": "5db029ec9fc7af973ee4c1f22c469f6a0f329887",
+      "sha256": "ece50a55c809c42db9b31fea05f013f556f8908d69ab117d0900e665e34cac0f",
+      "previous_blob": "721c56dab2d298b8e4274cfcfcc38550449c8ce5"
     },
     "test_mase_r9": {
-      "blob": "631b711c776efa0dae484724f51ce27b8b19cf88",
-      "sha256": "71cf07bd3ef69c43ce72f390acdc0c9fdc134a7bce4760c3f281ab60b839e5b8"
+      "blob": "74464d84db67b0ce8582a9a1dbfcb1cf11f12feb",
+      "sha256": "33116497b4223749fdbeb56ffe8c2c6b5919dd378041242a96876dca700e9640",
+      "previous_blob": "631b711c776efa0dae484724f51ce27b8b19cf88"
     }
   },
   "expected_combined": {
@@ -81,9 +82,9 @@
   "verification": {
     "local_python_compilation": "PASS",
     "offline_contract_tests": {
-      "passed": 8,
+      "passed": 11,
       "failed": 0,
-      "scope": "mock transaction and typed readback contract, not SQL Server"
+      "scope": "actual patched runner and loader local contract tests, CRLF fixtures and mocks; not SQL Server"
     },
     "istat_original_replay": "PASS_BYTE_EQUAL_FACTS_AND_EVIDENCE_75",
     "asset_pins": "PASS",
@@ -100,6 +101,17 @@
       "reason": "test_mase_r9 imports run_mase_r9_gate, which was omitted from materialization list",
       "fix": "materialize the pinned runner alongside the test and loader",
       "r2_verification": "source diff and dependency list checked; actual Windows retry pending"
+    },
+    "owner_second_attempt": {
+      "evidence_sha256": "e1e8d6d2521a03e85245dbdbba917378d895d9c54da96ab2573721c2e534430d",
+      "evidence_crc": "PASS",
+      "offline_tests": "8/8 PASS",
+      "legacy_csv_hashes": "3/3 MATCH",
+      "status": "FAILED_BEFORE_R6_AND_SQL_AT_LEGACY_QA_HASH",
+      "cause": "likely CRLF vs LF generated JSON; source writer uses platform newline, actual owner QA bytes not in failure evidence",
+      "r3_fix": "only generated QA JSON line ending normalization if canonical SHA exactly matches existing pin; atomic readback; CSV and originals strict",
+      "r3_local_tests": "11/11 PASS with Windows CRLF fixtures, cache reuse, fresh output, tampered JSON, lone CR, added whitespace, CSV CRLF and missing file rejection",
+      "r3_owner": "PENDING"
     }
   }
 }

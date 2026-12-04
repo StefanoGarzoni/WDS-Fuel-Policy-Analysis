@@ -44,6 +44,24 @@ class Contract(unittest.TestCase):
    with patch.object(g,'run') as r:g.step('unused',p,[],{'x':pin});r.assert_not_called()
    (p/'x').write_bytes(b'wrong')
    with self.assertRaises(RuntimeError):g.step('unused',p,[],{'x':pin})
+ def test_qa_crlf_cache_reuse(self):
+  with tempfile.TemporaryDirectory() as t:
+   p=Path(t);b=b'{\n  "rows": 42\n}\n';q=p/'legacy_qa.json';q.write_bytes(b.replace(b'\n',b'\r\n'));c=p/'data.csv';c.write_bytes(b'a,b\n1,2\n')
+   with patch.object(g,'run') as r:g.step('unused',p,[],{'data.csv':l.sha(c.read_bytes()),'legacy_qa.json':l.sha(b)});r.assert_not_called()
+   self.assertEqual(q.read_bytes(),b)
+ def test_qa_crlf_fresh_replay(self):
+  with tempfile.TemporaryDirectory() as t:
+   p=Path(t)/'output';b=b'{\n  "rows": 42\n}\n'
+   def generate(*args):p.mkdir();(p/'legacy_qa.json').write_bytes(b.replace(b'\n',b'\r\n'))
+   with patch.object(g,'run',side_effect=generate):g.step('unused',p,[],{'legacy_qa.json':l.sha(b)})
+   self.assertEqual((p/'legacy_qa.json').read_bytes(),b)
+ def test_qa_tamper_and_csv_crlf_rejected(self):
+  with tempfile.TemporaryDirectory() as t:
+   p=Path(t);b=b'{\n  "rows": 42\n}\n';q=p/'legacy_qa.json'
+   for bad in (b.replace(b'42',b'43').replace(b'\n',b'\r\n'),b.replace(b'\n',b'\r'),b+b' '):
+    q.write_bytes(bad);self.assertFalse(g.verify_replay_file(q,l.sha(b)));self.assertEqual(q.read_bytes(),bad)
+   c=p/'data.csv';c.write_bytes(b'a,b\r\n1,2\r\n');self.assertFalse(g.verify_replay_file(c,l.sha(b'a,b\n1,2\n')))
+   self.assertFalse(g.verify_replay_file(p/'absent.json',l.sha(b)))
  def test_istat_invalid_pin(self):
   with tempfile.TemporaryDirectory() as t:
    p=Path(t)/'invalid.zip'

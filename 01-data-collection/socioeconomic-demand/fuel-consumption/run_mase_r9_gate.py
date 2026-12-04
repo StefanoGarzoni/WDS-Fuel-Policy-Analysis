@@ -58,12 +58,25 @@ def release(repo,tag,ref,pins,folder,upload=None):
   print('REMOTE_ASSET_PASS',n,flush=True)
  return {'release_id':info['id'],'tag':tag,'target':ref,'assets':out}
 
+def verify_replay_file(p,h):
+ if not p.is_file():return False
+ if digest(p)==h:return True
+ # Only generated QA JSON may have platform-specific line endings.
+ if p.name not in ('legacy_qa.json','qa.json'):return False
+ raw=p.read_bytes();canonical=raw.replace(b'\r\n',b'\n')
+ if canonical==raw or b'\r' in canonical or sha(canonical)!=h:return False
+ json.loads(canonical.decode('utf-8'))
+ temp=p.with_name(p.name+'.lf.tmp');temp.write_bytes(canonical);temp.replace(p)
+ check(digest(p)==h,'Canonical JSON readback '+str(p))
+ print('QA_LINE_ENDINGS_CANONICALIZED',p.name,'raw_sha256='+sha(raw),'canonical_sha256='+h,flush=True)
+ return True
+
 def step(script,folder,args,pins):
  if folder.exists():
-  if all((folder/n).is_file() and digest(folder/n)==h for n,h in pins.items()):print('REUSE_VERIFIED',folder.name,flush=True);return
+  if all(verify_replay_file(folder/n,h) for n,h in pins.items()):print('REUSE_VERIFIED',folder.name,flush=True);return
   raise RuntimeError('Partial or different output: preserve and rename '+str(folder)+' before retry')
  run(sys.executable,'-B',script,*args,'--out',folder)
- for n,h in pins.items():check(digest(folder/n)==h,'Replay hash mismatch '+folder.name+'/'+n)
+ for n,h in pins.items():check(verify_replay_file(folder/n,h),'Replay hash mismatch '+folder.name+'/'+n)
  print('REPLAY_PASS',folder.name,flush=True)
 
 def sql_gate(a,code,work,evidence,combined,istat):

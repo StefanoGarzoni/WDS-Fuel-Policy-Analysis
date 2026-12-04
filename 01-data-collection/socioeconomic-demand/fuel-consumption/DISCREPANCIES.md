@@ -73,3 +73,5 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 - R8 unresolved source-level differences and BEN quality exclusions retain explicit original/analysis dispositions. R9 SQL gate prepared; 8 local mock/contract tests and Istat exact PDF replay PASS. No actual SQL, cumulative assembly or delta release publication yet. See [R9](R9_SQL_GATE_20261204.md).
 
 - R9 owner gate first attempt: publication/readback PASS; stopped before replay and SQL due to missing runner module in test directory. R2 materializes runner from pinned Git commit; retain original release tag target and cache. Evidence and release pins in [R9 QA](r9_gate_qa.json).
+
+- R9 R2: 8/8 tests and three legacy CSV hashes PASS; generated legacy QA JSON hash mismatch, likely Windows line endings. R3 strict LF canonicalization only if exact frozen QA SHA matches; 11/11 local contract tests PASS; owner replay pending. Failure evidence lacks actual QA bytes; no claim that the cause is conclusively confirmed.
