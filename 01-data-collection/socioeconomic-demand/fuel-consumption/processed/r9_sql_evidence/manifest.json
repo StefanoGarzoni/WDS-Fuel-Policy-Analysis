@@ -22,7 +22,7 @@
       "schema.json": "e9deab421af115f4903581cd1e6c213ed707017487c8ea10f8c19435b0325b60",
       "sql.json": "0e2e899fc6bc0abe8f36d6df5754ca00fdfe2077eeef3cef194abadc322e5f21"
     },
-    "full_zip_publication": "PENDING_BATCH_UPLOAD",
+    "full_zip_publication": "PUBLISHED_OWNER_READBACK_API_DIGEST_VERIFIED",
     "exact_original_members_committed": {
       "sql.json": "548fc2784c511f6339538cdf762366e2e5d474c2",
       "join.json": "1f773e32945f3bb497f3b2c1b3fabb6541f07067",
@@ -30,6 +30,16 @@
       "environment.json": "f2d02aa09781f77cf8370f986a0aff4ad50b4599",
       "publication.json": "9d991db31c7956efe486e306241225f2e035054a",
       "combined_assembly_qa.json": "5d9f5d5dda29ecdae6555091cfca79870f2541b4"
+    },
+    "release": {
+      "tag": "cat4-mase-r8-delta-20261204",
+      "release_id": 469058250,
+      "asset_id": 833685511,
+      "size_bytes": 25398,
+      "sha256": "0681038c55d3f384951a21a78e952d55cfefc78e72c43c02a6d66339c0f9901f",
+      "owner_fresh_readback": "PASS",
+      "reviewer_api_digest": "MATCH",
+      "reviewer_remote_binary_readback": "NOT_RUN"
     }
   },
   "canonical_migration": {

@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly/annual by variable
 - **Role in the study:** Economic production, employment and activity as price/demand controls.
 
-**Current stage:** S02 verified scope / S03 acquisition staged — [source assessment and overlap audit](S02_ACQUISITION_20261204.md). 18 target SDMX subflows and two historic archive publications; original retrieval and profiling pending.
+**Current stage:** S02 verified scope / S03 acquisition staged — [source assessment and overlap audit](S02_ACQUISITION_20261204.md). 17/18 SDMX responses and 9/9 historical documents acquired; 42 original objects independently hash verified. Monthly employment rate data pending (timeout); full profiling and certification pending.
 
 ## What this directory contains
 
