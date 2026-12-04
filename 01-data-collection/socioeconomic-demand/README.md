@@ -4,7 +4,7 @@ Economic and transport variables needed to explain fuel use and limit confoundin
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Socioeconomic Drivers & Fuel Demand** → individual datasets.
 
-**Parallel acquisition checkpoint (2026-12-03):** first dataset, [MASE consumption](fuel-consumption/S02_SOURCE_ASSESSMENT_20261203.md), has R4 verified 715 originals and [partial S06 candidate](fuel-consumption/R4_PRIMARY_CANDIDATE_20261203.md) for 496 workbooks. Legacy/history, source publication and SQL pending. The remaining six are S02. Existing Category 1 oil import/stock facts are a reuse candidate for the seventh dataset, not a second copy of the same observations. Existing integrated B01–B06 frozen scope remains unchanged.
+**Parallel acquisition checkpoint (2026-12-03):** first dataset, [MASE consumption](fuel-consumption/S02_SOURCE_ASSESSMENT_20261203.md), has R4 verified 715 originals and [partial S06 candidate](fuel-consumption/R4_PRIMARY_CANDIDATE_20261203.md) for 496 workbooks. R4 source and candidate release published and hash verified; [R5 legacy](fuel-consumption/R5_LEGACY_20261204.md) normalized all 192 historical HTML originals. BEN/history review, semantic reconciliation and SQL pending. The remaining six are S02. Existing Category 1 oil import/stock facts are a reuse candidate for the seventh dataset, not a second copy of the same observations. Existing integrated B01–B06 frozen scope remains unchanged.
 
 ## Dataset directories
 

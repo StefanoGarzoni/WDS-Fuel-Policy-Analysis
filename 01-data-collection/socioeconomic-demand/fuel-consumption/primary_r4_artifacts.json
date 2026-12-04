@@ -1,16 +1,24 @@
 {
-  "status": "LOCAL_VERIFIED_PUBLICATION_PENDING",
+  "status": "PUBLISHED_OWNER_READBACK_AND_API_DIGEST_VERIFIED",
   "release_tag": "cat4-mase-r4-primary-20261203",
   "assets": [
     {
       "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
       "size_bytes": 25393732,
-      "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059"
+      "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+      "id": 831237067,
+      "state": "uploaded",
+      "api_digest": "sha256:592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+      "owner_fresh_download_sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059"
     },
     {
       "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
       "size_bytes": 132426525,
-      "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996"
+      "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+      "id": 831237851,
+      "state": "uploaded",
+      "api_digest": "sha256:ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+      "owner_fresh_download_sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996"
     }
   ],
   "candidate_exports": {
@@ -36,7 +44,17 @@
     "mixed_state_keys": 24,
     "core_monthly_rows": 864
   },
-  "release_asset_ids": null,
+  "release_asset_ids": {
+    "WDS_MASE_SISEN_ORIGINALS_R4_zip": 831237067,
+    "WDS_MASE_PRIMARY_CANDIDATE_R4_zip": 831237851
+  },
   "sql_status": "NOT_TESTED",
-  "certification": "NONE"
+  "certification": "NONE",
+  "release_id": 468881661,
+  "release_target_commit": "d16c1cec18204aa78f5393e0f63efdae692b0b36",
+  "publication_verification": {
+    "date": "2026-12-04",
+    "owner": "PUBLICATION_AND_READBACK_PASS",
+    "reviewer": "GitHub API release metadata, asset digests and tag commit independently matched; no reviewer fresh remote binary download"
+  }
 }

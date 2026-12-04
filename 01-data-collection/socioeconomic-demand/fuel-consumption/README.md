@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S04 / partial S06 candidate — R4 verified (715/715 originals); 496 primary original workbooks normalized, 893,159 value/state candidates and 980,502 evidence links. [R4 audit and candidate](R4_PRIMARY_CANDIDATE_20261203.md) · [Artifact manifest](primary_r4_artifacts.json). Legacy/history and conflicts, publication, real SQL and S09 pending.
+**Current stage:** S04 / partial S06 candidate — R4 verified and published; 496 primary workbooks and 192 legacy HTML documents normalized. [R4 candidate](R4_PRIMARY_CANDIDATE_20261203.md) · [Publication pins](primary_r4_artifacts.json) · [R5 legacy review](R5_LEGACY_20261204.md). BEN, historical rights, cross-family reconciliation and real SQL pending.
 
 ## What this directory contains
 
@@ -26,10 +26,13 @@
 | [R3_AUDIT_R4_RECOVERY_20261203.md](R3_AUDIT_R4_RECOVERY_20261203.md) | Verified R3 census, targeted recovery, ER and overlap review |
 | [recover_profile_mase_r4.py](recover_profile_mase_r4.py) | R4 recovery and native-position profiling |
 | [R4_PRIMARY_CANDIDATE_20261203.md](R4_PRIMARY_CANDIDATE_20261203.md) | Verified source audit, candidate counts, ER and reproduction |
-| [primary_r4_artifacts.json](primary_r4_artifacts.json) | Immutable original and candidate package pins, upload pending |
+| [primary_r4_artifacts.json](primary_r4_artifacts.json) | Immutable original and candidate package pins, published and readback verified |
 | [build_sisen_archive.py](build_sisen_archive.py) | Canonical SISEN package builder |
 | [normalize_mase_primary.py](normalize_mase_primary.py) | Annual and modern-bulletin normalization |
 | [deduplicate_primary_mase.py](deduplicate_primary_mase.py) | Native-scope distinct candidates and lineage links |
+| [normalize_mase_legacy.py](normalize_mase_legacy.py) | Historic HTML native-scope candidate and evidence exports |
+| [R5_LEGACY_20261204.md](R5_LEGACY_20261204.md) | Historical review, verified publication and main compatibility |
+| [legacy_r5_qa.json](legacy_r5_qa.json) | Legacy replay and export digest pins |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

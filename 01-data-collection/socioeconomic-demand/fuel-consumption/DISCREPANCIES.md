@@ -41,3 +41,7 @@ See [R3 audit/R4](R3_AUDIT_R4_RECOVERY_20261203.md). No numeric corrections or c
 ## R4 evidence and primary review — 2026-12-03
 
 FC-A09/A10 recovery executed: 34/34 originals and 3/3 rendered references, 715/715 profiles. FC-A08 July 2023 Tab.11 alias proven May by internal date; July remains missing. FC-A12 2022 workbook unit header absent, same-year 2023 comparison header corroborates unit; 13 row35 lubricant values differ (no overwrite). FC-A13 2014 row9 C18/C24 numeric 123/108 without source labels, quarantine. FC-A14 2024 FLUIDO 3/5 cumulative Aug–Nov #VALUE!, retain nonnumeric state. FC-A15 995 primary native keys multiple numeric values; 24 mixed-state keys; no assumed latest value or precision correction. See [R4 candidate](R4_PRIMARY_CANDIDATE_20261203.md). Legacy/history, publication and SQL pending.
+
+## R5 historical HTML and publication — 2026-12-04
+
+FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mixed-state keys; keep raw cells, no blank-to-zero or numeric duplication. FC-A17: 288 monthly diagnostic pairs between historic national totals and annual core show large measure/vintage differences, including motor diesel; no automatic equivalence, replacement or aggregate across sources. 192/192 original HTML replays matched and normalized; 72 literal dashes nonnumeric. R4 release upload and fresh owner hash readback PASS; API digests and commit tag independently checked. See [R5](R5_LEGACY_20261204.md). BEN and final SQL pending.

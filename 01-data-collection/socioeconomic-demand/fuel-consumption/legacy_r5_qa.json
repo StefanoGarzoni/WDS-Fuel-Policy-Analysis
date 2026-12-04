@@ -1,0 +1,75 @@
+{
+  "source_package_sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+  "script_git_blob": "bc7a671748d77cc1a436e7ed4476e6da7db366ae",
+  "script_sha256": "23be6a5a1e1a74bd1094b9ab39d5582c1fa89f6cda53176694b30ba55c8c04a1",
+  "raw_html_replay": {
+    "objects": 192,
+    "native_rows": 14823,
+    "native_positions": 269020,
+    "exact": true
+  },
+  "deterministic_replay": "PASS_BYTE_EQUAL_ALL_FOUR_OUTPUTS",
+  "html_objects": 192,
+  "period_counts": {
+    "month": 96,
+    "annual": 40,
+    "quarter": 38,
+    "ytd": 18
+  },
+  "physical_positions": 87038,
+  "candidate_rows": 87038,
+  "observation_keys": 87034,
+  "numeric_conflicts": 0,
+  "mixed_state_keys": 4,
+  "counts": {
+    "numeric": 61183,
+    "blank": 25783,
+    "non_numeric": 72
+  },
+  "families": {
+    "legacy_national": {
+      "numeric": 32467,
+      "blank": 24713
+    },
+    "legacy_territory": {
+      "numeric": 26118,
+      "blank": 1058,
+      "non_numeric": 72
+    },
+    "legacy_2013_national": {
+      "numeric": 366,
+      "blank": 12
+    },
+    "legacy_2013_territory": {
+      "numeric": 2232
+    }
+  },
+  "exports": {
+    "legacy_native_cells.csv": "bc9117dc37b772c43a999023e637cbc8c354ca4c958e98d5306150a29509b714",
+    "legacy_candidates.csv": "ec3d1fb734402ec7c88ee2aa4a4da1aaeda528918d17b9ba95fd3f38b4141820",
+    "legacy_evidence.csv": "195c5523759b0d1ddf51a61cc2b4924d48792717419411e82eb8691e02c79f4b",
+    "legacy_qa.json": "d627cd1104bd88ffd2ecb9bf0ff87998ac5fefb89da0c253dbd70a5a50b78c4f"
+  },
+  "diagnostic_comparison": {
+    "note": "Native national monthly TOTALE vs annual workbook core converted THS_T * 1000; not an equivalence or correction claim. 500 T threshold is a diagnostic only.",
+    "lpg": {
+      "pairs": 96,
+      "exact": 0,
+      "abs_delta_le_500_t": 69,
+      "max_abs_delta_t": 7143
+    },
+    "unleaded_vs_total_petrol": {
+      "pairs": 96,
+      "exact": 0,
+      "abs_delta_le_500_t": 60,
+      "max_abs_delta_t": 16843
+    },
+    "diesel": {
+      "pairs": 96,
+      "exact": 0,
+      "abs_delta_le_500_t": 0,
+      "max_abs_delta_t": 284158
+    }
+  },
+  "sql_status": "NOT_TESTED"
+}
