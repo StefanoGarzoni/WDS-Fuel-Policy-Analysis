@@ -4,7 +4,7 @@ Economic and transport variables needed to explain fuel use and limit confoundin
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Socioeconomic Drivers & Fuel Demand** → individual datasets.
 
-**Checkpoint (2026-12-04): 1/7 S09** — [MASE consumption](fuel-consumption/CERTIFICATION.md) certified for selected scope, 983,925 candidates / 724 snapshots / 1,074,148 lineage links, actual SQL PASS. Six datasets S02. Next economic-controls. Oil stock/import controls must reuse Category 1 certified facts instead of duplicating them. P01–P07 category audit and integrated B01–B06 remain pending; frozen Category 1–3 build unchanged.
+**Checkpoint (2026-12-04): 1/7 S09** — [MASE consumption](fuel-consumption/CERTIFICATION.md) certified for selected scope, 983,925 candidates / 724 snapshots / 1,074,148 lineage links, actual SQL PASS. Economic-controls source assessment and acquisition staged ([S02/S03](economic-controls/S02_ACQUISITION_20261204.md)); five other datasets S02. Oil stock/import controls must reuse Category 1 certified facts instead of duplicating them. P01–P07 category audit and integrated B01–B06 remain pending; frozen Category 1–3 build unchanged.
 
 ## Dataset directories
 
@@ -13,7 +13,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 | Dataset directory | External source | Data / use | Grain | Status | SQL target |
 | --- | --- | --- | --- | --- | --- |
 | [`fuel-consumption/`](./fuel-consumption/README.md) | [MASE domestic petroleum consumption](https://sisen.mase.gov.it/dgsaie/consumi-petroliferi) | Motor-fuel deliveries/consumption as intermediate variable from EV adoption. | Monthly/YTD; product and territory | S09 · selected scope | `wds.fuel_demand` + evidence/decision/core reference (069) |
-| [`economic-controls/`](./economic-controls/README.md) | [ISTAT activity and employment](https://esploradati.istat.it/) | Economic production, employment and activity as price/demand controls. | Monthly/annual by variable | S02 · Catalogued | `wds.macro_controls` (candidate) |
+| [`economic-controls/`](./economic-controls/README.md) | [ISTAT activity and employment](https://esploradati.istat.it/) | Economic production, employment and activity as price/demand controls. | Monthly/annual by variable | S02 verified / S03 staged | `wds.macro_controls` (candidate) |
 | [`regional-income/`](./regional-income/README.md) | [Eurostat disposable income by NUTS2](https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_2hhinc) | Purchasing power and affordability of new EVs by region. | Annual | S02 · Catalogued | `wds.macro_controls` (candidate) |
 | [`inflation-hicp/`](./inflation-hicp/README.md) | [Eurostat harmonised inflation (HICP)](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en) | General inflation and transport-price context. | Monthly | S02 · Catalogued | `wds.macro_controls` (candidate) |
 | [`traffic-activity/`](./traffic-activity/README.md) | [MIT road mobility and ANAS traffic](https://www.mit.gov.it/) | Road and freight activity, particularly relevant for diesel consumption. | Monthly indicators if available | S02 · Catalogued | `wds.transport_activity` (candidate) |

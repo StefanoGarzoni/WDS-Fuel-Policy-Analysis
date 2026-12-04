@@ -64,3 +64,5 @@ ACI turnover [post-S09 closure](01-data-collection/electric-mobility/aci-fleet/g
 Eurostat Charging [post-S09 closure](01-data-collection/electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md): 596,808 regional additions, national scope unchanged; integrated build pending.
 
 Current Category 3 recovery and integration checkpoint: [10/10 post-S09 dispositions](01-data-collection/electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md), 67 numbered migrations. Final B01–B06 pending for that frozen scope. Category 4 on the isolated work branch: **1/7 S09**, [MASE fuel consumption](01-data-collection/socioeconomic-demand/fuel-consumption/CERTIFICATION.md). 069 verified, no category integration claim.
+
+Category 4 next dataset: [ISTAT Economic Controls](01-data-collection/socioeconomic-demand/economic-controls/S02_ACQUISITION_20261204.md), source/ER assessment complete, acquisition staged. MASE S09 unchanged; no integrated build claim.

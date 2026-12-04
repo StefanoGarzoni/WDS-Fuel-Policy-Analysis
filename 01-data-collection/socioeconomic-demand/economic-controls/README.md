@@ -8,12 +8,16 @@
 - **Original temporal grain:** Monthly/annual by variable
 - **Role in the study:** Economic production, employment and activity as price/demand controls.
 
+**Current stage:** S02 verified scope / S03 acquisition staged — [source assessment and overlap audit](S02_ACQUISITION_20261204.md). 18 target SDMX subflows and two historic archive publications; original retrieval and profiling pending.
+
 ## What this directory contains
 
 | File / folder | Contents |
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [S02_ACQUISITION_20261204.md](S02_ACQUISITION_20261204.md) | Source scope, historical coverage and reuse/overlap audit |
+| [collect_istat_controls.py](collect_istat_controls.py) | Bounded official SDMX/archive acquisition and evidence collector |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

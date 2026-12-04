@@ -927,3 +927,7 @@ R9 (2026-12-04): two Istat companion IDs reuse the exact same candidate/evidence
 ## MASE fuel consumption — R9-R3 real-source S09 (2026-12-04)
 
 [Certificate](../socioeconomic-demand/fuel-consumption/CERTIFICATION.md). 001 shared provenance; 069 is the exact executed draft blob; 068 copied unchanged from main to preserve contiguous numbering. 3 source IDs, 724 snapshots, 982,902 native keys, 983,925 candidates and 1,074,148 physical evidence rows, 1,023 decisions, 1,353 core refs. Two views retain unit and family scope. Full typed SHA readback twice and repeat-zero, rollback, 168 real price-demand joins, 740 existing price rows unchanged. No duplicate derived facts or permanent deployment. Category integration separate.
+
+## ISTAT Economic Controls — source-scope design (2026-12-04)
+
+[Selected acquisition and overlap audit](../socioeconomic-demand/economic-controls/S02_ACQUISITION_20261204.md). No existing macro_controls table or facts identified; future source-native reusable macro control model shared by Economic Controls, Regional Income and HICP. Keep exact source/flow/DSD version, ordered native dimensions, measure, geography scheme, unit/base, reference interval/frequency, adjustment, attributes and source snapshot/locator; semantic dedup across overlapping flows after profiling. No income/HICP/tourism/vehicle/fuel duplication, no new DDL before actual source review. Main and existing 069 unchanged.

@@ -12,3 +12,10 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+## S02 preliminary risks (2026-12-04)
+
+- EC-A01: industrial indices have distinct reference bases; do not concatenate levels without documented rebasing.
+- EC-A02: pre-2021 labour-force regulation and current definitions differ. Preserve native scope, not a single joined series.
+- EC-A03: SEC95 historical accounts versus current SEC2010 editions; chained volumes not additive, original rounding and missing tokens retained.
+- EC-A04: overlapping national GDP/resources/uses/territorial releases must be reconciled by actual native keys and provenance, not simply summed. Official current and historical data bytes pending acquisition; no verified numeric discrepancy claim yet.
