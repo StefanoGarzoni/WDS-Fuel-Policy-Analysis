@@ -10,14 +10,13 @@ Every row opens a dataset README with its **official source link, contents, fiel
 
 | Dataset directory | External source | Data / use | Grain | Status | SQL target |
 | --- | --- | --- | --- | --- | --- |
-| [`policy-timeline/`](./policy-timeline/README.md) | [Normattiva/Gazzetta policy event ledger](https://www.normattiva.it/) | Verified primary legal event dates, scopes and amendments. | Event-based | S02 · Catalogued | `wds.policy_events` (candidate) |
-| [`geopolitical-news/`](./geopolitical-news/README.md) | [Geopolitical event registry](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/) | Sanctions, supply disruptions and international events around price shocks. | Event-based | S02 · Catalogued | `wds.news_events` (candidate) |
+| [`policy-timeline/`](./policy-timeline/README.md) | [Normattiva (Italian fuel-price acts, scope D4)](https://www.normattiva.it/) | Verified primary legal event dates, scopes and amendments. | Event-based | S06 · Normalized | `wds.policy_events` + `wds.fuel_excise_rates` (logical) |
 | [`gdelt-news/`](./gdelt-news/README.md) | [GDELT 2.0 global news events](https://www.gdeltproject.org/data.html) | News metadata, event terms, coverage/tone and country. | 15-minute updates / event feed | S02 · Catalogued | `wds.news_events` (candidate) |
 | [`official-press/`](./official-press/README.md) | [Italian government and EU press releases](https://www.mimit.gov.it/it/notizie-stampa) | Announcements, official statements, press conferences, legislative explanations. | Publication date | S02 · Catalogued | `wds.news_events` (candidate) |
 | [`opec-decisions/`](./opec-decisions/README.md) | [OPEC production decisions and communications](https://www.opec.org/) | Oil supply decisions and expectations affecting Brent, refinery feedstock. | Announcements / monthly | S02 · Catalogued | `wds.market_events` (candidate) |
-| [`eu-sanctions/`](./eu-sanctions/README.md) | [EU energy-sanctions and policy communications](https://www.consilium.europa.eu/en/policies/sanctions-against-russia/) | EU-wide restrictions on Russian energy trade, dates and scope. | Event-based | S02 · Catalogued | `wds.policy_events` (candidate) |
+| [`eu-sanctions/`](./eu-sanctions/README.md) | [EUR-Lex / Cellar: EU restrictive measures (Russia, Iran)](https://eur-lex.europa.eu/eli/reg/2014/833/oj/eng) | EU-wide restrictions on Russian and Iranian energy trade (scope D5), dates and scope. | Event-based | S06 · Normalized | `wds.policy_events` + `wds.sanction_energy_provisions` (logical) |
 
-**S01/S02 desk assessment (2026-12-03):** reuse terms, coverage and access per dataset, plus open decisions D1–D4 that block S03: [S02_CATEGORY_ASSESSMENT_20261203.md](S02_CATEGORY_ASSESSMENT_20261203.md). No data acquired yet.
+**S01/S02 desk assessment (2026-12-03):** reuse terms, coverage and access per dataset, plus decisions D1–D5 (D2, D3 still open): [S02_CATEGORY_ASSESSMENT_20261203.md](S02_CATEGORY_ASSESSMENT_20261203.md). Data acquired since then: `eu-sanctions` and `policy-timeline` (S03, 2026-12-03).
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 

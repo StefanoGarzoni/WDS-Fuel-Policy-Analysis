@@ -10,8 +10,8 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 | [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 8 (8 S09; 8 post-S09 GR1 additive certificates) | Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
 | [Electric Mobility](electric-mobility/README.md) | 10 (10 S09; 10 post-S09 selected dispositions) | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
 | [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
-| [Events, News & Geopolitics](events-and-news/README.md) | 6 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
-| **Total** | **44** | Each dataset has its own description and error register | |
+| [Events, News & Geopolitics](events-and-news/README.md) | 5 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
+| **Total** | **43** | Each dataset has its own description and error register | |
 
 Current Category 3 recovery checkpoints are indexed in the [Electric Mobility recovery overview](electric-mobility/gap-recovery/README.md); additive certificates preserve earlier scopes without changing the dataset count.
 
@@ -129,7 +129,7 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 
 ## Global Database ER & SQL Table Inventory
 
-The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 44 primary dataset folders, plus 15 companion source identifiers (59 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
+The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 43 primary dataset folders, plus 15 companion source identifiers (58 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
 
 ## Category 1 closure — 2026-11-26
 

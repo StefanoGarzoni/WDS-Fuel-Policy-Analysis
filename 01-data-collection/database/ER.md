@@ -382,9 +382,12 @@ Shared canonical [station price 007](schema/007_station_fuel_prices.sql), [stati
 | `wds.electricity_prices` | Source snapshot × full original series dimensions × semester; raw token, flag, nullable DECIMAL(19,4), original cell coordinates | Eurostat household prices | [030](schema/030_electricity_prices.sql), real SQL verified | 239,085 cells incl 155,160 missing; exact lineage; zero reimports |
 | `wds.v_household_electricity_eur_kwh` | Modern consumption bands, EUR/kWh including taxes, numeric values, from 2007-S2; original vintage retained | Eurostat household prices | [031](schema/031_electricity_prices_view.sql), real SQL verified | 7,805 rows; 444 retrospective MASE monthly-price pairs tested against certified CSV in temporary table |
 | `wds.fuel_demand` / `wds.macro_controls` / `wds.transport_activity` / `wds.tourism_activity` | Consumption and contextual variables | MASE, ISTAT, Eurostat, MIT | Candidate | Not verified |
-| `wds.news_events` / `wds.market_events` | Published events and market decisions | GDELT, press, sanctions, OPEC | Candidate | Not verified |
+| `wds.news_events` / `wds.market_events` | Published events and market decisions | GDELT, press, OPEC | Candidate | Not verified |
+| `wds.policy_events` (Category 5) | EU sanctions acts (Russia, Iran) and Italian fuel-price acts; `event_code` `RU:<CELEX>` or `IR:<CELEX>` / `IT:<codice_redazionale>:<article>.<sub-article>` | eu-sanctions, policy-timeline | **Logical** (S04, 2026-12-03): reuse of [049](schema/049_policy_events.sql), no DDL change | Not verified |
+| `wds.sanction_energy_provisions` | Energy-trade provisions of EU sanctions acts: provision_ref (ELI unit), measure_type, product_terms, cn_codes, dated_phrases (verbatim), quoted_text (key: source, sha, event_code, provision_ref) | eu-sanctions | **Logical**; normalized export 464 rows (S06, 2026-12-04); DDL at S07 | Not verified |
+| `wds.fuel_excise_rates` | Italian excise rate phrases as printed (key: source, sha, event_code, rate_index) | policy-timeline | **Logical**; normalized export 380 rows (S06, 2026-12-04); DDL at S07 | Not verified |
 
-The authoritative *source-to-table* mapping for all 45 dataset directories is [source_catalog.csv](source_catalog.csv), also summarized in each dataset/category README. Candidates are architectural placeholders, not empty deployed tables.
+The authoritative *source-to-table* mapping for all 43 dataset directories is [source_catalog.csv](source_catalog.csv), also summarized in each dataset/category README. Candidates are architectural placeholders, not empty deployed tables.
 
 ## MIMIT historical station prices — shared schema design
 

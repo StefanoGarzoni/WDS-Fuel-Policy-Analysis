@@ -1,10 +1,17 @@
 # Discrepancy Register — policy-timeline
 
-**Audit status: NOT YET COMPLETED.** No claim of zero discrepancies is made merely because this file is empty.
+**Audit status: S05 completed 2026-12-04** (hard checks pass; open items below are coverage limits, none needs a correction). No claim of zero discrepancies is made merely because this file is empty.
 
 | Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| PT-001 | 2022 interministerial decrees (MEF with the ecological-transition ministry) that extended the fuel excise cut | Source coverage | Not on Normattiva (probes 2026-12-03); Gazzetta Ufficiale rejects automated clients; ADM forbids reproduction without written consent; MEF terms and decree pages not found (HTTP 404) | None: events recorded as unreachable under decision D6; number and dates of the decrees are not asserted | https://www.mimit.gov.it/it/note ; https://www.mef.gov.it/note-legali.html (404) ; https://www.adm.gov.it/portale/note-legali | Open: blocked source, scope limited (no correction) |
+| PT-002 | MIMIT decree of 31 March 2023 (average-price display, implements DL 5/2023) | Source coverage | Text only on the Gazzetta (GU n. 118 of 22 May 2023, per the MIMIT page), which is blocked | None: decree text unreachable; the MIMIT page (CC-BY 3.0) is a secondary reference for its existence and GU reference | https://www.mimit.gov.it/it/normativa/decreti-ministeriali/decreto-ministeriale-31-marzo-2023-comunicazione-prezzi-medi-carburanti | Open: secondary reference only (no correction) |
+| PT-003 | Snapshot `20261203T221645Z` | Completeness | 22 transient HTTP 500 answers were read as end-of-act; e.g. DL 21/2022 has 0 articles | Re-acquired in `20261203T222504Z` with retries on 5xx (DL 21/2022: 89 articles); a manual re-request of three failing articles returned 200 | `raw/SNAPSHOT_MANIFEST_20261203T221645Z.csv` | Resolved by a new snapshot; old snapshot kept, not used |
+| PT-004 | D.Lgs. 504/1995 (`095G0523`), article 49, sub-article 1 | Acquisition | HTTP 500 after three attempts in `20261203T222504Z` | None | `raw/SNAPSHOT_MANIFEST_20261203T222504Z.csv` | Open: re-request in a later snapshot |
+| PT-005 | L. 79/2022 (S02 candidate list) | Enumeration | Not present in the four search-result lists, so not acquired | None; its relevance to D4 is unverified | `raw/SNAPSHOT_MANIFEST_20261203T222504Z.csv` (row `not in search results`) | Open: resolve by act lookup at S04 |
+| PT-006 | 133 acts (mostly 1971-1993 laws and DPRs, D.Lgs. 504/1995, 2026 decree-laws served as placeholders) | `effective_date` | No "entra in vigore" article in the stored text (133); other wording in 6 (e.g. L. 244/2007, entry into force per provision) | None: `effective_date` NULL, no default rule (e.g. 15 days) is applied | `processed/s05_act_checks.csv` | Open: by design, no imputation |
+| PT-007 | Snapshot `20261203T232247Z`, 2026-12-04T00:07-00:10Z | Acquisition | 48 requests failed with local network errors (DNS); 23 acts got no article, act `008G0132` stopped at article 4 | Re-acquired in `20261204T084536Z` (23 acts) and `20261204T085545Z` (`008G0132` in full); profile keeps the latest copy | `raw/SNAPSHOT_MANIFEST_20261203T232247Z.csv` | Resolved by new snapshots |
+| PT-008 | 17 acts, e.g. DL 38/2022, DL 153/2022, DL 179/2022, DL 42, 89, 139, 153/2026 | Source coverage | Normattiva serves only "PROVVEDIMENTO ABROGATO" placeholders (decree-laws merged into another act's conversion law) | None: their content reaches the dataset only through the act that absorbed them, if that act is a candidate | `processed/s04_article_profile.csv` | Open: source limit (no correction) |
 
 ## Resolution protocol
 1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.

@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?cons ?d WHERE { ?w cdm:resource_legal_id_celex "32014R0833"^^<http://www.w3.org/2001/XMLSchema#string> . ?c cdm:act_consolidated_consolidates_resource_legal ?w ; cdm:resource_legal_id_celex ?cons . OPTIONAL { ?c cdm:work_date_document ?d } } ORDER BY ?cons
