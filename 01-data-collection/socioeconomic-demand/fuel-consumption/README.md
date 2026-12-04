@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S04 / partial S06 candidate — R4 verified and published; 496 primary workbooks and 192 legacy HTML documents normalized. [R4 candidate](R4_PRIMARY_CANDIDATE_20261203.md) · [Publication pins](primary_r4_artifacts.json) · [R5 legacy review](R5_LEGACY_20261204.md). BEN, historical rights, cross-family reconciliation and real SQL pending.
+**Current stage:** S04 / partial S06 candidate — R4 verified/published; primary and historical HTML normalized; [R6 revisions and BEN/history review](R6_RECONCILIATION_20261204.md) completed for selected scopes. [Publication pins](primary_r4_artifacts.json) · [R5 legacy review](R5_LEGACY_20261204.md) · [R6 QA pins](r6_review_qa.json). Final harmonization, external rights/disposition, DDL and SQL pending.
 
 ## What this directory contains
 
@@ -33,6 +33,10 @@
 | [normalize_mase_legacy.py](normalize_mase_legacy.py) | Historic HTML native-scope candidate and evidence exports |
 | [R5_LEGACY_20261204.md](R5_LEGACY_20261204.md) | Historical review, verified publication and main compatibility |
 | [legacy_r5_qa.json](legacy_r5_qa.json) | Legacy replay and export digest pins |
+| [review_mase_r6.py](review_mase_r6.py) | Exact revision decisions and selected BEN road observations |
+| [extract_mase_history_r6.py](extract_mase_history_r6.py) | Pinned external historical comparison extraction |
+| [R6_RECONCILIATION_20261204.md](R6_RECONCILIATION_20261204.md) | Revision policy, selected BEN/history scope, rights and reproduction |
+| [r6_review_qa.json](r6_review_qa.json) | R6 input, script and output SHA pins |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

@@ -149,4 +149,4 @@ Eurostat electricity post-S09 closed (selected scope): 927,768 physical position
 
 ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly series. [Certificate](electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat Charging.
 
-**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open before Category 4.
+**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open for the frozen Category 1–3 build. Category 4 proceeds on an isolated branch; [MASE R6 selected normalization](socioeconomic-demand/fuel-consumption/R6_RECONCILIATION_20261204.md), not part of that build and not yet S09.

@@ -1,0 +1,190 @@
+{
+  "reviewer_date": "2026-12-04",
+  "run_environment": {
+    "python": "3.11+ standard library",
+    "pymupdf": "1.26.7",
+    "pyxlsb": "1.0.10"
+  },
+  "scripts": {
+    "review_mase_r6": {
+      "git_blob": "abecd24d342fc2ec4cb978e09d7bb573ed483ff4",
+      "sha256": "389c107aec783693c81a8fa8f00feeb9bb36a530433422419db3cd9c3340c0d7"
+    },
+    "extract_mase_history_r6": {
+      "git_blob": "b4844705d1e88cb11e870aff6c8928a9fedb58b3",
+      "sha256": "ddd1e8cc82b32b17c98b73ff2b5df89e8ff34208f60af9eeecbee5881121d741"
+    }
+  },
+  "archives": {
+    "originals": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+    "primary": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+    "owner_r4": "abeed3cb1a15000ce21b0729320a39fe269fa4650e4b813afc7b665f0d3abe55"
+  },
+  "primary_conflicts": {
+    "keys": 995,
+    "definitive_vs_preliminary": 982,
+    "unresolved_both_definitive": 13,
+    "conflicts_by_family": {
+      "annual_consumption": 13,
+      "bulletin_tab10": 284,
+      "bulletin_tab11": 209,
+      "bulletin_tab9": 489
+    },
+    "mixed_state_keys": 24,
+    "mixed_state_evidence": 48,
+    "mixed_state_disposition": "numeric preliminary versus blank definitive; neither treated as confirmed final; no zero imputation",
+    "exact_decimal_rounding_only_keys": 0
+  },
+  "ben": {
+    "road_energy": {
+      "years": [
+        1990,
+        2020
+      ],
+      "positions": 713,
+      "numeric": 620,
+      "literal_Z": 93,
+      "zero_flags": 488,
+      "original_selected_rows_exact_match": true
+    },
+    "road_mass": {
+      "years": [
+        1998,
+        2017
+      ],
+      "positions": 60,
+      "numeric": 59,
+      "printed_overflow": 1,
+      "missing_printed_unit": 15,
+      "numeric_explicit_unit": 44
+    },
+    "pdf_dispositions": 22,
+    "reference_only_pdfs": 2
+  },
+  "history": {
+    "selected_positions": 213,
+    "actual_unem_years": [
+      1960,
+      1970,
+      1971,
+      1972,
+      1973,
+      1974,
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014
+    ],
+    "unem_blank_heading_years": [
+      2015,
+      2016,
+      2017,
+      2018
+    ],
+    "sources": [
+      {
+        "family": "historical_istat",
+        "publisher": "Istat",
+        "provider": "Ministero dello sviluppo economico, Bilancio energetico nazionale",
+        "table": "1.13",
+        "page": 60,
+        "years": [
+          1971,
+          2009
+        ],
+        "selected_positions": 39,
+        "sha256": "64c281ff370e21a347e302a8946d78c139905942440c9cb7688015e9950771ea",
+        "url": "https://www.istat.it/wp-content/uploads/2019/03/cap_1.pdf",
+        "rights_status": "Istat data CC BY 4.0 with attribution, third-party rights exceptions retained"
+      },
+      {
+        "family": "historical_mase",
+        "publisher": "Istat",
+        "provider": "Ministero dello sviluppo economico",
+        "table": "6.7",
+        "page": 149,
+        "years": [
+          1997,
+          2008
+        ],
+        "selected_positions": 36,
+        "sha256": "b95adcd3ff0102b9322851e2f71657e20044e81182b704d58a660b3a185ffb56",
+        "url": "https://www.mase.gov.it/sites/default/files/archivio/biblioteca/Annuario_statistiche_ambientali_2009.pdf",
+        "rights_status": "printed permission for noncommercial reproduction with citation; page 6"
+      },
+      {
+        "family": "historical_unem",
+        "publisher": "Unione Petrolifera",
+        "provider": "Unione Petrolifera; Ministero dello Sviluppo Economico; Istat",
+        "table": "67",
+        "pages": [
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "selected_positions": 138,
+        "sha256": "4851d341200d2c91671f1dba16cbc73bb894fbffdda608542eadb3ee7d6189b8",
+        "url": "https://www.unem.it/wp-content/uploads/2016/01/STATISTICHE.pdf",
+        "rights_status": "private research comparison only; redistribution permission not verified"
+      }
+    ]
+  },
+  "exports": {
+    "ben_pdf_dispositions.csv": "b0bc38efeff3f3e17c1666532a4004f485794a01a19f9b9be0290f0286a4d885",
+    "ben_road_energy.csv": "8216ab33efa9d2bab977b5a57e391fe7b3279621bff1e5e38d442c166e4b3814",
+    "ben_road_mass.csv": "002f8f89bcd8445e29c25ef96d1eee91fb306415fd1782821c65d9f8b457fb70",
+    "conflict_decisions.csv": "3f01ccf61924c8e8b881251d2141a614173b8b09f292a88cc8ecbc7d1b5918c6",
+    "mixed_state_evidence.csv": "0bc6e10adef04a5046e0d285e6914d571dc259038229ab6b068518d4a0d4d3ba",
+    "historical_comparison.csv": "20594ed1b1716ad0b5ee6af981ee1c94b29d52a76d43b994a447044b05f5d8d9"
+  },
+  "run_qa_sha256": {
+    "review_mase_r6": "ee0df07439f74d457416c98a4b6ed8dfccb18dc13267ad188e2ae85b07fe5f14",
+    "extract_mase_history_r6": "4d6a1a552935d59847937f31a1887044aeb6a8bae449139631da24e7e6722003"
+  },
+  "verification": {
+    "review_mase_r6": "two executions; exact byte equality of all six outputs",
+    "extract_mase_history_r6": "owner R4 archive and three separately materialized source PDFs; exact byte equality of CSV and QA; fresh HTTP redownload not performed",
+    "status": "REVIEW_AND_SELECTED_NORMALIZATION_PASS",
+    "sql_status": "NOT_TESTED",
+    "binary_publication": "R4 immutable; R6 outputs reproducible; not separately published",
+    "main_checked": "d173156968dd85803712bc2b99265874a11e0c21"
+  }
+}

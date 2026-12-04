@@ -45,3 +45,10 @@ FC-A09/A10 recovery executed: 34/34 originals and 3/3 rendered references, 715/7
 ## R5 historical HTML and publication — 2026-12-04
 
 FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mixed-state keys; keep raw cells, no blank-to-zero or numeric duplication. FC-A17: 288 monthly diagnostic pairs between historic national totals and annual core show large measure/vintage differences, including motor diesel; no automatic equivalence, replacement or aggregate across sources. 192/192 original HTML replays matched and normalized; 72 literal dashes nonnumeric. R4 release upload and fresh owner hash readback PASS; API digests and commit tag independently checked. See [R5](R5_LEGACY_20261204.md). BEN and final SQL pending.
+
+## R6 revision and BEN/history review — 2026-12-04
+
+- FC-A15: all 995 numeric conflicts classified. 982 explicit preliminary/definitive pairs (2017), prefer definitive within native key; preserve both. 13 annual 2022 definitive/definitive lubricant differences remain unresolved. 24 Tab.9 preliminary numeric versus definitive blank keys; no confirmed numeric final.
+- FC-A18: BEN Excel 488 printed zero positions may conflate zero, missing, confidential or negligible under source methodology; 93 literal Z positions remain nonnumeric.
+- FC-A19: BEN road quantity reports: gasoline 2015 printed overflow; 15 earlier gasoline units unprinted (1998–2012); no inferred unit or replacement.
+- FC-A20: external historical UNEM years 2015–2018 are headings only; no data. Distinguish total LPG from autotrazione; external publisher/provider and rights retained. See [R6](R6_RECONCILIATION_20261204.md). All selected outputs reproducible, no SQL certification.
