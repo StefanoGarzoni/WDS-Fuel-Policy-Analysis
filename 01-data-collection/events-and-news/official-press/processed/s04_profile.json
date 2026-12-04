@@ -1,0 +1,357 @@
+{
+ "attachments": {
+  "body_attachment_links": 117,
+  "items_with_body_attachment": 84,
+  "manifest_attachment_rows": 117
+ },
+ "body_chars": {
+  "max": 20189,
+  "median": 2839,
+  "min": 283,
+  "under_200": []
+ },
+ "citations": {
+  "act_keys_without_year": [
+   "DLGS:201/?",
+   "L:102/?",
+   "L:160/?",
+   "L:206/?"
+  ],
+  "acts_category2": [
+   "DL:34/2019",
+   "DM:2024-06-03",
+   "DM:2024-06-12",
+   "DM:2026-07-27",
+   "DM:2026-08-04",
+   "DPCM:2024-05-20",
+   "DPCM:2026-06-10",
+   "L:178/2020",
+   "L:234/2021"
+  ],
+  "acts_eu_sanctions": [],
+  "acts_policy_timeline": [
+   "DL:33/2026"
+  ],
+  "distinct_act_keys": 145,
+  "items_citing": 163,
+  "items_citing_category2": 9,
+  "items_citing_eu_sanctions": 0,
+  "items_citing_policy_timeline": 1,
+  "legal_url_rows": 14,
+  "rows": 233,
+  "with_act_key": 220
+ },
+ "dates": {
+  "date_check": {
+   "equal": 1799
+  },
+  "datetime_attr_offsets": {
+   "+01:00": 765,
+   "+02:00": 1034
+  },
+  "datetime_attr_time_00_00_00": 0,
+  "items_with_modified": 30,
+  "listing_max": "2026-12-04",
+  "listing_min": "2022-10-22",
+  "modified_before_published": 0,
+  "per_year": {
+   "2022": 52,
+   "2023": 339,
+   "2024": 458,
+   "2025": 499,
+   "2026": 451
+  },
+  "published_max": "2026-12-04",
+  "published_min": "2022-10-22"
+ },
+ "duplicates": {
+  "body_text_sha256": {
+   "groups": 0,
+   "items": 0,
+   "list": {}
+  },
+  "h1_title": {
+   "groups": 2,
+   "items": 4,
+   "list": {
+    "rc auto: riunita al mimit commissione allerta rapida su andamento prezzi": [
+     "https://www.mimit.gov.it/it/notizie-stampa/rc-auto-riunita-al-mimit-commissione-allerta-rapida-su-andamento-prezzi-2024",
+     "https://www.mimit.gov.it/it/notizie-stampa/rc-auto-riunita-al-mimit-commissione-allerta-rapida-su-andamento-prezzi"
+    ],
+    "riconversione centrale enel torrevaldaliga": [
+     "https://www.mimit.gov.it/it/notizie-stampa/riconversione-centrale-enel-torrevaldaliga-maggio-2024",
+     "https://www.mimit.gov.it/it/notizie-stampa/riconversione-centrale-enel-torrevaldaliga"
+    ]
+   }
+  },
+  "joomla_article_id": {
+   "groups": 0,
+   "items": 0,
+   "list": {}
+  },
+  "og_url": {
+   "groups": 0,
+   "items": 0,
+   "list": {}
+  }
+ },
+ "encoding": {
+  "invalid_utf8": [
+   {
+    "error": "'utf-8' codec can't decode byte 0xe2 in position 154019: invalid continuation byte",
+    "item_url": "https://www.mimit.gov.it/it/notizie-stampa/ue-urso-a-bruxelles-incontra-ministri-di-svezia-francia-germania-e-polonia-filiera-del-bianco-sia-riconosciuta-strategica",
+    "snapshot_file": "20261204T152704Z/0356_item_ue_urso_a_bruxelles_incontra_ministri_di_svezia_francia_germania_e_polonia_filie.html"
+   }
+  ],
+  "replacement_char_in_text": 1
+ },
+ "filled": {
+  "attachment_links": 84,
+  "body_chars": 1799,
+  "body_text_sha256": 1799,
+  "breadcrumb_section": 1799,
+  "bytes": 1799,
+  "date_check": 1799,
+  "h1_title": 1799,
+  "html_title": 1799,
+  "item_url": 1799,
+  "joomla_article_id": 1799,
+  "legal_links": 13,
+  "listing_date": 1799,
+  "listing_date_text": 1799,
+  "listing_position": 1799,
+  "listing_sha256": 1799,
+  "listing_snapshot_file": 1799,
+  "listing_title": 1799,
+  "listing_url": 1799,
+  "modified_date": 30,
+  "modified_datetime_attr": 30,
+  "modified_text": 30,
+  "og_title": 1799,
+  "og_url": 1799,
+  "published_attr_local_date": 1799,
+  "published_date": 1799,
+  "published_datetime_attr": 1799,
+  "published_text": 1799,
+  "retrieved_at_utc": 1799,
+  "sha256": 1799,
+  "snapshot_file": 1799,
+  "tag_hrefs": 986,
+  "tags": 986,
+  "utf8_valid": 1799
+ },
+ "inputs": {
+  "item_pages": 1799,
+  "items_per_snapshot": {
+   "20261204T152704Z": 887,
+   "20261204T192141Z": 912
+  },
+  "listing_entries": 1799,
+  "listing_pages": 90,
+  "loaded_event_files": {
+   "category2": [
+    "policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_events.csv",
+    "policies-and-incentives/afir-charging-mandates/processed/afir_events.csv",
+    "policies-and-incentives/charging-grants/gap-recovery/processed/gr_events.csv",
+    "policies-and-incentives/charging-grants/processed/charging_grants_events.csv",
+    "policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_events.csv",
+    "policies-and-incentives/environmental-regulations/processed/environmental_regulation_events.csv",
+    "policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_events.csv",
+    "policies-and-incentives/eu-co2-standards/processed/eu_co2_events.csv",
+    "policies-and-incentives/ev-incentives/gap-recovery/processed/gr_events.csv",
+    "policies-and-incentives/ev-incentives/processed/ev_incentives_normative_events.csv",
+    "policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_policy_events.csv",
+    "policies-and-incentives/ev-tax-benefits/processed/policy_events.csv"
+   ],
+   "eu_sanctions": [
+    "events-and-news/eu-sanctions/processed/policy_events.csv"
+   ],
+   "policy_timeline": [
+    "events-and-news/policy-timeline/processed/policy_events.csv"
+   ]
+  },
+  "rules": {
+   "file": "relevance_rules_v1.json",
+   "sha256": "2d0bb7a940d9cf97355045ccf173de7ef3244531de611f985b8afe7f4ab3b42b"
+  },
+  "snapshots": [
+   "20261204T152704Z",
+   "20261204T192141Z"
+  ]
+ },
+ "loaded_event_url_equal_to_press_item": {},
+ "outputs": {
+  "s04_act_citations.csv": "6e6561c2bed5929c0e793ff7f1a5441f91fb88a88a44d27fdffda3bae5da3cb5",
+  "s04_date_mismatches.csv": "ad7bf8779be191d26452a6cb29bb53e7a2d93ad8993420b6aa178f73c3e79f8b",
+  "s04_items.csv": "ef86611839784b30d9eab1471ab948e64fd692fa8e9dc4bc3166199fd30d26dd",
+  "s04_relevance.csv": "12aa2fb48596c0c1a8d6dba9520959c3502d2b9cc58f802e58e294cda7c0ec0f",
+  "s04_relevance_review_sample.csv": "c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986"
+ },
+ "relevance": {
+  "counts": {
+   "energy": 436,
+   "fuel": 74,
+   "not_relevant": 1289
+  },
+  "energy_title": 39,
+  "fuel_title": 36,
+  "sample_size": 20
+ },
+ "sections": {
+  "Home > Notizie": 1799
+ },
+ "tags": {
+  "distinct": [
+   [
+    "Impresa",
+    328
+   ],
+   [
+    "Imprese in difficoltà",
+    288
+   ],
+   [
+    "Incentivi alle imprese",
+    157
+   ],
+   [
+    "ICT e comunicazioni",
+    56
+   ],
+   [
+    "Consumatori",
+    55
+   ],
+   [
+    "Brevetti e marchi",
+    48
+   ],
+   [
+    "Case del Made in Italy",
+    34
+   ],
+   [
+    "Allerta prezzi",
+    20
+   ],
+   [
+    "Eventi e mostre",
+    19
+   ],
+   [
+    "Enti cooperativi",
+    12
+   ],
+   [
+    "Ecobonus",
+    9
+   ],
+   [
+    "Assicurazioni",
+    9
+   ],
+   [
+    "Televisione",
+    8
+   ],
+   [
+    "imprese",
+    7
+   ],
+   [
+    "Radio",
+    6
+   ],
+   [
+    "Educazione finanziaria",
+    5
+   ],
+   [
+    "G7 Industria Roma",
+    5
+   ],
+   [
+    "Tutela Minori",
+    4
+   ],
+   [
+    "Allerta prezzi - Monitoraggi",
+    4
+   ],
+   [
+    "Credito d'imposta",
+    4
+   ],
+   [
+    "Piccole e medie imprese",
+    4
+   ],
+   [
+    "Banda ultra larga",
+    4
+   ],
+   [
+    "transizione 5.0",
+    3
+   ],
+   [
+    "Poste",
+    3
+   ],
+   [
+    "Fondo per la crescita sostenibile",
+    2
+   ],
+   [
+    "alle imprese",
+    2
+   ],
+   [
+    "Associazioni di consumatori",
+    2
+   ],
+   [
+    "Comitato media e minori",
+    2
+   ],
+   [
+    "Camere di Commercio",
+    1
+   ],
+   [
+    "Emissioni di francobolli - 2025",
+    1
+   ],
+   [
+    "Telefonia",
+    1
+   ],
+   [
+    "Sicurezza informatica",
+    1
+   ],
+   [
+    "Made in Italy",
+    1
+   ],
+   [
+    "Polizze dormienti",
+    1
+   ],
+   [
+    "Emissioni di francobolli - 2023",
+    1
+   ]
+  ],
+  "items_with_tags": 986
+ },
+ "titles": {
+  "h1_eq_html_title": 1799,
+  "h1_eq_listing_title": 1799,
+  "h1_eq_og_title": 1695
+ },
+ "urls": {
+  "og_url_differs": [],
+  "og_url_eq_item_url": 1799
+ }
+}

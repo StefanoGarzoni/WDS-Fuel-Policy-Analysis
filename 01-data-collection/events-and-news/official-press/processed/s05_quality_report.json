@@ -1,0 +1,377 @@
+{
+ "act_links": {
+  "candidate_rows": [
+   "automotive-300-milioni-per-i-mini-contratti-di-sviluppo-urso | DPCM:2026-06-10 -> POLICIES_AND_INCENTIVES__CHARGING_GRANTS:DPCM_20260610: rejected (no_document_evidence)",
+   "automotive-300-milioni-per-i-mini-contratti-di-sviluppo-urso | DPCM:2026-06-10 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:DPCM_20260610: rejected (no_document_evidence)",
+   "voucher-cloud-computing-e-cybersecurity-stabiliti-termini-e- | DM:2026-08-04 -> POLICIES_AND_INCENTIVES__CHARGING_GRANTS:DD_20260804: rejected (no_document_evidence)",
+   "mimit-riunita-commissione-allerta-rapida-prezzi-su-carburant | DL:33/2026 -> EVENTS_AND_NEWS__POLICY_TIMELINE:IT:26G00052:2.1: confirmed (act_heading_in_stored_source)",
+   "al-via-lecobonus-per-i-veicoli-commerciali-a-basse-emissioni | DM:2026-07-27 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:DD_20260727: confirmed (item_links_same_document)",
+   "bonus-colonnine-il-29-aprile-ripartono-i-contributi-per-gli- | DM:2024-06-12 -> POLICIES_AND_INCENTIVES__CHARGING_GRANTS:DD_20240612: confirmed (item_links_same_document)",
+   "mimit-finanziati-ulteriori-10-progetti-pilota-proposti-da-so | DL:34/2019 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:LAW_20190628_58: rejected (different_act)",
+   "ecobonus-retrofit-al-via-dal-1-luglio-la-prenotazione-incent | DPCM:2024-05-20 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:DPCM_20240520: confirmed (gazette_date_stated_and_unique)",
+   "ecobonus-dal-17-giugno-al-via-incentivi-per-taxi-e-ncc | DPCM:2024-05-20 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:DPCM_20240520: rejected (no_document_evidence)",
+   "ecobonus-dal-17-giugno-al-via-incentivi-per-taxi-e-ncc | DM:2024-06-03 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:DD_20240603: rejected (no_document_evidence)",
+   "ecobonus-2024-pubblicato-in-gazzetta-ufficiale-il-dpcm-con-l | L:178/2020 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:LAW_20201230_178: confirmed (act_heading_in_stored_source)",
+   "ecobonus-2024-pubblicato-in-gazzetta-ufficiale-il-dpcm-con-l | DPCM:2024-05-20 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:DPCM_20240520: confirmed (item_links_gazzetta_act)",
+   "emittenti-radio-e-tv-116-domande-presentate-al-fondo-editori | L:234/2021 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES:LAW_20211230_234: confirmed (act_heading_in_stored_source)"
+  ],
+  "status": {
+   "confirmed": 7,
+   "rejected": 6,
+   "unverified": 221
+  }
+ },
+ "checks": [
+  {
+   "check": "S04 inputs unchanged (hashes in s04_profile.json; rules v1 hash)",
+   "detail": {
+    "rules_v1_sha256": "2d0bb7a940d9cf97355045ccf173de7ef3244531de611f985b8afe7f4ab3b42b",
+    "s04_outputs": {
+     "s04_act_citations.csv": "6e6561c2bed5929c0e793ff7f1a5441f91fb88a88a44d27fdffda3bae5da3cb5",
+     "s04_date_mismatches.csv": "ad7bf8779be191d26452a6cb29bb53e7a2d93ad8993420b6aa178f73c3e79f8b",
+     "s04_items.csv": "ef86611839784b30d9eab1471ab948e64fd692fa8e9dc4bc3166199fd30d26dd",
+     "s04_relevance.csv": "12aa2fb48596c0c1a8d6dba9520959c3502d2b9cc58f802e58e294cda7c0ec0f",
+     "s04_relevance_review_sample.csv": "c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986"
+    }
+   },
+   "hard": true,
+   "id": "Q00",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance v2 uses the v1 patterns unchanged",
+   "detail": {
+    "rules_v2_sha256": "193f58eb2f5ddd0cce051098fb9988ae5a4001b800c3ce185efb739a393e5e81"
+   },
+   "hard": true,
+   "id": "Q01",
+   "result": "PASS"
+  },
+  {
+   "check": "natural key (source_id, publisher, item_url, published_date) unique",
+   "detail": {
+    "distinct": 1799,
+    "rows": 1799
+   },
+   "hard": true,
+   "id": "Q02",
+   "result": "PASS"
+  },
+  {
+   "check": "primary key (source_id, source_snapshot_sha256, item_url) unique; page SHA-256 unique",
+   "detail": {
+    "distinct": 1799
+   },
+   "hard": true,
+   "id": "Q03",
+   "result": "PASS"
+  },
+  {
+   "check": "required fields non-empty",
+   "detail": {
+    "empty_per_field": {}
+   },
+   "hard": true,
+   "id": "Q04",
+   "result": "PASS"
+  },
+  {
+   "check": "dates valid ISO and in 2022-10-22..2026-12-04",
+   "detail": {
+    "invalid": [],
+    "out_of_range": [],
+    "published_max": "2026-12-04",
+    "published_min": "2022-10-22"
+   },
+   "hard": true,
+   "id": "Q05",
+   "result": "PASS"
+  },
+  {
+   "check": "published_date (and datetime attribute instant) not after retrieval",
+   "detail": {
+    "after_retrieval": []
+   },
+   "hard": true,
+   "id": "Q06",
+   "result": "PASS"
+  },
+  {
+   "check": "listing date = item visible date = attribute local date",
+   "detail": {
+    "date_check": {
+     "equal": 1799
+    },
+    "s04_date_mismatches_rows": 0
+   },
+   "hard": true,
+   "id": "Q07",
+   "result": "PASS"
+  },
+  {
+   "check": "'Ultima modifica' never before publication (OP-007)",
+   "detail": {
+    "items_with_modified": 30,
+    "modified_before_published": []
+   },
+   "hard": true,
+   "id": "Q08",
+   "result": "PASS"
+  },
+  {
+   "check": "every row traceable to an ok manifest row (file, SHA-256, bytes, retrieval time) and its listing page; all 1,799 item and 90 listing files re-hashed",
+   "detail": {
+    "listing_mismatch": [],
+    "listing_pages": 90,
+    "untraced": []
+   },
+   "hard": true,
+   "id": "Q09",
+   "result": "PASS"
+  },
+  {
+   "check": "verbatim source fields equal a fresh parse of the raw bytes (all items, 16 fields)",
+   "detail": {
+    "differences": [],
+    "items_reparsed": 1799
+   },
+   "hard": true,
+   "id": "Q10",
+   "result": "PASS"
+  },
+  {
+   "check": "encoding: only the OP-005 page is invalid UTF-8",
+   "detail": {
+    "flagged_in_s04": [
+     "https://www.mimit.gov.it/it/notizie-stampa/ue-urso-a-bruxelles-incontra-ministri-di-svezia-francia-germania-e-polonia-filiera-del-bianco-sia-riconosciuta-strategica"
+    ],
+    "invalid_utf8": [
+     "https://www.mimit.gov.it/it/notizie-stampa/ue-urso-a-bruxelles-incontra-ministri-di-svezia-francia-germania-e-polonia-filiera-del-bianco-sia-riconosciuta-strategica"
+    ]
+   },
+   "hard": true,
+   "id": "Q11",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance v1: every item exactly once, one rule version",
+   "detail": {
+    "missing": 0,
+    "rows": 1799,
+    "rule_version": [
+     "relevance_rules_v1"
+    ]
+   },
+   "hard": true,
+   "id": "Q12v1",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance v1: exclusion reason for every not_relevant row and only there",
+   "detail": {
+    "not_relevant": 1289,
+    "reasons": {
+     "no fuel or energy pattern of relevance_rules_v1 in title or body": 1289
+    }
+   },
+   "hard": true,
+   "id": "Q13v1",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance v2: every item exactly once, one rule version",
+   "detail": {
+    "missing": 0,
+    "rows": 1799,
+    "rule_version": [
+     "relevance_rules_v2"
+    ]
+   },
+   "hard": true,
+   "id": "Q12v2",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance v2: exclusion reason for every not_relevant row and only there",
+   "detail": {
+    "not_relevant": 1694,
+    "reasons": {
+     "energy pattern only in the body (relevance_rules_v2 requires title or tags); no counted fuel term": 397,
+     "no fuel or energy pattern of relevance_rules_v2 in title, body or tags": 1289,
+     "only biofuel terms among the fuel matches (ignored by relevance_rules_v2); no energy pattern in title or tags": 1,
+     "only biofuel terms among the fuel matches and energy pattern only in the body (both ignored by relevance_rules_v2)": 7
+    }
+   },
+   "hard": true,
+   "id": "Q13v2",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance v1 reproduced from the raw text (s04_relevance.csv)",
+   "detail": {
+    "differences": []
+   },
+   "hard": true,
+   "id": "Q14",
+   "result": "PASS"
+  },
+  {
+   "check": "act links: every citation has a status; confirmed only with candidate event and evidence; date-only confirmed only on document-level evidence",
+   "detail": {
+    "by_basis_and_status": {
+     "celex | unverified": 18,
+     "legal_url | unverified": 13,
+     "type+date only (ambiguous) | confirmed": 4,
+     "type+date only (ambiguous) | rejected": 5,
+     "type+date only (ambiguous) | unverified": 111,
+     "type+number+year | confirmed": 3,
+     "type+number+year | rejected": 1,
+     "type+number+year | unverified": 71,
+     "type+number, year unknown (not matched) | unverified": 8
+    },
+    "citation_rows": 233,
+    "link_rows": 234
+   },
+   "hard": true,
+   "id": "Q15",
+   "result": "PASS"
+  },
+  {
+   "check": "act links: candidate rows unique per citation and event",
+   "detail": {
+    "candidate_rows": 13
+   },
+   "hard": true,
+   "id": "Q15b",
+   "result": "PASS"
+  },
+  {
+   "check": "event_date: every item once; set only with its quoted date, never after publication",
+   "detail": {
+    "status": {
+     "ambiguous_date_range": 2,
+     "ambiguous_multiple_dates": 13,
+     "extracted": 680,
+     "none": 1091,
+     "rejected_after_publication": 8,
+     "rejected_lag_over_31_days": 5
+    },
+    "violations": []
+   },
+   "hard": true,
+   "id": "Q16",
+   "result": "PASS"
+  },
+  {
+   "check": "corrections.json: every entry has an issue ID in DISCREPANCIES.md and an exact key",
+   "detail": {
+    "corrections": 0
+   },
+   "hard": true,
+   "id": "Q17",
+   "result": "PASS"
+  },
+  {
+   "check": "monthly coverage 2022-10..2026-12 (gaps are months with no item)",
+   "detail": {
+    "max_month": 58,
+    "min_month": 2,
+    "months": 51,
+    "months_without_item": []
+   },
+   "hard": false,
+   "id": "I01",
+   "result": "INFO"
+  },
+  {
+   "check": "outliers: body length and items per day",
+   "detail": {
+    "body_chars_max": 20189,
+    "body_chars_min": 283,
+    "body_chars_p01": 584,
+    "body_chars_p99": 10587,
+    "days_with_items": 882,
+    "max_items_per_day": [
+     "2026-07-29",
+     7
+    ]
+   },
+   "hard": false,
+   "id": "I02",
+   "result": "INFO"
+  },
+  {
+   "check": "duplicates and re-issues (OP-008: 2 title pairs, distinct items)",
+   "detail": {
+    "body_text_sha256": 0,
+    "h1_title": 2,
+    "joomla_article_id": 0,
+    "og_url": 0
+   },
+   "hard": false,
+   "id": "I03",
+   "result": "INFO"
+  }
+ ],
+ "corrections_applied": 0,
+ "dataset": "official-press",
+ "event_date": {
+  "extracted_equal_publication": 661,
+  "max_lag_days": 31,
+  "rule": "event_date_rule_v1",
+  "status": {
+   "ambiguous_date_range": 2,
+   "ambiguous_multiple_dates": 13,
+   "extracted": 680,
+   "none": 1091,
+   "rejected_after_publication": 8,
+   "rejected_lag_over_31_days": 5
+  }
+ },
+ "failed": [],
+ "outputs": {
+  "s05_act_links.csv": "03107fe66a99e0a9de8fb7d7213d8bb22e0b4cba444d09f678565910785d66d6",
+  "s05_event_dates.csv": "bab790de7942a08af9a1065a5bc6b35f908e8ff6d00daad2da43ddceae7b18fe",
+  "s05_relevance_review_sample.csv": "b420477e2768b44c737ae13044ecb4a57a1ea650aca9ba4b02ce916069f60df4",
+  "s05_relevance_transitions.csv": "08448cddbe815fdb70e2af0bb09f2e481bdae7a5760f37bdb08c66cb5d14f3a7",
+  "s05_relevance_v2.csv": "082c146f806be43c01ded82ef05b59a01220ed4e3b92ce18b7d7e3b58ead8ee4"
+ },
+ "provisional_defaults_not_owner_decisions": {
+  "D10": "relevance_rules_v1 kept unchanged; relevance_rules_v2 is a proposal; neither is certified",
+  "OP-006": "published_at_precision = day (visible date only); the datetime attribute stays a verbatim source field not used for timing; a date-only item is usable from the next calendar day Europe/Rome (S01)"
+ },
+ "relevance": {
+  "review_sample_rows": 20,
+  "transitions_v1_to_v2": {
+   "energy->energy": 39,
+   "energy->fuel": 0,
+   "energy->not_relevant": 397,
+   "fuel->energy": 0,
+   "fuel->fuel": 66,
+   "fuel->not_relevant": 8,
+   "not_relevant->energy": 0,
+   "not_relevant->fuel": 0,
+   "not_relevant->not_relevant": 1289
+  },
+  "v1": {
+   "energy": 436,
+   "fuel": 74,
+   "not_relevant": 1289
+  },
+  "v2": {
+   "energy": 39,
+   "fuel": 66,
+   "not_relevant": 1694
+  },
+  "v2_reasons": {
+   "energy pattern only in the body (relevance_rules_v2 requires title or tags); no counted fuel term": 397,
+   "no fuel or energy pattern of relevance_rules_v2 in title, body or tags": 1289,
+   "only biofuel terms among the fuel matches (ignored by relevance_rules_v2); no energy pattern in title or tags": 1,
+   "only biofuel terms among the fuel matches and energy pattern only in the body (both ignored by relevance_rules_v2)": 7
+  }
+ },
+ "result": "HARD CHECKS: PASS",
+ "script": "validate_official_press.py",
+ "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+ "stage": "S05"
+}

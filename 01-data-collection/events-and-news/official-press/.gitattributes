@@ -1,0 +1,2 @@
+# Raw snapshot bytes are fingerprinted in raw/SNAPSHOT_MANIFEST_*.csv: keep them on every OS (no LF/CRLF conversion).
+* -text

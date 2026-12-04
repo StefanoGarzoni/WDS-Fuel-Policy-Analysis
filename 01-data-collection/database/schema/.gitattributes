@@ -1,3 +1,5 @@
 # Fingerprinted in the Category 5 S09 certificates: keep exact bytes on every OS (as the root rule for 047).
 069_fuel_excise_rates.sql -text
 070_sanction_energy_provisions.sql -text
+071_news_events.sql -text
+072_official_press_monthly_view.sql -text

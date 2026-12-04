@@ -1,0 +1,213 @@
+{
+ "checks": [
+  {
+   "check": "S04/S05 inputs unchanged (hashes in s04_profile.json and s05_quality_report.json); S05 result PASS",
+   "detail": {
+    "inputs": {
+     "s04_act_citations.csv": "6e6561c2bed5929c0e793ff7f1a5441f91fb88a88a44d27fdffda3bae5da3cb5",
+     "s04_date_mismatches.csv": "ad7bf8779be191d26452a6cb29bb53e7a2d93ad8993420b6aa178f73c3e79f8b",
+     "s04_items.csv": "ef86611839784b30d9eab1471ab948e64fd692fa8e9dc4bc3166199fd30d26dd",
+     "s04_relevance.csv": "12aa2fb48596c0c1a8d6dba9520959c3502d2b9cc58f802e58e294cda7c0ec0f",
+     "s04_relevance_review_sample.csv": "c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986",
+     "s05_act_links.csv": "03107fe66a99e0a9de8fb7d7213d8bb22e0b4cba444d09f678565910785d66d6",
+     "s05_event_dates.csv": "bab790de7942a08af9a1065a5bc6b35f908e8ff6d00daad2da43ddceae7b18fe",
+     "s05_relevance_review_sample.csv": "b420477e2768b44c737ae13044ecb4a57a1ea650aca9ba4b02ce916069f60df4",
+     "s05_relevance_transitions.csv": "08448cddbe815fdb70e2af0bb09f2e481bdae7a5760f37bdb08c66cb5d14f3a7",
+     "s05_relevance_v2.csv": "082c146f806be43c01ded82ef05b59a01220ed4e3b92ce18b7d7e3b58ead8ee4"
+    }
+   },
+   "id": "N00",
+   "result": "PASS"
+  },
+  {
+   "check": "row counts reconcile with S04/S05 (1,799 items; 7 confirmed links; v1/v2 classes; event_date statuses)",
+   "detail": {
+    "act_links": 7,
+    "event_date_status": {
+     "ambiguous_date_range": 2,
+     "ambiguous_multiple_dates": 13,
+     "extracted": 680,
+     "none": 1091,
+     "rejected_after_publication": 8,
+     "rejected_lag_over_31_days": 5
+    },
+    "news_events": 1799,
+    "relevance": 3598,
+    "relevance_v1": {
+     "energy": 436,
+     "fuel": 74,
+     "not_relevant": 1289
+    },
+    "relevance_v2": {
+     "energy": 39,
+     "fuel": 66,
+     "not_relevant": 1694
+    },
+    "source_snapshots": 1889,
+    "source_snapshots_by_kind": {
+     "item": 1799,
+     "listing": 90
+    }
+   },
+   "id": "N01",
+   "result": "PASS"
+  },
+  {
+   "check": "keys unique",
+   "detail": {
+    "duplicates": {
+     "news_event_act_links key (source_id, sha, item_url, act_key, linked_source_id, linked_event_code)": 0,
+     "news_event_relevance key (source_id, sha, item_url, rule_version)": 0,
+     "news_events natural key (source_id, publisher, item_url, published_date)": 0,
+     "news_events primary key (source_id, source_snapshot_sha256, item_url)": 0,
+     "source_snapshots key (source_id, snapshot_sha256)": 0
+    }
+   },
+   "id": "N02",
+   "result": "PASS"
+  },
+  {
+   "check": "foreign keys: links and relevance -> news_events; events -> source_snapshots; link -> one policy_events row",
+   "detail": {
+    "bad_link_targets": [],
+    "orphans": {
+     "events_listing_sha": [],
+     "events_sha": [],
+     "links": [],
+     "relevance": []
+    }
+   },
+   "id": "N03",
+   "result": "PASS"
+  },
+  {
+   "check": "every snapshot row is an ok manifest row and a byte-identical member of an uploaded release asset (D14)",
+   "detail": {
+    "asset_issues": [],
+    "assets_used": [
+     "official-press_raw_20261204T152704Z.tar.gz",
+     "official-press_raw_20261204T192141Z.tar.gz"
+    ],
+    "members_hash_equal": 1889,
+    "not_in_manifest": []
+   },
+   "id": "N04",
+   "result": "PASS"
+  },
+  {
+   "check": "verbatim source fields of a fresh parse equal s04_items.csv; body_text hash = body_text_sha256",
+   "detail": {
+    "differences": []
+   },
+   "id": "N05",
+   "result": "PASS"
+  },
+  {
+   "check": "no source date after the Rome date of retrieval; event_date never after published_date",
+   "detail": {
+    "published_max": "2026-12-04",
+    "published_min": "2022-10-22",
+    "violations": []
+   },
+   "id": "N06",
+   "result": "PASS"
+  },
+  {
+   "check": "available_from_date = published_date + 1 day (> published_date); precision = day (D15)",
+   "detail": {
+    "available_after_acquisition_day": 1,
+    "violations": []
+   },
+   "id": "N07",
+   "result": "PASS"
+  },
+  {
+   "check": "relevance: v2 only adopted, reason exactly on not_relevant; links: confirmed with evidence, no date column",
+   "detail": {
+    "links": [],
+    "relevance": []
+   },
+   "id": "N08",
+   "result": "PASS"
+  },
+  {
+   "check": "event_date set only with status extracted and its quoted caption (event_date_rule_v1, D15)",
+   "detail": {
+    "set": 680,
+    "violations": []
+   },
+   "id": "N09",
+   "result": "PASS"
+  },
+  {
+   "check": "corrections.json applied (exact key, issue ID in DISCREPANCIES.md)",
+   "detail": {
+    "corrections_applied": 0
+   },
+   "id": "N10",
+   "result": "PASS"
+  },
+  {
+   "check": "deterministic: a second build in the same run gives byte-identical exports",
+   "detail": {},
+   "id": "N11",
+   "result": "PASS"
+  }
+ ],
+ "counts": {
+  "act_links": 7,
+  "event_date_status": {
+   "ambiguous_date_range": 2,
+   "ambiguous_multiple_dates": 13,
+   "extracted": 680,
+   "none": 1091,
+   "rejected_after_publication": 8,
+   "rejected_lag_over_31_days": 5
+  },
+  "news_events": 1799,
+  "relevance": 3598,
+  "relevance_v1": {
+   "energy": 436,
+   "fuel": 74,
+   "not_relevant": 1289
+  },
+  "relevance_v2": {
+   "energy": 39,
+   "fuel": 66,
+   "not_relevant": 1694
+  },
+  "source_snapshots": 1889,
+  "source_snapshots_by_kind": {
+   "item": 1799,
+   "listing": 90
+  }
+ },
+ "dataset": "official-press",
+ "failed": [],
+ "outputs": {
+  "news_event_act_links.csv": {
+   "rows": 7,
+   "sha256": "68b2d9cf6366908f45b032eaf18aa3789e2a4b094a1154bb90cfcfa86ca50ab7"
+  },
+  "news_event_relevance.csv": {
+   "rows": 3598,
+   "sha256": "31d2b886d81c473e1212ced93f91b52942ed8fe2492bc39fd384b4fd88e69a0c"
+  },
+  "news_events.csv": {
+   "rows": 1799,
+   "sha256": "bc554fed7150b6fc135a9a26230e26dcb4582ddbf7a27008b781a976068ff10a"
+  },
+  "source_snapshots.csv": {
+   "rows": 1889,
+   "sha256": "3e417feb4468b4e908480169801f26e64706ff475c5294967b1c45665fc70034"
+  }
+ },
+ "owner_decisions": {
+  "D14": "raw pages are GitHub Release assets (release official-press-raw-20261204)",
+  "D15": "published_at_precision = day, usable from the next calendar day Europe/Rome; relevance_rules_v2 adopted, v1 kept; event_date_rule_v1 accepted; only confirmed act links"
+ },
+ "result": "CHECKS: PASS",
+ "script": "normalize_official_press.py",
+ "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+ "stage": "S06"
+}

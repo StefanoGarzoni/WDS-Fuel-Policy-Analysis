@@ -1,0 +1,44 @@
+{
+  "dataset": "gdelt-news",
+  "source_id": "EVENTS_AND_NEWS__GDELT_NEWS",
+  "filter_version": "v1",
+  "decisions": "D11 (G1-G6 option a, S01_DECISIONS_OFFICIAL_PRESS_GDELT_20261204.md) and D12 (Q1-Q5 option a, S02_GDELT_DECISIONS_20261204.md)",
+  "rule": "A change of filter is a new file filter_spec_v2.json, never an edit of this file. Its SHA-256 is recorded in every manifest row.",
+  "period": {
+    "v1_events": "GDELT 1.0 Events: yearly files 1979-2005, monthly 200601-201303, daily files YYYYMMDD.export.CSV.zip up to and including 20150218 (D12 Q1 a: boundary by source file)",
+    "v2": "GDELT 2.0 export, mentions and gkg files from slot 20150219000000 to the latest listed file; 2.0 files of 2015-02-18 are listed as excluded (D12 Q1 a)",
+    "v1_last_file_date": "20150218",
+    "v2_first_slot": "20150219000000"
+  },
+  "feeds": {
+    "english": "https://data.gdeltproject.org/gdeltv2/masterfilelist.txt",
+    "translation": "https://data.gdeltproject.org/gdeltv2/masterfilelist-translation.txt (D11 G6 a)"
+  },
+  "F1": {
+    "table": "2.0 export and 1.0 events",
+    "match": "(EventCode in event_codes AND (Actor1CountryCode or Actor2CountryCode in actor_countries)) OR (Actor1KnownGroupCode or Actor2KnownGroupCode in known_groups)",
+    "event_codes": ["163", "1312", "085", "0254", "0354", "1054", "1244"],
+    "event_codes_note": "CAMEO codes compared as exact strings, leading zeros kept",
+    "actor_countries": ["RUS", "IRN"],
+    "known_groups": ["OPC", "APE"],
+    "columns_0_based": {"GLOBALEVENTID": 0, "Actor1CountryCode": 7, "Actor1KnownGroupCode": 8, "Actor2CountryCode": 17, "Actor2KnownGroupCode": 18, "EventCode": 26},
+    "columns_note": "Same positions in 2.0 export (61 columns), 1.0 historical (57) and 1.0 daily (58); the 1.0 positions are checked against the stored header files before filtering"
+  },
+  "G5": {
+    "table": "2.0 mentions",
+    "match": "GLOBALEVENTID (column 0) is a GLOBALEVENTID kept by F1 in an export file processed earlier in the same run (D11 G5 a)"
+  },
+  "F2": {
+    "table": "2.0 gkg (GKG 2.1)",
+    "match": "at least one theme of themes in V1THEMES or V2ENHANCEDTHEMES AND location_country as the 3rd '#'-field of a ';'-block of V1LOCATIONS or V2ENHANCEDLOCATIONS (D12 Q2 a); the matching fields are recorded in matched_fields",
+    "themes": ["FUELPRICES", "ECON_GASOLINEPRICE", "ECON_DIESELPRICE", "WB_1815_FUEL_TAXES", "ECON_OILPRICE"],
+    "themes_note": "exact theme names; V2ENHANCEDTHEMES blocks are THEME,offset and the offset is dropped before comparing",
+    "location_country": "IT",
+    "location_country_note": "FIPS 10-4 country code, 3rd field of each location block",
+    "columns_0_based": {"GKGRECORDID": 0, "V2.1DATE": 1, "V1THEMES": 7, "V2ENHANCEDTHEMES": 8, "V1LOCATIONS": 9, "V2ENHANCEDLOCATIONS": 10},
+    "expected_column_count": 27,
+    "flag_window": {"flag": "GN-002", "from_slot": "20150218000000", "before_slot": "20150301120000", "note": "D12 Q3 a: rows kept, flagged, excluded from default analyses"}
+  },
+  "expected_column_counts": {"export": 61, "mentions": 16, "gkg": 27, "v1_events_historical": 57, "v1_events_daily": 58},
+  "extract_layout": "gzip, tab-delimited like the GDELT originals, no header row; each kept row is the original line byte for byte, followed by 7 appended tab-separated columns: source_file, feed, component, matched_fields, matched_terms, flags, filter_version"
+}

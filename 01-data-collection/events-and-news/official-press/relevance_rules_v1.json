@@ -1,0 +1,45 @@
+{
+  "version": "relevance_rules_v1",
+  "date": "2026-12-04",
+  "decision": "D10 (a): fuel and energy relevance is decided at S04 from the item text; every exclusion is listed with its reason",
+  "nature": "Mechanical keyword rule, not a human judgement. Recall over precision: a match makes an item a candidate for the fuel or energy class; the owner review sample (processed/s04_relevance_review_sample.csv) measures its errors.",
+  "text_scope": "item title (h1) + body text (articleBody, tags stripped), case-insensitive; image captions inside the body are part of the body text",
+  "matching": "each pattern is a Python regular expression applied with re.IGNORECASE; \\b marks a word boundary",
+  "precedence": ["fuel", "energy"],
+  "default_class": "not_relevant",
+  "default_reason": "no fuel or energy pattern of relevance_rules_v1 in title or body",
+  "classes": {
+    "fuel": [
+      "\\w*carburant\\w*",
+      "\\bbenzin[ae]\\b",
+      "\\bgasolio\\b",
+      "\\bdiesel\\b",
+      "\\baccis[ae]\\b",
+      "\\bgpl\\b",
+      "\\bautotrazione\\b",
+      "\\bprezz(?:o medio|i medi)\\b",
+      "\\bdistributor[ei] (?:di|stradali)\\b",
+      "\\bpompe? di benzina\\b"
+    ],
+    "energy": [
+      "\\benergi[ae]\\b",
+      "\\benergetic\\w*",
+      "\\bpetroli\\w*",
+      "\\bpetrolchimic\\w*",
+      "\\bgreggio\\b",
+      "\\braffineri[ae]\\b",
+      "\\bgas naturale\\b",
+      "\\bgas\\b",
+      "\\bgnl\\b",
+      "\\brigassific\\w*",
+      "\\belettricit[aà]\\b",
+      "\\bbollett[ae]\\b",
+      "\\bnucleare\\b",
+      "\\bidrogeno\\b",
+      "\\brinnovabil[ei]\\b",
+      "\\bfotovoltaic\\w*",
+      "\\bopec\\b",
+      "\\bprice cap\\b"
+    ]
+  }
+}

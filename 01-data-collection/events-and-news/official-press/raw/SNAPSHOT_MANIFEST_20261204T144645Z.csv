@@ -1,0 +1,3 @@
+snapshot_file,url,kind,linked_from,retrieved_at_utc,http_status,sha256,bytes,content_type,status
+20261204T144645Z/0001_robots.txt,https://www.mimit.gov.it/robots.txt,robots,,2026-12-04T14:46:45Z,200,6c8019e43925c81f15b7549567b0af79d8efc8bd4d3f7d16924ec057fdd8f5d9,927,text/plain,ok
+,https://www.mimit.gov.it/it/note,terms,,2026-12-04T14:46:48Z,200,,,,"blocked: HTTP 200, challenge marker 'captcha'"

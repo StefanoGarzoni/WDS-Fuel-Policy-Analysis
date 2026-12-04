@@ -45,7 +45,7 @@ SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY,socioeconomic-demand,tourism-seasonali
 SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS,socioeconomic-demand,oil-stock-import-controls,wds.oil_supply,candidate,https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm
 EVENTS_AND_NEWS__POLICY_TIMELINE,events-and-news,policy-timeline,wds.policy_events + wds.fuel_excise_rates,ddl_defined,https://www.normattiva.it/
 EVENTS_AND_NEWS__GDELT_NEWS,events-and-news,gdelt-news,wds.news_events,candidate,https://www.gdeltproject.org/data.html
-EVENTS_AND_NEWS__OFFICIAL_PRESS,events-and-news,official-press,wds.news_events,candidate,https://www.mimit.gov.it/it/notizie-stampa
+EVENTS_AND_NEWS__OFFICIAL_PRESS,events-and-news,official-press,wds.news_events + wds.news_event_act_links + wds.news_event_relevance + wds.news_snapshot_lineage,ddl_defined,https://www.mimit.gov.it/it/notizie-stampa
 EVENTS_AND_NEWS__OPEC_DECISIONS,events-and-news,opec-decisions,wds.market_events,candidate,https://www.opec.org/
 EVENTS_AND_NEWS__EU_SANCTIONS,events-and-news,eu-sanctions,wds.policy_events + wds.sanction_energy_provisions + wds.sanction_act_regimes,ddl_defined,https://eur-lex.europa.eu/eli/reg/2014/833/oj/eng
 ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON,electric-mobility,aci-fleet/gap-recovery/istat-tax-paid,wds.vehicle_fleet,ddl_defined,https://www.istat.it/it/files/2011/03/sommariostatistichestoriche1926-1985_pp201-300.pdf
