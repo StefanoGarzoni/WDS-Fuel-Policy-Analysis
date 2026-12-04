@@ -1,0 +1,70 @@
+{
+  "status": "S09_SELECTED_SCOPE_REAL_SQL_PASS",
+  "version": "MASE-R9-R3-20261204",
+  "tested_commit": "9cde30c1a638989041005352a8d0f0402c64ddc3",
+  "main_schema_commit": "d173156968dd85803712bc2b99265874a11e0c21",
+  "owner_archive": {
+    "name": "WDS_CAT4_MASE_R9_R3_20261204-130404_EVIDENCE.zip",
+    "sha256": "0681038c55d3f384951a21a78e952d55cfefc78e72c43c02a6d66339c0f9901f",
+    "crc": "PASS",
+    "member_sha256": {
+      "combined_assembly_qa.json": "f2f718137d09183fe53e77fba7f2482a9fc938c7372c42021b5d82305634a9b0",
+      "docker_tail.txt": "07dc8d224bede00d053ce518482b673f50a81ddbe164a29c9053fb05abe855ad",
+      "environment.json": "41db33c0a07261c31bd7a121712df4f9a87f7336851165fa0c6639c32a19b952",
+      "join.json": "c9205e028b485f06306e970b51c051af20845d1ecb45c0c89700c1e791949338",
+      "legacy_legacy_qa.json": "d627cd1104bd88ffd2ecb9bf0ff87998ac5fefb89da0c253dbd70a5a50b78c4f",
+      "prices_before.json": "d5e8b16923f1bd3dfdc87385586c5b6fcfdf83331b082b878e228762e8931d51",
+      "publication.json": "4fd456a223b19b4946b0a25d54039e66c36be9d39eeb501f1eecf54fadee2830",
+      "r6_qa.json": "815da93154c25414ffeba28a1ef7676c70892eaf85c67251cfb7229c6cf3602c",
+      "r7_qa.json": "0dc35edc7bf1b4823bd88cfedfef8cd92737a08de5221810afc72dd8255adefe",
+      "r8_qa.json": "230fb9e7de939caae7d96754bc4de4ee005cc8d78db5f2048b7d26f8c2ca3184",
+      "result.json": "5ef2ac239745bfe35841a5fb96449bb2d134e47bef70dd955311a7820a7cb9c6",
+      "schema.json": "e9deab421af115f4903581cd1e6c213ed707017487c8ea10f8c19435b0325b60",
+      "sql.json": "0e2e899fc6bc0abe8f36d6df5754ca00fdfe2077eeef3cef194abadc322e5f21"
+    },
+    "full_zip_publication": "PENDING_BATCH_UPLOAD",
+    "exact_original_members_committed": {
+      "sql.json": "548fc2784c511f6339538cdf762366e2e5d474c2",
+      "join.json": "1f773e32945f3bb497f3b2c1b3fabb6541f07067",
+      "result.json": "b56a9699ce54872dbc1bcb8571a4c77fdee707a6",
+      "environment.json": "f2d02aa09781f77cf8370f986a0aff4ad50b4599",
+      "publication.json": "9d991db31c7956efe486e306241225f2e035054a",
+      "combined_assembly_qa.json": "5d9f5d5dda29ecdae6555091cfca79870f2541b4"
+    }
+  },
+  "canonical_migration": {
+    "path": "01-data-collection/database/schema/069_fuel_demand.sql",
+    "blob": "2b175b3a12018bf3ed20592a594262e327a6dde7",
+    "sha256": "35f515afe3477e73fd4a3e1aaff7d83e05c12b5c35d3afdc929654abc315902b",
+    "batches": 7,
+    "identical_to_tested_draft": true,
+    "prior_068_blob": "e15048d3bb31e78f6bb48e2649d027115be833db"
+  },
+  "counts": {
+    "sources": 3,
+    "snapshots": 724,
+    "candidates": 983925,
+    "numeric": 935318,
+    "blank": 48437,
+    "non_numeric": 170,
+    "observation_keys": 982902,
+    "evidence": 1074148,
+    "decisions": 1023,
+    "core_map": 1353
+  },
+  "checks": {
+    "offline_tests": "11/11",
+    "replay": "PASS",
+    "assembly": "PASS",
+    "full_field_readback_twice": "PASS",
+    "second_inserted": 0,
+    "rollback": "PASS",
+    "study_join": 168,
+    "prices_before_after_identical": true,
+    "orphan_facts": 0,
+    "untrusted_fk": 0,
+    "untrusted_checks": 0,
+    "server": "16.0.4325.4"
+  },
+  "scope": "Private academic, noncommercial selected source scope; source-specific exclusions and quality flags retained; no permanent or full category integration claim"
+}

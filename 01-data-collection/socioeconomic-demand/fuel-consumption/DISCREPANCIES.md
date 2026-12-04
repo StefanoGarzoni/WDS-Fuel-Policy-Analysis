@@ -75,3 +75,5 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 - R9 owner gate first attempt: publication/readback PASS; stopped before replay and SQL due to missing runner module in test directory. R2 materializes runner from pinned Git commit; retain original release tag target and cache. Evidence and release pins in [R9 QA](r9_gate_qa.json).
 
 - R9 R2: 8/8 tests and three legacy CSV hashes PASS; generated legacy QA JSON hash mismatch, likely Windows line endings. R3 strict LF canonicalization only if exact frozen QA SHA matches; 11/11 local contract tests PASS; owner replay pending. Failure evidence lacks actual QA bytes; no claim that the cause is conclusively confirmed.
+
+- R9-R3 closure: owner actual CRLF canonical SHA matched; all 11 tests, replay/assembly, first and second exact SQL readback, repeat-zero, rollback and 168 price-demand joins PASS. [S09 certificate](CERTIFICATION.md). Source-level exclusions and unresolved conflicts remain intentionally documented, not erased by SQL success.

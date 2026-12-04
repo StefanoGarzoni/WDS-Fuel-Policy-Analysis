@@ -1,5 +1,5 @@
 {
-  "status": "R9_R3_OWNER_GATE_STAGED_NOT_EXECUTED",
+  "status": "S09_SELECTED_SCOPE_REAL_SQL_PASS",
   "date": "2026-12-04",
   "main_schema_commit": "d173156968dd85803712bc2b99265874a11e0c21",
   "canonical_migrations": 68,
@@ -90,8 +90,8 @@
     "asset_pins": "PASS",
     "r8_typed_rows": "PASS",
     "annual_core_max_scale": 1,
-    "full_r7_r8_assembly": "PENDING_OWNER",
-    "sql": "PENDING_OWNER",
+    "full_r7_r8_assembly": "PASS",
+    "sql": "PASS",
     "unem": {
       "positions": 138,
       "disposition": "not redistributable until permission verified; external private research comparison only, original URL and SHA retained"
@@ -112,6 +112,33 @@
       "r3_fix": "only generated QA JSON line ending normalization if canonical SHA exactly matches existing pin; atomic readback; CSV and originals strict",
       "r3_local_tests": "11/11 PASS with Windows CRLF fixtures, cache reuse, fresh output, tampered JSON, lone CR, added whitespace, CSV CRLF and missing file rejection",
       "r3_owner": "PENDING"
+    },
+    "owner_r3": {
+      "status": "MASE_R9_GATE_PASS",
+      "archive_sha256": "0681038c55d3f384951a21a78e952d55cfefc78e72c43c02a6d66339c0f9901f",
+      "crc": "PASS",
+      "offline_tests": "11/11 PASS",
+      "actual_crlf_canonical_match": true,
+      "replay": "PASS",
+      "assembly": "PASS",
+      "sql": "PASS",
+      "exact_readback_twice": true,
+      "second_inserted": 0,
+      "rollback": true,
+      "join_rows": 168
     }
+  },
+  "certification": "CERTIFICATION.md",
+  "actual_combined": {
+    "sources": 3,
+    "snapshots": 724,
+    "candidates": 983925,
+    "numeric": 935318,
+    "blank": 48437,
+    "non_numeric": 170,
+    "observation_keys": 982902,
+    "evidence": 1074148,
+    "decisions": 1023,
+    "core_map": 1353
   }
 }

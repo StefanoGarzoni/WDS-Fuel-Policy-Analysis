@@ -111,3 +111,7 @@ All ten mobility selected P01–P07 dispositions complete. [Joint certificate](.
 ## B01/B02 staged — 2026-12-03
 
 [Metadata inventory](B01_METADATA_INVENTORY_20261203.md), [scope](build_scope_20261203.json), [asset pins](build_assets_20261203.json), [combined owner gate](verify_build_inputs.py). 31 primary S09 documents (Category 2 subsets conditional on their exact certifications), 40 in-scope source IDs, 129 private assets, additional CIF branch archive, 67 frozen migrations. Metadata checks complete, fresh byte retrieval and real schema bootstrap pending. B03 adapters and raw replay, B04 integrated data checks, B05/B06 backup/restore remain separate.
+
+## Category 4 isolated extension — MASE R9-R3 S09 (2026-12-04)
+
+[Certificate and exact replay](../socioeconomic-demand/fuel-consumption/CERTIFICATION.md) and [release pins](../socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json). Apply additive 069 after unchanged 001–068, reproduce R5–R8 from four private assets and load three source scopes using tested loader. Expected/verified 983,925 candidates, 1,074,148 evidence, 724 snapshots, 1,023 decisions, 1,353 core refs. Real SQL Server 2022 scoped test passed; no update to frozen B01–B06 manifests or existing database. New category-wide build adapters/backup/restore pending.

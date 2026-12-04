@@ -9,7 +9,7 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 | [Fuel Market & Petroleum Prices](fuel-market/README.md) | 13 (13 S09, defined source scopes) | MASE/MIMIT pump prices, Brent, EUR/USD, EU prices, refined fuels, margins, refineries, stocks and OPEC | Direct determinants of retail price |
 | [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 8 | Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
 | [Electric Mobility](electric-mobility/README.md) | 10 (10 S09; 10 post-S09 selected dispositions) | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
-| [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
+| [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 (1 S09, selected scope) | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
 | [Events, News & Geopolitics](events-and-news/README.md) | 6 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
 | **Total** | **44** | Each dataset has its own description and error register | |
 
@@ -149,4 +149,4 @@ Eurostat electricity post-S09 closed (selected scope): 927,768 physical position
 
 ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly series. [Certificate](electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat Charging.
 
-**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open for the frozen Category 1–3 build. Category 4 proceeds on an isolated branch; [MASE R9 selected-scope gate](socioeconomic-demand/fuel-consumption/R9_SQL_GATE_20261204.md), not part of that build and not yet S09.
+**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open for the frozen Category 1–3 build. Category 4 proceeds on an isolated branch; [MASE consumption S09](socioeconomic-demand/fuel-consumption/CERTIFICATION.md), 1/7; not part of that frozen build.

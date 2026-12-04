@@ -1,0 +1,19 @@
+{
+  "after": {
+    "db_rows": 740,
+    "source_id": "MASE_MONTHLY_FUEL_PRICES",
+    "source_sha256": "272950f39020a0a9894a7786c3300d7eaaf4316b77bfbc75a20b4e42c370ddc0",
+    "study_rows": 168,
+    "view_rows": 740
+  },
+  "before": {
+    "db_rows": 740,
+    "source_id": "MASE_MONTHLY_FUEL_PRICES",
+    "source_sha256": "272950f39020a0a9894a7786c3300d7eaaf4316b77bfbc75a20b4e42c370ddc0",
+    "study_rows": 168,
+    "view_rows": 740
+  },
+  "rows": 168,
+  "scope": "Italy 2019–2025; contextual monthly price vs separate national consumption, no per-litre volume conversion",
+  "status": "PASS"
+}

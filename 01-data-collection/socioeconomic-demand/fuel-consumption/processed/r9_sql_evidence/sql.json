@@ -1,0 +1,130 @@
+{
+  "checks": {
+    "core_amount_mismatch": 0,
+    "core_counts": {
+      "annual_consumption": 864,
+      "bulletin_tab9": 459,
+      "preliminary_consumption": 30
+    },
+    "decision_orphans": 0,
+    "explicit_definitive_winners": 982,
+    "high_precision_false_projection": 0,
+    "high_precision_preserved": 4,
+    "native_keys": 982902,
+    "october_tonnes": {
+      "diesel_motors": "1892000.000000",
+      "lpg_autotrazione": "137000.000000",
+      "petrol_auto_total": "841000.000000"
+    },
+    "orphan_facts": 0,
+    "resolved_duplicate_keys": 0,
+    "resolved_flagged": 0,
+    "resolved_unselected": 0,
+    "untrusted_checks": 0,
+    "untrusted_fk": 0
+  },
+  "expected": {
+    "core_map.csv": {
+      "rows": 1353,
+      "sorted_row_sha256": "ce3ca19e3b7c05c0e8ca81a44ef05b19310fc0608bd46a3ffe476610d7cf88a7"
+    },
+    "decisions.csv": {
+      "rows": 1023,
+      "sorted_row_sha256": "d775bfabc6d5cca7258d4dc7ec3b7f7fa2dab31d5e94a9f5d38e7173d60258a9"
+    },
+    "evidence.csv": {
+      "rows": 1074148,
+      "sorted_row_sha256": "4044be51391a317b1051ce8f67e9036b878680d7d29f03a6bdbba4ac3c15218e"
+    },
+    "facts.csv": {
+      "rows": 983925,
+      "sorted_row_sha256": "9d31222a87dadb422c2bba29893e158e5fd9e5112c6a922042fc5012bc8986b7"
+    },
+    "snapshots.csv": {
+      "rows": 724,
+      "sorted_row_sha256": "f1e1587af73c044c476b626f3eb6f69b821f51137120b31eec99ba95f9872615"
+    },
+    "sources.csv": {
+      "rows": 3,
+      "sorted_row_sha256": "771c45309bd9c03f5838b898092759c8d48ab71b528fddee9b473f9d6fe0c1ff"
+    }
+  },
+  "first": {
+    "inserted": {
+      "core_map.csv": 1353,
+      "decisions.csv": 1023,
+      "evidence.csv": 1074148,
+      "facts.csv": 983925,
+      "snapshots.csv": 724,
+      "sources.csv": 3
+    },
+    "readback": {
+      "core_map.csv": {
+        "rows": 1353,
+        "sorted_row_sha256": "ce3ca19e3b7c05c0e8ca81a44ef05b19310fc0608bd46a3ffe476610d7cf88a7"
+      },
+      "decisions.csv": {
+        "rows": 1023,
+        "sorted_row_sha256": "d775bfabc6d5cca7258d4dc7ec3b7f7fa2dab31d5e94a9f5d38e7173d60258a9"
+      },
+      "evidence.csv": {
+        "rows": 1074148,
+        "sorted_row_sha256": "4044be51391a317b1051ce8f67e9036b878680d7d29f03a6bdbba4ac3c15218e"
+      },
+      "facts.csv": {
+        "rows": 983925,
+        "sorted_row_sha256": "9d31222a87dadb422c2bba29893e158e5fd9e5112c6a922042fc5012bc8986b7"
+      },
+      "snapshots.csv": {
+        "rows": 724,
+        "sorted_row_sha256": "f1e1587af73c044c476b626f3eb6f69b821f51137120b31eec99ba95f9872615"
+      },
+      "sources.csv": {
+        "rows": 3,
+        "sorted_row_sha256": "771c45309bd9c03f5838b898092759c8d48ab71b528fddee9b473f9d6fe0c1ff"
+      }
+    }
+  },
+  "rollback": {
+    "conflict_detected": true,
+    "exact_original_readback": true,
+    "new_snapshot_rolled_back": true
+  },
+  "second": {
+    "inserted": {
+      "core_map.csv": 0,
+      "decisions.csv": 0,
+      "evidence.csv": 0,
+      "facts.csv": 0,
+      "snapshots.csv": 0,
+      "sources.csv": 0
+    },
+    "readback": {
+      "core_map.csv": {
+        "rows": 1353,
+        "sorted_row_sha256": "ce3ca19e3b7c05c0e8ca81a44ef05b19310fc0608bd46a3ffe476610d7cf88a7"
+      },
+      "decisions.csv": {
+        "rows": 1023,
+        "sorted_row_sha256": "d775bfabc6d5cca7258d4dc7ec3b7f7fa2dab31d5e94a9f5d38e7173d60258a9"
+      },
+      "evidence.csv": {
+        "rows": 1074148,
+        "sorted_row_sha256": "4044be51391a317b1051ce8f67e9036b878680d7d29f03a6bdbba4ac3c15218e"
+      },
+      "facts.csv": {
+        "rows": 983925,
+        "sorted_row_sha256": "9d31222a87dadb422c2bba29893e158e5fd9e5112c6a922042fc5012bc8986b7"
+      },
+      "snapshots.csv": {
+        "rows": 724,
+        "sorted_row_sha256": "f1e1587af73c044c476b626f3eb6f69b821f51137120b31eec99ba95f9872615"
+      },
+      "sources.csv": {
+        "rows": 3,
+        "sorted_row_sha256": "771c45309bd9c03f5838b898092759c8d48ab71b528fddee9b473f9d6fe0c1ff"
+      }
+    }
+  },
+  "status": "MASE_R9_SQL_PASS"
+}

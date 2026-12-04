@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S05 / partial S06 candidate — [R9 selected-scope gate](R9_SQL_GATE_20261204.md) staged. R8 delta verified, 75 Istat comparison values packaged with separate source IDs and original rights/attribution. Expected 983,925 candidates, 1,074,148 evidence rows, 724 snapshots after full replay. [R9 QA pins](r9_gate_qa.json). New delta/Istat assets published and owner readback verified. R9 R3 handles platform-dependent generated QA line endings without relaxing any data SHA checks; R2 eight tests and three legacy CSV digests passed; cumulative assembly and real SQL pending; no S09 claim.
+**Current stage:** S09 — [certified selected original-source scope](CERTIFICATION.md), real SQL Server 2022 R9-R3 PASS; 983,925 candidates, 1,074,148 physical evidence links, 724 snapshots, three source IDs. [Exact SQL evidence](processed/r9_sql_evidence/sql.json) · [Publication pins](processed/r9_sql_evidence/publication.json). Category-wide P01–P07 and B01–B06 remain separate.
 
 ## What this directory contains
 
@@ -41,7 +41,7 @@
 | [probe_mase_gaps_r7.py](probe_mase_gaps_r7.py) | Targeted source delta and revision probe |
 | [R7_CONSOLIDATION_20261204.md](R7_CONSOLIDATION_20261204.md) | R7 scope, analytical contract, remaining live gate |
 | [r7_consolidation_qa.json](r7_consolidation_qa.json) | R7 QA and export SHA pins |
-| [sql/fuel_demand_draft.sql](sql/fuel_demand_draft.sql) | Unnumbered SQL Server draft; not executed |
+| [sql/fuel_demand_draft.sql](sql/fuel_demand_draft.sql) | Historical byte-pinned DDL executed in R9-R3, promoted unchanged to 069 |
 | [normalize_mase_delta_r8.py](normalize_mase_delta_r8.py) | 2026 preliminary workbook quantity/evidence extraction |
 | [assemble_mase_r8.py](assemble_mase_r8.py) | Pinned streaming cumulative assembly and collision guard |
 | [R8_PRELIMINARY_DELTA_20261204.md](R8_PRELIMINARY_DELTA_20261204.md) | Live delta findings, diagnostics, reproduction and next gate |
@@ -51,7 +51,9 @@
 | [run_mase_r9_gate.py](run_mase_r9_gate.py) | Single publication/replay/SQL owner gate |
 | [test_mase_r9.py](test_mase_r9.py) | Offline contract tests |
 | [R9_SQL_GATE_20261204.md](R9_SQL_GATE_20261204.md) | Historical source dispositions and selected gate |
-| [r9_gate_qa.json](r9_gate_qa.json) | R9 archive/code pins, actual local tests and expected SQL census |
+| [r9_gate_qa.json](r9_gate_qa.json) | R9 archive/code pins and verified SQL census |
+| [CERTIFICATION.md](CERTIFICATION.md) | S09 scope, actual SQL proof and published-asset replay |
+| [processed/r9_sql_evidence/manifest.json](processed/r9_sql_evidence/manifest.json) | Original evidence member pins and exact committed reports |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
@@ -68,11 +70,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION` + `_ISTAT_ENV` and `_ISTAT_HISTORY` companion suffixes ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.fuel_demand` — **logical draft**, paired with `wds.fuel_demand_evidence`; DDL pending |
+| SQL destination | `wds.fuel_demand`, `wds.fuel_demand_evidence`, `wds.fuel_demand_decisions`, `wds.fuel_demand_core_map` — [069](../../database/schema/069_fuel_demand.sql) |
 | Natural record key | source, native family, interval/grain, geography, product/channel, unit; value/state versions and separate physical evidence |
 | Proposed fields | month, fuel product, delivered/consumed volume or mass, unit and revisions. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+| Database state | **Real SQL S09 in disposable instance; no permanent deployment**; see [ER inventory](../../database/ER.md) |
 
 Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
 

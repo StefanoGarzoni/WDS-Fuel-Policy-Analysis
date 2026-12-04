@@ -1,0 +1,40 @@
+[
+  {
+    "assets": [
+      {
+        "id": 831237067,
+        "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+        "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+        "size_bytes": 25393732
+      },
+      {
+        "id": 831237851,
+        "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+        "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+        "size_bytes": 132426525
+      }
+    ],
+    "release_id": 468881661,
+    "tag": "cat4-mase-r4-primary-20261203",
+    "target": "d16c1cec18204aa78f5393e0f63efdae692b0b36"
+  },
+  {
+    "assets": [
+      {
+        "id": 831824460,
+        "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+        "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+        "size_bytes": 469005
+      },
+      {
+        "id": 831824599,
+        "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+        "sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a",
+        "size_bytes": 4182744
+      }
+    ],
+    "release_id": 469058250,
+    "tag": "cat4-mase-r8-delta-20261204",
+    "target": "e35356d89183ef725cbc90dd98de9978c110fabb"
+  }
+]
