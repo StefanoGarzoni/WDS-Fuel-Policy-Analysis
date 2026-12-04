@@ -1,5 +1,5 @@
 -- DESIGN DRAFT ONLY. Not a numbered migration. Never apply to the existing B01-B06 database.
--- Requires canonical 001_provenance.sql. Pending delta recovery and real SQL Server 2022 validation.
+-- Requires canonical 001_provenance.sql. R8 preliminary delta scope added; final assembly and real SQL Server 2022 validation pending.
 SET ANSI_NULLS ON;
 SET QUOTED_IDENTIFIER ON;
 GO
@@ -104,7 +104,8 @@ BEGIN
   CONSTRAINT FK_wds_fuel_demand_core_map_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id),
   CONSTRAINT CK_wds_fuel_demand_core_map CHECK(DAY([month])=1 AND (
     (family='annual_consumption' AND product IN ('petrol_auto_total','diesel_motors','lpg_autotrazione') AND unit='THS_T' AND conversion_multiplier=1000 AND series_role='definitive_annual_workbook')
-    OR (family='bulletin_tab9' AND product IN ('petrol_unleaded','diesel_motors','lpg_autotrazione') AND unit='T' AND conversion_multiplier=1 AND series_role='tab9_internal_market_reported')))
+    OR (family='bulletin_tab9' AND product IN ('petrol_unleaded','diesel_motors','lpg_autotrazione') AND unit='T' AND conversion_multiplier=1 AND series_role='tab9_internal_market_reported')
+    OR (family='preliminary_consumption' AND product IN ('petrol_auto_total','diesel_motors','lpg_autotrazione') AND unit='THS_T' AND conversion_multiplier=1000 AND series_role='preliminary_monthly_workbook')))
  );
 END;
 GO

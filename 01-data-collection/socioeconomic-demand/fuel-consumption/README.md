@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S05 / partial S06 candidate — [R7 consolidated SISEN corpus](R7_CONSOLIDATION_20261204.md), 980,970 candidates and 1,068,313 evidence rows verified offline. [R7 QA](r7_consolidation_qa.json) · [Publication pins](primary_r4_artifacts.json) · [R6 review](R6_RECONCILIATION_20261204.md). Residual live source delta, external historical rights, final loader/SQL pending; DDL draft only.
+**Current stage:** S05 / partial S06 candidate — [R8 preliminary delta](R8_PRELIMINARY_DELTA_20261204.md) verified 10 additional originals, 2,880 numeric candidates and 5,760 evidence rows. [R7 consolidation](R7_CONSOLIDATION_20261204.md) · [R8 QA](r8_delta_qa.json) · [Publication pins](primary_r4_artifacts.json). Combined assembly, external historical disposition, delta publication and final SQL pending.
 
 ## What this directory contains
 
@@ -42,6 +42,10 @@
 | [R7_CONSOLIDATION_20261204.md](R7_CONSOLIDATION_20261204.md) | R7 scope, analytical contract, remaining live gate |
 | [r7_consolidation_qa.json](r7_consolidation_qa.json) | R7 QA and export SHA pins |
 | [sql/fuel_demand_draft.sql](sql/fuel_demand_draft.sql) | Unnumbered SQL Server draft; not executed |
+| [normalize_mase_delta_r8.py](normalize_mase_delta_r8.py) | 2026 preliminary workbook quantity/evidence extraction |
+| [assemble_mase_r8.py](assemble_mase_r8.py) | Pinned streaming cumulative assembly and collision guard |
+| [R8_PRELIMINARY_DELTA_20261204.md](R8_PRELIMINARY_DELTA_20261204.md) | Live delta findings, diagnostics, reproduction and next gate |
+| [r8_delta_qa.json](r8_delta_qa.json) | Exact delta/script/export pins and expected combined census |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

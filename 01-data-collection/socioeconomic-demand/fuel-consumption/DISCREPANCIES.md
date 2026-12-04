@@ -59,3 +59,10 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 - FC-A22: 432 modern cross-family diagnostic pairs; incompatible national and territorial/sector totals must not be merged. Keep separate 864 annual and 459 Tab.9 core references. No auto-extension of one family with the other.
 - FC-A23: indexed SISEN preconsuntivi 2026 file list differs from captured actual index; October 2026 external release dated 19 Nov; targeted live probe staged for 2026, July 2023, 2022/23 annual revisions and 1996–2002 historical headings. No inferred missing values or publication dates.
 - FC-A24: 980,970 candidates / 1,068,313 physical evidence positions, 1,023 decision rows; all source hashes, coordinates, keys and numeric tokens verified locally. See [R7](R7_CONSOLIDATION_20261204.md). SQL draft not executed; external 213 history positions excluded pending rights/companion identity.
+
+## R8 preliminary delta — 2026-12-04
+
+- FC-A23 resolved within live index scope: ten new official preliminary workbooks Jan–Oct 2026; no November or October territorial bulletin found. 2026 test no longer indexed, original retained; 1996–2002 no selected documents. July 2023 Tab.11 and 2022/23 definitive revisions unchanged by SHA.
+- FC-A25: 2,880 bilingual quantity pairs identical; preserve both physical cells, one candidate; percentages remain in originals, not separate quantity facts. Source-estimated # rows flagged.
+- FC-A26: 2025 comparison differs from annual definitive for Jan diesel (-3), Feb diesel (-4) and Feb gasoline (-10), all THS_T; no overwrite. 34/60 cumulative diagnostics differ (max 58 THS_T); no recomputed source values.
+- FC-A27: petrol and diesel monthly total vs network/extranetwork parts differs in 20/20 comparisons per product; native labels preserved, not certified additive components. [R8 QA](r8_delta_qa.json). Full assembly, publication, external companion review and SQL pending.

@@ -1,0 +1,89 @@
+{
+  "delta_sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+  "originals_sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+  "primary_sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+  "probe": {
+    "index_count": 10,
+    "rendered_with_selected_links": 3,
+    "rendered_without_selected_links": 7,
+    "new_objects": 10,
+    "unchanged": 6,
+    "errors": 0,
+    "crc_and_all_new_object_and_index_sha_verified": true,
+    "old_receipts_exact_match": 6,
+    "consumption_definitive_years": [
+      2002,
+      2025
+    ],
+    "preliminary_months_2026": [
+      1,
+      10
+    ],
+    "old_2026_test_no_longer_indexed": true,
+    "bulletin_latest_month_2026": 9
+  },
+  "normalized": {
+    "workbooks": 10,
+    "sheets": 40,
+    "facts": 2880,
+    "evidence": 5760,
+    "translation_equal": 2880,
+    "derived_percentage_positions_excluded": 1880,
+    "blank_percentage_positions_excluded": 40,
+    "estimated_evidence_rows": 400,
+    "core_rows": 30,
+    "comparison_2025_rows": 30,
+    "comparison_2025_exact": 27,
+    "ytd_checks": 60,
+    "ytd_exact": 26,
+    "max_abs_ytd_delta_thousand_tonnes": 58,
+    "monthly_channel_additivity": {
+      "petrol": {
+        "checks": 20,
+        "exact": 0,
+        "max_abs_delta_thousand_tonnes": 223
+      },
+      "diesel": {
+        "checks": 20,
+        "exact": 0,
+        "max_abs_delta_thousand_tonnes": 252
+      }
+    }
+  },
+  "exports": {
+    "comparison_2025.csv": "9cec42a79d9acef3fbc52414abd4b509a291659536bf46aa4fa4a60b58421ae4",
+    "core_map.csv": "8d938698cfdff74db08efb4d636a8522b3f2712388a15914bd1c67dce42fe4e6",
+    "evidence.csv": "c03c265b4aeae2681820064f0c9369141eab06c5b1e34522720e4e932e8fd69f",
+    "facts.csv": "d6921abcb75062cc0eb776fb33216530fe492813d1ee7720a3b33033ea2bf317",
+    "snapshots.csv": "7d099522f17c27c2be130bbc28b078f68d4afdb906e1611982faf80cffc6b50e",
+    "ytd_diagnostics.csv": "cb5a7c49b441d9b6db24931d13526c62f8f0d803ed3e7970b031c860ce4fd4b1"
+  },
+  "scripts": {
+    "normalize_mase_delta_r8": {
+      "blob": "f7eeee1da3b52eded709896857e77feb47459b96",
+      "sha256": "883ea1456ae641048406d76014f58578f679af070dc69f387c5a7acd2acaacb3"
+    },
+    "assemble_mase_r8": {
+      "blob": "f0284a7ff43958e0cdbd5065365108411999f156",
+      "sha256": "66909e23f4677f1161a42d89d6906014c2a6df94101bcd7f3803fb491e3f7098"
+    }
+  },
+  "verification": {
+    "delta_reader": "FreeXL direct XLS read via ctypes; identical outputs on two runs of exact normalizer run() function; xlrd CLI adapter not executed in reviewer environment",
+    "assembly": "fixture success, collision and tamper rejection; real delta SHA/identity/reference census PASS; full R7+R8 merge not run this turn",
+    "main": "d173156968dd85803712bc2b99265874a11e0c21",
+    "sql": "DRAFT_NOT_EXECUTED",
+    "publication": "R8 delta original archive awaiting private Release upload; intended tag cat4-mase-r8-delta-20261204, not yet available"
+  },
+  "expected_combined": {
+    "snapshots": 722,
+    "facts": 983850,
+    "numeric_facts": 935243,
+    "blank_facts": 48437,
+    "non_numeric_facts": 170,
+    "observation_keys": 982827,
+    "evidence": 1074073,
+    "decisions": 1023,
+    "core_map": 1353
+  }
+}
