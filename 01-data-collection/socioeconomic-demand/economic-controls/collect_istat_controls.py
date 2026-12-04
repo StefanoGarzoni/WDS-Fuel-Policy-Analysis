@@ -52,7 +52,7 @@ class Redirect(urllib.request.HTTPRedirectHandler):
         if urlsplit(req.full_url).hostname!=urlsplit(newurl).hostname:raise ValueError('cross-host redirect requires review')
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 def catalog(p):
-    root=ET.parse(p).getroot()
+    with p.open('rb') as stream:root=ET.parse(stream).getroot()
     if tag(root)!='Structure':raise ValueError('not SDMX structure')
     out={}
     for e in root.iter():
@@ -80,33 +80,35 @@ def profile(p,kind):
             if b'%%EOF' not in f.read():raise ValueError('PDF EOF absent')
         return {}
     if kind in ('catalog','structure'):
-        root=ET.parse(p).getroot()
+        with p.open('rb') as stream:root=ET.parse(stream).getroot()
         if tag(root)!='Structure':raise ValueError('not SDMX structure')
         if kind=='catalog':return {'selected_flows':len(catalog(p))}
         ds=[{'agency':x.get('agencyID'),'id':x.get('id'),'version':x.get('version')} for x in root.iter() if tag(x)=='DataStructure' and x.get('id')]
         if not ds:raise ValueError('no DSD in metadata')
         return {'structures':ds,'codelists':sum(tag(x)=='Codelist' for x in root.iter())}
     stack=[];n=0;series=0;periods=set();attrs=collections.Counter();dimensions=set();missing=0
-    for event,e in ET.iterparse(p,events=('start','end')):
-        t=tag(e)
-        if event=='start':
-            if not stack and t!='GenericData':raise ValueError('expected SDMX GenericData, got '+t)
-            stack.append(e);continue
-        if t=='SeriesKey':
-            dimensions.update(x.get('id') for x in e if tag(x)=='Value' and x.get('id'))
-        if t=='Obs':
-            dims=[x.get('value') for x in e if tag(x)=='ObsDimension']
-            vals=[x.get('value') for x in e if tag(x)=='ObsValue']
-            if len(dims)!=1 or not re.fullmatch(r'\d{4}(?:-[MQSW]?\d{1,2})?',dims[0] or ''):raise ValueError('unexpected observation period')
-            if len(vals)>1:raise ValueError('multiple observation values')
-            periods.add(dims[0]);n+=1;missing+=not vals or vals[0] is None or vals[0]==''
-            for x in e.iter():
-                if tag(x)=='Value' and x.get('id'):attrs[x.get('id')]+=1
-        if t=='Series':series+=1
-        if t in ('Obs','Series'):
-            if len(stack)>1:stack[-2].remove(e)
-            e.clear()
-        stack.pop()
+    # Explicit ownership closes the source even on early rejection (Python 3.11/Windows).
+    with p.open('rb') as stream:
+        for event,e in ET.iterparse(stream,events=('start','end')):
+            t=tag(e)
+            if event=='start':
+                if not stack and t!='GenericData':raise ValueError('expected SDMX GenericData, got '+t)
+                stack.append(e);continue
+            if t=='SeriesKey':
+                dimensions.update(x.get('id') for x in e if tag(x)=='Value' and x.get('id'))
+            if t=='Obs':
+                dims=[x.get('value') for x in e if tag(x)=='ObsDimension']
+                vals=[x.get('value') for x in e if tag(x)=='ObsValue']
+                if len(dims)!=1 or not re.fullmatch(r'\d{4}(?:-[MQSW]?\d{1,2})?',dims[0] or ''):raise ValueError('unexpected observation period')
+                if len(vals)>1:raise ValueError('multiple observation values')
+                periods.add(dims[0]);n+=1;missing+=not vals or vals[0] is None or vals[0]==''
+                for x in e.iter():
+                    if tag(x)=='Value' and x.get('id'):attrs[x.get('id')]+=1
+            if t=='Series':series+=1
+            if t in ('Obs','Series'):
+                if len(stack)>1:stack[-2].remove(e)
+                e.clear()
+            stack.pop()
     if n==0:raise ValueError('no observations')
     return {'observations':n,'series':series,'periods':sorted(periods),'series_dimensions':sorted(dimensions),'observation_attributes':dict(attrs),'missing_value_positions':missing}
 class StopAPI(Exception):pass
@@ -164,10 +166,21 @@ def selftest():
         assert catalog(p)[fid]['dsd']==['IT1','TEST','1.0']
         p.write_text('<GenericData><DataSet><Series><SeriesKey><Value id="FREQ" value="M"/></SeriesKey><Obs><ObsDimension value="2026-01"/><ObsValue value="0"/></Obs><Obs><ObsDimension value="2026-02"/><Attributes><Value id="OBS_STATUS" value="M"/></Attributes></Obs></Series></DataSet></GenericData>',encoding='utf8')
         q=profile(p,'data');assert q['observations']==2 and q['missing_value_positions']==1 and q['series_dimensions']==['FREQ']
-        p.write_text('<html>error</html>',encoding='utf8')
-        try:profile(p,'data')
-        except ValueError:pass
-        else:raise AssertionError('HTML accepted')
+        # Retain tracebacks: open file handles must not survive parser errors.
+        rejected=[]
+        for invalid,kind in [
+            ('<html>error</html>','data'),
+            ('<GenericData><DataSet><Obs><ObsDimension value="bad"/></Obs></DataSet></GenericData>','data'),
+            ('<GenericData><DataSet>','data'),
+            ('<Structure><broken>','catalog'),
+            ('<Structure><broken>','structure')]:
+            p.write_text(invalid,encoding='utf8')
+            try:profile(p,kind)
+            except (ValueError,ET.ParseError) as e:rejected.append(e)
+            else:raise AssertionError('Invalid response accepted')
+            moved=p.with_name('fixture_closed')
+            p.rename(moved);moved.unlink()
+        assert len(rejected)==5
         with zipfile.ZipFile(p,'w') as z:z.writestr('table.xls',b'fixture')
         assert profile(p,'zip')['members'][0]['name']=='table.xls'
         assert not allowed('https://www.istat.it.evil.example/a') and not allowed('http://www.istat.it/a')
