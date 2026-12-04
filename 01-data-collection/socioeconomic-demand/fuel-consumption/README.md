@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly; product breakdown
 - **Role in the study:** Motor-fuel deliveries/consumption as intermediate variable from EV adoption.
 
-**Current stage:** S04 / partial S06 candidate — R4 verified/published; primary and historical HTML normalized; [R6 revisions and BEN/history review](R6_RECONCILIATION_20261204.md) completed for selected scopes. [Publication pins](primary_r4_artifacts.json) · [R5 legacy review](R5_LEGACY_20261204.md) · [R6 QA pins](r6_review_qa.json). Final harmonization, external rights/disposition, DDL and SQL pending.
+**Current stage:** S05 / partial S06 candidate — [R7 consolidated SISEN corpus](R7_CONSOLIDATION_20261204.md), 980,970 candidates and 1,068,313 evidence rows verified offline. [R7 QA](r7_consolidation_qa.json) · [Publication pins](primary_r4_artifacts.json) · [R6 review](R6_RECONCILIATION_20261204.md). Residual live source delta, external historical rights, final loader/SQL pending; DDL draft only.
 
 ## What this directory contains
 
@@ -37,6 +37,11 @@
 | [extract_mase_history_r6.py](extract_mase_history_r6.py) | Pinned external historical comparison extraction |
 | [R6_RECONCILIATION_20261204.md](R6_RECONCILIATION_20261204.md) | Revision policy, selected BEN/history scope, rights and reproduction |
 | [r6_review_qa.json](r6_review_qa.json) | R6 input, script and output SHA pins |
+| [prepare_mase_r7.py](prepare_mase_r7.py) | Consolidated candidate/evidence verification and exports |
+| [probe_mase_gaps_r7.py](probe_mase_gaps_r7.py) | Targeted source delta and revision probe |
+| [R7_CONSOLIDATION_20261204.md](R7_CONSOLIDATION_20261204.md) | R7 scope, analytical contract, remaining live gate |
+| [r7_consolidation_qa.json](r7_consolidation_qa.json) | R7 QA and export SHA pins |
+| [sql/fuel_demand_draft.sql](sql/fuel_demand_draft.sql) | Unnumbered SQL Server draft; not executed |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

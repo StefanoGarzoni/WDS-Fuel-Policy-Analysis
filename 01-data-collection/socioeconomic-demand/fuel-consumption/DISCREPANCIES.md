@@ -52,3 +52,10 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 - FC-A18: BEN Excel 488 printed zero positions may conflate zero, missing, confidential or negligible under source methodology; 93 literal Z positions remain nonnumeric.
 - FC-A19: BEN road quantity reports: gasoline 2015 printed overflow; 15 earlier gasoline units unprinted (1998–2012); no inferred unit or replacement.
 - FC-A20: external historical UNEM years 2015–2018 are headings only; no data. Distinguish total LPG from autotrazione; external publisher/provider and rights retained. See [R6](R6_RECONCILIATION_20261204.md). All selected outputs reproducible, no SQL certification.
+
+## R7 consolidation — 2026-12-04
+
+- FC-A21: four annual source decimals have 30–31 fractional digits; exact canonical text retained, typed decimal projection only when exact (scale <=18).
+- FC-A22: 432 modern cross-family diagnostic pairs; incompatible national and territorial/sector totals must not be merged. Keep separate 864 annual and 459 Tab.9 core references. No auto-extension of one family with the other.
+- FC-A23: indexed SISEN preconsuntivi 2026 file list differs from captured actual index; October 2026 external release dated 19 Nov; targeted live probe staged for 2026, July 2023, 2022/23 annual revisions and 1996–2002 historical headings. No inferred missing values or publication dates.
+- FC-A24: 980,970 candidates / 1,068,313 physical evidence positions, 1,023 decision rows; all source hashes, coordinates, keys and numeric tokens verified locally. See [R7](R7_CONSOLIDATION_20261204.md). SQL draft not executed; external 213 history positions excluded pending rights/companion identity.

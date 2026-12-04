@@ -1,0 +1,88 @@
+{
+  "source_pins": {
+    "originals": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+    "primary": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996"
+  },
+  "objects": 712,
+  "facts": 980970,
+  "evidence": 1068313,
+  "observation_keys": 979947,
+  "fact_states": {
+    "blank": 48437,
+    "non_numeric": 170,
+    "numeric": 932363
+  },
+  "evidence_states": {
+    "blank": 50111,
+    "non_numeric": 170,
+    "numeric": 1018032
+  },
+  "family_counts": {
+    "annual_consumption": 23772,
+    "ben_road_energy": 713,
+    "ben_road_mass": 60,
+    "bulletin_tab10": 485275,
+    "bulletin_tab11": 238419,
+    "bulletin_tab9": 145693,
+    "legacy_2013_national": 378,
+    "legacy_2013_territory": 2232,
+    "legacy_national": 57180,
+    "legacy_territory": 27248
+  },
+  "numeric_conflicts": 995,
+  "mixed_state_keys": 28,
+  "decision_rows": 1023,
+  "max_value_scale": 31,
+  "value_scale_gt_18": 4,
+  "annual_core_rows": 864,
+  "tab9_core_rows": 459,
+  "tab9_2026_rows": 27,
+  "unit_counts": {
+    "T": 956425,
+    "THS_T": 23817,
+    "KTOE": 713,
+    "UNSPECIFIED": 15
+  },
+  "cross_family_diagnostic": {
+    "diesel_motors": {
+      "pairs": 144,
+      "exact": 0,
+      "within_500_t": 0,
+      "max_abs_delta_t": "278817"
+    },
+    "lpg_autotrazione": {
+      "pairs": 144,
+      "exact": 0,
+      "within_500_t": 134,
+      "max_abs_delta_t": "1010"
+    },
+    "petrol_total_vs_unleaded": {
+      "pairs": 144,
+      "exact": 0,
+      "within_500_t": 132,
+      "max_abs_delta_t": "5668"
+    }
+  },
+  "exports": {
+    "core_map.csv": "63da39dc0ce88d6402bd9dc14df0c4c3dac87bee6361c8662b787a665e156503",
+    "decisions.csv": "bb47128787fc6cb591e1ce7a0c7b158c580690808ad5480e4acfc6e4cb20de4e",
+    "evidence.csv": "2aff6c0e11fb425ca85159753ca688d42ed402788215351d5edb23dd06cd2f49",
+    "facts.csv": "44c55cf56a8023428ea1eaaddaf6f40e312bf52ce1bf4736236c9334a8166ac0",
+    "snapshots.csv": "35ca696983ae30afebe2c72940a8de23bc36792ce62f32f31225b1859743929b"
+  },
+  "local_qa_sha256": "7127f3c721833fce6730aab9a02a7c91526314ac302bd764c980abd5f1666afa",
+  "scripts": {
+    "prepare_mase_r7": {
+      "blob": "4872281ce6a5e255a2eab99b20ba40bba3ef9983",
+      "sha256": "613f410716e90d7fe1f8848786b68ae5471f06d5f1a2ee00c1a5c9a209727981"
+    },
+    "probe_mase_gaps_r7": {
+      "blob": "ab1697ab3d7c2be2eadfe2f4725ad088f5eca726",
+      "sha256": "94b0c1f008299ac0cc7c7993e80b7a4e5a68ce37c5230db59c73de13595de523"
+    }
+  },
+  "review": "Full local R7 pass after first attempt exceeded execution limit; exact exported SHA pins; not two complete R7 executions.",
+  "probe": "Local self-test against actual published handoff PASS; live HTTP unavailable in reviewer environment (DNS).",
+  "sql_status": "DRAFT_NOT_EXECUTED",
+  "main_checked": "d173156968dd85803712bc2b99265874a11e0c21"
+}
