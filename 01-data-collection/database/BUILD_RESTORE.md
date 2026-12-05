@@ -153,3 +153,7 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 ## B03D staged — 2026-12-03
 
 [Fiscal Policies & Incentives block](B03D_INTEGRATED_LOAD_20261203.md): 15 source IDs, 16 certified loaders and 2,008 physical rows. Additive migration 068 (renumbered from 069, so the canonical sequence 001-068 is contiguous). Expected cumulative total: 6,115,550. Disposable full-schema proof and runner self-test PASS. Owner real SQL on the persistent instance is pending after B03C R2. B04-B06 remain open.
+
+## B03C certified — 2026-12-05
+
+[Independent evidence review](b03c_review_20261205.json): B03C R2 actual SQL PASS on the same persistent instance. ZIP SHA/CRC and ten members verified; eight asset identities match B01; previous B03B counts, joins, schema, shared fingerprints and R1 input evidence reconciled. All four original replays, exact readbacks twice and 29 reported CHECK predicate evaluations PASS; all repeated inserts zero, and Motus-E, MIMIT charging and Eurostat first inserts on R2 also zero. Electricity 927,768 positions and 12 provenance rows added, actual binary-collation join 444 pairs. All 63 table counts equal expected, 6,113,542 physical rows, 18/31 originally selected primary datasets. 23 source IDs / 1,268 snapshots. Data/log allocated 2,760,704/3,678,208 KiB. No new release downloads or reviewer SQL rerun. B03D policy additive block, remaining mobility and MIMIT historical scopes, full baseline replay, B04–B06 and binary evidence publication remain open.
