@@ -4,7 +4,7 @@ Economic and transport variables needed to explain fuel use and limit confoundin
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Socioeconomic Drivers & Fuel Demand** → individual datasets.
 
-**Checkpoint (2026-12-04): 1/7 S09** — [MASE consumption](fuel-consumption/CERTIFICATION.md) certified for selected scope, 983,925 candidates / 724 snapshots / 1,074,148 lineage links, actual SQL PASS. Economic-controls partial acquisition (17/18 flows, 9/9 historical documents verified) ([S02/S03](economic-controls/S02_ACQUISITION_20261204.md)); five other datasets S02. Oil stock/import controls must reuse Category 1 certified facts instead of duplicating them. P01–P07 category audit and integrated B01–B06 remain pending; frozen Category 1–3 build unchanged.
+**Checkpoint (2026-12-04): 1/7 S09** — [MASE consumption](fuel-consumption/CERTIFICATION.md) certified for selected scope, 983,925 candidates / 724 snapshots / 1,074,148 lineage links, actual SQL PASS. Economic-controls selected S03 acquisition complete (18/18 flows, 9/9 historical documents, 47 originals; [R4](economic-controls/S03_ACQUISITION_R4_20261205.md)) ([S02/S03](economic-controls/S02_ACQUISITION_20261204.md)); five other datasets S02. Oil stock/import controls must reuse Category 1 certified facts instead of duplicating them. P01–P07 category audit and integrated B01–B06 remain pending; frozen Category 1–3 build unchanged.
 
 ## Dataset directories
 

@@ -25,3 +25,5 @@
 - EC-A06: connection interruption recovered via cache; R2 second acquisition 17/18 flows, 9/9 history. Monthly employment rate observations timed out; metadata already present. Exact archive and raw integrity checked, one targeted retry pending. No new numeric discrepancy claim.
 
 - EC-A07: repeated full monthly employment-rate timeout with otherwise intact cache; five nonoverlapping time windows staged, native dimension census verified from actual DSD; delta-only recovery. No complete source scope claim until live responses reviewed.
+
+- EC-A07 resolved for selected acquisition (2026-12-05): all five partition downloads valid, four returned an extra calendar year. Offline actual-period/native-key audit verified 338,420 positions, 49,320 identical repeats, 289,100 unique keys, zero conflicting overlaps and zero internal series gaps. All 59 editions retained; full semantic normalization pending. See [R4](S03_ACQUISITION_R4_20261205.md).

@@ -1,0 +1,70 @@
+{
+  "base_objects": 42,
+  "base_positions": 4050753,
+  "base_sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+  "combined_objects": 47,
+  "combined_positions_after_delta_dedup": 4339853,
+  "combined_selected_flows": 18,
+  "delta_canonical_sha256": "086252414f653f7e550110b81e780e48e35eced6274faeea954a01d1a11b6d8c",
+  "delta_conflicting_overlaps": 0,
+  "delta_editions": 59,
+  "delta_equal_repeats": 49320,
+  "delta_latest_edition": "2026M12G2",
+  "delta_latest_edition_months": 274,
+  "delta_missing_value_positions": 0,
+  "delta_months": 274,
+  "delta_objects": 5,
+  "delta_positions": 338420,
+  "delta_series": 1180,
+  "delta_series_gaps": 0,
+  "delta_sha256": "8c7dc01c3ab51149c9fcff9ecd614ec3a845cf4eea9d0b4c43d111f60736fb74",
+  "delta_unique_keys": 289100,
+  "status": "S03_SELECTED_ACQUISITION_VERIFIED",
+  "windows": [
+    {
+      "actual_first": "2004-01",
+      "actual_last": "2009-12",
+      "overlap": 0,
+      "positions": 84960,
+      "sha256": "25003d10e84bda85650794dd43026f975467a70aef8d973eaccb3b4703b0e4be",
+      "size_bytes": 10787413,
+      "start": "1970-01"
+    },
+    {
+      "actual_first": "2009-01",
+      "actual_last": "2014-12",
+      "overlap": 14160,
+      "positions": 84960,
+      "sha256": "af6da5a2e67d569a8addba2ee85ef4993463d42e32a75b8aebbf6c19a62d4b8e",
+      "size_bytes": 10787463,
+      "start": "2009-01"
+    },
+    {
+      "actual_first": "2014-01",
+      "actual_last": "2019-12",
+      "overlap": 14160,
+      "positions": 84960,
+      "sha256": "b6e4dd6d6d929f1ed207ff22b018702ac2401c8b9fcdded2d70e8dd172b3fc64",
+      "size_bytes": 10787341,
+      "start": "2014-01"
+    },
+    {
+      "actual_first": "2019-01",
+      "actual_last": "2024-12",
+      "overlap": 14160,
+      "positions": 71640,
+      "sha256": "d8a07e7cb122d1656c7170156656ca3efd671605a764e7a376666bbdcaf4296b",
+      "size_bytes": 9226844,
+      "start": "2019-01"
+    },
+    {
+      "actual_first": "2024-01",
+      "actual_last": "2026-10",
+      "overlap": 6840,
+      "positions": 11900,
+      "sha256": "c0e2190d6192579d9127b8544c3c6d31848f9c80fbefd988a44ee665f5f91aeb",
+      "size_bytes": 1755810,
+      "start": "2024-01"
+    }
+  ]
+}

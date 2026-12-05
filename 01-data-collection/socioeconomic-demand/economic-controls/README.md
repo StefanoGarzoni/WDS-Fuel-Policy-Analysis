@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly/annual by variable
 - **Role in the study:** Economic production, employment and activity as price/demand controls.
 
-**Current stage:** S02 verified scope / S03 acquisition staged — [source assessment and overlap audit](S02_ACQUISITION_20261204.md). 17/18 SDMX responses and 9/9 historical documents acquired; 42 original objects independently hash verified. Monthly employment rate data pending (repeat timeout); [partition recovery](recover_istat_employment.py) staged; full profiling and certification pending.
+**Current stage:** S03 — [selected acquisition verified](S03_ACQUISITION_R4_20261205.md): 18/18 flows, 9/9 historical documents, 47 verified originals. 4,339,853 SDMX positions after employment-rate overlap removal; full S04 profiling, semantic reconciliation and publication pending.
 
 ## What this directory contains
 
@@ -18,6 +18,10 @@
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 | [S02_ACQUISITION_20261204.md](S02_ACQUISITION_20261204.md) | Source scope, historical coverage and reuse/overlap audit |
 | [collect_istat_controls.py](collect_istat_controls.py) | Bounded official SDMX/archive acquisition and evidence collector |
+| [recover_istat_employment.py](recover_istat_employment.py) | Historical R3 live partition collector; strict bounds rejected four valid expanded responses |
+| [audit_employment_r4.py](audit_employment_r4.py) | Offline actual-window and native-key reconciliation |
+| [S03_ACQUISITION_R4_20261205.md](S03_ACQUISITION_R4_20261205.md) | Verified selected acquisition and immutable source pins |
+| [r4_acquisition_qa.json](r4_acquisition_qa.json) | Exact replay QA |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
