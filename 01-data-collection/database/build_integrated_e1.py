@@ -67,11 +67,11 @@ def run(script,*args):
 def exact_exports(a,folder,contract,skip=()):
     for n,h in contract.items():
         if n not in skip:req(a.sha(folder/n)==h,'replay export '+n)
-def equal_archive(archive,folder):
+def equal_archive(archive,folder,expected_names):
     with zipfile.ZipFile(archive) as z:
         names=z.namelist();req(z.testzip() is None and len(set(names))==len(names),'normalized ZIP')
-        for f in folder.iterdir():
-            if not f.is_file():continue
+        for name in sorted(expected_names):
+            f=folder/name
             hits=[n for n in names if n.rsplit('/',1)[-1]==f.name]
             req(len(hits)==1 and z.read(hits[0])==f.read_bytes(),'normalized archive member '+f.name)
 def replay(a,root,ar,out):
@@ -84,20 +84,22 @@ def replay(a,root,ar,out):
         req(a.sha(src)==pin,'original '+name);shutil.copyfile(src,inputs/name);req(a.sha(inputs/name)==pin,'original copy '+name)
     t=out/'trend_base';f=out/'aff_base';s=out/'trend_supp';u=out/'aff_supp'
     run(tr/'normalize_iea.py','--inputs',inputs,'--output',t)
-    exact_exports(a,t,tcontract['exports'],('analytical_quality.json',))
+    run(tr/'qa_iea.py',t)
+    exact_exports(a,t,tcontract['exports'])
     run(af/'normalize_affordability.py','--inputs',inputs,'--trend-dir',tr,'--out',f)
     exact_exports(a,f,acontract['exports'])
     run(ts/'run_supplement_sql.py','--first',ar['WDS_IEA_TRENDS_POST_S09_20261202-190016.zip'],'--residual',ar['WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip'],'--out',s,'--expected',ts/'candidate_manifest.json')
     run(fs/'run_affordability_supplement_sql.py','--archive',ar['WDS_IEA_AFFORDABILITY_POST_S09_20261202-211353.zip'],'--out',u,'--expected',fs/'candidate_manifest.json')
     for folder,cert,archive in [(s,ts,'WDS_IEA_TRENDS_NORMALIZED_20261202.zip'),(u,fs,'WDS_IEA_AFFORDABILITY_NORMALIZED_20261202.zip')]:
         req((folder/'candidate_manifest.json').read_bytes()==(cert/'candidate_manifest.json').read_bytes(),'candidate manifest')
-        exact_exports(a,folder,read(cert/'candidate_manifest.json')['files'])
-        equal_archive(ar[archive],folder)
+        frozen=read(cert/'candidate_manifest.json')['files']
+        exact_exports(a,folder,frozen)
+        equal_archive(ar[archive],folder,frozen)
+    a.put(out/'replay.json',{'trend_baseline':{n:a.sha(t/n) for n in tcontract['exports']},'affordability_baseline':{n:a.sha(f/n) for n in acontract['exports']},'trend_supplement':read(s/'candidate_manifest.json'),'affordability_supplement':read(u/'candidate_manifest.json'),'all_exact':True})
     sys.path.insert(0,str(ts))
     import run_supplement_sql as h
-    import normalize_supplement as tn
     req(h.SID==SID and h.AFF==AFF,'source IDs')
-    return h,t,f,s,u,tn
+    return h,t,f,s,u
 def scoped(c,table,fields,keys,rows):
     cols=','.join('['+k+']' for k in fields);ix=[fields.index(k) for k in keys]
     sql='SELECT '+cols+' FROM '+table+' WHERE source_id IN (?,?)'
@@ -157,7 +159,7 @@ def main():
         req(a.oid(bare,'refs/wds/base')==a.BASE,'frozen Git cache')
         root=q.out/'staged';inp=stage(a,bare,ga,root);ar,ap=assets(a,q.repo,q.cache)
         a.put(q.out/'inputs.json',{'git':inp,'release_assets':ap,'b03d_sha256':DEVID,'downloads':0})
-        h,t,f,s,u,tn=replay(a,root,ar,q.out);status['replay']='PASS'
+        h,t,f,s,u=replay(a,root,ar,q.out);status['replay']='PASS'
         SF,DF,CF=h.SF,h.DF,h.CF;ks,kd,kf,kc=h.KEY_S,h.KEY_D,h.KEY_F,h.KEY_C
         base=h.csv_rows(t/'iea_snapshots.csv',SF)+h.csv_rows(f/'affordability_snapshots.csv',SF)
         annual=h.csv_rows(t/'iea_observations.csv',h.ANNUAL)+h.csv_rows(f/'affordability_annual.csv',h.ANNUAL)
@@ -203,6 +205,15 @@ def main():
             proof[label]=load(h,c,'wds.'+table,fields,keys,rows,existing)
         req(h.old_views(c)==tv,'12 previous views exact regression')
         av=views(c,AFF_VIEWS)
+        supplemental_checks={}
+        for table,folder,name in [('iea_trend_supplement_cells',s,'supplement_qa.json'),('iea_affordability_supplement_cells',u,'aff_supp_qa.json')]:
+            qa=read(folder/name)
+            states=dict(c.execute('SELECT cell_state,COUNT_BIG(*) FROM wds.['+table+'] GROUP BY cell_state').fetchall())
+            reps=dict(c.execute('SELECT representation,COUNT_BIG(*) FROM wds.['+table+'] GROUP BY representation').fetchall())
+            signed=tuple(c.execute('SELECT SUM(CASE WHEN value<0 THEN 1 ELSE 0 END),SUM(CASE WHEN value=0 THEN 1 ELSE 0 END) FROM wds.['+table+']').fetchone())
+            req(states==qa['states'] and reps==qa['by_representation'],'native state and representation census '+table)
+            req(signed==((198,1262) if table.startswith('iea_trend') else (45,29)),'signed/zero census '+table)
+            supplemental_checks[table]={'states':states,'representations':reps,'negative':signed[0],'zero':signed[1]}
         pairs=tuple(c.execute("SELECT COUNT_BIG(*),SUM(CASE WHEN a.value<>b.value THEN 1 ELSE 0 END),SUM(CASE WHEN a.region IN ('Italy','Germany','France','Spain') THEN 1 ELSE 0 END),SUM(CASE WHEN a.region IN ('Italy','Germany','France','Spain') AND a.value<>b.value THEN 1 ELSE 0 END) FROM wds.v_iea_ev_2025_vintage a JOIN wds.v_iea_ev_2026_canonical b ON a.region=b.region AND a.category=b.category AND a.parameter=b.parameter AND a.mode=b.mode AND a.powertrain=b.powertrain AND a.observation_year=b.[year] AND a.unit=b.unit WHERE a.category='Historical'").fetchone())
         req(pairs==(10904,2152,1338,276),'cross-vintage comparisons')
         corr=tuple(c.execute("SELECT COUNT_BIG(*),SUM(CASE WHEN a.value<>b.value THEN 1 ELSE 0 END) FROM wds.v_iea_affordability_corrigendum_values a JOIN wds.v_iea_affordability_corrigendum_values b ON a.region=b.region AND a.parameter=b.parameter AND a.mode=b.mode WHERE a.category='original' AND b.category='corrected'").fetchone())
@@ -221,7 +232,7 @@ def main():
         counts=d.totals(c,old['counts']);want={k:v+ADD.get(k,0) for k,v in old['counts'].items()}
         req(counts==want and sum(counts.values())==FINAL_TOTAL,'global census')
         req(sum(v['first_inserted'] for v in proof.values())==sum(ADD.values()) and all(v['second_inserted']==0 for v in proof.values()),'insert census')
-        a.put(q.out/'iea_load.json',{'tables':proof,'wire':wire,'projection_years':native,'views':{**h.VIEWS,**av},'cross_vintage_pairs':pairs,'corrigendum_pairs':corr,'tco_focus':focus,'actual_checks':check_counts,'old_views_exact_regression':True})
+        a.put(q.out/'iea_load.json',{'tables':proof,'wire':wire,'projection_years':native,'views':{**h.VIEWS,**av},'cross_vintage_pairs':pairs,'corrigendum_pairs':corr,'tco_focus':focus,'actual_checks':check_counts,'supplemental_checks':supplemental_checks,'old_views_exact_regression':True})
         a.put(q.out/'precommit_census.json',{'counts':counts,'expected':want,'schema_after':schema,'prior_shared_sha256':shared})
         con.commit();status['transaction']='COMMITTED'
         req(d.totals(c,old['counts'])==want and d.schema_snapshot(a,c)==schema,'postcommit census/schema')
@@ -229,7 +240,9 @@ def main():
         a.put(q.out/'instance.json',st);status['integration']='PASS'
     except Exception as exc:
         import traceback
-        if con is not None:con.rollback()
+        if con is not None:
+            try:con.rollback()
+            except Exception:status['rollback_error']='rollback unavailable; inspect instance before retry'
         err=str(exc).replace(pwd,'[REDACTED]') if pwd else str(exc);status['error']=err
         trace=traceback.format_exc();(q.out/'error.json').write_text(json.dumps({'error':err,'traceback':trace.replace(pwd,'[REDACTED]') if pwd else trace},indent=2),encoding='utf-8')
         print('B03E1_FAIL',err,flush=True)
