@@ -46,3 +46,5 @@ Historical delivery package inventory: [R3 recovery evidence](../archive_recover
 **ACI post-S09 S06 candidate:** [turnover final candidate](gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). 49 original objects verified, 409 selected sheets, local provisional 87,110 typed counts including 9,250 Auto-Trend positions; actual SQL and final reader census pending. Baseline S09 unchanged.
 
 **Current certified additive scope:** [post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). 93,031 typed counts, 28,197 native rows, 49 snapshots; stock baseline unchanged. 25 complete monthly series Jan 2000–Oct 2026.
+
+**Persistent integration (2026-12-05):** [B03E2 streaming candidate](../../database/B03E2_INTEGRATED_LOAD_20261205.md). Pinned stock and turnover exports and original lineage; guarded batch transactions and verified B03E1 backup. Real integrated SQL and full original extraction replay pending.

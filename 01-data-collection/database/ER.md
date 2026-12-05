@@ -1,6 +1,6 @@
 # Project Database — ER Diagram & Table Registry
 
-This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; the frozen local persistent build is verified through B03D, but no final shared-database release is claimed. **Both MASE monthly and weekly datasets were executed and audited on an ephemeral SQL Server 2022 instance** ([combined monthly/weekly SQL run #44904904171](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)). Canonical tables use schema `wds`, not legacy `dbo`.
+This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; the frozen local persistent build is verified through B03E1, but no final shared-database release is claimed. **Both MASE monthly and weekly datasets were executed and audited on an ephemeral SQL Server 2022 instance** ([combined monthly/weekly SQL run #44904904171](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)). Canonical tables use schema `wds`, not legacy `dbo`.
 
 ## Database namespace and execution evidence
 
@@ -933,3 +933,8 @@ New EUR views 28,309/50,027 expected; household 7,805 unchanged. Source snapshot
 
 **Persistent build checkpoint (2026-12-05):** B03D R2 PASS, 26/31 frozen primary datasets, 6,115,550 physical rows, 64 tables, migrations 001–068, 38 source IDs and 1,536 snapshots. [Independent evidence review](b03d_review_20261205.json). B03E1 IEA [candidate](B03E1_INTEGRATED_LOAD_20261205.md) is staged; E2 ACI, B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 068 adds `wds.incentive_utilization_reported` and its inline as-of function; 064–067 were already applied in B02. B03E1 uses existing 043/045/065/066 without new DDL. Later migrations may be versioned separately.
+
+## Persistent IEA checkpoint — 2026-12-05
+
+**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+IEA 043/045/065/066 tables populated in the persistent build. ACI 037/038/062/063 already applied; E2 populates their existing tables. No new DDL.

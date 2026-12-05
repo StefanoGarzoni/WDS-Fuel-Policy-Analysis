@@ -1,6 +1,6 @@
 # Integrated database reconstruction — implementation checkpoint
 
-**Persistent build checkpoint (2026-12-05):** B03D R2 PASS, 26/31 frozen primary datasets, 6,115,550 physical rows, 64 tables, migrations 001–068, 38 source IDs and 1,536 snapshots. [Independent evidence review](b03d_review_20261205.json). B03E1 IEA [candidate](B03E1_INTEGRATED_LOAD_20261205.md) is staged; E2 ACI, B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
+**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 
 ## Required release contract
 
@@ -161,3 +161,8 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 ## B03D R2 guarded — 2026-12-05
 
 [Execution contract](B03D_INTEGRATED_LOAD_20261203.md#b03d-r2-guarded-execution--2026-12-05): exact certified B03C prerequisite; audit updated 1,284-file policy subtree and 268 snapshot references, checksum-protected local checkpoint before 068, fresh isolated SQL sessions for pinned loaders and validators, full additive schema delta and content fingerprints. No policy data or DDL changes. Actual persistent SQL pending; full raw replay and B04-B06 open.
+
+## B03E1 certified / B03E2 staged — 2026-12-05
+
+**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+B03E2 reuses pinned stock and turnover exports; batch-level transactions and a verified B03E1 checkpoint enable safe restart. Real SQL and B03F capacity planning pending.

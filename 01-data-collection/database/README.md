@@ -4,7 +4,7 @@
 
 This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
 
-**Persistent build checkpoint (2026-12-05):** B03D R2 PASS, 26/31 frozen primary datasets, 6,115,550 physical rows, 64 tables, migrations 001–068, 38 source IDs and 1,536 snapshots. [Independent evidence review](b03d_review_20261205.json). B03E1 IEA [candidate](B03E1_INTEGRATED_LOAD_20261205.md) is staged; E2 ACI, B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 
 ## Directory map
 
@@ -319,3 +319,7 @@ Verified with `events-and-news/official-press/run_sql_validation.sh s08` in a di
 ## B03D R2 guarded — 2026-12-05
 
 [Execution contract](B03D_INTEGRATED_LOAD_20261203.md#b03d-r2-guarded-execution--2026-12-05): exact certified B03C prerequisite; audit updated 1,284-file policy subtree and 268 snapshot references, checksum-protected local checkpoint before 068, fresh isolated SQL sessions for pinned loaders and validators, full additive schema delta and content fingerprints. No policy data or DDL changes. Actual persistent SQL pending; full raw replay and B04-B06 open.
+
+## B03E1 certified / B03E2 staged — 2026-12-05
+
+[IEA evidence](b03e1_review_20261205.json) confirms both frozen baseline and supplement scopes, all 17 views and exact second readbacks. [ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) uses existing 037/038/062/063 without DDL. Final release/restore remain pending.

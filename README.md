@@ -14,7 +14,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Integrated build checkpoint (2026-12-05)
 
-**26/31 frozen primary datasets integrated on local SQL Server 2022; 6,115,550 physical rows, 64 tables, migrations 001–068.** [B03D evidence review](01-data-collection/database/b03d_review_20261205.json) · [B03E1 IEA candidate](01-data-collection/database/B03E1_INTEGRATED_LOAD_20261205.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
+**28/31 frozen primary datasets integrated on local SQL Server 2022; 6,262,479 physical rows, 64 tables, migrations 001–068.** [B03E1 evidence review](01-data-collection/database/b03e1_review_20261205.json) · [B03E2 ACI candidate](01-data-collection/database/B03E2_INTEGRATED_LOAD_20261205.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
 
 ## Dataset-level status (2026-11-30)
 

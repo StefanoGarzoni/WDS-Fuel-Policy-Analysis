@@ -2,7 +2,7 @@
 
 This branch organizes datasets by **research domain** and then by **source**. A category README maps all its dataset folders; each dataset README documents official links, fields, local artifacts, transformations and its discrepancy ledger.
 
-**Integrated database (2026-12-05):** [B03D certified checkpoint](database/b03d_review_20261205.json), 26/31 frozen primary datasets, 6,115,550 physical rows, 64 tables and migrations 001–068. [B03E1 IEA candidate](database/B03E1_INTEGRATED_LOAD_20261205.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
+**Integrated database (2026-12-05):** [B03E1 certified checkpoint](database/b03e1_review_20261205.json), 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables and migrations 001–068. [B03E2 ACI candidate](database/B03E2_INTEGRATED_LOAD_20261205.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
 
 ## Categories and what is beneath each one
 
