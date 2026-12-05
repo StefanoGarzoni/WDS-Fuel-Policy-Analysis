@@ -12,3 +12,5 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+- TA-A01: ANAS average daily traffic and IMR, concession motorway vehicle-km, road freight tonnes/tonne-km/vehicle-km and forecasts are distinct; no inferred levels or double aggregation. TA-A02: November 2015 PANAMA shapefile is a single-month snapshot. Historical CNIT coverage and ANAS archive availability pending. Reuse existing ACI/fuel/macro facts, not duplicated CNIT report copies. See [batch](../TRAFFIC_TOURISM_BATCH_20261205.md).

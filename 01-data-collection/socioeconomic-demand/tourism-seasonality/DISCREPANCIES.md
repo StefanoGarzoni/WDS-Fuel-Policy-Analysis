@@ -12,3 +12,5 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+- TS-A01: ISTAT metadata documents 2025 accommodation-scope discontinuity; no naive time splice. TS-A02: ISTAT/Eurostat may share underlying Italian survey; keep native provider/edition evidence and reconcile authority in S05, never sum duplicates. Historic annual vs monthly data, residence, geography and accommodation categories distinct. Source bytes pending. See [batch](../TRAFFIC_TOURISM_BATCH_20261205.md).

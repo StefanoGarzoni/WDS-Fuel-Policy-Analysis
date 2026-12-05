@@ -158,3 +158,5 @@ Category 4 ISTAT Economic Controls: [selected acquisition S03](socioeconomic-dem
 Category 4 parallel acquisition: [Eurostat macro batch](socioeconomic-demand/EUROSTAT_MACRO_BATCH_20261205.md), regional income and both HICP classification vintages staged. Oil control consumer mapped to already certified Category 1 source, refresh-only audit pending. ISTAT S03 retained; no additional S09 yet.
 
 Eurostat Category 4 income/HICP selected S03 and structural S04 review PASS: [R3](socioeconomic-demand/EUROSTAT_MACRO_R3_20261205.md), full original/metadata matrix audit, classification differences and publication pending. Oil refresh-only comparison still pending.
+
+Category 4 final two acquisition scopes: [traffic/tourism batch](socioeconomic-demand/TRAFFIC_TOURISM_BATCH_20261205.md), S02 verified and S03 staged. Existing macro sources to be normalized and validated jointly; only MASE currently S09 in Category 4.

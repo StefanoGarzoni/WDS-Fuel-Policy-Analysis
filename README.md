@@ -70,3 +70,5 @@ Category 4 next dataset: [ISTAT Economic Controls](01-data-collection/socioecono
 Category 4 checkpoint (2026-12-05): ISTAT Economic Controls S03 acquired; [Eurostat macro batch](01-data-collection/socioeconomic-demand/EUROSTAT_MACRO_BATCH_20261205.md) staged for Regional Income and HICP, existing oil source reused. MASE S09 unchanged; category integration not certified.
 
 Category 4 Eurostat checkpoint (2026-12-05): [income/HICP S03 + structural S04](01-data-collection/socioeconomic-demand/EUROSTAT_MACRO_R3_20261205.md) verified; oil refresh comparison-only. No new S09 or integrated build claim.
+
+Category 4 (2026-12-05): final selected [Traffic Activity/Tourism Seasonality acquisition batch](01-data-collection/socioeconomic-demand/TRAFFIC_TOURISM_BATCH_20261205.md) staged. 1/7 S09; acquired/structurally reviewed datasets still require semantic normalization and SQL certification. No integrated build claim.

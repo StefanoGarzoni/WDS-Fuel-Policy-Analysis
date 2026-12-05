@@ -8,12 +8,16 @@
 - **Original temporal grain:** Monthly indicators if available
 - **Role in the study:** Road and freight activity, particularly relevant for diesel consumption.
 
+**Current stage:** S02 verified / S03 acquisition staged. MIT observatory, CNIT historic volumes/appendices, ANAS monthly bulletins and November 2015 PANAMA data, Eurostat road freight annual/quarterly. [Batch plan](../TRAFFIC_TOURISM_BATCH_20261205.md); no live acquisition or SQL certification yet.
+
 ## What this directory contains
 
 | File / folder | Contents |
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [../TRAFFIC_TOURISM_BATCH_20261205.md](../TRAFFIC_TOURISM_BATCH_20261205.md) | Verified source scope, overlap audit and acquisition plan |
+| [../collect_traffic_tourism.py](../collect_traffic_tourism.py) | Shared original-source collector and evidence packaging |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
