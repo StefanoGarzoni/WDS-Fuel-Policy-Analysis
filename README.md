@@ -66,3 +66,5 @@ Eurostat Charging [post-S09 closure](01-data-collection/electric-mobility/eurost
 Current Category 3 recovery and integration checkpoint: [10/10 post-S09 dispositions](01-data-collection/electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md), 67 numbered migrations. Final B01–B06 pending for that frozen scope. Category 4 on the isolated work branch: **1/7 S09**, [MASE fuel consumption](01-data-collection/socioeconomic-demand/fuel-consumption/CERTIFICATION.md). 069 verified, no category integration claim.
 
 Category 4 next dataset: [ISTAT Economic Controls](01-data-collection/socioeconomic-demand/economic-controls/S02_ACQUISITION_20261204.md), source/ER assessment complete, acquisition staged. MASE S09 unchanged; no integrated build claim.
+
+Category 4 checkpoint (2026-12-05): ISTAT Economic Controls S03 acquired; [Eurostat macro batch](01-data-collection/socioeconomic-demand/EUROSTAT_MACRO_BATCH_20261205.md) staged for Regional Income and HICP, existing oil source reused. MASE S09 unchanged; category integration not certified.

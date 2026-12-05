@@ -12,3 +12,5 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+- RI-A01: catalogue range 2000–2024; actual raw coverage pending. Preserve NUTS classification vintage, ESA income item, direction, unit and total/per-capita distinction; no merging with GDP or other household indicators.

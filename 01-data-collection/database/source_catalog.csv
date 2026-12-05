@@ -39,7 +39,7 @@ SOCIOECONOMIC_DEMAND__REGIONAL_INCOME,socioeconomic-demand,regional-income,wds.m
 SOCIOECONOMIC_DEMAND__INFLATION_HICP,socioeconomic-demand,inflation-hicp,wds.macro_controls,candidate,https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en
 SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY,socioeconomic-demand,traffic-activity,wds.transport_activity,candidate,https://www.mit.gov.it/
 SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY,socioeconomic-demand,tourism-seasonality,wds.tourism_activity,candidate,https://esploradati.istat.it/
-SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS,socioeconomic-demand,oil-stock-import-controls,wds.oil_supply,candidate,https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm
+SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS,socioeconomic-demand,oil-stock-import-controls,wds.v_oil_supply_all_observed (reuse FUEL_MARKET__OIL_IMPORTS_STOCKS),candidate,https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm
 EVENTS_AND_NEWS__POLICY_TIMELINE,events-and-news,policy-timeline,wds.policy_events,candidate,https://www.normattiva.it/
 EVENTS_AND_NEWS__GEOPOLITICAL_NEWS,events-and-news,geopolitical-news,wds.news_events,candidate,https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/
 EVENTS_AND_NEWS__GDELT_NEWS,events-and-news,gdelt-news,wds.news_events,candidate,https://www.gdeltproject.org/data.html

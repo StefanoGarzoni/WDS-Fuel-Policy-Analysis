@@ -12,3 +12,5 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+- HI-A01: Eurostat ECOICOP 2 replaces ECOICOP 1 in January 2026. Historical four monthly flows frozen through 2025; successor prc_hicp_minr back series and current periods distinct by classification/unit/base. No implicit splice, no derived rate inserted as original. Acquisition and overlap audit pending.

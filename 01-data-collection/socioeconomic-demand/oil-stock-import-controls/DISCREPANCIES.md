@@ -12,3 +12,5 @@
 3. Do not alter immutable files in `raw/`. Apply only reviewed, exact-key corrections to derived data via an auditable correction manifest or script.
 4. Keep unresolved data clearly flagged; exclude it from affected analysis where necessary.
 5. Confirm the fix with a new quality report and regression test.
+
+- OC-A01: exact source reuse mapped to Category 1 017/018; no new source or physical facts. Consumer read-only SQL check staged but unexecuted. OC-A02: current import catalogue update after certified vintage; refresh-only comparison staged for both oil flows, preserve old originals.

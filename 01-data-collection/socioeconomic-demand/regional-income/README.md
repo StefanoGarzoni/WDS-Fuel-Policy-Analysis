@@ -8,12 +8,15 @@
 - **Original temporal grain:** Annual
 - **Role in the study:** Purchasing power and affordability of new EVs by region.
 
+**Current stage:** S02 verified / S03 acquisition staged — [Eurostat macro batch](../EUROSTAT_MACRO_BATCH_20261205.md). Catalogue range 2000–2024; all published units, regions, ESA items and direction; actual coverage to be verified. Original bytes and full profiling pending.
+
 ## What this directory contains
 
 | File / folder | Contents |
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [../collect_eurostat_macro.py](../collect_eurostat_macro.py) | Shared Eurostat original acquisition and structural census |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

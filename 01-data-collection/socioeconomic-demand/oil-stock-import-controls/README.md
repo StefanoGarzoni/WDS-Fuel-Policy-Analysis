@@ -1,43 +1,7 @@
-# Eurostat oil product imports by partner
+# Eurostat oil stock and import controls
 
-[Project](../../../README.md) · [Phase 01](../../README.md) · [Socioeconomic Drivers & Fuel Demand](../README.md) · **oil-stock-import-controls**
+[Project](../../../README.md) · [Phase 01](../../README.md) · [Socioeconomic Drivers & Fuel Demand](../README.md)
 
-## Source and purpose
+**Current stage:** source reuse mapping verified; SQL consumer gate pending. [Reuse contract](REUSE_SCOPE_20261205.md) · [read-only check](check_reuse.sql) · [Discrepancies](DISCREPANCIES.md).
 
-- **Official source:** [Eurostat oil product imports by partner](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm)
-- **Original temporal grain:** Monthly
-- **Role in the study:** Supply chain exposure, imported products and origin composition.
-
-## What this directory contains
-
-| File / folder | Contents |
-| --- | --- |
-| [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
-| [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
-
-The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
-
-## Data fields and processing
-
-**Core fields:** country, month, source partner, petroleum product and imported quantity.
-
-**Normalization:** Keep source column names, original units, geography and time definition in raw files. Convert into atomic `(source_id, geography, period, entity/product)` keyed observations, explicitly naming derived units. Use real observation and publication dates for time-aligned joins.
-
-**Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
-
-## SQL mapping & provenance
-
-| Property | Mapping |
-| --- | --- |
-| Source ID | `SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.oil_supply` — **candidate**, finalized after S04 profiling |
-| Natural record key | source, country, partner/product, month and stock/flow metric |
-| Proposed fields | country, month, source partner, petroleum product and imported quantity. |
-| Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
-
-Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
-
-## Integration
-
-Supply chain exposure, imported products and origin composition. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+This analytical dataset reuses the already certified [Category 1 oil imports/stocks](../../fuel-market/oil-imports-stocks/README.md). Original sources: [nrg_ti_oilm](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm) and [nrg_stk_oilm](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_stk_oilm). Monthly imported quantities by partner and product, separate stock/flow quantities, THS_T. Canonical physical source ID `FUEL_MARKET__OIL_IMPORTS_STOCKS`; Category 4 logical dataset ID `SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS` is not inserted as another physical source. Read `wds.v_oil_supply_all_observed` (017/018), preserving all native scope/flags/provenance. 32,320,255 certified numeric observations, no additional physical facts. Missing positions remain missing. Current snapshot refresh-only comparison staged in [Eurostat batch](../EUROSTAT_MACRO_BATCH_20261205.md); no duplicated source or migration. No permanent deployment or Category 4 SQL certification yet.

@@ -154,3 +154,5 @@ ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly s
 Category 4 economic controls: [S02/S03 acquisition plan](socioeconomic-demand/economic-controls/S02_ACQUISITION_20261204.md), selected official SDMX and historical archive scope; shared macro-controls design, no data acquired or new certification yet.
 
 Category 4 ISTAT Economic Controls: [selected acquisition S03](socioeconomic-demand/economic-controls/S03_ACQUISITION_R4_20261205.md), 18/18 flows and 9/9 historical documents verified. Full normalization and publication pending; no S09 claim.
+
+Category 4 parallel acquisition: [Eurostat macro batch](socioeconomic-demand/EUROSTAT_MACRO_BATCH_20261205.md), regional income and both HICP classification vintages staged. Oil control consumer mapped to already certified Category 1 source, refresh-only audit pending. ISTAT S03 retained; no additional S09 yet.

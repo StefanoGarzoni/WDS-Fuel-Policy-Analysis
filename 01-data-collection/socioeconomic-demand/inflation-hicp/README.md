@@ -4,9 +4,11 @@
 
 ## Source and purpose
 
-- **Official source:** [Eurostat harmonised inflation (HICP)](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en)
+- **Official sources:** [archived HICP index](https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en), [current ECOICOP 2 HICP](https://ec.europa.eu/eurostat/databrowser/product/view/prc_hicp_minr), [methodology and transition](https://ec.europa.eu/eurostat/web/hicp/information-data)
 - **Original temporal grain:** Monthly
 - **Role in the study:** General inflation and transport-price context.
+
+**Current stage:** S02 verified / S03 acquisition staged — [Eurostat macro batch](../EUROSTAT_MACRO_BATCH_20261205.md). Acquire archived ECOICOP 1 indices and three monthly rate flows plus current ECOICOP 2 prc_hicp_minr; maintain classification and index bases as separate scopes. Original bytes and full profiling pending.
 
 ## What this directory contains
 
@@ -14,6 +16,7 @@
 | --- | --- |
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
+| [../collect_eurostat_macro.py](../collect_eurostat_macro.py) | Shared Eurostat original acquisition and structural census |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 
