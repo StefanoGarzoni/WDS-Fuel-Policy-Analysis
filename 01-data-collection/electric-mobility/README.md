@@ -2,7 +2,7 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-12-03): 10/10 S09 and 10/10 post-S09 P01–P07 dispositions for selected scopes. Final integrated audit and B01–B06 pending.**
+**Status (2026-12-03): 10/10 S09 and 10/10 post-S09 P01–P07 dispositions for selected scopes. Final integrated audit and backup/restore remain pending.**
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
@@ -130,3 +130,7 @@ IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CAN
 **Final three P05 candidate:** [review](gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). Ember 93,625, EAFO 17,737, UNRAE 65,720 expected physical rows; one cumulative SQL and P07 pending.
 
 **Final three P07 closed:** [joint certificate](gap-recovery/CERTIFICATION_FINAL_THREE.md). 10/10 post-S09 dispositions complete; 67 canonical migrations; category-wide audit and integrated database still pending. Earlier checkpoints are historical.
+
+## Persistent integration — 2026-12-05
+
+7/10 primary mobility datasets are integrated through B03C R2 ([proof](../database/b03c_review_20261205.json)); [B03E1](../database/B03E1_INTEGRATED_LOAD_20261205.md) stages both IEA datasets together and B03E2 will load ACI stock/turnover. Selected S09 scope remains distinct from integrated proof.
