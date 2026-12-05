@@ -16,6 +16,8 @@ INITBLOB='cf101b04cfc0d400fb500d1ded709da22030ec4b'
 MIG=('schema/068_incentive_utilization_reported.sql','e15048d3bb31e78f6bb48e2649d027115be833db')
 NEWOBJ={('incentive_utilization_reported','U'),('incentive_utilization_reported_known_at','IF')}
 PRIOR_TOTAL=6113542  # B03C census (63 tables), required before B03D
+PRIOR_EVIDENCE='707550aa17acefe03552f41f0c9b98125ac5730272247731457df86d63764fee'
+GUARD_BLOB='b3a9c116985bf94272c5f730e9e8e7a07becae48'
 # Order matters: every v1 loader before any gap-recovery loader (cross-source checks need the v1 rows).
 LOADERS=[
  ('ev-incentives/load_ev_incentives_sqlserver.sql','db8918ccc399676a71e89b62e0dd4df533782b3f'),
@@ -86,7 +88,7 @@ def failed_checks(rows):
     return tuple(sorted({str(r[0]) for r in rows if r and isinstance(r[-1],str) and r[-1].strip()=='FAIL'}))
 
 def prior_c(a,path):
-    raw=Path(path).read_bytes()
+    raw=Path(path).read_bytes();req(sha(raw)==PRIOR_EVIDENCE,'exact certified B03C R2 evidence required')
     with zipfile.ZipFile(path) as z:
         req(z.testzip() is None,'B03C evidence CRC');s=json.loads(z.read('summary.json'));x=json.loads(z.read('final_census.json'))
     req(s['status']=='PASS' and all(v=='PASS' for k,v in s['gates'].items() if k!='error') and x['counts']==x['expected'] and len(x['counts'])==63 and sum(x['counts'].values())==PRIOR_TOTAL,'B03C certified census')
@@ -107,18 +109,23 @@ def totals(c,tables):
 def schema_snapshot(a,c):
     q={'objects':"SELECT name,type FROM sys.objects WHERE schema_id=SCHEMA_ID('wds') AND type IN ('U','V','FN','IF','TF','P') ORDER BY name",
        'modules':"SELECT o.name,m.definition FROM sys.sql_modules m JOIN sys.objects o ON o.object_id=m.object_id WHERE o.schema_id=SCHEMA_ID('wds') ORDER BY o.name",
-       'columns':"SELECT o.name,c.column_id,c.name AS col,TYPE_NAME(c.user_type_id) AS t,c.max_length,c.precision,c.scale,c.is_nullable FROM sys.columns c JOIN sys.objects o ON o.object_id=c.object_id WHERE o.schema_id=SCHEMA_ID('wds') AND o.type IN ('U','V') ORDER BY o.name,c.column_id",
+       'columns':"SELECT o.name,c.column_id,c.name AS col,TYPE_NAME(c.user_type_id) AS t,c.max_length,c.precision,c.scale,c.is_nullable,c.is_identity,c.is_computed,c.collation_name FROM sys.columns c JOIN sys.objects o ON o.object_id=c.object_id WHERE o.schema_id=SCHEMA_ID('wds') AND o.type IN ('U','V') ORDER BY o.name,c.column_id",
+       'keys':"SELECT OBJECT_NAME(i.object_id) AS table_name,i.name,i.is_unique,i.is_primary_key,i.is_unique_constraint,i.is_disabled,i.filter_definition,c.name AS column_name,ic.key_ordinal,ic.is_included_column FROM sys.indexes i JOIN sys.index_columns ic ON i.object_id=ic.object_id AND i.index_id=ic.index_id JOIN sys.columns c ON c.object_id=ic.object_id AND c.column_id=ic.column_id WHERE OBJECT_SCHEMA_NAME(i.object_id)='wds' ORDER BY table_name,i.name,ic.index_column_id",
+       'checks':"SELECT OBJECT_NAME(parent_object_id) AS table_name,name,is_disabled,is_not_trusted,definition FROM sys.check_constraints WHERE OBJECT_SCHEMA_NAME(parent_object_id)='wds' ORDER BY table_name,name",
+       'foreign_keys':"SELECT OBJECT_NAME(parent_object_id) AS table_name,name,OBJECT_NAME(referenced_object_id) AS referenced_table,is_disabled,is_not_trusted FROM sys.foreign_keys WHERE OBJECT_SCHEMA_NAME(parent_object_id)='wds' ORDER BY table_name,name",
+       'foreign_key_columns':"SELECT OBJECT_NAME(f.parent_object_id) AS table_name,OBJECT_NAME(f.constraint_object_id) AS constraint_name,f.constraint_column_id,COL_NAME(f.parent_object_id,f.parent_column_id) AS parent_column,OBJECT_NAME(f.referenced_object_id) AS referenced_table,COL_NAME(f.referenced_object_id,f.referenced_column_id) AS referenced_column FROM sys.foreign_key_columns f WHERE OBJECT_SCHEMA_NAME(f.parent_object_id)='wds' ORDER BY table_name,constraint_name,f.constraint_column_id",
        'untrusted':"SELECT (SELECT COUNT(*) FROM sys.foreign_keys WHERE is_disabled=1 OR is_not_trusted=1)+(SELECT COUNT(*) FROM sys.check_constraints WHERE is_disabled=1 OR is_not_trusted=1) AS n"}
     return {k:json.loads(json.dumps(a.qrows(c,v),default=str)) for k,v in q.items()}
 
 def without_new(snap):
     names={n for n,_ in NEWOBJ}
-    return {k:[r for r in v if r.get('name') not in names] for k,v in snap.items()}
+    return {k:[r for r in v if r.get('name') not in names and r.get('table_name') not in names] for k,v in snap.items()}
 
-def fingerprint(c,table):
+def fingerprint(c,table,policy=False):
     cols=[r[0] for r in c.execute("SELECT name FROM sys.columns WHERE object_id=OBJECT_ID('wds.'+?) ORDER BY column_id",table).fetchall()]
     h=hashlib.sha256()
-    for row in c.execute('SELECT '+','.join('['+x+']' for x in cols)+' FROM [wds].['+table+"] WHERE source_id NOT LIKE 'POLICIES[_]AND[_]INCENTIVES[_][_]%' ORDER BY "+','.join('['+x+']' for x in cols)):
+    predicate='LIKE' if policy else 'NOT LIKE'
+    for row in c.execute('SELECT '+','.join('['+x+']' for x in cols)+' FROM [wds].['+table+"] WHERE source_id "+predicate+" 'POLICIES[_]AND[_]INCENTIVES[_][_]%' ORDER BY "+','.join('['+x+']' for x in cols)):
         h.update((json.dumps(list(row),default=str,ensure_ascii=False,separators=(',',':'))+'\n').encode())
     return h.hexdigest()
 
@@ -157,12 +164,17 @@ def main():
     lock=q.cache/'b03_lock';locked=False;pwd=None;status={}
     try:
         import pyodbc
+        pyodbc.pooling=False  # fresh physical SQL session for each pinned script
         req(sys.version_info[:2]==(3,11) and pyodbc.version=='5.5.0','dependency versions')
         a=load_helper(q.repo,AREF,DB+'build_integrated_a.py',ABLOB);init=load_helper(q.repo,AREF,DB+'initialize_schema.py',INITBLOB)
         lock.mkdir();locked=True
-        e,_,_=a.load_evidence(q.b02);prior,prior_sha=prior_c(a,q.b03c);st=a.read(q.cache/'b03_instance.json')
+        guard=load_helper(q.repo,q.ref,DB+'b03d_preflight.py',GUARD_BLOB);guard.self_test()
+        e,_,ga=a.load_evidence(q.b02);prior,prior_sha=prior_c(a,q.b03c);st=a.read(q.cache/'b03_instance.json')
+        with zipfile.ZipFile(q.b03c) as z:req(st==json.loads(z.read('instance.json')),'B03C instance identity mismatch')
+        req(guard.PRIOR_SHA==PRIOR_EVIDENCE,'guard B03C pin')
         mig=pinned(a,q.repo,q.ref,DB+MIG[0],MIG[1]);loaders=[(x,pinned(a,q.repo,q.ref,P+x,b)) for x,b in LOADERS];validators=[(x,pinned(a,q.repo,q.ref,P+x,b),allow) for x,b,allow in VALIDATORS]
         a.put(q.out/'inputs.json',{'ref':q.ref,'b03c_evidence_sha256':prior_sha,'migration':MIG,'loaders':LOADERS,'validators':[[x,b,list(al)] for x,b,al in VALIDATORS],'downloads':0})
+        refs=guard.audit_policy(a,q.repo,q.ref,ga,loaders,q.out);status['originals']='PASS'
         actual,port,pwd=a.instance(q.cache,e);req(actual==st,'persistent instance changed')
         def connect(auto=True):return pyodbc.connect(f'DRIVER={{ODBC Driver 18 for SQL Server}};SERVER=127.0.0.1,{port};DATABASE={st["database"]};UID=sa;PWD={pwd};Encrypt=yes;TrustServerCertificate=yes;',autocommit=auto,timeout=10)
         con=connect()
@@ -172,6 +184,7 @@ def main():
             have={(r[0],r[1].strip()) for r in c.execute("SELECT name,type FROM sys.objects WHERE schema_id=SCHEMA_ID('wds') AND name LIKE 'incentive[_]utilization[_]reported%'").fetchall()}
             req(have==set(),'068 objects already present: restore the B03C state first')
             a.schema_check(c,e);before=schema_snapshot(a,c);fp={t:fingerprint(c,t) for t in ('data_sources','source_snapshots','policy_events')}
+            guard.checkpoint(a,c,st,q.cache,q.out,drain);status['checkpoint']='PASS'
         finally:con.close()
         # 068: additive DDL in one transaction, as initialize_schema applies migrations.
         con=connect(False)
@@ -187,30 +200,47 @@ def main():
             c=con.cursor();after=schema_snapshot(a,c)
             req({(r['name'],r['type'].strip()) for r in after['objects']}-{(r['name'],r['type'].strip()) for r in before['objects']}==NEWOBJ,'068 object delta')
             req(without_new(after)==without_new(before) and after['untrusted'][0]['n']==0,'068 changed an existing object or left an untrusted constraint')
+            req({k:len(after[k])-len(before[k]) for k in ('objects','modules','columns','keys','checks','foreign_keys','foreign_key_columns')}=={'objects':2,'modules':1,'columns':18,'keys':9,'checks':4,'foreign_keys':1,'foreign_key_columns':2},'068 full metadata delta')
+            a.put(q.out/'schema_delta.json',{'before':before,'after':after})
         finally:con.close()
         status['migration_068']='PASS';print('B03D_MIGRATION_PASS',flush=True)
-        passes=[]
+        passes=[];policy_tables=sorted({t for t,_ in EXPECT});progress=[]
         for n in (1,2):
-            t0=time.monotonic();con=connect()
+            t0=time.monotonic()
+            for path,sql in loaders:
+                # The disposable proof used one sqlcmd session per script.
+                # Many loaders leave #in/#s_* tables; never reuse their sessions.
+                con=connect()
+                try:
+                    c=con.cursor();drain(c,sql)
+                    req(tuple(c.execute('SELECT @@TRANCOUNT,XACT_STATE()').fetchone())==(0,0),'loader left transaction open '+path)
+                finally:con.close()
+                progress.append({'pass':n,'loader':path});a.put(q.out/'loader_progress.json',progress)
+                print('B03D_LOADER_PASS',n,path,flush=True)
+            con=connect()
             try:
                 c=con.cursor()
-                for path,sql in loaders: drain(c,sql)  # each loader owns its transaction and THROWs on any mismatch
-                passes.append({'census':{f'{t}|{s}':k for (t,s),k in sorted(census(c).items())},'seconds':round(time.monotonic()-t0,2)})
+                passes.append({'census':{f'{t}|{s}':k for (t,s),k in sorted(census(c).items())},'policy_sha256':{t:fingerprint(c,t,True) for t in policy_tables},'seconds':round(time.monotonic()-t0,2)})
+                guard.verify_sql_snapshots(c,refs)
+                a.put(q.out/'load_passes.json',passes)
             finally:con.close()
         got={tuple(k.split('|')):v for k,v in passes[0]['census'].items()}
-        req(got==EXPECT,'policy census');req(passes[1]['census']==passes[0]['census'],'second pass changed counts');status['loaders']='PASS';print('B03D_LOAD_PASS',flush=True)
+        req(got==EXPECT,'policy census');req(passes[1]['census']==passes[0]['census'] and passes[1]['policy_sha256']==passes[0]['policy_sha256'],'second pass changed counts or content');status['loaders']='PASS';print('B03D_LOAD_PASS',flush=True)
         results=[]
-        con=connect()
-        try:
-            c=con.cursor()
-            for path,sql,allow in validators:
-                rows=[];err=None
+        for path,sql,allow in validators:
+            con=connect()
+            try:
+                c=con.cursor();rows=[];err=None
                 try:drain(c,sql,rows)
-                except pyodbc.Error as exc:err=str(exc)[:300]
-                fails=failed_checks(rows);ok=(fails==tuple(sorted(allow))) and (bool(err)==bool(allow))
-                results.append({'validator':path,'failed':list(fails),'allowed':list(allow),'raised':bool(err),'pass':ok})
-                req(ok,'validator '+path+' failed '+str(fails)+' allowed '+str(allow))
-        finally:con.close()
+                except pyodbc.Error as exc:err=str(exc).replace(pwd,'[REDACTED]')[:1200]
+                fails=failed_checks(rows)
+                expected_throw=next(iter(re.findall(r"THROW\s+(\d+),\s*'([^']+)'",sql,re.I)),None)
+                error_ok=(err is None) if not allow else (err is not None and expected_throw is not None and '('+expected_throw[0]+')' in err and expected_throw[1] in err)
+                ok=(fails==tuple(sorted(allow))) and error_ok
+                results.append({'validator':path,'failed':list(fails),'allowed':list(allow),'raised':bool(err),'error':err,'pass':ok,'rows':rows})
+                a.put(q.out/'validator_progress.json',results)
+                req(ok,'validator '+path+' failed '+str(fails)+' allowed '+str(allow)+' error '+str(err))
+            finally:con.close()
         status['validators']='PASS';print('B03D_VALIDATORS_PASS',len(results),flush=True)
         con=connect()
         try:
@@ -219,6 +249,9 @@ def main():
             want={t:prior.get(t,0)+add.get(t,0) for t in final}
             req(final==want and sum(final.values())==PRIOR_TOTAL+ADD_TOTAL,'global census')
             req({t:fingerprint(c,t) for t in fp}==fp,'earlier scopes changed in shared tables')
+            req({t:fingerprint(c,t,True) for t in policy_tables}==passes[1]['policy_sha256'],'validators changed policy content')
+            req(schema_snapshot(a,c)==after,'schema changed after loader/validator execution')
+            req(guard.verify_sql_snapshots(c,refs)==268,'policy lineage census')
             a.put(q.out/'final_census.json',{'counts':final,'expected':want,'policy_census':passes[0]['census'],'passes':passes,'validators':results,'shared_fingerprints_non_policy':fp,'schema_before':before,'schema_after':after})
         finally:con.close()
         status['integration']='PASS'
