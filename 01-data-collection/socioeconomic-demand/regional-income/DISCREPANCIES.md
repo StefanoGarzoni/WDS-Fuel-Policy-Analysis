@@ -14,3 +14,5 @@
 5. Confirm the fix with a new quality report and regression test.
 
 - RI-A01: catalogue range 2000–2024; actual raw coverage pending. Preserve NUTS classification vintage, ESA income item, direction, unit and total/per-capita distinction; no merging with GDP or other household indicators.
+
+- RI-A02: original TSV acquired, metadata HTTP 400 due to unsupported references=all. R2 official descendants query, no data reload; owner live retry pending.

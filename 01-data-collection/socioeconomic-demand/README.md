@@ -4,7 +4,7 @@ Economic and transport variables needed to explain fuel use and limit confoundin
 
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Socioeconomic Drivers & Fuel Demand** → individual datasets.
 
-**Checkpoint (2026-12-05): 1/7 S09** — [MASE consumption](fuel-consumption/CERTIFICATION.md) selected scope certified. [ISTAT Economic Controls](economic-controls/S03_ACQUISITION_R4_20261205.md) S03 acquired, 18/18 flows and 47 originals. [Eurostat macro batch](EUROSTAT_MACRO_BATCH_20261205.md) regional income/HICP acquisition staged; oil controls [reuse mapped](oil-stock-import-controls/REUSE_SCOPE_20261205.md), revision probe staged. Traffic and tourism remain S02. P01–P07 and B01–B06 pending. Main's 069 collision still requires reconciliation.
+**Checkpoint (2026-12-05): 1/7 S09** — [MASE consumption](fuel-consumption/CERTIFICATION.md) selected scope certified. [ISTAT Economic Controls](economic-controls/S03_ACQUISITION_R4_20261205.md) S03 acquired, 18/18 flows and 47 originals. [Eurostat macro batch](EUROSTAT_MACRO_BATCH_20261205.md) regional income/HICP data originals acquired, metadata R2 recovery staged; oil controls [reuse mapped](oil-stock-import-controls/REUSE_SCOPE_20261205.md), revision probe staged. Traffic and tourism remain S02. P01–P07 and B01–B06 pending. Main's 069 collision still requires reconciliation.
 
 ## Dataset directories
 

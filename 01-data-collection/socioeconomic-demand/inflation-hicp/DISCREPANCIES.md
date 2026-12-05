@@ -14,3 +14,5 @@
 5. Confirm the fix with a new quality report and regression test.
 
 - HI-A01: Eurostat ECOICOP 2 replaces ECOICOP 1 in January 2026. Historical four monthly flows frozen through 2025; successor prc_hicp_minr back series and current periods distinct by classification/unit/base. No implicit splice, no derived rate inserted as original. Acquisition and overlap audit pending.
+
+- HI-A02: all five original TSVs acquired, metadata HTTP 400; R2 official descendants query. Current successor reaches 2026-11 in owner profile; no semantic splice or final fact count yet.

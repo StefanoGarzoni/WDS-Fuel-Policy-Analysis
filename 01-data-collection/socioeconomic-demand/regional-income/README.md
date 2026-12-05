@@ -8,7 +8,7 @@
 - **Original temporal grain:** Annual
 - **Role in the study:** Purchasing power and affordability of new EVs by region.
 
-**Current stage:** S02 verified / S03 acquisition staged — [Eurostat macro batch](../EUROSTAT_MACRO_BATCH_20261205.md). Catalogue range 2000–2024; all published units, regions, ESA items and direction; actual coverage to be verified. Original bytes and full profiling pending.
+**Current stage:** S02 verified / S03 acquisition staged — [Eurostat macro batch](../EUROSTAT_MACRO_BATCH_20261205.md). Catalogue range 2000–2024; all published units, regions, ESA items and direction; actual coverage to be verified. Original TSV acquired, 276,008 numeric positions (owner profile); metadata HTTP 400, R2 recovery staged; full independent profile pending.
 
 ## What this directory contains
 

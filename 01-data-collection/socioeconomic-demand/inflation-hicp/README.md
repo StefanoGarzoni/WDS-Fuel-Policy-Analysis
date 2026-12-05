@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly
 - **Role in the study:** General inflation and transport-price context.
 
-**Current stage:** S02 verified / S03 acquisition staged — [Eurostat macro batch](../EUROSTAT_MACRO_BATCH_20261205.md). Acquire archived ECOICOP 1 indices and three monthly rate flows plus current ECOICOP 2 prc_hicp_minr; maintain classification and index bases as separate scopes. Original bytes and full profiling pending.
+**Current stage:** S02 verified / S03 acquisition staged — [Eurostat macro batch](../EUROSTAT_MACRO_BATCH_20261205.md). Acquire archived ECOICOP 1 indices and three monthly rate flows plus current ECOICOP 2 prc_hicp_minr; maintain classification and index bases as separate scopes. All five original TSVs acquired; metadata HTTP 400, R2 recovery staged; full independent profile pending.
 
 ## What this directory contains
 

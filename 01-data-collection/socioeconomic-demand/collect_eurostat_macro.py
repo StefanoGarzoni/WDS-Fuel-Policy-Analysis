@@ -43,7 +43,7 @@ def structure(p,code):
     ref={k:refs[0].get(k) for k in ('agencyID','id','version')};ds=[e for e in root.iter() if tag(e)=='DataStructure' and all(e.get(k)==v for k,v in ref.items())];require(len(ds)==1,'referenced DSD absent');cl=[e for e in root.iter() if tag(e)=='Codelist' and e.get('id')];require(cl,'codelists absent')
     return dict(flow=code,version=flows[0].get('version'),dsd=ref,codelists=len(cl))
 def url(code,kind):
-    return API+(f'data/{code.upper()}?format=TSV&compressed=true' if kind=='data' else f'dataflow/ESTAT/{code.upper()}/latest?references=all')
+    return API+(f'data/{code.upper()}?format=TSV&compressed=true' if kind=='data' else f'dataflow/ESTAT/{code.upper()}?references=descendants')
 def allowed(u):
     p=urlsplit(u);return p.scheme=='https' and p.hostname=='ec.europa.eu' and p.port in (None,443) and not p.username and not p.password
 class Redirect(urllib.request.HTTPRedirectHandler):
@@ -85,6 +85,9 @@ def collect(out):
     print('ACQUISITION_COMPLETE_REVIEW_PENDING' if complete else 'ACQUISITION_PARTIAL',len(ok),'/',len(expected),'EVIDENCE:',zpath,'SHA256:',digest(zpath),flush=True);return 0 if complete else 2
 
 def selftest():
+    for code in CODES:
+        require(url(code,'structure')==API+'dataflow/ESTAT/'+code.upper()+'?references=descendants','structure URL contract')
+        require(url(code,'data')==API+'data/'+code.upper()+'?format=TSV&compressed=true','unchanged data URL contract')
     with tempfile.TemporaryDirectory() as t:
         p=Path(t)/'fixture.gz';h='freq,unit,geo\\TIME_PERIOD\t2024\t2023\n';row='A,EUR,IT\t0 p\t: @C\n'
         p.write_bytes(gzip.compress((h+row).encode()));q=profile(p,'nama_10r_2hhinc');require(q['counts']=={'positions':2,'numeric':1,'missing':1} and q['flags']=={'numeric|p':1,'missing|@C':1},'fixture census')

@@ -1,0 +1,26 @@
+{
+  "status": "ISTAT_PUBLICATION_PASS",
+  "tag": "cat4-istat-controls-s03-20261205",
+  "target": "2680384bc2aab5c507e3816d136213d5b9d82805",
+  "release_id": 470401749,
+  "assets": [
+    {
+      "id": 837055063,
+      "name": "WDS_CAT4_ISTAT_CONTROLS_20261204-210312_EVIDENCE.zip",
+      "sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+      "size_bytes": 38172796
+    },
+    {
+      "id": 837057899,
+      "name": "WDS_CAT4_ISTAT_EMPLOYMENT_R3_20261205-150811_EVIDENCE.zip",
+      "sha256": "8c7dc01c3ab51149c9fcff9ecd614ec3a845cf4eea9d0b4c43d111f60736fb74",
+      "size_bytes": 1984285
+    }
+  ],
+  "verification": {
+    "owner_fresh_readback": "PASS",
+    "reviewer_api_digests": "MATCH",
+    "reviewer_fresh_binary_download": "NOT_RUN",
+    "evidence_archive_sha256": "f1b64c7eff1a96b2fdae16529cfa55556ae800b5870060eb86dfb7bec19722e8"
+  }
+}

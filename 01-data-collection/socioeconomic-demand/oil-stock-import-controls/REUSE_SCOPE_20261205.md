@@ -18,3 +18,5 @@
 The [read-only SQL check](check_reuse.sql) compares source/dataset/snapshot/unit/period/count/zero census to the certified evidence. Execute against a database containing the certified frozen scope before granting Category 4 S09. It does not insert or update anything. The earlier real SQL certificate remains valid for the source, not evidence that this new check has run.
 
 Current Eurostat import catalogue shows a 2026-12-03 update after the frozen snapshot. Both current oil data codes are included as refresh-only acquisition in the [Eurostat batch](../EUROSTAT_MACRO_BATCH_20261205.md); compare the new hashes and original cells with frozen Category 1, store only novel originals/approved revisions under canonical source identity, never replace old certified bytes. The view and old scope remain authoritative until revised scope is certified.
+
+R1 refresh originals acquired (2026-12-05): imports 24,498,556 numeric positions, stocks 7,972,528, same outer observed dates as frozen baseline. Owner profile; raw hashes independently verified. Counts differ but are not an additive delta. Exact cell diff and metadata pending. See [R2 QA](../eurostat_macro_r2_qa.json).

@@ -14,3 +14,5 @@
 5. Confirm the fix with a new quality report and regression test.
 
 - OC-A01: exact source reuse mapped to Category 1 017/018; no new source or physical facts. Consumer read-only SQL check staged but unexecuted. OC-A02: current import catalogue update after certified vintage; refresh-only comparison staged for both oil flows, preserve old originals.
+
+- OC-A03: both refresh TSVs acquired; metadata recovery and full old/new exact key/value/flag comparison pending. Frozen certified scope unchanged.

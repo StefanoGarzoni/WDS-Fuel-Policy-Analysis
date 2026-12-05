@@ -30,3 +30,22 @@ Oil controls use the original Category 1 source ID and exact view `wds.v_oil_sup
 ## ISTAT publication in the same owner intervention
 
 Publish the two previously audited ISTAT S03 archives, without overwrite, to private release `cat4-istat-controls-s03-20261205`, tag anchored to acquisition audit commit `2680384bc2aab5c507e3816d136213d5b9d82805`. Expected input SHA pins are in economic-controls/S03_ACQUISITION_R4_20261205.md. Owner fresh remote readback and API digest verification required. No claim that these assets are already published. This publication does not certify normalized macro facts.
+
+## R2 metadata recovery — 2026-12-05
+
+Owner archive SHA-256 `f1b64c7eff1a96b2fdae16529cfa55556ae800b5870060eb86dfb7bec19722e8` (11 members), CRC, receipt/manifest equality and all eight raw SHA/size checks PASS. Eight full data responses succeeded; all eight metadata requests failed HTTP 400. Owner profiles total 124,228,694 physical TSV positions, 73,557,844 numeric and 50,670,850 missing. These are native position counts, including overlapping HICP families and oil refresh probes, not final facts. Independent full TSV reparse pending.
+
+| Code | Numeric | Missing | First observed | Last observed |
+| --- | ---: | ---: | --- | --- |
+| nama_10r_2hhinc | 276008 | 33292 | 2000 | 2024 |
+| prc_hicp_midx | 7699058 | 2893942 | 1996-01 | 2025-12 |
+| prc_hicp_manr | 3511040 | 2659348 | 1997-01 | 2025-12 |
+| prc_hicp_mmor | 3706469 | 2659319 | 1996-02 | 2025-12 |
+| prc_hicp_mv12r | 3315923 | 2616625 | 1997-12 | 2025-12 |
+| prc_hicp_minr | 22578262 | 14603358 | 1996-01 | 2026-11 |
+| nrg_ti_oilm | 24498556 | 22322090 | 2008-01 | 2026-10 |
+| nrg_stk_oilm | 7972528 | 2882876 | 2013-01 | 2026-10 |
+
+[Official Eurostat structure-query contract](https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-detailed-guidelines/sdmx2-1/structure-queries) supports none, children and descendants for dataflow, not all. R2 replaces only structure URL with dataflow/ESTAT/{CODE}?references=descendants, requesting DSD, codelists and concepts. No data URL changes. Local full self-test plus simulated metadata recovery using the actual owner cache passed: exactly eight structure requests, all prior eight data receipts unchanged, 16/16 simulated response census and archive CRC. No live verification from reviewer (DNS failure). Owner must run R2 against same cache. Do not reacquire successful original data. See [R2 QA](eurostat_macro_r2_qa.json).
+
+ISTAT private release 470401749, assets 837055063 and 837057899, owner fresh readback PASS and independent GitHub API digest MATCH. [Publication manifest](economic-controls/publication_s03.json). No repeat publication required. No reviewer independent remote binary download. Main checked `28282dec9608a8da31525449a333243339d9a28a`; no migration or main edits. Oil refresh counts differ from certified 2026-11-22 source; exact cell/revision diff pending, do not insert delta counts as new facts.

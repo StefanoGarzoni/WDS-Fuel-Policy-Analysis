@@ -1,0 +1,94 @@
+{
+  "status": "R2_METADATA_RECOVERY_STAGED",
+  "archive": "WDS_CAT4_EUROSTAT_MACRO_20261205-155511_EVIDENCE.zip",
+  "archive_sha256": "f1b64c7eff1a96b2fdae16529cfa55556ae800b5870060eb86dfb7bec19722e8",
+  "crc": "PASS",
+  "member_count": 11,
+  "receipt_manifest_match": true,
+  "raw_hash_size_verified": 8,
+  "successful_data_responses": 8,
+  "successful_metadata_responses": 0,
+  "owner_profiles": [
+    {
+      "code": "nama_10r_2hhinc",
+      "positions": 309300,
+      "numeric": 276008,
+      "missing": 33292,
+      "first": "2000",
+      "last": "2024"
+    },
+    {
+      "code": "prc_hicp_midx",
+      "positions": 10593000,
+      "numeric": 7699058,
+      "missing": 2893942,
+      "first": "1996-01",
+      "last": "2025-12"
+    },
+    {
+      "code": "prc_hicp_manr",
+      "positions": 6170388,
+      "numeric": 3511040,
+      "missing": 2659348,
+      "first": "1997-01",
+      "last": "2025-12"
+    },
+    {
+      "code": "prc_hicp_mmor",
+      "positions": 6365788,
+      "numeric": 3706469,
+      "missing": 2659319,
+      "first": "1996-02",
+      "last": "2025-12"
+    },
+    {
+      "code": "prc_hicp_mv12r",
+      "positions": 5932548,
+      "numeric": 3315923,
+      "missing": 2616625,
+      "first": "1997-12",
+      "last": "2025-12"
+    },
+    {
+      "code": "prc_hicp_minr",
+      "positions": 37181620,
+      "numeric": 22578262,
+      "missing": 14603358,
+      "first": "1996-01",
+      "last": "2026-11"
+    },
+    {
+      "code": "nrg_ti_oilm",
+      "positions": 46820646,
+      "numeric": 24498556,
+      "missing": 22322090,
+      "first": "2008-01",
+      "last": "2026-10"
+    },
+    {
+      "code": "nrg_stk_oilm",
+      "positions": 10855404,
+      "numeric": 7972528,
+      "missing": 2882876,
+      "first": "2013-01",
+      "last": "2026-10"
+    }
+  ],
+  "positions": 124228694,
+  "numeric": 73557844,
+  "missing": 50670850,
+  "independent_full_tsv_reparse": "PENDING",
+  "cause": "Unsupported references=all on Eurostat SDMX 2.1 dataflow requests; all eight HTTP 400",
+  "fix": "Official dataflow/{agency}/{id}?references=descendants; data URLs unchanged",
+  "documentation": "https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-detailed-guidelines/sdmx2-1/structure-queries",
+  "runner": {
+    "blob": "dab1d5bc97ebc0824a485001e07e19ccc12037e1",
+    "sha256": "76d30e218a202d52c8adab0a1eab4ce204944c650766a37f38dafeb668f89252"
+  },
+  "local_tests": {
+    "self_test": "PASS",
+    "actual_owner_cache_mock_metadata": "PASS; exactly 8 metadata requests; all 8 prior data receipts identical; 16/16 simulated collector gate; archive CRC verified by collector",
+    "live_api": "NOT_RUN; reviewer DNS failure"
+  },
+  "main_checked": "28282dec9608a8da31525449a333243339d9a28a"
+}

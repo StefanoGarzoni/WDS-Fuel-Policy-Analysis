@@ -9,7 +9,7 @@
 | WDS_CAT4_ISTAT_CONTROLS_20261204-210312_EVIDENCE.zip | `66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47` | 38,172,796 |
 | WDS_CAT4_ISTAT_EMPLOYMENT_R3_20261205-150811_EVIDENCE.zip | `8c7dc01c3ab51149c9fcff9ecd614ec3a845cf4eea9d0b4c43d111f60736fb74` | 1,984,285 |
 
-Both ZIP CRCs, receipt/manifest equality, all 47 successful raw SHA/size identities and raw inventory independently verified by [audit_employment_r4.py](audit_employment_r4.py). 750,573,306 original raw bytes across 47 objects: catalog, DSDs, 17 unpartitioned data responses and five employment-rate responses, nine historical documents. Private release publication pending; preserve both complete input archives and their local caches. No additional download needed for the selected 18 flows. This is not absolute coverage of every possible ISTAT economic indicator, nor final fact deduplication.
+Both ZIP CRCs, receipt/manifest equality, all 47 successful raw SHA/size identities and raw inventory independently verified by [audit_employment_r4.py](audit_employment_r4.py). 750,573,306 original raw bytes across 47 objects: catalog, DSDs, 17 unpartitioned data responses and five employment-rate responses, nine historical documents. Private release publication PASS (2026-12-05); [publication manifest](publication_s03.json), owner fresh readback and reviewer API digest verified; preserve both complete input archives and their local caches. No additional download needed for the selected 18 flows. This is not absolute coverage of every possible ISTAT economic indicator, nor final fact deduplication.
 
 ## Employment-rate reconciliation
 
