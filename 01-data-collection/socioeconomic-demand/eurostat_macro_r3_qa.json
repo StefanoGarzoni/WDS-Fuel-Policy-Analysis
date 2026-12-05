@@ -1,0 +1,635 @@
+{
+  "archive_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1",
+  "flows": [
+    {
+      "code": "nama_10r_2hhinc",
+      "codelists": {
+        "direct": {
+          "agencyID": "ESTAT",
+          "id": "DIRECT",
+          "version": "1.5"
+        },
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "28.0"
+        },
+        "na_item": {
+          "agencyID": "ESTAT",
+          "id": "NA_ITEM",
+          "version": "29.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "75.0"
+        }
+      },
+      "counts": {
+        "missing": 33292,
+        "numeric": 276008,
+        "positions": 309300
+      },
+      "data_sha256": "2ee8ab19ccd919b39c9f35fa759838bb9b42dc192db1c945ed994bad7823f152",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "NAMA_10R_2HHINC",
+        "version": "49.0"
+      },
+      "first": "2000",
+      "flags": {
+        "missing|": 33292,
+        "numeric|": 249398,
+        "numeric|b": 1320,
+        "numeric|e": 12960,
+        "numeric|p": 12330
+      },
+      "last": "2024",
+      "metadata_sha256": "943453e93ac3653b8637e486b2c3d981a4ffdea383cb55631b552f009e5081d6",
+      "series": 12372,
+      "study_geography": {
+        "DE": [
+          "2000",
+          "2023",
+          24
+        ],
+        "ES": [
+          "2000",
+          "2023",
+          24
+        ],
+        "FR": [
+          "2000",
+          "2023",
+          24
+        ],
+        "IT": [
+          "2000",
+          "2024",
+          25
+        ]
+      },
+      "units": {
+        "EUR_HAB": 17407,
+        "MIO_EUR": 112065,
+        "MIO_NAC": 112065,
+        "MIO_PPS_EU27_2020": 17064,
+        "PPS_EU27_2020_HAB": 17407
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "nrg_stk_oilm",
+      "codelists": {
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "29.0"
+        },
+        "siec": {
+          "agencyID": "ESTAT",
+          "id": "SIEC",
+          "version": "18.0"
+        },
+        "stk_flow": {
+          "agencyID": "ESTAT",
+          "id": "STK_FLOW",
+          "version": "8.1"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "85.0"
+        }
+      },
+      "counts": {
+        "missing": 2882876,
+        "numeric": 7972528,
+        "positions": 10855404
+      },
+      "data_sha256": "004ee067af7519f7b34a46b79c6f83d7ec2c4d3fb0e8fb09bbb2be261ecfbacc",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "NRG_STK_OILM",
+        "version": "170.0"
+      },
+      "first": "2013-01",
+      "flags": {
+        "missing|": 2882816,
+        "missing|@C": 60,
+        "numeric|": 7896125,
+        "numeric|p": 76403
+      },
+      "last": "2026-10",
+      "metadata_sha256": "d89e0ff782ed7d94181c3278b68cbc4609bf3ac4f49139e615a8ec25024aac5a",
+      "series": 65394,
+      "study_geography": {
+        "DE": [
+          "2013-01",
+          "2026-08",
+          164
+        ],
+        "ES": [
+          "2013-01",
+          "2026-09",
+          165
+        ],
+        "FR": [
+          "2013-01",
+          "2026-09",
+          165
+        ],
+        "IT": [
+          "2013-01",
+          "2026-09",
+          165
+        ]
+      },
+      "units": {
+        "THS_T": 7972528
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "nrg_ti_oilm",
+      "codelists": {
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "29.0"
+        },
+        "partner": {
+          "agencyID": "ESTAT",
+          "id": "PARTNER",
+          "version": "31.4"
+        },
+        "siec": {
+          "agencyID": "ESTAT",
+          "id": "SIEC",
+          "version": "18.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "85.0"
+        }
+      },
+      "counts": {
+        "missing": 22322090,
+        "numeric": 24498556,
+        "positions": 46820646
+      },
+      "data_sha256": "4ad8a67ebd8a65689d0f9087c6f72adfcddaef7ab9b29840998e88c42ce9d594",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "NRG_TI_OILM",
+        "version": "169.0"
+      },
+      "first": "2008-01",
+      "flags": {
+        "missing|": 22322056,
+        "missing|@C": 34,
+        "numeric|": 24381490,
+        "numeric|p": 117066
+      },
+      "last": "2026-10",
+      "metadata_sha256": "40d9d0e1f05288eed51f6011677802e926c86d589c8e99d318a61eb6a2f1017c",
+      "series": 207171,
+      "study_geography": {
+        "DE": [
+          "2008-01",
+          "2026-08",
+          224
+        ],
+        "ES": [
+          "2008-01",
+          "2026-09",
+          225
+        ],
+        "FR": [
+          "2008-01",
+          "2026-09",
+          225
+        ],
+        "IT": [
+          "2008-01",
+          "2026-08",
+          224
+        ]
+      },
+      "units": {
+        "THS_T": 24498556
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "prc_hicp_manr",
+      "codelists": {
+        "coicop": {
+          "agencyID": "ESTAT",
+          "id": "COICOP",
+          "version": "6.3"
+        },
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "27.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "70.0"
+        }
+      },
+      "counts": {
+        "missing": 2659348,
+        "numeric": 3511040,
+        "positions": 6170388
+      },
+      "data_sha256": "a4f410418b5a8479098d4c13fd00147a85bd7148a32d79f45e08ad320e93c054",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "PRC_HICP_MANR",
+        "version": "108.0"
+      },
+      "first": "1997-01",
+      "flags": {
+        "missing|": 2637340,
+        "missing|@C": 22008,
+        "numeric|": 3181902,
+        "numeric|b": 1561,
+        "numeric|d": 308971,
+        "numeric|du": 819,
+        "numeric|e": 184,
+        "numeric|u": 17603
+      },
+      "last": "2025-12",
+      "metadata_sha256": "4db73b4df63c0c8273de6f0a020bc98c2405a2d1e99ceec1cef02317664b3c76",
+      "series": 17731,
+      "study_geography": {
+        "DE": [
+          "1997-01",
+          "2025-12",
+          348
+        ],
+        "ES": [
+          "1997-01",
+          "2025-12",
+          348
+        ],
+        "FR": [
+          "1997-01",
+          "2025-12",
+          348
+        ],
+        "IT": [
+          "1997-01",
+          "2025-12",
+          348
+        ]
+      },
+      "units": {
+        "RCH_A": 3511040
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "prc_hicp_midx",
+      "codelists": {
+        "coicop": {
+          "agencyID": "ESTAT",
+          "id": "COICOP",
+          "version": "6.3"
+        },
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "27.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "70.0"
+        }
+      },
+      "counts": {
+        "missing": 2893942,
+        "numeric": 7699058,
+        "positions": 10593000
+      },
+      "data_sha256": "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "PRC_HICP_MIDX",
+        "version": "108.0"
+      },
+      "first": "1996-01",
+      "flags": {
+        "missing|": 2870265,
+        "missing|@C": 23677,
+        "numeric|": 7178126,
+        "numeric|b": 3975,
+        "numeric|d": 499117,
+        "numeric|du": 702,
+        "numeric|e": 277,
+        "numeric|u": 16861
+      },
+      "last": "2025-12",
+      "metadata_sha256": "65d88b104d6c1d70f7479e874eb165d78b7f85f5679597915c5f4a43cb6c7b43",
+      "series": 29425,
+      "study_geography": {
+        "DE": [
+          "1996-01",
+          "2025-12",
+          360
+        ],
+        "ES": [
+          "1996-01",
+          "2025-12",
+          360
+        ],
+        "FR": [
+          "1996-01",
+          "2025-12",
+          360
+        ],
+        "IT": [
+          "1996-01",
+          "2025-12",
+          360
+        ]
+      },
+      "units": {
+        "I05": 2429029,
+        "I15": 3724252,
+        "I96": 1545777
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "prc_hicp_minr",
+      "codelists": {
+        "coicop18": {
+          "agencyID": "ESTAT",
+          "id": "COICOP18",
+          "version": "3.2"
+        },
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "29.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "84.0"
+        }
+      },
+      "counts": {
+        "missing": 14603358,
+        "numeric": 22578262,
+        "positions": 37181620
+      },
+      "data_sha256": "790ca8ce05013b1ac6889e17c3b4a45034201e5c54e7bfaa4a3362c187b2baff",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "PRC_HICP_MINR",
+        "version": "27.0"
+      },
+      "first": "1996-01",
+      "flags": {
+        "missing|": 14603293,
+        "missing|u": 65,
+        "numeric|": 19871037,
+        "numeric|b": 75820,
+        "numeric|d": 1867028,
+        "numeric|e": 689930,
+        "numeric|u": 74447
+      },
+      "last": "2026-11",
+      "metadata_sha256": "56a4c38a6ad015cd64f96a1a60c049707ee1aa2490453450e45df21898652790",
+      "series": 100220,
+      "study_geography": {
+        "DE": [
+          "1996-01",
+          "2026-11",
+          371
+        ],
+        "ES": [
+          "1996-01",
+          "2026-11",
+          371
+        ],
+        "FR": [
+          "1996-01",
+          "2026-11",
+          371
+        ],
+        "IT": [
+          "1996-01",
+          "2026-11",
+          371
+        ]
+      },
+      "units": {
+        "I15": 4662458,
+        "I25": 4661853,
+        "RCH_A": 4417339,
+        "RCH_M": 4641150,
+        "RCH_MV12MAVR": 4195462
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "prc_hicp_mmor",
+      "codelists": {
+        "coicop": {
+          "agencyID": "ESTAT",
+          "id": "COICOP",
+          "version": "6.3"
+        },
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "27.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "70.0"
+        }
+      },
+      "counts": {
+        "missing": 2659319,
+        "numeric": 3706469,
+        "positions": 6365788
+      },
+      "data_sha256": "ff2318e891f9834c5275d5e9e13bc4a5ee07aed6aabbb37f7eded8ec3a92453f",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "PRC_HICP_MMOR",
+        "version": "108.0"
+      },
+      "first": "1996-02",
+      "flags": {
+        "missing|": 2636917,
+        "missing|@C": 22402,
+        "numeric|": 3358808,
+        "numeric|b": 1862,
+        "numeric|d": 331463,
+        "numeric|du": 558,
+        "numeric|e": 268,
+        "numeric|u": 13510
+      },
+      "last": "2025-12",
+      "metadata_sha256": "8e1dd450eb1b84b74e80e773d85e870467218e9f16b6b91ff35bc090d8ed097e",
+      "series": 17732,
+      "study_geography": {
+        "DE": [
+          "1996-02",
+          "2025-12",
+          359
+        ],
+        "ES": [
+          "1996-02",
+          "2025-12",
+          359
+        ],
+        "FR": [
+          "1996-02",
+          "2025-12",
+          359
+        ],
+        "IT": [
+          "1996-02",
+          "2025-12",
+          359
+        ]
+      },
+      "units": {
+        "RCH_M": 3706469
+      },
+      "unknown_codes": {}
+    },
+    {
+      "code": "prc_hicp_mv12r",
+      "codelists": {
+        "coicop": {
+          "agencyID": "ESTAT",
+          "id": "COICOP",
+          "version": "6.3"
+        },
+        "freq": {
+          "agencyID": "ESTAT",
+          "id": "FREQ",
+          "version": "3.9"
+        },
+        "geo": {
+          "agencyID": "ESTAT",
+          "id": "GEO",
+          "version": "27.0"
+        },
+        "unit": {
+          "agencyID": "ESTAT",
+          "id": "UNIT",
+          "version": "70.0"
+        }
+      },
+      "counts": {
+        "missing": 2616625,
+        "numeric": 3315923,
+        "positions": 5932548
+      },
+      "data_sha256": "ee6844626a32cb20a78f5824b5fe9ebe8fd75ac78d920e15de8c71eab54f0eb5",
+      "dsd": {
+        "agencyID": "ESTAT",
+        "id": "PRC_HICP_MV12R",
+        "version": "81.0"
+      },
+      "first": "1997-12",
+      "flags": {
+        "missing|": 2595129,
+        "missing|@C": 21496,
+        "numeric|": 3022561,
+        "numeric|b": 1484,
+        "numeric|d": 287118,
+        "numeric|du": 350,
+        "numeric|e": 272,
+        "numeric|u": 4138
+      },
+      "last": "2025-12",
+      "metadata_sha256": "663a15abe66bde2421956d6bb3d846a0816d6987daa670de52c0c7a928a43167",
+      "series": 17604,
+      "study_geography": {
+        "DE": [
+          "1997-12",
+          "2025-12",
+          337
+        ],
+        "ES": [
+          "1997-12",
+          "2025-12",
+          337
+        ],
+        "FR": [
+          "1997-12",
+          "2025-12",
+          337
+        ],
+        "IT": [
+          "1997-12",
+          "2025-12",
+          337
+        ]
+      },
+      "units": {
+        "RCH_MV12MAVR": 3315923
+      },
+      "unknown_codes": {}
+    }
+  ],
+  "prior_archive_sha256": "f1b64c7eff1a96b2fdae16529cfa55556ae800b5870060eb86dfb7bec19722e8",
+  "raw_objects": 16,
+  "status": "FULL_MATRIX_AND_DSD_REVIEW_COMPLETE",
+  "total": {
+    "missing": 50670850,
+    "numeric": 73557844,
+    "positions": 124228694
+  },
+  "unchanged_data_receipts": 8
+}

@@ -68,3 +68,5 @@ Current Category 3 recovery and integration checkpoint: [10/10 post-S09 disposit
 Category 4 next dataset: [ISTAT Economic Controls](01-data-collection/socioeconomic-demand/economic-controls/S02_ACQUISITION_20261204.md), source/ER assessment complete, acquisition staged. MASE S09 unchanged; no integrated build claim.
 
 Category 4 checkpoint (2026-12-05): ISTAT Economic Controls S03 acquired; [Eurostat macro batch](01-data-collection/socioeconomic-demand/EUROSTAT_MACRO_BATCH_20261205.md) staged for Regional Income and HICP, existing oil source reused. MASE S09 unchanged; category integration not certified.
+
+Category 4 Eurostat checkpoint (2026-12-05): [income/HICP S03 + structural S04](01-data-collection/socioeconomic-demand/EUROSTAT_MACRO_R3_20261205.md) verified; oil refresh comparison-only. No new S09 or integrated build claim.

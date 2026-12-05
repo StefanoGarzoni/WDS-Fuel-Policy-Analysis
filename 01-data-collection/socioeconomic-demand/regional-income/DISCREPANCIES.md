@@ -16,3 +16,5 @@
 - RI-A01: catalogue range 2000–2024; actual raw coverage pending. Preserve NUTS classification vintage, ESA income item, direction, unit and total/per-capita distinction; no merging with GDP or other household indicators.
 
 - RI-A02: original TSV acquired, metadata HTTP 400 due to unsupported references=all. R2 official descendants query, no data reload; owner live retry pending.
+
+- RI-A02 resolved: corrected metadata query PASS, full independent matrix and DSD code validation PASS; 276,008 numeric, 33,292 missing. Distinct unit/direction/item/geography preserved. National IT 2000–2024 versus DE/FR/ES 2000–2023. [R3](../EUROSTAT_MACRO_R3_20261205.md).
