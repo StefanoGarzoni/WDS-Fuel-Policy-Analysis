@@ -85,7 +85,6 @@ def stock_lineage(meta,archives):
         with zipfile.ZipFile(p) as z:
             zip_ok(z)
             for r in rows:
-                req(r['archive_sha256']==p['sha256'] if isinstance(p,dict) else True,'archive reference')
                 with z.open(r['raw_file_path']) as f:h,n=stream_hash(f)
                 req(h==r['snapshot_sha256'],'stock original snapshot '+r['raw_file_path'])
                 hits.append({'source_id':r['source_id'],'sha256':h,'archive':name,'member':r['raw_file_path'],'bytes':n})
@@ -148,6 +147,7 @@ def prepare(a,root,ar,out):
     # The canonical provenance CSV is required; alternatively use the explicit
     # archive metadata format already defined by the stock contract.
     if all(set(h.PROV)<=set(r) for r in ts):tp=[{k:r[k] for k in h.PROV} for r in ts]
+    elif all(set(h.PROV)-{'published_at'}<=set(r) for r in ts) and all('published_at' not in r for r in ts):tp=[{**{k:r[k] for k in h.PROV if k!='published_at'},'published_at':None} for r in ts]
     elif all(set(h.META)<=set(r) for r in ts):tp=[as_prov(r) for r in ts]
     else:raise ValueError('unsupported certified turnover snapshot header '+repr(list(ts[0])))
     req({r['source_id'] for r in tp}=={TURN,AUTO} and {r['source_id'] for r in tf}=={TURN,AUTO} and {r['source_id'] for r in tr}=={TURN},'turnover source scope')
@@ -164,6 +164,14 @@ def prepare(a,root,ar,out):
     req(len(workbook)==82806 and all((r['source_id'],r['source_snapshot_sha256'],r['member_sha256'],r['sheet'],int(r['row_no'])) in native_keys for r in workbook),'turnover workbook row lineage')
     req(len({(r['source_id'],r['fact_id']) for r in tf})==93031,'turnover fact keys')
     req(sum(len(json.loads(r['cells_json'])) for r in tr)==294195,'turnover native cells')
+    pdf=[r for r in tf if r['family']=='autotrend'];annual={};monthly={}
+    for r in pdf:
+        k=tuple(r[x] for x in ('source_id','source_snapshot_sha256','edition_year','period_year','metric','vehicle_category'));mo=int(r['period_month']);v=int(r['value'])
+        if mo==0: req(k not in annual,'duplicate annual Auto-Trend group');annual[k]=v
+        else:
+            mm=monthly.setdefault(k,{});req(mo not in mm,'duplicate monthly Auto-Trend group');mm[mo]=v
+    complete={k:(v,sum(monthly[k].values())) for k,v in annual.items() if k in monthly and set(monthly[k])==set(range(1,13))}
+    req(len(complete)==725 and all(x==y for x,y in complete.values()),'frozen Auto-Trend annual reconciliation')
     # Stream size only; no decompressed multi-million-row files are created.
     sizes={n:decoded(pmap[n])[1] for n in ('aci_source_rows.csv.gz','aci_matrix_rows.csv.gz')}
     a.put(out/'lineage.json',{'stock_and_turnover':lineage,'snapshot_count':112,'stock_frozen_exports':m['exports'],'turnover_decoded_exports':turn['decoded_csv_sha256'],'stock_original_reextraction':False,'turnover_original_reextraction':False,'decoded_large_csv_bytes':sizes})
@@ -194,6 +202,13 @@ def prior_shared(c,t,exclude):
     for r in c.execute('SELECT '+names+' FROM wds.['+t+'] WHERE source_id NOT IN ('+','.join('?' for _ in exclude)+') ORDER BY '+names,*exclude):
         h.update((json.dumps(list(r),default=str,ensure_ascii=False,separators=(',',':'))+'\n').encode())
     return h.hexdigest()
+def table_fingerprint(c,t,schema):
+    cols=[r['col'] for r in schema['columns'] if r['name']==t]
+    keys=[r['column_name'] for r in sorted((r for r in schema['keys'] if r['table_name']==t and r['is_primary_key'] and r['key_ordinal']>0),key=lambda r:r['key_ordinal'])]
+    req(cols and keys,'missing fingerprint metadata '+t)
+    names=','.join('['+x+']' for x in cols);order=','.join('['+x+']' for x in keys);h=hashlib.sha256()
+    for r in c.execute('SELECT '+names+' FROM wds.['+t+'] ORDER BY '+order):h.update((json.dumps(list(r),default=str,ensure_ascii=False,separators=(',',':'))+'\n').encode())
+    return h.hexdigest()
 def capacity(a,cache,out,st,minimum):
     host=shutil.disk_usage(cache).free;output=shutil.disk_usage(out).free
     df=a.cmd('docker','exec',st['container_id'],'df','-Pk','/var/opt/mssql').decode('utf-8').strip().splitlines()[-1].split()
@@ -204,7 +219,7 @@ def checkpoint(a,d,c,st,cache,out,current,old):
     marker=cache/'b03e2_checkpoint.json'
     if marker.is_file():
         proof=read(marker)
-        req(proof['e1_evidence_sha256']==E1EVID and proof['database']==st['database'] and proof['container_id']==st['container_id'],'checkpoint identity')
+        req(proof['e1_evidence_sha256']==E1EVID and proof['database']==st['database'] and proof['container_id']==st['container_id'] and proof['status']=='PASS' and proof['backup_checksums'] and proof['verifyonly_pass'] and proof['copy_only'],'checkpoint identity')
         inside=proof['inside'];dest=Path(proof['host_copy'])
         req(re.fullmatch(r'/var/opt/mssql/data/wds_b03e1_checkpoint_[0-9a-f]{32}\.bak',inside) is not None and dest.parent==cache/'checkpoints' and dest.name==inside.rsplit('/',1)[-1],'unsafe checkpoint path')
         req(dest.stat().st_size==proof['bytes'] and a.sha(dest)==proof['sha256'],'checkpoint host copy')
@@ -281,6 +296,8 @@ def checks(c,facts,flows,ember_hash):
     calendar={(y,m) for y in range(2000,2027) for m in range(1,13) if (y,m)<=(2026,10)}
     req(len(months)==25 and all(v==calendar for v in months.values()),'Auto-Trend monthly coverage')
     actual['autotrend_series']=25;actual['autotrend_months']=322
+    annual=c.execute("WITH g AS (SELECT source_id,source_snapshot_sha256,edition_year,period_year,metric,vehicle_category,SUM(CASE WHEN period_month=0 THEN 1 ELSE 0 END) AS annual_n,MAX(CASE WHEN period_month=0 THEN value END) AS annual_value,COUNT(DISTINCT CASE WHEN period_month BETWEEN 1 AND 12 THEN period_month END) AS months_n,SUM(CASE WHEN period_month BETWEEN 1 AND 12 THEN value ELSE 0 END) AS monthly_sum FROM wds.v_aci_autotrend_national GROUP BY source_id,source_snapshot_sha256,edition_year,period_year,metric,vehicle_category) SELECT COUNT_BIG(*),SUM(CASE WHEN annual_value<>monthly_sum THEN 1 ELSE 0 END) FROM g WHERE annual_n=1 AND months_n=12").fetchone()
+    req(tuple(annual)==(725,0),'Auto-Trend SQL annual reconciliation');actual['autotrend_annual_checks']=725
     return actual
 def self_test():
     req(sum(ADD.values())==7486049 and PRIOR_TOTAL+sum(ADD.values())==FINAL_TOTAL,'census arithmetic')
@@ -288,6 +305,37 @@ def self_test():
     req(len({(x[0],x[1]) for x in REG})==4,'registry')
     row={'source_id':SID,'snapshot_sha256':'a'*64,'archive_name':'x.zip','raw_file_path':'raw/x','retrieved_utc':'2026-12-05T12:00:00+01:00'}
     req(as_prov(row)['retrieved_at']=='2026-12-05T11:00:00' and as_prov(row)['raw_file_path']=='x.zip!raw/x','provenance fixture')
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        p=Path(td)/'sample.zip';payload=b'raw\r\n\x00'
+        with zipfile.ZipFile(p,'w') as z:z.writestr('raw/x',payload)
+        idx=archive_hash_index([p]);req(idx[hashlib.sha256(payload).hexdigest()][0]['member']=='raw/x','ZIP member fixture')
+        f=Path(td)/'data.csv.gz'
+        with gzip.open(f,'wb') as g:g.write(b'id,value\n1,2\n')
+        req(list(records(f))==[{'id':'1','value':'2'}] and decoded(f)[1]==len(b'id,value\n1,2\n'),'stream fixture')
+    class Mock:
+        def __init__(self):self.rows={1:{'id':1,'value':'old'}};self.result=None;self.commits=0
+        def execute(self,q,*args):
+            if q.startswith('SELECT COUNT_BIG(*) FROM wds.'):self.result=(len(self.rows),)
+            elif q.startswith('SET NOCOUNT ON;'):
+                rows=json.loads(args[0]);added=0
+                for row in rows:
+                    k=row['id']
+                    if k in self.rows:req(self.rows[k]==row,'mock exact mismatch')
+                    else:self.rows[k]=row;added+=1
+                self.result=(added,len(rows))
+            return self
+        def fetchone(self):return self.result
+        def commit(self):self.commits+=1
+    class H:
+        @staticmethod
+        def batches(factory,fields,n):yield list(factory)
+    cur=Mock();fac=lambda:iter([{'id':1,'value':'old'},{'id':2,'value':'new'}]);fields={'id':'int','value':'nvarchar(10)'}
+    result=stream_load(H,cur,cur,'fixture',fields,['id'],fac,2,lambda:None)
+    req(result['first_inserted']==1 and result['second_inserted']==0 and result['prior_rows']==1,'partial resume fixture')
+    try:stream_load(H,cur,cur,'fixture',fields,['id'],lambda:iter([{'id':1,'value':'changed'},{'id':2,'value':'new'}]),2,lambda:None)
+    except ValueError:pass
+    else:raise AssertionError('mutated existing row accepted')
     print('B03E2_SELF_TEST_PASS',flush=True)
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -325,7 +373,7 @@ def main():
         req({t:prior_shared(c,t,IDS+IEA) for t in ('data_sources','source_snapshots')}==old['prior_shared_sha256'],'pre-IEA shared provenance regression')
         shared={t:prior_shared(c,t,IDS) for t in ('data_sources','source_snapshots')}
         pf=policy['passes'][1]['policy_sha256'];req({t:d.fingerprint(c,t,True) for t in pf}==pf,'policy content regression')
-        iea={t:d.fingerprint(c,t) for t in old['counts'] if t.startswith('iea_')}
+        iea={t:table_fingerprint(c,t,schema) for t in old['counts'] if t.startswith('iea_')}
         # Explicit conservative sizing heuristic; actual remaining capacity monitored throughout.
         required=max(30*GIB,8*decoded_bytes+12*GIB)
         cap=capacity(a,q.cache,q.out,st,required);cap['decoded_large_csv_bytes']=decoded_bytes
@@ -347,7 +395,7 @@ def main():
         req(counts==want and sum(counts.values())==FINAL_TOTAL,'global census')
         req(all(v['second_inserted']==0 for v in proof.values()) and sum(v['first_inserted']+v['prior_rows'] for v in proof.values())==sum(ADD.values()),'insert census')
         req(d.schema_snapshot(a,c)==schema and {t:prior_shared(c,t,IDS) for t in shared}==shared,'schema/prior provenance regression')
-        req({t:d.fingerprint(c,t,True) for t in pf}==pf and {t:d.fingerprint(c,t) for t in iea}==iea,'previous policy/IEA content regression')
+        req({t:d.fingerprint(c,t,True) for t in pf}==pf and {t:table_fingerprint(c,t,schema) for t in iea}==iea,'previous policy/IEA content regression')
         a.put(q.out/'final_census.json',{'counts':counts,'expected':want,'schema_after':schema,'prior_shared_sha256':shared,'iea_sha256':iea,'policy_sha256':pf,'database_files':a.qrows(c,"SELECT name,type_desc,size*8 AS allocated_kib,FILEPROPERTY(name,'SpaceUsed')*8 AS used_kib FROM sys.database_files"),'capacity_after':capacity(a,q.cache,q.out,st,10*GIB)})
         a.put(q.out/'instance.json',st);status['integration']='PASS'
     except Exception as exc:
