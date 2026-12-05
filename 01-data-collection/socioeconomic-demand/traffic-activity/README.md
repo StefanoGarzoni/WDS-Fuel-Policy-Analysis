@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly indicators if available
 - **Role in the study:** Road and freight activity, particularly relevant for diesel consumption.
 
-**Current stage:** S02 verified / S03 acquisition staged. MIT observatory, CNIT historic volumes/appendices, ANAS monthly bulletins and November 2015 PANAMA data, Eurostat road freight annual/quarterly. [Batch plan](../TRAFFIC_TOURISM_BATCH_20261205.md); no live acquisition or SQL certification yet.
+**Current stage:** S03 partial originals acquired, R1 integrity PASS / R2 targeted recovery staged. [Audit and dispositions](../TRAFFIC_TOURISM_R2_20261205.md); no final coverage or SQL certification.
 
 ## What this directory contains
 

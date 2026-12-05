@@ -1,0 +1,13 @@
+{
+  "status": "EUROSTAT_PUBLICATION_PASS",
+  "tag": "cat4-eurostat-macro-s03-20261205",
+  "release_id": 470496204,
+  "asset_id": 837489279,
+  "target": "cf9f8ae874a8ab9d157c97522e12505062f9d3cc",
+  "name": "WDS_CAT4_EUROSTAT_MACRO_20261205-160358_EVIDENCE.zip",
+  "size_bytes": 74878857,
+  "sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1",
+  "owner_readback": "PASS",
+  "reviewer_api_digest": "MATCH",
+  "reviewer_fresh_remote_download": "NOT_RUN"
+}

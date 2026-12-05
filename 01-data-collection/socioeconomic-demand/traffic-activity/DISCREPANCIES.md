@@ -14,3 +14,5 @@
 5. Confirm the fix with a new quality report and regression test.
 
 - TA-A01: ANAS average daily traffic and IMR, concession motorway vehicle-km, road freight tonnes/tonne-km/vehicle-km and forecasts are distinct; no inferred levels or double aggregation. TA-A02: November 2015 PANAMA shapefile is a single-month snapshot. Historical CNIT coverage and ANAS archive availability pending. Reuse existing ACI/fuel/macro facts, not duplicated CNIT report copies. See [batch](../TRAFFIC_TOURISM_BATCH_20261205.md).
+
+- TA-A03: R1 MIT Q2 2024 alternate report available; irrelevant article excluded. ANAS old index HTTP 404 and TGM resource HTTP 503; R2 direct PDF/CKAN recovery staged, rights review pending. [Audit](../TRAFFIC_TOURISM_R2_20261205.md).

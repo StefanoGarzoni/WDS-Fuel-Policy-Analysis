@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly/annual
 - **Role in the study:** Traffic/holiday/tourism seasonality as fuel-demand proxy.
 
-**Current stage:** S02 verified / S03 acquisition staged. Five selected ISTAT tourism dataflow identities verified from existing official catalogue, historical archive links, Eurostat monthly arrivals/nights and regional nights. [Batch plan](../TRAFFIC_TOURISM_BATCH_20261205.md); actual source bytes and coverage pending.
+**Current stage:** S03 partial originals acquired, five ISTAT flows and two Eurostat monthly flows verified; regional Eurostat data recovery pending. 1,110,101 ISTAT positions / 625,547 distinct native keys / 484,554 equal repeats, zero conflicts. [Audit](../TRAFFIC_TOURISM_R2_20261205.md).
 
 ## What this directory contains
 

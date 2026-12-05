@@ -14,3 +14,5 @@
 5. Confirm the fix with a new quality report and regression test.
 
 - TS-A01: ISTAT metadata documents 2025 accommodation-scope discontinuity; no naive time splice. TS-A02: ISTAT/Eurostat may share underlying Italian survey; keep native provider/edition evidence and reconcile authority in S05, never sum duplicates. Historic annual vs monthly data, residence, geography and accommodation categories distinct. Source bytes pending. See [batch](../TRAFFIC_TOURISM_BATCH_20261205.md).
+
+- TS-A03: five ISTAT XMLs share exact native observations; 484,554 repeated positions identical in values and attributes, no conflicts. Actual FREQ includes A and M even for nominally annual/monthly flows. TS-A04: regional Eurostat native annual axis plus month dimension, R2 exact DSD validator staged; historic index unavailable, actual 2026 historical XLSX acquired. [Audit](../TRAFFIC_TOURISM_R2_20261205.md).

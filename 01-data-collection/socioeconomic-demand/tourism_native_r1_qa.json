@@ -1,0 +1,75 @@
+{
+  "archive_sha256": "629ec35ed9748573925e71a06dcbc61d7ca8768d6c02b8637bcd8e2e3148b04b",
+  "conflicting_keys": 0,
+  "equal_to_first": 484554,
+  "examples": [],
+  "flows": [
+    {
+      "family": "istat_annual_accommodation_type",
+      "first": "1990-01",
+      "freq": {
+        "A": 154052,
+        "M": 438750
+      },
+      "last": "2026-09",
+      "missing": 3191,
+      "positions": 592802,
+      "series": 11376,
+      "sha256": "0cd00d5aff64c79a83f649bb2497aa872c9d3017fa76edc90ed1052f248e41ad"
+    },
+    {
+      "family": "istat_annual_type_residence",
+      "first": "2009",
+      "freq": {
+        "A": 720,
+        "M": 1440
+      },
+      "last": "2025-12",
+      "missing": 0,
+      "positions": 2160,
+      "series": 84,
+      "sha256": "b1d430824e8cc834837f48d43885446e155f2adba41923673d8660b59804ccad"
+    },
+    {
+      "family": "istat_monthly_accommodation_type",
+      "first": "1990-01",
+      "freq": {
+        "A": 42498,
+        "M": 437742
+      },
+      "last": "2026-09",
+      "missing": 149,
+      "positions": 480240,
+      "series": 4824,
+      "sha256": "f4e2e0f0df9d1f4bcf5a62403907c6a72cedf0f21a9267755c7930035cee755b"
+    },
+    {
+      "family": "istat_monthly_arrivals_nights_stay",
+      "first": "1987-01",
+      "freq": {
+        "A": 108,
+        "M": 20061
+      },
+      "last": "2026-09",
+      "missing": 0,
+      "positions": 20169,
+      "series": 51,
+      "sha256": "6a68423f678ebfdfde749ec7b7eb31dcce5bab41af0ac6ca8408ce8e138030f1"
+    },
+    {
+      "family": "istat_region_residence",
+      "first": "2009",
+      "freq": {
+        "A": 2754,
+        "M": 11976
+      },
+      "last": "2025-12",
+      "missing": 0,
+      "positions": 14730,
+      "series": 376,
+      "sha256": "378a82980f8831b17288761c002e1eb6f0ae3e6be572acdac3b400990c66a44f"
+    }
+  ],
+  "repeat_positions": 484554,
+  "unique_native_keys": 625547
+}
