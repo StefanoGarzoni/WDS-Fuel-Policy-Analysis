@@ -4,6 +4,8 @@
 
 This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
 
+**Persistent build checkpoint (2026-12-05):** B03D R2 PASS, 26/31 frozen primary datasets, 6,115,550 physical rows, 64 tables, migrations 001–068, 38 source IDs and 1,536 snapshots. [Independent evidence review](b03d_review_20261205.json). B03E1 IEA [candidate](B03E1_INTEGRATED_LOAD_20261205.md) is staged; E2 ACI, B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+
 ## Directory map
 
 | Artifact | Purpose |
@@ -91,7 +93,7 @@ All 13 datasets are S09 for documented source scopes; executed in isolated SQL S
 
 ## Integrated database build and restore
 
-[Build/restore contract](BUILD_RESTORE.md) · [Schema initializer](initialize_schema.py). The bootstrap candidate is offline-tested; real unified SQL build, source-scoped adapters, integrated checks and backup/restore remain pending. No downloadable database yet.
+[Build/restore contract](BUILD_RESTORE.md) · [Schema initializer](initialize_schema.py). See the current persistent-build checkpoint above; no final downloadable database yet.
 
 
 **Affordability S09 (2026-11-30):** reuse 043 annual IEA fact with distinct source ID. [045](schema/045_iea_affordability.sql) isolates trend views and adds two chart-native tables linked by shared provenance; joint real SQL full regression passed. 45 canonical migrations were versioned at the affordability checkpoint; 046 subsequently added, full sequence not yet tested. [Certificate](../electric-mobility/vehicle-affordability/CERTIFICATION.md).
