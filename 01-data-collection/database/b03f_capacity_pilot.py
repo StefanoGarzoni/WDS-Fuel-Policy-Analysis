@@ -99,7 +99,7 @@ def main():
     parser.add_argument('--self-test',action='store_true');q=parser.parse_args();self_test()
     if q.self_test:return
     req(all((q.repo,q.cache,q.b02,q.b03e2,q.out)) and not q.out.exists(),'fresh out and exact inputs')
-    q.out.mkdir(parents=True);lock=q.cache/'b03_lock';locked=False;admin=live=pilot=None;created=False;pwd=None;status={};db=None
+    q.out.mkdir(parents=True);lock=q.cache/'b03_lock';locked=False;admin=live=pilot=None;created=False;pwd=None;status={};db=None;bak=None
     work=q.out/'work'
     try:
         import pyodbc
@@ -155,6 +155,8 @@ def main():
         rv.setup(cur,ra['sha256'],ra['github_url']);pd.init(cur,pa['sha256'],pa['github_url'])
         cur.execute((root/DB/'schema/025_mimit_price_original_fuel_binary_key.sql').read_text(encoding='utf8'))
         cur.execute((root/DB/'schema/009_station_price_registry_view.sql').read_text(encoding='utf8'));pilot.commit()
+        req(cur.execute("SELECT COUNT(*) FROM sys.key_constraints WHERE parent_object_id=OBJECT_ID('wds.station_fuel_prices') AND name='PK_wds_station_fuel_prices_source_binary'").fetchone()[0]==1,'binary price identity')
+        req(cur.execute("SELECT max_length FROM sys.columns WHERE object_id=OBJECT_ID('wds.station_registry_snapshots') AND name='source_manager'").fetchone()[0]==-1,'manager preservation')
         rv.insert_rows(cur,'INSERT INTO wds.stations(station_id) VALUES (?)',[(v,) for v in sorted(ids)]);pilot.commit()
         rsql='INSERT INTO wds.station_registry_snapshots ('+','.join(rv.SQL_COLS)+') VALUES ('+','.join('?' for _ in rv.SQL_COLS)+')'
         psql='INSERT INTO wds.station_fuel_prices ('+','.join(pn.SQL_COLUMNS)+') VALUES ('+','.join('?' for _ in pn.SQL_COLUMNS)+')'
@@ -192,7 +194,19 @@ def main():
         req(second==first and footprint(cur)==compressed,'compression exact replay and no new rows')
         req(cur.execute("SELECT COUNT_BIG(*) FROM sys.check_constraints WHERE is_not_trusted=1 OR is_disabled=1").fetchone()[0]==0 and cur.execute("SELECT COUNT_BIG(*) FROM sys.foreign_keys WHERE is_not_trusted=1 OR is_disabled=1").fetchone()[0]==0,'pilot trusted constraints')
         a.put(q.out/'verification.json',{'post_compression_exact':second,'new_rows_second':0,'same_day_joins_exact_twice':90,'trusted_constraints':True,'station_ids':len(ids)})
-        a.put(q.out/'projection.json',projection(uncompressed,compressed));status['capacity_trial']='PASS'
+        # Measure a genuine compressed, checksum-protected pilot backup. No restore is claimed.
+        capacity(a,q.cache,q.out,st,20*GIB);bak='/var/opt/mssql/data/'+db+'.bak'
+        a.cmd('docker','exec',st['container_id'],'test','!','-e',bak)
+        print('B03F0_BACKUP_TRIAL',flush=True)
+        d.drain(m,"BACKUP DATABASE ["+db+"] TO DISK=N'"+bak+"' WITH COPY_ONLY,CHECKSUM,COMPRESSION,STATS=10")
+        d.drain(m,"RESTORE VERIFYONLY FROM DISK=N'"+bak+"' WITH CHECKSUM")
+        row=m.execute("SELECT TOP(1) s.type,s.is_copy_only,s.has_backup_checksums,s.is_damaged,s.compressed_backup_size FROM msdb.dbo.backupset s JOIN msdb.dbo.backupmediafamily b ON s.media_set_id=b.media_set_id WHERE s.database_name=? AND b.physical_device_name=? ORDER BY s.backup_set_id DESC",db,bak).fetchone()
+        req(row is not None and tuple(row[:4])==('D',True,True,False),'pilot backup metadata')
+        bbytes=int(a.cmd('docker','exec',st['container_id'],'stat','-c','%s',bak).decode().strip());bhash=a.cmd('docker','exec',st['container_id'],'sha256sum',bak).decode().split()[0]
+        req(bbytes>0 and re.fullmatch(r'[0-9a-f]{64}',bhash) is not None,'pilot backup identity')
+        est=projection(uncompressed,compressed);est['pilot_backup']={'bytes':bbytes,'sha256':bhash,'verifyonly_pass':True,'actual_restore_tested':False,'copy_only':True,'checksum':True};est['rough_history_backup_bytes']=round(bbytes*sum(FULL.values())/(PN+RN))
+        est['planning_margin_fraction']=0.30;est['minimum_estimated_additional_live_bytes']=round(1.30*est['estimated_page_bytes']+20*GIB);est['minimum_estimated_live_plus_backup_bytes']=round(1.30*(est['estimated_page_bytes']+est['rough_history_backup_bytes'])+20*GIB)
+        a.put(q.out/'projection.json',est);status['capacity_trial']='PASS'
     except Exception as exc:
         import traceback
         if pilot is not None:
@@ -208,6 +222,11 @@ def main():
                 admin.cursor().execute('DROP DATABASE ['+db+']')
                 req(admin.cursor().execute('SELECT DB_ID(?)',db).fetchone()[0] is None,'pilot cleanup');status['pilot_cleanup']='PASS'
             except Exception:status['pilot_cleanup']='FAIL';status['retained_pilot_name']=db
+        if bak is not None:
+            try:
+                req(re.fullmatch(r'/var/opt/mssql/data/WDS_mimit_capacity_[0-9a-f]{32}\.bak',bak) is not None and bak.endswith('/'+db+'.bak'),'pilot backup cleanup identity')
+                a.cmd('docker','exec',st['container_id'],'rm','-f','--',bak);a.cmd('docker','exec',st['container_id'],'test','!','-e',bak);status['pilot_backup_cleanup']='PASS'
+            except Exception:status['pilot_backup_cleanup']='FAIL'
         if admin is not None:admin.close()
         if live is not None:
             try:
@@ -217,7 +236,7 @@ def main():
             except Exception:status['persistent_unchanged']='FAIL'
             live.close()
         if locked:lock.rmdir()
-    passed=all(status.get(k)=='PASS' for k in ('raw_replay','capacity_trial','pilot_cleanup','persistent_unchanged'))
+    passed=all(status.get(k)=='PASS' for k in ('raw_replay','capacity_trial','pilot_cleanup','pilot_backup_cleanup','persistent_unchanged'))
     a_summary={'status':'PASS' if passed else 'FAIL','gates':status,'scope':'B03F0 capacity pilot only; B03E2 untouched, historical integration not yet authorized','physical_projection_not_guarantee':True}
     (q.out/'summary.json').write_text(json.dumps(a_summary,indent=2)+'\n',encoding='utf8')
     zpath=q.out/'WDS_B03F0_EVIDENCE.zip'
