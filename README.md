@@ -12,7 +12,11 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 - **Main questions:** What drives pump prices? How do fiscal and EV policies relate to prices and demand? Which variables improve forecasts?
 - **Evidence rule:** associations, identified policy effects and future predictions are reported as distinct claims.
 
-## Project status (2026-11-30)
+## Integrated build checkpoint (2026-12-05)
+
+**26/31 frozen primary datasets integrated on local SQL Server 2022; 6,115,550 physical rows, 64 tables, migrations 001–068.** [B03D evidence review](01-data-collection/database/b03d_review_20261205.json) · [B03E1 IEA candidate](01-data-collection/database/B03E1_INTEGRATED_LOAD_20261205.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
+
+## Dataset-level status (2026-11-30)
 
 Phase 01 is in progress. **Category 1: 13/13 S09** for documented original-source scopes, including the historical recovery (10,147 additional cells; 14,022 total wholesale/margin cells). [Dataset inventory and certificates](01-data-collection/fuel-market/README.md) · [Recovery evidence](01-data-collection/fuel-market/gap-recovery/README.md).
 
