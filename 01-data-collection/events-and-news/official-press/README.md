@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **official-press**
 
+**Post-S09 reviewed (2026-12-05):** no additions; `official-press-S09-v1` unchanged and re-verified in SQL (P06). The one item published after the v1 listing read is not relevant and not loaded (its raw upload was declined, D24). [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
+
 ## Source and purpose
 
 - **Official source:** [MIMIT press archive](https://www.mimit.gov.it/it/notizie-stampa) (Ministero delle Imprese e del Made in Italy); MIMIT only (D8, D9)

@@ -1,0 +1,293 @@
+P06 official-press bounded final regression of the certified scope (v1 runner, s08 mode = full S07 proof + S08), started 2026-12-05T16:25:52Z, git HEAD 4c08645a07b47706b8ad4f627ddaaaeede291688
+=== loader build
+load_official_press_sqlserver.sql snapshots=1889 events=1799 links=7 relevance=3598 sha256=18dfc6998d440898ee7606f2cb0408d3e39fe36312df8908f91ffaf2ae6f7e96
+071 sha256 858d78d6a5b1d3cb3a8ba83c59bd691449f5a408511cb4218804a9aaad9cc73e
+../policy-timeline/load_policy_timeline_sqlserver.sql sha256 c8dfc7ac35a3e83dce57a6dd41029fc430d98b91d5d12c727ffc100c3517e21f
+../eu-sanctions/load_eu_sanctions_sqlserver.sql sha256 525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54
+072 sha256 565e4d5d3b39628549680fd071f62fa9292332950350589928f67ad1f6d9fe84
+../eu-sanctions/partner_s08_loader.sql sha256 bbe7528ade112c116083708c2572ce8c1e77ace77494601aa42e0d4d6bc0e028
+../policy-timeline/mase_monthly_s08_loader.sql sha256 e7ec6eedf099396fa3d798e4d535dbd672349a1fefc12d34ae2cd62a2fca0b6a
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+server_collation
+----------------
+SQL_Latin1_General_CP1_CI_AS
+=== type probe: the S06 proposal item_url nvarchar(1024) inside the 071 keys (D16: types proven on this database)
+Warning! The maximum key length for a nonclustered index is 1700 bytes. The index 'PK_probe' has maximum length of 2176 bytes. For some combination of large values, the insert/update operation will fail.
+=== migrations
+applied 76 migrations, last: 076_sanction_provisions_by_reference.sql
+PASS: 071 applied a second time without error; its 30 objects unchanged
+=== baseline: Category 2 policy block (16 loaders), policy-timeline (069) and eu-sanctions (070) loaders
+reconciled wds.incentive_funding: 110 rows
+reconciled=79
+LOADED events=35 obligations=65
+access_restriction_zone_municipalities reconciled=560
+wds.policy_events reconciled=12
+LOADED events=23 targets=27
+LOADED events=17 obligations=87
+reconciled wds.incentive_application_windows: 16 rows
+reconciled wds.incentive_funding: 9 rows
+reconciled=34
+LOADED snapshots=17 events=14 obligations=33
+access_restriction_conditions reconciled=6
+wds.policy_events reconciled=2
+LOADED gap recovery events=10 targets=28 snapshots=12
+LOADED gap-recovery events=1 obligations=4
+reconciled wds.incentive_application_windows: 1 rows
+LOADED snapshots=359 events=290 rates=421
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+Category 2 validator FAIL rows and policy-timeline / eu-sanctions S07 results before (baseline):
+afir-charging-mandates/gap-recovery/validate_gap_recovery.sql v1_and_other_sources_counts_unchanged
+afir-charging-mandates/validate_afir_charging_mandates_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/gap-recovery/validate_gap_recovery.sql v1_and_ev_incentives_counts_unchanged
+environmental-regulations/validate_environmental_regulations_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/validate_environmental_regulations_s08.sql nothing_known_before_first_publication
+environmental-regulations/validate_environmental_regulations_s08.sql shared_policy_events_sources_isolated
+eu-co2-standards/validate_eu_co2_standards_s08.sql no_target_attached_to_another_source_event
+ev-incentives/validate_ev_incentives_s08.sql known_before_first_publication
+policy-timeline-s07 all_fk_and_check_constraints_trusted PASS
+policy-timeline-s07 ck_policy_events_effective_holds PASS
+policy-timeline-s07 event_code_unique_within_source PASS
+policy-timeline-s07 events_without_act_urn_are_57 PASS
+policy-timeline-s07 every_evidence_hash_registered PASS
+policy-timeline-s07 every_rate_joins_its_event PASS
+policy-timeline-s07 fuel_excise_rates_constraints_present PASS
+policy-timeline-s07 no_act_urn_shared_with_another_source PASS
+policy-timeline-s07 policy_events_pk_unique PASS
+policy-timeline-s07 publication_basis_and_dates PASS
+policy-timeline-s07 row_counts_290_events_421_rates PASS
+policy-timeline-s07 unexported_049_columns_null PASS
+eu-sanctions-s07 all_fk_and_check_constraints_trusted PASS
+eu-sanctions-s07 ck_policy_events_effective_holds PASS
+eu-sanctions-s07 constraints_present_070 PASS
+eu-sanctions-s07 eus010_excluded_key_absent PASS
+eu-sanctions-s07 event_code_unique_within_source PASS
+eu-sanctions-s07 every_evidence_hash_registered PASS
+eu-sanctions-s07 every_provision_and_regime_joins_its_event PASS
+eu-sanctions-s07 no_celex_shared_with_another_source PASS
+eu-sanctions-s07 one_principal_regime_per_event_equal_to_code_prefix PASS
+eu-sanctions-s07 publication_basis_and_dates PASS
+eu-sanctions-s07 relation_regimes_are_the_three_eus008_acts PASS
+eu-sanctions-s07 row_counts_307_events_466_provisions_310_regimes PASS
+eu-sanctions-s07 structured_dates_31_application_62_transition PASS
+eu-sanctions-s07 unexported_049_columns_null PASS
+other_data_sources 18 1077158673
+other_source_snapshots 935 -423521991
+cat2_policy_events 211 1135082866
+pt_policy_events 290 -564967755
+eus_policy_events 307 -788069909
+policy_events_all 808 1291041324
+fuel_excise_rates 421 320416709
+sanction_energy_provisions 466 -1897576790
+sanction_act_regimes 310 -1602729566
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+policy_timeline_events_known_at_2026_12_04 290 1998082775
+sanction_events_known_at_2026_12_04 307 -1590459157
+module_definitions_051_069_070 83 -1184581453
+=== prerequisite and overlap check before loading: every linked act must already be in wds.policy_events (another source)
+LINK DM:2026-07-27 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES DD_20260727 found=1 public_known=2026-07-28 effective=-
+LINK DM:2024-06-12 -> POLICIES_AND_INCENTIVES__CHARGING_GRANTS DD_20240612 found=1 public_known=- effective=-
+LINK DPCM:2024-05-20 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES DPCM_20240520 found=1 public_known=2024-05-25 effective=2024-05-25
+LINK L:178/2020 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES LAW_20201230_178 found=1 public_known=2020-12-30 effective=2021-01-01
+LINK DPCM:2024-05-20 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES DPCM_20240520 found=1 public_known=2024-05-25 effective=2024-05-25
+LINK L:234/2021 -> POLICIES_AND_INCENTIVES__EV_INCENTIVES LAW_20211230_234 found=1 public_known=2021-12-31 effective=2022-01-01
+LINK DL:33/2026 -> EVENTS_AND_NEWS__POLICY_TIMELINE IT:26G00052:2.1 found=1 public_known=2026-03-18 effective=2026-03-19
+policy_events rows: 808; link targets: 7; found exactly once: 7; official-press rows in policy_events: 0
+=== official-press loader pass 1
+inserted source_snapshots=1889
+inserted news_snapshot_lineage=1889
+inserted news_events=1799
+inserted news_event_act_links=7
+inserted news_event_relevance=3598
+LOADED snapshots=1889 events=1799 links=7 relevance=3598
+=== official-press loader pass 2
+inserted source_snapshots=0
+inserted news_snapshot_lineage=0
+inserted news_events=0
+inserted news_event_act_links=0
+inserted news_event_relevance=0
+LOADED snapshots=1889 events=1799 links=7 relevance=3598
+=== S07 checks
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name result
+---------- ------
+all_fk_and_check_constraints_trusted PASS
+constraints_present_071 PASS
+event_date_680_extracted_never_after_publication PASS
+every_link_joins_its_item_and_one_policy_event PASS
+item_and_listing_snapshots_registered_with_lineage PASS
+keys_unique_pk_and_natural PASS
+known_at_no_item_before_available_from_date PASS
+links_target_policy_timeline_1_ev_incentives_5_charging_grants_1 PASS
+no_official_press_row_in_policy_events PASS
+relevance_classes_v1_74_436_1289_v2_66_39_1694 PASS
+relevance_two_versions_per_item_one_adopted_v2 PASS
+row_counts_1799_events_7_links_3598_relevance_1889_snapshots PASS
+times_day_precision_next_day_availability_range PASS
+linked_source_id linked_event_code item_available_from act_public_known_date act_effective_date
+---------------- ----------------- ------------------- --------------------- ------------------
+EVENTS_AND_NEWS__POLICY_TIMELINE IT:26G00052:2.1 2026-08-07 2026-03-18 2026-03-19
+POLICIES_AND_INCENTIVES__CHARGING_GRANTS DD_20240612 2025-04-19 - -
+POLICIES_AND_INCENTIVES__EV_INCENTIVES DD_20260727 2026-07-29 2026-07-28 -
+POLICIES_AND_INCENTIVES__EV_INCENTIVES DPCM_20240520 2024-05-26 2024-05-25 2024-05-25
+POLICIES_AND_INCENTIVES__EV_INCENTIVES DPCM_20240520 2024-06-27 2024-05-25 2024-05-25
+POLICIES_AND_INCENTIVES__EV_INCENTIVES LAW_20201230_178 2024-05-26 2020-12-30 2021-01-01
+POLICIES_AND_INCENTIVES__EV_INCENTIVES LAW_20211230_234 2023-12-14 2021-12-31 2022-01-01
+name n
+---- -
+links_known_at_2026_12_05 6
+=== Category 2, policy-timeline, eu-sanctions and 051/069/070 objects after the load
+other_data_sources 18 1077158673
+other_source_snapshots 935 -423521991
+cat2_policy_events 211 1135082866
+pt_policy_events 290 -564967755
+eus_policy_events 307 -788069909
+policy_events_all 808 1291041324
+fuel_excise_rates 421 320416709
+sanction_energy_provisions 466 -1897576790
+sanction_act_regimes 310 -1602729566
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+policy_timeline_events_known_at_2026_12_04 290 1998082775
+sanction_events_known_at_2026_12_04 307 -1590459157
+module_definitions_051_069_070 83 -1184581453
+PASS: other sources' validator results, row checksums, policy_events and 051/069/070 objects unchanged
+=== fingerprint: all 18 baseline loaders rerun must leave official-press rows unchanged
+op_data_sources 1 1519724020
+op_source_snapshots 1889 377426186
+op_snapshot_lineage 1889 2104963425
+op_news_events 1799 -1206302436
+op_act_links 7 -1137685071
+op_relevance 3598 -1871726038
+PASS: official-press rows unchanged after the 18 baseline loaders
+=== full round trip: title, body and evidence of every row by SHA-256 of UTF-16LE (sqlcmd would truncate long columns)
+PASS: round trip, 1806 rows equal to the CSVs (1,799 titles and bodies, 7 evidence texts)
+=== S08: certified Brent + MASE monthly (eu-sanctions S08 loader, twice), then the policy-timeline MASE loader (must insert 0)
+inserted brent=9132
+inserted mase=740
+LOADED brent=9132 mase_monthly=740
+inserted brent=0
+inserted mase=0
+LOADED brent=9132 mase_monthly=740
+inserted mase_monthly=0
+LOADED mase_monthly=740
+=== S08: 072 applied a second time (definition unchanged)
+PASS: 072 applied a second time without error; v_official_press_monthly_mase unchanged
+=== S08 checks and diagnostics (official-press)
+Warning: Null value is eliminated by an aggregate or other SET operation.
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name|result
+----------|------
+act_links_known_at_no_leakage_every_day|PASS
+asof_dates_cover_every_published_date_and_next_day|PASS
+events_known_at_no_leakage_every_day|PASS
+known_at_bounds_0_1798_1799_links_6_of_7|PASS
+monthly_view_no_leakage_recount|PASS
+monthly_view_null_outside_coverage_94_covered_rows|PASS
+monthly_view_one_row_per_mase_month|PASS
+negative_event_date_read_detected|PASS
+negative_link_without_act_date_detected|PASS
+negative_month_view_same_month_read_detected|PASS
+negative_same_day_read_detected|PASS
+partners_loaded_mase_740|PASS
+relevance_known_at_no_leakage_every_day_adopted_only|PASS
+rq1_links_7_classified|PASS
+times_separate_and_ordered|PASS
+diag|linked_source_id|linked_event_code|act_key|press_published|act_gazette|act_public|act_public_basis|act_effective|position|days_after_act_public
+----|----------------|-----------------|-------|---------------|-----------|----------|----------------|-------------|--------|---------------------
+D1|POLICIES_AND_INCENTIVES__EV_INCENTIVES|LAW_20211230_234|L:234/2021|2023-12-13|2021-12-31|2021-12-31|PUBLICATION_STATED|2022-01-01|press_follows|712
+D1|POLICIES_AND_INCENTIVES__EV_INCENTIVES|DPCM_20240520|DPCM:2024-05-20|2024-05-25|2024-05-25|2024-05-25|PUBLICATION_STATED|2024-05-25|same_day|0
+D1|POLICIES_AND_INCENTIVES__EV_INCENTIVES|LAW_20201230_178|L:178/2020|2024-05-25|2020-12-30|2020-12-30|PUBLICATION_STATED|2021-01-01|press_follows|1242
+D1|POLICIES_AND_INCENTIVES__EV_INCENTIVES|DPCM_20240520|DPCM:2024-05-20|2024-06-26|2024-05-25|2024-05-25|PUBLICATION_STATED|2024-05-25|press_follows|32
+D1|POLICIES_AND_INCENTIVES__CHARGING_GRANTS|DD_20240612|DM:2024-06-12|2025-04-18|-         |-         |not_proven|-         |act_public_date_not_proven|-
+D1|POLICIES_AND_INCENTIVES__EV_INCENTIVES|DD_20260727|DM:2026-07-27|2026-07-28|-         |2026-07-28|PUBLICATION_STATED|-         |same_day|0
+D1|EVENTS_AND_NEWS__POLICY_TIMELINE|IT:26G00052:2.1|DL:33/2026|2026-08-06|2026-03-18|2026-03-18|OFFICIAL_JOURNAL|2026-03-19|press_follows|141
+diag|window_days|act_source|item_class|items|items_with_act_in_window|pairs_press_precedes|pairs_same_day|pairs_press_follows
+----|-----------|----------|----------|-----|------------------------|--------------------|--------------|-------------------
+D2|7|eu-sanctions|energy|39|23|24|3|27
+D2|7|eu-sanctions|fuel|66|30|49|8|38
+D2|7|eu-sanctions|not_relevant|1694|861|1076|201|1001
+D2|7|policy-timeline|energy|39|2|1|0|1
+D2|7|policy-timeline|fuel|66|12|5|0|7
+D2|7|policy-timeline|not_relevant|1694|150|75|14|71
+D2|30|eu-sanctions|energy|39|37|93|3|95
+D2|30|eu-sanctions|fuel|66|60|194|8|132
+D2|30|eu-sanctions|not_relevant|1694|1598|4377|201|3859
+D2|30|policy-timeline|energy|39|7|4|0|5
+D2|30|policy-timeline|fuel|66|29|17|0|20
+D2|30|policy-timeline|not_relevant|1694|426|268|14|295
+diag|act_source|acts_in_press_range|with_item_before|with_item_same_day|with_item_after|with_any_item
+----|----------|-------------------|----------------|------------------|---------------|-------------
+D3|eu-sanctions|120|55|11|49|80
+D3|policy-timeline|9|5|0|5|7
+diag|adopted_class|updated_items|min_days_to_update|max_days_to_update
+----|-------------|-------------|------------------|------------------
+D4|energy|1|3|3
+D4|fuel|4|1|53
+D4|not_relevant|25|1|414
+diag|fuel_type|covered_months|first_month|last_month|fuel_items|energy_items|months_with_fuel_item_prev_month
+----|---------|--------------|-----------|----------|----------|------------|--------------------------------
+D5|diesel|47|2022-12-01|2026-10-01|60|37|31
+D5|petrol|47|2022-12-01|2026-10-01|60|37|31
+=== S08 full view comparison: v_official_press_monthly_mase against values computed from the CSVs (MASE from Git HEAD bytes)
+PASS: v_official_press_monthly_mase equals the values computed from the CSVs for all 740 MASE rows (covered: 94; with a fuel item in the previous month: 62)
+=== S08 checks of policy-timeline and eu-sanctions (read-only copies; must all PASS with official-press and 072 present)
+policy-timeline-s08 events_known_at_no_leakage_every_date PASS
+policy-timeline-s08 known_at_bounds_0_before_first_290_421_at_last PASS
+policy-timeline-s08 known_at_returns_only_this_source PASS
+policy-timeline-s08 mase_monthly_740_rows_loaded PASS
+policy-timeline-s08 monthly_view_no_leakage PASS
+policy-timeline-s08 monthly_view_one_row_per_mase_month PASS
+policy-timeline-s08 rates_known_at_no_leakage_every_date PASS
+policy-timeline-s08 times_separate_and_ordered PASS
+eu-sanctions-s08 brent_view_one_row_per_act_nearest_quotes PASS
+eu-sanctions-s08 effective_before_publication_not_visible_on_effective_date PASS
+eu-sanctions-s08 events_known_at_no_leakage_every_date PASS
+eu-sanctions-s08 known_at_bounds_0_before_first_307_466_310_at_last PASS
+eu-sanctions-s08 known_at_returns_only_this_source PASS
+eu-sanctions-s08 mase_view_one_row_per_month_no_leakage PASS
+eu-sanctions-s08 partners_loaded_brent_9132_mase_740 PASS
+eu-sanctions-s08 provisions_known_at_no_leakage_every_date PASS
+eu-sanctions-s08 regimes_known_at_no_leakage_every_date PASS
+eu-sanctions-s08 times_separate_and_ordered PASS
+PASS: policy-timeline 8/8 and eu-sanctions 10/10 S08 checks
+=== other sources and official-press rows after S08
+PASS: other sources' validator results, row checksums, policy_events and 051/069/070 objects, and official-press rows unchanged after S08
+=== negative check 0: a trailing space in a stored title must make the loader THROW and roll back
+trailing space ignored by INTERSECT: yes
+PASS: loader THREW on the trailing space (wds.news_events) and rolled back (counts, checksum and the altered title length unchanged)
+LOADED snapshots=1889 events=1799 links=7 relevance=3598
+=== negative check 1: a duplicate key in wds.news_events (same primary and natural key)
+PASS: rejected by PK_news_events\|UQ_news_events_natural
+=== negative check 2: a duplicate natural key (same item, date and publisher under another snapshot)
+PASS: rejected by UQ_news_events_natural
+=== negative check 3: a link to an act that is not in wds.policy_events
+PASS: rejected by FK_news_event_act_links_act
+=== negative check 4: a relevance row without its press item
+PASS: rejected by FK_news_event_relevance_item
+=== negative check 5: available_from_date equal to published_date (same-day use)
+PASS: rejected by CK_news_events_available
+=== negative check 6: a publication precision other than day
+PASS: rejected by CK_news_events_precision
+=== negative check 7: an event_date after the publication date
+PASS: rejected by CK_news_events_event_date
+=== negative check 8: a second adopted rule for one item
+PASS: rejected by UX_news_event_relevance_adopted
+=== negative check 9: a link with a status other than confirmed
+PASS: rejected by CK_news_event_act_links_status
+=== negative check 10: a lineage row of another kind
+PASS: rejected by CK_news_snapshot_lineage_kind
+=== after the negative checks: loader again (must reconcile with 0 inserts)
+inserted source_snapshots=0
+inserted news_snapshot_lineage=0
+inserted news_events=0
+inserted news_event_act_links=0
+inserted news_event_relevance=0
+LOADED snapshots=1889 events=1799 links=7 relevance=3598
+ALL CHECKS PASSED
+ended 2026-12-05T16:31:58Z

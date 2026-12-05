@@ -5,3 +5,5 @@ release_assets/
 !processed/*.log
 # Generated loader (about 12 MB, full press texts): rebuild with build_loader_official_press.py; SHA-256 in processed/S07_SQL_RUN.log.
 load_official_press_sqlserver.sql
+# The P06 SQL run log (post-S09) is evidence; the root .gitignore excludes *.log.
+!gap-recovery/*.log

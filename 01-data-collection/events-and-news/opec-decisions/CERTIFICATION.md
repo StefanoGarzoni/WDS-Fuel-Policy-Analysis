@@ -57,7 +57,7 @@ The excluded cells are counted (`table_cells_restricted`) in `v_opec_decisions_m
 | Rows / columns | Restriction | Issue |
 | --- | --- | --- |
 | All rows | Original bytes local only, not reproducible from the repository; authorization statement unverified | OD-001, D19 |
-| Coverage | Decision series selected by title rules from the 611 listing cards (376 non-selected releases known by title only); 33 meeting numbers (Conference 184, 185, 186, 188; 29 JMMC numbers) appear nowhere in the snapshot and are recorded as not covered; the listing pages hold no release before 2002. A month with no release means none in the snapshot, not that OPEC decided nothing | OD-005, OD-008, OD-011 |
+| Coverage | Decision series selected by title rules from the 611 listing cards (371 non-selected releases known by title only; this line said 376, the count before the 5-release complement of OD-011: documentation fix of 2026-12-05, post-S09 P05, no data change); 33 meeting numbers (Conference 184, 185, 186, 188; 29 JMMC numbers) appear nowhere in the snapshot and are recorded as not covered; the listing pages hold no release before 2002. A month with no release means none in the snapshot, not that OPEC decided nothing | OD-005, OD-008, OD-011 |
 | 142 decisions (`OD-020` in `restrictions`) | Rule-based extraction (`normalization_rules_v2`) accepted on the owner's review of a 30-row sample (30/30 OK), not on a review of every row; **recall not measured**; the curator's strict reading of 40 random rows was 33/40; 11 `adjustment` rows state no direction; per-country amounts after a decision are not rows; an effective month stated in the next sentence is left empty | OD-020 |
 | 3 decisions (`OD-022 repeat_of …`) | Repeats by `repeat_rule_v1` (074), confirmed by D23 item 1: kept and visible, not counted as decisions; counts and features use `is_first_publication = 1`. The paraphrased repeat `307-06-jun-2020` #2 is not caught and stays counted; the 22 `reaffirmation` rows are counted under their own type | OD-022, D23 |
 | 1,611 cells (`OD-006`) | Transcribed by the curator (an AI agent) from page images and the image-only 13th ONOMM PDF ([IMAGE_TRANSCRIPTIONS_20261205.csv](IMAGE_TRANSCRIPTIONS_20261205.csv)); checked by stated sums where printed and by the owner's 434-cell sample (all OK) | OD-006, OD-009, OD-018 |
@@ -78,7 +78,7 @@ The excluded cells are counted (`table_cells_restricted`) in `v_opec_decisions_m
 ## Not covered
 
 - Releases before 2002-03-15 and after 2026-11-29 (a later release needs a new owner save, a new snapshot and a new version).
-- Non-decision releases (376 listed by title only), MOMR, World Oil Outlook, Annual Statistical Bulletin, OPEC Bulletin (D18 O1, O5), other languages (O4), secondary archives (O2), media reports.
+- Non-decision releases (371 listed by title only; 376 before the OD-011 complement, documentation fix 2026-12-05), MOMR, World Oil Outlook, Annual Statistical Bulletin, OPEC Bulletin (D18 O1, O5), other languages (O4), secondary archives (O2), media reports.
 - The 33 meeting numbers that appear nowhere in the snapshot (OD-008).
 - Full release texts (D19) and per-country amounts inside decision sentences (OD-020).
 - A persistent database: every SQL proof ran in a disposable container that was removed; the B03 integrated load does not include this source.

@@ -1,0 +1,461 @@
+{
+ "dataset": "opec-decisions",
+ "certified_version": "opec-decisions-S09-v1",
+ "gate": "post-S09 P01 (POST_S09_RECOVERY.md)",
+ "status": "P01_COMPLETE",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "script": "events-and-news/gap-recovery/p01_audit.py",
+ "hash_method": "SHA-256 of working-tree bytes and of the Git blob at baseline_commit, compared with the certificate table",
+ "fingerprints_checked": 53,
+ "fingerprints_in_git": 51,
+ "fingerprints_mismatched": [],
+ "fingerprints_not_present_locally": [],
+ "rows": {
+  "market_events": 240,
+  "market_event_decisions": 142,
+  "decisions_certified": 142,
+  "decisions_first_publication": 139,
+  "market_event_quantities": 2250,
+  "quantities_certified": 2175,
+  "listing_cards": 611,
+  "listing_cards_not_selected": 371,
+  "production_tables": 61
+ },
+ "coverage": {
+  "published_first": "2002-03-15",
+  "published_last": "2026-11-29",
+  "requested_floor": "1970-01-01",
+  "owner_save": "2026-12-04/05",
+  "by_series": {
+   "compensation_plans": 13,
+   "conference_meeting": 69,
+   "conference_resolutions": 21,
+   "doc_charter": 12,
+   "jmmc": 47,
+   "onomm": 52,
+   "voluntary_group": 26
+  },
+  "by_year": {
+   "2002": 6,
+   "2003": 10,
+   "2004": 8,
+   "2005": 8,
+   "2006": 9,
+   "2007": 6,
+   "2008": 8,
+   "2009": 5,
+   "2010": 4,
+   "2011": 1,
+   "2012": 2,
+   "2013": 2,
+   "2014": 2,
+   "2015": 2,
+   "2016": 4,
+   "2017": 17,
+   "2018": 12,
+   "2019": 9,
+   "2020": 17,
+   "2021": 17,
+   "2022": 15,
+   "2023": 9,
+   "2024": 19,
+   "2025": 24,
+   "2026": 24
+  },
+  "months_without_release": 132,
+  "months_total": 297,
+  "first_conference_meeting_in_snapshot": 119,
+  "decisions_by_type": {
+   "adjustment": 11,
+   "compensation": 9,
+   "decrease": 17,
+   "extension": 16,
+   "increase": 26,
+   "level": 8,
+   "maintain": 33,
+   "reaffirmation": 22
+  }
+ },
+ "nulls": {
+  "market_events": {
+   "event_date": 131,
+   "published_date": 0,
+   "available_from_date": 0
+  },
+  "decisions": {
+   "quantity_value": 52,
+   "effective_from": 91
+  },
+  "quantities_without_period_rule": {
+   "all": 592,
+   "certified": 590
+  },
+  "quantities_certified_unit_inferred": 1484,
+  "quantities_zero_value": 9
+ },
+ "units_certified": {
+  "b/d": 77,
+  "kbd": 206,
+  "t/b": 33,
+  "tb/d": 1859
+ },
+ "duplicates": {
+  "release_key": 0,
+  "url": 0,
+  "physical_rows": 0,
+  "decision_key": 0,
+  "cell_key": 0,
+  "cell_physical_rows": 0,
+  "repeated_decisions_flagged": 3
+ },
+ "exclusions": {
+  "OD-013": 3,
+  "OD-018": 72
+ },
+ "meeting_numbers": {
+  "nowhere_in_snapshot": 33,
+  "mentioned_without_release": 11
+ },
+ "storage": "D19: raw bytes local only on the owner's PC; this audit reads processed files and manifests only",
+ "ledger": {
+  "open": [
+   "OD-001",
+   "OD-002",
+   "OD-003",
+   "OD-004",
+   "OD-005",
+   "OD-007",
+   "OD-008",
+   "OD-013",
+   "OD-014",
+   "OD-015",
+   "OD-016",
+   "OD-018",
+   "OD-021",
+   "OD-023",
+   "OD-024"
+  ],
+  "corrections_json_empty": true,
+  "conflicting_vintages": "Single owner save per release; complement in its own folder (OD-017); no revised vintage stored"
+ },
+ "fingerprints": [
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T230000Z.csv",
+   "certified_sha256": "f63458760ad6334b9315bc1f4893d10a41cbb2959c144a219aa585c3c0a0d62c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261205T090000Z.csv",
+   "certified_sha256": "3e7e048a50de812e03f10bfee077a439f46a51d613ea6ecaffbc6f96aa528895",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261205T100043Z.csv",
+   "certified_sha256": "51536a08e64897d06d45bbd47ab2f049f2d995d3e567c8a7f2480baf8fcb6e8e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "DOWNLOAD_LIST_20261204.csv",
+   "certified_sha256": "d71954d272eb57681b2ed028b2389b502af1f44af418f284d05f0fa64f450514",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "DOWNLOAD_LIST_20261205_COMPLEMENT.csv",
+   "certified_sha256": "58637bb394911484a39e2c4f47281b6ad95b02732d3a2f31cb65fc4578839a52",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "IMAGE_TRANSCRIPTIONS_20261205.csv",
+   "certified_sha256": "2dc5ec6f11288fbdf5b0e9afd7d963eb12e78df4d337f02ed77672cf3f3a9300",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "normalization_rules_v1.json",
+   "certified_sha256": "d5bfe66ef3695e6895cb188c5220350fb18ce644072e1ab0b3e18983c602ef2f",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "normalization_rules_v2.json",
+   "certified_sha256": "aa7636babad6e4b68aa15ccbe8fad3dc1a8a3efde76bfc1401b8530873d2dad9",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "corrections.json",
+   "certified_sha256": "a247ac67e54011dfc8bd7ba4f3fbf6df5342a1dfead19401121aa011d7516a17",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "make_download_page.py",
+   "certified_sha256": "7c175a8b71fb3410536890c45320102fe93d1f7eb7b5e95c5ceac00d0061fa09",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "check_saved_files.py",
+   "certified_sha256": "7b36d70a171293731286df143352237b8fafc06605f811f04adb838ad417161c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "register_opec_snapshot.py",
+   "certified_sha256": "2d461cc8535a65b188496f2790192020ad28fcd8d23e6f877e688b2b6eda56e1",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "parse_opec_decisions.py",
+   "certified_sha256": "9fd5fccb793033b80ce7f530fe5bfb4fae083fcc7d1edeac89369a2c87fe4f56",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_opec_decisions.py",
+   "certified_sha256": "d2f490c8ca690b006d3facf8d8a371748e3db375cf5a04b202225a5af8d75f1e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "normalize_opec_decisions.py",
+   "certified_sha256": "bf8cd4225dbf71e6b90e6555d35e38a53d9fc3407a49cc5c93df7163ea375a9e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "build_loader_opec_decisions.py",
+   "certified_sha256": "7e104f5cb9cb23819d73fd7145e2c09a120da2dd8ef93a521b5fc13d69a2a09b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "s08_opec_decisions.py",
+   "certified_sha256": "8c9cdb818036603400a867ed5c40077c17b6ac699b3665e33d6c79725b2d2486",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "certify_opec_decisions.py",
+   "certified_sha256": "d98dc3ade048928c7270bd4a1bc63a4975b11c15e55b6a2d4c9b3aa52f5481ca",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "run_sql_validation.sh",
+   "certified_sha256": "382cb0fe0be43f740342230ba70a75263e2ad81a2f0abda24acc929b6cadd92d",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_opec_decisions_s07.sql",
+   "certified_sha256": "df21dce6ddbb9f2ed2f47604a2fe5a59beef3f025fba5e160d2e6a641154cbdf",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_opec_decisions_s08.sql",
+   "certified_sha256": "3247472f5581656515c11427a4c4c753bc6710f1c0b9b4f9b44d8aae7ea0aa3f",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/073_market_events.sql",
+   "certified_sha256": "190960e13502baed7379616150011de268cc9f64eae9b390c7b26dd8dd2b617b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/074_opec_decisions_analysis_views.sql",
+   "certified_sha256": "87227ae95bee202f7fd2d5621fd557dc9a47e608e7fd1d0341f190c563101dec",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/075_opec_target_views_v2.sql",
+   "certified_sha256": "905aeeca040fe8fb6fae4ae8e87cabf845c11ed591d40a7343da8f61c494b20c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../S01_OPEC_DECISIONS_D2_20261204.md",
+   "certified_sha256": "2daef9504d969fe8f63f27d16330a541529057e68c7bf45cbdde6df61fb64c3e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../S01_OPEC_DECISIONS_O1_O7_20261204.md",
+   "certified_sha256": "cf60d0a03a5728862b369be9628ef4aa4f647eea97876bd35e6ffe3c00340b5d",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../S02_OPEC_TERMS_DECISION_20261204.md",
+   "certified_sha256": "cc8ca2d829a2601d2c5e34fdbe3ec99fc9f7e09749a91632e214811c6d21ca44",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../S05_OPEC_DECISIONS_20261205.md",
+   "certified_sha256": "6e86f4fbd080db7186a73fc160f526b4bfb75aa62a11162e19e1e2f013b53280",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../S06_OPEC_DECISIONS_20261205.md",
+   "certified_sha256": "654fb8429ef1f2fb1d4d81899997eb128603c88e48bc41b94432490b99d9b604",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../S08_OPEC_DECISIONS_20261205.md",
+   "certified_sha256": "d0308c352ef0c6070043519133c592e4fa5142e8761bf807d0ec3e381da0729c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/S07_SQL_RUN.log",
+   "certified_sha256": "1cbc4507b20fe95005308c7d32b97045d2c4033db987d444b514193808f47067",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/S08_SQL_RUN.log",
+   "certified_sha256": "b37843c855bde788ed0cfcd9557b18c519e01d1238f8f17a628012b14eba2c72",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_image_transcription_sample.csv",
+   "certified_sha256": "b03ea9f712d13c897a13ebc63e20231747ef5eb7bb66fabb0920f96d62b86fed",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_listing_items.csv",
+   "certified_sha256": "78253f6ce1559889356df080f4939d8e9bcfe9f5b353901ef2500b43ba1295a7",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_profile.json",
+   "certified_sha256": "fda0d50f3ed7749955debb3c9168cc8f0fda196f43f9761ac5c09ec1687a5cf7",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_releases.csv",
+   "certified_sha256": "deef2a2773a254cb570c98d835095ef7bfbc31df6ee7451c1fc834df94cf924a",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_sequence_gaps.csv",
+   "certified_sha256": "abd6e3a954cf5f0012a9f09d98709a86fbf04ca78ef3d01666a5fe7101d5a64f",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_table_cells.csv",
+   "certified_sha256": "baa89fba54791ab653e1c62e46d7b0ae66610e55c7f4ceb6c075c824fa0d61b7",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_tables.csv",
+   "certified_sha256": "4e5f5f65603eca57ac8b1b06401bee9a324dcbdfcadb952ac354643068d26cc5",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_date_checks.csv",
+   "certified_sha256": "110e00fd1838a00dfd840b9479ab418ddf56b173c1b6d186bd2a8da84ce2b8d6",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_quality_report.json",
+   "certified_sha256": "d922e34a89d9eeb5df9664319f0a0679254a4ff75a16eb5dcaee26f9f4e0beb3",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_sequence_gap_review.csv",
+   "certified_sha256": "d241d6cc842aa5be530fbb611f4d7a0eedf983c8a478410d7143a1a79ed5d320",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_table_checks.csv",
+   "certified_sha256": "b9baf073f7690eeaaf4835387aca09011f762b84c47747ac61ba62b06bd5aa78",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_table_rows.csv",
+   "certified_sha256": "571c2198262dedda56e0d272999530067767298421cfe7334e69233899a9102d",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_decision_review_sample.csv",
+   "certified_sha256": "70a924cf2c87e5ee3f692805166856f09ec293c2498f3fc3be257808ccad708e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_decision_review_sample_v2.csv",
+   "certified_sha256": "23d35ad1d5674262f04adfe5693962e5d90c6a292e127496c5d21d0b661c45e7",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_market_event_decisions.csv",
+   "certified_sha256": "fe8f5a9b993f939780be496934e1c010701e1753fbe13247ff7375efcff28712",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_market_event_quantities.csv",
+   "certified_sha256": "6167ff9c15df5c0ed7645460ad96c4390f198e74801e275657389ed66768112a",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_market_events.csv",
+   "certified_sha256": "0ccb42b46a771f92e6221775f9792e20b7f366499120ba694b59639716bd137b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_quality_report.json",
+   "certified_sha256": "772322c82bddf14150f3d2ab5dfa667b937b54ee235e482ec676266c8cba653e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s09_certified_rows.csv",
+   "certified_sha256": "e4a127be54d1b56e277ab54a496afad3ef81888bee90a71c49ce3bf86af0b024",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "load_opec_decisions_sqlserver.sql",
+   "certified_sha256": "4dbecfb6e67150f3485e8230e10e970428f21269d66a1aadfa322e10acda2dc3",
+   "in_git": false,
+   "working_tree_equal": true
+  },
+  {
+   "artifact": "eia_production_s08_loader.sql",
+   "certified_sha256": "9120fdd3bce8793e11af1a7cc366e2001b6088077cbf9a5cadbe84dd9485a89a",
+   "in_git": false,
+   "working_tree_equal": true
+  }
+ ]
+}

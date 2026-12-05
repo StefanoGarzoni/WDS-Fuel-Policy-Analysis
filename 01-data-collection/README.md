@@ -10,7 +10,7 @@ This branch organizes datasets by **research domain** and then by **source**. A 
 | [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 8 (8 S09; 8 post-S09 GR1 additive certificates) | Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
 | [Electric Mobility](electric-mobility/README.md) | 10 (10 S09; 10 post-S09 selected dispositions) | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
 | [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
-| [Events, News & Geopolitics](events-and-news/README.md) | 5 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
+| [Events, News & Geopolitics](events-and-news/README.md) | 5 (4 S09, post-S09 reviewed; 1 closed by D13) | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
 | **Total** | **43** | Each dataset has its own description and error register | |
 
 Current Category 3 recovery checkpoints are indexed in the [Electric Mobility recovery overview](electric-mobility/gap-recovery/README.md); additive certificates preserve earlier scopes without changing the dataset count.
@@ -129,7 +129,7 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 
 ## Global Database ER & SQL Table Inventory
 
-The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 43 primary dataset folders, plus 15 companion source identifiers (58 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
+The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 43 primary dataset folders, plus 17 companion source identifiers (60 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
 
 ## Category 1 closure — 2026-11-26
 
@@ -150,3 +150,5 @@ Eurostat electricity post-S09 closed (selected scope): 927,768 physical position
 ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly series. [Certificate](electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat Charging.
 
 **Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open before Category 4.
+
+**Category 5 post-S09 (2026-12-05):** P01 done for 4/4 certified datasets; P02–P05 automated recovery done (Normattiva, Cellar, MIMIT); owner declined the opec.org manual handoff (OPEC gaps stay documented limits). `gdelt-news` closed (D13). [Recovery workspace](events-and-news/gap-recovery/README.md). P06 SQL gates and P07 done: policy-timeline +57 events / 88 rates and eu-sanctions +7 by-reference provisions (migration 076) certified additively; official-press and opec-decisions post-S09 reviewed, no additions; migration 077 fixes the 069 view (PT-018). Category close: local build/backup/restore rehearsal only, GitHub-first retrieval pending push ([close report](events-and-news/gap-recovery/CATEGORY_CLOSE_20261205.md)).

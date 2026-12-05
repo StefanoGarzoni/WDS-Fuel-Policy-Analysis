@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **opec-decisions**
 
+**Post-S09 reviewed (2026-12-05):** no additions; `opec-decisions-S09-v1` unchanged and re-verified in SQL (P06). The owner declined the manual opec.org save (D24); OD-G1 to OD-G4 stay documented limits. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
+
 ## Source and purpose
 
 - **Official source:** [OPEC production decisions and communications](https://www.opec.org/)

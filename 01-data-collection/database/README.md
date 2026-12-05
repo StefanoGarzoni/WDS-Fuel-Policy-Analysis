@@ -9,7 +9,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | Artifact | Purpose |
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
-| [source_catalog.csv](source_catalog.csv) | Registry of 58 source identifiers (43 primary dataset folders and 15 companion source identifiers), dataset paths and table destinations |
+| [source_catalog.csv](source_catalog.csv) | Registry of 60 source identifiers (43 primary dataset folders and 17 companion source identifiers), dataset paths and table destinations |
 | [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
@@ -255,6 +255,8 @@ See the [log](../events-and-news/policy-timeline/processed/S07_SQL_RUN.log). `in
 
 **S09 (2026-12-04):** both runs were repeated for the certification, with the current eu-sanctions loader (307 / 466 / 310) as baseline; all checks pass and both logs are byte-identical to the rerun after D7. The source is certified as `policy-timeline-S09-v1` for 191 of 290 events and 287 of 421 rates; see the [certificate](../events-and-news/policy-timeline/CERTIFICATION.md). The other 99 events and 134 rates stay loaded but are excluded: Normattiva serves the current consolidated article, and for them that version starts after the act's entry into force, so the as-of objects would show later wording on the publication date ([PT-017](../events-and-news/policy-timeline/DISCREPANCIES.md)). The certified rows are listed in `processed/s09_certified_rows.csv`; no database column marks them. The database objects are unchanged (069 `60cd440e…c47`).
 
+**Post-S09 (2026-12-05):** companion source `EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY` (slug `policy-timeline-gap-recovery`) reuses 049 and 069 without new DDL for 94 additive events and 144 rate phrases (original article versions read on the Normattiva website, PT-017/PT-013). Loaded and verified in P06 (see the post-S09 section below); 57 events / 88 rates certified as `policy-timeline-S09-v1+post-s09-r1` ([post-S09 certificate](../events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md)). [Workspace](../events-and-news/policy-timeline/gap-recovery/README.md).
+
 ## EU energy-sanctions provisions and act regimes — DDL 070 (2026-12-04)
 
 [070](schema/070_sanction_energy_provisions.sql) adds two tables for `EVENTS_AND_NEWS__EU_SANCTIONS`. Both have foreign keys to the act event in 049; legal acts reuse `wds.policy_events` (049) without change.
@@ -310,6 +312,8 @@ Verified with `events-and-news/official-press/run_sql_validation.sh s08` in a di
 
 **S09 (2026-12-04):** both runs were repeated for the certification in fresh disposable containers; all checks pass (13/13 S07, 15/15 S08). The S07 run now applies all 72 migrations, because 072 exists since S08: its log differs from the S07-stage log only in the migration count and in the module-definition state row, which now also counts the 072 view. The S08 log is byte-identical. The source is certified as `official-press-S09-v1` for 1,769 of 1,799 items, 3 of 7 links and 1,769 adopted relevance rows; see the [certificate](../events-and-news/official-press/CERTIFICATION.md). The 30 items updated after publication (OP-015) and the `DD_20240612` link (OP-014) stay loaded but are excluded, listed in `processed/s09_certified_rows.csv`; 072 counts the 5 excluded fuel/energy items in 10 of its rows. The database objects are unchanged (071 `858d78d6…cc73e`, 072 `565e4d5d…fe84`).
 
+**Post-S09 P02-P05 (2026-12-05), not loaded:** companion source `EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY` (slug `official-press-gap-recovery`) reuses 071 without new DDL for 1 item published after the v1 listing read (relevance v2 `not_relevant`, no act link). P06 decision (2026-12-05): **not loaded** (not relevant; raw upload declined, D24); official-press post-S09 reviewed with no additions ([post-S09 certificate](../events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md)). [Workspace](../events-and-news/official-press/gap-recovery/README.md).
+
 ## OPEC releases, decisions and production tables — DDL 073 (2026-12-05)
 
 [073](schema/073_market_events.sql) (SHA-256 `190960e1…2b617b`) adds four tables and three as-of functions for `EVENTS_AND_NEWS__OPEC_DECISIONS`. It depends only on 001 and changes nothing there; `wds.policy_events` is not used. Number 073 was the next free one: it had been reserved for the local-emission-zones gap recovery, which wrote no DDL (see above). Decisions [D19](../events-and-news/S02_OPEC_TERMS_DECISION_20261204.md) (minimal attributed facts, OPEC files local only), [D21](../events-and-news/S06_OPEC_DECISIONS_20261205.md) (availability) and [D22](../events-and-news/S06_OPEC_DECISIONS_20261205.md).
@@ -340,3 +344,21 @@ Verified with `events-and-news/opec-decisions/run_sql_validation.sh s08` in a di
 D23 items 1 and 4 need no object: `wds.v_opec_decisions_monthly` (074) already counts first publications only and sums signed changes per printed unit. Verified with `events-and-news/opec-decisions/run_sql_validation.sh s08` in a disposable SQL Server 2022 (RTM-CU28) container on 2026-12-05: all 75 migrations, 074 and 075 a second time unchanged; 28/28 S08 checks (6 for 075: v2 = v1 + 64 `kbd` cells with value and unit as stored, excluded kinds absent, as-of equality at 689 boundaries, latest-known rule, EIA join and scale); all 796 v2 cells equal to values computed from the CSVs. See the [S08 log](../events-and-news/opec-decisions/processed/S08_SQL_RUN.log). `initialize_schema.py` was not rerun for 075. **The canonical sequence is now 001-075, contiguous.** No persistent deployment.
 
 **S09 · Analysis Ready (2026-12-05, human review approved by the owner 2026-12-05):** the S07 run was repeated (75 migrations, 14/14, ALL CHECKS PASSED) and the S08 run above is the regression run; certificate `opec-decisions-S09-v1` prepared for 240 releases, 142 decisions and 2,175 of 2,250 cells, with the 75 OD-013/OD-018 cells excluded ([certificate](../events-and-news/opec-decisions/CERTIFICATION.md)). Its human-review section is empty: the source is not yet S09 · Analysis Ready. Database objects unchanged by S09.
+
+## Category 5 post-S09 — DDL 076 and 077, P06 SQL gates (2026-12-05)
+
+Numbers 076 and 077 were the next free ones (001-075 contiguous, no collision); both `-text` in `schema/.gitattributes`.
+
+- [076](schema/076_sanction_provisions_by_reference.sql) (SHA-256 `946be031…5c7004`) adds `wds.sanction_energy_provisions_by_reference` and `wds.sanction_energy_provisions_by_reference_known_at(@as_of)` for the 7 EUS-005 rows of `EVENTS_AND_NEWS__EU_SANCTIONS` whose product terms come from the provision the act amends or renews (rule `by_reference_v1`, CK on `product_terms_basis`). Not 070: 070 keeps terms printed in the provision and the certified v1 loader asserts 466 rows. Changes no earlier object; 049 is only referenced by FK.
+- [077](schema/077_policy_timeline_monthly_view_act_key.sql) (SHA-256 `cb0cf860…bc5e20`) redefines `wds.v_policy_timeline_monthly_excise` (069) with an act key that is never negative (PT-018: the 069 expression raised Msg 537 in a cumulative database holding eu-sanctions codes). Same columns and, for policy-timeline codes, the same results (checked on all 740 MASE rows); no table, row or function changed; the 069 file is unchanged.
+
+P06 gates, each in a disposable SQL Server 2022 (RTM-CU28) 16.0.4325.4 container from the local image (no published port, removed afterwards), on a fresh database with Category 2 (16 loaders) and the certified Category 5 loaders as baseline:
+
+| Dataset | Run | Result |
+| --- | --- | --- |
+| policy-timeline | `events-and-news/gap-recovery/run_p06_sql.sh policy-timeline`, 77 migrations | companion loader 144 / 94 / 144, second pass 0; 16/16 checks; exact readback 94 + 144 rows; MASE join 740 rows; 6 negative checks; every other source unchanged; [log](../events-and-news/policy-timeline/gap-recovery/P06_SQL_RUN.log) |
+| eu-sanctions | `… run_p06_sql.sh eu-sanctions`, 77 migrations | 076 loader 7, second pass 0; 11/11 checks; exact readback; EUS-G6 join 1,228 rows in SQL; 5 negative checks; every other source unchanged; [log](../events-and-news/eu-sanctions/gap-recovery/P06_SQL_RUN.log) |
+| official-press | v1 `run_sql_validation.sh s08`, 76 migrations | bounded regression of the certified scope, ALL CHECKS PASSED; [log](../events-and-news/official-press/gap-recovery/P06_SQL_RUN.log) |
+| opec-decisions | v1 `run_sql_validation.sh s08`, 76 migrations | bounded regression of the certified scope, ALL CHECKS PASSED; [log](../events-and-news/opec-decisions/gap-recovery/P06_SQL_RUN.log) |
+
+Effect on a v1 validator: once the policy-timeline companion is loaded, `validate_policy_timeline_s07.sql` `no_act_urn_shared_with_another_source` returns FAIL (the companion shares v1 URNs by design); the post-S09 check `v1_no_act_urn_shared_except_with_gr_companion` replaces it. Category close (integrated build, backup, restore; local rehearsal only): [CATEGORY_CLOSE_20261205.md](../events-and-news/gap-recovery/CATEGORY_CLOSE_20261205.md). No persistent deployment.

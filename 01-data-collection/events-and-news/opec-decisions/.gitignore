@@ -7,3 +7,5 @@ load_opec_decisions_sqlserver.sql
 !processed/*.log
 # Generated S08 EIA partner loader (about 24 MB): rebuild with s08_opec_decisions.py eia-loader; SHA-256 in processed/S08_SQL_RUN.log.
 eia_production_s08_loader.sql
+# The P06 SQL run log (post-S09) is evidence; the root .gitignore excludes *.log.
+!gap-recovery/*.log
