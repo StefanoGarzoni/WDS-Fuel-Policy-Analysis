@@ -1,0 +1,79 @@
+{
+  "event_date_rule_v1_by_series": {
+    "conference_meeting": 48,
+    "conference_resolutions": 7,
+    "jmmc": 24,
+    "onomm": 24,
+    "voluntary_group": 6
+  },
+  "event_date_rule_v1_dates": 109,
+  "flagged_cells": {
+    "OD-013 excluded from certification": 3
+  },
+  "headline_differs_from_listing_title": 0,
+  "listing_cards_raw": 611,
+  "listing_items": 611,
+  "listing_items_without_date": [
+    "https://opec.org/pr-detail/496-algiers-algeria.html"
+  ],
+  "published_date_check": {
+    "agree": 240
+  },
+  "published_years": "2002-03-15..2026-11-29",
+  "releases": 240,
+  "releases_with_quantity_mentions": 121,
+  "sample_cells": 434,
+  "sample_tables": [
+    "277-05-jan-2021",
+    "11-02-jun-2024",
+    "519-20-march-2025",
+    "579-02-november-2025",
+    "597-5-april-2026"
+  ],
+  "selected_in_listing": 240,
+  "seq_conference_missing": 4,
+  "seq_conference_range": "119-189",
+  "seq_jmmc_missing": 38,
+  "seq_jmmc_range": "1-68",
+  "seq_onomm_missing": 2,
+  "seq_onomm_range": "2-42",
+  "series": {
+    "compensation_plans": 13,
+    "conference_meeting": 69,
+    "conference_resolutions": 21,
+    "doc_charter": 12,
+    "jmmc": 47,
+    "onomm": 52,
+    "voluntary_group": 26
+  },
+  "table_cells": 2250,
+  "table_cells_by_reading": {
+    "html_cells": 121,
+    "pdf_words": 426,
+    "pdf_words_paired_by_order": 92,
+    "transcribed_from_image": 1611
+  },
+  "tables_by_format": {
+    "html": 15,
+    "image": 40,
+    "pdf": 17,
+    "pdf_no_text_table": 1
+  },
+  "tables_by_role": {
+    "compensation_schedule": 13,
+    "not_a_table (cover illustration: Declaration of Cooperation, 10 December 2016)": 1,
+    "not_a_table (photo of a meeting room)": 1,
+    "other (e.g. delegation list)": 10,
+    "production": 22,
+    "production_increments_and_levels": 9,
+    "production_levels": 13,
+    "production_schedule": 4
+  },
+  "tables_by_unit": {
+    "b/d (printed)": 3,
+    "kbd (printed)": 20,
+    "t/b (printed)": 1,
+    "tb/d (inferred)": 30,
+    "tb/d (printed)": 7
+  }
+}

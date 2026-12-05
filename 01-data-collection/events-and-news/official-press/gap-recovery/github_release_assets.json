@@ -1,0 +1,17 @@
+{
+  "release_tag": "official-press-raw-post-s09-20261205",
+  "decision": "D14",
+  "assets": [
+    {
+      "asset_name": "official-press_raw_20261205T120526Z.tar.gz",
+      "release_tag": "official-press-raw-post-s09-20261205",
+      "source_folder": "raw/20261205T120526Z",
+      "files": 4,
+      "bytes": 72405,
+      "sha256": "f35b24d0395d067fe3c28c8485d58af6b16c8c348a91ed8a52b57466a86ba064",
+      "asset_id": null,
+      "status": "declined",
+      "status_decision": "D24"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+snapshot_file,url,kind,linked_from,retrieved_at_utc,http_status,sha256,bytes,content_type,status
+20261205T120526Z/0001_robots.txt,https://www.mimit.gov.it/robots.txt,robots,,2026-12-05T12:05:26Z,200,6c8019e43925c81f15b7549567b0af79d8efc8bd4d3f7d16924ec057fdd8f5d9,927,text/plain,ok
+20261205T120526Z/0002_note_legal_notice.html,https://www.mimit.gov.it/it/note,terms,,2026-12-05T12:05:27Z,200,9c4f81bbbb7f06be0bbfaf691c7137a8a12a5488f36c12cf1e34a17a85d7bcfe,77757,text/html; charset=utf-8,ok
+20261205T120526Z/0003_listing_p001.html,https://www.mimit.gov.it/it/notizie-stampa,listing,,2026-12-05T12:05:28Z,200,d21f227a6191a5c6912cd46b980d2ec5e99df9356d8702b50a3d3414665517a8,166540,text/html; charset=utf-8,ok
+20261205T120526Z/0004_item_5g_il_mimit_aggiudica_i_lotti_delle_frequenze_nella_banda_26_ghz_bassa.html,https://www.mimit.gov.it/it/notizie-stampa/5g-il-mimit-aggiudica-i-lotti-delle-frequenze-nella-banda-26-ghz-bassa,item,https://www.mimit.gov.it/it/notizie-stampa,2026-12-05T12:05:30Z,200,761b4af195939baef0a75794f54ba318992f7280b3a0e471c4ee11e5194423f7,154592,text/html; charset=utf-8,ok
+,https://www.mimit.gov.it/images/stories/normativa/Tabella_aggiudicazione.pdf,attachment_link,https://www.mimit.gov.it/it/notizie-stampa/5g-il-mimit-aggiudica-i-lotti-delle-frequenze-nella-banda-26-ghz-bassa,,,,,,not downloaded (S01 exclusion)

@@ -1,0 +1,591 @@
+{
+ "dataset": "opec-decisions",
+ "source_id": "EVENTS_AND_NEWS__OPEC_DECISIONS",
+ "stage": "S06",
+ "rules": {
+  "releases_and_tables": "normalization_rules_v1",
+  "decisions": "normalization_rules_v2"
+ },
+ "decisions": {
+  "D19": "no full text; statement_text at most one clause",
+  "D20": "units, rounding, event_date_rule_v1, OD-013",
+  "D21": "available_from_date = published_date + 1 day (Europe/Rome)",
+  "D22": "item 1 (OD-020): decision extraction revised (normalization_rules_v2), new owner review sample; decisions certifiable only when the owner's review of the v2 sample accepts them (all 30 'OK' on 2026-12-05)"
+ },
+ "RESULT": "PASS",
+ "checks": [
+  {
+   "id": "C01",
+   "check": "natural keys unique",
+   "result": "PASS",
+   "detail": {
+    "duplicate_keys": {
+     "events": 0,
+     "quantities": 0,
+     "decisions": 0
+    }
+   }
+  },
+  {
+   "id": "C02",
+   "check": "every quantity row is one S04 cell (same order, label, header, value text, unit, reading, file SHA-256)",
+   "result": "PASS",
+   "detail": {
+    "quantities": 2250,
+    "s04_cells": 2250,
+    "mismatches": []
+   }
+  },
+  {
+   "id": "C03",
+   "check": "every event row is a manifest release page with the same SHA-256 (re-hashed on read)",
+   "result": "PASS",
+   "detail": {
+    "events": 240,
+    "s04_releases": 240
+   }
+  },
+  {
+   "id": "C04",
+   "check": "dates valid; available_from_date = published_date + 1 day (D21); event_date <= published_date; periods start <= end",
+   "result": "PASS",
+   "detail": {
+    "bad_events": [],
+    "bad_periods": [],
+    "bad_effective": []
+   }
+  },
+  {
+   "id": "C05",
+   "check": "event_date only by event_date_rule_v1 (recomputed from the intro for every release)",
+   "result": "PASS",
+   "detail": {
+    "event_dates": 109,
+    "differs_from_recompute": []
+   }
+  },
+  {
+   "id": "C06",
+   "check": "value_numeric round-trips to value_text (separators, footnote marks, zero-width spaces ignored)",
+   "result": "PASS",
+   "detail": {
+    "numeric": 2235,
+    "non_numeric_as_printed": {
+     "na.": 1,
+     "-": 14
+    },
+    "failures": []
+   }
+  },
+  {
+   "id": "C07",
+   "check": "units only printed or inferred tb/d (D20 item 4), equal to the table unit; nothing converted",
+   "result": "PASS",
+   "detail": {
+    "cells_by_unit": {
+     "b/d (printed)": 77,
+     "tb/d (printed)": 378,
+     "t/b (printed)": 33,
+     "tb/d (inferred)": 1484,
+     "kbd (printed)": 278
+    },
+    "bad": []
+   }
+  },
+  {
+   "id": "C08",
+   "check": "stated totals and identities re-run on value_numeric give the S05 result for every table (D20 item 3 tolerance)",
+   "result": "PASS",
+   "detail": {
+    "tables": 61,
+    "s05_tables": 61,
+    "differs": [],
+    "sum_status": {
+     "passed with rounding (OD-014)": 24,
+     "passed": 22,
+     "no arithmetic check available": 15
+    }
+   }
+  },
+  {
+   "id": "C09",
+   "check": "every row label and column header mapped by normalization_rules_v1.json (or explicitly 'other'); measures in the list",
+   "result": "PASS",
+   "detail": {
+    "unmapped_row_labels": [],
+    "unmapped_headers": [],
+    "headers_measure_other": [
+     "Cumulative over-production Jan. 2024 to June 2024 (tb/d)",
+     "Cumulative over-production Jan. 2024 to March 2024 (tb/d)",
+     "Cumulative overproduction Jan. 2024 thru July 2024 (tb/d)"
+    ],
+    "measures": {
+     "quota": 22,
+     "increase": 88,
+     "production_level": 611,
+     "decrease": 55,
+     "reference_production": 104,
+     "adjustment": 80,
+     "voluntary_adjustment": 47,
+     "required_production": 645,
+     "other": 7,
+     "compensation": 591
+    },
+    "entity_types": {
+     "country": 2049,
+     "group": 201
+    },
+    "country_codes": 26,
+    "groups": {
+     "TABLE_TOTAL": 114,
+     "OPEC": 5,
+     "NON_OPEC_10": 3,
+     "OPEC_PLUS": 29,
+     "OPEC_10": 24,
+     "NON_OPEC": 26
+    },
+    "periods_by_rule": {
+     "none": 592,
+     "effective_day": 22,
+     "effective_month": 34,
+     "up_to_end_of": 23,
+     "month_year": 462,
+     "month_year_range": 7,
+     "year_month_range": 48,
+     "year_month": 472,
+     "year_only": 22,
+     "mon_yy": 546,
+     "years_span": 22
+    },
+    "headers_without_period": [
+     "Adjustment",
+     "Compensation Plan *April",
+     "Compensation Plan Aug.",
+     "Compensation Plan Dec.",
+     "Compensation Plan July",
+     "Compensation Plan June",
+     "Compensation Plan May",
+     "Compensation Plan Nov.",
+     "Compensation Plan Oct.",
+     "Compensation Plan Sept.",
+     "Current quota (b/d)",
+     "Decrease",
+     "Decrease (b/d)",
+     "Feb 7.125 Adjustment",
+     "Feb 7.125 Req. Production",
+     "Increase (b/d)",
+     "Jan 7.2 Adjustment",
+     "Jan 7.2 Req. Production",
+     "March 7.05 Adjustment",
+     "March 7.05 Req. Production",
+     "New Production",
+     "Old production",
+     "Production Increments (kbd)",
+     "Production(tb/d)",
+     "Proposed quota distribution* (b/d)",
+     "Ref Production",
+     "Reference Production level",
+     "Reference Production*",
+     "Required Production (kbd)",
+     "Required Production Level as per 37th ONOMM",
+     "Required Production Level as per 37th ONOMM (1)",
+     "Required Production Level as per 38th ONOMM (1)",
+     "Total",
+     "Total decrease (b/d)",
+     "Voluntary Adjustment",
+     "Voluntary Production",
+     "Voluntary Production Level"
+    ]
+   }
+  },
+  {
+   "id": "C10",
+   "check": "certifiable = 0 exactly on flagged cells (OD-013 row, the 6 OD-018 tables); a decision is certifiable exactly when the owner's v2 sample review accepts it (OD-020)",
+   "result": "PASS",
+   "detail": {
+    "certifiable": 2175,
+    "restricted": 75,
+    "flags": {
+     "OD-013 excluded from certification": 3,
+     "OD-018 restricted: transcription without independent check": 72
+    },
+    "decisions_certifiable": 142,
+    "decisions_by_owner_review": {
+     "accepted_by_sample": 112,
+     "sample_checked_ok": 30
+    },
+    "decisions_bad": []
+   }
+  },
+  {
+   "id": "C11",
+   "check": "decision statements are verbatim substrings of the release text, contain their quantity, at most one 240-character clause (D19)",
+   "result": "PASS",
+   "detail": {
+    "statements": 142,
+    "releases_with_statements": 114,
+    "by_type": {
+     "maintain": 33,
+     "level": 8,
+     "increase": 26,
+     "decrease": 17,
+     "reaffirmation": 22,
+     "extension": 16,
+     "adjustment": 11,
+     "compensation": 9
+    },
+    "by_unit_text": {
+     "": 52,
+     "mb/d": 52,
+     "b/d": 3,
+     "million barrels per day": 9,
+     "million barrels a day": 2,
+     "barrels a day": 1,
+     "tb/d": 2,
+     "thousand b/d": 2,
+     "thousand barrels per day": 18,
+     "mbd": 1
+    },
+    "with_effective_from": 51,
+    "bad": []
+   }
+  },
+  {
+   "id": "C12",
+   "check": "corrections: only exact-key entries with an issue ID; none expected",
+   "result": "PASS",
+   "detail": {
+    "applied": 0
+   }
+  },
+  {
+   "id": "C13",
+   "check": "attribution 'Source: OPEC. © OPEC' and source_id on every row",
+   "result": "PASS",
+   "detail": {
+    "rows": 2632
+   }
+  },
+  {
+   "id": "C14",
+   "check": "decisions by normalization_rules_v2: types in the v2 vocabulary; decision_index 1..n per release; effective_from only when the phrase prints its year (OD-021); every per-day quantity of the texts is either a decision quantity or counted by reason",
+   "result": "PASS",
+   "detail": {
+    "by_type": {
+     "adjustment": 11,
+     "compensation": 9,
+     "decrease": 17,
+     "extension": 16,
+     "increase": 26,
+     "level": 8,
+     "maintain": 33,
+     "reaffirmation": 22
+    },
+    "with_quantity": 90,
+    "without_quantity": 52,
+    "with_effective_phrase": 55,
+    "with_effective_from": 51,
+    "bad_effective": [],
+    "bad_index": []
+   }
+  },
+  {
+   "id": "C15",
+   "check": "v2 review sample: 30 rows equal to their decision rows (statement, type, quantity, unit, effective phrase and date); once owner_check is filled in, the file is the reviewed one (SHA-256 pinned); v1 sample unchanged (history)",
+   "result": "PASS",
+   "detail": {
+    "rows": 30,
+    "by_stratum": {
+     "2002-2008 decrease": 2,
+     "2002-2008 increase": 2,
+     "2002-2008 level": 1,
+     "2002-2008 maintain": 1,
+     "2002-2008 reaffirmation": 1,
+     "2009-2016 decrease": 1,
+     "2009-2016 level": 1,
+     "2009-2016 maintain": 1,
+     "2017-2020 adjustment": 1,
+     "2017-2020 compensation": 1,
+     "2017-2020 decrease": 1,
+     "2017-2020 extension": 1,
+     "2021-2024 adjustment": 1,
+     "2021-2024 compensation": 1,
+     "2021-2024 decrease": 1,
+     "2021-2024 extension": 1,
+     "2021-2024 increase": 1,
+     "2021-2024 level": 1,
+     "2021-2024 maintain": 1,
+     "2021-2024 reaffirmation": 1,
+     "2025-2026 compensation": 1,
+     "2025-2026 increase": 1,
+     "2025-2026 maintain": 1,
+     "2025-2026 reaffirmation": 1,
+     "borderline": 4
+    },
+    "not_in_decisions": [],
+    "owner_check": {
+     "OK": 30
+    },
+    "owner_review_status": "accepted",
+    "v2_sample_sha256": "23d35ad1d5674262f04adfe5693962e5d90c6a292e127496c5d21d0b661c45e7",
+    "v1_sample_sha256": "70a924cf2c87e5ee3f692805166856f09ec293c2498f3fc3be257808ccad708e"
+   }
+  }
+ ],
+ "coverage": {
+  "events_by_year": {
+   "2002": 6,
+   "2003": 10,
+   "2004": 8,
+   "2005": 8,
+   "2006": 9,
+   "2007": 6,
+   "2008": 8,
+   "2009": 5,
+   "2010": 4,
+   "2011": 1,
+   "2012": 2,
+   "2013": 2,
+   "2014": 2,
+   "2015": 2,
+   "2016": 4,
+   "2017": 17,
+   "2018": 12,
+   "2019": 9,
+   "2020": 17,
+   "2021": 17,
+   "2022": 15,
+   "2023": 9,
+   "2024": 19,
+   "2025": 24,
+   "2026": 24
+  },
+  "events_by_series": {
+   "compensation_plans": 13,
+   "conference_meeting": 69,
+   "conference_resolutions": 21,
+   "doc_charter": 12,
+   "jmmc": 47,
+   "onomm": 52,
+   "voluntary_group": 26
+  },
+  "events_with_event_date": 109,
+  "events_by_meeting_body": {
+   "conference": 90,
+   "onomm": 52,
+   "jmmc": 47,
+   "other": 51
+  },
+  "quantities_by_year": {
+   "2003": 44,
+   "2004": 33,
+   "2006": 44,
+   "2016": 33,
+   "2019": 72,
+   "2021": 276,
+   "2022": 276,
+   "2024": 545,
+   "2025": 678,
+   "2026": 249
+  },
+  "quantities_by_reading": {
+   "html_cells": 121,
+   "pdf_words": 426,
+   "transcribed_from_image": 1611,
+   "pdf_words_paired_by_order": 92
+  },
+  "quantity_tables": 61,
+  "decisions_by_year": {
+   "2002": 3,
+   "2003": 7,
+   "2004": 7,
+   "2005": 4,
+   "2006": 5,
+   "2007": 3,
+   "2008": 4,
+   "2009": 3,
+   "2010": 3,
+   "2011": 1,
+   "2012": 2,
+   "2013": 2,
+   "2014": 2,
+   "2015": 1,
+   "2016": 3,
+   "2017": 4,
+   "2018": 2,
+   "2019": 4,
+   "2020": 9,
+   "2021": 15,
+   "2022": 15,
+   "2023": 6,
+   "2024": 11,
+   "2025": 14,
+   "2026": 12
+  },
+  "decisions_by_series": {
+   "conference_meeting": 56,
+   "jmmc": 4,
+   "onomm": 51,
+   "voluntary_group": 31
+  },
+  "certifiable_quantities": 2175,
+  "restricted_quantities": 75,
+  "restricted_by_flag": {
+   "OD-013 excluded from certification": 3,
+   "OD-018 restricted: transcription without independent check": 72
+  },
+  "decisions_certifiable": 142,
+  "decisions_pending_owner_review": 0
+ },
+ "decisions_v2": {
+  "rows": 142,
+  "releases": 114,
+  "by_type": {
+   "adjustment": 11,
+   "compensation": 9,
+   "decrease": 17,
+   "extension": 16,
+   "increase": 26,
+   "level": 8,
+   "maintain": 33,
+   "reaffirmation": 22
+  },
+  "by_year": {
+   "2002": 3,
+   "2003": 7,
+   "2004": 7,
+   "2005": 4,
+   "2006": 5,
+   "2007": 3,
+   "2008": 4,
+   "2009": 3,
+   "2010": 3,
+   "2011": 1,
+   "2012": 2,
+   "2013": 2,
+   "2014": 2,
+   "2015": 1,
+   "2016": 3,
+   "2017": 4,
+   "2018": 2,
+   "2019": 4,
+   "2020": 9,
+   "2021": 15,
+   "2022": 15,
+   "2023": 6,
+   "2024": 11,
+   "2025": 14,
+   "2026": 12
+  },
+  "by_year_band_and_type": {
+   "2002-2008": {
+    "decrease": 8,
+    "increase": 7,
+    "level": 3,
+    "maintain": 14,
+    "reaffirmation": 1
+   },
+   "2009-2016": {
+    "decrease": 1,
+    "level": 2,
+    "maintain": 14
+   },
+   "2017-2020": {
+    "adjustment": 9,
+    "compensation": 1,
+    "decrease": 2,
+    "extension": 7
+   },
+   "2021-2024": {
+    "adjustment": 2,
+    "compensation": 7,
+    "decrease": 6,
+    "extension": 9,
+    "increase": 5,
+    "level": 3,
+    "maintain": 1,
+    "reaffirmation": 14
+   },
+   "2025-2026": {
+    "compensation": 1,
+    "increase": 14,
+    "maintain": 4,
+    "reaffirmation": 7
+   }
+  },
+  "excluded_candidate_clauses_by_reason": {
+   "conformity_or_monitoring": 178,
+   "no_production_object": 141,
+   "meeting_schedule": 73,
+   "history_recap": 42,
+   "price_or_intent": 18,
+   "recommendation": 8,
+   "market_outlook": 3,
+   "table_or_caption_text": 1
+  },
+  "quantity_mentions_by_outcome": {
+   "decision_quantity": 90,
+   "no_decision_verb": 65,
+   "detail_of_kept_decision": 36,
+   "market_outlook": 32,
+   "history_recap": 25,
+   "other_quantity_in_kept_statement": 15,
+   "conformity_or_monitoring": 10,
+   "recommendation": 3,
+   "table_or_caption_text": 2
+  },
+  "quantity_mentions_total": 278,
+  "borderline_rows": {
+   "clause longer than 240 characters: statement cut": 1,
+   "direction of the adjustment not stated": 11,
+   "effective phrase without a year: date left empty": 3,
+   "reaffirmation carrying a quantity (new decision or recall?)": 13
+  },
+  "v1_for_comparison": {
+   "rule": "normalization_rules_v1",
+   "rows": 273,
+   "by_type": {
+    "compensation": 2,
+    "cut": 31,
+    "extension": 11,
+    "increase": 31,
+    "other": 198
+   },
+   "unit": "one row per quantity mention (v1); one row per decision clause (v2)"
+  },
+  "certifiable": 142,
+  "owner_review": {
+   "accepted_by_sample": 112,
+   "sample_checked_ok": 30
+  }
+ },
+ "input_sha256": {
+  "s04_releases.csv": "deef2a2773a254cb570c98d835095ef7bfbc31df6ee7451c1fc834df94cf924a",
+  "s04_tables.csv": "4e5f5f65603eca57ac8b1b06401bee9a324dcbdfcadb952ac354643068d26cc5",
+  "s04_table_cells.csv": "baa89fba54791ab653e1c62e46d7b0ae66610e55c7f4ceb6c075c824fa0d61b7",
+  "s05_table_checks.csv": "b9baf073f7690eeaaf4835387aca09011f762b84c47747ac61ba62b06bd5aa78",
+  "normalization_rules_v1.json": "d5bfe66ef3695e6895cb188c5220350fb18ce644072e1ab0b3e18983c602ef2f",
+  "normalization_rules_v2.json": "aa7636babad6e4b68aa15ccbe8fad3dc1a8a3efde76bfc1401b8530873d2dad9",
+  "corrections.json": "a247ac67e54011dfc8bd7ba4f3fbf6df5342a1dfead19401121aa011d7516a17",
+  "IMAGE_TRANSCRIPTIONS_20261205.csv": "2dc5ec6f11288fbdf5b0e9afd7d963eb12e78df4d337f02ed77672cf3f3a9300"
+ },
+ "outputs": {
+  "s06_market_events.csv": {
+   "rows": 240,
+   "sha256": "0ccb42b46a771f92e6221775f9792e20b7f366499120ba694b59639716bd137b"
+  },
+  "s06_market_event_quantities.csv": {
+   "rows": 2250,
+   "sha256": "6167ff9c15df5c0ed7645460ad96c4390f198e74801e275657389ed66768112a"
+  },
+  "s06_market_event_decisions.csv": {
+   "rows": 142,
+   "sha256": "fe8f5a9b993f939780be496934e1c010701e1753fbe13247ff7375efcff28712"
+  }
+ },
+ "review_sample": {
+  "s06_decision_review_sample_v2.csv": "kept (owner_check filled in, sha256 23d35ad1d5674262f04adfe5693962e5d90c6a292e127496c5d21d0b661c45e7), owner review accepted",
+  "s06_decision_review_sample.csv": "v1 sample kept unchanged as history, sha256 70a924cf2c87e5ee3f692805166856f09ec293c2498f3fc3be257808ccad708e, not reviewed"
+ },
+ "attribution": "Source: OPEC. © OPEC (Organization of the Petroleum Exporting Countries)"
+}

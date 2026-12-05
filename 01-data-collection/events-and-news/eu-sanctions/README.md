@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **eu-sanctions**
 
+**Post-S09 reviewed (2026-12-05):** version `eu-sanctions-S09-v1+post-s09-r1` adds 7 by-reference crude-oil provision rows (EUS-005) in `wds.sanction_energy_provisions_by_reference` (migration 076) and the EUS-G6 refined-product join (1,228 rows), verified in SQL (P06); `eu-sanctions-S09-v1` unchanged. [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
+
 ## Source and purpose
 
 - **Official source:** Publications Office of the EU, EUR-Lex / Cellar (authentic OJ acts), e.g. [Reg. (EU) No 833/2014](https://eur-lex.europa.eu/eli/reg/2014/833/oj/eng). The Council sanctions timeline (catalogued earlier) is not used: HTTP 403, see S02 below.

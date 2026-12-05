@@ -1,0 +1,140 @@
+event_code,kind,new_event,in_force_from,decision,pt017_test,v1_decision,source_snapshot_sha256
+IT:007G0264:1.1:p1,segment_current,no,2026-08-26,no_fuel_term,fail: text version from 2026-08-26 > 2008-01-12,no_fuel_term,e45c48c6b95b72f5111e3e72c9455871ba1cd09d7ac850005e5fcb49be61b9d0
+IT:007G0264:1.1:p2,segment_current,yes,2026-08-26,in_scope,fail: text version from 2026-08-26 > 2008-01-12,no_fuel_term,7cd7aeb14b041e8b96a3db095a4f0adc8c6793f562d15307c16362b7e79459d9
+IT:007G0264:1.1:p3,segment_current,yes,2026-08-26,in_scope,fail: text version from 2026-08-26 > 2008-01-12,no_fuel_term,a4dc58f28b2a0ef8cfc7abaf19c10879b748e4b59be2fa4b5fe91672903e3ff6
+IT:007G0264:1.1:p4,segment_current,no,2026-08-26,no_excise_or_display_term,fail: text version from 2026-08-26 > 2008-01-12,no_fuel_term,e2e9cce1a4870e857b7abbba7e3b934d05f4ada53bbb49cad0792c96e6259b70
+IT:007G0264:2.1:p1,segment_current,no,2026-05-10,no_fuel_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,cf26a6f3c10278529d45617f85cdee641c2fac9dab6e5baffb9ab3ae18c17392
+IT:007G0264:2.1:p2,segment_current,no,2026-05-10,no_excise_or_display_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,6b132dd3e547422f899ded796a0682646d13a7b04231898fb2254c362a2d8fb4
+IT:007G0264:2.1:p3,segment_current,no,2026-05-10,no_fuel_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,a459cad3c187a95f14a6047a7b97f1ed6ff4d5fa07536824186ea02908380141
+IT:007G0264:2.1:p4,segment_current,no,2026-05-10,no_excise_or_display_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,25e911d96d042d62faa04d633d08e0e0052369c19994faafa7e97b6093966602
+IT:007G0264:2.1:p5,segment_current,no,2026-05-10,no_fuel_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,9e0696651631cfe16640d63518736482479246c6dc17f01df326021bb4d691ad
+IT:007G0264:2.1:p6,segment_current,no,2026-05-10,no_excise_or_display_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,a2b659e278ae97ebc10a905a4647daf0eb7504ff9e80e714db5c30b3dd36a947
+IT:007G0264:2.1:p7,segment_current,no,2026-05-10,no_fuel_term,fail: text version from 2026-05-10 > 2008-01-12,no_fuel_term,abe1a432d4c4cb0436bf982b6c1b70ffc437c44afa6ac65082882ddba4a67785
+IT:13G00189:1.1,lead_act_current,no,2014-02-22,no_excise_or_display_term,fail: text version from 2014-02-22 > 2013-12-24,,fae9fae689d22bfca52ee5a96b76d6a6235369923c4c06da94424060366c410c
+IT:13G00189:10.1,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,d56dc1dcf28a51ef4b3ba3cace31e2dbd7f2acb7cd9e43988aebdf513c600cec
+IT:13G00189:11.1,lead_act_current,no,2020-08-15,no_fuel_term,fail: text version from 2020-08-15 > 2013-12-24,,40a0fac565001f2b28d0c0b0515725668eef5dcd1596501bc1ac67df6a2c24e4
+IT:13G00189:12.1,lead_act_current,no,2022-07-16,no_fuel_term,fail: text version from 2022-07-16 > 2013-12-24,,b1a0bbd925b6c0c7115e0fdaf4f762c7d03b692f891112b5e68d423f5003c0ca
+IT:13G00189:13.1,lead_act_current,no,2023-10-10,no_fuel_term,fail: text version from 2023-10-10 > 2013-12-24,,3a21d1c1f137bf71a5692036b1d26701515bdcb524d8e25bbd41b70d4a6e8443
+IT:13G00189:13.2,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,8fd53910ea3a3ced26955c4c63d2ecba0cd765bd947e7625f48b228886de8b75
+IT:13G00189:14.1,lead_act_current,no,2024-05-01,no_fuel_term,fail: text version from 2024-05-01 > 2013-12-24,,8b4b998dc6ad82639deea7d47a7732a2058b84ebec336cf3a70e0401741fbdc2
+IT:13G00189:15.1,lead_act_current,no,2013-12-24,no_fuel_term,pass,,218c32752384e1f4fa7c7bfc37ece7210d988450f31c49059d6ba180a83b01fb
+IT:13G00189:2.1,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,e74531437abe321912b4da904de35071d8158242dfc139cb72bcea0599977527
+IT:13G00189:3.1,lead_act_current,no,2020-01-01,no_fuel_term,fail: text version from 2020-01-01 > 2013-12-24,,64f9afdb92543b24b74e96bfe566761f219b024c977721922b0ab421c4b0e5b5
+IT:13G00189:4.1,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,30125391d8ed0f526aec54df0bf38de4eb9916a34e2adbac43a736a5937b725c
+IT:13G00189:4.2,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,99984793967174d634bb2ffcd4e88db0bc378f290a1965fab6e4ccce05d53aa0
+IT:13G00189:4.3,lead_act_current,no,2024-12-17,no_fuel_term,fail: text version from 2024-12-17 > 2013-12-24,,c0279706c0c6f964e4b469edf1217023b0f4a839b94b44ee5de5d0653a82fe6d
+IT:13G00189:5.1,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,6a4282002ade53b8cb809aa5fe105b8de82dd12cd501561c73d35657f0b5c049
+IT:13G00189:6.1,lead_act_current,no,2015-01-01,no_fuel_term,fail: text version from 2015-01-01 > 2013-12-24,,464bd07a6dd40a35e6f63d9c0c188942278148cec36678be0d8ed02192d263bd
+IT:13G00189:7.1,lead_act_current,no,2013-12-24,no_fuel_term,pass,,f0de84441caf7d58e4cd93f500289d97a22b70053983682c3ec82ee17fbd0127
+IT:13G00189:8.1,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,8d6f8567af7b703e7d4a717954544ac287ebd33330b372a0c21aae78a1a3ab4c
+IT:13G00189:9.1,lead_act_current,no,2014-02-22,no_fuel_term,fail: text version from 2014-02-22 > 2013-12-24,,2c4b564d9417e754f5b500c83f96fe4aa53648bb6eeb074c55421454ecb4838b
+IT:14G00203:1.1:p1,segment_current,no,2026-08-12,no_fuel_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,61d9e718163428f7a29209225e064c8cc8e6bcd99e6530002013c25507fb2bf1
+IT:14G00203:1.1:p2,segment_current,no,2026-08-12,no_fuel_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,a1f26f04edc25f0bb70b6e1dd2d2b34c07cb75708ac080360c34f5e14db8e092
+IT:14G00203:1.1:p3,segment_current,no,2026-08-12,no_excise_or_display_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,e9c4ca533b8f0e4d0dde6268c8945533ab1820600193e262f458f38cbf3b5482
+IT:14G00203:1.1:p4,segment_current,yes,2026-08-12,in_scope_category2_act,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,6451e50f68c2733f3ba13bcbf1e26d8da0d526d925f0dd6fc2708659213a91d4
+IT:14G00203:1.1:p5,segment_current,no,2026-08-12,no_fuel_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,b7712d1a6b1cde7e4e2f434bf49e29b6a6d747dacb838258e7ec1f2f168b866b
+IT:14G00203:1.1:p6,segment_current,no,2026-08-12,no_fuel_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,4b89a5e1d2fc824a807cb953a069b9bd4d1bef257be6ce47aaedf409b72423d3
+IT:14G00203:1.1:p7,segment_current,no,2026-08-12,no_fuel_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,524b7cc188602ec6809e3fbc4106f762da0f2a4e1c3be7274dd598a2b8423341
+IT:14G00203:1.1:p8,segment_current,no,2026-08-12,no_fuel_term,fail: text version from 2026-08-12 > 2015-01-13,no_fuel_term,2abf897667b8e89dcbd412e51200558b2d040a2470f808375f3c215e717e254a
+IT:000G0325:2.1:v1,original_version,yes,2000-10-03,in_scope,pass,text_version_after_entry_into_force,3da17b124317ffd72f6401175f138275431803666c7cbc25294600b8bd6a2526
+IT:000G0325:5.1:v1,original_version,yes,2000-10-03,in_scope,pass,text_version_after_entry_into_force,a02d96b1d72bf23d665a0bdacc6d2af2c8df4238a1667d1258a6e5cb223cc6f8
+IT:000G0428:6.1:v1,original_version,yes,2000-12-31,in_scope,pass,text_version_after_publication_plus_15_days,b7b8baaef6c86cbb9bc5dd9c04989c5666f93f678328b4804c2e8a702b64325d
+IT:001G0203:1.1:v1,original_version,yes,2001-06-26,in_scope,fail: text version from 2001-06-26 > 2001-05-12,text_version_after_publication_plus_15_days,22f22529e2f0b3cf79bd8c982f683edb33d4303e872700a00cca9e1d7b37b3cd
+IT:001G0203:22.1:v1,original_version,yes,2001-06-26,in_scope,fail: text version from 2001-06-26 > 2001-05-12,text_version_after_publication_plus_15_days,322f5afbc723bd2db4d51b3bba7ceed2b5f59afad0f7133f120ce3241840208a
+IT:001G0203:23.1:v1,original_version,yes,2001-06-26,in_scope,fail: text version from 2001-06-26 > 2001-05-12,text_version_after_publication_plus_15_days,faa667cca441b91565520ed57b669a4d95574fc4612ce7eca697e6da34818eb7
+IT:001G0203:9.1:v1,original_version,yes,2001-06-26,in_scope,fail: text version from 2001-06-26 > 2001-05-12,text_version_after_publication_plus_15_days,5dd685d7c607629a836aea569cb95caecd1d14085699e2abac85b0b2b212cd76
+IT:001G0315:1.1:v1,original_version,yes,2001-07-01,in_scope,pass,text_version_after_entry_into_force,9586ed501ef28ae47b9403383143bd61fe0ec040687c2690e1e7f980723891ef
+IT:001G0415:4.1:v1,original_version,yes,2001-10-01,in_scope,pass,text_version_after_entry_into_force,b840a688363a167b409061fae6ae93ad36cb02c59a3ab97b1c70c3095464a2c1
+IT:001G0415:8.2:v1,original_version,yes,2001-12-01,in_scope,fail: text version from 2001-12-01 > 2001-10-01,text_version_after_entry_into_force,e2d42bc44c1313386fb3969ff46bde6a56fc6f539f25b584ddb24f4a1fe937ae
+IT:001G0510:1.1:v1,original_version,yes,2001-12-30,in_scope,pass,text_version_after_entry_into_force,b1a78a6c88ada5b241c2991796861297a65953c5039a9bf3e560006588ed9a8c
+IT:001G0510:2.1:v1,original_version,yes,2001-12-30,in_scope,pass,text_version_after_entry_into_force,8fb2bd098b313d8f8dfacd9408bb4bd4a01d7826a8523007c8a69c008e2b9803
+IT:001G0510:4.1:v1,original_version,no,2001-12-30,no_fuel_term,pass,text_version_after_entry_into_force,93ae0de3a39eca5963b7cb60351231f843f5bfa117316e550dcf647a78ca7ca3
+IT:001G0510:5.1:v1,original_version,yes,2001-12-30,in_scope,pass,text_version_after_entry_into_force,2ad429e700d431eee22d52ea909b3f4573f84b9f8eec68de3561ca3638e58e53
+IT:001G0510:5.4:v1,original_version,yes,2002-02-28,in_scope,fail: text version from 2002-02-28 > 2001-12-30,text_version_after_entry_into_force,bde4b1163a5b129c6f9fffbace711ee0854ec8873d1a560bae9fdeec94375f6b
+IT:001G0510:7.1:v1,original_version,yes,2001-12-30,in_scope,pass,text_version_after_entry_into_force,5aa28fef0c2c0b646c2edc4b5775169c30fc99de6faa53ac70237146a7d8b578
+IT:003G0383:2.1:v1,original_version,yes,2004-01-01,in_scope,pass,text_version_after_publication_plus_15_days,7ee6362f10f0bc695937450caef3572ad5f4ac658ef7f1c4da3b8f408bac747b
+IT:003G0388:23.1:v1,original_version,yes,2003-12-29,in_scope,pass,text_version_after_entry_into_force,c98864df552d5bc752f9df4c3b2124ee2eb1340f14512278c39d23ccda507c43
+IT:005G0036:1.1:v1,original_version,yes,2005-02-22,in_scope,pass,text_version_after_entry_into_force,6172f7fbb8a684bff09b6b4d051833ef05f46ae0431e97e62295316e8fb8b242
+IT:005G0086:2.1:v1,original_version,yes,2005-04-28,in_scope,pass,text_version_after_entry_into_force,12ae7d4a5b7ceeeb73e9e8b61e09f919a93ed09a058b9b1e55a1e8a57d5e0223
+IT:006G0282:1.1:v1,original_version,yes,2006-10-03,in_scope,pass,text_version_after_entry_into_force,47459158454cd03495ece10e38440e3492fe22a36536a0e1294841c03184c153
+IT:006G0282:2.1:v1,original_version,no,2006-10-03,no_fuel_term,pass,text_version_after_entry_into_force,2f7e4b89502ea6c19485238193db51dd666ce8c0ef8df33c9b68d6860bdc74c7
+IT:007G0042:1.1:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 2007-04-06,text_version_after_publication_plus_15_days,a0ecb3af1596d82f947e154906d50a1a625989f32396ff239d618ae639aeb862
+IT:007G0042:2.1:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 2007-04-06,text_version_after_publication_plus_15_days,1856e3ea34efc6b6d80386bb0aabac857fcbb5635d2d65dbcdad01366e43b11d
+IT:007G0042:3.1:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 2007-04-06,text_version_after_publication_plus_15_days,f02d6b929cdd9e825e7ec9df28f6c5d56d65ca6cbd905bb67c833df1c9726f68
+IT:007G0042:6.1:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 2007-04-06,text_version_after_publication_plus_15_days,9947eb293b4537fcf0b9b981b2d76e4d4b07ad70c2cb7f7375c1f2837ce0e3bc
+IT:007G0042:7.1:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 2007-04-06,text_version_after_publication_plus_15_days,3600c33cf07081afbb0f3eba166091d863324af30303ce81dffb060d1687ce68
+IT:007G0042:8.1:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 2007-04-06,text_version_after_publication_plus_15_days,8051ae1e0223a44f5cc1fb1769d9777bcf876b23bb94ffb98c429c9d95bd5d76
+IT:008G0178:7.1:v1,original_version,yes,2008-10-12,in_scope,pass,text_version_after_entry_into_force,72a598c03789a9bd71b2da54750c31aae095f33ede8a2ccbde12e08f9285fdae
+IT:008G0178:9.1:v1,original_version,yes,2008-10-12,in_scope,pass,text_version_after_entry_into_force,5380121604e189b91e0d5d5bb08204703a5b43a333530433f58bbee107f502ac
+IT:011G0098:1.1:v1,original_version,yes,2011-05-13,in_scope,fail: text version from 2011-05-13 > 2011-04-29,text_version_after_entry_into_force,86559a2aafd51e07f8716e785986f99a06de5aec05833f6e11281b2ecd7ab36c
+IT:011G0247:15.1:v1,original_version,yes,2011-12-06,in_scope,pass,text_version_after_entry_into_force,690a2901124d28a2b96260a31042aa3139749f370f28fa2293bdca70ea505846
+IT:012G0096:2.1:v1,original_version,yes,2012-06-08,in_scope,pass,text_version_after_entry_into_force,1f7259f2691b830975cbd2006f532a5a986e519a633cca59ebf0e59a2c983603
+IT:073U0032:1.1:v1,original_version,yes,1973-03-22,in_scope,pass,text_version_after_entry_into_force,2844fdcab402a3ff9b9e640eda74888a1a9e5f4e84ed64d2422ff65dff253125
+IT:073U0578:1.1:v1,original_version,yes,1973-09-30,in_scope,pass,text_version_after_entry_into_force,bf15840ea1cdbf4bfb8e7e97277c9c9e66c8be6b306a2eb17f11c100d5e9f2e6
+IT:073U0578:5.2:v1,original_version,yes,1973-11-25,in_scope,fail: text version from 1973-11-25 > 1973-09-30,text_version_after_entry_into_force,5cdb9b74d5cfa22b36bf1ffd32908301cb592df1b481bd1cbc3542c38f1dcd91
+IT:073U0733:1.1:v1,original_version,yes,1973-11-25,in_scope,pass,text_version_after_publication_plus_15_days,b5cbf24a2090c361e8fa227668d6609018b8e6dddce938e51f23335374804fed
+IT:074U0251:1.1:v1,original_version,yes,1974-07-07,in_scope,pass,text_version_after_entry_into_force,6883462bbde60ab1bad5306f631520f2fc8263b9ee1f0a9bd76c0322587619bf
+IT:076U0691:6.1:v1,original_version,yes,1976-10-09,in_scope,pass,text_version_after_entry_into_force,0b468259cdb53a875eeadf1dd115992c21032a36bf9fac09b5f56465bb02cfa6
+IT:080U0827:1.1:v1,original_version,yes,1980-12-12,in_scope,pass,text_version_after_entry_into_force,8a93297835513a92d30ee3cda2533f352df07c433edd6753c460db0bae51b344
+IT:081U0008:1.1:v1,original_version,yes,1981-01-14,in_scope,pass,text_version_after_entry_into_force,e5725ba88685b75f35c8e3e4e24b194a76b09943ca6f71bca5c6a5304a7584f7
+IT:081U0008:1.3:v1,original_version,yes,1981-03-15,in_scope,fail: text version from 1981-03-15 > 1981-01-14,text_version_after_entry_into_force,e3d2ae43a06fc20531fc9cd0a34c6b11518635e0751475c63d2c6cc21ad63182
+IT:082U0069:1.1:v1,original_version,yes,1982-03-13,in_scope,pass,text_version_after_entry_into_force,ce23f9d2679c0269408a5d60ba5d6d4cc00c6ecc5caaf57a5380eec73c293e10
+IT:086U0058:1.1:v1,original_version,yes,1986-03-06,in_scope,pass,text_version_after_entry_into_force,3112ead782ec9b529002b55d6e0d7e0c819fb4ee626b2e4e9d11f01bd501be3f
+IT:087U0391:1.1:v1,original_version,yes,1987-09-24,in_scope,pass,text_version_after_entry_into_force,bc50824daf3f7693665225c0aabc265f3ba3676d42e44540ddfec065245d98ce
+IT:090G0447:13.1:v1,original_version,no,1991-01-01,no_excise_or_display_term,pass,text_version_after_publication_plus_15_days,7c6890d17ab3a93a12ade06a6836544c04894a7b5e89945b6ad122ec64fc0b37
+IT:090G0447:9.1:v1,original_version,no,1991-01-01,no_excise_or_display_term,pass,text_version_after_publication_plus_15_days,03fceb9681ddfe82e0887aec6562dbbe6114e2327f15205d542838a1f601fd03
+IT:093G0417:38.1:v1,original_version,no,1993-08-30,no_fuel_term,pass,text_version_after_entry_into_force,5a6dfc4b717160a0a280aa6dcd5f1aadcdc3af4586217b51c6587b3c91011703
+IT:093G0417:41.1:v1,original_version,no,1993-08-30,no_fuel_term,pass,text_version_after_entry_into_force,2de82ccab74792090fdd2ffc94fcf6e3e3dc596b3a0f351c8ad163f666f269fc
+IT:093G0507:1.1:v1,original_version,yes,1993-10-30,in_scope,pass,text_version_after_publication_plus_15_days,a34352de609e36f004a440eb78e7b92a9cdd00868e1211441ceab9f6411ea039
+IT:095G0523:1.1:v1,original_version,no,1995-12-14,no_fuel_term,pass,text_version_after_publication_plus_15_days,65aff62c57f7c14c8895a64c8d6c777f6916da768493622d85a9a882b05d26b9
+IT:095G0523:11.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,c29bc3853cd37df5d4e41dddddea929fd79245c25d42702ce287cd5d02e5306f
+IT:095G0523:21.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,ab5715dda7f0b735e3110c0433d169b919c324d6a029675e09a878e5b0f6925e
+IT:095G0523:21.2:v1,original_version,yes,2007-06-01,in_scope,fail: text version from 2007-06-01 > 1995-12-14,text_version_after_publication_plus_15_days,38034167534e87e6a007242d43e45420d0b8bf13b8257c1f58ead27fae1b025c
+IT:095G0523:22.2:v1,original_version,yes,2007-01-01,in_scope,fail: text version from 2007-01-01 > 1995-12-14,text_version_after_publication_plus_15_days,15f6db209d5bd2f9c9bbe4a4e48ed7e09e09ba706486f164eccb2c0beb537830
+IT:095G0523:23.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,b43bd32edde14482c77743bd3f3d9e4d04069357cf89ceb428691b16952b6123
+IT:095G0523:24.3:v1,original_version,yes,2016-12-03,in_scope,fail: text version from 2016-12-03 > 1995-12-14,text_version_after_publication_plus_15_days,dda837d90a68c556bf79f41521324aa944a68a3525a7e153235fda6081221789
+IT:095G0523:25.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,bf542d388a79f497e8223721c69d2edc6e5366984a1ddcdc528669e6db0fc018
+IT:095G0523:26.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,22d4e96b27f73b814df7d4548fc583b9a86d05b2506b4b458162f82e50a56601
+IT:095G0523:26.2:v1,original_version,yes,2025-04-05,in_scope,fail: text version from 2025-04-05 > 1995-12-14,text_version_after_publication_plus_15_days,6de0ee0c2826aecf80499139bd156a3c4b544a87107e030c98c4980c916c4a26
+IT:095G0523:26.3:v1,original_version,yes,2025-04-05,in_scope,fail: text version from 2025-04-05 > 1995-12-14,text_version_after_publication_plus_15_days,1a2fe7a1402455dbd490fec6db93e344356356c26ff9b7229e932ab5f93f0050
+IT:095G0523:26.5:v1,original_version,yes,2025-04-05,in_scope,fail: text version from 2025-04-05 > 1995-12-14,text_version_after_publication_plus_15_days,cbe723276dc8a2fa5170b44d824ee655fdbfc986bee0bfde59be068229928803
+IT:095G0523:40.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,134df052b59c3401449e7b00b9ea4b5b7db71a35b33ea19aa6cf3f90efff5f77
+IT:095G0523:48.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,3f80fb6fd7357ed23cb389aae9d017e88cc5056cfbc53106340d3e62fb6f0d80
+IT:095G0523:5.1:v1,original_version,no,1995-12-14,no_fuel_term,pass,text_version_after_publication_plus_15_days,c4f615b968e3fe2e0cfe1dea485595ccbbd8007fd264119a0eb03725a5906ad4
+IT:095G0523:50.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,42a8ca5b4f131a01c4a88ec79a2dfb9f39f5551156fbbe9368ee2f25c3e6c5c3
+IT:095G0523:62.1:v1,original_version,no,1995-12-14,no_excise_or_display_term,pass,text_version_after_publication_plus_15_days,c40433b148b56b41c9dba7beba7d3ee264cb588f6b79aa6574853bbb123f5259
+IT:095G0523:63.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,925e54e7a06bc6be44ffcb6b02aa77306bd6f513e246ad3e221b940026f34e9f
+IT:095G0523:68.1:v1,original_version,yes,1995-12-14,in_scope,pass,text_version_after_publication_plus_15_days,57e4a6c637cfeb8496ffbc86ccd9d7f9a2fa9ee116461bf149447a35be2974dc
+IT:095G0612:3.1:v1,original_version,yes,1996-01-01,in_scope,pass,text_version_after_publication_plus_15_days,55b1b78b8548887f069d7640c6d0d26a78c7c9f462df42e8ab6d4fc89fec0082
+IT:096G0221:1.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,972d945d6b7b2baa6a66cc699abd147a7deba7d089fae6c089910624b2981b49
+IT:096G0221:10.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,c32f94387da56c7780cc6ca5b067e76e10bcc0e3b40951b9fe178ed62e14781a
+IT:096G0221:19.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,9e7e07045beb9aa3cb6b6cd9661a7f167f6b121d590fc883a1c92bc9332eea00
+IT:096G0221:2.1:v1,original_version,no,1996-06-01,no_fuel_term,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,ab60e060db9327ac43a75c1244415efa6350a84ad9320f4e802fb5ab54d079fa
+IT:096G0221:21.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,d46f3b7bec4cab9a33469239f94148603cf3f294dbd6b2c3fa8e219f2771d449
+IT:096G0221:22.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,be72143aa3de9f64d65590e939462f7a526e2ae0dbc6170162e9586ceac0b5cc
+IT:096G0221:23.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,34a5ac65568f25842fd18993f5b23ba71b58808e80f61ba7c0d442fa9d65858d
+IT:096G0221:9.1:v1,original_version,yes,1996-06-01,in_scope,fail: text version from 1996-06-01 > 1996-05-11,text_version_after_publication_plus_15_days,d753a1778f58553c8f39b7444535d81a21cd99ccd4184351b5612ff098ce9e22
+IT:097G0028:1.1:v1,original_version,yes,1997-02-15,in_scope,pass,text_version_after_publication_plus_15_days,d65a67fa9be1c960efe32ae79aa6efaa18bf9372f757144f44f18ce63f44d3b5
+IT:097G0028:6.1:v1,original_version,yes,1997-02-15,in_scope,pass,text_version_after_publication_plus_15_days,96ec5f23d1d1c309b25b876cbf46447ef34abc07a41ee1d37de435d1fecd658f
+IT:099G0470:1.1:v1,original_version,yes,1999-10-30,in_scope,pass,text_version_after_entry_into_force,8a1763077d182c7d122c304394b0da7e6c7184b8b51b08490c537c7d8e9c2876
+IT:13G00026:2.1:v1,original_version,yes,2013-02-10,in_scope,pass,text_version_after_publication_plus_15_days,2729c25b68a0ded20e3368b878d6272f018e143c8be4ccc037df8e8bc0834cc8
+IT:17G00064:11.1:v1,original_version,yes,2017-05-12,in_scope,fail: text version from 2017-05-12 > 2017-04-28,text_version_after_entry_into_force,a3f1e2b0da1381dd6ad3b786c75ee3c0e34d5d999e2233ab0e6661c8d8cbaef4
+IT:17G00064:17.1:v1,original_version,yes,2017-05-12,in_scope,fail: text version from 2017-05-12 > 2017-04-28,text_version_after_entry_into_force,fc6eb3685859775a2108717257ec67907b4282e412b1ddfc7b34dffd198f8590
+IT:17G00064:2.1:v1,original_version,yes,2017-05-12,in_scope,fail: text version from 2017-05-12 > 2017-04-28,text_version_after_entry_into_force,c63909f74cada1cc58f47bc7b2031b08cc8da2e8c256913cdd1d1dd8320ec3e7
+IT:17G00064:4.1:v1,original_version,yes,2017-05-12,in_scope,fail: text version from 2017-05-12 > 2017-04-28,text_version_after_entry_into_force,83d2fdca9fa0e4bb772b004f207aa6fd45594d53db23af97bb94803719933702
+IT:22G00032:1.1:v1,original_version,yes,2022-03-22,in_scope,pass,text_version_after_entry_into_force,070eb38f8f19c4d87eabd0db723a4b9e1fc55c9fe5bed99d4d42a78e077998ba
+IT:22G00032:1.2:v1,original_version,yes,2022-05-21,in_scope,fail: text version from 2022-05-21 > 2022-03-22,text_version_after_entry_into_force,da1408577e2a47032400f0bdca28cc0ba554b254b3f11da85e4ffc3036bf53a9
+IT:22G00128:8.1:v1,original_version,yes,2022-08-10,in_scope,pass,text_version_after_entry_into_force,d1e1c5e8a68c3b9e3a4392b602f5b250bf65ecd2dbda22056bd76bd1253e2040
+IT:22G00154:4.1:v1,original_version,yes,2022-09-24,in_scope,pass,text_version_after_entry_into_force,58df8ef4caaffdc9dab38ab774d13ca1c77792d3b3e569d6edb607ed3e072bf8
+IT:22G00189:2.1:v1,original_version,yes,2022-11-19,in_scope,pass,text_version_after_entry_into_force,06ad3e16a7b0439d1784fc0ddea4b8e0fc77cc8fc2c85c76480772f6a15b2329
+IT:23G00007:1.1:v1,original_version,no,2023-01-15,no_excise_or_display_term,pass,text_version_after_entry_into_force,4e5a3c4b82e07034d061212b3301fa202b82395dbf3a4bfaf84bc1bbe8c64514
+IT:23G00007:1.2:v1,original_version,yes,2023-03-16,in_scope,fail: text version from 2023-03-16 > 2023-01-15,text_version_after_entry_into_force,dcd56b02490ef1d52d81bb6fc75c239756586063c72df1d3affe67289eccf800
+IT:25G00052:3.1:v1,original_version,yes,2025-04-05,in_scope,pass,text_version_after_entry_into_force,3a64149d57c5905c8111516f268840cf611aca880d6f7353b9200295ca2f04e1
+IT:26G00052:2.1:v1,original_version,yes,2026-03-19,in_scope,pass,text_version_after_entry_into_force,358d6c4c7842de89fb45446ad3a97551754e50ad7abf3c78052fed66e23bbf97
+IT:26G00083:1.1:v1,original_version,yes,2026-05-01,in_scope,pass,text_version_after_entry_into_force,5474e00f0cda76b9c58c60eb765782da8be0f307ae26d7c98edc1f71a54cbf90
+IT:26G00155:1.1:v1,original_version,yes,2026-07-28,in_scope,pass,text_version_after_entry_into_force,f66be7144a5eb2574946aaa1f8f0133d6935d3f23e8672ad3c0a63906657c07c
+IT:26G00178:1.1:v1,original_version,yes,2026-09-11,in_scope,pass,text_version_after_entry_into_force,eb0fdbcdfa3a66a58a846e50052b9c68e2febdf7dc6cdb1164bd8f9c4a7ab752
+IT:26G00181:1.1:v1,original_version,yes,2026-09-18,in_scope,pass,text_version_after_entry_into_force,9d1c6197ff136aba2f79484b5836e6aeb6327c8a1d2af3b434b01a14b4ed3dc2
+IT:007G0264:1.1:p2:v1,segment_original_version,yes,2008-01-01,in_scope,pass,no_fuel_term,99b902eed3ce7d3bdf1735d8620f5422a11e83cbd025c46afc707096555dc765
+IT:007G0264:1.1:p3:v1,segment_original_version,yes,2008-01-01,in_scope,pass,no_fuel_term,1bf673f6a1faa448434a9a5dd21d61c66effa4aa90970dac51dd4043e79e2227
+IT:14G00203:1.1:p4:v1,segment_original_version,yes,2015-01-01,in_scope_category2_act,pass,no_fuel_term,82b8ee121ff6a754b54aa851db2c2be3e7ccc06f7a5cf1982eb58d16fadba0a5

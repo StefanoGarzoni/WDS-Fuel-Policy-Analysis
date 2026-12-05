@@ -2,6 +2,8 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **policy-timeline**
 
+**Post-S09 reviewed (2026-12-05):** version `policy-timeline-S09-v1+post-s09-r1` adds 57 events and 88 rate phrases (original article versions, companion source `EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY`), loaded and verified in SQL (P06); `policy-timeline-S09-v1` unchanged. View fix PT-018 (migration 077). [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
+
 ## Source and purpose
 
 - **Official source:** [Normattiva](https://www.normattiva.it/) (act pages and Open Data API). The Gazzetta Ufficiale is the authentic text but rejects automated clients and is not used (S02 below).

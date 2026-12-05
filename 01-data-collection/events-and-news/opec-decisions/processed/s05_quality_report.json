@@ -1,0 +1,169 @@
+{
+  "hard_checks": {
+    "snapshot_hashes_ok": true,
+    "release_keys_unique": true,
+    "publication_dates_agree": true,
+    "every_table_classified": true,
+    "every_production_table_has_cells": true,
+    "event_dates_in_window_and_intro": true
+  },
+  "HARD CHECKS": "PASS",
+  "releases": 240,
+  "tables_checked": 61,
+  "tables_by_reading": {
+    "html_cells": 5,
+    "pdf_words": 14,
+    "transcribed_from_image": 39,
+    "pdf_words_paired_by_order": 3
+  },
+  "sum_status": {
+    "passed with rounding (OD-014)": 24,
+    "passed": 22,
+    "no arithmetic check available": 15
+  },
+  "tables_not_usable": [],
+  "tables_with_failures_on_flagged_rows": [
+    "458-30-nov-2016: IR Iran col: stated 3797 vs 3885"
+  ],
+  "transcribed": {
+    "tables": 39,
+    "usable": {
+      "usable": 24,
+      "usable, not arithmetic-checked": 15
+    },
+    "not_usable": 0,
+    "sum_status": {
+      "passed": 13,
+      "passed with rounding (OD-014)": 11,
+      "no arithmetic check available": 15
+    },
+    "totals_checked": 161,
+    "identities_checked": 128,
+    "no_arithmetic_check_cross_table": {
+      "11-02-jun-2024": "col14 equals 12-02-jun-2024 col0 for 7/7 labels",
+      "17-05-sep-2024": "col14 equals 12-02-jun-2024 col0 for 7/7 labels",
+      "29-05-dec-2024": "col19 equals 12-02-jun-2024 col0 for 8/8 labels",
+      "518-03-march-2025": "col18 equals 12-02-jun-2024 col0 for 8/8 labels",
+      "557-03-april-2025": "no text-read table with 2 or more equal values",
+      "563-03-may-2025": "no text-read table with 2 or more equal values",
+      "566-31-may-2025": "no text-read table with 2 or more equal values",
+      "569-5-july-2025": "no text-read table with 2 or more equal values",
+      "572-03-august-2025": "no text-read table with 2 or more equal values",
+      "583-30-november-2025": "no text-read table with 2 or more equal values",
+      "587-4-january-2026": "no text-read table with 2 or more equal values",
+      "589-1-february-2026": "no text-read table with 2 or more equal values",
+      "613-6-september-2026": "col0 equals 12-02-jun-2024 col0 for 7/7 labels",
+      "616-4-october-2026": "col0 equals 12-02-jun-2024 col0 for 7/7 labels",
+      "620-1-november-2026": "col0 equals 12-02-jun-2024 col0 for 7/7 labels"
+    }
+  },
+  "images_not_tables": [
+    "31-10-dec-2024 image:1739869087.jpg",
+    "32-10-dec-2024 image:1739869059.jpg"
+  ],
+  "totals_checked": 235,
+  "identities_checked": 219,
+  "units": {
+    "b/d (printed)": 3,
+    "tb/d (printed)": 7,
+    "t/b (printed)": 1,
+    "tb/d (inferred)": 30,
+    "kbd (printed)": 20
+  },
+  "gaps": {
+    "not mentioned in any saved text or listing summary": 33,
+    "number mentioned in a saved text": 11
+  },
+  "gaps_not_mentioned": {
+    "conference": [
+      184,
+      185,
+      186,
+      188
+    ],
+    "onomm": [],
+    "jmmc": [
+      2,
+      3,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      27,
+      28,
+      29,
+      32,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      46,
+      54,
+      60,
+      63,
+      66
+    ]
+  },
+  "event_dates_rule_v1": 109,
+  "event_dates_rule_v1_by_series": {
+    "conference_meeting": 48,
+    "conference_resolutions": 7,
+    "jmmc": 24,
+    "onomm": 24,
+    "voluntary_group": 6
+  },
+  "paired_and_transcribed_cross_check": {
+    "277-05-jan-2021": "col0 equals 80-03-aug-2022 col0 for 12/20 labels; differs: Angola, Iraq, Kuwait, Nigeria, Saudi Arabia, UAE",
+    "209-18-jul-2021": "col0 equals 80-03-aug-2022 col0 for 11/19 labels; differs: Angola, Iraq, Kuwait, Nigeria, Saudi Arabia, UAE",
+    "127-02-jun-2022": "no text-read table with 2 or more equal values",
+    "103-30-jun-2022": "col0 equals 78-05-sep-2022 col0 for 20/20 labels",
+    "8-03-may-2024": "no text-read table with 2 or more equal values",
+    "11-02-jun-2024": "col14 equals 12-02-jun-2024 col0 for 7/7 labels",
+    "13-24-jul-2024": "no text-read table with 2 or more equal values",
+    "15-22-aug-2024": "no text-read table with 2 or more equal values",
+    "17-05-sep-2024": "col14 equals 12-02-jun-2024 col0 for 7/7 labels",
+    "28-05-dec-2024": "col0 equals 12-02-jun-2024 col0 for 19/19 labels",
+    "29-05-dec-2024": "col19 equals 12-02-jun-2024 col0 for 8/8 labels",
+    "518-03-march-2025": "col18 equals 12-02-jun-2024 col0 for 8/8 labels",
+    "519-20-march-2025": "no text-read table with 2 or more equal values",
+    "557-03-april-2025": "no text-read table with 2 or more equal values",
+    "561-16-april-2025": "no text-read table with 2 or more equal values",
+    "563-03-may-2025": "no text-read table with 2 or more equal values",
+    "566-31-may-2025": "no text-read table with 2 or more equal values",
+    "569-5-july-2025": "no text-read table with 2 or more equal values",
+    "572-03-august-2025": "no text-read table with 2 or more equal values",
+    "573-07-september-2025": "col1 equals 168-04-nov-2021 col0 for 3/8 labels; differs: Algeria, Kuwait, Saudi Arabia, UAE, Russia",
+    "575-08-september-2025": "no text-read table with 2 or more equal values",
+    "577-01-october-2025": "no text-read table with 2 or more equal values",
+    "578-05-october-2025": "no text-read table with 2 or more equal values",
+    "579-02-november-2025": "no text-read table with 2 or more equal values",
+    "580-02-november-2025": "no text-read table with 2 or more equal values",
+    "583-30-november-2025": "no text-read table with 2 or more equal values",
+    "584-01-december-2025": "no text-read table with 2 or more equal values",
+    "587-4-january-2026": "no text-read table with 2 or more equal values",
+    "588-7-january-2026": "no text-read table with 2 or more equal values",
+    "589-1-february-2026": "no text-read table with 2 or more equal values",
+    "591-2-february-2026": "no text-read table with 2 or more equal values",
+    "593-1-march-2026": "no text-read table with 2 or more equal values",
+    "594-4-march-2026": "no text-read table with 2 or more equal values",
+    "597-5-april-2026": "col1 equals 151-04-jan-2022 col0 for 3/8 labels; differs: Algeria, Iraq, Saudi Arabia, UAE, Russia",
+    "598-7-april-2026": "no text-read table with 2 or more equal values",
+    "602-3-may-2026": "no text-read table with 2 or more equal values",
+    "604-7-june-2026": "no text-read table with 2 or more equal values",
+    "609-5-july-2026": "no text-read table with 2 or more equal values",
+    "611-2-august-2026": "col1 equals 12-02-jun-2024 col0 for 7/7 labels",
+    "613-6-september-2026": "col0 equals 12-02-jun-2024 col0 for 7/7 labels",
+    "616-4-october-2026": "col0 equals 12-02-jun-2024 col0 for 7/7 labels",
+    "620-1-november-2026": "col0 equals 12-02-jun-2024 col0 for 7/7 labels"
+  }
+}

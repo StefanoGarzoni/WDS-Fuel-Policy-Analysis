@@ -1,0 +1,2 @@
+# Category close SQL run logs are evidence; the root .gitignore excludes *.log.
+!*.log

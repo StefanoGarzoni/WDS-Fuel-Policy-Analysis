@@ -1,0 +1,3 @@
+# D14: post-S09 MIMIT page snapshots are kept as GitHub Release assets, not Git commits; manifests stay committed
+raw/*/
+release_assets/

@@ -1,2 +1,4 @@
 # The S07 SQL run log is certification evidence; the root .gitignore excludes *.log.
 !processed/*.log
+# The P06 SQL run log (post-S09) is evidence; the root .gitignore excludes *.log.
+!gap-recovery/*.log
