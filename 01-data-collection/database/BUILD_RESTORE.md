@@ -1,6 +1,6 @@
 # Integrated database reconstruction — implementation checkpoint
 
-**Status:** schema bootstrap candidate, offline fixture tested; real SQL execution, source loading, integrated validation and backup/restore pending. No database deployment or backup is claimed. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
+**Persistent build checkpoint (2026-12-05):** B03D R2 PASS, 26/31 frozen primary datasets, 6,115,550 physical rows, 64 tables, migrations 001–068, 38 source IDs and 1,536 snapshots. [Independent evidence review](b03d_review_20261205.json). B03E1 IEA [candidate](B03E1_INTEGRATED_LOAD_20261205.md) is staged; E2 ACI, B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 
 ## Required release contract
 
