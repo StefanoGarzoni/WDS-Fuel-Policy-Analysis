@@ -41,3 +41,5 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 ## Persistent integration — 2026-12-05
 
 11/13 selected datasets loaded through B03A–B03B, including MIMIT current prices/registry and CIF wholesale/margins. [Build contract and current census](../database/BUILD_RESTORE.md). The two historical MIMIT scopes (385,935,154 price facts and 94,609,790 station-day facts) remain B03F; capacity, streaming loads and full integrated joins must be verified before final backup/restore.
+
+**B03F capacity gate (2026-12-05):** [B03F0 whole-quarter pilot](../database/B03F0_CAPACITY_20261205.md) staged, no historical persistent load yet. Measure lossless PAGE compression and backup capacity before the 47 original quarter pairs are loaded.

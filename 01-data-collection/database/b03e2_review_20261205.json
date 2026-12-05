@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "review_date": "2026-12-05",
+  "runner_commit": "9178f01bf55142bf3ba3a0c9e8d32b54d54d3c26",
+  "runner_blob": "af988209284764897f38b6e77f700db4cb5705f0",
+  "evidence_sha256": "096781adf40e4500040d190ad13d32eef737e50751666cf7a732ebf72db10f64",
+  "evidence_bytes": 65239,
+  "crc_pass": true,
+  "member_sha256": {
+    "aci_checks.json": "fcebe48b1bc7bdba743c7b38db9e77864089d7d824c49093f4eef74f91b604e0",
+    "capacity_before.json": "eee9565e6335cb066bb73b3718d0b307ba38daa947b8621007c3e781e0110c88",
+    "checkpoint.json": "da3773f1dd6f6d9010bf348fede6acd61ca6e96106a32fe7e8cb962fd42c3188",
+    "final_census.json": "9ab0556365fe8b915cb85d70bb1d778c62434965157129660a41733e1ab4cfaf",
+    "inputs.json": "83ff7060c6a4448e7a76b2386a98238cc425ca4993867dd404b51eea41e7e075",
+    "instance.json": "120a0e4974a3924716198dd75aa8ffa10c68629472c10fd7c42c54c262cfdafb",
+    "lineage.json": "9b29bd5048ce3758c950ff13b86913fdd0e833ee036d6d4eaaeb451151a76d27",
+    "load_progress.json": "3d4241d3d83110569acb849e42c0514ff10708ddec302a0cb8856826f257973e",
+    "prior_census.json": "b863480b3fa5c3de64a7e00445f5a2d5e1bee8d7b8871791a54742310a398252",
+    "summary.json": "8366a24038afbf4aa374c145fe1913918dac3633958aca59f02cf02667e4cedb"
+  },
+  "census": {
+    "primary_datasets": 29,
+    "frozen_primary": 31,
+    "physical_rows": 13748528,
+    "added": 7486049,
+    "tables": 64,
+    "migrations": 68,
+    "source_ids": 44,
+    "snapshots": 1885
+  },
+  "checks": {
+    "same_instance": true,
+    "schema_equal_B03E1": true,
+    "prior_census_equal_B03E1": true,
+    "prior_policy_fingerprints_equal_B03D": true,
+    "prior_shared_and_iea_policy_fingerprints_preserved": true,
+    "untrusted_constraints": 0,
+    "git_files": 55,
+    "git_bytes": 28879787,
+    "release_assets": 7,
+    "snapshot_original_lineage": 112,
+    "exact_all_fields_twice_tables": 9,
+    "second_inserts": 0,
+    "aci_native_cells": 26801148,
+    "aci_matrix_cells": 15576021,
+    "turnover_native_cells": 294195,
+    "turnover_workbook_lineage": 82806,
+    "stock_national_totals": 24,
+    "stock_flow_ember_pairs": 7,
+    "auto_trend_series": 25,
+    "auto_trend_months": 322,
+    "auto_trend_annual_checks": 725
+  },
+  "checkpoint": {
+    "bytes": 290074624,
+    "sha256": "bc08e1ecbfca6dbd381f61c637048561532ddb188023bf56f3c2d99c6cdd18ed",
+    "copy_only": true,
+    "checksum": true,
+    "verifyonly_pass": true,
+    "actual_restore_tested": false
+  },
+  "capacity": {
+    "host_free_before": 197439336448,
+    "host_free_after": 187475640320,
+    "docker_virtual_free_after": 1008580681728,
+    "data_allocated_kib": 8396800,
+    "data_used_kib": 8371392,
+    "log_allocated_kib": 3678208,
+    "log_used_kib": 35240,
+    "station_price_sample_rows": 92833,
+    "station_price_reserved_bytes": 52322304,
+    "registry_sample_rows": 23977,
+    "registry_reserved_bytes": 24600576
+  },
+  "limitations": [
+    "Owner executed real SQL. Independent review reconciles the actual uploaded ZIP against B03E1 and B03D evidence; not an independent SQL rerun or binary source redownload.",
+    "Stock/turnover normalized exports are frozen and verified; full raw extraction replay remains open.",
+    "B03F requires measured capacity; Docker virtual free space is not physical host free space. B04-B06, final evidence ZIP publication and actual restore remain open."
+  ]
+}

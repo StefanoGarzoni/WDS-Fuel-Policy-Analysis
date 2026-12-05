@@ -1,6 +1,6 @@
 # B03E2 — ACI stock and turnover streaming import (2026-12-05)
 
-**Candidate; real SQL on the owner persistent B03E1 instance pending.** [Runner](build_integrated_e2.py) · [B03E1 evidence review](b03e1_review_20261205.json) · [Build/restore contract](BUILD_RESTORE.md).
+**B03E2 certified on the owner persistent instance (2026-12-05). Do not rerun this load.** [Runner](build_integrated_e2.py) · [B03E1 evidence review](b03e1_review_20261205.json) · [Build/restore contract](BUILD_RESTORE.md).
 
 | Physical grain | Additions |
 | --- | ---: |
@@ -29,3 +29,7 @@ Expected cumulative persistent census: **13,748,528 physical rows; 64 tables; 68
 `python build_integrated_e2.py --repo <repo> --cache <cache> --b02 <B02 ZIP> --b03d <B03D ZIP> --b03e1 <B03E1 ZIP> --out <fresh folder>`
 
 Runner blob `af988209284764897f38b6e77f700db4cb5705f0` at commit `9178f01bf55142bf3ba3a0c9e8d32b54d54d3c26`. Exact 10,160-byte extracted subset (FNV-1a 32-bit bccbbe80) of the runner's streaming, archive and self-test code passed local Python compilation and fixtures, including positive resume and altered-existing-row rejection. Full runner compile and self-test, actual binary preflight and persistent SQL remain owner gates. No SQL or deployment claimed here.
+
+## Certified result
+
+[Independent evidence review](b03e2_review_20261205.json): 10-member evidence ZIP SHA/CRC and cross-archive B03D/B03E1 identities verified; 7,486,049 additions, all nine tables exact twice, zero repeat inserts, all 64 table counts and schema match. 25 complete Auto-Trend series, 725 annual reconciliations, seven real integrated Ember pairs. 112 original snapshot identities, prior content fingerprints unchanged. Backup VERIFYONLY and checksum verified; no actual restore. Frozen export load only; full raw extraction replay remains open. Next [B03F0](B03F0_CAPACITY_20261205.md).

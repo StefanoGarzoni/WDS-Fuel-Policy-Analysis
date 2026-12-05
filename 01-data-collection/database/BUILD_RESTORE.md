@@ -1,6 +1,6 @@
 # Integrated database reconstruction — implementation checkpoint
 
-**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 
 ## Required release contract
 
@@ -166,3 +166,8 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 
 **Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 B03E2 reuses pinned stock and turnover exports; batch-level transactions and a verified B03E1 checkpoint enable safe restart. Real SQL and B03F capacity planning pending.
+
+## B03E2 certified / B03F0 staged — 2026-12-05
+
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+The earlier B03E1/B03E2 candidate section is historical. Historical MIMIT full load is not authorized by capacity trial; physical host storage, final backup and independent restore must be budgeted separately.

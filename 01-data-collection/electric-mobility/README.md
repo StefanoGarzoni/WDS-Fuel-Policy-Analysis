@@ -133,4 +133,4 @@ IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CAN
 
 ## Persistent integration — 2026-12-05
 
-9/10 primary mobility datasets integrated through B03E1 ([proof](../database/b03e1_review_20261205.json)); both IEA scopes and their supplementary replays passed. [B03E2](../database/B03E2_INTEGRATED_LOAD_20261205.md) stages ACI stock/turnover, the final mobility dataset. Selected S09 scope remains distinct from integrated proof.
+10/10 primary mobility datasets integrated through B03E2 ([proof](../database/b03e2_review_20261205.json)); both IEA scopes and supplementary replays passed in E1, ACI frozen stock/turnover loads passed in E2. Selected S09 scope remains distinct from integrated proof; residual ACI full raw extraction and B04–B06 remain open.

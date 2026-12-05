@@ -4,7 +4,7 @@
 
 This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
 
-**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 
 ## Directory map
 
@@ -376,3 +376,8 @@ Effect on a v1 validator: once the policy-timeline companion is loaded, `validat
 ## B03E1 certified / B03E2 staged — 2026-12-05
 
 [IEA evidence](b03e1_review_20261205.json) confirms both frozen baseline and supplement scopes, all 17 views and exact second readbacks. [ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) uses existing 037/038/062/063 without DDL. Final release/restore remain pending.
+
+## B03E2 certified / B03F0 staged — 2026-12-05
+
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+ACI existing 037/038/062/063 populated; no logical DDL changes. B03F0 measures PAGE compression of existing MIMIT indexes in a temporary database, leaving the persistent instance unchanged.

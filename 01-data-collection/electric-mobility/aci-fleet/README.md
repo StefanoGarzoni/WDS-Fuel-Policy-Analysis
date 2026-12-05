@@ -47,4 +47,4 @@ Historical delivery package inventory: [R3 recovery evidence](../archive_recover
 
 **Current certified additive scope:** [post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). 93,031 typed counts, 28,197 native rows, 49 snapshots; stock baseline unchanged. 25 complete monthly series Jan 2000–Oct 2026.
 
-**Persistent integration (2026-12-05):** [B03E2 streaming candidate](../../database/B03E2_INTEGRATED_LOAD_20261205.md). Pinned stock and turnover exports and original lineage; guarded batch transactions and verified B03E1 backup. Real integrated SQL and full original extraction replay pending.
+**Persistent integration (2026-12-05):** [B03E2 PASS](../../database/b03e2_review_20261205.json). Frozen stock/turnover exports and original lineage verified, exact double load on the persistent instance; full original extraction replay and B04–B06 remain open.
