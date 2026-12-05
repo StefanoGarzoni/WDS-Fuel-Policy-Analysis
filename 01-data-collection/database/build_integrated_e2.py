@@ -120,6 +120,8 @@ def prepare(a,root,ar,out):
     req(len({r['sheet_id'] for r in sheets})==3969 and sum(int(r['row_count']) for r in sheets)==4194257 and sum(int(r['cell_count']) for r in sheets)==26801148,'stock sheets')
     prov=[as_prov(r) for r in meta]
     req({r['source_id'] for r in prov}=={SID,ISTAT} and {r['source_id'] for r in facts}=={SID,ISTAT},'stock source scope')
+    stock_keys={(r['source_id'],r['snapshot_sha256']) for r in prov};req({(r['source_id'],r['source_snapshot_sha256']) for r in sheets+facts}<=stock_keys,'stock snapshot links')
+    req(len({(r['source_id'],r['fact_id']) for r in facts})==30485,'stock fact keys')
     for data,fields in [(meta,h.META),(sheets,h.SHEETS),(facts,h.FACT),(prov,h.PROV)]:
         for r in data:h.typed(r,fields)
     turn=read(base/'gap-recovery/final_20261202/s09_review.json')
@@ -163,6 +165,9 @@ def prepare(a,root,ar,out):
     workbook=[r for r in tf if r['family']!='autotrend']
     req(len(workbook)==82806 and all((r['source_id'],r['source_snapshot_sha256'],r['member_sha256'],r['sheet'],int(r['row_no'])) in native_keys for r in workbook),'turnover workbook row lineage')
     req(len({(r['source_id'],r['fact_id']) for r in tf})==93031,'turnover fact keys')
+    req(len({(r['source_id'],r['source_snapshot_sha256'],r['member_sha256'],r['sheet'],int(r['row_no']),int(r['column_no'])) for r in tf})==93031,'turnover physical coordinates')
+    snapshot_keys={(r['source_id'],r['snapshot_sha256']) for r in tp}
+    req({(r['source_id'],r['source_snapshot_sha256']) for r in tr+tf}<=snapshot_keys,'turnover snapshot links')
     req(sum(len(json.loads(r['cells_json'])) for r in tr)==294195,'turnover native cells')
     pdf=[r for r in tf if r['family']=='autotrend'];annual={};monthly={}
     for r in pdf:
@@ -215,6 +220,10 @@ def capacity(a,cache,out,st,minimum):
     docker=int(df[3])*1024
     req(min(host,output,docker)>=minimum,'capacity guard host/out/docker GiB '+repr([round(x/GIB,2) for x in (host,output,docker)])+' required '+str(round(minimum/GIB,2)))
     return {'host_free':host,'out_free':output,'docker_free':docker,'required':minimum}
+def station_capacity(a,c):
+    # Diagnostic for B03F: measured current daily footprint, not a validated historical sizing model.
+    q="SELECT OBJECT_NAME(object_id) AS table_name,SUM(CASE WHEN index_id IN (0,1) THEN row_count ELSE 0 END) AS row_count,SUM(reserved_page_count)*8192 AS reserved_bytes,SUM(used_page_count)*8192 AS used_bytes FROM sys.dm_db_partition_stats WHERE object_id IN (OBJECT_ID('wds.station_fuel_prices'),OBJECT_ID('wds.station_registry_snapshots'),OBJECT_ID('wds.stations')) GROUP BY object_id ORDER BY table_name"
+    return a.qrows(c,q)
 def checkpoint(a,d,c,st,cache,out,current,old):
     marker=cache/'b03e2_checkpoint.json'
     if marker.is_file():
@@ -302,6 +311,7 @@ def checks(c,facts,flows,ember_hash):
 def self_test():
     req(sum(ADD.values())==7486049 and PRIOR_TOTAL+sum(ADD.values())==FINAL_TOTAL,'census arithmetic')
     req(len(IDS)==4 and len(set(IDS))==4 and len(REG)==4,'source IDs')
+    req(len(TURN_ROWS)==10 and len(TURN_FACT)==22 and len(REG_TYPES)==4,'typed schema fields')
     req(len({(x[0],x[1]) for x in REG})==4,'registry')
     row={'source_id':SID,'snapshot_sha256':'a'*64,'archive_name':'x.zip','raw_file_path':'raw/x','retrieved_utc':'2026-12-05T12:00:00+01:00'}
     req(as_prov(row)['retrieved_at']=='2026-12-05T11:00:00' and as_prov(row)['raw_file_path']=='x.zip!raw/x','provenance fixture')
@@ -378,6 +388,7 @@ def main():
         required=max(30*GIB,8*decoded_bytes+12*GIB)
         cap=capacity(a,q.cache,q.out,st,required);cap['decoded_large_csv_bytes']=decoded_bytes
         cap['database_files']=a.qrows(c,"SELECT name,type_desc,size*8 AS allocated_kib,FILEPROPERTY(name,'SpaceUsed')*8 AS used_kib FROM sys.database_files")
+        cap['station_daily_footprint']=station_capacity(a,c)
         a.put(q.out/'capacity_before.json',cap);print('B03E2_CAPACITY_PASS',json.dumps(cap,default=str),flush=True)
         checkpoint(a,d,c,st,q.cache,q.out,current,old);status['checkpoint']='PASS'
         a.put(q.out/'prior_census.json',{'counts':current,'certified':old['counts'],'non_aci_shared_sha256':shared,'iea_sha256':iea,'policy_sha256':pf})
@@ -396,7 +407,7 @@ def main():
         req(all(v['second_inserted']==0 for v in proof.values()) and sum(v['first_inserted']+v['prior_rows'] for v in proof.values())==sum(ADD.values()),'insert census')
         req(d.schema_snapshot(a,c)==schema and {t:prior_shared(c,t,IDS) for t in shared}==shared,'schema/prior provenance regression')
         req({t:d.fingerprint(c,t,True) for t in pf}==pf and {t:table_fingerprint(c,t,schema) for t in iea}==iea,'previous policy/IEA content regression')
-        a.put(q.out/'final_census.json',{'counts':counts,'expected':want,'schema_after':schema,'prior_shared_sha256':shared,'iea_sha256':iea,'policy_sha256':pf,'database_files':a.qrows(c,"SELECT name,type_desc,size*8 AS allocated_kib,FILEPROPERTY(name,'SpaceUsed')*8 AS used_kib FROM sys.database_files"),'capacity_after':capacity(a,q.cache,q.out,st,10*GIB)})
+        a.put(q.out/'final_census.json',{'counts':counts,'expected':want,'schema_after':schema,'prior_shared_sha256':shared,'iea_sha256':iea,'policy_sha256':pf,'database_files':a.qrows(c,"SELECT name,type_desc,size*8 AS allocated_kib,FILEPROPERTY(name,'SpaceUsed')*8 AS used_kib FROM sys.database_files"),'capacity_after':capacity(a,q.cache,q.out,st,10*GIB),'station_daily_footprint':station_capacity(a,c)})
         a.put(q.out/'instance.json',st);status['integration']='PASS'
     except Exception as exc:
         import traceback
