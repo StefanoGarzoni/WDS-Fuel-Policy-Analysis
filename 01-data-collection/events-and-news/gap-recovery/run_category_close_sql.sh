@@ -7,6 +7,11 @@
 #   ./run_category_close_sql.sh > CATEGORY_CLOSE_SQL_RUN.log
 # Two throwaway SQL Server 2022 containers from the local image only (--pull never), own names, no published port,
 # removed on exit. The sa password is passed by variable name only; never written to disk or printed.
+# Release mode (B01-B06 from a fresh clone; gh authenticated on the private repository):
+#   RELEASE_TAG=<tag> ./run_category_close_sql.sh > CATEGORY_CLOSE_RELEASE_SQL_RUN.log   (run inside the fresh clone)
+# uploads the backup as a new asset of that private GitHub Release (never --clobber: an existing asset stops the run),
+# checks the GitHub digest, REMOVES the build container, downloads the asset into a new directory and restores only
+# from those downloaded bytes.
 set -euo pipefail
 cd "$(dirname "$0")"
 export MSYS_NO_PATHCONV=1
@@ -18,7 +23,8 @@ trap 'docker rm -f "$A" "$B" >/dev/null 2>&1 || true; rm -rf "$WORK"' EXIT
 wp() { if command -v cygpath >/dev/null; then cygpath -m "$1"; else echo "$1"; fi; }
 PT=../policy-timeline; EUS=../eu-sanctions; OP=../official-press; OD=../opec-decisions; P2=../../policies-and-incentives; SCHEMA=../../database/schema
 DB=WDS_cat5_close
-echo "Category 5 close rehearsal started $(date -u +%Y-%m-%dT%H:%M:%SZ); git HEAD $(git rev-parse HEAD); working tree (not GitHub)"
+echo "Category 5 close ${RELEASE_TAG:+release }run started $(date -u +%Y-%m-%dT%H:%M:%SZ); git HEAD $(git rev-parse HEAD); ${RELEASE_TAG:+release tag $RELEASE_TAG; }tracked changes: $(git status --porcelain --untracked-files=no | tr '
+' ' ')"
 docker image inspect "$IMAGE" --format 'local image {{.Id}}'
 check_sha() { got="$(sha256sum "$1" | cut -c1-64)"; echo "$1 sha256 $got"; [ "$got" = "$2" ] || { echo "FAIL: $1 is not the certified file"; exit 1; }; }
 echo "=== loader builds (deterministic) and certified pins"
@@ -83,12 +89,14 @@ checks() {  # every row of the Category 5 v1 S07/S08 validators and of the two p
     { sqlx "$1" -d $DB -s "|" -i "/tmp/c/$f" 2>&1 || true; } | awk -F'|' -v v="${f%.sql}" '$NF=="FAIL"||$NF=="PASS"{print v, $1, $NF}'
   done; }
 census() {  # every user table: rows and a content checksum (nvarchar(max)/varbinary columns hashed); views/functions count by name
-  sqlx "$1" -d $DB -h -1 -s "|" -Q "SET NOCOUNT ON; DECLARE @q nvarchar(max) = N'';
-  SELECT @q = @q + N'SELECT ''' + s.name + N'.' + t.name + N''', COUNT_BIG(*), CHECKSUM_AGG(BINARY_CHECKSUM(' +
-    (SELECT STRING_AGG(CASE WHEN c.max_length = -1 THEN N'HASHBYTES(''SHA2_256'',CONVERT(varbinary(max),' + QUOTENAME(c.name) + N'))' ELSE QUOTENAME(c.name) END, N',')
-       WITHIN GROUP (ORDER BY c.column_id) FROM sys.columns c WHERE c.object_id = t.object_id) + N')) FROM ' + QUOTENAME(s.name) + N'.' + QUOTENAME(t.name) + N' UNION ALL '
-  FROM sys.tables t JOIN sys.schemas s ON s.schema_id = t.schema_id ORDER BY s.name, t.name;
-  SET @q = LEFT(@q, LEN(@q) - LEN(N' UNION ALL')) + N' ORDER BY 1';
+  # STRING_AGG, not SELECT @q = @q + ... ORDER BY: that concatenation is undefined and returned one table only (fixed 2026-12-05)
+  sqlx "$1" -d $DB -h -1 -s "|" -Q "SET NOCOUNT ON; DECLARE @q nvarchar(max);
+  SELECT @q = STRING_AGG(CAST(N'SELECT ''' + s.name + N'.' + t.name + N''', COUNT_BIG(*), CHECKSUM_AGG(BINARY_CHECKSUM(' + c.cols + N')) FROM '
+    + QUOTENAME(s.name) + N'.' + QUOTENAME(t.name) AS nvarchar(max)), N' UNION ALL ') WITHIN GROUP (ORDER BY s.name, t.name)
+  FROM sys.tables t JOIN sys.schemas s ON s.schema_id = t.schema_id
+  CROSS APPLY (SELECT STRING_AGG(CAST(CASE WHEN c.max_length = -1 THEN N'HASHBYTES(''SHA2_256'',CONVERT(varbinary(max),' + QUOTENAME(c.name) + N'))'
+    ELSE QUOTENAME(c.name) END AS nvarchar(max)), N',') WITHIN GROUP (ORDER BY c.column_id) FROM sys.columns c WHERE c.object_id = t.object_id) c(cols);
+  SET @q = @q + N' ORDER BY 1';
   EXEC (@q);
   SELECT 'objects', type, COUNT(*) FROM sys.objects WHERE is_ms_shipped = 0 GROUP BY type ORDER BY type;
   SELECT 'untrusted_or_disabled_constraints', (SELECT COUNT(*) FROM sys.foreign_keys WHERE is_disabled=1 OR is_not_trusted=1) + (SELECT COUNT(*) FROM sys.check_constraints WHERE is_disabled=1 OR is_not_trusted=1);"; }
@@ -108,18 +116,37 @@ print(f"PASS: {len(rows)} check rows, {len(rows) - 1} PASS, 1 documented FAIL (v
 EOF
 census "$A" > "$WORK/census_build.txt"; cat "$WORK/census_build.txt"
 grep -q '^untrusted_or_disabled_constraints|0$' "$WORK/census_build.txt" || { echo "FAIL: untrusted constraints"; exit 1; }
+nt="$(grep -cvE '^(objects|untrusted_or_disabled_constraints)\||^ *$' "$WORK/census_build.txt")"; nu="$(awk -F'|' '$1=="objects" && $2 ~ /^U *$/ {print $3}' "$WORK/census_build.txt")"
+[ "$nt" = "$nu" ] && [ "$nt" -gt 0 ] || { echo "FAIL: census covers $nt tables, database has $nu"; exit 1; }; echo "census covers all $nt user tables"
 
 echo "=== B05 shape: native full backup WITH CHECKSUM"
 sqlx "$A" -Q "BACKUP DATABASE $DB TO DISK = N'/var/opt/mssql/backup/$DB.bak' WITH CHECKSUM, INIT, FORMAT, COPY_ONLY, STATS = 50" | tail -2
 sqlx "$A" -Q "RESTORE VERIFYONLY FROM DISK = N'/var/opt/mssql/backup/$DB.bak' WITH CHECKSUM"
 docker cp "$A:/var/opt/mssql/backup/$DB.bak" "$(wp "$WORK/$DB.bak")"
-echo "backup bytes $(wc -c < "$WORK/$DB.bak") sha256 $(sha256sum "$WORK/$DB.bak" | cut -c1-64) (ephemeral: not stored, not uploaded)"
+BAK_SHA="$(sha256sum "$WORK/$DB.bak" | cut -c1-64)"
+echo "backup bytes $(wc -c < "$WORK/$DB.bak") sha256 $BAK_SHA$([ -n "${RELEASE_TAG:-}" ] || echo " (ephemeral: not stored, not uploaded)")"
+RESTORE_FILE="$WORK/$DB.bak"
+if [ -n "${RELEASE_TAG:-}" ]; then
+  REPO=StefanoGarzoni/WDS-Fuel-Policy-Analysis; ASSET="${DB}_$(git rev-parse --short=12 HEAD)_$(date -u +%Y%m%dT%H%M%SZ).bak"  # unique per run: never replaces an asset
+  mkdir "$WORK/up" && mv "$WORK/$DB.bak" "$WORK/up/$ASSET"
+  gh release view "$RELEASE_TAG" -R "$REPO" >/dev/null 2>&1 || gh release create "$RELEASE_TAG" -R "$REPO" --target "$(git rev-parse HEAD)" \
+    --title "Category 5 events-and-news integrated database backup ($(date -u +%Y-%m-%d))" \
+    --notes "SQL Server 2022 native full backup WITH CHECKSUM (COPY_ONLY) of the Category 5 integrated build from commit $(git rev-parse HEAD). Evidence: 01-data-collection/events-and-news/gap-recovery/CATEGORY_CLOSE_RELEASE_SQL_RUN.log. Contains no OPEC original bytes (D19)." >/dev/null
+  gh release upload "$RELEASE_TAG" -R "$REPO" "$(wp "$WORK/up/$ASSET")"  # no --clobber: refuses an existing asset name
+  echo "uploaded: $(gh release view "$RELEASE_TAG" -R "$REPO" --json assets --jq ".assets[]|select(.name==\"$ASSET\")|\"asset \"+.name+\" size \"+(.size|tostring)+\" digest \"+.digest")"
+  echo "asset id $(gh api "repos/$REPO/releases/tags/$RELEASE_TAG" --jq ".assets[]|select(.name==\"$ASSET\")|.id")"
+  [ "$(gh release view "$RELEASE_TAG" -R "$REPO" --json assets --jq ".assets[]|select(.name==\"$ASSET\")|.digest")" = "sha256:$BAK_SHA" ] || { echo "FAIL: GitHub digest differs"; exit 1; }
+  docker rm -f "$A" >/dev/null; rm -f "$WORK/up/$ASSET"; echo "build container $A and local backup removed; restore uses the GitHub asset only"
+  mkdir "$WORK/dl"; gh release download "$RELEASE_TAG" -R "$REPO" -p "$ASSET" -D "$(wp "$WORK/dl")"
+  RESTORE_FILE="$WORK/dl/$ASSET"; got="$(sha256sum "$RESTORE_FILE" | cut -c1-64)"
+  echo "downloaded $ASSET bytes $(wc -c < "$RESTORE_FILE") sha256 $got"; [ "$got" = "$BAK_SHA" ] || { echo "FAIL: downloaded bytes differ"; exit 1; }
+fi
 
 echo "=== B06 shape: independent restore into a separate new container"
 start "$B"
 sqlx "$B" -Q "SET NOCOUNT ON; SELECT @@VERSION"
 docker exec "$B" mkdir -p /var/opt/mssql/backup /tmp/c
-docker cp "$(wp "$WORK/$DB.bak")" "$B:/var/opt/mssql/backup/$DB.bak"
+docker cp "$(wp "$RESTORE_FILE")" "$B:/var/opt/mssql/backup/$DB.bak"
 docker exec -u 0 "$B" chown mssql /var/opt/mssql/backup/$DB.bak
 echo "restore copy sha256 $(docker exec "$B" sha256sum /var/opt/mssql/backup/$DB.bak | cut -c1-64)"
 sqlx "$B" -Q "RESTORE VERIFYONLY FROM DISK = N'/var/opt/mssql/backup/$DB.bak' WITH CHECKSUM"
@@ -132,5 +159,5 @@ census "$B" > "$WORK/census_restore.txt"
 if diff "$WORK/census_build.txt" "$WORK/census_restore.txt"; then echo "PASS: restored census equals the build (every table: rows and content checksum; object counts; constraints trusted)"; else echo "FAIL: census differs"; exit 1; fi
 checks "$B" > "$WORK/checks_restore.txt"
 if diff "$WORK/checks_build.txt" "$WORK/checks_restore.txt"; then echo "PASS: every validator result on the restored database equals the build"; else echo "FAIL: validator results differ"; exit 1; fi
-echo "Category 5 close rehearsal ended $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-echo "ALL CHECKS PASSED (local rehearsal; B01 GitHub-first retrieval and Release-asset backup not part of this run)"
+echo "Category 5 close ${RELEASE_TAG:+release }run ended $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+if [ -n "${RELEASE_TAG:-}" ]; then echo "ALL CHECKS PASSED (release mode: backup restored from the GitHub Release asset alone)"; else echo "ALL CHECKS PASSED (local rehearsal; B01 GitHub-first retrieval and Release-asset backup not part of this run)"; fi

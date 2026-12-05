@@ -69,7 +69,7 @@ Run on the owner's approval of 2026-12-05 ("avviali così, e fai tutti i passi s
 
 Shared tools: [run_p06_sql.sh](run_p06_sql.sh) (additive SQL gate for policy-timeline and eu-sanctions: disposable SQL Server 2022 container from the local image, no published port, password only from `MSSQL_SA_PASSWORD`), [p06_compare.py](p06_compare.py) (exact readback, MASE and EUS-G6 join recomputation; `selftest` PASS), [certify_post_s09.py](certify_post_s09.py) (certified-row list, certificate fingerprints, dispositions; `selftest` PASS), [post_s09_dispositions.json](post_s09_dispositions.json) (final disposition of every P01 target: `dispositions` PASS, 31 targets). Results per dataset are in the table above and in each certificate; new migrations 076 (by-reference sanction provisions) and 077 (PT-018 view fix).
 
-**Category close:** [CATEGORY_CLOSE_20261205.md](CATEGORY_CLOSE_20261205.md).
+**Category close:** [CATEGORY_CLOSE_20261205.md](CATEGORY_CLOSE_20261205.md): **closed 2026-12-05**, B01-B06 PASS from GitHub ([B01 log](CATEGORY_CLOSE_B01_RUN.log), [SQL/backup/restore log](CATEGORY_CLOSE_RELEASE_SQL_RUN.log)); accepted limitation: opec-decisions originals local only (D19, D24).
 
 **Disagreement reported (not changed):** the P01 files `post_s09_targets.json` are frozen P01 evidence (fingerprinted by the certificates); final dispositions are recorded in `post_s09_dispositions.json` instead of editing them.
 

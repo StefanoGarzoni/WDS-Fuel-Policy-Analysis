@@ -1,0 +1,300 @@
+Category 5 close release run started 2026-12-05T17:39:01Z; git HEAD 7647e288d10062bcf9ece20680762588b1de59b9; release tag events-and-news-category-close-20261205; tracked changes:  M 01-data-collection/events-and-news/gap-recovery/run_category_close_sql.sh 
+local image sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f
+=== loader builds (deterministic) and certified pins
+../policy-timeline/load_policy_timeline_sqlserver.sql sha256 c8dfc7ac35a3e83dce57a6dd41029fc430d98b91d5d12c727ffc100c3517e21f
+../eu-sanctions/load_eu_sanctions_sqlserver.sql sha256 525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54
+../eu-sanctions/partner_s08_loader.sql sha256 bbe7528ade112c116083708c2572ce8c1e77ace77494601aa42e0d4d6bc0e028
+../policy-timeline/mase_monthly_s08_loader.sql sha256 e7ec6eedf099396fa3d798e4d535dbd672349a1fefc12d34ae2cd62a2fca0b6a
+../official-press/load_official_press_sqlserver.sql sha256 18dfc6998d440898ee7606f2cb0408d3e39fe36312df8908f91ffaf2ae6f7e96
+../opec-decisions/load_opec_decisions_sqlserver.sql sha256 4dbecfb6e67150f3485e8230e10e970428f21269d66a1aadfa322e10acda2dc3
+../opec-decisions/eia_production_s08_loader.sql sha256 9120fdd3bce8793e11af1a7cc366e2001b6088077cbf9a5cadbe84dd9485a89a
+../policy-timeline/gap-recovery/load_post_s09_sqlserver.sql sha256 f70b0416d75f368f7eaef90ce29230ba81fb6af9a1072c4895659ed9260c4dff
+../eu-sanctions/gap-recovery/load_post_s09_sqlserver.sql sha256 1408fadcb279cb492b309fd4f74d7098d5c97d6a3f15f8faf1939d2320ef816b
+container cat5-close-build-300 ready, published ports: 0
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+ 
+-
+SQL_Latin1_General_CP1_CI_AS
+=== B02 shape: every migration on a fresh database
+applied 77 migrations, last 077_policy_timeline_monthly_view_act_key.sql
+=== B03 shape: integrated load (Category 2 policy block as prerequisite, Category 5 v1 scopes and partners, post-S09 additions), each twice
+Category 2: 16 loaders
+load_policy_timeline_sqlserver.sql pass 1: inserted source_snapshots=359 inserted policy_events=290 inserted fuel_excise_rates=421 LOADED snapshots=359 events=290 rates=421 
+load_eu_sanctions_sqlserver.sql pass 1: inserted source_snapshots=307 inserted policy_events=307 inserted sanction_energy_provisions=466 inserted sanction_act_regimes=310 LOADED snapshots=307 events=307 provisions=466 regimes=310 
+partner_s08_loader.sql pass 1: inserted brent=9132 inserted mase=740 LOADED brent=9132 mase_monthly=740 
+mase_monthly_s08_loader.sql pass 1: inserted mase_monthly=0 LOADED mase_monthly=740 
+load_official_press_sqlserver.sql pass 1: inserted source_snapshots=1889 inserted news_snapshot_lineage=1889 inserted news_events=1799 inserted news_event_act_links=7 inserted news_event_relevance=3598 LOADED snapshots=1889 events=1799 links=7 relevance=3598 
+load_opec_decisions_sqlserver.sql pass 1: inserted source_snapshots=296 inserted market_event_snapshot_lineage=296 inserted market_events=240 inserted market_event_decisions=142 inserted market_event_quantities=2250 LOADED source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250 
+eia_production_s08_loader.sql pass 1: inserted eia series=522 facts=117527 LOADED eia series=522 facts=117527 
+gr_policy_timeline.sql pass 1: inserted source_snapshots=144 inserted policy_events=94 inserted fuel_excise_rates=144 LOADED snapshots=144 events=94 rates=144 
+gr_eu_sanctions.sql pass 1: inserted sanction_energy_provisions_by_reference=7 LOADED by_reference_provisions=7 
+load_policy_timeline_sqlserver.sql pass 2: inserted source_snapshots=0 inserted policy_events=0 inserted fuel_excise_rates=0 LOADED snapshots=359 events=290 rates=421 
+load_eu_sanctions_sqlserver.sql pass 2: inserted source_snapshots=0 inserted policy_events=0 inserted sanction_energy_provisions=0 inserted sanction_act_regimes=0 LOADED snapshots=307 events=307 provisions=466 regimes=310 
+partner_s08_loader.sql pass 2: inserted brent=0 inserted mase=0 LOADED brent=9132 mase_monthly=740 
+mase_monthly_s08_loader.sql pass 2: inserted mase_monthly=0 LOADED mase_monthly=740 
+load_official_press_sqlserver.sql pass 2: inserted source_snapshots=0 inserted news_snapshot_lineage=0 inserted news_events=0 inserted news_event_act_links=0 inserted news_event_relevance=0 LOADED snapshots=1889 events=1799 links=7 relevance=3598 
+load_opec_decisions_sqlserver.sql pass 2: inserted source_snapshots=0 inserted market_event_snapshot_lineage=0 inserted market_events=0 inserted market_event_decisions=0 inserted market_event_quantities=0 LOADED source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250 
+eia_production_s08_loader.sql pass 2: inserted eia series=0 facts=0 LOADED eia series=522 facts=117527 
+gr_policy_timeline.sql pass 2: inserted source_snapshots=0 inserted policy_events=0 inserted fuel_excise_rates=0 LOADED snapshots=144 events=94 rates=144 
+gr_eu_sanctions.sql pass 2: inserted sanction_energy_provisions_by_reference=0 LOADED by_reference_provisions=7 
+=== B04 shape: validators of every Category 5 scope on the integrated database
+validate_policy_timeline_s07 all_fk_and_check_constraints_trusted PASS
+validate_policy_timeline_s07 ck_policy_events_effective_holds PASS
+validate_policy_timeline_s07 event_code_unique_within_source PASS
+validate_policy_timeline_s07 events_without_act_urn_are_57 PASS
+validate_policy_timeline_s07 every_evidence_hash_registered PASS
+validate_policy_timeline_s07 every_rate_joins_its_event PASS
+validate_policy_timeline_s07 fuel_excise_rates_constraints_present PASS
+validate_policy_timeline_s07 no_act_urn_shared_with_another_source FAIL
+validate_policy_timeline_s07 policy_events_pk_unique PASS
+validate_policy_timeline_s07 publication_basis_and_dates PASS
+validate_policy_timeline_s07 row_counts_290_events_421_rates PASS
+validate_policy_timeline_s07 unexported_049_columns_null PASS
+validate_policy_timeline_s08 events_known_at_no_leakage_every_date PASS
+validate_policy_timeline_s08 known_at_bounds_0_before_first_290_421_at_last PASS
+validate_policy_timeline_s08 known_at_returns_only_this_source PASS
+validate_policy_timeline_s08 mase_monthly_740_rows_loaded PASS
+validate_policy_timeline_s08 monthly_view_no_leakage PASS
+validate_policy_timeline_s08 monthly_view_one_row_per_mase_month PASS
+validate_policy_timeline_s08 rates_known_at_no_leakage_every_date PASS
+validate_policy_timeline_s08 times_separate_and_ordered PASS
+validate_eu_sanctions_s07 all_fk_and_check_constraints_trusted PASS
+validate_eu_sanctions_s07 ck_policy_events_effective_holds PASS
+validate_eu_sanctions_s07 constraints_present_070 PASS
+validate_eu_sanctions_s07 eus010_excluded_key_absent PASS
+validate_eu_sanctions_s07 event_code_unique_within_source PASS
+validate_eu_sanctions_s07 every_evidence_hash_registered PASS
+validate_eu_sanctions_s07 every_provision_and_regime_joins_its_event PASS
+validate_eu_sanctions_s07 no_celex_shared_with_another_source PASS
+validate_eu_sanctions_s07 one_principal_regime_per_event_equal_to_code_prefix PASS
+validate_eu_sanctions_s07 publication_basis_and_dates PASS
+validate_eu_sanctions_s07 relation_regimes_are_the_three_eus008_acts PASS
+validate_eu_sanctions_s07 row_counts_307_events_466_provisions_310_regimes PASS
+validate_eu_sanctions_s07 structured_dates_31_application_62_transition PASS
+validate_eu_sanctions_s07 unexported_049_columns_null PASS
+validate_eu_sanctions_s08 brent_view_one_row_per_act_nearest_quotes PASS
+validate_eu_sanctions_s08 effective_before_publication_not_visible_on_effective_date PASS
+validate_eu_sanctions_s08 events_known_at_no_leakage_every_date PASS
+validate_eu_sanctions_s08 known_at_bounds_0_before_first_307_466_310_at_last PASS
+validate_eu_sanctions_s08 known_at_returns_only_this_source PASS
+validate_eu_sanctions_s08 mase_view_one_row_per_month_no_leakage PASS
+validate_eu_sanctions_s08 partners_loaded_brent_9132_mase_740 PASS
+validate_eu_sanctions_s08 provisions_known_at_no_leakage_every_date PASS
+validate_eu_sanctions_s08 regimes_known_at_no_leakage_every_date PASS
+validate_eu_sanctions_s08 times_separate_and_ordered PASS
+validate_official_press_s07 all_fk_and_check_constraints_trusted PASS
+validate_official_press_s07 constraints_present_071 PASS
+validate_official_press_s07 event_date_680_extracted_never_after_publication PASS
+validate_official_press_s07 every_link_joins_its_item_and_one_policy_event PASS
+validate_official_press_s07 item_and_listing_snapshots_registered_with_lineage PASS
+validate_official_press_s07 keys_unique_pk_and_natural PASS
+validate_official_press_s07 known_at_no_item_before_available_from_date PASS
+validate_official_press_s07 links_target_policy_timeline_1_ev_incentives_5_charging_grants_1 PASS
+validate_official_press_s07 no_official_press_row_in_policy_events PASS
+validate_official_press_s07 relevance_classes_v1_74_436_1289_v2_66_39_1694 PASS
+validate_official_press_s07 relevance_two_versions_per_item_one_adopted_v2 PASS
+validate_official_press_s07 row_counts_1799_events_7_links_3598_relevance_1889_snapshots PASS
+validate_official_press_s07 times_day_precision_next_day_availability_range PASS
+validate_official_press_s08 act_links_known_at_no_leakage_every_day PASS
+validate_official_press_s08 asof_dates_cover_every_published_date_and_next_day PASS
+validate_official_press_s08 events_known_at_no_leakage_every_day PASS
+validate_official_press_s08 known_at_bounds_0_1798_1799_links_6_of_7 PASS
+validate_official_press_s08 monthly_view_no_leakage_recount PASS
+validate_official_press_s08 monthly_view_null_outside_coverage_94_covered_rows PASS
+validate_official_press_s08 monthly_view_one_row_per_mase_month PASS
+validate_official_press_s08 negative_event_date_read_detected PASS
+validate_official_press_s08 negative_link_without_act_date_detected PASS
+validate_official_press_s08 negative_month_view_same_month_read_detected PASS
+validate_official_press_s08 negative_same_day_read_detected PASS
+validate_official_press_s08 partners_loaded_mase_740 PASS
+validate_official_press_s08 relevance_known_at_no_leakage_every_day_adopted_only PASS
+validate_official_press_s08 rq1_links_7_classified PASS
+validate_official_press_s08 times_separate_and_ordered PASS
+validate_opec_decisions_s07 all_fk_and_check_constraints_trusted PASS
+validate_opec_decisions_s07 attribution_on_every_row_d19 PASS
+validate_opec_decisions_s07 certifiable_quantities_2175_od013_3_od018_72 PASS
+validate_opec_decisions_s07 children_join_their_release_same_date_and_page PASS
+validate_opec_decisions_s07 constraints_present_073 PASS
+validate_opec_decisions_s07 decision_types_v2_counts PASS
+validate_opec_decisions_s07 decisions_owner_review_30_checked_112_by_sample_all_certifiable PASS
+validate_opec_decisions_s07 keys_unique_release_url_page_cell_decision PASS
+validate_opec_decisions_s07 known_at_nothing_before_available_from_date PASS
+validate_opec_decisions_s07 no_opec_row_in_policy_events PASS
+validate_opec_decisions_s07 row_counts_240_events_142_decisions_2250_quantities_296_snapshots PASS
+validate_opec_decisions_s07 snapshots_registered_with_local_only_lineage PASS
+validate_opec_decisions_s07 times_next_day_availability_range_event_dates_109 PASS
+validate_opec_decisions_s07 units_as_printed_or_inferred_tbd_nothing_converted PASS
+validate_opec_decisions_s08 brent_join_via_monthly_mean_view_one_to_one PASS
+validate_opec_decisions_s08 dedup_142_rows_3_repeats_139_first_publications PASS
+validate_opec_decisions_s08 dedup_repeat_points_to_earlier_available_row PASS
+validate_opec_decisions_s08 eia_join_one_monthly_row_per_target PASS
+validate_opec_decisions_s08 eia_v2_join_one_monthly_row_per_target_same_scale PASS
+validate_opec_decisions_s08 every_cell_country_code_is_an_eia_monthly_geo PASS
+validate_opec_decisions_s08 first_publication_known_at_equals_view_every_boundary PASS
+validate_opec_decisions_s08 groups_never_joined_as_countries PASS
+validate_opec_decisions_s08 latest_known_at_month_start_uses_only_rows_known_then PASS
+validate_opec_decisions_s08 latest_known_v2_uses_only_rows_known_then PASS
+validate_opec_decisions_s08 mase_monthly_join_month_grain_one_to_one PASS
+validate_opec_decisions_s08 month_end_publication_counted_in_next_month_only PASS
+validate_opec_decisions_s08 monthly_totals_240_142_139_2175_75_target_732 PASS
+validate_opec_decisions_s08 monthly_view_contiguous_first_of_month_unique PASS
+validate_opec_decisions_s08 monthly_view_cumulative_equals_known_at_every_boundary PASS
+validate_opec_decisions_s08 monthly_view_equals_known_at_every_month_boundary PASS
+validate_opec_decisions_s08 negative_latest_overall_differs_from_latest_known PASS
+validate_opec_decisions_s08 negative_published_month_alignment_detected PASS
+validate_opec_decisions_s08 objects_074_present_and_reference_no_price_table PASS
+validate_opec_decisions_s08 objects_075_v2_views_present PASS
+validate_opec_decisions_s08 partners_loaded_mase_740_brent_9132_eia_522_117527 PASS
+validate_opec_decisions_s08 restricted_and_non_tbd_cells_excluded PASS
+validate_opec_decisions_s08 target_cells_single_month_eia_monthly_only PASS
+validate_opec_decisions_s08 target_v2_equals_quantities_known_at_every_boundary PASS
+validate_opec_decisions_s08 target_v2_excludes_tb_b_d_ranges_undated_restricted PASS
+validate_opec_decisions_s08 target_v2_is_v1_plus_64_kbd_cells_as_printed PASS
+validate_opec_decisions_s08 target_view_equals_quantities_known_at_every_boundary PASS
+validate_opec_decisions_s08 target_vs_eia_same_scale_median_0_5_to_2 PASS
+gr_check_policy_timeline all_fk_and_check_constraints_trusted PASS
+gr_check_policy_timeline every_gr_rate_joins_its_gr_event PASS
+gr_check_policy_timeline gr_category2_overlap_is_l190_2014_only PASS
+gr_check_policy_timeline gr_code_lineage_88_original_versions_6_segments PASS
+gr_check_policy_timeline gr_counts_94_events_144_rates_144_snapshots_1_source PASS
+gr_check_policy_timeline gr_event_code_unique_and_disjoint_from_v1 PASS
+gr_check_policy_timeline gr_every_evidence_hash_registered_for_gr_source PASS
+gr_check_policy_timeline gr_no_urn_shared_outside_v1_and_category2 PASS
+gr_check_policy_timeline gr_publication_basis_and_dates PASS
+gr_check_policy_timeline gr_rates_known_at_no_leakage_every_date PASS
+gr_check_policy_timeline gr_snapshot_paths_in_repository_raw_folders PASS
+gr_check_policy_timeline gr_unexported_049_columns_null PASS
+gr_check_policy_timeline pt018_077_view_equals_069_definition_on_v1_rows PASS
+gr_check_policy_timeline v1_counts_unchanged_290_events_421_rates PASS
+gr_check_policy_timeline v1_functions_and_views_still_v1_only PASS
+gr_check_policy_timeline v1_no_act_urn_shared_except_with_gr_companion PASS
+gr_check_eu_sanctions basis_parsed_for_every_row PASS
+gr_check_eu_sanctions by_reference_7_rows_v1_counts_unchanged_307_466_310 PASS
+gr_check_eu_sanctions by_reference_known_at_no_leakage_every_date PASS
+gr_check_eu_sanctions constraints_present_076_and_trusted PASS
+gr_check_eu_sanctions dates_only_with_verbatim_phrase_3_transition_0_application PASS
+gr_check_eu_sanctions every_row_joins_its_v1_event_and_registered_snapshot PASS
+gr_check_eu_sanctions no_key_in_both_070_and_076 PASS
+gr_check_eu_sanctions reference_phrase_verbatim_in_text PASS
+gr_check_eu_sanctions target_is_v1_provision_with_same_product_terms PASS
+gr_check_eu_sanctions the_7_eus005_acts PASS
+gr_check_eu_sanctions v1_reads_unchanged_466_provisions_at_last_date PASS
+checks per file: {'validate_policy_timeline_s07': 12, 'validate_policy_timeline_s08': 8, 'validate_eu_sanctions_s07': 14, 'validate_eu_sanctions_s08': 10, 'validate_official_press_s07': 13, 'validate_official_press_s08': 15, 'validate_opec_decisions_s07': 14, 'validate_opec_decisions_s08': 28, 'gr_check_policy_timeline': 16, 'gr_check_eu_sanctions': 11}
+PASS: 141 check rows, 140 PASS, 1 documented FAIL (v1 URN check sees the post-S09 companion; source-filtered replacement PASS)
+wds.access_restriction_conditions|29|-1039561743
+wds.access_restriction_zone_municipalities|560|-1864764681
+wds.access_restrictions|86|-1193118497
+wds.aci_snapshot_metadata|0|NULL
+wds.aci_source_rows|0|NULL
+wds.aci_source_sheets|0|NULL
+wds.aci_stock_matrix_rows|0|NULL
+wds.aci_turnover_observations|0|NULL
+wds.aci_turnover_source_rows|0|NULL
+wds.charging_infrastructure|0|NULL
+wds.charging_obligations|91|1783809497
+wds.charging_source_documents|0|NULL
+wds.data_sources|23|97798634
+wds.eafo_companion_observations|0|NULL
+wds.electricity_historical_annex|0|NULL
+wds.electricity_nonhousehold_prices|0|NULL
+wds.electricity_price_components|0|NULL
+wds.electricity_prices|0|NULL
+wds.eu_oil_bulletin_fx_references|0|NULL
+wds.eu_oil_bulletin_prices|0|NULL
+wds.eurostat_charging_observations|0|NULL
+wds.eurostat_regional_transport|0|NULL
+wds.ev_fleet_impact|0|NULL
+wds.ev_registrations|0|NULL
+wds.exchange_rates|0|NULL
+wds.fleet_co2_targets|55|-1075483387
+wds.fuel_excise_rates|565|-1145389449
+wds.fuel_prices|740|805187678
+wds.iea_affordability_supplement_cells|0|NULL
+wds.iea_affordability_supplement_documents|0|NULL
+wds.iea_chart_documents|0|NULL
+wds.iea_chart_observations|0|NULL
+wds.iea_ev_observations|0|NULL
+wds.iea_trend_supplement_cells|0|NULL
+wds.iea_trend_supplement_documents|0|NULL
+wds.incentive_application_windows|17|1511024615
+wds.incentive_funding|225|1997570218
+wds.incentive_grant_terms|209|1360506121
+wds.incentive_programs|7|-1681117672
+wds.incentive_utilization|79|310979971
+wds.incentive_utilization_reported|34|-599885724
+wds.market_event_decisions|142|1496751477
+wds.market_event_quantities|2250|759340889
+wds.market_event_snapshot_lineage|296|1355538288
+wds.market_events|240|708936754
+wds.mimit_charging_observations|0|NULL
+wds.mimit_charging_reports|0|NULL
+wds.motus_workbook_cells|0|NULL
+wds.news_event_act_links|7|-2111439403
+wds.news_event_relevance|3598|-1871726038
+wds.news_events|1799|160721863
+wds.news_snapshot_lineage|1889|2104963425
+wds.oil_market_prices|9132|-1575635662
+wds.oil_production|117527|765973203
+wds.oil_production_series|522|-1719762658
+wds.oil_supply_month_calendar|0|NULL
+wds.oil_supply_nonzero|0|NULL
+wds.oil_supply_zero_runs|0|NULL
+wds.policy_benefits|24|1153385232
+wds.policy_events|902|-459846245
+wds.refinery_capacity|0|NULL
+wds.reported_fuel_market_observations|0|NULL
+wds.reported_fuel_market_recovery_observations|0|NULL
+wds.sanction_act_regimes|310|-1602729566
+wds.sanction_energy_provisions|466|-1651455986
+wds.sanction_energy_provisions_by_reference|7|585679347
+wds.source_snapshots|3266|-19468883
+wds.station_fuel_prices|0|NULL
+wds.station_registry_snapshots|0|NULL
+wds.stations|0|NULL
+wds.unrae_european_market_observations|0|NULL
+wds.unrae_november_native_tokens|0|NULL
+wds.unrae_registration_observations|0|NULL
+wds.unrae_report_snapshots|0|NULL
+wds.vehicle_fleet|0|NULL
+wds.vehicle_regulation_obligations|98|909217556
+objects|C |207
+objects|D |2
+objects|F |86
+objects|IF|22
+objects|PK|76
+objects|U |76
+objects|UQ|24
+objects|V |64
+untrusted_or_disabled_constraints|0
+census covers all 76 user tables
+=== B05 shape: native full backup WITH CHECKSUM
+Processed 2 pages for database 'WDS_cat5_close', file 'WDS_cat5_close_log' on file 1.
+BACKUP DATABASE successfully processed 13690 pages in 0.104 seconds (1028.357 MB/sec).
+The backup set on file 1 is valid.
+backup bytes 113373184 sha256 02198d80b2f7b702310290c5e342a575abe58f57941f8a83f3333af44e0c3fed
+uploaded: asset WDS_cat5_close_7647e288d100_20261205T174319Z.bak size 113373184 digest sha256:02198d80b2f7b702310290c5e342a575abe58f57941f8a83f3333af44e0c3fed
+asset id 837614621
+build container cat5-close-build-300 and local backup removed; restore uses the GitHub asset only
+downloaded WDS_cat5_close_7647e288d100_20261205T174319Z.bak bytes 113373184 sha256 02198d80b2f7b702310290c5e342a575abe58f57941f8a83f3333af44e0c3fed
+=== B06 shape: independent restore into a separate new container
+container cat5-close-restore-300 ready, published ports: 0
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+restore copy sha256 02198d80b2f7b702310290c5e342a575abe58f57941f8a83f3333af44e0c3fed
+The backup set on file 1 is valid.
+RESTORE DATABASE successfully processed 13690 pages in 0.122 seconds (876.632 MB/sec).
+PASS: DBCC CHECKDB on the restored database, no errors
+PASS: restored census equals the build (every table: rows and content checksum; object counts; constraints trusted)
+PASS: every validator result on the restored database equals the build
+Category 5 close release run ended 2026-12-05T17:45:21Z
+ALL CHECKS PASSED (release mode: backup restored from the GitHub Release asset alone)
+exit 0

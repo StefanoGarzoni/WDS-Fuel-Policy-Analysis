@@ -1,4 +1,6 @@
 # Fingerprinted in the Category 5 S09 certificates: keep exact bytes on every OS (as the root rule for 047).
+# 049 (Category 2) is fingerprinted by the policy-timeline and eu-sanctions certificates: LF on a default Windows clone too (Category 5 close B01).
+049_policy_events.sql -text
 069_fuel_excise_rates.sql -text
 070_sanction_energy_provisions.sql -text
 071_news_events.sql -text
