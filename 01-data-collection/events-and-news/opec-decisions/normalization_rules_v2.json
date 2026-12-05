@@ -1,0 +1,127 @@
+{
+ "version": "normalization_rules_v2",
+ "dataset": "opec-decisions",
+ "source_id": "EVENTS_AND_NEWS__OPEC_DECISIONS",
+ "date": "2026-12-05",
+ "scope": "Decision statements only (wds.market_event_decisions). Release rows and production-table cells keep normalization_rules_v1.json unchanged.",
+ "decision": "D22 item 1 (OD-020): only statements with a decision verb about production; graduated 2025-2026 production adjustments typed increase; outlooks and recalls excluded or typed separately; certifiable = false until the owner reviews the v2 sample.",
+ "note": "One row per decision clause, not per quantity. Each sentence of the release text (intro + content, S04 text reader) is split into clauses at '; ' and ', ' (not before a digit or a month name). A candidate is the clause holding a decision verb (decision_verb, or an imperative verb at the start of a numbered resolution item); one candidate per clause. If the clause has neither a quantity nor a production object, the next clauses without another verb are joined (at most 2, at most 240 characters). A candidate is excluded by the first matching 'exclude' rule (scope 'statement' = the whole clause, 'head' = the clause up to the verb plus 12 characters, 'previous_clause' = the clause before), or as 'no_production_object'. statement_text is the clause (an exact substring of the release text, at most 240 characters; a longer clause is cut at word boundaries and keeps the chosen quantity). quantity_text = the quantity after 'by', 'adjustment(s) of', else the first quantity not after 'from' or 'of the', else the first; empty if none. decision_type = first matching 'types' rule on the clause; 'adjustment' is resolved to increase/decrease only by 'adjustment_direction_in_sentence'. effective_from_phrase = first match of effective_from / effective_after_quantity in the clause, else at the start of one of the next clauses up to the next decision verb (at most 3), else at the start of the clause before if it has no quantity and no verb; effective_from is derived only when the phrase itself prints the year (YYYY-MM or YYYY-MM-DD), otherwise empty (no year is inferred, as OD-021).",
+ "changes_from_v1": [
+  "v1: one row per quantity mention with a per-day unit; v2: one row per decision clause, with or without a quantity.",
+  "v1 kept every quantity (outlooks, recalls, conformity, per-country lists); v2 keeps only clauses with a decision verb and a production object, and records excluded candidates and quantity mentions by reason in s06_quality_report.json.",
+  "Types: v1 cut / increase / extension / compensation / other; v2 increase / decrease / level / maintain / extension / compensation / reaffirmation / adjustment ('cut' is now 'decrease'; 'adjustment' = direction not stated; 'other' only if no type rule matches).",
+  "Quantity units: v2 also reads 'mbd' and 'kbd'.",
+  "Effective date: v1 took the first phrase anywhere in the sentence (could belong to another clause); v2 limits it to the clause and its own neighbouring clauses, accepts phrases without a year (date left empty), US-style dates ('February 1, 2003'), 'for the month of', and 'in <Month> <Year>' right after the quantity; a 'from <Month> <Year> levels/required production' baseline is not an effective date.",
+  "Sentence split also after a zero-width space; month lists ('January, February, and March 2026') are not split into clauses."
+ ],
+ "vocabulary": {
+  "increase": "production raised, ceiling raised, upward adjustment, graduated return of voluntary adjustments (2025-2026 'production adjustment of X' from the voluntary adjustments)",
+  "decrease": "cut, reduction, downward adjustment, voluntary cut",
+  "level": "a new production level, ceiling, quota, allocation, target or baseline set",
+  "maintain": "levels kept unchanged, adhere to, pause, continuation, status quo",
+  "extension": "an earlier adjustment or level extended in time",
+  "compensation": "compensation plans, periods or schedules decided",
+  "reaffirmation": "the clause reaffirms or reconfirms an earlier decision (kept but distinguishable; may carry the month's quantity, as in 2021-2022)",
+  "adjustment": "a production adjustment whose direction is not stated in the clause or sentence"
+ },
+ "decision_rules": {
+  "quantity": "(?<![\\w.])(?P<num>\\d[\\d,]*(?:\\.\\d+)?)\\s*(?P<unit>(?:(?:million|thousand)\\s+)?(?:mb/d|tb/d|kb/d|b/d|mbd|kbd|bpd|barrels per day|barrels a day|barrels/day))(?!\\w)",
+  "sentence_split": "(?<=[.!?])\\s+\\u200b?(?=[A-Z\\u2018\\u201c\"(])",
+  "clause_boundary": "; |, (?!\\d|(?:and )?(?:January|February|March|April|May|June|July|August|September|October|November|December)\\b)",
+  "decision_verb": "\\b(?:decid(?:ed|es|e)|agreed|agree|approved?|resolved|opted|re-?affirm(?:ed|s)?|re-?confirm(?:ed|s)?|will (?:implement|extend|compensate|adjust|be adjusted)|be adjusted|announcements? of (?:several )?opec|are announced by|announced voluntary (?:cut|adjustment)|announced on \\d)",
+  "imperative_verb": "(?:^|(?<=\\d\\. ))(?:Adjust|Extend|Reaffirm|Re-affirm|Reconfirm|Approve|Advance|Maintain|Continue|Increase|Decrease|Reduce|Agreed)\\b",
+  "production_object": "production|output|ceiling|quota|\\bcuts?\\b|adjustments?\\b|baseline|allocation|\\btarget|increments?|levels?\\b|compensation|status quo",
+  "exclude": [
+   {
+    "reason": "table_or_caption_text",
+    "scope": "statement",
+    "pattern": "\\*\\*\\*|\\((?:b/d|tb/d|kbd)\\)"
+   },
+   {
+    "reason": "recommendation",
+    "scope": "statement",
+    "pattern": "recommend"
+   },
+   {
+    "reason": "meeting_schedule",
+    "scope": "statement",
+    "pattern": "will meet|next meeting|decide on|will be decided|to be decided|convene|\\bhold\\b"
+   },
+   {
+    "reason": "conformity_or_monitoring",
+    "scope": "statement",
+    "pattern": "conformity|monitor|mandate|develop(?:ed)? (?:by the secretariat|a mechanism)|mechanism developed|commitment|flexibility|importance|compliance|adherence|secondary sources|assessments?\\b|\\breview\\b|cooperation|consultations|\\bestablish"
+   },
+   {
+    "reason": "price_or_intent",
+    "scope": "statement",
+    "pattern": "\\bprices?\\b|determination|willingness|readiness|intention|reassur"
+   },
+   {
+    "reason": "market_outlook",
+    "scope": "statement",
+    "pattern": "demand|forecast|expected|projected|estimated|anticipated|\\bgrowth|inventor|\\bstocks?\\b|outlook"
+   },
+   {
+    "reason": "history_recap",
+    "scope": "head",
+    "pattern": "\\brecall|\\bpreviously|in accordance with|following the decision|\\bas agreed|\\balready|\\(now \\d+\\)|through the declaration|\\bhad (?:been )?(?:decided|agreed|announced)|\\bha(?:s|ve) been (?:decided|agreed|announced)|met on [^,;]{0,40}and decided|(?:which|that) (?:was|were) (?:announced|agreed|decided)|(?:decided|agreed) (?:at|in|on|upon|under) the|subsequently"
+   },
+   {
+    "reason": "history_recap",
+    "scope": "previous_clause",
+    "pattern": "^ *held (?:on|in) "
+   }
+  ],
+  "types": [
+   {
+    "type": "reaffirmation",
+    "pattern": "^\\W*(?:\\w+\\W+){0,8}?(?:re-?affirm|re-?confirm)"
+   },
+   {
+    "type": "compensation",
+    "pattern": "compensat"
+   },
+   {
+    "type": "extension",
+    "pattern": "\\bextend|extension|prolong|roll(?:ed)? over"
+   },
+   {
+    "type": "maintain",
+    "pattern": "\\bmaintain|\\badhere|\\bpause|unchanged|\\bkeep\\b|continu(?:ed|ation)|\\babide|status quo|retain"
+   },
+   {
+    "type": "decrease",
+    "pattern": "\\bcuts?\\b|reduc|decrease|\\blower|downward|curb"
+   },
+   {
+    "type": "increase",
+    "pattern": "increase|\\braise|upward|restor|increments?\\b|phas(?:e|ed|ing)[ -]out|unwind|return of|make available"
+   },
+   {
+    "type": "adjustment",
+    "pattern": "adjust\\w*\\s+(?:\\w+\\s+){0,3}?(?:by|of)\\s+(?:around\\s+)?\\d|adjustments? of (?:around )?\\d"
+   },
+   {
+    "type": "level",
+    "pattern": "ceiling|quota|allocation|\\btarget|level|baseline"
+   },
+   {
+    "type": "adjustment",
+    "pattern": "adjust"
+   }
+  ],
+  "adjustment_direction_in_sentence": [
+   {
+    "type": "increase",
+    "pattern": "return of|unwind|from the [^;]{0,60}voluntary adjustments"
+   },
+   {
+    "type": "decrease",
+    "pattern": "downward|\\bcuts?\\b|reduc"
+   }
+  ],
+  "effective_from": "\\b(?:with effect from|effective(?: from| as of| on)?|as of|starting(?: from| in| on)?|beginning(?: in| on| from)?|commencing(?: on| in)?|for the month of|from)\\s+(?:(?P<d>\\d{1,2})(?:st|nd|rd|th)?(?: of)?\\s+(?P<m>January|February|March|April|May|June|July|August|September|October|November|December)|(?P<m2>January|February|March|April|May|June|July|August|September|October|November|December)(?:\\s+(?P<d2>\\d{1,2})(?:st|nd|rd|th)?(?!\\d))?)(?:\\s*,?\\s+(?P<y>\\d{4})(?!\\d))?(?!\\s*,?\\s*(?:levels?|required|production|reference|\\d))",
+  "effective_after_quantity": "(?:(?<=day )|(?<=b/d ))in (?P<m>January|February|March|April|May|June|July|August|September|October|November|December) (?P<y>\\d{4})(?!\\s+(?:levels?|required|production|reference))|^\\s*in (?P<m2>January|February|March|April|May|June|July|August|September|October|November|December) (?P<y2>\\d{4})\\s*$"
+ }
+}

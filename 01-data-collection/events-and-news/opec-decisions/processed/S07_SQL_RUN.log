@@ -1,0 +1,107 @@
+=== loader build
+load_opec_decisions_sqlserver.sql source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250 sha256=4dbecfb6e67150f3485e8230e10e970428f21269d66a1aadfa322e10acda2dc3
+073 sha256 190960e13502baed7379616150011de268cc9f64eae9b390c7b26dd8dd2b617b
+s06 inputs: 0ccb42b46a771f92e6221775f9792e20b7f366499120ba694b59639716bd137b fe8f5a9b993f939780be496934e1c010701e1753fbe13247ff7375efcff28712 6167ff9c15df5c0ed7645460ad96c4390f198e74801e275657389ed66768112a 
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+server_collation
+----------------
+SQL_Latin1_General_CP1_CI_AS
+=== migrations
+applied 75 migrations, last: 075_opec_target_views_v2.sql
+PASS: 073 applied a second time without error; its 39 objects unchanged
+=== state of the other sources before loading
+other_data_sources 1 1345807812
+other_source_snapshots 1 36943110
+policy_events_all 0 NULL
+module_definitions_outside_073 82 1195979410
+=== opec-decisions loader pass 1
+inserted source_snapshots=296
+inserted market_event_snapshot_lineage=296
+inserted market_events=240
+inserted market_event_decisions=142
+inserted market_event_quantities=2250
+LOADED source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250
+=== opec-decisions loader pass 2
+inserted source_snapshots=0
+inserted market_event_snapshot_lineage=0
+inserted market_events=0
+inserted market_event_decisions=0
+inserted market_event_quantities=0
+LOADED source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250
+=== S07 checks
+Warning: Null value is eliminated by an aggregate or other SET operation.
+Warning: Null value is eliminated by an aggregate or other SET operation.
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name result
+---------- ------
+all_fk_and_check_constraints_trusted PASS
+attribution_on_every_row_d19 PASS
+certifiable_quantities_2175_od013_3_od018_72 PASS
+children_join_their_release_same_date_and_page PASS
+constraints_present_073 PASS
+decision_types_v2_counts PASS
+decisions_owner_review_30_checked_112_by_sample_all_certifiable PASS
+keys_unique_release_url_page_cell_decision PASS
+known_at_nothing_before_available_from_date PASS
+no_opec_row_in_policy_events PASS
+row_counts_240_events_142_decisions_2250_quantities_296_snapshots PASS
+snapshots_registered_with_local_only_lineage PASS
+times_next_day_availability_range_event_dates_109 PASS
+units_as_printed_or_inferred_tbd_nothing_converted PASS
+=== other sources after the load
+PASS: other sources' rows, policy_events and modules outside 073 unchanged
+od_data_sources 1 756990667
+od_source_snapshots 296 1167576935
+od_snapshot_lineage 296 1355538288
+od_market_events 240 708936754
+od_market_event_decisions 142 1496751477
+od_market_event_quantities 2250 759340889
+=== full round trip: every stored row of the 5 tables against the CSVs and manifests (SHA-256 of all columns)
+source_snapshots: stored 296, files 296
+market_event_snapshot_lineage: stored 296, files 296
+market_events: stored 240, files 240
+market_event_decisions: stored 142, files 142
+market_event_quantities: stored 2250, files 2250
+PASS: round trip, all 3224 stored rows equal to the CSVs and manifests (every column, SHA-256 of UTF-16LE)
+=== negative check 0: a trailing space in a stored statement must make the loader THROW and roll back
+PASS: loader THREW on the trailing space (wds.market_event_decisions) and rolled back (counts, checksum and the altered length unchanged)
+=== negative check 1: a duplicate release key
+PASS: rejected by PK_market_events
+=== negative check 2: a second release on the same page snapshot
+PASS: rejected by UQ_market_events_page
+=== negative check 3: a decision without its release
+PASS: rejected by FK_market_event_decisions_event
+=== negative check 4: a table cell read from an unregistered file
+PASS: rejected by FK_market_event_quantities_file
+=== negative check 5: available_from_date equal to published_date (same-day use, D21)
+PASS: rejected by CK_market_events_available
+=== negative check 6: an event_date after publication
+PASS: rejected by CK_market_events_event_date
+=== negative check 7: an inferred unit other than tb/d (D20 item 4)
+PASS: rejected by CK_market_event_quantities_unit
+=== negative check 8: a flagged cell marked certifiable (OD-013, OD-018)
+PASS: rejected by CK_market_event_quantities_certifiable
+=== negative check 9: a certifiable decision without the owner's review (OD-020)
+PASS: rejected by CK_market_event_decisions_review
+=== negative check 10: a decision type outside the v2 vocabulary
+PASS: rejected by CK_market_event_decisions_type
+=== negative check 11: a row without the OPEC attribution (D19)
+PASS: rejected by CK_market_event_quantities_text
+=== negative check 12: snapshot lineage with storage other than local only (D19)
+PASS: rejected by CK_market_event_snapshot_lineage_values
+=== negative check 13: a table period month that does not exist (2024-13)
+PASS: rejected by CK_market_event_quantities_period
+=== after the negative checks: loader again (must reconcile with 0 inserts), rows unchanged
+inserted source_snapshots=0
+inserted market_event_snapshot_lineage=0
+inserted market_events=0
+inserted market_event_decisions=0
+inserted market_event_quantities=0
+LOADED source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250
+PASS: opec-decisions rows unchanged after the negative checks
+ALL CHECKS PASSED
