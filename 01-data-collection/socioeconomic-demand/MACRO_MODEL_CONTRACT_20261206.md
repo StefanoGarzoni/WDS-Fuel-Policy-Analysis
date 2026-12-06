@@ -1,0 +1,31 @@
+# Category 4 shared native model — candidate contract (2026-12-06)
+
+**Design only, not canonical DDL.** Existing 001 provenance remains authoritative. No new S09. Physical storage choices and exact keys must be validated against normalized actual inputs, not inferred from counts.
+
+## Native grain and lineage
+
+| Logical entity | Candidate grain / purpose |
+| --- | --- |
+| Source snapshot (existing) | Existing source_id + immutable raw SHA; independent data and structure snapshot bindings, parent archive and raw member paths; never derive publication date from observation month |
+| Macro dataset/structure | Provider, flow, DSD agency/id/version, actual metadata SHA and published native dimension definitions |
+| Macro native series | Provider + source scope + exact ordered dimension codes; classification/valuation/base/edition remain explicit. Compare codes only within pinned concept/codelist semantics; deterministic hash with canonical JSON, verify full key to detect collisions |
+| Physical source binding | Data SHA + native series locator and actual period axis; explicit row/column or XML series/observation ordinal; preserve exact native attributes and raw token, missing state and flags |
+| Macro observations (candidate wds.macro_controls) | Verified source-native or explicitly reconciled series + actual native period + appropriate vintage/edition, value state, exact original token, optional checked DECIMAL projection; preserve unresolved variants and evidence |
+| Equivalence / analytical selection | Versioned rule, scope, tested equality/semantic rationale, both evidence references, optional approved primary reference; no fuzzy join or automatic latest selection |
+| Native workbook/report cells | Source SHA + nested member SHA + sheet/page + original row/column/cell locator; raw labels, number format, source period, printed unit, measure and scope only after review |
+
+Do not replicate 25+ million missing HICP/income positions into both a fact and a second identical evidence row by default. Measure run compression or series-axis representation on the actual matrices. If used, encode only exact contiguous native cells with identical state/token/flag on observed source axes, and certify full reconstruction including missing markers, source locator, count and digest. Genuine numeric zeros distinct from missing and absent. Preserve native string even if numeric exceeds SQL precision; no silently rounded projection. Stable source IDs ECONOMIC_CONTROLS, REGIONAL_INCOME and INFLATION_HICP as registered, not one new source ID per analytical question. Use source-specific metadata and exact source_snapshot FK. No unapproved lossy compression.
+
+## Explicit nonduplication decisions
+
+- GDP quarterly common scope: 12969 exact numeric matches, 354 current-price note-only differences. Candidate shared analytical fact with both original bindings; preserve metadata. Do not deduplicate other codes by label or coincident value.
+- Industrial production: index bases 2005/2010/2015/2021 distinct; labour editions distinct; SEC95/SEC2010 distinct. Age, sex, seasonal adjustment, valuation, industry code, reference geography, edition and frequency not optional key shortcuts.
+- HICP: archived coicop and current coicop18 separate; original index bases and rate units distinct. No implicit splice even all-items. Regional household income direction/ESA item/unit/NUTS vintage distinct; no derived GDP proxy substitution.
+- Tourism ISTAT exact repeated payloads verified across five flows; one native fact per verified scope/key with all physical references. Eurostat regional year+month dimension preserves annual axis, M01–M12 only valid monthly derivation; provider revisions, 2025 scope change, national/regional overlaps and cross-provider survey equivalence require explicit authority rules. No addition of arrivals/nights or rates across nonadditive groups.
+- Traffic: vehicle counts, flows, IMR, TGM, vehicle-km, freight tonnes/tonne-km, actual/forecast not equivalent. CNIT repeated ACI/fuel/macro tables are evidence or excluded with reason, not new copies of certified facts.
+- Oil: canonical 017/018 and source FUEL_MARKET__OIL_IMPORTS_STOCKS reused, Category 4 logical consumer adds zero duplicate base facts. Revision delta under same canonical source identity, frozen snapshot unchanged; additive overlay may expose selected newer vintage only after real diff/SQL gate.
+- Cross-category MASE and UNRAE reported fuel data audit still open. Same values from independent source or genuinely revised vintages are not blindly deleted. Different analytical use alone never justifies a second physical fact.
+
+## Acceptance
+
+Full source-native replay, explicit dispositions for missing/non-numeric/rights/gaps, all original lineage, verified semantic mapping, exact SQL readback twice and second load zero, deliberate conflict rollback, no orphan or untrusted constraints, study country and period joins with geography/frequency/unit guards. Canonical migration reconciliation against latest main and category-wide P01–P07/B01–B06 distinct. No SQL claims until actual gate.

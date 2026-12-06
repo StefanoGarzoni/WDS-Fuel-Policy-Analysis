@@ -18,3 +18,5 @@
 - TS-A03: five ISTAT XMLs share exact native observations; 484,554 repeated positions identical in values and attributes, no conflicts. Actual FREQ includes A and M even for nominally annual/monthly flows. TS-A04: regional Eurostat native annual axis plus month dimension, R2 exact DSD validator staged; historic index unavailable, actual 2026 historical XLSX acquired. [Audit](../TRAFFIC_TOURISM_R2_20261205.md).
 
 - TS-A04 regional data recovery resolved, all three Eurostat matrices verified. Historical index/PDF failures persist; document limitations retained. TS-A05: national/regional nights 864 comparable keys, 189 differing numeric; preserve native unit and month/annual aggregate scope, select authority before analytical joins. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
+
+- TS-A05: historical 104-workbook inventory verified; actual 2 XLSX physical profile PASS, 102 tourism XLS pending xlrd. Preserve workbook/sheet/cell and original formats; no conversion into inferred facts. [Checkpoint](../S05_RECONCILIATION_20261206.md).

@@ -1,0 +1,557 @@
+{
+  "archive_sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+  "common_native_code_period_keys": 12969,
+  "examples_not_exact": [
+    {
+      "gdp": [
+        "228187.2",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1995-Q1",
+      "resources_uses": [
+        "228187.2",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "245046.4",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1995-Q2",
+      "resources_uses": [
+        "245046.4",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "243764.3",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1995-Q3",
+      "resources_uses": [
+        "243764.3",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "273523",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1995-Q4",
+      "resources_uses": [
+        "273523",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "244759.6",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1996-Q1",
+      "resources_uses": [
+        "244759.6",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "260767.4",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1996-Q2",
+      "resources_uses": [
+        "260767.4",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "258310.9",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1996-Q3",
+      "resources_uses": [
+        "258310.9",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    },
+    {
+      "gdp": [
+        "283907.5",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N3"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "period": "1996-Q4",
+      "resources_uses": [
+        "283907.5",
+        [
+          [
+            "NOTE_ADJUSTMENT",
+            "CORREZ__N_N1"
+          ],
+          [
+            "NOTE_EDITION",
+            "T_BIS__BENC2024"
+          ],
+          [
+            "NOTE_VALUATION",
+            "VAL__V_N1"
+          ],
+          [
+            "UNIT_MEAS",
+            "EURO"
+          ],
+          [
+            "UNIT_MULT",
+            "6"
+          ]
+        ],
+        []
+      ],
+      "series": {
+        "ADJUSTMENT": "N",
+        "DATA_TYPE_AGGR": "B1GQ_B_W2_S1",
+        "EDITION": "2024M10",
+        "FREQ": "Q",
+        "REF_AREA": "IT",
+        "VALUATION": "V"
+      }
+    }
+  ],
+  "flow_positions": {
+    "163_156_DF_DCCN_SQCQ_1": 191331,
+    "163_184_DF_DCCN_PILQ_1": 82809
+  },
+  "gdp_only": 69840,
+  "measure_codelists": [
+    [
+      "IT1",
+      "CL_TIPO_DATO_SEQNZCONTI1",
+      "1.0"
+    ],
+    [
+      "IT1",
+      "CL_TIPO_DATO_PIL_SEC2010",
+      "1.0"
+    ]
+  ],
+  "measure_labels": {
+    "B1GQ_B_W2_S1": {
+      "gdp": {
+        "en": "gross domestic product at market prices",
+        "it": "prodotto interno lordo ai prezzi di mercato"
+      },
+      "labels_exact": true,
+      "resources_uses": {
+        "en": "gross domestic product at market prices",
+        "it": "prodotto interno lordo ai prezzi di mercato"
+      }
+    }
+  },
+  "payload_differences": {
+    "series:NOTE_VALUATION": 354
+  },
+  "per_measure": {
+    "B1GQ_B_W2_S1": {
+      "common": 12969,
+      "equal_numeric": 12969,
+      "exact_payload": 12615
+    }
+  },
+  "resources_uses_only": 178362,
+  "status": "DIAGNOSTIC_NO_AUTOMATIC_MERGE",
+  "totals": {
+    "common": 12969,
+    "equal_numeric": 12969,
+    "exact_payload": 12615
+  }
+}

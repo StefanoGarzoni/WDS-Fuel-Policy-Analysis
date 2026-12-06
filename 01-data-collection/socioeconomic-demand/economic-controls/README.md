@@ -49,3 +49,5 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 ## Integration
 
 Economic production, employment and activity as price/demand controls. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+
+S05 partial: [quarterly GDP overlap and historical physical profiling](../S05_RECONCILIATION_20261206.md); common value selection planned, not normalized. 9 economic XLS pending full BIFF8 profiling.

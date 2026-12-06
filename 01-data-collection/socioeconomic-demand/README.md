@@ -39,3 +39,5 @@ Petrol/diesel deliveries, income, inflation, economic activity, traffic, tourism
 **Analysis convention:** Respect each indicator's original frequency, units, revision history and release lag. Compare volume and mass statistics only after documented conversion.
 
 [Collection workflow and SQL-compatible data contract](../README.md).
+
+S05 partial reconciliation (2026-12-06): [checkpoint and owner gate](S05_RECONCILIATION_20261206.md); [shared model contract](MACRO_MODEL_CONTRACT_20261206.md). GDP 12,969 common exact numeric matches reviewed; historical and oil full comparison staged. Only MASE S09; no migration yet.

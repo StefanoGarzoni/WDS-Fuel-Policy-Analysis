@@ -74,3 +74,5 @@ Category 4 Eurostat checkpoint (2026-12-05): [income/HICP S03 + structural S04](
 Category 4 (2026-12-05): final selected [Traffic Activity/Tourism Seasonality acquisition batch](01-data-collection/socioeconomic-demand/TRAFFIC_TOURISM_BATCH_20261205.md) staged. 1/7 S09; acquired/structurally reviewed datasets still require semantic normalization and SQL certification. No integrated build claim.
 
 Category 4 (2026-12-06): [Traffic/tourism statistical acquisition](01-data-collection/socioeconomic-demand/TRAFFIC_TOURISM_R3_20261206.md) complete for selected flows; document review, normalization, publication and SQL pending. 1/7 S09.
+
+Category 4 S05 partial reconciliation (2026-12-06): [checkpoint](01-data-collection/socioeconomic-demand/S05_RECONCILIATION_20261206.md). Exact GDP overlap, oil revision and historical profiling gate staged. MASE only S09; no integrated build claim.

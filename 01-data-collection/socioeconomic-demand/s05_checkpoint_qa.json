@@ -1,0 +1,27 @@
+{
+  "status": "S05_PARTIAL_OWNER_GATE_REQUIRED",
+  "gdp": {
+    "common": 12969,
+    "exact_numeric": 12969,
+    "exact_payload": 12615,
+    "valuation_note_only": 354,
+    "report_sha256": "e24697604e1d60c9315fda4eb056b590eee7bcde91e6d40ae8d708b6014c1680"
+  },
+  "oil": {
+    "current_self_compare_positions": 57676050,
+    "fixture_tests": "PASS",
+    "real_old_new_comparison": "PENDING",
+    "self_compare_sha256": "6b4e5ffa9a4c374214ad5490af4066d082c25f740ad3a88f5d95d42f590ee42a"
+  },
+  "historical": {
+    "workbooks": 113,
+    "xls": 111,
+    "xlsx": 2,
+    "local_profiled": 2,
+    "local_cells": 2259,
+    "local_sheets": 10,
+    "full_xls_profile": "PENDING_XLRD",
+    "subset_report_sha256": "6e0f8dbc32459fbe95782f046442a210ea7e59bfd4a82b243a61147e89eaf86c"
+  },
+  "main": "c1e7e1ee0607fbae1901d8ba59e99ad0962fb431"
+}

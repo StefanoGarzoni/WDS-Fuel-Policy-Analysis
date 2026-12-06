@@ -22,3 +22,5 @@ Current Eurostat import catalogue shows a 2026-12-03 update after the frozen sna
 R1 refresh originals acquired (2026-12-05): imports 24,498,556 numeric positions, stocks 7,972,528, same outer observed dates as frozen baseline. Owner profile; raw hashes independently verified. Counts differ but are not an additive delta. Exact cell diff and metadata pending. See [R2 QA](../eurostat_macro_r2_qa.json).
 
 R3: both current original TSV and SDMX metadata pairs verified; full matrix profiles independently matched owner. Both new hashes differ from frozen Category 1. Numeric net count +112,914 imports and +37,915 stocks, not an exact revision delta. No new physical fact load; exact old/new native-cell comparison and consumer SQL gate pending. [Audit](../EUROSTAT_MACRO_R3_20261205.md).
+
+2026-12-06: exact native-cell revision comparator staged; local 57,676,050 current positions self-compared, old/new actual comparison pending. [Checkpoint](../S05_RECONCILIATION_20261206.md). Existing source frozen.
