@@ -49,3 +49,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [MIT selected road summary extraction](S05_MIT_ROAD_SUMMARY_20261206.md) PASS: 260 original percentage cells, 85 candidate comparison keys, 17 discordant keys. Remaining documents and SQL pending.
 
 [Historical tourism and cross-category overlap](S05_HISTORICAL_TOURISM_UNRAE_20261206.md): 1,174 selected historical tourism cells, 90 exact reconciliations, 114 UNRAE/MASE comparisons (23 differing). No new S09.
+
+[Bounded native storage benchmark](S05_STORAGE_BENCHMARK_20261206.md): actual 549,162 sampled positions reconstructed in three layouts locally, SQL Server benchmark owner gate staged. Full scope SQL and document/publication gates pending.

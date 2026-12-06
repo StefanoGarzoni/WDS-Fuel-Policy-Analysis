@@ -1,0 +1,272 @@
+{
+  "axis_rows": 2861,
+  "flows": {
+    "nama_10r_2hhinc": {
+      "dimensions": [
+        "freq",
+        "unit",
+        "direct",
+        "na_item",
+        "geo"
+      ],
+      "flow_id": 1,
+      "positions": 4650,
+      "raw_sha256": "2ee8ab19ccd919b39c9f35fa759838bb9b42dc192db1c945ed994bad7823f152",
+      "series": 186,
+      "source_strata": {
+        "DE": 28,
+        "ES": 42,
+        "FR": 30,
+        "IT": 34,
+        "OTHER": 12238
+      }
+    },
+    "prc_hicp_manr": {
+      "dimensions": [
+        "freq",
+        "unit",
+        "coicop",
+        "geo"
+      ],
+      "flow_id": 2,
+      "positions": 66816,
+      "raw_sha256": "a4f410418b5a8479098d4c13fd00147a85bd7148a32d79f45e08ad320e93c054",
+      "series": 192,
+      "source_strata": {
+        "DE": 447,
+        "ES": 396,
+        "FR": 441,
+        "IT": 410,
+        "OTHER": 16037
+      }
+    },
+    "prc_hicp_midx": {
+      "dimensions": [
+        "freq",
+        "unit",
+        "coicop",
+        "geo"
+      ],
+      "flow_id": 3,
+      "positions": 69120,
+      "raw_sha256": "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
+      "series": 192,
+      "source_strata": {
+        "DE": 770,
+        "ES": 685,
+        "FR": 1204,
+        "IT": 707,
+        "OTHER": 26059
+      }
+    },
+    "prc_hicp_minr": {
+      "dimensions": [
+        "freq",
+        "unit",
+        "coicop18",
+        "geo"
+      ],
+      "flow_id": 4,
+      "positions": 71232,
+      "raw_sha256": "790ca8ce05013b1ac6889e17c3b4a45034201e5c54e7bfaa4a3362c187b2baff",
+      "series": 192,
+      "source_strata": {
+        "DE": 2487,
+        "ES": 2217,
+        "FR": 2450,
+        "IT": 2354,
+        "OTHER": 90712
+      }
+    },
+    "prc_hicp_mmor": {
+      "dimensions": [
+        "freq",
+        "unit",
+        "coicop",
+        "geo"
+      ],
+      "flow_id": 5,
+      "positions": 68928,
+      "raw_sha256": "ff2318e891f9834c5275d5e9e13bc4a5ee07aed6aabbb37f7eded8ec3a92453f",
+      "series": 192,
+      "source_strata": {
+        "DE": 447,
+        "ES": 396,
+        "FR": 441,
+        "IT": 410,
+        "OTHER": 16038
+      }
+    },
+    "prc_hicp_mv12r": {
+      "dimensions": [
+        "freq",
+        "unit",
+        "coicop",
+        "geo"
+      ],
+      "flow_id": 6,
+      "positions": 64704,
+      "raw_sha256": "ee6844626a32cb20a78f5824b5fe9ebe8fd75ac78d920e15de8c71eab54f0eb5",
+      "series": 192,
+      "source_strata": {
+        "DE": 447,
+        "ES": 394,
+        "FR": 437,
+        "IT": 408,
+        "OTHER": 15918
+      }
+    },
+    "road_go_ta_tott": {
+      "dimensions": [
+        "freq",
+        "tra_type",
+        "tra_oper",
+        "unit",
+        "geo"
+      ],
+      "flow_id": 7,
+      "positions": 5184,
+      "raw_sha256": "2ea7e781a6702ce2e173c81ad4dfcb475c9577a0a763ab9248d22ebfe01636a7",
+      "series": 192,
+      "source_strata": {
+        "DE": 99,
+        "ES": 99,
+        "FR": 99,
+        "IT": 72,
+        "OTHER": 3267
+      }
+    },
+    "road_go_tq_tott": {
+      "dimensions": [
+        "freq",
+        "tra_type",
+        "tra_oper",
+        "unit",
+        "geo"
+      ],
+      "flow_id": 8,
+      "positions": 27840,
+      "raw_sha256": "facb4e072105f7d83ec46ec0b5d6a40aebbb104ba7907a5dca2dc332a348da90",
+      "series": 192,
+      "source_strata": {
+        "DE": 99,
+        "ES": 99,
+        "FR": 99,
+        "IT": 72,
+        "OTHER": 3267
+      }
+    },
+    "tour_occ_arm": {
+      "dimensions": [
+        "freq",
+        "c_resid",
+        "unit",
+        "nace_r2",
+        "geo"
+      ],
+      "flow_id": 9,
+      "positions": 84864,
+      "raw_sha256": "3129caaef84e3393f3463dcf0dc9042295a2108256d959dd151ab05949c043fb",
+      "series": 192,
+      "source_strata": {
+        "DE": 51,
+        "ES": 51,
+        "FR": 51,
+        "IT": 51,
+        "OTHER": 1826
+      }
+    },
+    "tour_occ_nim": {
+      "dimensions": [
+        "freq",
+        "c_resid",
+        "unit",
+        "nace_r2",
+        "geo"
+      ],
+      "flow_id": 10,
+      "positions": 84672,
+      "raw_sha256": "71c256a8834536ba8da73512d0eaf0f60680bcbb1289ec681a6d47326824592a",
+      "series": 192,
+      "source_strata": {
+        "DE": 51,
+        "ES": 51,
+        "FR": 51,
+        "IT": 51,
+        "OTHER": 1822
+      }
+    },
+    "tour_occ_nin2m": {
+      "dimensions": [
+        "freq",
+        "c_resid",
+        "nace_r2",
+        "month",
+        "unit",
+        "geo"
+      ],
+      "flow_id": 11,
+      "positions": 1152,
+      "raw_sha256": "b44ab795aa6eee28da48ba8c882a408d85331ef0803269c84bfd962ed0565588",
+      "series": 192,
+      "source_strata": {
+        "DE": 195,
+        "ES": 195,
+        "FR": 195,
+        "IT": 195,
+        "OTHER": 157380
+      }
+    }
+  },
+  "layouts": {
+    "dense": {
+      "rows": 549162,
+      "sha256": "3b0c1947ba98fd6412009c41226a01881d5eb5e2707f145e23f59ea75c9cd1b0",
+      "stored_rows": 549162,
+      "workloads": {
+        "single_series": {
+          "rows": 12,
+          "sha256": "bfba411b5a3491dd34c68389bbfb51ae4d25a98fc8bf6f6b4803c28f27804a91"
+        },
+        "study_geos": {
+          "rows": 74930,
+          "sha256": "93f81cebd461c67ef31d5a72db98c6c4b918bdc2eea26dafcae81192c4de92e9"
+        }
+      }
+    },
+    "hybrid": {
+      "rows": 549162,
+      "sha256": "3b0c1947ba98fd6412009c41226a01881d5eb5e2707f145e23f59ea75c9cd1b0",
+      "stored_rows": 325288,
+      "workloads": {
+        "single_series": {
+          "rows": 12,
+          "sha256": "bfba411b5a3491dd34c68389bbfb51ae4d25a98fc8bf6f6b4803c28f27804a91"
+        },
+        "study_geos": {
+          "rows": 74930,
+          "sha256": "93f81cebd461c67ef31d5a72db98c6c4b918bdc2eea26dafcae81192c4de92e9"
+        }
+      }
+    },
+    "rle": {
+      "rows": 549162,
+      "sha256": "3b0c1947ba98fd6412009c41226a01881d5eb5e2707f145e23f59ea75c9cd1b0",
+      "stored_rows": 279849,
+      "workloads": {
+        "single_series": {
+          "rows": 12,
+          "sha256": "bfba411b5a3491dd34c68389bbfb51ae4d25a98fc8bf6f6b4803c28f27804a91"
+        },
+        "study_geos": {
+          "rows": 74930,
+          "sha256": "93f81cebd461c67ef31d5a72db98c6c4b918bdc2eea26dafcae81192c4de92e9"
+        }
+      }
+    }
+  },
+  "positions": 549162,
+  "series": 2106,
+  "sql_server": "NOT_RUN",
+  "status": "NATIVE_STORAGE_SAMPLE_LOCAL_PASS"
+}

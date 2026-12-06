@@ -180,3 +180,5 @@ Category 4 [tourism provider S05 comparison](socioeconomic-demand/S05_TOURISM_PR
 Category 4 [MIT road summary S05 partial](socioeconomic-demand/S05_MIT_ROAD_SUMMARY_20261206.md) PASS, 260 source percentage cells; full document scope and SQL pending.
 
 Category 4 [historical tourism/UNRAE reconciliation](socioeconomic-demand/S05_HISTORICAL_TOURISM_UNRAE_20261206.md) selected PASS; additional document scope and SQL pending.
+
+Category 4 [storage benchmark](socioeconomic-demand/S05_STORAGE_BENCHMARK_20261206.md) local PASS; real SQL sample staged, not S09.

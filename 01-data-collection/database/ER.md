@@ -959,3 +959,5 @@ Category 4 tourism S05 [bounded provider comparison](../socioeconomic-demand/S05
 Category 4 traffic [selected MIT extraction](../socioeconomic-demand/S05_MIT_ROAD_SUMMARY_20261206.md): 260 source percentage cells, 85 candidate comparison keys with 17 discordant. Preserve native comparison period, reference, edition and PDF locator; no canonical DDL or S09.
 
 Category 4 [historical tourism and cross-category overlap](../socioeconomic-demand/S05_HISTORICAL_TOURISM_UNRAE_20261206.md): 1,174 historical physical cells and 90 equal comparisons; historic scale/coverage explicit. UNRAE reported consumption diagnostic, no copy of prior certified facts. No new DDL or S09.
+
+Category 4 [bounded storage experiment](../socioeconomic-demand/S05_STORAGE_BENCHMARK_20261206.md): local exact reconstruction of 549,162 actual cells across three candidate layouts; SQL benchmark isolated/staged, no canonical DDL. Final schema remains subject to real validation and full provenance/revision rules.
