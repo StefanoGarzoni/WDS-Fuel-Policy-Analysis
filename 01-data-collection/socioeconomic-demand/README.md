@@ -63,3 +63,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Full batched SQL owner PASS](S06_BATCHED_OWNER_PASS_20261206.md): 35/35 batches, 11/11 matrices, 69,917,722 physical positions, double exact reconstruction, zero unprojectable numerics; independent evidence review PASS. No simultaneous cumulative build or new S09.
 
 [Remaining native owner gate](S06_REMAINING_NATIVE_GATE_20261206.md): ISTAT sequential native SQL and four selected export replays staged; local self-test PASS, real SQL pending. No new S09.
+
+[Remaining gate R2 retry](S06_REMAINING_RETRY_R2_20261206.md): R1 three export replays PASS, oil export generated but QA filename mismatch, ISTAT blocked by missing lxml. Corrected wrapper staged with verified cache reuse; real SQL pending.

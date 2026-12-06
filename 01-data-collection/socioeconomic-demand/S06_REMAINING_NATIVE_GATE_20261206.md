@@ -18,3 +18,5 @@ python run_cat4_remaining_gate.py --repo <repo> --downloads <Downloads> --cache 
 ```
 
 Return WDS_CAT4_REMAINING_*_EVIDENCE.zip. Success CAT4_REMAINING_OWNER_PASS_REVIEW_PENDING. The owner SQL gate remains pending. Later: canonical registry/loader, broader historical and traffic semantic dispositions, filtered archive publication, oil effective overlay validation against canonical baseline, actual simultaneous integration and S09. Category 4 remains 1/7. Original Eurostat evidence ZIP independently verified but original ZIP bytes not yet published on repository. Main and colleague's migrations unchanged.
+
+[Remaining gate R2 retry](S06_REMAINING_RETRY_R2_20261206.md): R1 three export replays PASS, oil export generated but QA filename mismatch, ISTAT blocked by missing lxml. Corrected wrapper staged with verified cache reuse; real SQL pending.
