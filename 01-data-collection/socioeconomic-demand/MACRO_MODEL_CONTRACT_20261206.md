@@ -47,3 +47,5 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 [Real SQL storage sample and UNRAE/MASE replay](S05_STORAGE_OWNER_PASS_20261206.md): owner gate 8/8 PASS, independent ZIP integrity review PASS; split numeric/missing layout candidate selected, full SQL certification pending. No new S09.
 
 [Full Eurostat split-matrix candidate](S06_SPLIT_MATRIX_CANDIDATE_20261206.md): implementation and local fixture PASS, full native SQL gate staged, no new S09.
+
+[Full batched SQL owner PASS](S06_BATCHED_OWNER_PASS_20261206.md): 35/35 batches, 11/11 matrices, 69,917,722 physical positions, double exact reconstruction, zero unprojectable numerics; independent evidence review PASS. No simultaneous cumulative build or new S09.

@@ -59,3 +59,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Full Eurostat split-matrix candidate](S06_SPLIT_MATRIX_CANDIDATE_20261206.md): implementation and local fixture PASS, full native SQL gate staged, no new S09.
 
 [Low-disk sequential SQL gate](S06_BATCHED_DISK_GATE_20261206.md): laptop preflight stopped before SQL, revised batch coverage candidate tested locally; full simultaneous build still required. No new S09.
+
+[Full batched SQL owner PASS](S06_BATCHED_OWNER_PASS_20261206.md): 35/35 batches, 11/11 matrices, 69,917,722 physical positions, double exact reconstruction, zero unprojectable numerics; independent evidence review PASS. No simultaneous cumulative build or new S09.

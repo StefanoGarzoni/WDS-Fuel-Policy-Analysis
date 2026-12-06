@@ -22,3 +22,5 @@ Read each batch back twice; hash full matrix reconstructed from SQL across batch
 - [test_cat4_batched_matrix_gate.py](test_cat4_batched_matrix_gate.py): SQLite reconstruction across two batches twice, original ordinals, invalid full digest and too-small batch rejection. Existing 3 fixture methods plus new method PASS. All candidate Python sources compiled. Missing-archive fixture generates PARTIAL ZIP with CRC PASS. No real SQL execution performed locally.
 
 Owner runs the batched wrapper with --repo, --downloads and same --cache as previous attempt. Required output WDS_CAT4_NATIVE_BATCHED_*_EVIDENCE.zip. Success CAT4_NATIVE_BATCHED_OWNER_PASS_REVIEW_PENDING. Partial report preserves completed batch evidence; normalized cache reusable, no automatic skip of prior SQL batches. Review before certification. Category remains 1/7 S09.
+
+[Full batched SQL owner PASS](S06_BATCHED_OWNER_PASS_20261206.md): 35/35 batches, 11/11 matrices, 69,917,722 physical positions, double exact reconstruction, zero unprojectable numerics; independent evidence review PASS. No simultaneous cumulative build or new S09.
