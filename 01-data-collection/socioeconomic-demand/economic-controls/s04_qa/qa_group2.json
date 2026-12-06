@@ -1,0 +1,174 @@
+{
+  "archive_sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+  "flows": [
+    {
+      "data_sha256": "7a57ec5b19fb5282c2e54080ea03042084032ffaf55e9b2491878e66ced3017f",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 2,
+        "AGE": 8,
+        "DATA_TYPE": 1,
+        "EDITION": 59,
+        "FREQ": 1,
+        "REF_AREA": 1,
+        "SEX": 3
+      },
+      "family": "unemployment_rate_monthly",
+      "first": "2004-01",
+      "flow": "151_874_DF_DCCV_TAXDISOCCUMENS1_1",
+      "frequencies": {
+        "M": 289100
+      },
+      "last": "2026-10",
+      "positions": 289100,
+      "series": 1180,
+      "states": {
+        "numeric": 289100
+      },
+      "structure_sha256": "e8908980442f593f7aaec1dd814b6c5cc07a64def2d6eb3dddcdd6552b9e4ca7",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "ebe4a99e2891af52f70a27c6811cedbbbd5ecafe93b7f276f0f42908b1182b5b",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 2,
+        "AGE": 8,
+        "DATA_TYPE": 1,
+        "EDITION": 59,
+        "FREQ": 1,
+        "REF_AREA": 1,
+        "SEX": 3
+      },
+      "family": "unemployed_monthly",
+      "first": "2004-01",
+      "flow": "151_877_DF_DCCV_DISOCCUPTMENS1_1",
+      "frequencies": {
+        "M": 289100
+      },
+      "last": "2026-10",
+      "positions": 289100,
+      "series": 1180,
+      "states": {
+        "numeric": 289100
+      },
+      "structure_sha256": "251678af2cca9671b00fee85988c13551da4cca53d0f0dbcf123a2aaa701cebd",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "29de6f08707abe82402f670139e7bb876610f90434084555b721eb4ebb55a5e8",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "DATA_TYPE_AGGR": 15,
+        "EDITION": 21,
+        "FREQ": 1,
+        "REF_AREA": 1,
+        "VALUATION": 3
+      },
+      "family": "resources_uses_quarterly",
+      "first": "1995-Q1",
+      "flow": "163_156_DF_DCCN_SQCQ_1",
+      "frequencies": {
+        "Q": 191331
+      },
+      "last": "2026-Q3",
+      "positions": 191331,
+      "series": 1593,
+      "states": {
+        "missing": 12969,
+        "numeric": 178362
+      },
+      "structure_sha256": "ef56576e8abcb59c49bab5dcf7ca556342751e5a35e9e1ec0fc42a069ed8c99e",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "7a0f3dd86075f66f2b61c91d7cf93a5c0852663980079b01ad0e4a36c26fe9f3",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "DATA_TYPE_AGGR": 11,
+        "EDITION": 12,
+        "FREQ": 1,
+        "REF_AREA": 1,
+        "VALUATION": 3
+      },
+      "family": "gdp_quarterly",
+      "first": "1995-Q1",
+      "flow": "163_184_DF_DCCN_PILQ_1",
+      "frequencies": {
+        "Q": 82809
+      },
+      "last": "2026-Q3",
+      "positions": 82809,
+      "series": 684,
+      "states": {
+        "missing": 17388,
+        "numeric": 65421
+      },
+      "structure_sha256": "8b17edfc29800740d3f170ad4ff0dd7d2c94b6cb210a5a6273664cdb1cd3497d",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "c480fdb13f9193fad614e5f7e14d44bcad8e9cb98359a62644cf10d25b2bff4b",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "BRKDW_INDUSTRY_NACE_REV2": 23,
+        "DATA_TYPE_AGGR": 4,
+        "EDITION": 12,
+        "EMPLOYMENT_STATUS": 3,
+        "FREQ": 1,
+        "INSTITUTIONAL_SECTOR": 1,
+        "REF_AREA": 1,
+        "TYPE_EMPLOYMENT": 1
+      },
+      "family": "national_accounts_employment_quarterly",
+      "first": "1995-Q1",
+      "flow": "163_88_DF_DCCN_OCCQSEC2010_1",
+      "frequencies": {
+        "Q": 914733
+      },
+      "last": "2026-Q3",
+      "positions": 914733,
+      "series": 7452,
+      "states": {
+        "missing": 5103,
+        "numeric": 909630
+      },
+      "structure_sha256": "1bfaf07820d3fd03f750518b66e03f93aa51f96b5828e9ee1613f51deb453de0",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "2ed7f78d87df6da700cabd3cf75638d17b6ae7326b6ae457e2d97d2f4cd66a47",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 1,
+        "BRKDW_INDUSTRY_NACE_REV2": 93,
+        "DATA_TYPE_AGGR": 2,
+        "EDITION": 5,
+        "EXPEND_PURPOSE_COICOPCOFOG": 1,
+        "FREQ": 1,
+        "NONFIN_ASSETS": 1,
+        "PRICE": 2,
+        "REF_AREA": 1,
+        "VALUATION": 3
+      },
+      "family": "production_value_added_annual",
+      "first": "1995",
+      "flow": "92_1225_DF_DCCN_ANA1_1",
+      "frequencies": {
+        "A": 160512
+      },
+      "last": "2025",
+      "positions": 160512,
+      "series": 5580,
+      "states": {
+        "numeric": 160512
+      },
+      "structure_sha256": "a0750349dd589bec4ba4f58c348c369e167864d3e5d2db61ce2418c393d93d3b",
+      "unknown_codes": {}
+    }
+  ],
+  "positions": 1927585,
+  "states": {
+    "missing": 35460,
+    "nonnumeric": 0,
+    "numeric": 1892125
+  },
+  "status": "S04_SUBSET_NATIVE_STRUCTURE_AUDITED"
+}

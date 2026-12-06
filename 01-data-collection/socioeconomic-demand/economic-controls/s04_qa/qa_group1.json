@@ -1,0 +1,247 @@
+{
+  "archive_sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+  "flows": [
+    {
+      "data_sha256": "a9e7df9ed4d7a4ed7ad9f4126bbc9b0a73b4e135c779d2cfe7ed54f86fd4a14a",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "DATA_TYPE": 1,
+        "ECON_ACTIVITY_NACE_2007": 347,
+        "FREQ": 1,
+        "REF_AREA": 1
+      },
+      "family": "industrial_2015",
+      "first": "1990-01",
+      "flow": "115_333_DF_DCSC_INDXPRODIND_1_1",
+      "frequencies": {
+        "M": 302820
+      },
+      "last": "2023-12",
+      "positions": 302820,
+      "series": 840,
+      "states": {
+        "missing": 8546,
+        "numeric": 294274
+      },
+      "structure_sha256": "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "7969afa42132cc8dac080f7aa06f2e494ac3df8d80a3d299c36a966552c72c59",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "DATA_TYPE": 1,
+        "ECON_ACTIVITY_NACE_2007": 342,
+        "FREQ": 1,
+        "REF_AREA": 1
+      },
+      "family": "industrial_2010",
+      "first": "1990-01",
+      "flow": "115_333_DF_DCSC_INDXPRODIND_1_4",
+      "frequencies": {
+        "M": 242964
+      },
+      "last": "2017-12",
+      "positions": 242964,
+      "series": 830,
+      "states": {
+        "missing": 3326,
+        "numeric": 239638
+      },
+      "structure_sha256": "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "081f91e2987601dc75f64ffb5b838eed0b63677ee2cfaf1445f46bce5dafe4ad",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "DATA_TYPE": 1,
+        "ECON_ACTIVITY_NACE_2007": 301,
+        "FREQ": 1,
+        "REF_AREA": 1
+      },
+      "family": "industrial_2005",
+      "first": "1990-01",
+      "flow": "115_333_DF_DCSC_INDXPRODIND_1_5",
+      "frequencies": {
+        "M": 164268
+      },
+      "last": "2012-12",
+      "positions": 164268,
+      "series": 625,
+      "states": {
+        "numeric": 164268
+      },
+      "structure_sha256": "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "dc4895aff5adc39919c1078f30d05bc8ad6175c6330030e0aee345fead22812e",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 3,
+        "DATA_TYPE": 1,
+        "ECON_ACTIVITY_NACE_2007": 347,
+        "FREQ": 1,
+        "REF_AREA": 1
+      },
+      "family": "industrial_2021",
+      "first": "1990-01",
+      "flow": "115_333_DF_DCSC_INDXPRODIND_1_6",
+      "frequencies": {
+        "M": 386220
+      },
+      "last": "2026-09",
+      "positions": 386220,
+      "series": 1035,
+      "states": {
+        "missing": 7350,
+        "numeric": 378870
+      },
+      "structure_sha256": "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "e7ca791e8b6e5f188056a6ad311e36faf19f71273d2efc592702a95ad4f2b768",
+      "dimension_code_counts": {
+        "AGE": 3,
+        "CITIZENSHIP": 1,
+        "DATA_TYPE": 1,
+        "EDU_LEV_HIGHEST": 1,
+        "FREQ": 2,
+        "REF_AREA": 6,
+        "SEX": 3
+      },
+      "family": "labour_force_historical",
+      "first": "1977",
+      "flow": "150_1190_DF_DCCV_FORZLV1_UNT2020_7",
+      "frequencies": {
+        "A": 2376,
+        "Q": 9504
+      },
+      "last": "2020-Q4",
+      "positions": 11880,
+      "series": 108,
+      "states": {
+        "numeric": 11880
+      },
+      "structure_sha256": "cd74ca7dbcb015b53cd5e59129068bbce2683f2dfbb266c86049e7459d390dea",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "e90aa2f556a4d5146aaf749f7d97d5a1d5887fb29840a3ab2fd01b8969d84ca5",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 2,
+        "AGE": 8,
+        "DATA_TYPE": 1,
+        "EDITION": 59,
+        "FREQ": 1,
+        "PERM_TEMP_EMPLOYEES": 1,
+        "POSIZ_PROF": 1,
+        "REF_AREA": 1,
+        "SEX": 3
+      },
+      "family": "employed_monthly",
+      "first": "2004-01",
+      "flow": "150_875_DF_DCCV_OCCUPATIMENS1_2",
+      "frequencies": {
+        "M": 289100
+      },
+      "last": "2026-10",
+      "positions": 289100,
+      "series": 1180,
+      "states": {
+        "numeric": 289100
+      },
+      "structure_sha256": "47faa4137a7780a7dfa4680f61dc6ac782051f080de0be281adc3f12c344e45a",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "075dccffd0d59dcfea16dc76102cfed897bd876c363a1b0ace707acac7d52fdf",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 2,
+        "AGE": 8,
+        "DATA_TYPE": 1,
+        "EDITION": 59,
+        "FREQ": 1,
+        "REF_AREA": 1,
+        "SEX": 3
+      },
+      "family": "activity_rate_monthly",
+      "first": "2004-01",
+      "flow": "150_876_DF_DCCV_TAXATVTMENS1_1",
+      "frequencies": {
+        "M": 289100
+      },
+      "last": "2026-10",
+      "positions": 289100,
+      "series": 1180,
+      "states": {
+        "numeric": 289100
+      },
+      "structure_sha256": "7a5f5d687183f4c6f01135c4ed3402b15a03b5ccbd7c8c326993fbb98300850c",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "e5c14541a06b4108ab3e053f128ecd5260c333eaf526dee486856d90db34b0bd",
+      "dimension_code_counts": {
+        "AGE": 16,
+        "CITIZENSHIP": 1,
+        "DATA_TYPE": 1,
+        "EDU_LEV_HIGHEST": 4,
+        "FREQ": 2,
+        "REF_AREA": 28,
+        "SEX": 3
+      },
+      "family": "employment_rate_regional",
+      "first": "2004",
+      "flow": "150_915_DF_DCCV_TAXOCCU1_4",
+      "frequencies": {
+        "A": 25188,
+        "Q": 44136
+      },
+      "last": "2026-Q2",
+      "positions": 69324,
+      "series": 3774,
+      "states": {
+        "numeric": 69324
+      },
+      "structure_sha256": "0ae8b24e8e96e0b9085576e437c49cb26f6f0c995bde1256b47f5a69ee8c2ed8",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "b8fb26e45816f581bf6a411826836b2214c9553621c1fa46046712c6006f98dc",
+      "dimension_code_counts": {
+        "AGE": 3,
+        "CITIZENSHIP": 1,
+        "DATA_TYPE": 1,
+        "DURATION_UNEMPLOYMENT": 1,
+        "EDU_LEV_HIGHEST": 1,
+        "FREQ": 2,
+        "REF_AREA": 6,
+        "SEX": 3
+      },
+      "family": "unemployment_rate_historical",
+      "first": "1977",
+      "flow": "151_1193_DF_DCCV_TAXDISOCCU1_UNT2020_8",
+      "frequencies": {
+        "A": 2376,
+        "Q": 9504
+      },
+      "last": "2020-Q4",
+      "positions": 11880,
+      "series": 108,
+      "states": {
+        "numeric": 11880
+      },
+      "structure_sha256": "e718eef176c984e2adb3659574bf2049e1dcdd3499acf8637d23d5e98cd743b8",
+      "unknown_codes": {}
+    }
+  ],
+  "positions": 1767556,
+  "states": {
+    "missing": 19222,
+    "nonnumeric": 0,
+    "numeric": 1748334
+  },
+  "status": "S04_SUBSET_NATIVE_STRUCTURE_AUDITED"
+}

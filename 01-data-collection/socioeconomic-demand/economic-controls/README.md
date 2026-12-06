@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly/annual by variable
 - **Role in the study:** Economic production, employment and activity as price/demand controls.
 
-**Current stage:** S03 — [selected acquisition verified](S03_ACQUISITION_R4_20261205.md): 18/18 flows, 9/9 historical documents, 47 verified originals. 4,339,853 SDMX positions after employment-rate overlap removal; full S04 profiling, semantic reconciliation and publication pending.
+**Current stage:** S03 selected acquisition verified / S04 SDMX native structural PASS — [S04 audit](S04_NATIVE_AUDIT_20261206.md). 18 flows, 4,339,853 positions after employment-window dedup (4,285,171 numeric; 54,682 missing). Historic workbook cells, semantic reconciliation and SQL pending.
 
 ## What this directory contains
 

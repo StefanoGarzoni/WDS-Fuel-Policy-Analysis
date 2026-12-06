@@ -1,0 +1,66 @@
+{
+  "archive_sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+  "flows": [
+    {
+      "data_sha256": "59c2481dfe0f4d2bbe07ee301dc18cc303ff9ddcbd4a0d563f9d5199bb81935f",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 1,
+        "BRKDW_INDUSTRY_NACE_REV2": 42,
+        "DATA_TYPE_AGGR": 1,
+        "EDITION": 3,
+        "EXPEND_PURPOSE_COICOPCOFOG": 1,
+        "FREQ": 1,
+        "NONFIN_ASSETS": 1,
+        "PRICE": 1,
+        "REF_AREA": 139,
+        "VALUATION": 3
+      },
+      "family": "value_added_territorial",
+      "first": "1995",
+      "flow": "93_1227_DF_DCCN_TNA1_1",
+      "frequencies": {
+        "A": 322603
+      },
+      "last": "2024",
+      "positions": 322603,
+      "series": 16209,
+      "states": {
+        "numeric": 322603
+      },
+      "structure_sha256": "9c176d1e5e5eb7812097bdbf1bb3ed84f082f6020bcb739e0428fdd8db5bc9a2",
+      "unknown_codes": {}
+    },
+    {
+      "data_sha256": "806c898caba17621ca151e69d792b40e028e0f7d9978a89967f772c3406110dc",
+      "dimension_code_counts": {
+        "ADJUSTMENT": 1,
+        "DATA_TYPE_AGGR": 3,
+        "EDITION": 3,
+        "FREQ": 1,
+        "REF_AREA": 139,
+        "VALUATION": 3
+      },
+      "family": "gdp_territorial",
+      "first": "1995",
+      "flow": "93_498_DF_DCCN_PILT_1",
+      "frequencies": {
+        "A": 33009
+      },
+      "last": "2024",
+      "positions": 33009,
+      "series": 1731,
+      "states": {
+        "numeric": 33009
+      },
+      "structure_sha256": "91b61e93705acea23b8659e39b9a2ab2650880d5d892e1ac8c35adb7f36cdc76",
+      "unknown_codes": {}
+    }
+  ],
+  "positions": 355612,
+  "states": {
+    "missing": 0,
+    "nonnumeric": 0,
+    "numeric": 355612
+  },
+  "status": "S04_SUBSET_NATIVE_STRUCTURE_AUDITED"
+}

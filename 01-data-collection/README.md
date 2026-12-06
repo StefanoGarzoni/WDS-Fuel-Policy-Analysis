@@ -164,3 +164,5 @@ Category 4 final two acquisition scopes: [traffic/tourism batch](socioeconomic-d
 Traffic and tourism S03 partial acquisition reviewed; [R2 recovery](socioeconomic-demand/TRAFFIC_TOURISM_R2_20261205.md) only missing/alternate sources, no duplicate original reload. Eurostat macro originals release published; category-wide SQL pending.
 
 Category 4 traffic/tourism selected statistical acquisition and structural audit PASS ([R3](socioeconomic-demand/TRAFFIC_TOURISM_R3_20261206.md)); historical gaps and ANAS redistribution restrictions documented. 1/7 S09 unchanged; no integrated database claim.
+
+Category 4 ISTAT Economic Controls: [native SDMX S04 audit](socioeconomic-demand/economic-controls/S04_NATIVE_AUDIT_20261206.md) PASS, historical workbook and cross-flow semantic reconciliation pending. All selected statistical acquisitions in Category 4 available; document gaps and publication/rights disposition remain open. No new S09.

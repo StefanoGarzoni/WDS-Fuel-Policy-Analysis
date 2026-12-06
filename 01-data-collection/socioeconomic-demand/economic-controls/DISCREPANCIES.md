@@ -27,3 +27,5 @@
 - EC-A07: repeated full monthly employment-rate timeout with otherwise intact cache; five nonoverlapping time windows staged, native dimension census verified from actual DSD; delta-only recovery. No complete source scope claim until live responses reviewed.
 
 - EC-A07 resolved for selected acquisition (2026-12-05): all five partition downloads valid, four returned an extra calendar year. Offline actual-period/native-key audit verified 338,420 positions, 49,320 identical repeats, 289,100 unique keys, zero conflicting overlaps and zero internal series gaps. All 59 editions retained; full semantic normalization pending. See [R4](S03_ACQUISITION_R4_20261205.md).
+
+- EC-A08: full selected SDMX structural audit PASS across 17 baseline flows and employment recovery; zero unknown dimension codes and no within-response native-key duplicates. Monolithic execution exceeded reviewer time limit; three complete disjoint reports persisted. Historical XLS profiling and cross-flow equivalence pending. [Audit](S04_NATIVE_AUDIT_20261206.md).
