@@ -51,3 +51,5 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 [Full batched SQL owner PASS](S06_BATCHED_OWNER_PASS_20261206.md): 35/35 batches, 11/11 matrices, 69,917,722 physical positions, double exact reconstruction, zero unprojectable numerics; independent evidence review PASS. No simultaneous cumulative build or new S09.
 
 [Remaining R2 owner PASS](S06_REMAINING_OWNER_PASS_20261206.md): all 9 gates, 19/19 ISTAT scopes, 4,965,400 unique observations, 27 response fingerprints, all four selected export replays. Independent ZIP integrity/report parity PASS; canonical integration and S09 pending.
+
+[Document/oil owner PASS and closure handoff](S06_DOC_OIL_OWNER_PASS_20261206.md): seven gates PASS, 37,508 document cells and 151,522 revisions exact SQL readback twice, repeat-zero and rollback PASS. Local transfer and residual document review staged; canonical integration/rights/S09 pending.
