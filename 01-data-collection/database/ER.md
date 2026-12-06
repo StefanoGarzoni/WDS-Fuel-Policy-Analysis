@@ -957,3 +957,5 @@ Category 4 [ISTAT native normalization proof](../socioeconomic-demand/S05_ISTAT_
 Category 4 tourism S05 [bounded provider comparison](../socioeconomic-demand/S05_TOURISM_PROVIDER_20261206.md): all 1,008 national Italy study pairs equal, 585 historical/outside-study differences. Preserve native providers and bindings, select one value per tested analytical key rather than sum; scope/2025 break retained. No canonical DDL or S09.
 
 Category 4 traffic [selected MIT extraction](../socioeconomic-demand/S05_MIT_ROAD_SUMMARY_20261206.md): 260 source percentage cells, 85 candidate comparison keys with 17 discordant. Preserve native comparison period, reference, edition and PDF locator; no canonical DDL or S09.
+
+Category 4 [historical tourism and cross-category overlap](../socioeconomic-demand/S05_HISTORICAL_TOURISM_UNRAE_20261206.md): 1,174 historical physical cells and 90 equal comparisons; historic scale/coverage explicit. UNRAE reported consumption diagnostic, no copy of prior certified facts. No new DDL or S09.

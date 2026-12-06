@@ -47,3 +47,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Tourism bounded provider comparison](S05_TOURISM_PROVIDER_20261206.md): 5,292 matched Italy national monthly pairs, all 1,008 study-period numeric values equal; 585 numeric differences outside study. No automatic provider merge; SQL pending.
 
 [MIT selected road summary extraction](S05_MIT_ROAD_SUMMARY_20261206.md) PASS: 260 original percentage cells, 85 candidate comparison keys, 17 discordant keys. Remaining documents and SQL pending.
+
+[Historical tourism and cross-category overlap](S05_HISTORICAL_TOURISM_UNRAE_20261206.md): 1,174 selected historical tourism cells, 90 exact reconciliations, 114 UNRAE/MASE comparisons (23 differing). No new S09.

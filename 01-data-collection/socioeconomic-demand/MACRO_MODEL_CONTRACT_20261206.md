@@ -39,3 +39,5 @@ Native matrix storage evidence (2026-12-06): [S05 checkpoint](S05_NATIVE_NORMALI
 Tourism provider selection candidate refined: [bounded comparison](S05_TOURISM_PROVIDER_20261206.md) verifies 1,008 exact national Italy study pairs, 585 differences outside 2019–2025. Primary/reference rule limited to explicitly tested native scopes, not a general provider equivalence or additive join. No SQL gate.
 
 MIT report native cells: [reviewed summary extraction](S05_MIT_ROAD_SUMMARY_20261206.md) verifies 260 physical cells, 85 comparison keys, 17 discordant. Preserve report/page/table/bbox, period and comparison reference, do not treat percent changes as levels or combine TGM and vehicle-km.
+
+[Historical tourism and UNRAE/MASE overlap](S05_HISTORICAL_TOURISM_UNRAE_20261206.md) reviewed. 90 exact historical table reconciliations; 23/114 UNRAE comparison differences; MASE primary, no automatic source merge. No SQL change.

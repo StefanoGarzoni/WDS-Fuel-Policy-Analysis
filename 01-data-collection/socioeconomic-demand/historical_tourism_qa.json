@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "annual_table_equal": 54,
+    "monthly_sum_equal": 36
+  },
+  "counts": {
+    "annual_type": 234,
+    "historic_2025_excludes_nonbusiness": 1,
+    "historical_blank": 68,
+    "historical_editorial": 237,
+    "monthly_type": 702
+  },
+  "csv_sha256": "03e629be0635ccc5d9d675255c477d7784c01c00046260c0b9166ac823af7b93",
+  "differences": [],
+  "rows": 1174,
+  "sql_server": "NOT_RUN",
+  "status": "SELECTED_HISTORICAL_TOURISM_PASS"
+}

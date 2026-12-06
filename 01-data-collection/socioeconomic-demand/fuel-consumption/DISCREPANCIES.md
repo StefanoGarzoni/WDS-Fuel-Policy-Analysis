@@ -77,3 +77,5 @@ FC-A16: Friuli 2003 H1 petrol has consecutive blank/numeric TOTAL rows, four mix
 - R9 R2: 8/8 tests and three legacy CSV hashes PASS; generated legacy QA JSON hash mismatch, likely Windows line endings. R3 strict LF canonicalization only if exact frozen QA SHA matches; 11/11 local contract tests PASS; owner replay pending. Failure evidence lacks actual QA bytes; no claim that the cause is conclusively confirmed.
 
 - R9-R3 closure: owner actual CRLF canonical SHA matched; all 11 tests, replay/assembly, first and second exact SQL readback, repeat-zero, rollback and 168 price-demand joins PASS. [S09 certificate](CERTIFICATION.md). Source-level exclusions and unresolved conflicts remain intentionally documented, not erased by SQL success.
+
+- Cross-category UNRAE R6 reported consumption comparison: 114 cells, 76/92 quantity and 15/22 rounded growth matches. Preserve variants and avoid additional Category 4 fact copies. [Audit](../S05_HISTORICAL_TOURISM_UNRAE_20261206.md); original MASE certification unchanged.

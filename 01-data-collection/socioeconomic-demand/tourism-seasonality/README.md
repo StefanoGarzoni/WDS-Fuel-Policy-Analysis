@@ -53,3 +53,5 @@ Historical physical profile complete: 104 original workbooks, 457 sheets, 234,32
 Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
 
 [Five ISTAT flow native normalization](../S05_ISTAT_NATIVE_20261206.md) PASS: 625,547 scoped native keys, 484,554 equal repeats with preserved response bindings. Historical and cross-provider semantics/SQL pending.
+
+[Historical tourism selected normalization](../S05_HISTORICAL_TOURISM_UNRAE_20261206.md) PASS: 2009/2010 national Tav2.1/Tav2.2 and historic figure 1; 1,174 cells, 90 exact comparisons, scale reconciled against original PDF. Other historical tables still pending.
