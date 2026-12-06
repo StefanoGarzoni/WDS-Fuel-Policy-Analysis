@@ -51,3 +51,5 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 [MIT summary extraction](../S05_MIT_ROAD_SUMMARY_20261206.md) covers four recent reports and eight tables, keeping vehicle-km/TGM, benchmark, period and edition distinct. No graph estimates.
 
 [Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Targeted review staged for CNIT motorway levels and MIT fuel-specific mileage estimates; no new extraction claim.
+
+[Road supplement and fixed-PC inputs](../S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): owner targeted review PASS; 1457 selected road positions, 573 repeated equal CNIT keys, 645 distinct CNIT keys, eight MIT unit-conflict positions held. Local normalization PASS, final transfer consolidation staged; canonical SQL and S09 pending.

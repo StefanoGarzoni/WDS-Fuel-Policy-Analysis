@@ -45,3 +45,5 @@ Prioritize direct quantitative controls not yet normalized: household fuel/lubri
 Original 1-based PDF page indexes, not printed page numbers. No ANAS restricted PDFs. No assumptions about numeric coverage before visual review.
 
 Reproduce historical supplement as separate local-only addendum with frozen decompressed CSV pin; retain base transfer unchanged. Return WDS_CAT4_ROAD_REVIEW_*_EVIDENCE.zip, retain WDS_CAT4_HISTORICAL_ADDENDUM_*.zip locally. Actual owner run pending. Next: extract relevant road levels and estimates with full coordinates, finish material gap/disposition audit, canonical native loader and provenance, oil effective overlay validation, rights-filtered publication, migration reconciliation with main, cumulative fixed-PC build. Main unchanged. No S09 increment and no repeat of prior full native SQL tests.
+
+[Road supplement and fixed-PC inputs](S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): owner targeted review PASS; 1457 selected road positions, 573 repeated equal CNIT keys, 645 distinct CNIT keys, eight MIT unit-conflict positions held. Local normalization PASS, final transfer consolidation staged; canonical SQL and S09 pending.
