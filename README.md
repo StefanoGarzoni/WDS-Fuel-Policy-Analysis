@@ -27,8 +27,8 @@ Category 2 (Fiscal Policies & Incentives) is assigned to the other project contr
 | Phase / directory | What you find inside | Why it exists |
 | --- | --- | --- |
 | **[01 · Data Collection & Integration](01-data-collection/README.md)** | Five dataset categories → source folders → raw/processed data, ingestion code and discrepancy records | Builds comparable, provenance-backed facts |
-| **[02 · Exploratory & Statistical Analysis](02-exploratory-analysis/README.md)** | Data exploration, statistics, plots, policy-event studies and hypotheses | Explains patterns before prediction |
-| **[03 · AI-Assisted Analysis & Benchmarking](03-ai-assisted-analysis/README.md)** | ML experiments, AI-supported investigation, baseline comparisons and model interpretation | Tests what AI adds to classical statistics |
+| **[02 · Literature Review & Related Work](02-literature-review/README.md)** | Relevant studies, data, methods, published findings and links to our research | Establishes the state of the art |
+| **[03 · Statistical & AI-Assisted Analysis](03-statistical-ai-analysis/README.md)** | EDA, statistical inference, policy-event studies, figures, ML and benchmarking | Produces the project's original analytical results |
 | **[04 · Time-Series Forecasting](04-time-series-forecasting/README.md)** | Historical backtests, temporal features and petrol/diesel forecasting models | Evaluates out-of-sample prediction |
 | **[05 · Agentic Analytics Platform](05-agentic-dashboard/README.md)** | Analytics dashboard, ingestion agent and analytical research agent | Makes evidence queryable and extensible |
 | **[06 · Reporting & Presentation](06-reporting-and-presentation/README.md)** | Technical report, results, bibliography, figures and presentation materials | Communicates reproducible conclusions |
@@ -51,7 +51,7 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 
 ## End-to-end data flow
 
-**Research question → required variables → source discovery → raw snapshots → validation and verified corrections → atomic SQL tables → integrated views → analysis, AI and forecasting → scientific report.**
+**Research question → required variables → source discovery → raw snapshots → validation and verified corrections → atomic SQL tables → integrated views → related work → original statistical and AI-assisted analysis → forecasting → scientific report.**
 
 [Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
 
