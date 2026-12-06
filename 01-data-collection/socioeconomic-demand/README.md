@@ -57,3 +57,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Real SQL storage sample and UNRAE/MASE replay](S05_STORAGE_OWNER_PASS_20261206.md): owner gate 8/8 PASS, independent ZIP integrity review PASS; split numeric/missing layout candidate selected, full SQL certification pending. No new S09.
 
 [Full Eurostat split-matrix candidate](S06_SPLIT_MATRIX_CANDIDATE_20261206.md): implementation and local fixture PASS, full native SQL gate staged, no new S09.
+
+[Low-disk sequential SQL gate](S06_BATCHED_DISK_GATE_20261206.md): laptop preflight stopped before SQL, revised batch coverage candidate tested locally; full simultaneous build still required. No new S09.

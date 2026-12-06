@@ -21,3 +21,5 @@ Runner stages exact blobs from Git, checks raw archives and fixture, creates or 
 Required output: WDS_CAT4_NATIVE_FULL_*_EVIDENCE.zip. On success CAT4_NATIVE_FULL_OWNER_PASS_REVIEW_PENDING; review actual evidence before promoting the model.
 
 Next after full gate: integrate canonical source registry and loaders, finish ISTAT/document/oil scopes, publication and Cat4 completion under the phase closure plan.
+
+[Low-disk sequential SQL gate](S06_BATCHED_DISK_GATE_20261206.md): laptop preflight stopped before SQL, revised batch coverage candidate tested locally; full simultaneous build still required. No new S09.

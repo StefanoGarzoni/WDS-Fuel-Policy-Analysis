@@ -106,7 +106,7 @@ def check_header(header, qa):
     require(header['archive_sha256']==archive, 'data archive pin')
 
 
-def load(conn, path, qa, fid, sql, guard=lambda:None):
+def load(conn, path, qa, fid, sql, guard=lambda:None, first_row=2):
     cur = conn.cursor()
     require(scalar(cur,'SELECT COUNT(*) FROM flow WHERE fid=?',fid)==0, 'already staged')
     with gzip.open(path,'rt',encoding='utf-8',newline='') as f:
@@ -131,8 +131,8 @@ def load(conn, path, qa, fid, sql, guard=lambda:None):
             conn.commit()  # isolated disposable candidate only; not production atomicity proof
             pending_guard += len(nums)+len(miss)
             rows.clear(); nums.clear(); miss.clear()
-            if pending_guard>=1000000:guard();pending_guard=0
-        for expected,line in enumerate(f,2):
+            if pending_guard>=250000:guard();pending_guard=0
+        for expected,line in enumerate(f,first_row):
             row,key,runs = json.loads(line); require(row==expected,'source row ordinal')
             parts=key.split(','); raw=key.encode('utf-8')
             require(len(parts)==len(h['dimensions']) and 0<len(raw)<=512 and len(parts[geo_idx])<=32,'series key width')
@@ -146,7 +146,7 @@ def load(conn, path, qa, fid, sql, guard=lambda:None):
     return dict(count)
 
 
-def verify(conn, path, qa, fid):
+def verify(conn, path, qa, fid, first_row=2, whole_sha=None):
     cur=conn.cursor(); header=cur.execute('SELECT code,source_id,header FROM flow WHERE fid=?',(fid,)).fetchone()
     require(header is not None,'missing flow'); h=json.loads(header[2]);check_header(h,qa)
     require(header[0]==qa['code'] and header[1]=='SOCIOECONOMIC_DEMAND__'+SOURCES[qa['code']],'flow identity')
@@ -165,7 +165,7 @@ def verify(conn, path, qa, fid):
     sha.update(('\t'.join([','.join(h['dimensions'])+'\\'+h['axis_name']]+h['axis_native'])+'\n').encode())
     with gzip.open(path,'rt',encoding='utf-8',newline='') as f:
         require(json.loads(f.readline())==h,'header readback')
-        for i,(row,key,geo) in enumerate(series,2):
+        for i,(row,key,geo) in enumerate(series,first_row):
             line=f.readline();require(bool(line),'extra SQL series');exrow,exkey,_=json.loads(line)
             key=bytes(key).decode('utf-8');require(row==i==exrow and key==exkey and geo==key.split(',')[h['dimensions'].index('geo')],'SQL series readback')
             cells=[];pos=1
@@ -179,7 +179,9 @@ def verify(conn, path, qa, fid):
                     require(proj is None,'missing projection');counts['missing']+=end-start+1;counts['missing_runs']+=1
                 cells.extend([token]*(end-start+1));pos=end+1;pending=next(it,None)
             require(pos==width+1,'SQL incomplete axis');counts['series']+=1
-            sha.update(('\t'.join([key]+cells)+'\n').encode())
+            reconstructed=('\t'.join([key]+cells)+'\n').encode()
+            sha.update(reconstructed)
+            if whole_sha is not None:whole_sha.update(reconstructed)
         require(pending is None and not f.readline(),'SQL trailing rows')
     require(sha.hexdigest()==qa['matrix_sha256'],'SQL matrix fingerprint')
     require(all(counts[k]==qa['counts'][k] for k in ('numeric','missing')) and counts['missing_runs']==qa['runs']['missing'],'SQL reconstruction census')
