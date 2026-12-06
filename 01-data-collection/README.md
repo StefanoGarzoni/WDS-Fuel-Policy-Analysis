@@ -170,3 +170,5 @@ Category 4 ISTAT Economic Controls: [native SDMX S04 audit](socioeconomic-demand
 Category 4 S05 partial: [reconciliation and owner gate](socioeconomic-demand/S05_RECONCILIATION_20261206.md), [shared native model](socioeconomic-demand/MACRO_MODEL_CONTRACT_20261206.md); no new S09.
 
 Category 4 [S05 owner evidence review](socioeconomic-demand/S05_OWNER_REVIEW_20261206.md): physical historical profiling complete, sparse oil normalization and local roundtrip PASS, actual SQL and semantic scope pending.
+
+Category 4 [S05 native representation and selected historical normalization](socioeconomic-demand/S05_NATIVE_NORMALIZATION_20261206.md) local PASS; remaining semantic/SQL gates pending, no new S09.

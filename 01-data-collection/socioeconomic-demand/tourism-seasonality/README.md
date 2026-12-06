@@ -49,3 +49,5 @@ Traffic/holiday/tourism seasonality as fuel-demand proxy. The integrated analysi
 [Historical workbook profiler](../S05_RECONCILIATION_20261206.md) staged: 104 tourism workbooks, two XLSX profiled locally, BIFF8 pending; physical cell count not tourism facts.
 
 Historical physical profile complete: 104 original workbooks, 457 sheets, 234,325 nonempty cells. [Review](../S05_OWNER_REVIEW_20261206.md); semantic scope and historical figure units still pending.
+
+Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.

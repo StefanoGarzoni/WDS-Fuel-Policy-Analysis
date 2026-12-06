@@ -33,3 +33,5 @@
 - EC-A09: 12,969 common GDP/resources-uses keys exact numeric equality; 354 current-price note-only differences, both evidence references retained. No generalized inter-flow dedup. EC-A10: historical XLS native profiling staged, full xlrd run pending. [Checkpoint](../S05_RECONCILIATION_20261206.md).
 
 - EC-A10 physical profile resolved (all 9 originals hashed and all physical cells profiled); semantic selection pending. EC-A11: three hours tables 1970–1979 contain 1,110 explicit zero literals outside methodological 1980–2010 scope; preserve originals, exclude from analytical hours, do not extend to other measures. [Review](../S05_OWNER_REVIEW_20261206.md).
+
+- EC-A12: historical GDP 650 cells / 243 primary valuation-year keys; 407 alternate numeric comparisons (12 equal, 395 differences within source precision ranges), preserve alternate values and source coordinates. EC-A13: 246 national labour totals across April/June 2011 equal exactly; no inferred sector equivalence. Native source scopes separate. [S05 checkpoint](../S05_NATIVE_NORMALIZATION_20261206.md).

@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "istat_accounts_2011_04|missing": 4589,
+    "istat_accounts_2011_04|numeric": 13281,
+    "istat_labour_2011_06|numeric": 17094,
+    "istat_labour_2011_06|outside_published_scope": 1110
+  },
+  "csv_sha256": "373128d7774b8add0ce01b249a1c1ee51496baec70412fec6f60395c84f459d6",
+  "evidence_sha256": "87396f19c25b0e3ede50aaa06e0fb483adc7b96c4656e7e1ef95be1862ca8cda",
+  "gdp_comparison": {
+    "chain2000": {
+      "different": 111,
+      "equal": 12,
+      "max_abs_difference": "0.000005"
+    },
+    "current": {
+      "different": 164,
+      "max_abs_difference": "0.005"
+    },
+    "previous": {
+      "different": 120,
+      "max_abs_difference": "0.00493"
+    }
+  },
+  "gdp_evidence_positions": 650,
+  "gdp_primary_keys": 243,
+  "labour_total_cross_publication": {
+    "employed|employee": {
+      "equal": 41,
+      "max_abs_difference": "0"
+    },
+    "employed|self_employed": {
+      "equal": 41,
+      "max_abs_difference": "0"
+    },
+    "employed|total": {
+      "equal": 41,
+      "max_abs_difference": "0"
+    },
+    "labour_units|employee": {
+      "equal": 41,
+      "max_abs_difference": "0"
+    },
+    "labour_units|self_employed": {
+      "equal": 41,
+      "max_abs_difference": "0"
+    },
+    "labour_units|total": {
+      "equal": 41,
+      "max_abs_difference": "0"
+    }
+  },
+  "readback": "PASS",
+  "rows": 36074,
+  "semantic_selection": "GDP t1/t1.1 preferred, variants retained; April and June labour scopes remain separate; no cross-vintage merge",
+  "status": "HISTORICAL_GDP_LABOUR_SELECTED_NORMALIZATION_PASS"
+}

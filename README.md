@@ -78,3 +78,5 @@ Category 4 (2026-12-06): [Traffic/tourism statistical acquisition](01-data-colle
 Category 4 S05 partial reconciliation (2026-12-06): [checkpoint](01-data-collection/socioeconomic-demand/S05_RECONCILIATION_20261206.md). Exact GDP overlap, oil revision and historical profiling gate staged. MASE only S09; no integrated build claim.
 
 Category 4 S05 (2026-12-06): [owner gate verified and oil revision normalization](01-data-collection/socioeconomic-demand/S05_OWNER_REVIEW_20261206.md); no new S09 or integrated build claim.
+
+Category 4 [S05 native normalization checkpoint](01-data-collection/socioeconomic-demand/S05_NATIVE_NORMALIZATION_20261206.md): selected historical GDP/labour and full non-oil Eurostat roundtrip verified locally, SQL pending. 1/7 S09.
