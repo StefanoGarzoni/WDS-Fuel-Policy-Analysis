@@ -53,3 +53,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Bounded native storage benchmark](S05_STORAGE_BENCHMARK_20261206.md): actual 549,162 sampled positions reconstructed in three layouts locally, SQL Server benchmark owner gate staged. Full scope SQL and document/publication gates pending.
 
 [Phase 01 closure coordination and storage retry R2](PHASE01_CLOSURE_COORDINATION_20261206.md): owner preflight failed before SQL; sample replay PASS, MASE R4 missing. Global milestones and isolated replay documented; 1/7 S09 unchanged.
+
+[Real SQL storage sample and UNRAE/MASE replay](S05_STORAGE_OWNER_PASS_20261206.md): owner gate 8/8 PASS, independent ZIP integrity review PASS; split numeric/missing layout candidate selected, full SQL certification pending. No new S09.

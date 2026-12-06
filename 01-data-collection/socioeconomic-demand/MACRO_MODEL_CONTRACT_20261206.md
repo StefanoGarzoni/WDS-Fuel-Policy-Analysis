@@ -43,3 +43,5 @@ MIT report native cells: [reviewed summary extraction](S05_MIT_ROAD_SUMMARY_2026
 [Historical tourism and UNRAE/MASE overlap](S05_HISTORICAL_TOURISM_UNRAE_20261206.md) reviewed. 90 exact historical table reconciliations; 23/114 UNRAE comparison differences; MASE primary, no automatic source merge. No SQL change.
 
 Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md), 2,106 actual native series across eleven Eurostat matrices, exact retrieval parity of dense/hybrid/RLE. Real SQL sample pages/timings pending; no definitive physical schema choice or full gate.
+
+[Real SQL storage sample and UNRAE/MASE replay](S05_STORAGE_OWNER_PASS_20261206.md): owner gate 8/8 PASS, independent ZIP integrity review PASS; split numeric/missing layout candidate selected, full SQL certification pending. No new S09.

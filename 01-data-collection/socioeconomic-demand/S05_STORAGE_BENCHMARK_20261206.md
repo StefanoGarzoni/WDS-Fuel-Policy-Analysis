@@ -23,3 +23,5 @@ Local code tested on actual inputs. SQL path syntax reviewed, but not executed h
 Combine with staged UNRAE Python replay to verify exact report against private Git CSV and MASE R4 primary archive. This is separate from the benchmark, no new facts or data downloads. No rights-uncertain ANAS files published or used for the benchmark; filtered reconstruction bundles still pending. Main checked c1e7e1ee0607fbae1901d8ba59e99ad0962fb431; isolated MASE 069 conflict pending. No new numbered migration or main edits. Category remains 1/7 S09.
 
 Owner retry R2: [closure coordination and exact input recovery](PHASE01_CLOSURE_COORDINATION_20261206.md). First owner attempt was partial; no real SQL report yet.
+
+[Real SQL storage sample and UNRAE/MASE replay](S05_STORAGE_OWNER_PASS_20261206.md): owner gate 8/8 PASS, independent ZIP integrity review PASS; split numeric/missing layout candidate selected, full SQL certification pending. No new S09.
