@@ -71,3 +71,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Document/oil candidate gate](S06_DOC_OIL_CANDIDATE_20261206.md): exact source inventory and small cached export SQL persistence staged; owner execution pending. No new S09.
 
 [Document/oil owner PASS and closure handoff](S06_DOC_OIL_OWNER_PASS_20261206.md): seven gates PASS, 37,508 document cells and 151,522 revisions exact SQL readback twice, repeat-zero and rollback PASS. Local transfer and residual document review staged; canonical integration/rights/S09 pending.
+
+[Closure review and historical supplement](S06_CLOSURE_REVIEW_20261206.md): Closure review and three SQL evidence publications PASS; 42,510 additional historical native positions locally replayed. Bounded road review staged; canonical integration, rights/dispositions and S09 pending.

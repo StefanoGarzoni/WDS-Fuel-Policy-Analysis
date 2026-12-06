@@ -1,0 +1,31 @@
+{
+  "comparisons": {
+    "accommodation_sum|equal": 12328,
+    "accommodation_sum|nonnumeric": 8,
+    "national_monthly_cross_table|equal": 288
+  },
+  "counts": {
+    "arrivals|numeric": 18500,
+    "arrivals|published_nonnumeric": 4,
+    "gross_occupancy|numeric": 598,
+    "household_expenditure|numeric": 1622,
+    "net_occupancy|numeric": 598,
+    "nights|numeric": 18500,
+    "nights|published_nonnumeric": 4,
+    "production_producer_prices|numeric": 1114,
+    "production_producer_prices|published_nonnumeric": 228,
+    "value_added_basic_prices|numeric": 1144,
+    "value_added_basic_prices|published_nonnumeric": 198
+  },
+  "csv_content_sha256": "cb45b0d98d59ec656853e9304d6b7f997ea3920f9bc7f9930d45c1d407b2a607",
+  "csv_sha256": "5f28b0fa4cc75ac3c9f2317d67e3566b52905eadf1a7c4a12a9bde9728e5884c",
+  "disagreements": [],
+  "evidence_sha256": "87396f19c25b0e3ede50aaa06e0fb483adc7b96c4656e7e1ef95be1862ca8cda",
+  "geographies": {
+    "2009": 127,
+    "2010": 130
+  },
+  "rows": 42510,
+  "sql_server": "NOT_RUN",
+  "status": "HISTORICAL_SUPPLEMENT_SELECTED_LOCAL_PASS"
+}

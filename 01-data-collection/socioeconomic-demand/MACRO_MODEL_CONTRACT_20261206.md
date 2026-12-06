@@ -53,3 +53,5 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 [Remaining R2 owner PASS](S06_REMAINING_OWNER_PASS_20261206.md): all 9 gates, 19/19 ISTAT scopes, 4,965,400 unique observations, 27 response fingerprints, all four selected export replays. Independent ZIP integrity/report parity PASS; canonical integration and S09 pending.
 
 [Document/oil owner PASS and closure handoff](S06_DOC_OIL_OWNER_PASS_20261206.md): seven gates PASS, 37,508 document cells and 151,522 revisions exact SQL readback twice, repeat-zero and rollback PASS. Local transfer and residual document review staged; canonical integration/rights/S09 pending.
+
+[Closure review and historical supplement](S06_CLOSURE_REVIEW_20261206.md): Closure review and three SQL evidence publications PASS; 42,510 additional historical native positions locally replayed. Bounded road review staged; canonical integration, rights/dispositions and S09 pending.

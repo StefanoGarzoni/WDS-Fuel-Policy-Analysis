@@ -57,3 +57,5 @@ Historical workbook physical profile completed: 9 workbooks, 69 sheets, 134,454 
 Selected historical GDP and labour normalization PASS (36,074 physical measure cells, exact readback twice), [S05 checkpoint](../S05_NATIVE_NORMALIZATION_20261206.md). Other historical tables and SDMX normalization pending; no S09 increment.
 
 [Selected SDMX normalization](../S05_ISTAT_NATIVE_20261206.md) PASS: 18 flows, 4,339,853 native positions; 49,320 equal employment-window repeats retain all physical bindings. Historical selection and cross-flow semantics/SQL pending.
+
+[Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Historical supplement: 4,306 additional selected SEC95 expenditure/production/value-added cells, actual local replay PASS; native SQL integration pending.

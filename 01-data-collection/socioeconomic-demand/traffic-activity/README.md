@@ -49,3 +49,5 @@ Road and freight activity, particularly relevant for diesel consumption. The int
 Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
 
 [MIT summary extraction](../S05_MIT_ROAD_SUMMARY_20261206.md) covers four recent reports and eight tables, keeping vehicle-km/TGM, benchmark, period and edition distinct. No graph estimates.
+
+[Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Targeted review staged for CNIT motorway levels and MIT fuel-specific mileage estimates; no new extraction claim.
