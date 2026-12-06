@@ -1,0 +1,214 @@
+{
+  "base_objects": 66,
+  "base_sha256": "629ec35ed9748573925e71a06dcbc61d7ca8768d6c02b8637bcd8e2e3148b04b",
+  "delta_failed_receipts": 7,
+  "delta_objects": 8,
+  "delta_sha256": "e256ab420da9ab89525ff8f47795e4f5a005259f45e1f2daca0738bbf29faee9",
+  "eurostat_flows": [
+    {
+      "calendar_months": 0,
+      "code": "road_go_ta_tott",
+      "data_sha256": "2ea7e781a6702ce2e173c81ad4dfcb475c9577a0a763ab9248d22ebfe01636a7",
+      "dimensions": [
+        "freq",
+        "tra_type",
+        "tra_oper",
+        "unit",
+        "geo"
+      ],
+      "dsd_sha256": "06654e42a85f90f16231e8d22a3e8cd9d62785fc1ef675d43218b3c00a3642a9",
+      "flags": {
+        "missing|": 21825,
+        "missing|m": 6880,
+        "missing|u": 1794,
+        "numeric|": 67525,
+        "numeric|n": 148
+      },
+      "geo_codes": 37,
+      "missing": 30499,
+      "native_first": "1999",
+      "native_last": "2025",
+      "numeric": 67673,
+      "series": 3636,
+      "units": {
+        "MIO_TKM": 21411,
+        "MIO_VKM": 24851,
+        "THS_T": 21411
+      },
+      "unknown_codes": {},
+      "version": "50.0"
+    },
+    {
+      "calendar_months": 0,
+      "code": "road_go_tq_tott",
+      "data_sha256": "facb4e072105f7d83ec46ec0b5d6a40aebbb104ba7907a5dca2dc332a348da90",
+      "dimensions": [
+        "freq",
+        "tra_type",
+        "tra_oper",
+        "unit",
+        "geo"
+      ],
+      "dsd_sha256": "56116b222e0f0d754f56cc39ad65df5b04ad1863a0d3e497a88669593df60b2e",
+      "flags": {
+        "missing|": 220722,
+        "missing|m": 27144,
+        "missing|u": 12183,
+        "numeric|": 266055,
+        "numeric|n": 1116
+      },
+      "geo_codes": 37,
+      "missing": 260049,
+      "native_first": "1990-Q1",
+      "native_last": "2026-Q1",
+      "numeric": 267171,
+      "series": 3636,
+      "units": {
+        "MIO_TKM": 84960,
+        "MIO_VKM": 97236,
+        "THS_T": 84975
+      },
+      "unknown_codes": {},
+      "version": "69.0"
+    },
+    {
+      "calendar_months": 0,
+      "code": "tour_occ_arm",
+      "data_sha256": "3129caaef84e3393f3463dcf0dc9042295a2108256d959dd151ab05949c043fb",
+      "dimensions": [
+        "freq",
+        "c_resid",
+        "unit",
+        "nace_r2",
+        "geo"
+      ],
+      "dsd_sha256": "70ff440f2ec6ec16d8af207497fe06470b18522987d30c047e6346eabc71cab7",
+      "flags": {
+        "missing|": 589813,
+        "missing|@C": 1610,
+        "missing|u": 822,
+        "numeric|": 292269,
+        "numeric|b": 2633,
+        "numeric|be": 74,
+        "numeric|e": 7126,
+        "numeric|u": 2913
+      },
+      "geo_codes": 43,
+      "missing": 592245,
+      "native_first": "1990-01",
+      "native_last": "2026-10",
+      "numeric": 305015,
+      "series": 2030,
+      "units": {
+        "NR": 136773,
+        "PCH_SM": 125299,
+        "PCH_SM_19": 38761,
+        "PCH_SM_2Y": 4182
+      },
+      "unknown_codes": {},
+      "version": "182.0"
+    },
+    {
+      "calendar_months": 0,
+      "code": "tour_occ_nim",
+      "data_sha256": "71c256a8834536ba8da73512d0eaf0f60680bcbb1289ec681a6d47326824592a",
+      "dimensions": [
+        "freq",
+        "c_resid",
+        "unit",
+        "nace_r2",
+        "geo"
+      ],
+      "dsd_sha256": "9ace662242792d71885f9f93542bc33a3ca0fe4ab70237b1cee34bafaf0221a3",
+      "flags": {
+        "missing|": 579152,
+        "missing|@C": 1546,
+        "missing|u": 897,
+        "numeric|": 300063,
+        "numeric|b": 2739,
+        "numeric|be": 14,
+        "numeric|e": 5870,
+        "numeric|u": 3185
+      },
+      "geo_codes": 43,
+      "missing": 581595,
+      "native_first": "1990-01",
+      "native_last": "2026-09",
+      "numeric": 311871,
+      "series": 2026,
+      "units": {
+        "NR": 139905,
+        "PCH_SM": 128723,
+        "PCH_SM_19": 38965,
+        "PCH_SM_2Y": 4278
+      },
+      "unknown_codes": {},
+      "version": "174.0"
+    },
+    {
+      "calendar_months": 72,
+      "code": "tour_occ_nin2m",
+      "data_sha256": "b44ab795aa6eee28da48ba8c882a408d85331ef0803269c84bfd962ed0565588",
+      "dimensions": [
+        "freq",
+        "c_resid",
+        "nace_r2",
+        "month",
+        "unit",
+        "geo"
+      ],
+      "dsd_sha256": "be95cbcebf71faa6b417077dbdb7617c4a2f33483bb94e88374a61f1bbfb22ee",
+      "flags": {
+        "missing|": 361370,
+        "missing|@C": 10336,
+        "missing|u": 530,
+        "numeric|": 566781,
+        "numeric|e": 9289,
+        "numeric|u": 654
+      },
+      "geo_codes": 827,
+      "missing": 372236,
+      "native_first": "2020",
+      "native_last": "2025",
+      "numeric": 576724,
+      "series": 158160,
+      "units": {
+        "NR": 122471,
+        "PCH_PRE": 90681,
+        "PC_TOT": 122288,
+        "P_KM2": 119203,
+        "P_THAB": 122081
+      },
+      "unknown_codes": {},
+      "version": "76.0"
+    }
+  ],
+  "eurostat_total_missing": 1836624,
+  "eurostat_total_numeric": 1528454,
+  "national_nights_overlap_diagnostic": {
+    "by_geo": {
+      "DE": {
+        "common": 216,
+        "different_numeric": 0
+      },
+      "ES": {
+        "common": 216,
+        "different_numeric": 92
+      },
+      "FR": {
+        "common": 216,
+        "different_numeric": 97
+      },
+      "IT": {
+        "common": 216,
+        "different_numeric": 0
+      }
+    },
+    "common": 864,
+    "equal_numeric": 675,
+    "equal_token_and_flag": 644
+  },
+  "raw_bytes": 392341769,
+  "status": "SELECTED_STATISTICAL_ACQUISITION_STRUCTURAL_PASS",
+  "unique_objects": 74
+}

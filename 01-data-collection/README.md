@@ -162,3 +162,5 @@ Eurostat Category 4 income/HICP selected S03 and structural S04 review PASS: [R3
 Category 4 final two acquisition scopes: [traffic/tourism batch](socioeconomic-demand/TRAFFIC_TOURISM_BATCH_20261205.md), S02 verified and S03 staged. Existing macro sources to be normalized and validated jointly; only MASE currently S09 in Category 4.
 
 Traffic and tourism S03 partial acquisition reviewed; [R2 recovery](socioeconomic-demand/TRAFFIC_TOURISM_R2_20261205.md) only missing/alternate sources, no duplicate original reload. Eurostat macro originals release published; category-wide SQL pending.
+
+Category 4 traffic/tourism selected statistical acquisition and structural audit PASS ([R3](socioeconomic-demand/TRAFFIC_TOURISM_R3_20261206.md)); historical gaps and ANAS redistribution restrictions documented. 1/7 S09 unchanged; no integrated database claim.

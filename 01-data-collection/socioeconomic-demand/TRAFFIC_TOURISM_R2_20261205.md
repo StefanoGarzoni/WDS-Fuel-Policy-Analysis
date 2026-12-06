@@ -34,3 +34,5 @@ Historical originals obtained: CNIT 2005, 2008, 2022–23, 2023–24 and appendi
 ## Publication
 
 Eurostat macro R2 release `cat4-eurostat-macro-s03-20261205`, release 470496204, asset 837489279, target cf9f8ae874a8ab9d157c97522e12505062f9d3cc, 74,878,857 bytes, SHA-256 `55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1`. Owner fresh readback PASS and independent reviewer GitHub API digest MATCH. No reviewer fresh remote binary download. No repeat publication needed. ISTAT controls publication and MASE S09 unchanged. Category 4 remains 1/7 S09; integrated build and main migration-number reconciliation pending.
+
+R2 owner recovery returned all five selected Eurostat data tables across base/delta. [R3 audit and remaining dispositions](TRAFFIC_TOURISM_R3_20261206.md) supersede prior pending regional status. Publication filtered, no further identical retries.

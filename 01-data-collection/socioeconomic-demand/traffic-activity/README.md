@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly indicators if available
 - **Role in the study:** Road and freight activity, particularly relevant for diesel consumption.
 
-**Current stage:** S03 partial originals acquired, R1 integrity PASS / R2 targeted recovery staged. [Audit and dispositions](../TRAFFIC_TOURISM_R2_20261205.md); no final coverage or SQL certification.
+**Current stage:** S03 selected statistical scope acquired / S04 statistical structural PASS. Both Eurostat freight tables verified; MIT/CNIT document profiling, ANAS rights and historical gaps, final semantic normalization/publication/SQL pending. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
 
 ## What this directory contains
 
