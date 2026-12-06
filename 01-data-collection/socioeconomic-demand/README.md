@@ -61,3 +61,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Low-disk sequential SQL gate](S06_BATCHED_DISK_GATE_20261206.md): laptop preflight stopped before SQL, revised batch coverage candidate tested locally; full simultaneous build still required. No new S09.
 
 [Full batched SQL owner PASS](S06_BATCHED_OWNER_PASS_20261206.md): 35/35 batches, 11/11 matrices, 69,917,722 physical positions, double exact reconstruction, zero unprojectable numerics; independent evidence review PASS. No simultaneous cumulative build or new S09.
+
+[Remaining native owner gate](S06_REMAINING_NATIVE_GATE_20261206.md): ISTAT sequential native SQL and four selected export replays staged; local self-test PASS, real SQL pending. No new S09.
