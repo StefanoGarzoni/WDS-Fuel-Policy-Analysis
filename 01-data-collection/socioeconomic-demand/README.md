@@ -51,3 +51,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Historical tourism and cross-category overlap](S05_HISTORICAL_TOURISM_UNRAE_20261206.md): 1,174 selected historical tourism cells, 90 exact reconciliations, 114 UNRAE/MASE comparisons (23 differing). No new S09.
 
 [Bounded native storage benchmark](S05_STORAGE_BENCHMARK_20261206.md): actual 549,162 sampled positions reconstructed in three layouts locally, SQL Server benchmark owner gate staged. Full scope SQL and document/publication gates pending.
+
+[Phase 01 closure coordination and storage retry R2](PHASE01_CLOSURE_COORDINATION_20261206.md): owner preflight failed before SQL; sample replay PASS, MASE R4 missing. Global milestones and isolated replay documented; 1/7 S09 unchanged.
