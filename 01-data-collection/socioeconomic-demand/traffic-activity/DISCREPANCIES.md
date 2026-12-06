@@ -18,3 +18,5 @@
 - TA-A03: R1 MIT Q2 2024 alternate report available; irrelevant article excluded. ANAS old index HTTP 404 and TGM resource HTTP 503; R2 direct PDF/CKAN recovery staged, rights review pending. [Audit](../TRAFFIC_TOURISM_R2_20261205.md).
 
 - TA-A04: both Eurostat matrices independently verified; CKAN 503 persists on all 3 requests. Nine acquired ANAS PDFs all marked internal use; exclude originals and dependent facts from redistributable/certified scope until rights clarified. MIT/CNIT table-level review pending. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
+
+- TA-A04: 260 printed road percentage cells from 8 tables of 4 MIT reports; 85 candidate comparison keys, 17 discordant across editions. Source variants preserved, no automatic revision selection or level reconstruction. [Review](../S05_MIT_ROAD_SUMMARY_20261206.md).

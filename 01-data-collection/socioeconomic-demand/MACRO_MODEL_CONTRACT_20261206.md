@@ -37,3 +37,5 @@ Native matrix storage evidence (2026-12-06): [S05 checkpoint](S05_NATIVE_NORMALI
 [ISTAT native normalization](S05_ISTAT_NATIVE_20261206.md): 4,965,400 scoped native positions and 5,499,274 reconstructed physical positions. Exact response bindings with series ordinal and ordered period sequence preserve provenance without duplicate value payload. Candidate SQL factoring only; further semantic selection pending.
 
 Tourism provider selection candidate refined: [bounded comparison](S05_TOURISM_PROVIDER_20261206.md) verifies 1,008 exact national Italy study pairs, 585 differences outside 2019–2025. Primary/reference rule limited to explicitly tested native scopes, not a general provider equivalence or additive join. No SQL gate.
+
+MIT report native cells: [reviewed summary extraction](S05_MIT_ROAD_SUMMARY_20261206.md) verifies 260 physical cells, 85 comparison keys, 17 discordant. Preserve report/page/table/bbox, period and comparison reference, do not treat percent changes as levels or combine TGM and vehicle-km.

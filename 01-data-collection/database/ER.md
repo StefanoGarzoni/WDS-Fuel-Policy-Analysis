@@ -955,3 +955,5 @@ Category 4 [S05 native matrix and historical macro proof](../socioeconomic-deman
 Category 4 [ISTAT native normalization proof](../socioeconomic-demand/S05_ISTAT_NATIVE_20261206.md): 19 scope namespaces, 58,320 series, 4,965,400 native positions, all 5,499,274 physical observation positions reconstructed from response bindings. Factor series attributes and period facts while retaining exact value-element presence and response SHA/ordinal. Design candidate only; SQL and semantic gates pending.
 
 Category 4 tourism S05 [bounded provider comparison](../socioeconomic-demand/S05_TOURISM_PROVIDER_20261206.md): all 1,008 national Italy study pairs equal, 585 historical/outside-study differences. Preserve native providers and bindings, select one value per tested analytical key rather than sum; scope/2025 break retained. No canonical DDL or S09.
+
+Category 4 traffic [selected MIT extraction](../socioeconomic-demand/S05_MIT_ROAD_SUMMARY_20261206.md): 260 source percentage cells, 85 candidate comparison keys with 17 discordant. Preserve native comparison period, reference, edition and PDF locator; no canonical DDL or S09.

@@ -176,3 +176,5 @@ Category 4 [S05 native representation and selected historical normalization](soc
 Category 4 [ISTAT SDMX native representation](socioeconomic-demand/S05_ISTAT_NATIVE_20261206.md) PASS for selected 23 flows; further semantic normalization and SQL pending.
 
 Category 4 [tourism provider S05 comparison](socioeconomic-demand/S05_TOURISM_PROVIDER_20261206.md) bounded PASS, native facts and original provenance retained; SQL and historical selection pending.
+
+Category 4 [MIT road summary S05 partial](socioeconomic-demand/S05_MIT_ROAD_SUMMARY_20261206.md) PASS, 260 source percentage cells; full document scope and SQL pending.

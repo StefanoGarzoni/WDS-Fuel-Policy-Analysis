@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly indicators if available
 - **Role in the study:** Road and freight activity, particularly relevant for diesel consumption.
 
-**Current stage:** S03 selected statistical scope acquired / S04 statistical structural PASS. Both Eurostat freight tables verified; MIT/CNIT document profiling, ANAS rights and historical gaps, final semantic normalization/publication/SQL pending. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
+**Current stage:** S05 partial — both Eurostat matrices normalized; [MIT selected road summary](../S05_MIT_ROAD_SUMMARY_20261206.md) 260 cells verified. Broader document extraction, ANAS rights, publication and SQL pending.
 
 ## What this directory contains
 
@@ -47,3 +47,5 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 Road and freight activity, particularly relevant for diesel consumption. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
 Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
+
+[MIT summary extraction](../S05_MIT_ROAD_SUMMARY_20261206.md) covers four recent reports and eight tables, keeping vehicle-km/TGM, benchmark, period and edition distinct. No graph estimates.
