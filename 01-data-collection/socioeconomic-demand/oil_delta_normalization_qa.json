@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "nrg_stk_oilm": {
+      "missing_to_numeric": 37915,
+      "numeric_value_change": 450
+    },
+    "nrg_ti_oilm": {
+      "missing_to_numeric": 112914,
+      "numeric_value_change": 243
+    }
+  },
+  "csv_sha256": "4faf9c2965c984989fd1d8d6fdd382e0a1969c68df6d768662f54e4437dcbe24",
+  "evidence_sha256": "87396f19c25b0e3ede50aaa06e0fb483adc7b96c4656e7e1ef95be1862ca8cda",
+  "local_duplicate_rejected": "PASS",
+  "local_repeat_no_change": "PASS",
+  "local_sqlite_exact_readback": "PASS",
+  "rows": 151522,
+  "sql_server": "NOT_RUN",
+  "status": "OIL_DELTA_NORMALIZED_LOCAL_ROUNDTRIP_PASS"
+}

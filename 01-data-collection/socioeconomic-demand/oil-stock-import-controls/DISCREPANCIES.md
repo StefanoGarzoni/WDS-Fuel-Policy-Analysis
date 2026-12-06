@@ -20,3 +20,5 @@
 - OC-A03 metadata recovery PASS; all refresh cells structurally verified, exact frozen-source comparison still pending. Net numeric counts not new facts; no duplicate source or new load. [R3](../EUROSTAT_MACRO_R3_20261205.md).
 
 - OC-A04: exact old/new diff runner staged, synthetic transition tests and both new matrices self-check PASS; actual frozen/new difference not yet run. PK of frozen numeric tables is not snapshot-versioned, so revision design must remain additive. [Checkpoint](../S05_RECONCILIATION_20261206.md).
+
+- OC-A04 actual comparison resolved; local sparse normalization and readback PASS. OC-A05: all changes July–October 2026, no study-window changes. 151,522 delta only, selected-vintage/provenance distinction; full real SQL overlay validation still pending. [Review](../S05_OWNER_REVIEW_20261206.md).

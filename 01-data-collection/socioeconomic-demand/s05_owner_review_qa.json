@@ -1,0 +1,133 @@
+{
+  "archive_sha256": "87396f19c25b0e3ede50aaa06e0fb483adc7b96c4656e7e1ef95be1862ca8cda",
+  "historical": {
+    "cell_types": {
+      "1": 68353,
+      "2": 298167,
+      "f": 164,
+      "n": 1813,
+      "s": 282
+    },
+    "cells": 368779,
+    "cells_by_family": {
+      "accounts_1970_2010": 115261,
+      "istat_2009": 114908,
+      "istat_2010": 118092,
+      "istat_history_2026": 1325,
+      "labour_input_1970_2010": 19193
+    },
+    "duplicate_coordinates": 0,
+    "legacy_cell_value_reparse": "OWNER_ONLY; original member bytes independently verified",
+    "sheets": 526,
+    "sheets_by_family": {
+      "accounts_1970_2010": 56,
+      "istat_2009": 222,
+      "istat_2010": 227,
+      "istat_history_2026": 8,
+      "labour_input_1970_2010": 13
+    },
+    "workbooks": 113,
+    "workbooks_by_family": {
+      "accounts_1970_2010": 8,
+      "istat_2009": 51,
+      "istat_2010": 52,
+      "istat_history_2026": 1,
+      "labour_input_1970_2010": 1
+    }
+  },
+  "members": 9,
+  "oil": {
+    "nrg_stk_oilm": {
+      "changed_periods": {
+        "2026-07": {
+          "numeric_value_change": 24
+        },
+        "2026-08": {
+          "missing_to_numeric": 3456,
+          "numeric_value_change": 91
+        },
+        "2026-09": {
+          "missing_to_numeric": 31817,
+          "numeric_value_change": 335
+        },
+        "2026-10": {
+          "missing_to_numeric": 2642
+        }
+      },
+      "changes": {
+        "missing_to_numeric": 37915,
+        "numeric_value_change": 450
+      },
+      "checked_new_original_cells": 38365,
+      "new_counts": {
+        "missing": 2882876,
+        "numeric": 7972528
+      },
+      "new_zero_nonzero": {
+        "nonzero|missing_to_numeric": 8201,
+        "nonzero|numeric_value_change": 447,
+        "zero|missing_to_numeric": 29714,
+        "zero|numeric_value_change": 3
+      },
+      "old_original_readback": "OWNER_ONLY",
+      "study_geos": {
+        "DE": {},
+        "ES": {
+          "missing_to_numeric": 1728
+        },
+        "FR": {
+          "missing_to_numeric": 1728
+        },
+        "IT": {
+          "missing_to_numeric": 1647
+        }
+      },
+      "unchanged_reported": 10817039
+    },
+    "nrg_ti_oilm": {
+      "changed_periods": {
+        "2026-08": {
+          "missing_to_numeric": 15531,
+          "numeric_value_change": 63
+        },
+        "2026-09": {
+          "missing_to_numeric": 91622,
+          "numeric_value_change": 180
+        },
+        "2026-10": {
+          "missing_to_numeric": 5761
+        }
+      },
+      "changes": {
+        "missing_to_numeric": 112914,
+        "numeric_value_change": 243
+      },
+      "checked_new_original_cells": 113157,
+      "new_counts": {
+        "missing": 22322090,
+        "numeric": 24498556
+      },
+      "new_zero_nonzero": {
+        "nonzero|missing_to_numeric": 5546,
+        "nonzero|numeric_value_change": 234,
+        "zero|missing_to_numeric": 107368,
+        "zero|numeric_value_change": 9
+      },
+      "old_original_readback": "OWNER_ONLY",
+      "study_geos": {
+        "DE": {},
+        "ES": {
+          "missing_to_numeric": 5177
+        },
+        "FR": {
+          "missing_to_numeric": 4195
+        },
+        "IT": {}
+      },
+      "unchanged_reported": 46707489
+    }
+  },
+  "owner_commit": "8793162f09c7d9b31809d893feb5f5eb786cfea9",
+  "status": "OWNER_S05_EVIDENCE_VERIFIED_REVIEW_PENDING",
+  "verified_output_members": 8
+}

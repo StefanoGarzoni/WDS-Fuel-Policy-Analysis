@@ -20,3 +20,5 @@
 - TS-A04 regional data recovery resolved, all three Eurostat matrices verified. Historical index/PDF failures persist; document limitations retained. TS-A05: national/regional nights 864 comparable keys, 189 differing numeric; preserve native unit and month/annual aggregate scope, select authority before analytical joins. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
 
 - TS-A05: historical 104-workbook inventory verified; actual 2 XLSX physical profile PASS, 102 tourism XLS pending xlrd. Preserve workbook/sheet/cell and original formats; no conversion into inferred facts. [Checkpoint](../S05_RECONCILIATION_20261206.md).
+
+- TS-A05 physical profile resolved; all 104 original workbook hashes matched, complete owner physical-cell census. Figure 1 title/workbook numeric scale still pending explicit reconciliation, no guessed unit conversion. [Review](../S05_OWNER_REVIEW_20261206.md).

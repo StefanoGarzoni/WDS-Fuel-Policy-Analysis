@@ -29,3 +29,5 @@ Do not replicate 25+ million missing HICP/income positions into both a fact and 
 ## Acceptance
 
 Full source-native replay, explicit dispositions for missing/non-numeric/rights/gaps, all original lineage, verified semantic mapping, exact SQL readback twice and second load zero, deliberate conflict rollback, no orphan or untrusted constraints, study country and period joins with geography/frequency/unit guards. Canonical migration reconciliation against latest main and category-wide P01–P07/B01–B06 distinct. No SQL claims until actual gate.
+
+Oil refresh implementation checkpoint: [151,522 exact sparse delta rows, local roundtrip proof and additive contract](S05_OWNER_REVIEW_20261206.md). Full refreshed view must retain separate selected vintage and actual physical provenance, no automatic partial activation. Historical hours before 1980 are explicitly out-of-published-scope physical zeros, not genuine observations. Real SQL pending.

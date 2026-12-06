@@ -51,3 +51,5 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 Economic production, employment and activity as price/demand controls. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
 S05 partial: [quarterly GDP overlap and historical physical profiling](../S05_RECONCILIATION_20261206.md); common value selection planned, not normalized. 9 economic XLS pending full BIFF8 profiling.
+
+Historical workbook physical profile completed: 9 workbooks, 69 sheets, 134,454 nonempty cells; [owner review](../S05_OWNER_REVIEW_20261206.md). Hours pre-1980 zero placeholders excluded from analytical selection but preserved physically. Full semantic extraction pending.

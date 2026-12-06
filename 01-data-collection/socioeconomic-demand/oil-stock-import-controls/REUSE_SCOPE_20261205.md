@@ -24,3 +24,5 @@ R1 refresh originals acquired (2026-12-05): imports 24,498,556 numeric positions
 R3: both current original TSV and SDMX metadata pairs verified; full matrix profiles independently matched owner. Both new hashes differ from frozen Category 1. Numeric net count +112,914 imports and +37,915 stocks, not an exact revision delta. No new physical fact load; exact old/new native-cell comparison and consumer SQL gate pending. [Audit](../EUROSTAT_MACRO_R3_20261205.md).
 
 2026-12-06: exact native-cell revision comparator staged; local 57,676,050 current positions self-compared, old/new actual comparison pending. [Checkpoint](../S05_RECONCILIATION_20261206.md). Existing source frozen.
+
+Real frozen/new comparison completed: 150,829 missing-to-numeric and 693 numeric revisions; 151,522 exact normalized sparse rows. [Review and additive design](../S05_OWNER_REVIEW_20261206.md). Old view remains authoritative until real SQL gate; no duplicate source or overwritten original.

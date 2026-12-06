@@ -168,3 +168,5 @@ Category 4 traffic/tourism selected statistical acquisition and structural audit
 Category 4 ISTAT Economic Controls: [native SDMX S04 audit](socioeconomic-demand/economic-controls/S04_NATIVE_AUDIT_20261206.md) PASS, historical workbook and cross-flow semantic reconciliation pending. All selected statistical acquisitions in Category 4 available; document gaps and publication/rights disposition remain open. No new S09.
 
 Category 4 S05 partial: [reconciliation and owner gate](socioeconomic-demand/S05_RECONCILIATION_20261206.md), [shared native model](socioeconomic-demand/MACRO_MODEL_CONTRACT_20261206.md); no new S09.
+
+Category 4 [S05 owner evidence review](socioeconomic-demand/S05_OWNER_REVIEW_20261206.md): physical historical profiling complete, sparse oil normalization and local roundtrip PASS, actual SQL and semantic scope pending.

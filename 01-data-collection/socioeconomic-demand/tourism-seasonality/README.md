@@ -47,3 +47,5 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 Traffic/holiday/tourism seasonality as fuel-demand proxy. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
 [Historical workbook profiler](../S05_RECONCILIATION_20261206.md) staged: 104 tourism workbooks, two XLSX profiled locally, BIFF8 pending; physical cell count not tourism facts.
+
+Historical physical profile complete: 104 original workbooks, 457 sheets, 234,325 nonempty cells. [Review](../S05_OWNER_REVIEW_20261206.md); semantic scope and historical figure units still pending.

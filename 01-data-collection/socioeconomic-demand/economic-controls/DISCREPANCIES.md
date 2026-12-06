@@ -31,3 +31,5 @@
 - EC-A08: full selected SDMX structural audit PASS across 17 baseline flows and employment recovery; zero unknown dimension codes and no within-response native-key duplicates. Monolithic execution exceeded reviewer time limit; three complete disjoint reports persisted. Historical XLS profiling and cross-flow equivalence pending. [Audit](S04_NATIVE_AUDIT_20261206.md).
 
 - EC-A09: 12,969 common GDP/resources-uses keys exact numeric equality; 354 current-price note-only differences, both evidence references retained. No generalized inter-flow dedup. EC-A10: historical XLS native profiling staged, full xlrd run pending. [Checkpoint](../S05_RECONCILIATION_20261206.md).
+
+- EC-A10 physical profile resolved (all 9 originals hashed and all physical cells profiled); semantic selection pending. EC-A11: three hours tables 1970–1979 contain 1,110 explicit zero literals outside methodological 1980–2010 scope; preserve originals, exclude from analytical hours, do not extend to other measures. [Review](../S05_OWNER_REVIEW_20261206.md).
