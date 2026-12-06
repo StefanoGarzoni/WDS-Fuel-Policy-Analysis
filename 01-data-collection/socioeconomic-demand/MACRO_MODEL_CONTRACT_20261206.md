@@ -45,3 +45,5 @@ MIT report native cells: [reviewed summary extraction](S05_MIT_ROAD_SUMMARY_2026
 Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md), 2,106 actual native series across eleven Eurostat matrices, exact retrieval parity of dense/hybrid/RLE. Real SQL sample pages/timings pending; no definitive physical schema choice or full gate.
 
 [Real SQL storage sample and UNRAE/MASE replay](S05_STORAGE_OWNER_PASS_20261206.md): owner gate 8/8 PASS, independent ZIP integrity review PASS; split numeric/missing layout candidate selected, full SQL certification pending. No new S09.
+
+[Full Eurostat split-matrix candidate](S06_SPLIT_MATRIX_CANDIDATE_20261206.md): implementation and local fixture PASS, full native SQL gate staged, no new S09.
