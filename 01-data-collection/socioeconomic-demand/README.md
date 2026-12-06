@@ -67,3 +67,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Remaining gate R2 retry](S06_REMAINING_RETRY_R2_20261206.md): R1 three export replays PASS, oil export generated but QA filename mismatch, ISTAT blocked by missing lxml. Corrected wrapper staged with verified cache reuse; real SQL pending.
 
 [Remaining R2 owner PASS](S06_REMAINING_OWNER_PASS_20261206.md): all 9 gates, 19/19 ISTAT scopes, 4,965,400 unique observations, 27 response fingerprints, all four selected export replays. Independent ZIP integrity/report parity PASS; canonical integration and S09 pending.
+
+[Document/oil candidate gate](S06_DOC_OIL_CANDIDATE_20261206.md): exact source inventory and small cached export SQL persistence staged; owner execution pending. No new S09.
