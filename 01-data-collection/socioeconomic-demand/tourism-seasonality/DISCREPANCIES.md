@@ -24,3 +24,5 @@
 - TS-A05 physical profile resolved; all 104 original workbook hashes matched, complete owner physical-cell census. Figure 1 title/workbook numeric scale still pending explicit reconciliation, no guessed unit conversion. [Review](../S05_OWNER_REVIEW_20261206.md).
 
 - TS-A06: exact native duplicate normalization complete (484,554 repeats, including 149 missing), all five physical responses reconstructed. Same DSD and complete native payload equality required; cross-provider equivalence not assumed. [Evidence](../S05_ISTAT_NATIVE_20261206.md).
+
+- TS-A06: national Italy monthly comparison across 12 precisely scoped ISTAT/Eurostat series, 5,292 pairs, 1,008/1,008 study values equal; outside study 585 numeric differences and 912 missing-either positions. Retain flags, attributes and both provenance bindings; no blanket merge or 2025 scope splice. [Review](../S05_TOURISM_PROVIDER_20261206.md).

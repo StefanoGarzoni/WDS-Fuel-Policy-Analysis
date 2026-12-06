@@ -43,3 +43,5 @@ Petrol/diesel deliveries, income, inflation, economic activity, traffic, tourism
 S05 partial reconciliation (2026-12-06): [checkpoint and owner gate](S05_RECONCILIATION_20261206.md); [shared model contract](MACRO_MODEL_CONTRACT_20261206.md). GDP 12,969 common exact numeric matches reviewed; historical and oil full comparison staged. Only MASE S09; no migration yet.
 
 S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalization](S05_OWNER_REVIEW_20261206.md), 151,522 revision rows, 113 historical workbooks / 526 sheets / 368,779 cells. Historical semantic selection and real SQL pending. No new S09.
+
+[Tourism bounded provider comparison](S05_TOURISM_PROVIDER_20261206.md): 5,292 matched Italy national monthly pairs, all 1,008 study-period numeric values equal; 585 numeric differences outside study. No automatic provider merge; SQL pending.

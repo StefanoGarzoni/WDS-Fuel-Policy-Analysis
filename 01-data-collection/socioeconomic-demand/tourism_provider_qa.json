@@ -1,0 +1,111 @@
+{
+  "by_scope": {
+    "AR|IT|551_553|other": {
+      "different": 16,
+      "equal": 113,
+      "missing_either": 228
+    },
+    "AR|IT|551_553|study": {
+      "equal": 84
+    },
+    "AR|IT|551|other": {
+      "different": 16,
+      "equal": 113,
+      "missing_either": 228
+    },
+    "AR|IT|551|study": {
+      "equal": 84
+    },
+    "AR|WORLD|551_553|other": {
+      "different": 77,
+      "equal": 280
+    },
+    "AR|WORLD|551_553|study": {
+      "equal": 84
+    },
+    "AR|WORLD|551|other": {
+      "different": 77,
+      "equal": 280
+    },
+    "AR|WORLD|551|study": {
+      "equal": 84
+    },
+    "AR|WRL_X_ITA|551_553|other": {
+      "different": 56,
+      "equal": 301
+    },
+    "AR|WRL_X_ITA|551_553|study": {
+      "equal": 84
+    },
+    "AR|WRL_X_ITA|551|other": {
+      "different": 54,
+      "equal": 303
+    },
+    "AR|WRL_X_ITA|551|study": {
+      "equal": 84
+    },
+    "NI|IT|551_553|other": {
+      "different": 12,
+      "equal": 117,
+      "missing_either": 228
+    },
+    "NI|IT|551_553|study": {
+      "equal": 84
+    },
+    "NI|IT|551|other": {
+      "different": 12,
+      "equal": 117,
+      "missing_either": 228
+    },
+    "NI|IT|551|study": {
+      "equal": 84
+    },
+    "NI|WORLD|551_553|other": {
+      "different": 84,
+      "equal": 273
+    },
+    "NI|WORLD|551_553|study": {
+      "equal": 84
+    },
+    "NI|WORLD|551|other": {
+      "different": 72,
+      "equal": 285
+    },
+    "NI|WORLD|551|study": {
+      "equal": 84
+    },
+    "NI|WRL_X_ITA|551_553|other": {
+      "different": 61,
+      "equal": 296
+    },
+    "NI|WRL_X_ITA|551_553|study": {
+      "equal": 84
+    },
+    "NI|WRL_X_ITA|551|other": {
+      "different": 48,
+      "equal": 309
+    },
+    "NI|WRL_X_ITA|551|study": {
+      "equal": 84
+    }
+  },
+  "pair_csv_sha256": "0d12822941fd2762a9930beba9c391a97e33bd7642fa8df1e54eb900634fe770",
+  "pairs": 5292,
+  "pins": {
+    "tour_occ_arm": "3156760b1d1f15f78c7f43d5b380e451bbbee6ab6675776fc0f9c4430cfb8b57",
+    "tour_occ_nim": "fe9274953ffa4bd3b5337e6d63f6e2e453334dc18ee07ac7072ef1d2e2647629",
+    "tourism": "c5455e2827aea01ce42aa62b07e5ccf957eb2203da738b2d62db67185825035a"
+  },
+  "series": 12,
+  "sql_server": "NOT_RUN",
+  "status": "BOUNDED_PROVIDER_COMPARISON_PASS_NO_AUTOMATIC_MERGE",
+  "study": {
+    "equal": 1008
+  },
+  "totals": {
+    "different": 585,
+    "equal": 3795,
+    "missing_either": 912
+  },
+  "unmatched_istat_keys": 0
+}

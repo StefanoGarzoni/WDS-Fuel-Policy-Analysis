@@ -174,3 +174,5 @@ Category 4 [S05 owner evidence review](socioeconomic-demand/S05_OWNER_REVIEW_202
 Category 4 [S05 native representation and selected historical normalization](socioeconomic-demand/S05_NATIVE_NORMALIZATION_20261206.md) local PASS; remaining semantic/SQL gates pending, no new S09.
 
 Category 4 [ISTAT SDMX native representation](socioeconomic-demand/S05_ISTAT_NATIVE_20261206.md) PASS for selected 23 flows; further semantic normalization and SQL pending.
+
+Category 4 [tourism provider S05 comparison](socioeconomic-demand/S05_TOURISM_PROVIDER_20261206.md) bounded PASS, native facts and original provenance retained; SQL and historical selection pending.

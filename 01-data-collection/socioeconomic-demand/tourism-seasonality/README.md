@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly/annual
 - **Role in the study:** Traffic/holiday/tourism seasonality as fuel-demand proxy.
 
-**Current stage:** S03 selected statistical acquisition complete / S04 statistical structural PASS. Five ISTAT and three Eurostat flows; exact ISTAT native overlap reconciled, Eurostat national/regional diagnostic differences documented. Historical document review, semantic cross-provider mapping, publication and SQL pending. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
+**Current stage:** S05 partial — native ISTAT/Eurostat normalized; [bounded provider comparison](../S05_TOURISM_PROVIDER_20261206.md) PASS, 1,008/1,008 study values equal. Historical semantic selection, rights/publication and SQL pending.
 
 ## What this directory contains
 
@@ -46,7 +46,7 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 
 Traffic/holiday/tourism seasonality as fuel-demand proxy. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
-[Historical workbook profiler](../S05_RECONCILIATION_20261206.md) staged: 104 tourism workbooks, two XLSX profiled locally, BIFF8 pending; physical cell count not tourism facts.
+[Historical workbook profiler](../S05_RECONCILIATION_20261206.md) staged and subsequently completed; physical cell count not tourism facts.
 
 Historical physical profile complete: 104 original workbooks, 457 sheets, 234,325 nonempty cells. [Review](../S05_OWNER_REVIEW_20261206.md); semantic scope and historical figure units still pending.
 
