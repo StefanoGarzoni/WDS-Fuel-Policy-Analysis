@@ -22,3 +22,5 @@
 - TS-A05: historical 104-workbook inventory verified; actual 2 XLSX physical profile PASS, 102 tourism XLS pending xlrd. Preserve workbook/sheet/cell and original formats; no conversion into inferred facts. [Checkpoint](../S05_RECONCILIATION_20261206.md).
 
 - TS-A05 physical profile resolved; all 104 original workbook hashes matched, complete owner physical-cell census. Figure 1 title/workbook numeric scale still pending explicit reconciliation, no guessed unit conversion. [Review](../S05_OWNER_REVIEW_20261206.md).
+
+- TS-A06: exact native duplicate normalization complete (484,554 repeats, including 149 missing), all five physical responses reconstructed. Same DSD and complete native payload equality required; cross-provider equivalence not assumed. [Evidence](../S05_ISTAT_NATIVE_20261206.md).

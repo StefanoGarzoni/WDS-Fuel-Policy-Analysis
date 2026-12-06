@@ -35,3 +35,5 @@
 - EC-A10 physical profile resolved (all 9 originals hashed and all physical cells profiled); semantic selection pending. EC-A11: three hours tables 1970–1979 contain 1,110 explicit zero literals outside methodological 1980–2010 scope; preserve originals, exclude from analytical hours, do not extend to other measures. [Review](../S05_OWNER_REVIEW_20261206.md).
 
 - EC-A12: historical GDP 650 cells / 243 primary valuation-year keys; 407 alternate numeric comparisons (12 equal, 395 differences within source precision ranges), preserve alternate values and source coordinates. EC-A13: 246 national labour totals across April/June 2011 equal exactly; no inferred sector equivalence. Native source scopes separate. [S05 checkpoint](../S05_NATIVE_NORMALIZATION_20261206.md).
+
+- EC-A14: selected SDMX native representation PASS; exact employment-window overlap removed from values only, physical references retained. Quarterly GDP common scope remains separately represented until analytical equivalence selection. [Evidence](../S05_ISTAT_NATIVE_20261206.md).

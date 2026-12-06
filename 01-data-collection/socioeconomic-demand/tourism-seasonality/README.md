@@ -51,3 +51,5 @@ Traffic/holiday/tourism seasonality as fuel-demand proxy. The integrated analysi
 Historical physical profile complete: 104 original workbooks, 457 sheets, 234,325 nonempty cells. [Review](../S05_OWNER_REVIEW_20261206.md); semantic scope and historical figure units still pending.
 
 Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
+
+[Five ISTAT flow native normalization](../S05_ISTAT_NATIVE_20261206.md) PASS: 625,547 scoped native keys, 484,554 equal repeats with preserved response bindings. Historical and cross-provider semantics/SQL pending.

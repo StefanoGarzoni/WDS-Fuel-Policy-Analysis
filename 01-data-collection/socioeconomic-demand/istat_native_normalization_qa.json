@@ -1,0 +1,386 @@
+{
+  "status": "ISTAT_NATIVE_SELECTED_SCOPE_ROUNDTRIP_PASS",
+  "sql_server": "NOT_RUN",
+  "flows": 23,
+  "responses": 27,
+  "scopes": 19,
+  "series": 58320,
+  "physical": {
+    "numeric": 5441252,
+    "missing": 58022,
+    "total": 5499274
+  },
+  "unique": {
+    "numeric": 4907527,
+    "missing": 57873,
+    "total": 4965400
+  },
+  "repeated": 533874,
+  "output_bytes": 34334831,
+  "fixtures": 11,
+  "byte_identical_repeated_scopes": [
+    "activity_rate_monthly",
+    "employed_monthly",
+    "employment_rate_monthly",
+    "employment_rate_regional",
+    "gdp_quarterly",
+    "gdp_territorial",
+    "industrial_2005",
+    "industrial_2010",
+    "industrial_2015",
+    "industrial_2021",
+    "labour_force_historical"
+  ],
+  "replay_groups": [
+    {
+      "scopes": [
+        "activity_rate_monthly",
+        "employed_monthly",
+        "employment_rate_monthly",
+        "employment_rate_regional",
+        "gdp_quarterly",
+        "gdp_territorial"
+      ],
+      "qa_sha256": "e7daa86f6a085352f2e2ad6eb05719bfd069acdd5a257c097bc3f1112f8dd203"
+    },
+    {
+      "scopes": [
+        "industrial_2005",
+        "industrial_2010",
+        "industrial_2015",
+        "industrial_2021",
+        "labour_force_historical"
+      ],
+      "qa_sha256": "098ea0a93de95e550efeceb5219aaefcee1b637b271c8054e024929a3d01b398"
+    },
+    {
+      "scopes": [
+        "national_accounts_employment_quarterly",
+        "production_value_added_annual",
+        "resources_uses_quarterly"
+      ],
+      "qa_sha256": "b3fbcd96c80cd2bd44b27175c56ee9e522cef85a9afe6912201c53ae19699eae"
+    },
+    {
+      "scopes": [
+        "tourism",
+        "unemployment_rate_historical",
+        "unemployment_rate_monthly"
+      ],
+      "qa_sha256": "66855f281b6eca9dacbb49a3c7003ce61bb872dddb97deda2beeb1ac1fdc3276"
+    },
+    {
+      "scopes": [
+        "unemployed_monthly",
+        "value_added_territorial"
+      ],
+      "qa_sha256": "067fc321665624bc2f339a5a43633427b4cd7909aaf55c628aaec51f6908ca3a"
+    }
+  ],
+  "scope_outputs": [
+    {
+      "scope": "activity_rate_monthly",
+      "series": 1180,
+      "physical": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 1803760,
+      "sha256": "7007b0d487c27155f6cd5d7f0ae372a0a0a4f42c455b90e0b1db8f539ecd28cc",
+      "semantic_sha256": "1c20f6e6bddd93697696140a4126d92389b94b8fa3b2ead9b992749f5ae14174"
+    },
+    {
+      "scope": "employed_monthly",
+      "series": 1180,
+      "physical": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 2040667,
+      "sha256": "5e80f0efbea59ccbe769e21c13eec0b96c1edc3d6d500acf1534f52df92c57f4",
+      "semantic_sha256": "0f28c86c346b0b5733d934fd9769a6bccce360d2f16a9b9b9ac5d46bfa60ba9a"
+    },
+    {
+      "scope": "employment_rate_monthly",
+      "series": 1180,
+      "physical": {
+        "numeric": 338420,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "repeated": 49320,
+      "bytes": 1948877,
+      "sha256": "e3e394de8e7561090a8e9035d0ace0fde5a249edb349a87d43bee1a7856e8779",
+      "semantic_sha256": "ec457e961d430a54824dc69d580b2ec0354140be422f4be472cbc8ea0605df84"
+    },
+    {
+      "scope": "employment_rate_regional",
+      "series": 3774,
+      "physical": {
+        "numeric": 69324,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 69324,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 644621,
+      "sha256": "493a3c6664bce0b0c923ab5b355ec47e05d22dcfcc088a7c981180f9b7afec77",
+      "semantic_sha256": "d45dcef62a52b83142d05736d1609c8ec5a6cd6bc0d69152d331938a059121db"
+    },
+    {
+      "scope": "gdp_quarterly",
+      "series": 684,
+      "physical": {
+        "numeric": 65421,
+        "missing": 17388
+      },
+      "unique": {
+        "numeric": 65421,
+        "missing": 17388
+      },
+      "repeated": 0,
+      "bytes": 399870,
+      "sha256": "973060684c71dae12835dcb522f8bb95db9a431fb5b420e78f3e9dfbb42aafc5",
+      "semantic_sha256": "8e5bda0264be718175debad0ce1aedde2c4b3e734f47f626adf1d64473538ecf"
+    },
+    {
+      "scope": "gdp_territorial",
+      "series": 1731,
+      "physical": {
+        "numeric": 33009,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 33009,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 239495,
+      "sha256": "04eaa988cd39779d028c6e0d6b1a7def9666c1d5fb6929181c6e5a28ba39585a",
+      "semantic_sha256": "7adc5cf13fca6fa55d3150d45eec8d2f643cd4377415eee6e9f96a591533c9f0"
+    },
+    {
+      "scope": "industrial_2005",
+      "series": 625,
+      "physical": {
+        "numeric": 164268,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 164268,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 1184490,
+      "sha256": "4151cde39d68f3a9b09e32d8eae9abea2da6f0b7eec2ecf0ef9a4f16b80b52a5",
+      "semantic_sha256": "e467d6571d8177368ca045483caf49612c92ac5e6ae1c55cf63d8cfbac619d76"
+    },
+    {
+      "scope": "industrial_2010",
+      "series": 830,
+      "physical": {
+        "numeric": 239638,
+        "missing": 3326
+      },
+      "unique": {
+        "numeric": 239638,
+        "missing": 3326
+      },
+      "repeated": 0,
+      "bytes": 1781108,
+      "sha256": "25535caf1ebdf392269ef7f361ca1df54120201164ceffd025a54a0aaf0cd476",
+      "semantic_sha256": "e8e12082927b5ca27402c9ea99d1e06a34479b58758a42926bbd7c46c79a2589"
+    },
+    {
+      "scope": "industrial_2015",
+      "series": 840,
+      "physical": {
+        "numeric": 294274,
+        "missing": 8546
+      },
+      "unique": {
+        "numeric": 294274,
+        "missing": 8546
+      },
+      "repeated": 0,
+      "bytes": 2836896,
+      "sha256": "89fbbfd8a9bb0befe50712af658c0c7800256aa0479987792ef7fdcf7c6d9b53",
+      "semantic_sha256": "1a4f53402552b4edf3df9fa6d08c24a2263682d15b709d5b5add77351a8fadf7"
+    },
+    {
+      "scope": "industrial_2021",
+      "series": 1035,
+      "physical": {
+        "numeric": 378870,
+        "missing": 7350
+      },
+      "unique": {
+        "numeric": 378870,
+        "missing": 7350
+      },
+      "repeated": 0,
+      "bytes": 3464687,
+      "sha256": "249aa0fc86bf398e072fff1ef81c196f33b7adf1b33c6fa900e80487d6736802",
+      "semantic_sha256": "ff17846b591311636a0f70e3fe760191d2c4a2e3d63a30d94257b9d33d75a728"
+    },
+    {
+      "scope": "labour_force_historical",
+      "series": 108,
+      "physical": {
+        "numeric": 11880,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 11880,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 119546,
+      "sha256": "b02e8770b3e54a3205883d386641ac7486d7c1b89ce8d59ef2d8336908d5ffac",
+      "semantic_sha256": "be44968d84c0c50b481160e4bc4e628cf38cef8e578160c374d87c42af5c6682"
+    },
+    {
+      "scope": "national_accounts_employment_quarterly",
+      "series": 7452,
+      "physical": {
+        "numeric": 909630,
+        "missing": 5103
+      },
+      "unique": {
+        "numeric": 909630,
+        "missing": 5103
+      },
+      "repeated": 0,
+      "bytes": 4279293,
+      "sha256": "3ed6f2fc00f9b2c3697900e9078b0e8c6ad9e12de9fbcab3773ddcd404937127",
+      "semantic_sha256": "52694b0a21267b37c80182f29e6959e5ce0bebc6cc651d745ffba50bcb51fb8f"
+    },
+    {
+      "scope": "production_value_added_annual",
+      "series": 5580,
+      "physical": {
+        "numeric": 160512,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 160512,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 1639586,
+      "sha256": "efe7bae0dd6220585f48ce00a74c49321a2f87fe2383ed9354be081847e476d6",
+      "semantic_sha256": "ef271c06fa0a49f066e518d998c9ddec5c4feb9bb2eab3720d637245afcbbc66"
+    },
+    {
+      "scope": "resources_uses_quarterly",
+      "series": 1593,
+      "physical": {
+        "numeric": 178362,
+        "missing": 12969
+      },
+      "unique": {
+        "numeric": 178362,
+        "missing": 12969
+      },
+      "repeated": 0,
+      "bytes": 1049549,
+      "sha256": "de80374f24bf757fe7c55dfd0f722c62a7b1f4c06f50595cbe4f508222cdea4e",
+      "semantic_sha256": "09505a319cecb586a8851e8fb500021119221ed2e9a2ba00b703efdb2d5e4586"
+    },
+    {
+      "scope": "tourism",
+      "series": 11851,
+      "physical": {
+        "numeric": 1106761,
+        "missing": 3340
+      },
+      "unique": {
+        "numeric": 622356,
+        "missing": 3191
+      },
+      "repeated": 484554,
+      "bytes": 4804818,
+      "sha256": "c5455e2827aea01ce42aa62b07e5ccf957eb2203da738b2d62db67185825035a",
+      "semantic_sha256": "bb236bf102829b345b3fd61686d70676cabcdad3f542961f7df730814c875c5e"
+    },
+    {
+      "scope": "unemployed_monthly",
+      "series": 1180,
+      "physical": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 2006685,
+      "sha256": "1aa741a43a26eca4d4d2f545c8236b85daa2bb5c1aeb1ab56476af12690eb5fc",
+      "semantic_sha256": "5c0f6e643b2e2e97454c271b10bc38b122e799ae97c6f9b88147c9fa112d4311"
+    },
+    {
+      "scope": "unemployment_rate_historical",
+      "series": 108,
+      "physical": {
+        "numeric": 11880,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 11880,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 119834,
+      "sha256": "82c0f33bab4b35229ebe6c05f03777df75c6473715e824c1b85bad28ea376069",
+      "semantic_sha256": "c31539bb429c0110cfd8d13688701d8668656b6afc59d2793c1340cd2f85981d"
+    },
+    {
+      "scope": "unemployment_rate_monthly",
+      "series": 1180,
+      "physical": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 289100,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 1765871,
+      "sha256": "03172d9aa5c429e8271cb49c681c25bbbb5ac87e0b6f9b3cf1e69dcdf887e9b8",
+      "semantic_sha256": "8adaccfb4b959928d361fe7e08b5dfdb35c4e534a803b1acc4a52069e76c478c"
+    },
+    {
+      "scope": "value_added_territorial",
+      "series": 16209,
+      "physical": {
+        "numeric": 322603,
+        "missing": 0
+      },
+      "unique": {
+        "numeric": 322603,
+        "missing": 0
+      },
+      "repeated": 0,
+      "bytes": 2205178,
+      "sha256": "d7a6fef60f6b6d764911386a2bb9c8bdd9c8d9c9f8a2f40aed8d2126a0498f7f",
+      "semantic_sha256": "dc0c5522a6e463055e8590fa325eb7e70104e2922d37c06d0a87390d43bb728c"
+    }
+  ]
+}

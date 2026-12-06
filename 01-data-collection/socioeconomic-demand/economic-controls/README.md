@@ -55,3 +55,5 @@ S05 partial: [quarterly GDP overlap and historical physical profiling](../S05_RE
 Historical workbook physical profile completed: 9 workbooks, 69 sheets, 134,454 nonempty cells; [owner review](../S05_OWNER_REVIEW_20261206.md). Hours pre-1980 zero placeholders excluded from analytical selection but preserved physically. Full semantic extraction pending.
 
 Selected historical GDP and labour normalization PASS (36,074 physical measure cells, exact readback twice), [S05 checkpoint](../S05_NATIVE_NORMALIZATION_20261206.md). Other historical tables and SDMX normalization pending; no S09 increment.
+
+[Selected SDMX normalization](../S05_ISTAT_NATIVE_20261206.md) PASS: 18 flows, 4,339,853 native positions; 49,320 equal employment-window repeats retain all physical bindings. Historical selection and cross-flow semantics/SQL pending.
