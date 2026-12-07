@@ -72,3 +72,6 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 
 
 [Numbered integration owner PASS](CAT4_NUMBERED_FULL_PASS_20261207.md): 81/81 migrations, seven complete canonical scopes, 2,426,818 numeric observations, 1,008 tourism provider pairs and 168 price joins independently reviewed. [Remaining canonical gate and residual inventory](CAT4_REMAINING_CANONICAL_GATE_20261207.md) staged; no new S09. Previous owner ZIP byte archival included in next gate.
+
+
+[Remaining canonical native R2 PASS](CAT4_REMAINING_BOUNDED_PASS_20261207.md): 23/23 scopes, 65/65 batches, 45,095,923 numeric positions, SQL-extracted GDP/HICP comparison independently recomputed. M1.1 closed, no simultaneous HICP/whole-category persistence or new S09. [M1.2 material review](CAT4_MATERIAL_REVIEW_20261207.md) staged; no repeated full SQL gate.

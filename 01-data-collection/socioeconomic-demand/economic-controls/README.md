@@ -64,3 +64,6 @@ Selected historical GDP and labour normalization PASS (36,074 physical measure c
 
 
 **2026-12-07 latest checkpoint:** 18 remaining ISTAT scopes, canonical full isolated SQL and quarterly common-key comparison staged; historical document SQL already passed for selected published scope. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).
+
+
+[Remaining canonical native R2 PASS](../CAT4_REMAINING_BOUNDED_PASS_20261207.md): 23/23 scopes, 65/65 batches, 45,095,923 numeric positions, SQL-extracted GDP/HICP comparison independently recomputed. M1.1 closed, no simultaneous HICP/whole-category persistence or new S09. [M1.2 material review](../CAT4_MATERIAL_REVIEW_20261207.md) staged; no repeated full SQL gate.
