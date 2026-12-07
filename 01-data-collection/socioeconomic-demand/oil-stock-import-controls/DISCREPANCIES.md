@@ -22,3 +22,5 @@
 - OC-A04: exact old/new diff runner staged, synthetic transition tests and both new matrices self-check PASS; actual frozen/new difference not yet run. PK of frozen numeric tables is not snapshot-versioned, so revision design must remain additive. [Checkpoint](../S05_RECONCILIATION_20261206.md).
 
 - OC-A04 actual comparison resolved; local sparse normalization and readback PASS. OC-A05: all changes July–October 2026, no study-window changes. 151,522 delta only, selected-vintage/provenance distinction; full real SQL overlay validation still pending. [Review](../S05_OWNER_REVIEW_20261206.md).
+
+[Full bounded effective oil owner gate](../CAT4_OIL_EFFECTIVE_GATE_20261207.md): pinned original 017/018 base, separate complete-pair candidate view, full per-series old/new SHA/count comparison staged (57,676,050 raw positions, 32,471,084 refreshed numeric facts). Core local fixture PASS; actual owner SQL pending. No automatic activation or S09 increment.

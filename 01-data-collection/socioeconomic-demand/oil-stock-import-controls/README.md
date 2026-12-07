@@ -9,3 +9,5 @@ This analytical dataset reuses the already certified [Category 1 oil imports/sto
 [Revision comparator and owner gate](../S05_RECONCILIATION_20261206.md): exact actual current-matrix self-check PASS, real frozen/new diff pending; do not overwrite 017/018 or create category 4 copy.
 
 **Revision checkpoint:** [151,522 sparse delta rows normalized](../S05_OWNER_REVIEW_20261206.md); 150,829 additions, 693 changed values; real old/new owner gate and local normalization PASS. Canonical frozen source unchanged, real SQL overlay and reuse consumer gate pending.
+
+[Full bounded effective oil owner gate](../CAT4_OIL_EFFECTIVE_GATE_20261207.md): pinned original 017/018 base, separate complete-pair candidate view, full per-series old/new SHA/count comparison staged (57,676,050 raw positions, 32,471,084 refreshed numeric facts). Core local fixture PASS; actual owner SQL pending. No automatic activation or S09 increment.

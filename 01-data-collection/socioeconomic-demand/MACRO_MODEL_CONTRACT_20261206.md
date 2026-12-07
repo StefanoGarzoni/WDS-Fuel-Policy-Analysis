@@ -65,3 +65,5 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 [Canonical native owner gate](CAT4_CANONICAL_NATIVE_GATE_20261207.md): scope/batch-aware native persistence staged, all 30 actual prefix samples with canonical registry binding, transactional replay/rollback and sample visibility guard planned. Full candidate proofs unchanged; no full canonical certification or new S09.
 
 [Canonical native sample PASS](CAT4_CANONICAL_NATIVE_PASS_20261207.md): actual SQL 30/30 scopes, 41 batches, 91,293 positions, exact readback/replay/rollback/visibility PASS. Prior road evidence archived. Full canonical load remains unexecuted; no S09 increment.
+
+[Full bounded effective oil owner gate](CAT4_OIL_EFFECTIVE_GATE_20261207.md): pinned original 017/018 base, separate complete-pair candidate view, full per-series old/new SHA/count comparison staged (57,676,050 raw positions, 32,471,084 refreshed numeric facts). Core local fixture PASS; actual owner SQL pending. No automatic activation or S09 increment.
