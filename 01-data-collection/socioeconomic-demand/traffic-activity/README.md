@@ -55,3 +55,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 [Road supplement and fixed-PC inputs](../S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): owner targeted review PASS; 1457 selected road positions, 573 repeated equal CNIT keys, 645 distinct CNIT keys, eight MIT unit-conflict positions held. Local normalization PASS, final transfer consolidation staged; canonical SQL and S09 pending.
 
 [Road and canonical document PASS](../CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
+
+
+**2026-12-07 latest checkpoint:** Two full Eurostat canonical scopes PASS (334,844 numeric observations); selected document SQL PASS; material residual document decisions and S08/S09 remain. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).

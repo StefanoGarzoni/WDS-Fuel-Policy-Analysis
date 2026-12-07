@@ -46,3 +46,6 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 General inflation and transport-price context. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
 Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
+
+
+**2026-12-07 latest checkpoint:** Five remaining HICP matrices, canonical full isolated SQL and all-items diagnostic comparison staged; classification and base remain distinct. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).

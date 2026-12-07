@@ -59,3 +59,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 [Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Historical supplement: 38,204 additional reported arrivals/nights and occupancy positions, actual local replay PASS, 288 exact national cross-table comparisons; geography hierarchy and overlap retained.
 
 [Road and canonical document PASS](../CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
+
+
+**2026-12-07 latest checkpoint:** Four full native scopes PASS; exact 1,008 national provider pairs and 168 retrospective MASE price joins PASS. Remaining historical dispositions and S09 pending. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).

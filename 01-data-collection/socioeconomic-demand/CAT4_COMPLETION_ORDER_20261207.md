@@ -38,3 +38,6 @@ Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 6
 [Canonical native sample PASS](CAT4_CANONICAL_NATIVE_PASS_20261207.md): actual SQL 30/30 scopes, 41 batches, 91,293 positions, exact readback/replay/rollback/visibility PASS. Prior road evidence archived. Full canonical load remains unexecuted; no S09 increment.
 
 [Full bounded oil effective-vintage PASS](CAT4_OIL_EFFECTIVE_PASS_20261207.md): 67/67 batches, 57,676,050 raw positions, 32,471,084 refreshed numeric observations, 151,522 revisions exact SQL and rollback. [Numbered integration checkpoint](CAT4_NUMBERED_INTEGRATION_20261207.md): main 001–077 preserved; 078–081 staged. Full canonical load and S08/S09 pending.
+
+
+[Numbered integration owner PASS](CAT4_NUMBERED_FULL_PASS_20261207.md): 81/81 migrations, seven complete canonical scopes, 2,426,818 numeric observations, 1,008 tourism provider pairs and 168 price joins independently reviewed. [Remaining canonical gate and residual inventory](CAT4_REMAINING_CANONICAL_GATE_20261207.md) staged; no new S09. Previous owner ZIP byte archival included in next gate.
