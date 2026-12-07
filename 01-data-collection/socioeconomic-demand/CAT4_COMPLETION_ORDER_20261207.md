@@ -28,3 +28,5 @@ No new acquisition planned for selected scope; remaining material gaps require e
 Only at the appropriate final Phase 1 handoff, provide one owner-side command to assemble a single manifest-pinned archive of laptop-resident inputs needed by the fixed PC, excluding material not authorized for that transfer, and preserving provenance. No packaging or transfer task now. Existing previously created archives remain useful and must not be deleted.
 
 Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 620d4c1a2777bd465a64d82b15332081785868be. Formal Cat4 S09 remains 1/7. This plan records sequencing and existing proofs; no new SQL execution or S09 claim.
+
+[Mandatory data publication gate](CAT4_DATA_PUBLICATION_GATE_20261207.md): actual raw and structured bytes must be remotely available with exact manifests and verified retrieval before category closure. Rights exclusions explicit; open statistical publication staged, document and full scope audit pending. No new S09.
