@@ -30,3 +30,5 @@ Only at the appropriate final Phase 1 handoff, provide one owner-side command to
 Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 620d4c1a2777bd465a64d82b15332081785868be. Formal Cat4 S09 remains 1/7. This plan records sequencing and existing proofs; no new SQL execution or S09 claim.
 
 [Mandatory data publication gate](CAT4_DATA_PUBLICATION_GATE_20261207.md): actual raw and structured bytes must be remotely available with exact manifests and verified retrieval before category closure. Rights exclusions explicit; open statistical publication staged, document and full scope audit pending. No new S09.
+
+[Open statistical publication PASS](CAT4_OPEN_PUBLICATION_PASS_20261207.md): 76 originals and 34 structured exports, both private release assets owner fresh-readback and independent remote metadata verification PASS. Document publication and canonical SQL remain pending; original evidence ZIP archival pending. No new S09.

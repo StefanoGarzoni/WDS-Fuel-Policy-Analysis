@@ -1,0 +1,207 @@
+{
+  "status": "SELECTED_OPEN_STATISTICAL_PUBLICATION_PASS",
+  "release_id": 472002637,
+  "tag": "cat4-open-statistical-inputs-20261207",
+  "target": "a9ea4816843da23ff7d4b7af15ae998a36279e1d",
+  "assets": {
+    "WDS_CAT4_OPEN_RAW.zip": {
+      "asset_id": 844630733,
+      "bytes": 1049005528,
+      "sha256": "bbd499405c70428811dc1f4ec72836d6c64cc1e721d5f231f59a164f06fbbad0",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-open-statistical-inputs-20261207/WDS_CAT4_OPEN_RAW.zip",
+      "remote_metadata_verification": "PASS",
+      "owner_fresh_download_member_readback": "PASS"
+    },
+    "WDS_CAT4_OPEN_STRUCTURED.zip": {
+      "asset_id": 844683575,
+      "bytes": 128603602,
+      "sha256": "56501a0bfe98ab01dda8e5d35c509b9369868d0063aae6c82e50a228ee7933c3",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-open-statistical-inputs-20261207/WDS_CAT4_OPEN_STRUCTURED.zip",
+      "remote_metadata_verification": "PASS",
+      "owner_fresh_download_member_readback": "PASS"
+    }
+  },
+  "owner_evidence": {
+    "filename": "WDS_CAT4_OPEN_PUBLICATION_20261207-093434-284044_EVIDENCE.zip",
+    "bytes": 80096,
+    "sha256": "f0a34fe2dc576efc9af29c6ecf1021fd993db0c536e5a8571e2c1c4591c0d8dd",
+    "independent_crc": "PASS",
+    "original_zip_git_publication": "PENDING"
+  },
+  "raw_originals": 76,
+  "raw_by_provider": {
+    "ISTAT": 48,
+    "Eurostat": 28
+  },
+  "structured_exports": 34,
+  "structured_by_provider": {
+    "ISTAT": 22,
+    "Eurostat": 12
+  },
+  "shared_manifest_member": {
+    "path": "provenance/receipts.json",
+    "sha256": "71ffa3661c66a722229a5fabe583d378d2082fb0440dbafe17f119140ad46ac1",
+    "bytes": 855331
+  },
+  "attribution_member": {
+    "path": "ATTRIBUTION.txt",
+    "sha256": "c656de57759733d5b4abd56d0016530537412e08ac850a747a4980376dc4dca2",
+    "bytes": 497
+  },
+  "structured_members": {
+    "native/eurostat/nama_10r_2hhinc.jsonl.gz": {
+      "sha256": "e1166ad817b1a4eed89d6be0ee21293d5568970b170340d9c1972d13feb74738",
+      "source_sha256": [
+        "2ee8ab19ccd919b39c9f35fa759838bb9b42dc192db1c945ed994bad7823f152",
+        "943453e93ac3653b8637e486b2c3d981a4ffdea383cb55631b552f009e5081d6"
+      ]
+    },
+    "native/eurostat/prc_hicp_manr.jsonl.gz": {
+      "sha256": "d7c01072d3b228b2396d9c0543dce1098c0b6fc07702be8197dd78e6fd29b3a2",
+      "source_sha256": [
+        "a4f410418b5a8479098d4c13fd00147a85bd7148a32d79f45e08ad320e93c054",
+        "4db73b4df63c0c8273de6f0a020bc98c2405a2d1e99ceec1cef02317664b3c76"
+      ]
+    },
+    "native/eurostat/prc_hicp_midx.jsonl.gz": {
+      "sha256": "04f2d8be2f6b403667c4ba7bcffd3e7728b2150e7cb1ec0f085fb2593a1e0d9d",
+      "source_sha256": [
+        "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
+        "65d88b104d6c1d70f7479e874eb165d78b7f85f5679597915c5f4a43cb6c7b43"
+      ]
+    },
+    "native/eurostat/prc_hicp_minr.jsonl.gz": {
+      "sha256": "48ae5ce448d21f3d398b779de7ff6881126f7be378fdf0b9dbe486f9f353cfa0",
+      "source_sha256": [
+        "790ca8ce05013b1ac6889e17c3b4a45034201e5c54e7bfaa4a3362c187b2baff",
+        "56a4c38a6ad015cd64f96a1a60c049707ee1aa2490453450e45df21898652790"
+      ]
+    },
+    "native/eurostat/prc_hicp_mmor.jsonl.gz": {
+      "sha256": "76e8b4a732590323d18b177b1a63c7161a8f1d83cf810e102a1bac7b042779a9",
+      "source_sha256": [
+        "ff2318e891f9834c5275d5e9e13bc4a5ee07aed6aabbb37f7eded8ec3a92453f",
+        "8e1dd450eb1b84b74e80e773d85e870467218e9f16b6b91ff35bc090d8ed097e"
+      ]
+    },
+    "native/eurostat/prc_hicp_mv12r.jsonl.gz": {
+      "sha256": "4c2d868879f83b55d443ad41ca11e36af3286c1b6c30e5ecb604db9f35dfb7d6",
+      "source_sha256": [
+        "ee6844626a32cb20a78f5824b5fe9ebe8fd75ac78d920e15de8c71eab54f0eb5",
+        "663a15abe66bde2421956d6bb3d846a0816d6987daa670de52c0c7a928a43167"
+      ]
+    },
+    "native/eurostat/road_go_ta_tott.jsonl.gz": {
+      "sha256": "eb5d25f5146dd649d6632e3460cb944438d80891d1c9d376eeed0c77e86a2250",
+      "source_sha256": [
+        "2ea7e781a6702ce2e173c81ad4dfcb475c9577a0a763ab9248d22ebfe01636a7",
+        "06654e42a85f90f16231e8d22a3e8cd9d62785fc1ef675d43218b3c00a3642a9"
+      ]
+    },
+    "native/eurostat/road_go_tq_tott.jsonl.gz": {
+      "sha256": "ade3b44067192b82e6eb65b10d1510da56b4e86f503108b352fd8fe0e9c507f8",
+      "source_sha256": [
+        "facb4e072105f7d83ec46ec0b5d6a40aebbb104ba7907a5dca2dc332a348da90",
+        "56116b222e0f0d754f56cc39ad65df5b04ad1863a0d3e497a88669593df60b2e"
+      ]
+    },
+    "native/eurostat/tour_occ_arm.jsonl.gz": {
+      "sha256": "3156760b1d1f15f78c7f43d5b380e451bbbee6ab6675776fc0f9c4430cfb8b57",
+      "source_sha256": [
+        "3129caaef84e3393f3463dcf0dc9042295a2108256d959dd151ab05949c043fb",
+        "70ff440f2ec6ec16d8af207497fe06470b18522987d30c047e6346eabc71cab7"
+      ]
+    },
+    "native/eurostat/tour_occ_nim.jsonl.gz": {
+      "sha256": "fe9274953ffa4bd3b5337e6d63f6e2e453334dc18ee07ac7072ef1d2e2647629",
+      "source_sha256": [
+        "71c256a8834536ba8da73512d0eaf0f60680bcbb1289ec681a6d47326824592a",
+        "9ace662242792d71885f9f93542bc33a3ca0fe4ab70237b1cee34bafaf0221a3"
+      ]
+    },
+    "native/eurostat/tour_occ_nin2m.jsonl.gz": {
+      "sha256": "9915e581d49ba9337a4db7e97cec591c6d26b2cc7dae0f0edda294b3342aba2d",
+      "source_sha256": [
+        "b44ab795aa6eee28da48ba8c882a408d85331ef0803269c84bfd962ed0565588",
+        "be95cbcebf71faa6b417077dbdb7617c4a2f33483bb94e88374a61f1bbfb22ee"
+      ]
+    },
+    "native/istat/activity_rate_monthly.jsonl.gz": {
+      "sha256": "7007b0d487c27155f6cd5d7f0ae372a0a0a4f42c455b90e0b1db8f539ecd28cc"
+    },
+    "native/istat/employed_monthly.jsonl.gz": {
+      "sha256": "5e80f0efbea59ccbe769e21c13eec0b96c1edc3d6d500acf1534f52df92c57f4"
+    },
+    "native/istat/employment_rate_monthly.jsonl.gz": {
+      "sha256": "e3e394de8e7561090a8e9035d0ace0fde5a249edb349a87d43bee1a7856e8779"
+    },
+    "native/istat/employment_rate_regional.jsonl.gz": {
+      "sha256": "493a3c6664bce0b0c923ab5b355ec47e05d22dcfcc088a7c981180f9b7afec77"
+    },
+    "native/istat/gdp_quarterly.jsonl.gz": {
+      "sha256": "973060684c71dae12835dcb522f8bb95db9a431fb5b420e78f3e9dfbb42aafc5"
+    },
+    "native/istat/gdp_territorial.jsonl.gz": {
+      "sha256": "04eaa988cd39779d028c6e0d6b1a7def9666c1d5fb6929181c6e5a28ba39585a"
+    },
+    "native/istat/industrial_2005.jsonl.gz": {
+      "sha256": "4151cde39d68f3a9b09e32d8eae9abea2da6f0b7eec2ecf0ef9a4f16b80b52a5"
+    },
+    "native/istat/industrial_2010.jsonl.gz": {
+      "sha256": "25535caf1ebdf392269ef7f361ca1df54120201164ceffd025a54a0aaf0cd476"
+    },
+    "native/istat/industrial_2015.jsonl.gz": {
+      "sha256": "89fbbfd8a9bb0befe50712af658c0c7800256aa0479987792ef7fdcf7c6d9b53"
+    },
+    "native/istat/industrial_2021.jsonl.gz": {
+      "sha256": "249aa0fc86bf398e072fff1ef81c196f33b7adf1b33c6fa900e80487d6736802"
+    },
+    "native/istat/labour_force_historical.jsonl.gz": {
+      "sha256": "b02e8770b3e54a3205883d386641ac7486d7c1b89ce8d59ef2d8336908d5ffac"
+    },
+    "native/istat/national_accounts_employment_quarterly.jsonl.gz": {
+      "sha256": "3ed6f2fc00f9b2c3697900e9078b0e8c6ad9e12de9fbcab3773ddcd404937127"
+    },
+    "native/istat/production_value_added_annual.jsonl.gz": {
+      "sha256": "efe7bae0dd6220585f48ce00a74c49321a2f87fe2383ed9354be081847e476d6"
+    },
+    "native/istat/resources_uses_quarterly.jsonl.gz": {
+      "sha256": "de80374f24bf757fe7c55dfd0f722c62a7b1f4c06f50595cbe4f508222cdea4e"
+    },
+    "native/istat/tourism.jsonl.gz": {
+      "sha256": "c5455e2827aea01ce42aa62b07e5ccf957eb2203da738b2d62db67185825035a"
+    },
+    "native/istat/unemployed_monthly.jsonl.gz": {
+      "sha256": "1aa741a43a26eca4d4d2f545c8236b85daa2bb5c1aeb1ab56476af12690eb5fc"
+    },
+    "native/istat/unemployment_rate_historical.jsonl.gz": {
+      "sha256": "82c0f33bab4b35229ebe6c05f03777df75c6473715e824c1b85bad28ea376069"
+    },
+    "native/istat/unemployment_rate_monthly.jsonl.gz": {
+      "sha256": "03172d9aa5c429e8271cb49c681c25bbbb5ac87e0b6f9b3cf1e69dcdf887e9b8"
+    },
+    "native/istat/value_added_territorial.jsonl.gz": {
+      "sha256": "d7a6fef60f6b6d764911386a2bb9c8bdd9c8d9c9f8a2f40aed8d2126a0498f7f"
+    },
+    "selected/historical_macro_cells.csv.gz": {
+      "sha256": "373128d7774b8add0ce01b249a1c1ee51496baec70412fec6f60395c84f459d6"
+    },
+    "selected/historical_supplement.csv.gz": {
+      "sha256": "5f28b0fa4cc75ac3c9f2317d67e3566b52905eadf1a7c4a12a9bde9728e5884c"
+    },
+    "selected/historical_tourism.csv.gz": {
+      "sha256": "03e629be0635ccc5d9d675255c477d7784c01c00046260c0b9166ac823af7b93"
+    },
+    "selected/oil_delta.csv.gz": {
+      "sha256": "4faf9c2965c984989fd1d8d6fdd382e0a1969c68df6d768662f54e4437dcbe24"
+    }
+  },
+  "independent_cross_binding_review": "PASS: all 34 selected outputs map to exactly the 76 original raw members, shared provenance/attribution pins equal, nine ANAS quarantine objects absent",
+  "pending": [
+    "selected/mit_road_summary.csv",
+    "selected/road_supplement.csv.gz",
+    "nine selected MIT/CNIT PDF original objects",
+    "all-acquisition scope and rights dispositions",
+    "canonical SQL and S09"
+  ]
+}

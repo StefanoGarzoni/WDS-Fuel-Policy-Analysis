@@ -79,3 +79,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 **2026-12-07 active order supersedes earlier transfer instructions:** [Category 4 completion order](CAT4_COMPLETION_ORDER_20261207.md). Finish Cat4 on laptop, then global gaps → consistency → documentation → total database. Intermediate fixed-PC packaging is deferred and not a required gate. Retain all local originals and cache; do not execute the fixed-PC input consolidation now.
 
 [Mandatory data publication gate](CAT4_DATA_PUBLICATION_GATE_20261207.md): actual raw and structured bytes must be remotely available with exact manifests and verified retrieval before category closure. Rights exclusions explicit; open statistical publication staged, document and full scope audit pending. No new S09.
+
+[Open statistical publication PASS](CAT4_OPEN_PUBLICATION_PASS_20261207.md): 76 originals and 34 structured exports, both private release assets owner fresh-readback and independent remote metadata verification PASS. Document publication and canonical SQL remain pending; original evidence ZIP archival pending. No new S09.
