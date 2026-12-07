@@ -129,13 +129,15 @@ def annex_review(orig,rows,out):
                 target=('aiscat/' in lo or 'trasporto merci su strada' in lo)
                 if target and lo.endswith(('.xls','.xlsx')):
                     import profile_historical_istat as profiler
-                    headings=[];total=0
+                    headings=[];total=0;notices=0
                     def emit(c):
-                        nonlocal total
+                        nonlocal total,notices
                         total+=1
+                        if isinstance(c['value'],str) and NOTICE.search(c['value']):notices+=1
                         if c['row']<=8 and c['col']<=16:headings.append(c)
                     profile=(profiler.xls if lo.endswith('.xls') else profiler.xlsx)(data,emit)
-                    q.update(status='ROAD_MEMBER_REVIEW',profile=profile,physical_nonempty=total,header_cells=headings)
+                    q.update(status='ROAD_MEMBER_REVIEW',physical_nonempty=total,notice_count=notices,rights_hold=bool(notices))
+                    if not notices:q.update(profile=profile,header_cells=headings)
                 elif target and lo.endswith('.docx'):
                     with zipfile.ZipFile(io.BytesIO(data)) as d:
                         root=ET.fromstring(d.read('word/document.xml'))
