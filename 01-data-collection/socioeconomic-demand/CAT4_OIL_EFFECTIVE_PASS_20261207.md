@@ -15,3 +15,5 @@ Owner evidence WDS_CAT4_OIL_EFFECTIVE_20261207-112740-251168_EVIDENCE.zip (11322
 | Old zero runs | 127683 | 704945 | 832628 |
 
 All 151522 revision rows exact SQL readback/repeat-zero/conflict rollback; actual 017/018 base and candidate per-series count/hash parity across every batch; incomplete delta pair hidden, no activation. All 57,524,528 unchanged raw tokens and 151,522 registered changed positions accounted for. No study-period change; July–October 2026 only. No cumulative persistence claim or second reviewer SQL execution. Do not duplicate base facts. Candidate view requires full certified old snapshot in the target database; its delta census alone cannot prove full old baseline presence. Frozen 018 remains authoritative. No new S09 until numbered schema, required analytical validation and final scope certification.
+
+[Numbered schema and seven full native scopes owner gate](CAT4_NUMBERED_FULL_GATE_20261207.md): actual all-81 schema plus seven FULL canonical native scopes and retrospective real tourism/provider/price joins staged. Owner SQL pending; source residual decisions and remaining full native scopes still required.
