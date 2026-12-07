@@ -44,3 +44,6 @@ Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 6
 
 
 [Remaining canonical native R2 PASS](CAT4_REMAINING_BOUNDED_PASS_20261207.md): 23/23 scopes, 65/65 batches, 45,095,923 numeric positions, SQL-extracted GDP/HICP comparison independently recomputed. M1.1 closed, no simultaneous HICP/whole-category persistence or new S09. [M1.2 material review](CAT4_MATERIAL_REVIEW_20261207.md) staged; no repeated full SQL gate.
+
+
+[Material review PASS and bounded candidates](CAT4_MATERIAL_REVIEW_PASS_20261207.md): 6/6 gates, 333 actual independently extracted new candidate positions, selected macro/visual original replay staged. No S09 increment or repeated full SQL. Actual new source publication and additive SQL pending.

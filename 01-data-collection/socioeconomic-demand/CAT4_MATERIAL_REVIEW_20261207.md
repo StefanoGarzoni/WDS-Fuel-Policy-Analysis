@@ -18,3 +18,6 @@ Next review actual candidate tables, select material additions, normalize once w
 
 
 Independent material triage of the actual latest evidence: 137 originals partitioned exactly as above; all 526 sheets classified by declared scope (419 detailed pre-study tourism deferred, 30 selected tourism, 27 selected macro, 12 alternative macro deferred, 12 selected labour, 10 index/support, 9 targeted macro, 7 editorial tourism review). 63 direct annex members independently counted. This is classification by source identity/known scope, not full inspection of unselected values. Runner owner compile/self-test and actual local original review pending.
+
+
+[Material review PASS and bounded candidates](CAT4_MATERIAL_REVIEW_PASS_20261207.md): 6/6 gates, 333 actual independently extracted new candidate positions, selected macro/visual original replay staged. No S09 increment or repeated full SQL. Actual new source publication and additive SQL pending.

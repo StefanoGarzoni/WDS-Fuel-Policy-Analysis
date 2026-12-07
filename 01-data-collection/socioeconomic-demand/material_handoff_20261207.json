@@ -1,0 +1,52 @@
+{
+  "status": "LOCAL_HANDOFF_PREPARED_NOT_PUBLISHED_DATA",
+  "material_evidence_sha256": "173f32a9a8a14952698bb24e38542e1d8b4e4044176dd8cd79c01258d8ba5504",
+  "zip": {
+    "name": "WDS_CAT4_FINAL_MATERIAL_HANDOFF_20261207.zip",
+    "bytes": 30913,
+    "sha256": "239b9e0f201c8a9b75bc4abb16df3d63a2d5ed6d94721dbbac9db59e0ffee1fa"
+  },
+  "manifest_sha256": "1aa3a59fe4790fd3788af0127d71378fe214f024e7c3cbac5835583e4e2bf4d7",
+  "members": {
+    "candidate_discrepancies.json": {
+      "bytes": 21546,
+      "sha256": "7702a237e6234decae4bb07bcac8b9b997b18877ee17dc5f16d4a2d4e427b30f"
+    },
+    "candidate_qa.json": {
+      "bytes": 490,
+      "sha256": "214d06407c93977bdfff67d8e2d4d8d2ed20a4b0d0607b0b4d619e9ff367bb56"
+    },
+    "material_selection.json": {
+      "bytes": 53904,
+      "sha256": "8ead36e39c0295d4d5d5543a89b6fd13898526085598bfc7b20bf1dd02221f28"
+    },
+    "prepare_material_candidates.py": {
+      "bytes": 9687,
+      "sha256": "90e51e7742e0c14803e049a3db4cbfccb1ec7d16b783fe3357aedda21ca6b725"
+    },
+    "road_candidates.json": {
+      "bytes": 164944,
+      "sha256": "6d40a6c94f1c2a8eb40d9165f39bd6fddd0bb1641fc61d2fdf4fc08a84aa3fa0"
+    },
+    "tourism_candidates.json": {
+      "bytes": 142221,
+      "sha256": "30ee7309cb9bd4547671c8cad5cdcbd6622f8d46ea0b7bf8be1e53c2d40b0e73"
+    },
+    "verify_material_originals.py": {
+      "bytes": 12572,
+      "sha256": "71dfc91e79d41b5e15be048ba116483c4f522ea3e1437e5eb3965d7380f573f2"
+    }
+  },
+  "qa": {
+    "road": 178,
+    "quarter": 138,
+    "year_to_date": 40,
+    "tourism": 155,
+    "macro_potential_coordinates": 2337,
+    "comparisons": 45,
+    "differences": 6,
+    "visual_pages": 15,
+    "actual_sql_server": "NOT_RUN",
+    "actual_original_replay": "NOT_RUN"
+  }
+}

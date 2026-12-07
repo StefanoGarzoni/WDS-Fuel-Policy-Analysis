@@ -58,3 +58,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 
 
 **2026-12-07 latest checkpoint:** Two full Eurostat canonical scopes PASS (334,844 numeric observations); selected document SQL PASS; material residual document decisions and S08/S09 remain. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).
+
+
+[Material review PASS and bounded candidates](../CAT4_MATERIAL_REVIEW_PASS_20261207.md): 6/6 gates, 333 actual independently extracted new candidate positions, selected macro/visual original replay staged. No S09 increment or repeated full SQL. Actual new source publication and additive SQL pending.

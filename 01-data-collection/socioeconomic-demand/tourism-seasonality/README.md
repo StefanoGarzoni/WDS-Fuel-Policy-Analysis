@@ -62,3 +62,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 
 
 **2026-12-07 latest checkpoint:** Four full native scopes PASS; exact 1,008 national provider pairs and 168 retrospective MASE price joins PASS. Remaining historical dispositions and S09 pending. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).
+
+
+[Material review PASS and bounded candidates](../CAT4_MATERIAL_REVIEW_PASS_20261207.md): 6/6 gates, 333 actual independently extracted new candidate positions, selected macro/visual original replay staged. No S09 increment or repeated full SQL. Actual new source publication and additive SQL pending.
