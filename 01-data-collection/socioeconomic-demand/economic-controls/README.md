@@ -59,3 +59,5 @@ Selected historical GDP and labour normalization PASS (36,074 physical measure c
 [Selected SDMX normalization](../S05_ISTAT_NATIVE_20261206.md) PASS: 18 flows, 4,339,853 native positions; 49,320 equal employment-window repeats retain all physical bindings. Historical selection and cross-flow semantics/SQL pending.
 
 [Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Historical supplement: 4,306 additional selected SEC95 expenditure/production/value-added cells, actual local replay PASS; native SQL integration pending.
+
+[Road and canonical document PASS](../CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.

@@ -57,3 +57,5 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 [Historical tourism selected normalization](../S05_HISTORICAL_TOURISM_UNRAE_20261206.md) PASS: 2009/2010 national Tav2.1/Tav2.2 and historic figure 1; 1,174 cells, 90 exact comparisons, scale reconciled against original PDF. Other historical tables still pending.
 
 [Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Historical supplement: 38,204 additional reported arrivals/nights and occupancy positions, actual local replay PASS, 288 exact national cross-table comparisons; geography hierarchy and overlap retained.
+
+[Road and canonical document PASS](../CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.

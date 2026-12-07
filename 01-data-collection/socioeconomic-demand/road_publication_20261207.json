@@ -1,0 +1,126 @@
+{
+  "status": "SELECTED_ROAD_PUBLICATION_AND_CANONICAL_DOCUMENT_SQL_PASS",
+  "release_id": 472064725,
+  "tag": "cat4-selected-road-inputs-20261207",
+  "target": "f72fcd096227d8c329b699f0ea589f1ec09248b0",
+  "assets": {
+    "WDS_CAT4_ROAD_RAW.zip": {
+      "asset_id": 844837821,
+      "bytes": 58853838,
+      "sha256": "c26fa743e4bcf1d22b04c8c66c52b2307b7b9113904810541faf8df7e0ec8410",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-selected-road-inputs-20261207/WDS_CAT4_ROAD_RAW.zip",
+      "remote_metadata_verification": "PASS",
+      "owner_fresh_download_member_readback": "PASS"
+    },
+    "WDS_CAT4_ROAD_STRUCTURED.zip": {
+      "asset_id": 844840881,
+      "bytes": 98765,
+      "sha256": "1e8c776a2eb9a6ed888ded819cca2af6806f432d861f4457fe250e3326d07621",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-selected-road-inputs-20261207/WDS_CAT4_ROAD_STRUCTURED.zip",
+      "remote_metadata_verification": "PASS",
+      "owner_fresh_download_member_readback": "PASS"
+    }
+  },
+  "owner_evidence": {
+    "filename": "WDS_CAT4_ROAD_CANONICAL_20261207-103316-774243_EVIDENCE.zip",
+    "bytes": 7364,
+    "sha256": "c49fec07bb2093fc14cc242aecbbce8e9cc117879f88505863c9b73556f2b05b",
+    "crc": "PASS",
+    "manifest_members": 5,
+    "archive_git": "PENDING"
+  },
+  "raw_members": {
+    "raw/260f6a48825c34e6c32cd7d68843b2cf073a3918d0f5f90e81b0d624b4488f30": {
+      "sha256": "260f6a48825c34e6c32cd7d68843b2cf073a3918d0f5f90e81b0d624b4488f30",
+      "bytes": 6550951
+    },
+    "raw/3173133f770b8cbf6d995f01d4d3c50830d7d2c9ddd8a031289c64c8ffb2fd3e": {
+      "sha256": "3173133f770b8cbf6d995f01d4d3c50830d7d2c9ddd8a031289c64c8ffb2fd3e",
+      "bytes": 6518026
+    },
+    "raw/50d91b5ed6b6aae329cfa0393e9bb692ee91989e631cbe0875bbab802c34d95d": {
+      "sha256": "50d91b5ed6b6aae329cfa0393e9bb692ee91989e631cbe0875bbab802c34d95d",
+      "bytes": 6023458
+    },
+    "raw/8a86a38e7b3ecf7f95172740a9f7bf89a6cf07e99f69ad11148cc2d007291f46": {
+      "sha256": "8a86a38e7b3ecf7f95172740a9f7bf89a6cf07e99f69ad11148cc2d007291f46",
+      "bytes": 5762016
+    },
+    "raw/96204f6cff53d61ee1c217d00873688eda4d722d686111b32bdeb1951e9e31d2": {
+      "sha256": "96204f6cff53d61ee1c217d00873688eda4d722d686111b32bdeb1951e9e31d2",
+      "bytes": 6699609
+    },
+    "raw/d9951ef3e7dd55190a29a88501b5b646e13a6ce1a948aa4013b427ead1e26784": {
+      "sha256": "d9951ef3e7dd55190a29a88501b5b646e13a6ce1a948aa4013b427ead1e26784",
+      "bytes": 5824627
+    },
+    "raw/ec4bcc884ef551745e1f1a63f169af71317f8cd6488853c1030d44cc5c61296d": {
+      "sha256": "ec4bcc884ef551745e1f1a63f169af71317f8cd6488853c1030d44cc5c61296d",
+      "bytes": 21457238
+    }
+  },
+  "structured_members": {
+    "selected/mit_road_summary.csv": {
+      "bytes": 57471,
+      "sha256": "4e0705bf6476e1f784e8012d73a1243fdc9157c48b103c8597d5f09b25b6c668",
+      "rows": 260
+    },
+    "selected/road_supplement.csv.gz": {
+      "bytes": 24464,
+      "sha256": "0be21d13158e30db5347376970b10e4636f267d407b2716b7ac2604518af9f60",
+      "content_sha256": "0496306812c8013cca6ecfc7ac8d38a54d8a629ece540a2e3158860395116d1d",
+      "rows": 1131
+    }
+  },
+  "shared_manifest_member": {
+    "path": "provenance/receipts.json",
+    "sha256": "1ccd2b3be3f6bba6d0d3d32f48ec6be0177f595d5771813be011f7a90d3537ac",
+    "bytes": 13728
+  },
+  "attribution_member": {
+    "path": "ATTRIBUTION.json",
+    "sha256": "9fa8b4d2d978f95c5ad0d0b1a5cd093f497d990f758d1af07633917984bee03c",
+    "bytes": 466
+  },
+  "hold": {
+    "originals": 2,
+    "rows": 326,
+    "year_range": [
+      1990,
+      2008
+    ],
+    "local_csv": "road-rights-hold-20261207.csv.gz",
+    "sha256": "010f96f453e6528e8e77866bad7438c687fc68e543486e216d007a35bc973d96",
+    "bytes": 7090
+  },
+  "sql": {
+    "rows": 81149,
+    "base": 37508,
+    "additive": 43641,
+    "sources": 3,
+    "snapshots": 12,
+    "objects": 22,
+    "payload_sha256": "6c27fc4b8ed60a3b550ff9e1986b96977da167d6ee82bb9f14ca7c13113e9865",
+    "numeric": 75016,
+    "missing": 4589,
+    "outside_published_scope": 1110,
+    "published_nonnumeric": 434,
+    "unprojectable_numeric": 18,
+    "context_only": 16,
+    "unit_conflict": 8,
+    "view_candidates": 74974,
+    "repeat_zero": true,
+    "conflict_rollback": "PASS",
+    "unrelated_registry": "PASS",
+    "hold_exclusion": "PASS",
+    "server_version": "16.0.4325.4",
+    "final_sample_free_bytes": 19446403072
+  },
+  "pending": [
+    "native canonical loaders",
+    "effective oil baseline/overlay",
+    "remaining per-source dispositions",
+    "numbered migrations reconciliation",
+    "S09"
+  ]
+}
