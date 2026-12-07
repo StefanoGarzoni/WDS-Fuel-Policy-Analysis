@@ -12,6 +12,7 @@ import prepare_road_supplement as road
 OPEN_EVIDENCE=('WDS_CAT4_OPEN_PUBLICATION_20261207-093434-284044_EVIDENCE.zip','f0a34fe2dc576efc9af29c6ecf1021fd993db0c536e5a8571e2c1c4591c0d8dd')
 ROAD_EVIDENCE=('WDS_CAT4_ROAD_REVIEW_20261206-220417-684041_EVIDENCE.zip',road.PIN)
 HIST=op.HIST
+OPEN_TAG='cat4-open-statistical-inputs-20261207'
 TAG='cat4-selected-road-inputs-20261207'
 TARGET='f72fcd096227d8c329b699f0ea589f1ec09248b0'
 BRANCH='work/cat4-mase-consumption-20261203'
@@ -34,7 +35,7 @@ DDL=[
  """CREATE TABLE wds.cat4_document_cells(cell_key CHAR(64) PRIMARY KEY, object_key CHAR(64) NOT NULL REFERENCES wds.cat4_document_objects(object_key), scope VARCHAR(64) NOT NULL, ref_year INT NOT NULL CHECK(ref_year BETWEEN 1900 AND 2100), ref_month INT NOT NULL CHECK(ref_month BETWEEN 0 AND 12), measure NVARCHAR(64) NOT NULL, state VARCHAR(32) NOT NULL CHECK(state IN ('numeric','missing','outside_published_scope','published_nonnumeric')), raw_value NVARCHAR(128) NOT NULL, unit NVARCHAR(128) NOT NULL, projected DECIMAL(38,12) NULL, locator NVARCHAR(512) NOT NULL, payload NVARCHAR(4000) NOT NULL CHECK(ISJSON(payload)=1), payload_sha CHAR(64) NOT NULL, analytical_role VARCHAR(64) NOT NULL CHECK(analytical_role IN ('source_native_not_harmonized','native_candidate','reported_estimate','context_only_no_stock_duplication','unit_conflict_hold')), CHECK(state='numeric' OR projected IS NULL))""",
  """CREATE VIEW wds.v_cat4_document_numeric_candidates AS SELECT c.*,o.source_id,o.parent_sha,o.object_sha,o.member FROM wds.cat4_document_cells c JOIN wds.cat4_document_objects o ON c.object_key=o.object_key WHERE c.state='numeric' AND c.projected IS NOT NULL AND c.analytical_role NOT IN ('unit_conflict_hold','context_only_no_stock_duplication')""",
 ]
-def req(ok,msg):g.require(ok,msg)
+def req(ok,msg):g.req(ok,msg)
 def sha(b):return g.sha(b)
 def write(p,x):g.write(p,x)
 def json_rows(path):
@@ -51,6 +52,23 @@ def live_run(*args):
   return b''
  return op_run(*args)
 op_run=op.run
+
+def check_open_remote(repo,downloads):
+ n,h=OPEN_EVIDENCE;req(g.digest(downloads/n)==h,'open evidence pin')
+ origin=op.run('git','-C',repo,'remote','get-url','origin').decode().strip()
+ req(origin in ('https://github.com/'+op.REPO,'https://github.com/'+op.REPO+'.git','git@github.com:'+op.REPO+'.git','ssh://git@github.com:'+op.REPO+'.git'),'unexpected origin')
+ meta=json.loads(op.run('gh','api','repos/'+op.REPO));req(meta['private'] and meta.get('permissions',{}).get('push'),'private writable repository required')
+ with zipfile.ZipFile(downloads/n) as z:
+  req(z.testzip() is None and z.namelist()==['publication_report.json'],'open evidence inventory')
+  r=json.loads(z.read('publication_report.json'))
+ req(r['status']=='CAT4_OPEN_PUBLICATION_PASS' and r['tag']==OPEN_TAG and len(r['published'])==2,'open publication status')
+ rel=json.loads(op.run('gh','api','repos/'+op.REPO+'/releases/tags/'+OPEN_TAG))
+ req(rel['id']==r['release_id'] and not rel['draft'],'open release identity')
+ assets={a['name']:a for a in rel['assets']}
+ for name,p in r['published'].items():
+  a=assets.get(name)
+  req(a and a['state']=='uploaded' and a['id']==p['id'] and a['size']==p['bytes'] and a.get('digest')=='sha256:'+p['sha256'],'open remote asset '+name)
+ return {'release':OPEN_TAG,'assets':2,'status':'PASS'}
 
 def archive_open(repo,downloads,expected):
  n,h=OPEN_EVIDENCE;req(g.digest(downloads/n)==h,'open evidence pin')
@@ -147,7 +165,7 @@ def data_rows(downloads,cache,road_rows,orig):
  with zipfile.ZipFile(downloads/OPEN_EVIDENCE[0]) as z:open_pins=set(json.loads(z.read('publication_report.json'))['inventory']['raw_objects'])
  for key,row in list(snapshots.items()):
   s,h,*_=row;req(h in open_pins or h in PINS.values(),'snapshot not published')
-  tag,asset=(TAG,'WDS_CAT4_ROAD_RAW.zip') if h in PINS.values() else (op.TAG if op.TAG!=TAG else 'cat4-open-statistical-inputs-20261207','WDS_CAT4_OPEN_RAW.zip')
+  tag,asset=(TAG,'WDS_CAT4_ROAD_RAW.zip') if h in PINS.values() else (OPEN_TAG,'WDS_CAT4_OPEN_RAW.zip')
   path='https://github.com/'+op.REPO+'/releases/download/'+tag+'/'+asset+'!/raw/'+h
   snapshots[key]=(s,h,g.width(path,500),None,None)
  return sorted(snapshots.values()),sorted(objects.values()),sorted(docs),base_keys
@@ -189,7 +207,7 @@ def sql_gate(repo,paths,out,snapshots,objects,docs,base_keys):
  catalog=subprocess.check_output(['git','-C',str(repo),'cat-file','blob',g.MAIN_PIN+':01-data-collection/database/source_catalog.csv']).decode('utf-8-sig')
  sources=sorted((r['source_id'],r['category'],r['dataset_slug'],r['official_url']) for r in csv.DictReader(io.StringIO(catalog)) if r['source_id'] in source_ids)
  req(len(sources)==len(source_ids),'canonical source catalog')
- base_docs=[r for r in docs if r[0] in base_keys];base_objects=[r for r in objects if r[0] in {v[1] for v in base_docs}];base_snap=[r for r in snapshots if r[:2] in {(o[1],o[2]) for o in base_objects}]
+ base_docs=[r for r in docs if r[0] in base_keys];base_obj_keys={v[1] for v in base_docs};base_objects=[r for r in objects if r[0] in base_obj_keys];base_snap_keys={(o[1],o[2]) for o in base_objects};base_snap=[r for r in snapshots if r[:2] in base_snap_keys]
  name='wds-cat4-canonical-doc-'+secrets.token_hex(6);pwd='Wds!'+secrets.token_urlsafe(24)+'9a';env=os.environ.copy();env['MSSQL_SA_PASSWORD']=pwd;conn=None;created=False
  def guard():
   free=min(shutil.disk_usage(p).free for p in paths);req(free>=12*g.GIB,'host disk guard')
@@ -245,6 +263,9 @@ def selftest():
  req(official('https://www.mit.gov.it/file.pdf') and not official('https://mit.gov.it.example.org/file.pdf'),'official host')
  req(NOTICE.search('Riproduzione   vietata') and not NOTICE.search('licenza ferroviaria'),'notice fixture')
  req(len(PINS)==len(set(PINS.values()))==9 and len(DDL)==3,'schema fixture')
+ try:req(False,'rejection fixture')
+ except ValueError:pass
+ else:raise AssertionError('missing failure guard')
  op.selftest();print('ROAD_CANONICAL_FIXTURE_PASS',flush=True)
 def main(repo,downloads,cache,expected):
  stamp=dt.datetime.now().strftime('%Y%m%d-%H%M%S-%f');out=downloads/('WDS_CAT4_ROAD_CANONICAL_'+stamp);out.mkdir();gates={};error=None;orig=None;report={}
@@ -254,7 +275,7 @@ def main(repo,downloads,cache,expected):
   if os.name=='nt':
    backing=Path(os.environ['LOCALAPPDATA'])/'Docker/wsl/disk/docker_data.vhdx';req(backing.is_file(),'Docker VHDX');paths.append(backing.parent)
   req(all(shutil.disk_usage(p).free>=16*g.GIB for p in paths),'16 GiB start guard')
-  report['open_evidence_archive']=archive_open(repo,downloads,expected);gates['open_evidence_archive']='PASS'
+  report['open_remote_recheck']=check_open_remote(repo,downloads);report['open_evidence_archive']=archive_open(repo,downloads,expected);gates['open_evidence_archive']='PASS'
   print('OPEN_EVIDENCE_ARCHIVE_PASS',report['open_evidence_archive'],flush=True)
   orig=g.Originals(downloads)
   with tempfile.TemporaryDirectory(prefix='cat4-road-canonical-',dir=downloads) as tmp:
