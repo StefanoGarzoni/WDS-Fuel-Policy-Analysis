@@ -79,6 +79,7 @@ def sql_hashes(cur,table,code,old,new,pair=None):
  CONVERT(varchar(20),v.original_tsv_row),'|',CASE WHEN v.source_snapshot_sha256=? THEN 'O' WHEN v.source_snapshot_sha256=? THEN 'N' ELSE 'X' END,
  '|',v.geo_code,'|',v.product_code,'|',v.unit_code,'|',v.stock_flow_code,'|',v.partner_code))"""
  sql="""SELECT v.original_series_key COLLATE Latin1_General_BIN2 AS k,COUNT_BIG(*),COUNT(DISTINCT v.period_start),
+ SUM(CASE WHEN v.source_id<>'FUEL_MARKET__OIL_IMPORTS_STOCKS' OR v.source_id IS NULL OR v.geo_code IS NULL OR v.product_code IS NULL OR v.unit_code IS NULL OR v.stock_flow_code IS NULL OR v.partner_code IS NULL OR v.original_numeric_text IS NULL OR v.original_flag IS NULL OR v.original_tsv_row IS NULL OR v.quantity_thousand_tonnes IS NULL THEN 1 ELSE 0 END),
  LOWER(CONVERT(varchar(64),HASHBYTES('SHA2_256',STRING_AGG("""+body+""",CHAR(10)) WITHIN GROUP (ORDER BY v.period_start)),2))
  FROM """+table+""" v JOIN wds.cat4_oil_gate_keys k ON k.native_key=v.original_series_key COLLATE Latin1_General_BIN2
  WHERE v.dataset_code=?"""
@@ -86,8 +87,8 @@ def sql_hashes(cur,table,code,old,new,pair=None):
  if pair is not None:sql+=" AND v.pair_key=? AND v.effective_snapshot_sha256=?";args.extend((pair,new))
  sql+=" GROUP BY v.original_series_key COLLATE Latin1_General_BIN2 ORDER BY k"
  result=[]
- for key,n,distinct,h in cur.execute(sql,args):
-  req(n==distinct and h is not None,'duplicate period or null fingerprint '+key)
+ for key,n,distinct,invalid,h in cur.execute(sql,args):
+  req(n==distinct and invalid==0 and h is not None,'duplicate period or null fingerprint '+key)
   result.append((key,int(n),h))
  return result
 
@@ -117,6 +118,7 @@ def check_fixture():
 
 def flow(conn,repo,orig,export,code,pair,quality,guard,checkpoint):
  cur=conn.cursor();gitpin,old,new,n,added,revised=g.OIL_PINS[code]
+ print('OIL_FLOW_START',code,flush=True)
  oldraw=g.blob(repo,gitpin);newraw,_=orig.raw(new,'effective_overlay:'+code)
  req(g.sha(oldraw)==old and g.sha(newraw)==new,'matrix SHA')
  months_new,new_map=raw_new(newraw,code)
@@ -135,6 +137,7 @@ def flow(conn,repo,orig,export,code,pair,quality,guard,checkpoint):
    batch=list(itertools.islice(stream,BATCH_SERIES))
    if not batch:break
    guard(True);keys={};base=[];eff=[];counts=collections.Counter()
+   print('OIL_BATCH_START',code,len(batches)+1,batch[0][1],batch[-1][1],flush=True)
    for key,no,raw in batch:
     req(key in new_map,'missing or duplicate old series')
     newno,newcells=new_map.pop(key);oc=raw.split(b'\t');nc=newcells.split(b'\t')
@@ -188,7 +191,9 @@ def sql_gate(repo,downloads,cache,out):
   return free
  try:
   req(all(shutil.disk_usage(p).free>=16*GIB for p in paths),'16 GiB start guard')
+  print('OIL_DELTA_PREPARE_START',flush=True)
   snapshots={};pairs,revisions=g.oil_rows(repo,export,orig,snapshots)
+  print('OIL_DELTA_PREPARE_PASS',len(revisions),flush=True)
   for key,r in list(snapshots.items()):
    if r[1] in {v[2] for v in g.OIL_PINS.values()}:
     snapshots[key]=(r[0],r[1],'https://github.com/'+REPO+'/releases/download/'+OPEN_TAG+'/WDS_CAT4_OPEN_RAW.zip!/raw/'+r[1],None,None)
@@ -219,6 +224,8 @@ def sql_gate(repo,downloads,cache,out):
   except ValueError:conn.rollback()
   else:raise AssertionError('conflict accepted')
   g.compare_rows(cur,'wds.cat4_oil_revisions',revisions,'revision_key',(6,),(3,));conn.commit()
+  print('OIL_DELTA_CONFLICT_ROLLBACK_PASS',flush=True)
+  del specs,rows,revisions
   def save(status='PARTIAL'):
    write(out,{'status':status,'server_version':version,'image_id':image,'batch_series':BATCH_SERIES,'delta_rows':151522,'repeat_zero':'PASS','conflict_rollback':'PASS','flows':reports,'current_flow':current,'activation':'NONE'})
   def checkpoint(q):
@@ -246,6 +253,7 @@ def main(repo,downloads,cache,head):
  try:
   check_fixture();gates['fixture']='PASS'
   write(out/'publication_recheck.json',check_publication(downloads));gates['published_inputs']='PASS'
+  print('OIL_PUBLISHED_INPUTS_PASS',flush=True)
   sql_gate(repo,downloads,cache,out/'oil_effective_sql_qa.json');gates['sql']='PASS'
   with evidence(downloads,PREVIOUS):pass
   write(out/'previous_evidence_publication.json',handoff.publish_evidence(repo,downloads,head,files={PREVIOUS[0]:PREVIOUS[1]}));gates['archive_previous']='PASS'

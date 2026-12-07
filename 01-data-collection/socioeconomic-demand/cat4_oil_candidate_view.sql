@@ -14,7 +14,7 @@ WITH complete_pair AS (
     WHERE p.status='CANDIDATE'
 )
 SELECT p.pair_key,p.new_sha AS effective_snapshot_sha256,
-    b.source_id,b.source_snapshot_sha256,b.dataset_code,b.original_series_key,
+    b.source_id,b.source_snapshot_sha256,b.dataset_code,b.original_series_key COLLATE Latin1_General_BIN2 AS original_series_key,
     b.period_start,b.geo_code,b.product_code,b.unit_code,b.stock_flow_code,b.partner_code,
     b.quantity_thousand_tonnes,b.original_numeric_text,b.original_flag,b.original_tsv_row,b.storage_kind
 FROM complete_pair p
@@ -26,7 +26,7 @@ WHERE NOT EXISTS (
       AND r.period_start=b.period_start
 )
 UNION ALL
-SELECT p.pair_key,p.new_sha,p.source_id,p.new_sha,p.dataset_code,r.original_series_key,
+SELECT p.pair_key,p.new_sha,p.source_id,p.new_sha,p.dataset_code,r.original_series_key COLLATE Latin1_General_BIN2,
     r.period_start,CONVERT(varchar(16),JSON_VALUE(r.payload,'$.geo_code')),
     CONVERT(varchar(24),JSON_VALUE(r.payload,'$.product_code')),
     CONVERT(varchar(16),JSON_VALUE(r.payload,'$.unit_code')),
