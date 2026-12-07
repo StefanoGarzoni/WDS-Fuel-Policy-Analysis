@@ -37,3 +37,5 @@
 - EC-A12: historical GDP 650 cells / 243 primary valuation-year keys; 407 alternate numeric comparisons (12 equal, 395 differences within source precision ranges), preserve alternate values and source coordinates. EC-A13: 246 national labour totals across April/June 2011 equal exactly; no inferred sector equivalence. Native source scopes separate. [S05 checkpoint](../S05_NATIVE_NORMALIZATION_20261206.md).
 
 - EC-A14: selected SDMX native representation PASS; exact employment-window overlap removed from values only, physical references retained. Quarterly GDP common scope remains separately represented until analytical equivalence selection. [Evidence](../S05_ISTAT_NATIVE_20261206.md).
+
+- EC-A15: [historical supplement](../S06_CLOSURE_REVIEW_20261206.md): 4,306 additional expenditure, production and value-added positions. Preserve valuation and classification; no parent/child aggregation or vintage splice. 18 earlier historical numeric tokens exceed exact DECIMAL(38,12) projection, raw values retained; NULL projection is not a missing source observation. Supplement SQL and overall audit pending.

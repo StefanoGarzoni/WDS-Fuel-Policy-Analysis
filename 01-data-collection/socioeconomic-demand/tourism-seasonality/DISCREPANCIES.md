@@ -28,3 +28,5 @@
 - TS-A06: national Italy monthly comparison across 12 precisely scoped ISTAT/Eurostat series, 5,292 pairs, 1,008/1,008 study values equal; outside study 585 numeric differences and 912 missing-either positions. Retain flags, attributes and both provenance bindings; no blanket merge or 2025 scope splice. [Review](../S05_TOURISM_PROVIDER_20261206.md).
 
 - TS-A07: selected historical workbook count scale reconciled to thousands of nights using original PDF page 1 anchors; derived count conversion retains original numeric token. 68 absent positions, 2025 comparable scope distinct. 90 national historical table comparisons exact. [Review](../S05_HISTORICAL_TOURISM_UNRAE_20261206.md).
+
+- TS-A08: [historical supplement](../S06_CLOSURE_REVIEW_20261206.md): 38,204 additional reported positions; 288 national cross-table comparisons and 12,328 numeric accommodation sums exact, eight nonnumeric cases retained. March 2009 layout handled explicitly; geography includes totals, not only provinces. Occupancy scope unresolved; keep separate until verified. Supplement SQL and overall audit pending.

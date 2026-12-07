@@ -20,3 +20,5 @@
 - TA-A04: both Eurostat matrices independently verified; CKAN 503 persists on all 3 requests. Nine acquired ANAS PDFs all marked internal use; exclude originals and dependent facts from redistributable/certified scope until rights clarified. MIT/CNIT table-level review pending. [R3](../TRAFFIC_TOURISM_R3_20261206.md).
 
 - TA-A04: 260 printed road percentage cells from 8 tables of 4 MIT reports; 85 candidate comparison keys, 17 discordant across editions. Source variants preserved, no automatic revision selection or level reconstruction. [Review](../S05_MIT_ROAD_SUMMARY_20261206.md).
+
+- TA-A05: [road supplement](../S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): 573 equal cross-edition CNIT keys, 645 distinct keys; preserve original publications without summing. Five reported total/component differences of one unit of printed scale retained; eight MIT table 3.1 unit-conflict positions excluded from analytical use; 16 stock/share context positions not imported as duplicate ACI facts. Local selected normalization PASS; canonical SQL and overall audit pending.

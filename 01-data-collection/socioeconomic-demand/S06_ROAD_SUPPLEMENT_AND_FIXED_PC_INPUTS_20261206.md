@@ -10,3 +10,5 @@
 
 ## Remaining
 No new acquisition planned for this selected statistical/road scope. Broader material gap and rights dispositions remain open, including historical workbook sheets not individually dispositioned, CKAN and inaccessible endpoints. The new historical and road supplements need real SQL integration. Canonical shared DDL, transactional scope loaders, analytical tests (including old/effective oil baseline parity), rights-filtered publication, migration collision reconciliation and S09 are not yet completed. Coordinate persistent integration with chat 11 on fixed PC. Main unchanged at 620d4c1a2777bd465a64d82b15332081785868be, schema through 077. Category 4 remains 1/7 S09; then global gaps, inconsistencies, documentation audit and integrated B01–B06.
+
+**2026-12-07 active order supersedes earlier transfer instructions:** [Category 4 completion order](CAT4_COMPLETION_ORDER_20261207.md). Finish Cat4 on laptop, then global gaps → consistency → documentation → total database. Intermediate fixed-PC packaging is deferred and not a required gate. Retain all local originals and cache; do not execute the fixed-PC input consolidation now.

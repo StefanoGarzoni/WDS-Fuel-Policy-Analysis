@@ -75,3 +75,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Closure review and historical supplement](S06_CLOSURE_REVIEW_20261206.md): Closure review and three SQL evidence publications PASS; 42,510 additional historical native positions locally replayed. Bounded road review staged; canonical integration, rights/dispositions and S09 pending.
 
 [Road supplement and fixed-PC inputs](S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): owner targeted review PASS; 1457 selected road positions, 573 repeated equal CNIT keys, 645 distinct CNIT keys, eight MIT unit-conflict positions held. Local normalization PASS, final transfer consolidation staged; canonical SQL and S09 pending.
+
+**2026-12-07 active order supersedes earlier transfer instructions:** [Category 4 completion order](CAT4_COMPLETION_ORDER_20261207.md). Finish Cat4 on laptop, then global gaps → consistency → documentation → total database. Intermediate fixed-PC packaging is deferred and not a required gate. Retain all local originals and cache; do not execute the fixed-PC input consolidation now.

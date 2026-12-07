@@ -1,0 +1,30 @@
+# Category 4 — active completion order (2026-12-07)
+
+Owner clarification: this workstream remains on the laptop until Category 4 is finished, then global Phase 1 audits in order, then total database. Do not involve the fixed PC or require an intermediate transfer package. The previously staged prepare_cat4_fixed_pc_inputs.py is optional deferred packaging, NOT an active gate or S09 prerequisite. Do not execute it now. Keep the existing local originals, caches, transfer and historical addendum intact.
+
+## Active work
+
+| Scope | Existing verified evidence | Remaining work |
+| --- | --- | --- |
+| MASE fuel consumption | S09 selected scope | Preserve certificate; reconcile migration 069 collision before canonical integration |
+| Economic controls | 18 ISTAT scopes SQL; 36,074 historical cells SQL; 4,306 supplement positions local | Canonical native/physical bindings, supplement SQL, semantic selection and P01–P07 |
+| Regional income | 1 Eurostat matrix full batched SQL | Canonical loader, snapshot bindings, geography/vintage rules, P01–P07 |
+| HICP | 5 Eurostat matrices full batched SQL | Canonical loader, classification/base/rate isolation, P01–P07 |
+| Traffic | 2 Eurostat matrices full batched SQL; 260 MIT cells SQL; 1,457 supplement positions local | Canonical loader, supplement SQL, road-unit/edition dispositions, rights-filtered publication, P01–P07 |
+| Tourism | 3 Eurostat matrices and 1 ISTAT scope full sequential SQL; 1,174 historical cells SQL; 38,204 supplement positions local | Canonical loader, supplement SQL, provider/geography/2025 scope rules, P01–P07 |
+| Oil reuse | 151,522 candidate revisions SQL, exact changed original coordinates | Canonical 017/018 base parity, effective vintage overlay and nonduplication checks, P01–P07 |
+
+All seven datasets must reach S09 for their explicitly certified scopes. Do not promote candidate evidence alone. Reuse existing acquisition archives and cached exports in situ. Canonical additive DDL/loaders with source registry/immutable snapshots, exact native reconstruction, repeat-zero, conflict rollback, trusted constraints and analytical safety checks. Use bounded SQL tests on the laptop (known 16 GiB start / 12 GiB guard, 2 GiB data / 1 GiB log scratch caps where suitable). Do not rerun previous full candidate gates merely to repeat evidence; test changed code and integration explicitly. If a simultaneous full database gate is required for a claim that cannot be established within laptop limits, record it as unverified, do not imply a PASS. Keep global database certification distinct from per-dataset S09.
+
+No new acquisition planned for selected scope; remaining material gaps require explicit decisions, not silently discarded. Rights-restricted ANAS stays excluded. No automatic oil overlay activation. No unapproved publication or change to main; recheck current main and coordinate migration numbering when appropriate.
+
+## Order after Cat4
+
+1. Global Phase 1 gaps audit (all categories, colleague's completed datasets included).
+2. Global consistency audit.
+3. Global documentation audit.
+4. Total Phase 1 database build and independent validation/restore.
+
+Only at the appropriate final Phase 1 handoff, provide one owner-side command to assemble a single manifest-pinned archive of laptop-resident inputs needed by the fixed PC, excluding material not authorized for that transfer, and preserving provenance. No packaging or transfer task now. Existing previously created archives remain useful and must not be deleted.
+
+Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 620d4c1a2777bd465a64d82b15332081785868be. Formal Cat4 S09 remains 1/7. This plan records sequencing and existing proofs; no new SQL execution or S09 claim.
