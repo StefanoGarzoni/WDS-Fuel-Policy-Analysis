@@ -89,3 +89,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 [Road and canonical document PASS](CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
 
 [Canonical native owner gate](CAT4_CANONICAL_NATIVE_GATE_20261207.md): scope/batch-aware native persistence staged, all 30 actual prefix samples with canonical registry binding, transactional replay/rollback and sample visibility guard planned. Full candidate proofs unchanged; no full canonical certification or new S09.
+
+[Canonical native sample PASS](CAT4_CANONICAL_NATIVE_PASS_20261207.md): actual SQL 30/30 scopes, 41 batches, 91,293 positions, exact readback/replay/rollback/visibility PASS. Prior road evidence archived. Full canonical load remains unexecuted; no S09 increment.

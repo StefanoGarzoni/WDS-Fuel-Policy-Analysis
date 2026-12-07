@@ -34,3 +34,5 @@ Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 6
 [Open statistical publication PASS](CAT4_OPEN_PUBLICATION_PASS_20261207.md): 76 originals and 34 structured exports, both private release assets owner fresh-readback and independent remote metadata verification PASS. Document publication and canonical SQL remain pending; original evidence ZIP archival pending. No new S09.
 
 [Road and canonical document PASS](CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
+
+[Canonical native sample PASS](CAT4_CANONICAL_NATIVE_PASS_20261207.md): actual SQL 30/30 scopes, 41 batches, 91,293 positions, exact readback/replay/rollback/visibility PASS. Prior road evidence archived. Full canonical load remains unexecuted; no S09 increment.

@@ -21,3 +21,5 @@ Retain 326 excluded pre-2009 positions in immutable local CSV road-rights-hold-2
 Next: native canonical registry/persistence gates, effective oil baseline/overlay, source-level scope/disposition and migration reconciliation, then formal S09. Cat4 remains 1/7. No fixed-PC handoff, no main edit, no repeat of prior uploads or native full candidate SQL.
 
 [Canonical native owner gate](CAT4_CANONICAL_NATIVE_GATE_20261207.md): scope/batch-aware native persistence staged, all 30 actual prefix samples with canonical registry binding, transactional replay/rollback and sample visibility guard planned. Full candidate proofs unchanged; no full canonical certification or new S09.
+
+[Canonical native sample PASS](CAT4_CANONICAL_NATIVE_PASS_20261207.md): actual SQL 30/30 scopes, 41 batches, 91,293 positions, exact readback/replay/rollback/visibility PASS. Prior road evidence archived. Full canonical load remains unexecuted; no S09 increment.
