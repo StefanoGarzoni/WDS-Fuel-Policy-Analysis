@@ -100,3 +100,5 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 
 
 [Numbered integration owner PASS](CAT4_NUMBERED_FULL_PASS_20261207.md): 81/81 migrations, seven complete canonical scopes, 2,426,818 numeric observations, 1,008 tourism provider pairs and 168 price joins independently reviewed. [Remaining canonical gate and residual inventory](CAT4_REMAINING_CANONICAL_GATE_20261207.md) staged; no new S09. Previous owner ZIP byte archival included in next gate.
+
+[Remaining canonical R2 low-disk gate](CAT4_REMAINING_CANONICAL_GATE_20261207.md#r2-low-disk-execution-supersedes-the-r1-sql-plan-above): full isolated ISTAT scopes, exhaustive isolated canonical HICP batches with complete original coverage and incomplete visibility guard; historical sheet inventory. Real owner execution pending; global simultaneous persistence remains separate.

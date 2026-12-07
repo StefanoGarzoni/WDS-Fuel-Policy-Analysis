@@ -7,6 +7,7 @@ import run_cat4_numbered_full_gate as f
 import run_cat4_canonical_native_gate as n
 import run_cat4_doc_oil_gate as g
 import prepare_cat4_handoff as handoff
+import cat4_remaining_bounded as bounded
 
 req=g.req
 write=g.write
@@ -85,13 +86,21 @@ def residual(repo,downloads,out):
     write(out/'residual_inventory_qa.json',{'status':'RESIDUAL_INVENTORY_PASS_REVIEW_REQUIRED','counts':counts,'rows':rows,'failed_receipts':failed,'frozen_oil_outside_acquisition':sorted(current-set(by)),'scope':'Inventory only; raw publication is not proof of semantic selection; no rights-held bytes or document text exported.'})
     print('RESIDUAL_INVENTORY_PASS',counts,flush=True)
 
-def hicp_rows(conn,inp,report):
+def hicp_rows(conn,inp,report,incomplete=False,allow_empty=False):
     code=inp['code'];classification='TOTAL' if code=='prc_hicp_minr' else 'CP00'
     req(inp['header']['dimensions']==['freq','unit','coicop18' if code=='prc_hicp_minr' else 'coicop','geo'],'HICP classification dimensions')
     cur=conn.cursor();rows={}
     sql="""SELECT native_key,raw_period,raw_token,projected
         FROM wds.v_cat4_euro_numeric_native WHERE scope_key=?
         AND geo IN ('IT','DE','FR','ES') AND CONVERT(varchar(512),native_key) LIKE ?"""
+    if incomplete:
+        sql="""SELECT s.native_key,a.raw_period,v.raw_token,v.projected
+            FROM wds.cat4_euro_numeric v
+            JOIN wds.cat4_native_scopes f ON f.scope_id=v.scope_id
+            JOIN wds.cat4_euro_series s ON s.scope_id=v.scope_id AND s.batch_no=v.batch_no AND s.row_id=v.row_id
+            JOIN wds.cat4_euro_axis a ON a.scope_id=v.scope_id AND a.batch_no=v.batch_no AND a.pos=v.pos
+            WHERE f.scope_key=? AND f.complete=0 AND s.geo IN ('IT','DE','FR','ES')
+            AND CONVERT(varchar(512),s.native_key) LIKE ?"""
     for key,period,token,projected in cur.execute(sql,report['scope_key'],'%,'+classification+',%'):
         freq,unit,cl,geo=bytes(key).decode('utf-8').split(',')
         period=bytes(period).decode('utf-8').strip()
@@ -99,7 +108,7 @@ def hicp_rows(conn,inp,report):
         req(freq=='M' and cl==classification and geo in COUNTRIES and re.fullmatch(r'\d{4}-(0[1-9]|1[0-2])',period),'HICP native key')
         value=Decimal(raw[0]);req(projected==value,'HICP SQL projection')
         k=(unit,geo,period);req(k not in rows,'HICP duplicate key');rows[k]=(str(value),' '.join(raw[1:]))
-    req(rows,'HICP selected rows missing')
+    req(rows or allow_empty,'HICP selected rows missing')
     return [[*k,*v] for k,v in sorted(rows.items())]
 
 def hicp_metrics(old,new):
@@ -167,63 +176,7 @@ def full_scope(conn,inp,source,work,guard,out):
     conn.commit();q['status']='FULL_CANONICAL_SCOPE_PASS';q['repeat_zero']='PASS';return q
 
 def sql_gate(repo,entries,inputs,sources,paths,out,prior):
-    import pyodbc
-    req(g.docker('info','--format','{{.OSType}}')=='linux','Linux Docker required')
-    image=g.docker('image','inspect',g.IMAGE,'--format','{{.Id}}')
-    req(image==prior['image'],'SQL image differs from prior proof')
-    req('ODBC Driver 18 for SQL Server' in pyodbc.drivers(),'ODBC 18')
-    name='wds-cat4-remain-'+secrets.token_hex(6);pwd='Wds!'+secrets.token_urlsafe(24)+'9a';env=os.environ.copy();env['MSSQL_SA_PASSWORD']=pwd
-    conn=None;created=False;reports=[];failures={}
-    def guard():
-        free=min(shutil.disk_usage(p).free for p in paths);req(free>=12*GIB,'host disk guard')
-        req(int(g.docker('exec',name,'df','-Pk','/var/opt/mssql').splitlines()[-1].split()[3])*1024>=12*GIB,'Docker disk guard');return free
-    def objects(cur):
-        return [list(r) for r in cur.execute("SELECT name,type_desc FROM sys.objects WHERE schema_id=SCHEMA_ID('wds') ORDER BY name,type_desc")]
-    def check_schema(cur):
-        req(objects(cur)==prior['objects'],'numbered schema objects changed')
-        req(f.scalar(cur,'SELECT COUNT(*) FROM sys.foreign_keys WHERE is_disabled=1 OR is_not_trusted=1')==0,'FK trust')
-        req(f.scalar(cur,'SELECT COUNT(*) FROM sys.check_constraints WHERE is_disabled=1 OR is_not_trusted=1')==0,'CHECK trust')
-        req(f.scalar(cur,"SELECT COUNT(*) FROM sys.objects WHERE schema_id=SCHEMA_ID('cat4_stage')")==0,'staging residue')
-    try:
-        g.docker('run','-d','--name',name,'--label','wds.cat4.remaining=true','--memory','3g','--cpus','2','-e','ACCEPT_EULA=Y','-e','MSSQL_PID=Developer','-e','MSSQL_SA_PASSWORD','-e','MSSQL_MEMORY_LIMIT_MB=2048','-p','127.0.0.1::1433',image,env=env);created=True
-        port=g.docker('port',name,'1433/tcp').rsplit(':',1)[1];end=time.monotonic()+240
-        while time.monotonic()<end:
-            try:conn=pyodbc.connect(f'DRIVER={{ODBC Driver 18 for SQL Server}};SERVER=127.0.0.1,{port};UID=sa;PWD={pwd};Encrypt=yes;TrustServerCertificate=yes;DATABASE=master',timeout=3,autocommit=True);break
-            except pyodbc.Error:time.sleep(3)
-        req(conn is not None,'SQL startup')
-        req(f.scalar(conn.cursor(),"SELECT CONVERT(varchar(128),SERVERPROPERTY('ProductVersion'))")==prior['version'],'SQL version pin')
-        for inp in inputs:
-            guard();code=inp['code'];path=out/(code+'_scope.json');db_created=False
-            try:
-                cur=conn.cursor()
-                cur.execute("CREATE DATABASE WDS_cat4_remaining ON PRIMARY (NAME=WDS_cat4_remaining,FILENAME='/var/opt/mssql/data/WDS_cat4_remaining.mdf',SIZE=64MB,FILEGROWTH=64MB,MAXSIZE=2048MB) LOG ON (NAME=WDS_cat4_remaining_log,FILENAME='/var/opt/mssql/data/WDS_cat4_remaining_log.ldf',SIZE=64MB,FILEGROWTH=64MB,MAXSIZE=1024MB)")
-                db_created=True
-                cur.execute('ALTER DATABASE WDS_cat4_remaining SET RECOVERY SIMPLE');cur.execute('USE WDS_cat4_remaining');conn.autocommit=False
-                cur.execute('SET XACT_ABORT ON')
-                for info,batches in entries:
-                    for batch in batches:
-                        cur.execute(batch)
-                        while cur.nextset():pass
-                conn.commit();check_schema(cur)
-                with tempfile.TemporaryDirectory(prefix='cat4-remain-',dir=out) as tmp:
-                    q=full_scope(conn,inp,sources[inp['source']],Path(tmp),guard,path)
-                check_schema(cur)
-                if code in HICP:write(out/(code+'_comparison.json'),hicp_rows(conn,inp,q))
-                if code in GDP:write(out/(code+'_comparison.json'),gdp_rows(conn,q))
-                conn.commit();q['schema_unchanged']=True;q['free_bytes']=guard();write(path,q);reports.append(q)
-                print('REMAINING_SCOPE_PASS',code,q['series'],q['numeric'],q['missing'],flush=True)
-            except Exception as ex:
-                failures[code]=str(ex);print('REMAINING_SCOPE_ERROR',code,str(ex),flush=True)
-            finally:
-                conn.rollback();conn.autocommit=True;cur=conn.cursor();cur.execute('USE master')
-                if db_created:cur.execute('DROP DATABASE WDS_cat4_remaining')
-            write(out/'remaining_scope_qa.json',{'status':'PARTIAL' if failures or len(reports)<len(inputs) else 'ALL_REQUESTED_SCOPES_PASS','requested':[x['code'] for x in inputs],'passed':[x['scope'] for x in reports],'failures':failures,'numeric':sum(x['numeric'] for x in reports),'missing':sum(x['missing'] for x in reports),'series':sum(x['series'] for x in reports),'scope':'One complete canonical scope per isolated database; no simultaneous whole-category or phase persistence.'})
-        return reports,failures
-    finally:
-        try:
-            if conn is not None:conn.close()
-        finally:
-            if created:g.docker('rm','-f','-v',name)
+    return bounded.sql_gate(repo,entries,inputs,sources,paths,out,prior,full_scope,hicp_rows,gdp_rows,HICP,GDP)
 
 def selftest():
     a=[['I15','IT','2019-01','100',''],['I15','IT','2020-01','101','p']]
@@ -232,11 +185,12 @@ def selftest():
     req(q['common_numeric']==2 and q['equal_numeric']==1 and q['different_numeric_study_period']==1 and Decimal(q['max_absolute_difference'])==Decimal('.1'),'HICP fixture')
     q=gdp_metrics([['k','2019-Q1','10',[],[]]],[['k','2019-Q1','10',[['NOTE','x']],[]]])
     req(q=={'common':1,'equal_numeric':1,'exact_payload':0},'GDP fixture')
+    bounded.selftest()
     print('REMAINING_SELF_TEST_PASS',flush=True)
 
 def main(a):
     selftest()
-    out=a.downloads/('WDS_CAT4_REMAINING_CANONICAL_'+dt.datetime.now().strftime('%Y%m%d-%H%M%S-%f'));out.mkdir()
+    out=a.downloads/('WDS_CAT4_REMAINING_BOUNDED_'+dt.datetime.now().strftime('%Y%m%d-%H%M%S-%f'));out.mkdir()
     gates={};error=None;failures={};selected=[]
     try:
         prior=previous(a.downloads);gates['previous']='PASS'
@@ -248,8 +202,13 @@ def main(a):
         req(not a.scope or set(a.scope)<={x['code'] for x in remaining},'unknown scope')
         remaining=sorted([x for x in remaining if not a.scope or x['code'] in a.scope],key=lambda x:(x['provider']=='Eurostat',x['qa']['counts' if x['provider']=='Eurostat' else 'unique']['numeric']))
         selected=[x['code'] for x in remaining];gates['input_pins']='PASS'
-        residual(a.repo,a.downloads,out);gates['residual_inventory']='PASS'
-        write(out/'previous_evidence_publication.json',handoff.publish_evidence(a.repo,a.downloads,a.publish_head,files={PREVIOUS[0]:PREVIOUS[1]}));gates['archive_previous']='PASS'
+        for key,action in (
+            ('residual_inventory',lambda:residual(a.repo,a.downloads,out)),
+            ('historical_inventory',lambda:bounded.sheet_inventory(a.downloads,out)),
+            ('archive_previous',lambda:write(out/'previous_evidence_publication.json',handoff.publish_evidence(a.repo,a.downloads,a.publish_head,files={PREVIOUS[0]:PREVIOUS[1]})))):
+            try:action();gates[key]='PASS'
+            except Exception as ex:
+                gates[key]='FAIL';write(out/(key+'_error.json'),{'error':str(ex)});print('INDEPENDENT_GATE_ERROR',key,str(ex),flush=True)
         paths=[a.downloads,a.euro_cache,a.istat_cache]
         if os.name=='nt':
             backing=Path(os.environ['LOCALAPPDATA'])/'Docker/wsl/disk/docker_data.vhdx';req(backing.is_file(),'Docker VHDX');paths.append(backing.parent)
@@ -260,7 +219,7 @@ def main(a):
         gates['sql']='PASS' if not failures and len(passed)==len(selected)==23 else 'PARTIAL'
     except Exception as ex:
         error=str(ex);print('GATE_ERROR',error,flush=True)
-    status='CAT4_REMAINING_CANONICAL_OWNER_PASS_REVIEW_PENDING' if error is None and len(gates)==7 and set(gates.values())=={'PASS'} else 'CAT4_REMAINING_CANONICAL_PARTIAL'
+    status='CAT4_REMAINING_BOUNDED_OWNER_PASS_REVIEW_PENDING' if error is None and len(gates)==8 and set(gates.values())=={'PASS'} else 'CAT4_REMAINING_BOUNDED_PARTIAL'
     write(out/'gate_report.json',{'status':status,'error':error,'gates':gates,'requested':selected,'failures':failures,'runner_sha256':g.digest(Path(__file__)),'outputs':[{'path':p.name,'bytes':p.stat().st_size,'sha256':g.digest(p)} for p in sorted(out.iterdir()) if p.is_file()]})
     zp=out.with_name(out.name+'_EVIDENCE.zip')
     with zipfile.ZipFile(zp,'x',zipfile.ZIP_DEFLATED) as z:
