@@ -1,6 +1,6 @@
 # Search protocol
 
-**Status: planned; no searches executed yet.**
+**Status: screening done 2026-12-07: SR01-SR13 general web search, SR14-SR30 OpenAlex pass (Google Scholar not used: no automated access); SR31-SR36 full-text and metadata retrieval for records; SR37 final screening of remaining candidates.**
 
 ## Discovery
 
