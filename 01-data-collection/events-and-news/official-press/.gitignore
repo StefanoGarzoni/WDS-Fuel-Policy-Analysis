@@ -1,0 +1,9 @@
+# D14: snapshot page folders are GitHub Release assets (manifest/github_release_assets.json); only the manifests are committed.
+raw/*/
+release_assets/
+# The S07 SQL run log is evidence; the root .gitignore excludes *.log.
+!processed/*.log
+# Generated loader (about 12 MB, full press texts): rebuild with build_loader_official_press.py; SHA-256 in processed/S07_SQL_RUN.log.
+load_official_press_sqlserver.sql
+# The P06 SQL run log (post-S09) is evidence; the root .gitignore excludes *.log.
+!gap-recovery/*.log

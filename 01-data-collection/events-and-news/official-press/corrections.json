@@ -1,0 +1,6 @@
+{
+  "dataset": "official-press",
+  "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+  "note": "Exact-key corrections for processed outputs only; raw files are never changed. Each entry needs an issue ID in DISCREPANCIES.md, independent authoritative evidence and an exact key (source_snapshot_sha256 + item_url + field). None applied at S05 (2026-12-04): no discrepancy has independent evidence of a replacement value. OP-005 (missing byte) and OP-007 (first text version not stored) are not reconstructed; OP-006 is an owner decision, not a correction; act-link rejections (OP-009, OP-011) and relevance rule versions are derived fields, not corrections of source values.",
+  "corrections": []
+}

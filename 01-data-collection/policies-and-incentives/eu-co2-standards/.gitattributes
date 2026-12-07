@@ -1,0 +1,5 @@
+# Certified files keep the bytes fingerprinted in CERTIFICATION.md on every OS (EUC-010).
+processed/*.csv -text
+load_eu_co2_standards_sqlserver.sql -text
+# SQL run logs are hashed evidence: keep their bytes (EUC-009).
+processed/*.log -text

@@ -1,0 +1,2 @@
+# Keep stored bytes exact on every OS (no LF/CRLF conversion): manifests fingerprint them.
+* -text

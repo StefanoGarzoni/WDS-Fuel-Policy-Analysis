@@ -1,0 +1,92 @@
+{
+ "dataset": "official-press",
+ "status": "P01_TARGETS_NOT_ACQUISITION_PROOF",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "targets": [
+  {
+   "id": "OP-G1",
+   "gap": "MISE press releases before the first MIMIT archive item",
+   "count": null,
+   "count_unit": "items (not measured)",
+   "classification": "out_of_scope_by_decision",
+   "owner_download_needed": false,
+   "access": "Archived MISE site not searched (D3, option a)",
+   "reason": "Includes the 2022 excise-cut announcements (2022-03 to 2022-10-22), central to RQ1. Reopening D3 is a material scientific decision for the owner; no row is inferred",
+   "evidence": "S01_DECISIONS_OFFICIAL_PRESS_GDELT_20261204.md (D3)"
+  },
+  {
+   "id": "OP-G2",
+   "gap": "Items published after the listing read of 2026-12-04T15:27Z",
+   "count": null,
+   "count_unit": "items (to be measured)",
+   "classification": "P02_search",
+   "owner_download_needed": false,
+   "access": "MIMIT archive (automated, HTTP 200, CC-BY 3.0)",
+   "reason": "Low priority: a few days of items; a refresh needs a new snapshot, Release asset and version",
+   "evidence": "CERTIFICATION.md (Not covered)"
+  },
+  {
+   "id": "OP-G3",
+   "gap": "First text version of items updated after publication",
+   "count": 30,
+   "count_unit": "items",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "Not in any snapshot; S01 acquisition limits exclude web archives and mirrors",
+   "reason": "5 of them adopted fuel/energy (excluded from certification by D17). Only an owner change of the S01 limits could admit a third-party archive copy",
+   "evidence": "DISCREPANCIES.md OP-007, OP-015"
+  },
+  {
+   "id": "OP-G4",
+   "gap": "Act citations with no candidate event (act identity unchecked)",
+   "count": 221,
+   "count_unit": "citations",
+   "classification": "P05_derived",
+   "owner_download_needed": false,
+   "access": "Stored item pages and other datasets' exports (no acquisition)",
+   "reason": "Re-match against the current policy-timeline, eu-sanctions and Category 2 exports with the S05 rule; a link only on type+number+year or document-level evidence",
+   "evidence": "processed/s05_act_links.csv; DISCREPANCIES.md OP-009, OP-011"
+  },
+  {
+   "id": "OP-G5",
+   "gap": "Attachments of certified fuel/energy items not downloaded",
+   "count": 8,
+   "count_unit": "links",
+   "classification": "P03_review",
+   "owner_download_needed": false,
+   "access": "MIMIT (automated, CC-BY 3.0 for texts)",
+   "reason": "Review titles/URLs for legal or price-monitoring documents useful to RQ1-RQ3 before any download; images and third-party content stay excluded",
+   "evidence": "processed/news_events.csv (attachment_urls)"
+  },
+  {
+   "id": "OP-G6",
+   "gap": "Act link to Category 2 DD_20240612 never visible as-of",
+   "count": 1,
+   "count_unit": "link",
+   "classification": "out_of_scope",
+   "owner_download_needed": false,
+   "access": "Category 2 is read only",
+   "reason": "Needs a proven public date in Category 2 (D17)",
+   "evidence": "DISCREPANCIES.md OP-014"
+  },
+  {
+   "id": "OP-G7",
+   "gap": "Character missing in one source page",
+   "count": 1,
+   "count_unit": "character",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "-",
+   "reason": "Not in any stored file",
+   "evidence": "DISCREPANCIES.md OP-005"
+  }
+ ],
+ "summary": {
+  "P02_search": 1,
+  "P03_review": 1,
+  "P05_derived": 1,
+  "known_source_limit": 2,
+  "out_of_scope": 1,
+  "out_of_scope_by_decision": 1
+ }
+}

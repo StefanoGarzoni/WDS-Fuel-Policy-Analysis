@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?dir ?p ?o ?ocelex WHERE { ?w cdm:resource_legal_id_celex "32010D0413"^^<http://www.w3.org/2001/XMLSchema#string> . { ?w ?p ?o . BIND("out" AS ?dir) } UNION { ?o ?p ?w . BIND("in" AS ?dir) } OPTIONAL { ?o cdm:resource_legal_id_celex ?ocelex } } ORDER BY ?dir ?p ?o

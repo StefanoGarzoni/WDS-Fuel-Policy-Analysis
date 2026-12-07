@@ -1,0 +1,2 @@
+# The SQL proof log is evidence for B03D; the root .gitignore excludes *.log.
+!processed/POLICY_BLOCK_SQL_RUN.log

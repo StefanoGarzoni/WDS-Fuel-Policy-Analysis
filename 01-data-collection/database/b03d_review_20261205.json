@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "review_date": "2026-12-05",
+  "scope": "B03D R2 selected policy integration on owner persistent B03A–C instance; not full raw replay, B04–B06, or category 4",
+  "runner_commit": "b811cf99e515528e635c8ea6280a862e5d8e966d",
+  "runner_blob": "334306dd295031f7bdbab07a12b39b3b9072052e",
+  "evidence_sha256": "1bed04c1a82a5ae3e4de26ecb882b959d4ee13d3742ff1616fcd60c1f0017f80",
+  "evidence_zip_crc_pass": true,
+  "evidence_members": [
+    "b03c_checkpoint.json",
+    "final_census.json",
+    "inputs.json",
+    "load_passes.json",
+    "loader_progress.json",
+    "policy_git_audit.json",
+    "policy_snapshot_preflight.json",
+    "schema_delta.json",
+    "summary.json",
+    "validator_progress.json"
+  ],
+  "census": {
+    "primary_datasets": 26,
+    "initial_scope": 31,
+    "physical_rows": 6115550,
+    "added": 2008,
+    "tables": 64,
+    "migrations": 68,
+    "source_ids": 38,
+    "snapshots": 1536,
+    "all_counts_equal_expected": true
+  },
+  "policy": {
+    "git_files": 1284,
+    "git_bytes": 619388384,
+    "tree": "f9a53044fe1c40833b131e7e2f3fa17b74667fd7",
+    "snapshot_references": 268,
+    "distinct_original_paths": 258,
+    "loader_runs": 32,
+    "validators": 19,
+    "legacy_expected_failed_checks": 8,
+    "source_scoped_census_pairs": 71,
+    "identical_policy_hashes_and_census": true,
+    "untrusted_constraints": 0
+  },
+  "checkpoint": {
+    "bytes": 281063424,
+    "sha256": "99a72a0136d7de31bd8ec37facd6b41a6fdeb495a7e6e1b00ef8b93a19a17e44",
+    "copy_only": true,
+    "backup_checksums": true,
+    "verifyonly_pass": true,
+    "actual_restore_tested": false
+  },
+  "review_limits": [
+    "Owner real SQL and original audit; reviewer independently reconciled uploaded ZIP, SHA/CRC, JSON cross-checks, counts and content fingerprints, not a second SQL execution or remote retrieval of every binary.",
+    "Eight legacy validator exceptions remain documented; source-scoped replacements/verification in B04.",
+    "Full raw re-extraction of the 16 policy scopes and retention of original binary evidence envelope remain open.",
+    "B03E/F, B04–B06 and incorporation of subsequent category scope remain open."
+  ]
+}

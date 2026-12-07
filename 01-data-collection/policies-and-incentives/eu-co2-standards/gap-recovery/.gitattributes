@@ -1,0 +1,7 @@
+# Hashed and byte-compared files keep their exact bytes on every OS (EUC-010); the shell script must not get CRLF.
+processed/* -text
+*.json -text
+*.py -text
+*.sql -text
+*.txt -text
+run_sql_validation_gap_recovery.sh text eol=lf

@@ -1,0 +1,125 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+070 sha256 b422a8c1baaa691546bf95503970903d1351099ffd088e708e373a0c87858318; eu-sanctions loader sha256 525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54
+=== migrations
+applied 70 migrations, last: 070_sanction_energy_provisions.sql
+=== Category 2 policy block (16 loaders)
+reconciled wds.incentive_funding: 110 rows
+reconciled=79
+LOADED events=35 obligations=65
+access_restriction_zone_municipalities reconciled=560
+wds.policy_events reconciled=12
+LOADED events=23 targets=27
+LOADED events=17 obligations=87
+reconciled wds.incentive_application_windows: 16 rows
+reconciled wds.incentive_funding: 9 rows
+reconciled=34
+LOADED snapshots=17 events=14 obligations=33
+access_restriction_conditions reconciled=6
+wds.policy_events reconciled=2
+LOADED gap recovery events=10 targets=28 snapshots=12
+LOADED gap-recovery events=1 obligations=4
+reconciled wds.incentive_application_windows: 1 rows
+=== eu-sanctions loader (070 baseline)
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+Category 2 validator FAIL rows before (baseline): 22
+afir-charging-mandates/gap-recovery/validate_gap_recovery.sql v1_and_other_sources_counts_unchanged
+afir-charging-mandates/validate_afir_charging_mandates_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/gap-recovery/validate_gap_recovery.sql v1_and_ev_incentives_counts_unchanged
+environmental-regulations/validate_environmental_regulations_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/validate_environmental_regulations_s08.sql nothing_known_before_first_publication
+environmental-regulations/validate_environmental_regulations_s08.sql shared_policy_events_sources_isolated
+eu-co2-standards/validate_eu_co2_standards_s08.sql no_target_attached_to_another_source_event
+ev-incentives/validate_ev_incentives_s08.sql known_before_first_publication
+eu-sanctions-s07 all_fk_and_check_constraints_trusted PASS
+eu-sanctions-s07 ck_policy_events_effective_holds PASS
+eu-sanctions-s07 constraints_present_070 PASS
+eu-sanctions-s07 eus010_excluded_key_absent PASS
+eu-sanctions-s07 event_code_unique_within_source PASS
+eu-sanctions-s07 every_evidence_hash_registered PASS
+eu-sanctions-s07 every_provision_and_regime_joins_its_event PASS
+eu-sanctions-s07 no_celex_shared_with_another_source PASS
+eu-sanctions-s07 one_principal_regime_per_event_equal_to_code_prefix PASS
+eu-sanctions-s07 publication_basis_and_dates PASS
+eu-sanctions-s07 relation_regimes_are_the_three_eus008_acts PASS
+eu-sanctions-s07 row_counts_307_events_466_provisions_310_regimes PASS
+eu-sanctions-s07 structured_dates_31_application_62_transition PASS
+eu-sanctions-s07 unexported_049_columns_null PASS
+data_sources 15 -1577125833
+source_snapshots 268 -1497471968
+policy_events 211 1135082866
+policy_events_non_category2 307 0
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+eus_data_sources 1 -1912517030
+eus_source_snapshots 307 -979620818
+eus_policy_events 307 -788069909
+sanction_energy_provisions 466 2044698353
+sanction_act_regimes 310 -1602729566
+sanction_events_known_at_2026_12_04 307 -1590459157
+sanction_energy_provisions_known_at_2026_12_04 466 940762646
+sanction_act_regimes_known_at_2026_12_04 310 126137183
+module_definitions_070 5 1988953681
+=== policy-timeline loader pass 1
+inserted source_snapshots=359
+inserted policy_events=290
+inserted fuel_excise_rates=421
+LOADED snapshots=359 events=290 rates=421
+=== policy-timeline loader pass 2
+inserted source_snapshots=0
+inserted policy_events=0
+inserted fuel_excise_rates=0
+LOADED snapshots=359 events=290 rates=421
+=== S07 checks
+check_name result
+---------- ------
+all_fk_and_check_constraints_trusted PASS
+ck_policy_events_effective_holds PASS
+event_code_unique_within_source PASS
+events_without_act_urn_are_57 PASS
+every_evidence_hash_registered PASS
+every_rate_joins_its_event PASS
+fuel_excise_rates_constraints_present PASS
+no_act_urn_shared_with_another_source PASS
+policy_events_pk_unique PASS
+publication_basis_and_dates PASS
+row_counts_290_events_421_rates PASS
+unexported_049_columns_null PASS
+=== Category 2 after the load
+data_sources 15 -1577125833
+source_snapshots 268 -1497471968
+policy_events 211 1135082866
+policy_events_non_category2 307 0
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+eus_data_sources 1 -1912517030
+eus_source_snapshots 307 -979620818
+eus_policy_events 307 -788069909
+sanction_energy_provisions 466 2044698353
+sanction_act_regimes 310 -1602729566
+sanction_events_known_at_2026_12_04 307 -1590459157
+sanction_energy_provisions_known_at_2026_12_04 466 940762646
+sanction_act_regimes_known_at_2026_12_04 310 126137183
+module_definitions_070 5 1988953681
+PASS: Category 2 and eu-sanctions validator results, row checksums, 051 views and 070 objects unchanged
+=== round-trip sample
+PASS: round-trip sample, 12 rows equal to the CSV
+=== negative check 0: a trailing space in a stored text must make the loader fail and roll back
+trailing space ignored by INTERSECT: yes
+
+(1 rows affected)
+PASS: loader THREW on the trailing space (wds.policy_events) and rolled back (counts, checksums and the altered title length unchanged)
+
+(1 rows affected)
+LOADED snapshots=359 events=290 rates=421
+=== negative check 1: an altered stored rate must make the loader fail and roll back
+
+(1 rows affected)
+PASS: loader rejected the altered row
+=== negative check 2: rate_index 0 must violate CK_fuel_excise_rates_index
+PASS: rate_index 0 rejected
+ALL CHECKS PASSED

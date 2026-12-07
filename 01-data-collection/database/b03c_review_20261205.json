@@ -1,0 +1,111 @@
+{
+  "status": "B03C_CERTIFIED_FOUR_SOURCE_SUBSET",
+  "review_date": "2026-12-05",
+  "frozen_data_commit": "6af98d24e3026a4698dde1df9d6cf500c663b886",
+  "runner_commit": "d2d279109b6f0ff046bf8dec7bcb6853c87f501a",
+  "runner_blob": "3ff5669714e1e763b10e0f3940587cbe238da761",
+  "evidence_sha256": "707550aa17acefe03552f41f0c9b98125ac5730272247731457df86d63764fee",
+  "zip_crc": true,
+  "evidence_members": 10,
+  "member_sha256": {
+    "electricity.json": "e6446745c1f463c16aebcd782bc7c872a9c9a9553d7f63f3855e86f77317ea29",
+    "electricity_join_preflight.json": "94495f27aba8776f1f6da7a374682dd9945f9ea5b2f4591ae98b5c49f23ded76",
+    "eurostat.json": "ba3ba06e076c8f798b0030488778781c147b9998636570aad0fc6ffe43589b20",
+    "final_census.json": "c9658e83c173efc8fe80a77a24cb196a4502974b4e7c981f75dace59b00e9421",
+    "inputs.json": "622b7bd8357c3e0307d6c34bf3ae0dce18973282e4753b03e519fa9b00fe70d0",
+    "instance.json": "120a0e4974a3924716198dd75aa8ffa10c68629472c10fd7c42c54c262cfdafb",
+    "mimit_charging.json": "60240155818e7a6e25e6b59cf14cb5a499ee66296511aa5d524cdcd84748e300",
+    "motus.json": "09b2f937a8833f2abd482152b7ac6116c0ba7e5666b5c416555bd2214dd368f8",
+    "prior_regression.json": "f6b44cb673954273dbde271bcd79e32378b55e819e57ddce85b4589477a5deb2",
+    "summary.json": "76602c18c5ae5353183ddaabff7f98767e832e97a2b9e0a5d54759446376ceba"
+  },
+  "prior_b03b_sha256": "08005b8b8b815f6fbf452bd2128157605694a5341f6f0c6446dea3c0c4fbc8ea",
+  "prior_r1_sha256": "49abd79a71c5f0c895aa9a6ad5e96eba490d0728c5895d66de8546421aa1d782",
+  "same_instance_r1_b03b": true,
+  "prior_counts_match_b03b": true,
+  "prior_join_census_matches_b03b": true,
+  "prior_regression_and_inputs_exact_r1": true,
+  "all_63_counts_match_expected": true,
+  "schema_equal_b03b": true,
+  "schema": {
+    "checks": 159,
+    "columns": 1724,
+    "foreign_key_columns": 140,
+    "foreign_keys": 67,
+    "keys": 416,
+    "modules": 62,
+    "objects": 125
+  },
+  "staging": {
+    "git_files": 176,
+    "git_bytes": 22807378,
+    "release_assets": 8,
+    "all_asset_identities_match_b01": true,
+    "new_downloads": 0
+  },
+  "four_original_replays_pass": true,
+  "all_exact_readbacks_twice": true,
+  "all_29_reported_check_predicate_evaluations_zero": true,
+  "all_second_inserts_zero": true,
+  "all_previously_committed_groups_first_inserts_zero": true,
+  "analytical_positions_added_vs_b03b": 1534883,
+  "physical_rows_added_vs_b03b": 1536712,
+  "r2_first_inserts": 927780,
+  "total_physical_rows": 6113542,
+  "selected_primary_integrated": 18,
+  "source_ids": 23,
+  "snapshots": 1268,
+  "electricity": {
+    "facts": 927768,
+    "mase_pairs": 444,
+    "view_counts": [
+      7805,
+      28309,
+      50027
+    ],
+    "household_overlap_equal": 16299,
+    "nonhousehold_overlap_equal": 13608,
+    "collation_probe_pass": true
+  },
+  "motus": {
+    "facts": 1849,
+    "workbook_native": 1207,
+    "annual_comparison_pairs": 6
+  },
+  "mimit_charging": {
+    "facts": 4188,
+    "mase_pairs": 48,
+    "views": [
+      174,
+      696,
+      75,
+      79
+    ]
+  },
+  "eurostat": {
+    "national": 4270,
+    "regional": 596808,
+    "regional_numeric": 322790,
+    "access_pairs": 5601,
+    "power_pairs": 16410,
+    "car_share_pairs": 3038,
+    "stock_bound_pairs": 5752,
+    "reported_residuals": 0
+  },
+  "database_files": [
+    {
+      "type": "ROWS",
+      "allocated_kib": 2760704,
+      "used_kib": 2723904
+    },
+    {
+      "type": "LOG",
+      "allocated_kib": 3678208,
+      "used_kib": 3324912
+    }
+  ],
+  "reviewer_repeat_sql": false,
+  "full_integrated_database": false,
+  "complete_baseline_mobility_raw_replay": false,
+  "backup_restore": false
+}

@@ -1,0 +1,359 @@
+{
+ "dataset": "eu-sanctions",
+ "certified_version": "eu-sanctions-S09-v1",
+ "gate": "post-S09 P01 (POST_S09_RECOVERY.md)",
+ "status": "P01_COMPLETE",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "script": "events-and-news/gap-recovery/p01_audit.py",
+ "hash_method": "SHA-256 of working-tree bytes and of the Git blob at baseline_commit, compared with the certificate table",
+ "fingerprints_checked": 40,
+ "fingerprints_in_git": 38,
+ "fingerprints_mismatched": [],
+ "fingerprints_not_present_locally": [],
+ "rows": {
+  "policy_events": 307,
+  "policy_events_certified": 307,
+  "sanction_energy_provisions": 466,
+  "sanction_act_regimes": 310,
+  "events_without_provision_row": 161
+ },
+ "coverage": {
+  "IR": {
+   "first": "2007-02-28",
+   "last": "2026-07-31",
+   "events": 161,
+   "by_year": {
+    "2007": 6,
+    "2008": 9,
+    "2009": 5,
+    "2010": 6,
+    "2011": 6,
+    "2012": 22,
+    "2013": 14,
+    "2014": 12,
+    "2015": 20,
+    "2016": 9,
+    "2017": 6,
+    "2018": 2,
+    "2019": 4,
+    "2020": 4,
+    "2021": 2,
+    "2022": 2,
+    "2023": 8,
+    "2024": 2,
+    "2025": 9,
+    "2026": 13
+   }
+  },
+  "RU": {
+   "first": "2014-07-31",
+   "last": "2026-11-26",
+   "events": 146,
+   "by_year": {
+    "2014": 7,
+    "2015": 4,
+    "2016": 2,
+    "2017": 4,
+    "2018": 2,
+    "2019": 3,
+    "2020": 2,
+    "2021": 1,
+    "2022": 38,
+    "2023": 18,
+    "2024": 24,
+    "2025": 27,
+    "2026": 14
+   }
+  },
+  "requested_floor": "1970-01-01",
+  "last_retrieval": "2026-12-04",
+  "event_types": {
+   "cfsp_decision": 127,
+   "commission_regulation": 4,
+   "common_position": 4,
+   "corrigendum": 51,
+   "implementing_decision": 4,
+   "implementing_regulation": 55,
+   "regulation": 62
+  }
+ },
+ "nulls": {
+  "policy_events": {
+   "effective_date": 52,
+   "public_known_date": 0
+  },
+  "provisions": {
+   "application_date": 435,
+   "transition_end_date": 404,
+   "quoted_text": 0
+  }
+ },
+ "duplicates": {
+  "key_source_snapshot_event_code": 0,
+  "event_code": 0,
+  "physical_rows": 0,
+  "provision_key": 0,
+  "provision_physical_rows": 0,
+  "acts_in_two_regimes": 3
+ },
+ "s08_open_case_review": {
+  "EUS-005 needed=no": 10,
+  "EUS-005 needed=yes": 7,
+  "EUS-007 needed=no": 19,
+  "EUS-007 needed=yes": 11
+ },
+ "ledger": {
+  "open": [
+   "EUS-002",
+   "EUS-004",
+   "EUS-005",
+   "EUS-007"
+  ],
+  "corrections": [
+   "EUS-010"
+  ],
+  "conflicting_vintages": "Consolidated versions used only as cross-check (C9: 200 of 200 explained); OJ text is the date source"
+ },
+ "fingerprints": [
+  {
+   "artifact": "processed/policy_events.csv",
+   "certified_sha256": "14f7b919145c7b59d2e6ff8220ce9ffae3e0a9ccd58a5e6abc8b391e16e1a9c4",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/sanction_energy_provisions.csv",
+   "certified_sha256": "864c650b8235a6d8f3d4d57e173b5835bdf5b98993e2122415c5c37148dc6cd8",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/sanction_act_regimes.csv",
+   "certified_sha256": "e262bef06c2d67d503bba06f973657193363681d37f4dcb3c8a7932938bc9d40",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_date_extraction_log.csv",
+   "certified_sha256": "db3ef720e164b36d23464a4cc5408e95f667f6328395711173d591dcf4ead455",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_date_review.csv",
+   "certified_sha256": "5661963bfc3c44ff1919b916fa3ffc591d6cdeb0c8ede81bc42adcdce292c97a",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_review_acts.csv",
+   "certified_sha256": "e9ecc77b7159edc33dd3c37786e9eff0d577374a5ea8be168f2ee5b1369213db",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s08_open_case_review.csv",
+   "certified_sha256": "c3dec6fd51fd53eca44730b44d928e93fc1de68a8077ce7e3d0e42fcb23e8480",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_act_checks.csv",
+   "certified_sha256": "d89725afbcdceca00e6cf115c4bb6a96974d920edff0121dbc1521da585947c7",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_consolidation_crosscheck.csv",
+   "certified_sha256": "8dc9686b930c7802bb8bb4c35a7a8353e9300d2fc799b010339f21a7bedd149b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_act_profile.csv",
+   "certified_sha256": "6d4c8eec57d68a2f8f94d82d703a46694f9ebfe0fc276914e6930329c3633d0c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_metadata_only_corrigenda.csv",
+   "certified_sha256": "43fc0a4f272dd3b90845529ab8a9acb92ee1f3159f0465a731530618115e91c1",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s03_related_acts_review.csv",
+   "certified_sha256": "a0561f887c18d87f67d17e9cdc5de4d217d28205d56d44983b0a029a2390b51b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/S07_SQL_RUN.log",
+   "certified_sha256": "817343cb2e4ce73c5d6c9231f7559d994d3e741a774b91f041d054824d5fdc92",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/S08_SQL_RUN.log",
+   "certified_sha256": "a36efe8401c7b8f0cbca1ea37f211325407b31cd694ccf6864661ef7c483a883",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "corrections.json",
+   "certified_sha256": "9155383acb8c355237a8d78a4f602bc56189429498b7a519f11d0ce93e88222b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "acquire_eu_sanctions.py",
+   "certified_sha256": "c40baa20b0ade625ad8407088d4bfebd30f39fbb110c351f9b4381b0f90c21c4",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "profile_eu_sanctions.py",
+   "certified_sha256": "cda802ed826fd591f1816133621869b74dad7d9b83384e291f6e22f2c85547a1",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_eu_sanctions.py",
+   "certified_sha256": "ea50e73fcecf861ff73b08eba6afe0433f7f3b22c78dadd364c88a7b9f09d036",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "normalize_eu_sanctions.py",
+   "certified_sha256": "78f5197e82be17e1cf46056ae58ccf1514565941e314b78add2f60144133edcf",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "review_s08_open_cases.py",
+   "certified_sha256": "48a084c8fb893562c112c7ae4b044d137ea12a59d778255ac4eaa003d1334a9c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "build_loader_eu_sanctions.py",
+   "certified_sha256": "415821791f1fc4293a3544595622211475df7e4e1763e9ea70a7f531857c05e1",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "build_partner_s08_loader.py",
+   "certified_sha256": "a10e216b6cfac62014b6f73ed921af93774c7e44515ad69653cbe8158dec1302",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_eu_sanctions_s07.sql",
+   "certified_sha256": "0f8bcb2fd0cb4e41b1631a79ecb2e7da43bd3d949062170d0a6b5ebdffcc4639",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_eu_sanctions_s08.sql",
+   "certified_sha256": "43944ca585438c04d994df7cc8a59eaf220015b8835536d7bf9294f919271bcc",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "run_sql_validation.sh",
+   "certified_sha256": "886b88b989a6443319a274491ac3a0db36fd24a1ef58261891e9ce4b5e4f8095",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261203T221412Z.csv",
+   "certified_sha256": "9077a466182e4d7b75f5644e276027272e82487544775f3a70b8db6ea6803d97",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261203T222226Z.csv",
+   "certified_sha256": "39a96bdda9b46bce65d5379a611040284f3db1168e82f6c46fba981adf8b672a",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T100843Z.csv",
+   "certified_sha256": "1d6f1e29acbc38c7f0cea6151789a8073200749da295891d7f92e03172420a6b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T101728Z.csv",
+   "certified_sha256": "240c0c5c2c5a069393f822febf14feec6c355b77b362046e9666608e226cac6e",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T101831Z.csv",
+   "certified_sha256": "97cda435bf9fcfd1e0261b19864423a100869e29686efcc174f61b4d99ae39a6",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T102107Z.csv",
+   "certified_sha256": "8a582a21c7f1c44e5a314b8d02fd646874b785d77d4d9c52f4c01ab945acb3fa",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T102130Z.csv",
+   "certified_sha256": "b386be6b611c3dc92bc90b6a2e7580b50a46223954ea29f7e0a5826fb0cb018d",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T102154Z.csv",
+   "certified_sha256": "51e23fa45a9c59979736a9ea12e028e8cf85819c74a2b473fb5c25eab291d8dd",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T102224Z.csv",
+   "certified_sha256": "cd0baa64c0527ac01e16b9ee0720c4780207b2e8fba8d518b61ef4e1666892f8",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T102428Z.csv",
+   "certified_sha256": "757d42fe0279a28f70042d8d26edc010f55f6593ac8eca436e5bc696ccb143a2",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T102941Z.csv",
+   "certified_sha256": "9e89a5a4cdabbbf6c507f331a13d15dc50633a8cf1e9417184a9f152566617ea",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/049_policy_events.sql",
+   "certified_sha256": "e7cef859c4ab6f8c447afe3b161c57af76c6364e78f29ed8ae029a89b92000df",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/070_sanction_energy_provisions.sql",
+   "certified_sha256": "b422a8c1baaa691546bf95503970903d1351099ffd088e708e373a0c87858318",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "load_eu_sanctions_sqlserver.sql",
+   "certified_sha256": "525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54",
+   "in_git": false,
+   "working_tree_equal": true
+  },
+  {
+   "artifact": "partner_s08_loader.sql",
+   "certified_sha256": "bbe7528ade112c116083708c2572ce8c1e77ace77494601aa42e0d4d6bc0e028",
+   "in_git": false,
+   "working_tree_equal": true
+  }
+ ]
+}

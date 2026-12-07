@@ -1,0 +1,125 @@
+=== loader build
+load_eu_sanctions_sqlserver.sql snapshots=307 events=307 provisions=466 regimes=310 sha256=525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54
+070 sha256 b422a8c1baaa691546bf95503970903d1351099ffd088e708e373a0c87858318
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== migrations
+applied 70 migrations, last: 070_sanction_energy_provisions.sql
+=== baseline: Category 2 policy block (16 loaders) and policy-timeline (069 loader)
+reconciled wds.incentive_funding: 110 rows
+reconciled=79
+LOADED events=35 obligations=65
+access_restriction_zone_municipalities reconciled=560
+wds.policy_events reconciled=12
+LOADED events=23 targets=27
+LOADED events=17 obligations=87
+reconciled wds.incentive_application_windows: 16 rows
+reconciled wds.incentive_funding: 9 rows
+reconciled=34
+LOADED snapshots=17 events=14 obligations=33
+access_restriction_conditions reconciled=6
+wds.policy_events reconciled=2
+LOADED gap recovery events=10 targets=28 snapshots=12
+LOADED gap-recovery events=1 obligations=4
+reconciled wds.incentive_application_windows: 1 rows
+LOADED snapshots=359 events=290 rates=421
+Category 2 validator FAIL rows and policy-timeline S07 results before (baseline):
+afir-charging-mandates/gap-recovery/validate_gap_recovery.sql v1_and_other_sources_counts_unchanged
+afir-charging-mandates/validate_afir_charging_mandates_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/gap-recovery/validate_gap_recovery.sql v1_and_ev_incentives_counts_unchanged
+environmental-regulations/validate_environmental_regulations_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/validate_environmental_regulations_s08.sql nothing_known_before_first_publication
+environmental-regulations/validate_environmental_regulations_s08.sql shared_policy_events_sources_isolated
+eu-co2-standards/validate_eu_co2_standards_s08.sql no_target_attached_to_another_source_event
+ev-incentives/validate_ev_incentives_s08.sql known_before_first_publication
+policy-timeline-s07 all_fk_and_check_constraints_trusted PASS
+policy-timeline-s07 ck_policy_events_effective_holds PASS
+policy-timeline-s07 event_code_unique_within_source PASS
+policy-timeline-s07 events_without_act_urn_are_57 PASS
+policy-timeline-s07 every_evidence_hash_registered PASS
+policy-timeline-s07 every_rate_joins_its_event PASS
+policy-timeline-s07 fuel_excise_rates_constraints_present PASS
+policy-timeline-s07 no_act_urn_shared_with_another_source PASS
+policy-timeline-s07 policy_events_pk_unique PASS
+policy-timeline-s07 publication_basis_and_dates PASS
+policy-timeline-s07 row_counts_290_events_421_rates PASS
+policy-timeline-s07 unexported_049_columns_null PASS
+cat2_data_sources 15 -1577125833
+cat2_source_snapshots 268 -1497471968
+cat2_policy_events 211 1135082866
+pt_data_sources 1 1073541304
+pt_source_snapshots 359 -2016383951
+pt_policy_events 290 -564967755
+pt_fuel_excise_rates 421 320416709
+policy_events_other_sources 0 0
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+policy_timeline_events_known_at_2026_12_04 290 1998082775
+=== overlap check before loading (stops on any act shared with another source)
+other-source events compared: 501; shared acts: 0
+=== eu-sanctions loader pass 1
+inserted source_snapshots=307
+inserted policy_events=307
+inserted sanction_energy_provisions=466
+inserted sanction_act_regimes=310
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+=== eu-sanctions loader pass 2
+inserted source_snapshots=0
+inserted policy_events=0
+inserted sanction_energy_provisions=0
+inserted sanction_act_regimes=0
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+=== S07 checks
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name result
+---------- ------
+all_fk_and_check_constraints_trusted PASS
+ck_policy_events_effective_holds PASS
+constraints_present_070 PASS
+eus010_excluded_key_absent PASS
+event_code_unique_within_source PASS
+every_evidence_hash_registered PASS
+every_provision_and_regime_joins_its_event PASS
+no_celex_shared_with_another_source PASS
+one_principal_regime_per_event_equal_to_code_prefix PASS
+publication_basis_and_dates PASS
+relation_regimes_are_the_three_eus008_acts PASS
+row_counts_307_events_466_provisions_310_regimes PASS
+structured_dates_31_application_62_transition PASS
+unexported_049_columns_null PASS
+=== Category 2, policy-timeline and 051 objects after the load
+cat2_data_sources 15 -1577125833
+cat2_source_snapshots 268 -1497471968
+cat2_policy_events 211 1135082866
+pt_data_sources 1 1073541304
+pt_source_snapshots 359 -2016383951
+pt_policy_events 290 -564967755
+pt_fuel_excise_rates 421 320416709
+policy_events_other_sources 0 0
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+policy_timeline_events_known_at_2026_12_04 290 1998082775
+PASS: Category 2 validator results, policy-timeline S07 checks, row checksums and 051 views unchanged
+=== B03D fingerprint: Category 2 loaders rerun must leave eu-sanctions rows unchanged
+eus_source_snapshots 307 -979620818
+eus_policy_events 307 -788069909
+eus_provisions 466 -1651455986
+eus_regimes 310 -1602729566
+PASS: eu-sanctions rows unchanged after the 16 Category 2 loaders
+=== round-trip sample
+PASS: round-trip sample, 12 rows equal to the CSVs (titles and provision texts by SHA-256 of UTF-16LE)
+=== negative check 1: an altered stored provision text must make the loader fail and roll back
+
+(1 rows affected)
+PASS: loader rejected the altered row
+=== negative check 2: a date without its phrase must violate CK_sanction_energy_provisions_application
+PASS: date without phrase rejected
+=== negative check 3: a second principal regime for one event must violate UX_sanction_act_regimes_principal
+PASS: second principal regime rejected
+=== negative check 4: a provision without its event must violate FK_sanction_energy_provisions_event
+PASS: orphan provision rejected
+ALL CHECKS PASSED

@@ -1,0 +1,6 @@
+# Generated and byte-compared files keep their bytes; the shell script must not get CRLF.
+processed/*.csv -text
+processed/*.log -text
+*.sql -text
+*.py -text
+*.sh text eol=lf

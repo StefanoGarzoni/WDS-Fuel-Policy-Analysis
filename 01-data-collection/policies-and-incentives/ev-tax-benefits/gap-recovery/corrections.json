@@ -1,0 +1,143 @@
+{
+  "dataset": "ev-tax-benefits",
+  "scope": "post-S09 gap recovery",
+  "policy": "Exact-key NULL fills of certified v2 rows from new primary evidence, each with an issue ID in DISCREPANCIES.md. Not applied in SQL: the v2 rows keep their stored values; the fills are a documented condition of use.",
+  "applied_in_sql": false,
+  "corrections": [
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "f0970a34a79ef230dd4ef812503c0e60b0f6c22b9d4e49ffe9eba84a3d86238c",
+        "event_code": "IT21_LR_9_2004"
+      },
+      "field": "gazette_publication_date",
+      "original_value": null,
+      "new_value": "2004-05-18",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr9_2004_act.html",
+      "evidence_sha256": "544a43fb4ba6bb24c7abfb13934678dd661947f9d2f9f528fae5d93503eeb54c",
+      "quote": "(B.U. 18 maggio 2004, n. 19)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "f0970a34a79ef230dd4ef812503c0e60b0f6c22b9d4e49ffe9eba84a3d86238c",
+        "event_code": "IT21_LR_9_2004"
+      },
+      "field": "public_known_date",
+      "original_value": null,
+      "new_value": "2004-05-18",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr9_2004_act.html",
+      "evidence_sha256": "544a43fb4ba6bb24c7abfb13934678dd661947f9d2f9f528fae5d93503eeb54c",
+      "quote": "(B.U. 18 maggio 2004, n. 19)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "f0970a34a79ef230dd4ef812503c0e60b0f6c22b9d4e49ffe9eba84a3d86238c",
+        "event_code": "IT21_LR_9_2004"
+      },
+      "field": "public_date_basis",
+      "original_value": null,
+      "new_value": "REGIONAL_GAZETTE",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr9_2004_act.html",
+      "evidence_sha256": "544a43fb4ba6bb24c7abfb13934678dd661947f9d2f9f528fae5d93503eeb54c",
+      "quote": "(B.U. 18 maggio 2004, n. 19)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "f81e6f3af48293eff8829c7a0a802e52742f8d274313aa8305d1c9d1bbc05567",
+        "event_code": "IT21_LR_18_2017"
+      },
+      "field": "gazette_publication_date",
+      "original_value": null,
+      "new_value": "2017-11-23",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr18_2017_act.html",
+      "evidence_sha256": "67f41443ee3f03a3e1aaf165868cbf43d73092524d7feecb784b101e60f23542",
+      "quote": "(B.U. 23 novembre 2017, 1° suppl. al n. 47)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "f81e6f3af48293eff8829c7a0a802e52742f8d274313aa8305d1c9d1bbc05567",
+        "event_code": "IT21_LR_18_2017"
+      },
+      "field": "public_known_date",
+      "original_value": null,
+      "new_value": "2017-11-23",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr18_2017_act.html",
+      "evidence_sha256": "67f41443ee3f03a3e1aaf165868cbf43d73092524d7feecb784b101e60f23542",
+      "quote": "(B.U. 23 novembre 2017, 1° suppl. al n. 47)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "f81e6f3af48293eff8829c7a0a802e52742f8d274313aa8305d1c9d1bbc05567",
+        "event_code": "IT21_LR_18_2017"
+      },
+      "field": "public_date_basis",
+      "original_value": null,
+      "new_value": "REGIONAL_GAZETTE",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr18_2017_act.html",
+      "evidence_sha256": "67f41443ee3f03a3e1aaf165868cbf43d73092524d7feecb784b101e60f23542",
+      "quote": "(B.U. 23 novembre 2017, 1° suppl. al n. 47)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "b325be2f6ac27d0d0d3a01a40ea631147e685e84c50a7b62e31bcea968744117",
+        "event_code": "IT21_LR_33_2023"
+      },
+      "field": "gazette_publication_date",
+      "original_value": null,
+      "new_value": "2023-11-30",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr33_2023_act.html",
+      "evidence_sha256": "78070e73ab648f63da98225c16da25f62817f37d7320db11b7707214a7c31bd7",
+      "quote": "(B.U. 30 novembre 2023, 3° suppl. al n. 48)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "b325be2f6ac27d0d0d3a01a40ea631147e685e84c50a7b62e31bcea968744117",
+        "event_code": "IT21_LR_33_2023"
+      },
+      "field": "public_known_date",
+      "original_value": null,
+      "new_value": "2023-11-30",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr33_2023_act.html",
+      "evidence_sha256": "78070e73ab648f63da98225c16da25f62817f37d7320db11b7707214a7c31bd7",
+      "quote": "(B.U. 30 novembre 2023, 3° suppl. al n. 48)"
+    },
+    {
+      "issue_id": "DISC-EVT-010",
+      "table": "wds.policy_events",
+      "key": {
+        "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "source_snapshot_sha256": "b325be2f6ac27d0d0d3a01a40ea631147e685e84c50a7b62e31bcea968744117",
+        "event_code": "IT21_LR_33_2023"
+      },
+      "field": "public_date_basis",
+      "original_value": null,
+      "new_value": "REGIONAL_GAZETTE",
+      "evidence_file": "gap-recovery/raw/20261203T161641Z/pie_lr33_2023_act.html",
+      "evidence_sha256": "78070e73ab648f63da98225c16da25f62817f37d7320db11b7707214a7c31bd7",
+      "quote": "(B.U. 30 novembre 2023, 3° suppl. al n. 48)"
+    }
+  ]
+}

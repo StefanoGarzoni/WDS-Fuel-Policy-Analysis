@@ -59,10 +59,11 @@ A second AI agent, not the transcriber, compared rule rows with the acts:
 
 ## Review limits and conditions
 
-- **No independent human review was performed.** The S01 requirements and the "Lombardy regional only" scope were not individually reviewed by the owner.
+- **No independent human review was performed.** On 2026-12-03 the owner accepted the "Lombardy regional acts only" scope ([S01](README.md#requirements-s01)); the rest of the S01 requirements text was not individually reviewed. Neither the certified rows nor the files below changed.
 - **Reuse (LEZ-013):** the regional legal notice reserves all rights unless a licence is stated. This certificate does not authorize redistribution. The owner must check the terms before sharing the originals.
 - At certification the artifacts were not yet committed; they are now committed in 3b5ba97 (SQL re-run 2026-12-01 passed). The [storage contract](../../README.md#large-immutable-source-archives), subject to those source rights, is met only while the pushed bytes stay unchanged; the pushed state has not been verified.
 - Any change to the files below, a new source vintage or a change in the rules requires a new version and recertification.
+- Post-certification note (2026-12-03): additive version [`local-emission-zones-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds DGR 4843/2025 Annex 1 under a companion source and attributes the LEZ-006 exclusion changes to DGR 6846; the S07/S08 log is un-ignored with unchanged bytes (LEZ-014). No file below changed.
 
 ## Version fingerprints
 

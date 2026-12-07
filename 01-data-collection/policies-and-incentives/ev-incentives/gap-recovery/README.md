@@ -43,6 +43,22 @@ Official Gazette data are the only source used. The 2013 decree text (DM 11 Janu
 | EVI-013, EVI-014, EVI-015 | **Still open**. The Gazette texts of L 8/2020 (art. 12 c. 2-bis), DL 104/2020 (art. 74) and L 106/2021 (art. 73-quinquies) contain no transitional or retroactive clause, and no official statement of the applicable table for 1-14 August 2020 or of the grant for 1-24 July 2021 was found in a bounded search (official lists, press). | texts re-read |
 | c. 77 (L 178/2020) authorisation | **Still open**. L 156/2021 inserts c. 79-bis (efficacy subject to Commission authorisation, art. 108(3) TFEU); no Commission decision or ministry statement was found. | `m027` |
 
+## (d) Source assessment for 1970-2006 and 2016-2018 (S02, 2026-12-03)
+
+Read-only, bounded search (EVI-021, EVI-022); nothing was downloaded into `raw/` and no processed file changed. Every page was read on 2026-12-03.
+
+| Source | Period / issue | Finding | Decision |
+| --- | --- | --- | --- |
+| [Gazzetta Ufficiale home](https://www.gazzettaufficiale.it/home) | Reuse terms | Body text: reproduction of the electronic texts allowed if the source is cited; only the printed edition is definitive. | **Include** as the reuse statement for Gazette files |
+| DM Ambiente 27 marzo 1998, GU n. 179 of 3 August 1998 ([secondary copy, University of Pavia](https://web.unipv.it/mobilita/950003947decreto_27_marzo)) | 1998 | Art. 6: 9 billion lire for citizens' purchases of electric two-wheelers; 5 billion lire for the extra cost of electric, natural-gas or LPG fleet vehicles. The secondary copy is not a source of values. | **Include**, pending an approved S03 download of the Gazette issue |
+| Other measures 1970-2006 (for example the 1997-1998 scrappage scheme of DL 669/1996 and DL 324/1997) | 1970-2006 | Seen only in web search results; scrappage schemes are not keyed on electric vehicles, and no source was read | **Defer**: assess with the Gazette issues in the next step |
+| L 232/2016 and L 205/2017 (budget laws 2017 and 2018) on [Normattiva](https://www.normattiva.it/) | 2016-2018 | Not read; web search returned no national EV purchase grant | **Defer**: read the texts before recording any absence |
+| [Alternative Fuels Observatory, Italy](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/incentives-legislations) | 2016-2018 | Timeline starts with the 2019 Ecobonus; no earlier national purchase grant listed | **Exclude** as a value source; context only |
+| Regional schemes (for example Trento, Emilia-Romagna) | 2016-2019 | Seen in search results | **Exclude**: this dataset covers national measures only (README S01) |
+| [Commission competition case search](https://competition-cases.ec.europa.eu/search) | EVI-022 | Official State aid register; the page did not render for the automated reader | **Include** as the source of record; search not yet run |
+| [Registro Nazionale Aiuti](https://www.incentivitalia.gov.it/rna) | EVI-022 | MIMIT register; transparency section public without login | **Include** as the cross-check; search not yet run |
+| [MIMIT Ecobonus updates](https://www.mimit.gov.it/it/ecobonus-aggiornamenti) | 1970-2006, 2016-2018 | Its list starts in April 2022 (S02 of 2026-12-01) | **Exclude** for these periods |
+
 ## Files
 
 | File | Contents |

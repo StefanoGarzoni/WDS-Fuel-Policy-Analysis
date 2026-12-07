@@ -1,0 +1,73 @@
+
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64)
+	Nov  4 2026 14:09:11
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 053_vehicle_regulation_obligations
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_environmental_regulations_sqlserver
+LOADED events=35 obligations=65
+=== pass 2: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 053_vehicle_regulation_obligations
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_environmental_regulations_sqlserver
+LOADED events=35 obligations=65
+=== S08 checks
+check_name result
+---------- ------
+bus_euro2_known_at_2022-12-28 PASS
+bus_euro2_known_at_2022-12-29 PASS
+bus_euro2_known_at_2023-12-29 PASS
+bus_euro2_known_at_2023-12-30 PASS
+euro5_plan_known_at_2023-09-11 PASS
+euro5_plan_known_at_2023-09-12 PASS
+euro5_plan_known_at_2025-07-18 PASS
+euro5_plan_known_at_2025-07-19 PASS
+euro5_plan_known_at_2026-09-27 PASS
+euro5_plan_known_at_2026-09-28 PASS
+euro5_plan_known_at_2026-12-01 PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+known_at_never_leaks_future_publication PASS
+latest_view_one_row_per_obligation PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+nothing_known_before_first_publication PASS
+row_counts PASS
+shared_policy_events_sources_isolated PASS
+wording_intervals_do_not_overlap PASS
+jurisdiction rows_loaded first_application last_application
+------------ ----------- ----------------- ----------------
+EU 51 1992-07-01 2031-07-01
+IT 14 2019-01-01 2027-10-01
+S08 checks passed: 21
+=== negative check 1: an altered stored date must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+rows_after_rollback
+-------------------
+65
+=== negative check 2: a share above 100 must violate the constraint
+PASS: invalid share rejected
+ALL CHECKS PASSED

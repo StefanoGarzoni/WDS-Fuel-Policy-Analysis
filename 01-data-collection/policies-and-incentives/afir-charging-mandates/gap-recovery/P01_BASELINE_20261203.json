@@ -1,0 +1,1033 @@
+{
+  "dataset": "afir-charging-mandates",
+  "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+  "gate": "post-S09 P01 (01-data-collection/POST_S09_RECOVERY.md)",
+  "built_at_utc": "2026-12-03T16:11:25Z",
+  "git_head": "47b0372e0b7a7c5b09d270a336394820ffbdd783",
+  "certified_version": "afir-charging-mandates-S09-v1 (CERTIFICATION.md, 2026-12-01)",
+  "hash_method": "primary: SHA-256 of git blob at HEAD; working-tree SHA-256 alongside",
+  "preconditions": {
+    "category_all_scoped_s09": "unverified",
+    "limit": "fuel-taxes/ is outside this curator's scope and was not read; the category catalog lists 8 dataset rows, all S09."
+  },
+  "files": [
+    {
+      "path": "CERTIFICATION.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "e8f6ce8401fbe734ba7c58a2a9671476e8a1a7a05aced413c2cf4ef01c237f80",
+      "sha256_working_tree": "7a52da8ed72787b52862394bec0498ab2bc5e8a184c8aa19f681e5b0d8f6bbc9",
+      "working_tree_differs": true,
+      "bytes_git_blob": 7646,
+      "git_text_attribute": "unspecified",
+      "git_blob_has_crlf": false
+    },
+    {
+      "path": "DISCREPANCIES.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "ffca81bf5d6401f1002928ed59559568d5688b9c769df930de8c9c86411616cf",
+      "sha256_working_tree": "ecaefdc8f87db70eaa58c0f51d5fbf0e52f242fa15b93ce22229816fecd2d66a",
+      "working_tree_differs": true,
+      "bytes_git_blob": 6420,
+      "git_text_attribute": "unspecified",
+      "git_blob_has_crlf": false
+    },
+    {
+      "path": "README.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "fd3d98f92a6c7daad7478545332b0a0e4f7c8f72dce93c13b6d017179bce8806",
+      "sha256_working_tree": "20f78c46e3e34d385fdd54470dcdc29145abae7cb354c15f7423ceb1f97ce994",
+      "working_tree_differs": true,
+      "bytes_git_blob": 13371,
+      "git_text_attribute": "unspecified",
+      "git_blob_has_crlf": false
+    },
+    {
+      "path": "S02_EU_SOURCE_ASSESSMENT.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "7ab2f28f91c01ff7f745b932ba4e6888a383841ba5ad1078060835a15a874a47",
+      "sha256_working_tree": "6a0b0a178baa221fb583bd7625d5078b50b5cd88fd9c53d642acf147dec565fa",
+      "working_tree_differs": true,
+      "bytes_git_blob": 13890,
+      "git_text_attribute": "unspecified",
+      "git_blob_has_crlf": false
+    },
+    {
+      "path": "S02_IT_SOURCE_ASSESSMENT.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "d128700a980f6a378e20f58bf5c097338dee25e790a6629e6c8627c5a2c7776b",
+      "sha256_working_tree": "d82c5aa0a54d276ef55a0b36b4726336c6a1a736515da78b42a29eb30ee9c2c0",
+      "working_tree_differs": true,
+      "bytes_git_blob": 12027,
+      "git_text_attribute": "unspecified",
+      "git_blob_has_crlf": false
+    },
+    {
+      "path": "corrections.json",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+      "sha256_working_tree": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+      "working_tree_differs": false,
+      "bytes_git_blob": 24,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "acquire_afir_charging_mandates.py",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "c7591387c237912ecda23dd5c403a0f433dc2e2e49f74e85d332f324b854e72b",
+      "sha256_working_tree": "c7591387c237912ecda23dd5c403a0f433dc2e2e49f74e85d332f324b854e72b",
+      "working_tree_differs": false,
+      "bytes_git_blob": 13633,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "c7591387c237912ecda23dd5c403a0f433dc2e2e49f74e85d332f324b854e72b",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "normalize_afir_charging_mandates.py",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "f615a554cf1d45646892f2922dc341c6d747ff777a4d7707eccef779358bd0ea",
+      "sha256_working_tree": "f615a554cf1d45646892f2922dc341c6d747ff777a4d7707eccef779358bd0ea",
+      "working_tree_differs": false,
+      "bytes_git_blob": 47796,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "f615a554cf1d45646892f2922dc341c6d747ff777a4d7707eccef779358bd0ea",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "test_afir_charging_mandates.py",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "6baa3a52e26570ec00f3bf1c72c7b1a95444d79ee07e511998129383d4b1b2ef",
+      "sha256_working_tree": "6baa3a52e26570ec00f3bf1c72c7b1a95444d79ee07e511998129383d4b1b2ef",
+      "working_tree_differs": false,
+      "bytes_git_blob": 14749,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "6baa3a52e26570ec00f3bf1c72c7b1a95444d79ee07e511998129383d4b1b2ef",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "load_afir_charging_mandates_sqlserver.sql",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "c6886df1397bbe3a2c7f6346b5b4d3006345d6e360ec46defbe687384220441c",
+      "sha256_working_tree": "c6886df1397bbe3a2c7f6346b5b4d3006345d6e360ec46defbe687384220441c",
+      "working_tree_differs": false,
+      "bytes_git_blob": 706234,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "c6886df1397bbe3a2c7f6346b5b4d3006345d6e360ec46defbe687384220441c",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "validate_afir_charging_mandates_s08.sql",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "256994e80a767e0896a1a9827d76bb1b0ee57bf7b6e755a8c89618c9fa476d8d",
+      "sha256_working_tree": "256994e80a767e0896a1a9827d76bb1b0ee57bf7b6e755a8c89618c9fa476d8d",
+      "working_tree_differs": false,
+      "bytes_git_blob": 8250,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "256994e80a767e0896a1a9827d76bb1b0ee57bf7b6e755a8c89618c9fa476d8d",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "run_sql_validation.sh",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "230a16824d3fac3f0900444db2676d25d828754488c5c57aaa829965763ec249",
+      "sha256_working_tree": "230a16824d3fac3f0900444db2676d25d828754488c5c57aaa829965763ec249",
+      "working_tree_differs": false,
+      "bytes_git_blob": 4329,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "230a16824d3fac3f0900444db2676d25d828754488c5c57aaa829965763ec249",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "processed/afir_events.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "56b72306d6c7b2e6713517884211c9eea905ae5fd87de8b99565b6e423f143e0",
+      "sha256_working_tree": "56b72306d6c7b2e6713517884211c9eea905ae5fd87de8b99565b6e423f143e0",
+      "working_tree_differs": false,
+      "bytes_git_blob": 10305,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "56b72306d6c7b2e6713517884211c9eea905ae5fd87de8b99565b6e423f143e0",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "processed/afir_obligations.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "852393cb5a2b28e65183f4cd459666b23246657ef8f82e13d4dc207e17f71667",
+      "sha256_working_tree": "852393cb5a2b28e65183f4cd459666b23246657ef8f82e13d4dc207e17f71667",
+      "working_tree_differs": false,
+      "bytes_git_blob": 77550,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "852393cb5a2b28e65183f4cd459666b23246657ef8f82e13d4dc207e17f71667",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "processed/act_inventory.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "a5fcd89b4a0a60c27819b17991118ea0bbc929ab81e7d00db0ffffe74ff098fc",
+      "sha256_working_tree": "a5fcd89b4a0a60c27819b17991118ea0bbc929ab81e7d00db0ffffe74ff098fc",
+      "working_tree_differs": false,
+      "bytes_git_blob": 8078,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "a5fcd89b4a0a60c27819b17991118ea0bbc929ab81e7d00db0ffffe74ff098fc",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "processed/afir_certified_rows.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "f6c7f1c1b94ac50c8b2e995f1715d4aca804e555280d322ec1a153705f24d405",
+      "sha256_working_tree": "f6c7f1c1b94ac50c8b2e995f1715d4aca804e555280d322ec1a153705f24d405",
+      "working_tree_differs": false,
+      "bytes_git_blob": 6431,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": false,
+      "certified_sha256": "f6c7f1c1b94ac50c8b2e995f1715d4aca804e555280d322ec1a153705f24d405",
+      "working_tree_matches_certificate": true,
+      "git_blob_matches_certificate": true
+    },
+    {
+      "path": "processed/S05_QA_REPORT.json",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "5b96fd30c63e65fd13cb21e03c49cf8d290f0775f49e7cffb6abe5bd858f4e7a",
+      "sha256_working_tree": "5b96fd30c63e65fd13cb21e03c49cf8d290f0775f49e7cffb6abe5bd858f4e7a",
+      "working_tree_differs": false,
+      "bytes_git_blob": 782,
+      "git_text_attribute": "unset",
+      "git_blob_has_crlf": true
+    },
+    {
+      "path": "processed/S07_S08_SQL_RUN.log",
+      "tracked_in_git": false,
+      "sha256_working_tree": "1ea7e00256412f10cb9791777622969cae5b785e863bea95e502556a70cc587a",
+      "bytes_working_tree": 5358,
+      "git_text_attribute": "unset",
+      "certified_sha256": "1ea7e00256412f10cb9791777622969cae5b785e863bea95e502556a70cc587a",
+      "working_tree_matches_certificate": true
+    }
+  ],
+  "raw_inventory": {
+    "manifests": [
+      {
+        "path": "raw/SNAPSHOT_MANIFEST_EU_20261201T224430Z.csv",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "9a0a6fbc225def1afa76f9d41cd1e03696b1718d916ef8a6848e88656978a24a",
+        "sha256_working_tree": "9a0a6fbc225def1afa76f9d41cd1e03696b1718d916ef8a6848e88656978a24a",
+        "working_tree_differs": false,
+        "bytes_git_blob": 6497,
+        "git_text_attribute": "unset",
+        "git_blob_has_crlf": false
+      },
+      {
+        "path": "raw/SNAPSHOT_MANIFEST_EU_20261201T225100Z.csv",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "c88ed02bec7600ac11316afc1a15942553353daecf717ba5dfc656bcf1420e73",
+        "sha256_working_tree": "c88ed02bec7600ac11316afc1a15942553353daecf717ba5dfc656bcf1420e73",
+        "working_tree_differs": false,
+        "bytes_git_blob": 366,
+        "git_text_attribute": "unset",
+        "git_blob_has_crlf": false
+      },
+      {
+        "path": "raw/SNAPSHOT_MANIFEST_IT_20261201T224350Z.csv",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "c1a3444b57bf44be816045f3a4ff84a79eb8e2ae5932283d942c86a9b35dcf53",
+        "sha256_working_tree": "c1a3444b57bf44be816045f3a4ff84a79eb8e2ae5932283d942c86a9b35dcf53",
+        "working_tree_differs": false,
+        "bytes_git_blob": 33073,
+        "git_text_attribute": "unset",
+        "git_blob_has_crlf": true
+      },
+      {
+        "path": "raw/SNAPSHOT_MANIFEST_IT_20261201T224622Z.csv",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "4f84db1b29df72b6909e7c31a658ce0422af936e0e03783f17f6f1efe0024392",
+        "sha256_working_tree": "4f84db1b29df72b6909e7c31a658ce0422af936e0e03783f17f6f1efe0024392",
+        "working_tree_differs": false,
+        "bytes_git_blob": 17638,
+        "git_text_attribute": "unset",
+        "git_blob_has_crlf": false
+      }
+    ],
+    "ok_rows": 134,
+    "files_on_disk": 134,
+    "unlisted_files": [],
+    "git_blob_matches_manifest": 134,
+    "working_tree_matches_manifest": 134,
+    "kinds": {
+      "eu_text": 11,
+      "eu_consolidated_text": 4,
+      "eu_landing_page": 1,
+      "legal_notice": 1,
+      "query": 5,
+      "eu_metadata": 5,
+      "terms": 4,
+      "it_act": 11,
+      "it_article": 59,
+      "it_article_updates": 32,
+      "it_ministry_page": 1
+    },
+    "failed_rows": [
+      {
+        "manifest": "SNAPSHOT_MANIFEST_EU_20261201T224430Z.csv",
+        "source_url": "http://publications.europa.eu/resource/celex/02023R1804-20230922",
+        "status": "failed: HTTP Error 404: ",
+        "retrieved_at_utc": "2026-12-01T22:44:46Z"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_EU_20261201T224430Z.csv",
+        "source_url": "http://publications.europa.eu/resource/celex/02014L0094-20141117",
+        "status": "failed: HTTP Error 404: ",
+        "retrieved_at_utc": "2026-12-01T22:44:49Z"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_EU_20261201T225100Z.csv",
+        "source_url": "http://publications.europa.eu/resource/celex/02014L0094-20141117",
+        "status": "failed: HTTP Error 404: ",
+        "retrieved_at_utc": "2026-12-01T22:51:00Z"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_EU_20261201T225100Z.csv",
+        "source_url": "http://publications.europa.eu/resource/celex/02023R1804-20230922",
+        "status": "failed: HTTP Error 404: ",
+        "retrieved_at_utc": "2026-12-01T22:51:00Z"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_IT_20261201T224622Z.csv",
+        "source_url": "https://www.gazzettaufficiale.it/informazioni/note-legali",
+        "status": "failed: rejected or empty response",
+        "retrieved_at_utc": "2026-12-01T22:46:26Z"
+      }
+    ]
+  },
+  "table_profile": {
+    "afir_events": {
+      "rows": 17,
+      "empty_cells_by_column": {
+        "announced_date": 17
+      },
+      "full_row_duplicates": 0,
+      "zero_values": {},
+      "event_code_duplicates": 0
+    },
+    "afir_obligations": {
+      "rows": 87,
+      "empty_cells_by_column": {
+        "comparator": 30,
+        "target_value": 30,
+        "target_unit": 30,
+        "target_text": 30,
+        "deadline_date": 30,
+        "deadline_text": 22,
+        "application_date": 71,
+        "wording_valid_from": 76,
+        "wording_valid_to": 84,
+        "condition_note": 34
+      },
+      "full_row_duplicates": 0,
+      "zero_values": {
+        "target_value": 0
+      },
+      "natural_key_duplicates": 0,
+      "semantic_repeats": [
+        [
+          "CELEX_32025R0645 Art. 2",
+          "CELEX_32025R0655 Art. 5",
+          "CELEX_32025R0671 Art. 2"
+        ],
+        [
+          "CELEX_32014L0094 Art. 25(1)",
+          "CELEX_32019R1745 Art. 25(1)",
+          "CELEX_32021R1444 Art. 25(1)"
+        ]
+      ]
+    },
+    "act_inventory": {
+      "rows": 48,
+      "empty_cells_by_column": {
+        "event_row": 26,
+        "note": 17
+      },
+      "full_row_duplicates": 0,
+      "zero_values": {}
+    },
+    "afir_certified_rows": {
+      "rows": 87,
+      "empty_cells_by_column": {},
+      "full_row_duplicates": 0,
+      "zero_values": {}
+    }
+  },
+  "grain_and_geography": {
+    "events_by_type": {
+      "eu_directive": 1,
+      "eu_delegated_act": 6,
+      "eu_implementing_act": 3,
+      "eu_regulation": 1,
+      "it_act": 6
+    },
+    "obligations_by_jurisdiction": {
+      "EU": 76,
+      "IT": 11
+    },
+    "obligations_by_metric": {
+      "POWER_PER_VEHICLE": 2,
+      "POOL_POWER_OUTPUT": 10,
+      "INDIVIDUAL_POINT_POWER": 10,
+      "POINT_COUNT_AT_INDIVIDUAL_POWER": 10,
+      "MAX_DISTANCE_BETWEEN_POOLS": 7,
+      "COVERAGE_SHARE_OF_NETWORK_LENGTH": 3,
+      "MIN_STATIONS_PER_AREA": 2,
+      "INDIVIDUAL_STATION_POWER": 4,
+      "AGGREGATED_POWER_OUTPUT": 2,
+      "NONE": 30,
+      "POINT_POWER_THRESHOLD": 1,
+      "RELATIVE_DEADLINE": 4,
+      "POINT_DENSITY": 2
+    },
+    "obligations_by_unit": {
+      "kW per light-duty battery electric vehicle registered": 1,
+      "kW per light-duty plug-in hybrid vehicle registered": 1,
+      "kW": 27,
+      "recharging points": 10,
+      "km": 7,
+      "% of the length of the TEN-T comprehensive road network": 1,
+      "% of the length of the TEN-T road network": 2,
+      "recharging stations per safe and secure parking area": 2,
+      "(none)": 30,
+      "months from entry into force of the comma": 1,
+      "months from entry into force of the conversion law": 1,
+      "recharging point per 1,000 inhabitants": 1,
+      "days from entry into force of the decree": 1,
+      "recharging point per 6 registered electric vehicles without an available point in the declared zone": 1,
+      "days from entry into force of the provision": 1
+    },
+    "obligations_by_act": {
+      "CELEX_32023R1804": 57,
+      "CELEX_32014L0094": 7,
+      "CELEX_32018R0674": 2,
+      "CELEX_32019R1745": 2,
+      "CELEX_32021R1444": 2,
+      "CELEX_32025R0645": 1,
+      "CELEX_32025R0655": 1,
+      "CELEX_32025R0656": 1,
+      "CELEX_32025R0671": 1,
+      "CELEX_32018R0732": 2,
+      "IT_DLGS_257_2016": 5,
+      "IT_DL_83_2012": 2,
+      "IT_DL_76_2020": 4
+    },
+    "inventory": {
+      "acts": 22,
+      "acts_with_event": 17,
+      "excluded_provision_groups": 26
+    },
+    "certified_rows_equal_obligation_ids": true
+  },
+  "temporal_coverage": {
+    "requested_start": "1970-01-01",
+    "earliest_document_date": "2012-06-22",
+    "latest_document_date": "2025-04-02",
+    "public_known_range": [
+      "2012-08-11",
+      "2025-06-18"
+    ],
+    "deadline_range": [
+      "2016-11-18",
+      "2035-12-31"
+    ],
+    "events_with_date_order_violation": [],
+    "announced_date_filled": 0,
+    "uncovered_1970_to_first_act": {
+      "rows_fabricated": 0,
+      "bounded_search_logged": true,
+      "where": "S02_IT_SOURCE_ASSESSMENT.md / S02_EU_SOURCE_ASSESSMENT.md, coverage follow-up 2026-12-03",
+      "status": "no earlier EU or national act surfaced; unverified negative"
+    },
+    "grain": "event-driven: no periodic series, so no missing periods in the time-series sense"
+  },
+  "inspections": {
+    "conflicting_vintages": [
+      {
+        "key": [
+          "CELEX_32018R0732",
+          "Art. 2 second subparagraph",
+          "ACT_APPLICATION",
+          "ACT",
+          "NONE"
+        ],
+        "versions": [
+          {
+            "event_code": "CELEX_32018R0732",
+            "target_value": "",
+            "target_unit": "",
+            "deadline_date": "",
+            "application_date": "",
+            "wording_valid_from": "",
+            "wording_valid_to": ""
+          },
+          {
+            "event_code": "CELEX_32020R0858",
+            "target_value": "",
+            "target_unit": "",
+            "deadline_date": "",
+            "application_date": "2020-12-07",
+            "wording_valid_from": "",
+            "wording_valid_to": ""
+          }
+        ]
+      },
+      {
+        "key": [
+          "IT_DL_76_2020",
+          "art. 57 c. 12",
+          "ARERA_TARIFF_MEASURES",
+          "EV_CHARGING_TARIFFS",
+          "RELATIVE_DEADLINE"
+        ],
+        "versions": [
+          {
+            "event_code": "IT_DL_76_2020",
+            "target_value": "180",
+            "target_unit": "days from entry into force of the decree",
+            "deadline_date": "",
+            "application_date": "",
+            "wording_valid_from": "2020-07-17",
+            "wording_valid_to": "2021-12-14"
+          },
+          {
+            "event_code": "IT_DLGS_199_2021",
+            "target_value": "180",
+            "target_unit": "days from entry into force of the provision",
+            "deadline_date": "",
+            "application_date": "",
+            "wording_valid_from": "2021-12-15",
+            "wording_valid_to": ""
+          }
+        ]
+      }
+    ],
+    "arithmetic_pool_vs_points": [
+      {
+        "check": "CELEX_32023R1804 Art. 3(4)(a)(i): pool power >= individual power x points",
+        "pool": 400.0,
+        "product": 150.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 3(4)(a)(ii): pool power >= individual power x points",
+        "pool": 600.0,
+        "product": 300.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 3(4)(b)(i): pool power >= individual power x points",
+        "pool": 300.0,
+        "product": 150.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 3(4)(b)(ii): pool power >= individual power x points",
+        "pool": 300.0,
+        "product": 150.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 3(4)(b)(iii): pool power >= individual power x points",
+        "pool": 600.0,
+        "product": 300.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 4(1)(a): pool power >= individual power x points",
+        "pool": 1400.0,
+        "product": 350.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 4(1)(b)(i): pool power >= individual power x points",
+        "pool": 2800.0,
+        "product": 700.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 4(1)(b)(ii): pool power >= individual power x points",
+        "pool": 1400.0,
+        "product": 350.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 4(1)(c): pool power >= individual power x points",
+        "pool": 3600.0,
+        "product": 700.0,
+        "passed": true
+      },
+      {
+        "check": "CELEX_32023R1804 Art. 4(1)(d): pool power >= individual power x points",
+        "pool": 1500.0,
+        "product": 350.0,
+        "passed": true
+      }
+    ],
+    "monotonic_min_targets": [
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_CORE",
+          "POOL_POWER_OUTPUT",
+          "kW"
+        ],
+        "from": [
+          "2025-12-31",
+          400.0
+        ],
+        "to": [
+          "2027-12-31",
+          600.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_CORE",
+          "INDIVIDUAL_POINT_POWER",
+          "kW"
+        ],
+        "from": [
+          "2025-12-31",
+          150.0
+        ],
+        "to": [
+          "2027-12-31",
+          150.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_CORE",
+          "POINT_COUNT_AT_INDIVIDUAL_POWER",
+          "recharging points"
+        ],
+        "from": [
+          "2025-12-31",
+          1.0
+        ],
+        "to": [
+          "2027-12-31",
+          2.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_COMPREHENSIVE",
+          "POOL_POWER_OUTPUT",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          300.0
+        ],
+        "to": [
+          "2030-12-31",
+          300.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_COMPREHENSIVE",
+          "POOL_POWER_OUTPUT",
+          "kW"
+        ],
+        "from": [
+          "2030-12-31",
+          300.0
+        ],
+        "to": [
+          "2035-12-31",
+          600.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_COMPREHENSIVE",
+          "INDIVIDUAL_POINT_POWER",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          150.0
+        ],
+        "to": [
+          "2030-12-31",
+          150.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_COMPREHENSIVE",
+          "INDIVIDUAL_POINT_POWER",
+          "kW"
+        ],
+        "from": [
+          "2030-12-31",
+          150.0
+        ],
+        "to": [
+          "2035-12-31",
+          150.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_COMPREHENSIVE",
+          "POINT_COUNT_AT_INDIVIDUAL_POWER",
+          "recharging points"
+        ],
+        "from": [
+          "2027-12-31",
+          1.0
+        ],
+        "to": [
+          "2030-12-31",
+          1.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "LDV_COMPREHENSIVE",
+          "POINT_COUNT_AT_INDIVIDUAL_POWER",
+          "recharging points"
+        ],
+        "from": [
+          "2030-12-31",
+          1.0
+        ],
+        "to": [
+          "2035-12-31",
+          2.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_TENT",
+          "COVERAGE_SHARE_OF_NETWORK_LENGTH",
+          "% of the length of the TEN-T road network"
+        ],
+        "from": [
+          "2025-12-31",
+          15.0
+        ],
+        "to": [
+          "2027-12-31",
+          50.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_CORE",
+          "POOL_POWER_OUTPUT",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          2800.0
+        ],
+        "to": [
+          "2030-12-31",
+          3600.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_CORE",
+          "INDIVIDUAL_POINT_POWER",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          350.0
+        ],
+        "to": [
+          "2030-12-31",
+          350.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_CORE",
+          "POINT_COUNT_AT_INDIVIDUAL_POWER",
+          "recharging points"
+        ],
+        "from": [
+          "2027-12-31",
+          2.0
+        ],
+        "to": [
+          "2030-12-31",
+          2.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_COMPREHENSIVE",
+          "POOL_POWER_OUTPUT",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          1400.0
+        ],
+        "to": [
+          "2030-12-31",
+          1500.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_COMPREHENSIVE",
+          "INDIVIDUAL_POINT_POWER",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          350.0
+        ],
+        "to": [
+          "2030-12-31",
+          350.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_COMPREHENSIVE",
+          "POINT_COUNT_AT_INDIVIDUAL_POWER",
+          "recharging points"
+        ],
+        "from": [
+          "2027-12-31",
+          1.0
+        ],
+        "to": [
+          "2030-12-31",
+          1.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_PARKING",
+          "MIN_STATIONS_PER_AREA",
+          "recharging stations per safe and secure parking area"
+        ],
+        "from": [
+          "2027-12-31",
+          2.0
+        ],
+        "to": [
+          "2030-12-31",
+          4.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_PARKING",
+          "INDIVIDUAL_STATION_POWER",
+          "kW"
+        ],
+        "from": [
+          "2027-12-31",
+          100.0
+        ],
+        "to": [
+          "2030-12-31",
+          100.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_URBAN_NODE",
+          "AGGREGATED_POWER_OUTPUT",
+          "kW"
+        ],
+        "from": [
+          "2025-12-31",
+          900.0
+        ],
+        "to": [
+          "2030-12-31",
+          1800.0
+        ],
+        "passed": true
+      },
+      {
+        "series": [
+          "CELEX_32023R1804",
+          "HDV_URBAN_NODE",
+          "INDIVIDUAL_STATION_POWER",
+          "kW"
+        ],
+        "from": [
+          "2025-12-31",
+          150.0
+        ],
+        "to": [
+          "2030-12-31",
+          150.0
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "ledger_status": {
+    "AFIR-001": "Resolved for the data (header dates used, S05 test `test_missing_provider_publication_dates_are_read_from_headers`); the provider metadata gap itself remains. No `corrections.json` entry: no source value was overridden",
+    "AFIR-002": "Resolved as a modelling decision: `policy_events.effective_date` is the entry into force computed from the act rule and required to be among the provider dates (11 of 11 match); application is a separate `ACT_APPLICATION` obligation row",
+    "AFIR-003": "Open, blocked. Both coincide with the original act's entry into force, so the original act text is used. Retry later as a new snapshot",
+    "AFIR-004": "Resolved (documentation only)",
+    "AFIR-IT-001": "Open by design: every Italian row is flagged `NON_AUTHENTIC_CONSOLIDATED_TEXT`",
+    "AFIR-IT-002": "Open, blocked: plan targets stay absent, no row is created",
+    "AFIR-IT-003": "Open, unproven absence. No obligation row represents an Italian measure for the Regulation. The five candidates go to S03 for article-level screening",
+    "AFIR-IT-004": "Open, narrowed: no post-2021 version is to be acquired; S03 confirms this with the Normattiva update search. Independent Gazzetta confirmation stays blocked",
+    "AFIR-IT-005": "Resolved for DL 133/2014 art. 39 (S05 test: no 'ricarica' in either version; excluded). DL 76/2020 art. 57 is retained (4 obligation rows). DL 50/2017 art. 52-bis is excluded (no number or date)",
+    "AFIR-005": "Open: loaded as printed, flagged by the S05 test `test_application_before_entry_into_force_is_documented`. A user must not treat the application date as a date on which the act could be known",
+    "AFIR-006": "Open, no correction. The provider date is one day before the application of 2019/1745 (2021-11-12)",
+    "AFIR-IT-006": "Open by design: a computed date would be an inference, not a statement of the act"
+  },
+  "open_discrepancies": [
+    "AFIR-003",
+    "AFIR-005",
+    "AFIR-006",
+    "AFIR-IT-001",
+    "AFIR-IT-002",
+    "AFIR-IT-003",
+    "AFIR-IT-004",
+    "AFIR-IT-006"
+  ],
+  "gaps": {
+    "AFIR-003": {
+      "issue": "two Cellar consolidated versions answer HTTP 404",
+      "missing_documents": [
+        "02023R1804-20230922",
+        "02014L0094-20141117"
+      ],
+      "failed_manifest_rows": 4,
+      "effect": "none on values (both dates equal the original act's entry into force); retry as a new snapshot"
+    },
+    "AFIR-005": {
+      "issue": "application before entry into force / OJ date, loaded as printed",
+      "acts": [
+        "CELEX_32025R0645",
+        "CELEX_32025R0655",
+        "CELEX_32025R0671"
+      ],
+      "rows": 3,
+      "gap": "none: by design (recitals state it); usage restriction only"
+    },
+    "AFIR-006": {
+      "issue": "repeal of Reg. 2018/674 has no stated date",
+      "rows_no_date_stated": 1,
+      "gap": "1 date that the text does not state; filling it would be an inference"
+    },
+    "AFIR-IT-001": {
+      "issue": "Italian rows are non-authentic Normattiva text",
+      "rows": 11,
+      "events": 6,
+      "gap": "authentic Gazzetta text not compared (source blocked, AFIR-IT-002)"
+    },
+    "AFIR-IT-002": {
+      "issue": "PNIRE DPCM 2014-09-26 and 2016-04-18 not acquired",
+      "missing_documents": 2,
+      "plan_target_rows": 0,
+      "gap": "Italian national plan targets absent from the data"
+    },
+    "AFIR-IT-003": {
+      "issue": "no Italian measure for Regulation (EU) 2023/1804 represented",
+      "candidate_acts_from_s02_followup": [
+        "D.Lgs. 5/2026",
+        "D.Lgs. 199/2021 (current text)",
+        "D.Lgs. 187/2025",
+        "D.Lgs. 10/2026",
+        "D.Lgs. 81/2025"
+      ],
+      "candidate_acts_acquired": 0,
+      "it_rows_after_2021_12_31_wording": 0
+    },
+    "AFIR-IT-004": {
+      "issue": "D.Lgs. 257/2016 currency: Normattiva last update 2021-12-11",
+      "gap": "post-2021 amendments unconfirmed by an update query or the Gazzetta"
+    },
+    "AFIR-IT-006": {
+      "issue": "relative Italian deadlines not converted",
+      "rows": 5,
+      "gap": "none: by design (a computed date would be an inference)"
+    },
+    "P01-EU-COVERAGE": {
+      "issue": "EU acts surfaced by the 2026-12-03 S02 follow-up are not in raw/",
+      "corrigendum_not_acquired": "32023R1804R(01) (2023-11-29): may correct an extracted AFIR value",
+      "citing_legal_acts_not_screened": 11,
+      "eu_acts_with_event": 11
+    },
+    "P01-LOG": {
+      "issue": "S07/S08 SQL run log is ignored by git (root .gitignore '*.log')",
+      "ignored_by_git_now": true,
+      "tracked_in_git": false,
+      "effect": "certificate fingerprints an unpublished file"
+    },
+    "P01-BYTES": {
+      "issue": "no .gitattributes pins the byte form of hashed processed/, code and SQL files",
+      "files_with_text_attribute_unspecified": [],
+      "effect": "with core.autocrlf=true a fresh Windows checkout writes CRLF, so the working-tree SHA-256 would differ from the certificate and the byte-exact rebuild test would fail; committed blobs are LF and equal the certificate"
+    }
+  }
+}

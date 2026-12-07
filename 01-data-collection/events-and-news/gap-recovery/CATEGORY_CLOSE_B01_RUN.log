@@ -1,0 +1,76 @@
+B01 started 2026-12-05T17:23:25Z
+clone HEAD 7647e288d10062bcf9ece20680762588b1de59b9, origin https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis.git
+tracked files 6709; core.autocrlf=true
+=== official-press v1 Release assets (D14)
+asset official-press_raw_20261204T144645Z.tar.gz id 833831047 bytes 537 sha256 fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28 github_digest sha256:fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28
+  unpacked 1 files into official-press/raw/20261204T144645Z
+asset official-press_raw_20261204T144724Z.tar.gz id 833831024 bytes 16437002 sha256 d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698 github_digest sha256:d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698
+  unpacked 593 files into official-press/raw/20261204T144724Z
+asset official-press_raw_20261204T152704Z.tar.gz id 833831022 bytes 27326734 sha256 a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8 github_digest sha256:a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8
+  unpacked 979 files into official-press/raw/20261204T152704Z
+asset official-press_raw_20261204T192141Z.tar.gz id 833831021 bytes 25344725 sha256 431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116 github_digest sha256:431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116
+  unpacked 913 files into official-press/raw/20261204T192141Z
+=== policy-timeline (S09 regression: verify, S04-S06 replay, certified rows, loaders; post-S09)
+[PASS] (policy-timeline) python -I acquire_policy_timeline.py verify -> exit 0: SNAPSHOT_MANIFEST_20261204T111220Z.csv: rows=397 ok=211 not_ok=186 unlisted=[] SNAPSHOT_MANIFEST_20261204T112556Z.csv: rows=7 ok=1 not_ok=6 unlisted=[] VERIFY PASS 
+[PASS] (policy-timeline) python -I profile_policy_timeline.py -> exit 0: articles 1746 of 235 acts; with fuel terms 656; in-force-from filled 1746; empty text 0 search hits: 1121 distinct acts, GU dates 1864-12-08 to 2026-11-09; from 1970 on 758 hit types: {'REGIO DECRETO': 35, 'LEGGE': 476, 'DECRETO LUOGOTENENZIALE': 1, 'DECRETO-LEGGE LUOGOTENENZIALE': 2, 'REGIO DECRETO
+[PASS] (policy-timeline) python -I validate_policy_timeline.py -> exit 0: P4 Category 2 overlap (acquired acts): ['LEGGE 23 dicembre 2014, n. 190'] P5 candidate acts by title since 1970: 216; acquired 216; not acquired 0 {}; Category 2 overlap 0 HARD CHECKS: PASS 
+[PASS] (policy-timeline) python -I normalize_policy_timeline.py -> exit 0: events 290 from 174 acts, GU 1971-05-12 to 2026-09-17; types {'excise_base_act_provision': 19, 'excise_rate_reduction': 36, 'excise_rate_change': 230, 'price_display_obligation': 1, 'conversion_law': 4}; with effective date 116 rate phrases 421 in 136 events ALL ASSERTIONS PASS 
+[PASS] (policy-timeline) python -I review_mase_excise_gaps.py -> exit 0: 30 months {'explained_by_stored_act': 16, 'mase_methodology_or_rounding': 6, 'likely_missing_act': 8, 'unknown': 0} 
+[PASS] (policy-timeline) python -I certify_policy_timeline.py -> exit 0: events 290: certified 191 from 135 acts, rates 287; excluded 99, rates 134 
+[PASS] (policy-timeline) python -I build_loader_policy_timeline.py -> exit 0: load_policy_timeline_sqlserver.sql snapshots=359 events=290 rates=421 
+[PASS] (policy-timeline) python -I build_mase_monthly_s08_loader.py -> exit 0: mase_monthly_s08_loader.sql rows 740 csv sha256 (Git bytes) 2ee56b6032567a65d3535fef7a7ad0bfc2409c11d9d74d9939b364b2728714dd 
+[PASS] (policy-timeline) python -I gap-recovery/acquire_post_s09.py verify -> exit 0: SNAPSHOT_MANIFEST_20261205T153855Z.csv: rows=34 ok=34 not_ok=0 unlisted=[] SNAPSHOT_MANIFEST_20261205T154148Z.csv: rows=6 ok=6 not_ok=0 unlisted=[] VERIFY PASS 
+[PASS] (policy-timeline) python -I gap-recovery/build_post_s09.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (policy-timeline) python -I gap-recovery/build_loader_post_s09.py selftest -> exit 0: SELFTEST PASS (snapshots 144) 
+[PASS] (policy-timeline) python -I gap-recovery/build_loader_post_s09.py -> exit 0: load_post_s09_sqlserver.sql snapshots=144 events=94 rates=144 
+=== eu-sanctions
+[PASS] (eu-sanctions) python -I acquire_eu_sanctions.py verify -> exit 0: SNAPSHOT_MANIFEST_20261204T102428Z.csv: rows=512 ok=512 failed=0 queries=256 unlisted=[] SNAPSHOT_MANIFEST_20261204T102941Z.csv: rows=668 ok=467 failed=201 queries=201 unlisted=[] VERIFY PASS 
+[PASS] (eu-sanctions) python -I profile_eu_sanctions.py -> exit 0: IR 161 acts, OJ dates 2007-02-28 to 2026-07-31 signature date == adoption date: 256 of 256 OJ date before adoption date (error): 0 
+[PASS] (eu-sanctions) python -I validate_eu_sanctions.py -> exit 0:     ('label_without_number', '32024D3187R(01)', '32024D3187', 'Corrigendum to Council Decision (CFSP) 2024/… of 16 December 2024 amending Decision 2014/512/CFSP concerning restrictive')     ('corrects_other_act', '32023R2465R(02)', '32024R2465', 'Corrigendum to Commission Delegated Regulation (EU) 2
+[PASS] (eu-sanctions) python -I normalize_eu_sanctions.py -> exit 0: measure types: {'other': 91, 'import_ban': 249, 'export_ban': 127, 'transport': 173, 'investment': 89, 'services': 158, 'price_cap': 20} candidate acts without any energy provision (s06_review_acts.csv): 17 {'energy_term_outside_articles': 16, 'no_eli_markup': 1} ALL ASSERTIONS PASS 
+[PASS] (eu-sanctions) python -I review_s08_open_cases.py -> exit 0: EUS-005 17 needed 7 EUS-007 30 needed 11 
+[PASS] (eu-sanctions) python -I build_loader_eu_sanctions.py -> exit 0: load_eu_sanctions_sqlserver.sql snapshots=307 events=307 provisions=466 regimes=310 sha256=525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54 
+[PASS] (eu-sanctions) python -I build_partner_s08_loader.py -> exit 0: partner_s08_loader.sql brent=9132 (csv sha256 43062d19e95893d6440417a2c97f3fdf2bf410d69cd40faeb71646f81ccb218c) mase=740 (csv sha256 2ee56b6032567a65d3535fef7a7ad0bfc2409c11d9d74d9939b364b2728714dd) sha256=bbe7528ade112c116083708c2572ce8c1e77ace77494601aa42e0d4d6bc0e028 
+[PASS] (eu-sanctions) python -I gap-recovery/acquire_post_s09.py verify -> exit 0: SNAPSHOT_MANIFEST_20261205T120509Z.csv: rows=29 ok=28 failed=1 queries=14 unlisted=[] VERIFY PASS 
+[PASS] (eu-sanctions) python -I gap-recovery/build_post_s09.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (eu-sanctions) python -I gap-recovery/eus_g6_refined_join.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (eu-sanctions) python -I gap-recovery/build_loader_post_s09.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (eu-sanctions) python -I gap-recovery/build_loader_post_s09.py -> exit 0: load_post_s09_sqlserver.sql by_reference_provisions=7 
+=== official-press (raw from the Release assets above)
+[PASS] (official-press) python -I package_release_assets.py verify -> exit 0: ok official-press_raw_20261204T152704Z.tar.gz 979 files ok official-press_raw_20261204T192141Z.tar.gz 913 files VERIFY PASS 
+[PASS] (official-press) python -I acquire_official_press.py verify -> exit 0:   completes 20261204T152704Z: item URLs of its listings still without an ok row in either manifest: 0 KNOWN SUPERSEDED ORPHAN 20261204T144724Z (593 files, not verified, not used): OP-002: run killed with its agent session before the manifest was written; superseded VERIFY PASS 
+[PASS] (official-press) python -I profile_official_press.py profile -> exit 0:   "s04_relevance_review_sample.csv": "c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986"  } } 
+[PASS] (official-press) python -I validate_official_press.py validate -> exit 0:  } } HARD CHECKS: PASS 
+[PASS] (official-press) python -I normalize_official_press.py normalize -> exit 0:  } } CHECKS: PASS 
+[PASS] (official-press) python -I certify_official_press.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (official-press) python -I certify_official_press.py -> exit 0: OP-015 2026-08-06 modified 2026-09-28T15:04:52+02:00 https://www.mimit.gov.it/it/notizie-stampa/mimit-riunita-commissione-allerta-rapida-prezzi-su-carburanti-e-inflazione-con-sottosegretario-bizzotto-e-garante OP-015 2026-09-07 modified 2026-09-28T20:09:31+02:00 https://www.mimit.gov.it/it/notizie-s
+[PASS] (official-press) python -I build_loader_official_press.py -> exit 0: load_official_press_sqlserver.sql snapshots=1889 events=1799 links=7 relevance=3598 sha256=18dfc6998d440898ee7606f2cb0408d3e39fe36312df8908f91ffaf2ae6f7e96 
+[BLOCKED (D24: post-S09 snapshot declined, local only, outside certified scope)] (official-press) python -I gap-recovery/acquire_post_s09.py verify -> exit 1:     with os.scandir(root_dir) as scandir_it:          ~~~~~~~~~~^^^^^^^^^^ FileNotFoundError: [WinError 3] Impossibile trovare il percorso specificato: '<clone>\\01-data-collection\\events-and-news\\official-press\\gap-
+[BLOCKED (D24: post-S09 snapshot declined, local only, outside certified scope)] (official-press) python -I gap-recovery/build_post_s09.py selftest -> exit 1:     return io.open(self, mode, buffering, encoding, errors, newline)            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '<clone>\\01-data-collect
+[BLOCKED (D24: post-S09 snapshot declined, local only, outside certified scope)] (official-press) python -I gap-recovery/package_post_s09.py verify -> exit 1:     return io.open(self, mode, buffering, encoding, errors, newline)            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '<clone>\\01-data-collect
+=== opec-decisions (no originals on a clone: D19)
+[BLOCKED (D19: OPEC originals local only)] (opec-decisions) python -I register_opec_snapshot.py verify -> exit 1: MISSING 20261205T100043Z/pr_20241205_30-05-dec-2024_files/swiper-bundle.min.js.download MISSING 20261205T100043Z/pr_20241205_30-05-dec-2024_files/vod.js.download VERIFY FAIL (5970): 5970 manifest rows 
+[PASS] (opec-decisions) python -I certify_opec_decisions.py selftest -> exit 0: $ python -I build_loader_opec_decisions.py selftest  -> exit 0: SELFTEST PASS $ python -I s08_opec_decisions.py selftest  -> exit 0: SELFTEST PASS SELFTEST PASS 
+[BLOCKED (D19: OPEC originals local only)] (opec-decisions) python -I certify_opec_decisions.py verify -> exit 1: MISSING 20261205T100043Z/pr_20241205_30-05-dec-2024_files/swiper-bundle.min.js.download MISSING 20261205T100043Z/pr_20241205_30-05-dec-2024_files/vod.js.download VERIFY FAIL (5970): 5970 manifest rows 
+[PASS] (opec-decisions) python -I gap-recovery/od_g4_title_screen.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (opec-decisions) python -I build_loader_opec_decisions.py build -> exit 0: load_opec_decisions_sqlserver.sql source_snapshots=296 market_event_snapshot_lineage=296 market_events=240 market_event_decisions=142 market_event_quantities=2250 sha256=4dbecfb6e67150f3485e8230e10e970428f21269d66a1aadfa322e10acda2dc3 
+[PASS] (opec-decisions) python -I s08_opec_decisions.py eia-loader -> exit 0: eia_production_s08_loader.sql series=522 facts=117527 eia_raw_sha256=2a79be689b8d93787745b129630b1a5a97365ecb4528381d02da490264628857 source_cells=117527 sha256=9120fdd3bce8793e11af1a7cc366e2001b6088077cbf9a5cadbe84dd9485a89a 
+=== category post-S09 (certified rows, dispositions, every post-S09 fingerprint)
+[PASS] (gap-recovery) python -I certify_post_s09.py selftest -> exit 0: SELFTEST PASS 
+[PASS] (gap-recovery) python -I certify_post_s09.py certify -> exit 0: events 94: certified 57 from 41 acts, rates 88; excluded 37, rates 56 
+[PASS] (gap-recovery) python -I certify_post_s09.py dispositions -> exit 0: official-press 7 targets, ['documented_limit', 'not_loaded_non_material', 'out_of_scope_by_decision', 'review_done_no_addition'] opec-decisions 8 targets, ['declined_by_owner', 'documented_limit', 'out_of_scope_by_decision'] DISPOSITIONS PASS 
+[PASS] (gap-recovery) python -I certify_post_s09.py verify policy-timeline -> exit 0: policy-timeline: 25 fingerprints, VERIFY PASS 
+[PASS] (gap-recovery) python -I certify_post_s09.py verify eu-sanctions -> exit 0: eu-sanctions: 17 fingerprints, VERIFY PASS 
+[PASS] (gap-recovery) python -I certify_post_s09.py verify official-press -> exit 0: official-press: 14 fingerprints, VERIFY PASS 
+[PASS] (gap-recovery) python -I certify_post_s09.py verify opec-decisions -> exit 0: opec-decisions: 10 fingerprints, VERIFY PASS 
+=== v1 S09 fingerprint tables re-hashed in the clone
+  policy-timeline: working-tree bytes differ (checkout EOL), Git blob EQUAL: ../../database/schema/049_policy_events.sql
+policy-timeline CERTIFICATION.md fingerprints: 35 equal, 0 differ, 0 not in clone
+  eu-sanctions: working-tree bytes differ (checkout EOL), Git blob EQUAL: ../../database/schema/049_policy_events.sql
+eu-sanctions CERTIFICATION.md fingerprints: 38 equal, 0 differ, 0 not in clone
+official-press CERTIFICATION.md fingerprints: 44 equal, 0 differ, 0 not in clone
+opec-decisions CERTIFICATION.md fingerprints: 51 equal, 0 differ, 0 not in clone
+=== clone tracked files unchanged after the replay
+PASS: no tracked file changed
+untracked (generated or unpacked, git-ignored): 14 paths
+B01 ended 2026-12-05T17:25:10Z: 48 commands, 0 FAIL, 5 BLOCKED by design

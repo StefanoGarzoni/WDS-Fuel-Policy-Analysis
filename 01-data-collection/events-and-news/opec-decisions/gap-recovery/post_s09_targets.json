@@ -1,0 +1,236 @@
+{
+ "dataset": "opec-decisions",
+ "status": "P01_TARGETS_NOT_ACQUISITION_PROOF",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "targets": [
+  {
+   "id": "OD-G1",
+   "gap": "Decision communications before the first stored release (2002-03-15) back to 1970-01-01",
+   "count": null,
+   "count_unit": "releases (not measured)",
+   "classification": "P02_search",
+   "owner_download_needed": true,
+   "access": "opec.org, manual browser save by the owner only (D2); no script, mirror or web archive",
+   "reason": "D18 O2 (b) admits older OPEC-published decision files linked from opec.org (e.g. Conference resolutions); no such search is recorded. The snapshot's first Conference meeting is no. 119. High value (1970s-1990s supply shocks). Bounded owner search; if opec.org links none, record as not covered",
+   "evidence": "CERTIFICATION.md (History); README S01 (Period); D18"
+  },
+  {
+   "id": "OD-G2",
+   "gap": "Meeting numbers that appear nowhere in the snapshot",
+   "count": 33,
+   "count_unit": "meeting numbers",
+   "classification": "P02_search",
+   "owner_download_needed": true,
+   "access": "opec.org, manual browser search and save by the owner (D2)",
+   "reason": "Look up each number on opec.org; save a release only if one exists; otherwise recorded as not covered",
+   "evidence": "processed/s05_sequence_gap_review.csv; DISCREPANCIES.md OD-008",
+   "items": [
+    {
+     "series": "conference",
+     "number": 184
+    },
+    {
+     "series": "conference",
+     "number": 185
+    },
+    {
+     "series": "conference",
+     "number": 186
+    },
+    {
+     "series": "conference",
+     "number": 188
+    },
+    {
+     "series": "jmmc",
+     "number": 2
+    },
+    {
+     "series": "jmmc",
+     "number": 3
+    },
+    {
+     "series": "jmmc",
+     "number": 7
+    },
+    {
+     "series": "jmmc",
+     "number": 10
+    },
+    {
+     "series": "jmmc",
+     "number": 11
+    },
+    {
+     "series": "jmmc",
+     "number": 12
+    },
+    {
+     "series": "jmmc",
+     "number": 13
+    },
+    {
+     "series": "jmmc",
+     "number": 14
+    },
+    {
+     "series": "jmmc",
+     "number": 16
+    },
+    {
+     "series": "jmmc",
+     "number": 17
+    },
+    {
+     "series": "jmmc",
+     "number": 27
+    },
+    {
+     "series": "jmmc",
+     "number": 28
+    },
+    {
+     "series": "jmmc",
+     "number": 29
+    },
+    {
+     "series": "jmmc",
+     "number": 32
+    },
+    {
+     "series": "jmmc",
+     "number": 34
+    },
+    {
+     "series": "jmmc",
+     "number": 35
+    },
+    {
+     "series": "jmmc",
+     "number": 36
+    },
+    {
+     "series": "jmmc",
+     "number": 37
+    },
+    {
+     "series": "jmmc",
+     "number": 39
+    },
+    {
+     "series": "jmmc",
+     "number": 40
+    },
+    {
+     "series": "jmmc",
+     "number": 41
+    },
+    {
+     "series": "jmmc",
+     "number": 42
+    },
+    {
+     "series": "jmmc",
+     "number": 43
+    },
+    {
+     "series": "jmmc",
+     "number": 44
+    },
+    {
+     "series": "jmmc",
+     "number": 46
+    },
+    {
+     "series": "jmmc",
+     "number": 54
+    },
+    {
+     "series": "jmmc",
+     "number": 60
+    },
+    {
+     "series": "jmmc",
+     "number": 63
+    },
+    {
+     "series": "jmmc",
+     "number": 66
+    }
+   ]
+  },
+  {
+   "id": "OD-G3",
+   "gap": "Releases after the last stored release (2026-11-29)",
+   "count": null,
+   "count_unit": "releases (to be measured)",
+   "classification": "P02_search",
+   "owner_download_needed": true,
+   "access": "opec.org, manual browser save by the owner (D2)",
+   "reason": "Bundle in the same owner handoff; a new save is a new snapshot and version",
+   "evidence": "CERTIFICATION.md (Not covered)"
+  },
+  {
+   "id": "OD-G4",
+   "gap": "Listing releases not stored (known by title only; the certificate's 376 predates the 5-release complement)",
+   "count": 371,
+   "count_unit": "releases",
+   "classification": "P03_review",
+   "owner_download_needed": false,
+   "access": "Committed listing metadata (offline title review)",
+   "reason": "Screen titles for decision content missed by the title rules (as OD-011 found 5); any hit goes into the OD-G1-G3 owner save",
+   "evidence": "processed/s04_listing_items.csv; DISCREPANCIES.md OD-005, OD-011"
+  },
+  {
+   "id": "OD-G5",
+   "gap": "Transcribed cells restricted for lack of any independent check",
+   "count": 72,
+   "count_unit": "cells",
+   "classification": "out_of_scope_by_decision",
+   "owner_download_needed": false,
+   "access": "Owner check of 6 local images",
+   "reason": "D22 item 2: no owner sample check; only a new owner decision lifts it",
+   "evidence": "DISCREPANCIES.md OD-018"
+  },
+  {
+   "id": "OD-G6",
+   "gap": "Internally inconsistent printed row (Iran 2016)",
+   "count": 3,
+   "count_unit": "cells",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "-",
+   "reason": "No independent OPEC-published evidence in scope (ASB excluded by O5); kept as printed",
+   "evidence": "DISCREPANCIES.md OD-013"
+  },
+  {
+   "id": "OD-G7",
+   "gap": "Certified cells without a stated period / with inferred unit",
+   "count": 590,
+   "count_unit": "cells (certified, no period rule)",
+   "classification": "known_limit_by_design",
+   "owner_download_needed": false,
+   "access": "-",
+   "reason": "D20/D23: no period inference, no conversion; inferred-unit cells: 1484",
+   "evidence": "DISCREPANCIES.md OD-015, OD-021"
+  },
+  {
+   "id": "OD-G8",
+   "gap": "Original bytes not reproducible from the repository",
+   "count": 5970,
+   "count_unit": "files",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "opec.org terms 6.ii/6.iii/8 (D19)",
+   "reason": "Blocks B01 for this source until the written OPEC authorization is seen and allows shared storage",
+   "evidence": "DISCREPANCIES.md OD-001; S02_OPEC_TERMS_DECISION_20261204.md"
+  }
+ ],
+ "summary": {
+  "P02_search": 3,
+  "P03_review": 1,
+  "known_limit_by_design": 1,
+  "known_source_limit": 2,
+  "out_of_scope_by_decision": 1
+ }
+}

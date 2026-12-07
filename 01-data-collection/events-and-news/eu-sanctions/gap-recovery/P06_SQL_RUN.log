@@ -1,0 +1,196 @@
+P06 eu-sanctions run started 2026-12-05T16:51:06Z; git HEAD 4c08645a07b47706b8ad4f627ddaaaeede291688
+local image sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f
+../policy-timeline/load_policy_timeline_sqlserver.sql sha256 c8dfc7ac35a3e83dce57a6dd41029fc430d98b91d5d12c727ffc100c3517e21f
+../eu-sanctions/load_eu_sanctions_sqlserver.sql sha256 525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54
+../eu-sanctions/partner_s08_loader.sql sha256 bbe7528ade112c116083708c2572ce8c1e77ace77494601aa42e0d4d6bc0e028
+=== post-S09 loader build and helper selftests
+SELFTEST PASS
+SELFTEST PASS (snapshots 144)
+load_post_s09_sqlserver.sql snapshots=144 events=94 rates=144
+SELFTEST PASS
+load_post_s09_sqlserver.sql by_reference_provisions=7
+../eu-sanctions/gap-recovery/load_post_s09_sqlserver.sql sha256 1408fadcb279cb492b309fd4f74d7098d5c97d6a3f15f8faf1939d2320ef816b
+../eu-sanctions/gap-recovery/validate_post_s09.sql sha256 80cbab9d343075b56b8f10bf9d78633a4f3a4f92ea5f714a46822644a2f53f48
+p06_compare.py sha256 21a6d938d5fc24e4138e91423de3eb707faf6123a7f63ac984b1313fc2bf198b
+../eu-sanctions/gap-recovery/build_loader_post_s09.py sha256 1e92b3bc3983901b343510d3fa6271fb1db1f5ebf7f4eb2eeca87aaa77a582c3
+../../database/schema/076_sanction_provisions_by_reference.sql sha256 946be031d41972737e072e4bade4740664a51b5327dc07aae97b56d1225c7004
+../../database/schema/077_policy_timeline_monthly_view_act_key.sql sha256 cb0cf860dc99279de4da8cf90e1876191fd786cf8d87e26518620470aebc5e20
+container cat5-p06-eu-sanctions-1119 (no published port: 0 port mappings)
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+server_collation
+----------------
+SQL_Latin1_General_CP1_CI_AS
+=== migrations
+applied 77 migrations, last: 077_policy_timeline_monthly_view_act_key.sql
+=== baseline: Category 2 (16 loaders), policy-timeline v1, eu-sanctions v1, Brent + MASE monthly partner loader
+reconciled wds.incentive_funding: 110 rows
+reconciled=79
+LOADED events=35 obligations=65
+access_restriction_zone_municipalities reconciled=560
+wds.policy_events reconciled=12
+LOADED events=23 targets=27
+LOADED events=17 obligations=87
+reconciled wds.incentive_application_windows: 16 rows
+reconciled wds.incentive_funding: 9 rows
+reconciled=34
+LOADED snapshots=17 events=14 obligations=33
+access_restriction_conditions reconciled=6
+wds.policy_events reconciled=2
+LOADED gap recovery events=10 targets=28 snapshots=12
+LOADED gap-recovery events=1 obligations=4
+reconciled wds.incentive_application_windows: 1 rows
+LOADED snapshots=359 events=290 rates=421
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+LOADED brent=9132 mase_monthly=740
+=== validators and state before
+validators done
+validator results before (Category 2 FAIL rows are their documented baseline):
+afir-charging-mandates/gap-recovery/validate_gap_recovery.sql v1_and_other_sources_counts_unchanged FAIL
+afir-charging-mandates/validate_afir_charging_mandates_s08.sql no_obligation_attached_to_another_source FAIL
+environmental-regulations/gap-recovery/validate_gap_recovery.sql v1_and_ev_incentives_counts_unchanged FAIL
+environmental-regulations/validate_environmental_regulations_s08.sql no_obligation_attached_to_another_source FAIL
+environmental-regulations/validate_environmental_regulations_s08.sql nothing_known_before_first_publication FAIL
+environmental-regulations/validate_environmental_regulations_s08.sql shared_policy_events_sources_isolated FAIL
+eu-co2-standards/validate_eu_co2_standards_s08.sql no_target_attached_to_another_source_event FAIL
+ev-incentives/validate_ev_incentives_s08.sql known_before_first_publication FAIL
+validate_policy_timeline_s07 all_fk_and_check_constraints_trusted PASS
+validate_policy_timeline_s07 ck_policy_events_effective_holds PASS
+validate_policy_timeline_s07 event_code_unique_within_source PASS
+validate_policy_timeline_s07 events_without_act_urn_are_57 PASS
+validate_policy_timeline_s07 every_evidence_hash_registered PASS
+validate_policy_timeline_s07 every_rate_joins_its_event PASS
+validate_policy_timeline_s07 fuel_excise_rates_constraints_present PASS
+validate_policy_timeline_s07 no_act_urn_shared_with_another_source PASS
+validate_policy_timeline_s07 policy_events_pk_unique PASS
+validate_policy_timeline_s07 publication_basis_and_dates PASS
+validate_policy_timeline_s07 row_counts_290_events_421_rates PASS
+validate_policy_timeline_s07 unexported_049_columns_null PASS
+validate_policy_timeline_s08 events_known_at_no_leakage_every_date PASS
+validate_policy_timeline_s08 known_at_bounds_0_before_first_290_421_at_last PASS
+validate_policy_timeline_s08 known_at_returns_only_this_source PASS
+validate_policy_timeline_s08 mase_monthly_740_rows_loaded PASS
+validate_policy_timeline_s08 monthly_view_no_leakage PASS
+validate_policy_timeline_s08 monthly_view_one_row_per_mase_month PASS
+validate_policy_timeline_s08 rates_known_at_no_leakage_every_date PASS
+validate_policy_timeline_s08 times_separate_and_ordered PASS
+validate_eu_sanctions_s07 all_fk_and_check_constraints_trusted PASS
+validate_eu_sanctions_s07 ck_policy_events_effective_holds PASS
+validate_eu_sanctions_s07 constraints_present_070 PASS
+validate_eu_sanctions_s07 eus010_excluded_key_absent PASS
+validate_eu_sanctions_s07 event_code_unique_within_source PASS
+validate_eu_sanctions_s07 every_evidence_hash_registered PASS
+validate_eu_sanctions_s07 every_provision_and_regime_joins_its_event PASS
+validate_eu_sanctions_s07 no_celex_shared_with_another_source PASS
+validate_eu_sanctions_s07 one_principal_regime_per_event_equal_to_code_prefix PASS
+validate_eu_sanctions_s07 publication_basis_and_dates PASS
+validate_eu_sanctions_s07 relation_regimes_are_the_three_eus008_acts PASS
+validate_eu_sanctions_s07 row_counts_307_events_466_provisions_310_regimes PASS
+validate_eu_sanctions_s07 structured_dates_31_application_62_transition PASS
+validate_eu_sanctions_s07 unexported_049_columns_null PASS
+validate_eu_sanctions_s08 brent_view_one_row_per_act_nearest_quotes PASS
+validate_eu_sanctions_s08 effective_before_publication_not_visible_on_effective_date PASS
+validate_eu_sanctions_s08 events_known_at_no_leakage_every_date PASS
+validate_eu_sanctions_s08 known_at_bounds_0_before_first_307_466_310_at_last PASS
+validate_eu_sanctions_s08 known_at_returns_only_this_source PASS
+validate_eu_sanctions_s08 mase_view_one_row_per_month_no_leakage PASS
+validate_eu_sanctions_s08 partners_loaded_brent_9132_mase_740 PASS
+validate_eu_sanctions_s08 provisions_known_at_no_leakage_every_date PASS
+validate_eu_sanctions_s08 regimes_known_at_no_leakage_every_date PASS
+validate_eu_sanctions_s08 times_separate_and_ordered PASS
+data_sources 19 -814469078
+source_snapshots 936 -524524426
+policy_events 808 1291041324
+fuel_excise_rates 421 320416709
+sanction_energy_provisions 466 -1651455986
+sanction_act_regimes 310 -1602729566
+fuel_prices 740 805187678
+oil_market_prices 9132 -1575635662
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+policy_timeline_events_known_at_9999 290 1998082775
+v_policy_timeline_monthly_excise 740 1319603746
+sanction_events_known_at_9999 307 -1590459157
+sanction_energy_provisions_known_at_9999 466 205432402
+v_sanction_monthly_mase 740 2090542910
+v_sanction_events_brent 307 -676855907
+=== v1 loaders again before the additive load (must insert 0)
+inserted source_snapshots=0
+inserted policy_events=0
+inserted fuel_excise_rates=0
+LOADED snapshots=359 events=290 rates=421
+inserted source_snapshots=0
+inserted policy_events=0
+inserted sanction_energy_provisions=0
+inserted sanction_act_regimes=0
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+=== post-S09 loader pass 1
+inserted sanction_energy_provisions_by_reference=7
+LOADED by_reference_provisions=7
+=== post-S09 loader pass 2
+inserted sanction_energy_provisions_by_reference=0
+LOADED by_reference_provisions=7
+PASS: second pass inserted 0 rows
+=== P06 checks
+Warning: Null value is eliminated by an aggregate or other SET operation.
+check_name|result
+----------|------
+basis_parsed_for_every_row|PASS
+by_reference_7_rows_v1_counts_unchanged_307_466_310|PASS
+by_reference_known_at_no_leakage_every_date|PASS
+constraints_present_076_and_trusted|PASS
+dates_only_with_verbatim_phrase_3_transition_0_application|PASS
+every_row_joins_its_v1_event_and_registered_snapshot|PASS
+no_key_in_both_070_and_076|PASS
+reference_phrase_verbatim_in_text|PASS
+target_is_v1_provision_with_same_product_terms|PASS
+the_7_eus005_acts|PASS
+v1_reads_unchanged_466_provisions_at_last_date|PASS
+diag|event_code|provision_ref|target_event|target_ref
+----|----------|-------------|------------|----------
+TARGET|IR:32012R1067|art_1|IR:32012R0267|art_12
+TARGET|IR:32015D1337|art_1|IR:32012D0035|art_1.pnt_2
+TARGET|IR:32015R0229|art_1|IR:32012R0267|art_12
+TARGET|IR:32015R1328|art_1|IR:32012R0267|art_12
+TARGET|IR:32016D0036|art_1|IR:32012D0035|art_1.pnt_2
+TARGET|IR:32016R0031|art_1|IR:32012R0267|art_12
+TARGET|RU:32024D2026|art_1|RU:32014D0512|art_4
+=== exact readback of every post-S09 row and column
+PASS: readback eus_by_reference: 7 stored rows vs 7 CSV rows, every column
+=== cross-source join EUS-G6: sanction acts x certified CIF Med refined-product quotes (Category 1), in SQL
+-- 654 quotes
+PASS: EUS-G6 join computed in SQL from wds.policy_events x CIF Med quotes equals eus_g6_refined_join.csv, 1228 rows (leakage-safe values: 640)
+=== validators and other sources after the additive load
+PASS: rows, checksums and views of every other source unchanged
+PASS: every validator result unchanged
+=== v1 loaders again after the additive load (must insert 0; their count checks must still pass)
+inserted source_snapshots=0
+inserted policy_events=0
+inserted fuel_excise_rates=0
+LOADED snapshots=359 events=290 rates=421
+inserted source_snapshots=0
+inserted policy_events=0
+inserted sanction_energy_provisions=0
+inserted sanction_act_regimes=0
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+=== negative checks (each must fail and leave no change)
+
+(1 rows affected)
+PASS: loader THREW on an altered by-reference product term and rolled back (counts and checksums unchanged)
+
+(1 rows affected)
+PASS: a by-reference row without its event (FK) rejected (FOREIGN KEY constraint "FK_sanction_energy_provisions_by_reference_event")
+PASS: a basis without the by_reference_v1 form (CK basis) rejected (CHECK constraint "CK_sanction_energy_provisions_by_reference_basis")
+PASS: a transition date without its phrase (CK transition) rejected (CHECK constraint "CK_sanction_energy_provisions_by_reference_transition")
+PASS: a duplicate key (PK) rejected (PRIMARY KEY constraint 'PK_sanction_energy_provisions_by_reference')
+PASS: no negative check left a change
+=== post-S09 loader again after the negative checks (must insert 0 and pass)
+inserted sanction_energy_provisions_by_reference=0
+LOADED by_reference_provisions=7
+PASS: every other source unchanged at the end
+P06 eu-sanctions run ended 2026-12-05T16:55:12Z
+ALL CHECKS PASSED

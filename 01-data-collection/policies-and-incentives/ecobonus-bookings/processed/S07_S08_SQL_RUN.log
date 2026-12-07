@@ -1,0 +1,59 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 052_incentive_utilization
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ecobonus_bookings_sqlserver
+inserted=79
+reconciled=79
+=== pass 2: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 052_incentive_utilization
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ecobonus_bookings_sqlserver
+inserted=0
+reconciled=79
+=== S08 checks
+retrofit_bound_eur=3858400.00 allocation_2026_eur=4000000.00
+check_name actual expected result
+---------- ------ -------- ------
+rows 79 79 PASS
+rows_with_snapshot 79 79 PASS
+headline_total 19567 19567 PASS
+region_total_active 9314 9314 PASS
+region_total_all 19567 19567 PASS
+region_total_completed 10253 10253 PASS
+vehicle_group_total 19567 19567 PASS
+vehicle_subcategory_total 19567 19567 PASS
+retrofit_fuel_total 9637 9637 PASS
+certified_rows 74 74 PASS
+known_before_retrieval 0 0 PASS
+known_after_last_retrieval 79 79 PASS
+program_join_keeps_grain 79 79 PASS
+retrofit_bound_within_allocation 1 1 PASS
+=== negative check: an altered stored count must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+ALL CHECKS PASSED

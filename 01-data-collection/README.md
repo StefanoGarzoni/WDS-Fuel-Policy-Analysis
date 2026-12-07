@@ -2,16 +2,18 @@
 
 This branch organizes datasets by **research domain** and then by **source**. A category README maps all its dataset folders; each dataset README documents official links, fields, local artifacts, transformations and its discrepancy ledger.
 
+**Integrated database (2026-12-05):** [B03E2 certified checkpoint](database/b03e2_review_20261205.json), 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables and migrations 001–068. [B03F0 capacity trial](database/B03F0_CAPACITY_20261205.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
+
 ## Categories and what is beneath each one
 
 | Category | Source folders | Data you find beneath it | Research role |
 | --- | ---: | --- | --- |
 | [Fuel Market & Petroleum Prices](fuel-market/README.md) | 13 (13 S09, defined source scopes) | MASE/MIMIT pump prices, Brent, EUR/USD, EU prices, refined fuels, margins, refineries, stocks and OPEC | Direct determinants of retail price |
-| [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 8 | Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
+| [Fiscal Policies & Incentives](policies-and-incentives/README.md) | 8 (8 S09; 8 post-S09 GR1 additive certificates) | Ecobonus, public grants, regulations, low-emission zones and EU standards | Fiscal transmission and policy exposure |
 | [Electric Mobility](electric-mobility/README.md) | 10 (10 S09; 10 post-S09 selected dispositions) | EV registrations and fleet, charging points and tariffs, vehicle affordability | Adoption and indirect fuel-demand channel |
-| [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 (1 S09, selected scope) | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
-| [Events, News & Geopolitics](events-and-news/README.md) | 6 | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
-| **Total** | **44** | Each dataset has its own description and error register | |
+| [Socioeconomic Drivers & Fuel Demand](socioeconomic-demand/README.md) | 7 | Fuel deliveries, income, inflation, traffic, imports and tourism | Demand mechanisms and confounding controls |
+| [Events, News & Geopolitics](events-and-news/README.md) | 5 (4 S09, post-S09 reviewed; 1 closed by D13) | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
+| **Total** | **43** | Each dataset has its own description and error register | |
 
 Current Category 3 recovery checkpoints are indexed in the [Electric Mobility recovery overview](electric-mobility/gap-recovery/README.md); additive certificates preserve earlier scopes without changing the dataset count.
 
@@ -129,7 +131,7 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 
 ## Global Database ER & SQL Table Inventory
 
-The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 44 primary dataset folders, plus nine companion source identifiers (53 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
+The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 43 primary dataset folders, plus 17 companion source identifiers (60 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
 
 ## Category 1 closure — 2026-11-26
 
@@ -149,36 +151,8 @@ Eurostat electricity post-S09 closed (selected scope): 927,768 physical position
 
 ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly series. [Certificate](electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat Charging.
 
-**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open for the frozen Category 1–3 build. Category 4 proceeds on an isolated branch; [MASE consumption S09](socioeconomic-demand/fuel-consumption/CERTIFICATION.md), 1/7; not part of that frozen build.
+**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open before Category 4.
 
-Category 4 economic controls: [S02/S03 acquisition plan](socioeconomic-demand/economic-controls/S02_ACQUISITION_20261204.md), selected official SDMX and historical archive scope; shared macro-controls design, no data acquired or new certification yet.
+**Category 5 post-S09 (2026-12-05):** P01 done for 4/4 certified datasets; P02–P05 automated recovery done (Normattiva, Cellar, MIMIT); owner declined the opec.org manual handoff (OPEC gaps stay documented limits). `gdelt-news` closed (D13). [Recovery workspace](events-and-news/gap-recovery/README.md). P06 SQL gates and P07 done: policy-timeline +57 events / 88 rates and eu-sanctions +7 by-reference provisions (migration 076) certified additively; official-press and opec-decisions post-S09 reviewed, no additions; migration 077 fixes the 069 view (PT-018). Category 5 **closed (2026-12-05)**: release gates B01-B06 pass from GitHub alone (fresh clone of `7647e288`, integrated build of 77 migrations, backup on private Release `events-and-news-category-close-20261205`, restore from the downloaded asset with DBCC CHECKDB and a 76-table census equal to the build); accepted limitation: opec-decisions original bytes local only (D19, D24), so B01 replay from originals is blocked by design for that source ([close report](events-and-news/gap-recovery/CATEGORY_CLOSE_20261205.md)).
 
-Category 4 ISTAT Economic Controls: [selected acquisition S03](socioeconomic-demand/economic-controls/S03_ACQUISITION_R4_20261205.md), 18/18 flows and 9/9 historical documents verified. Full normalization and publication pending; no S09 claim.
-
-Category 4 parallel acquisition: [Eurostat macro batch](socioeconomic-demand/EUROSTAT_MACRO_BATCH_20261205.md), regional income and both HICP classification vintages staged. Oil control consumer mapped to already certified Category 1 source, refresh-only audit pending. ISTAT S03 retained; no additional S09 yet.
-
-Eurostat Category 4 income/HICP selected S03 and structural S04 review PASS: [R3](socioeconomic-demand/EUROSTAT_MACRO_R3_20261205.md), full original/metadata matrix audit, classification differences and publication pending. Oil refresh-only comparison still pending.
-
-Category 4 final two acquisition scopes: [traffic/tourism batch](socioeconomic-demand/TRAFFIC_TOURISM_BATCH_20261205.md), S02 verified and S03 staged. Existing macro sources to be normalized and validated jointly; only MASE currently S09 in Category 4.
-
-Traffic and tourism S03 partial acquisition reviewed; [R2 recovery](socioeconomic-demand/TRAFFIC_TOURISM_R2_20261205.md) only missing/alternate sources, no duplicate original reload. Eurostat macro originals release published; category-wide SQL pending.
-
-Category 4 traffic/tourism selected statistical acquisition and structural audit PASS ([R3](socioeconomic-demand/TRAFFIC_TOURISM_R3_20261206.md)); historical gaps and ANAS redistribution restrictions documented. 1/7 S09 unchanged; no integrated database claim.
-
-Category 4 ISTAT Economic Controls: [native SDMX S04 audit](socioeconomic-demand/economic-controls/S04_NATIVE_AUDIT_20261206.md) PASS, historical workbook and cross-flow semantic reconciliation pending. All selected statistical acquisitions in Category 4 available; document gaps and publication/rights disposition remain open. No new S09.
-
-Category 4 S05 partial: [reconciliation and owner gate](socioeconomic-demand/S05_RECONCILIATION_20261206.md), [shared native model](socioeconomic-demand/MACRO_MODEL_CONTRACT_20261206.md); no new S09.
-
-Category 4 [S05 owner evidence review](socioeconomic-demand/S05_OWNER_REVIEW_20261206.md): physical historical profiling complete, sparse oil normalization and local roundtrip PASS, actual SQL and semantic scope pending.
-
-Category 4 [S05 native representation and selected historical normalization](socioeconomic-demand/S05_NATIVE_NORMALIZATION_20261206.md) local PASS; remaining semantic/SQL gates pending, no new S09.
-
-Category 4 [ISTAT SDMX native representation](socioeconomic-demand/S05_ISTAT_NATIVE_20261206.md) PASS for selected 23 flows; further semantic normalization and SQL pending.
-
-Category 4 [tourism provider S05 comparison](socioeconomic-demand/S05_TOURISM_PROVIDER_20261206.md) bounded PASS, native facts and original provenance retained; SQL and historical selection pending.
-
-Category 4 [MIT road summary S05 partial](socioeconomic-demand/S05_MIT_ROAD_SUMMARY_20261206.md) PASS, 260 source percentage cells; full document scope and SQL pending.
-
-Category 4 [historical tourism/UNRAE reconciliation](socioeconomic-demand/S05_HISTORICAL_TOURISM_UNRAE_20261206.md) selected PASS; additional document scope and SQL pending.
-
-Category 4 [storage benchmark](socioeconomic-demand/S05_STORAGE_BENCHMARK_20261206.md) local PASS; real SQL sample staged, not S09.
+**Category 4 checkpoint (2026-12-07):** [selected publication and numbered integration](socioeconomic-demand/CAT4_NUMBERED_INTEGRATION_20261207.md), [oil full bounded SQL PASS](socioeconomic-demand/CAT4_OIL_EFFECTIVE_PASS_20261207.md). 83 originals and 36 exports published plus MASE assets. 1/7 S09; 078–081 staged; no global database certification. Data publication mandatory before any category closure; previously recorded rights exceptions remain subject to explicit global audit.

@@ -1,0 +1,185 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+070 sha256 b422a8c1baaa691546bf95503970903d1351099ffd088e708e373a0c87858318; eu-sanctions loader sha256 525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54
+=== migrations
+applied 70 migrations, last: 070_sanction_energy_provisions.sql
+=== Category 2 policy block (16 loaders)
+reconciled wds.incentive_funding: 110 rows
+reconciled=79
+LOADED events=35 obligations=65
+access_restriction_zone_municipalities reconciled=560
+wds.policy_events reconciled=12
+LOADED events=23 targets=27
+LOADED events=17 obligations=87
+reconciled wds.incentive_application_windows: 16 rows
+reconciled wds.incentive_funding: 9 rows
+reconciled=34
+LOADED snapshots=17 events=14 obligations=33
+access_restriction_conditions reconciled=6
+wds.policy_events reconciled=2
+LOADED gap recovery events=10 targets=28 snapshots=12
+LOADED gap-recovery events=1 obligations=4
+reconciled wds.incentive_application_windows: 1 rows
+=== eu-sanctions loader (070 baseline)
+LOADED snapshots=307 events=307 provisions=466 regimes=310
+Category 2 validator FAIL rows before (baseline): 22
+afir-charging-mandates/gap-recovery/validate_gap_recovery.sql v1_and_other_sources_counts_unchanged
+afir-charging-mandates/validate_afir_charging_mandates_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/gap-recovery/validate_gap_recovery.sql v1_and_ev_incentives_counts_unchanged
+environmental-regulations/validate_environmental_regulations_s08.sql no_obligation_attached_to_another_source
+environmental-regulations/validate_environmental_regulations_s08.sql nothing_known_before_first_publication
+environmental-regulations/validate_environmental_regulations_s08.sql shared_policy_events_sources_isolated
+eu-co2-standards/validate_eu_co2_standards_s08.sql no_target_attached_to_another_source_event
+ev-incentives/validate_ev_incentives_s08.sql known_before_first_publication
+eu-sanctions-s07 all_fk_and_check_constraints_trusted PASS
+eu-sanctions-s07 ck_policy_events_effective_holds PASS
+eu-sanctions-s07 constraints_present_070 PASS
+eu-sanctions-s07 eus010_excluded_key_absent PASS
+eu-sanctions-s07 event_code_unique_within_source PASS
+eu-sanctions-s07 every_evidence_hash_registered PASS
+eu-sanctions-s07 every_provision_and_regime_joins_its_event PASS
+eu-sanctions-s07 no_celex_shared_with_another_source PASS
+eu-sanctions-s07 one_principal_regime_per_event_equal_to_code_prefix PASS
+eu-sanctions-s07 publication_basis_and_dates PASS
+eu-sanctions-s07 relation_regimes_are_the_three_eus008_acts PASS
+eu-sanctions-s07 row_counts_307_events_466_provisions_310_regimes PASS
+eu-sanctions-s07 structured_dates_31_application_62_transition PASS
+eu-sanctions-s07 unexported_049_columns_null PASS
+data_sources 15 -1577125833
+source_snapshots 268 -1497471968
+policy_events 211 1135082866
+policy_events_non_category2 307 0
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+eus_data_sources 1 -1912517030
+eus_source_snapshots 307 -979620818
+eus_policy_events 307 -788069909
+sanction_energy_provisions 466 2044698353
+sanction_act_regimes 310 -1602729566
+sanction_events_known_at_2026_12_04 307 -1590459157
+sanction_energy_provisions_known_at_2026_12_04 466 940762646
+sanction_act_regimes_known_at_2026_12_04 310 126137183
+module_definitions_070 5 1988953681
+=== policy-timeline loader pass 1
+inserted source_snapshots=359
+inserted policy_events=290
+inserted fuel_excise_rates=421
+LOADED snapshots=359 events=290 rates=421
+=== policy-timeline loader pass 2
+inserted source_snapshots=0
+inserted policy_events=0
+inserted fuel_excise_rates=0
+LOADED snapshots=359 events=290 rates=421
+=== S07 checks
+check_name result
+---------- ------
+all_fk_and_check_constraints_trusted PASS
+ck_policy_events_effective_holds PASS
+event_code_unique_within_source PASS
+events_without_act_urn_are_57 PASS
+every_evidence_hash_registered PASS
+every_rate_joins_its_event PASS
+fuel_excise_rates_constraints_present PASS
+no_act_urn_shared_with_another_source PASS
+policy_events_pk_unique PASS
+publication_basis_and_dates PASS
+row_counts_290_events_421_rates PASS
+unexported_049_columns_null PASS
+=== Category 2 after the load
+data_sources 15 -1577125833
+source_snapshots 268 -1497471968
+policy_events 211 1135082866
+policy_events_non_category2 307 0
+v_incentive_terms 209 1032152619
+incentive_terms_known_at_2026_12_04 197 -1200867500
+eus_data_sources 1 -1912517030
+eus_source_snapshots 307 -979620818
+eus_policy_events 307 -788069909
+sanction_energy_provisions 466 2044698353
+sanction_act_regimes 310 -1602729566
+sanction_events_known_at_2026_12_04 307 -1590459157
+sanction_energy_provisions_known_at_2026_12_04 466 940762646
+sanction_act_regimes_known_at_2026_12_04 310 126137183
+module_definitions_070 5 1988953681
+PASS: Category 2 and eu-sanctions validator results, row checksums, 051 views and 070 objects unchanged
+=== round-trip sample
+PASS: round-trip sample, 12 rows equal to the CSV
+=== S08: MASE monthly via the S08-only SQL loader (twice)
+inserted mase_monthly=740
+LOADED mase_monthly=740
+inserted mase_monthly=0
+LOADED mase_monthly=740
+PASS: MASE round-trip sample, 10 rows equal to the certified CSV (Git HEAD bytes)
+=== S08 checks and diagnostics
+check_name|result
+----------|------
+events_known_at_no_leakage_every_date|PASS
+known_at_bounds_0_before_first_290_421_at_last|PASS
+known_at_returns_only_this_source|PASS
+mase_monthly_740_rows_loaded|PASS
+monthly_view_no_leakage|PASS
+monthly_view_one_row_per_mase_month|PASS
+rates_known_at_no_leakage_every_date|PASS
+times_separate_and_ordered|PASS
+diag|act|eff|pub|articles|mase_excise|title
+----|---|---|---|--------|-----------|-----
+D1|IT:099G0435|1999-10-19|1999-10-19|1|changed|DECRETO DEL PRESIDENTE DELLA REPUBBLICA 30 settembre 1999, n. 361 (Regolamento recante nor
+D1|IT:099G0470|1999-10-30|1999-10-30|1|changed|DECRETO-LEGGE 29 ottobre 1999, n. 383 (Disposizioni urgenti in materia di accise sui prodo
+D1|IT:000G0325|2000-10-03|2000-10-02|4|no_change|DECRETO-LEGGE 30 settembre 2000, n. 268 (Misure urgenti in materia di imposta sui redditi 
+D1|IT:000G0345|2000-10-20|2000-10-19|1|no_change|LEGGE 11 ottobre 2000, n. 290 (Disposizioni in materia di minori entrate delle regioni a s
+D1|IT:001G0315|2001-07-01|2001-06-30|1|no_change|DECRETO-LEGGE 30 giugno 2001, n. 246 (Disposizioni in materia di accise sui prodotti petro
+D1|IT:001G0384|2001-08-04|2001-08-03|1|no_change|DECRETO-LEGGE 3 agosto 2001, n. 313 (Disposizioni urgenti in materia di utilizzo del gasol
+D1|IT:001G0415|2001-10-01|2001-10-01|5|changed|DECRETO-LEGGE 1 ottobre 2001, n. 356 (Interventi in materia di accise sui prodotti petroli
+D1|IT:001G0479|2001-12-01|2001-11-30|1|changed|LEGGE 30 novembre 2001, n. 418 (Conversione in legge, con modificazioni, del decreto-legge
+D1|IT:001G0510|2001-12-30|2001-12-29|6|changed|DECRETO-LEGGE 28 dicembre 2001, n. 452 (Disposizioni urgenti in tema di accise, di gasolio
+D1|IT:001G0514|2001-12-31|2001-12-31|3|changed|DECRETO 14 dicembre 2001, n. 454 (Regolamento concernente le modalita' di gestione dell'ag
+D1|IT:002G0042|2002-02-28|2002-02-27|1|changed|LEGGE 27 febbraio 2002, n. 16 (Conversione in legge, con modificazioni, del decreto-legge 
+D1|IT:003G0388|2003-12-29|2003-12-29|1|changed|DECRETO-LEGGE 24 dicembre 2003, n. 355 (Proroga di termini previsti da disposizioni legisl
+D1|IT:005G0036|2005-02-22|2005-02-21|1|changed|DECRETO-LEGGE 21 febbraio 2005, n. 16 (Interventi urgenti per la tutela dell'ambiente e pe
+D1|IT:005G0086|2005-04-28|2005-04-27|1|no_change|DECRETO LEGISLATIVO 21 marzo 2005, n. 66 (Attuazione della direttiva 2003/17/CE relativa a
+D1|IT:005G0154|2005-07-13|2005-07-12|2|no_change|DECRETO LEGISLATIVO 30 maggio 2005, n. 128 (Attuazione della direttiva 2003/30/CE relativa
+D1|IT:006G0282|2006-10-03|2006-10-03|2|changed|DECRETO-LEGGE 3 ottobre 2006, n. 262 (Disposizioni urgenti in materia tributaria e finanzi
+D1|IT:008G0132|2008-06-20|2008-06-19|2|changed|DECRETO 29 aprile 2008, n. 110 (Regolamento recante criteri, condizioni e modalita' per l'
+D1|IT:008G0178|2008-10-12|2008-10-11|5|no_change|DECRETO 3 settembre 2008, n. 156 (Regolamento concernente le modalita' di applicazione del
+D1|IT:009G0137|2009-09-05|2009-09-04|4|no_change|DECRETO 5 agosto 2009, n. 128 (Regolamento recante agevolazioni fiscali al bioetanolo di o
+D1|IT:011G0098|2011-04-29|2011-04-28|1|changed|DECRETO LEGISLATIVO 31 marzo 2011, n. 55 (Attuazione della direttiva 2009/30/CE, che modif
+D1|IT:011G0247|2011-12-06|2011-12-06|1|changed|DECRETO-LEGGE 6 dicembre 2011, n. 201 (Disposizioni urgenti per la crescita, l'equita' e i
+D1|IT:012G0096|2012-06-08|2012-06-07|1|changed|DECRETO-LEGGE 6 giugno 2012, n. 74 (Interventi urgenti in favore delle popolazioni colpite
+D1|IT:15G00051|2015-04-02|2015-04-01|1|no_change|DECRETO 17 febbraio 2015, n. 37 (Regolamento recante modalita' di applicazione dell'accisa
+D1|IT:17G00064|2017-04-28|2017-04-27|4|no_change|DECRETO LEGISLATIVO 21 marzo 2017, n. 51 (Attuazione della direttiva (UE) 2015/652 che sta
+D1|IT:22G00032|2022-03-22|2022-03-21|2|changed|DECRETO-LEGGE 21 marzo 2022, n. 21 (Misure urgenti per contrastare gli effetti economici e
+D1|IT:22G00128|2022-08-10|2022-08-09|1|no_change|DECRETO-LEGGE 9 agosto 2022, n. 115 (Misure urgenti in materia di energia, emergenza idric
+D1|IT:22G00154|2022-09-24|2022-09-23|1|no_change|DECRETO-LEGGE 23 settembre 2022, n. 144 (Ulteriori misure urgenti in materia di politica e
+D1|IT:22G00189|2022-11-19|2022-11-18|1|changed|DECRETO-LEGGE 18 novembre 2022, n. 176 (Misure urgenti di sostegno nel settore energetico 
+D1|IT:23G00007|2023-01-15|2023-01-14|1|changed|DECRETO-LEGGE 14 gennaio 2023, n. 5 (Disposizioni urgenti in materia di trasparenza dei pr
+D1|IT:25G00052|2025-04-05|2025-04-04|5|changed|DECRETO LEGISLATIVO 28 marzo 2025, n. 43 (Revisione delle disposizioni in materia di accis
+D1|IT:26G00052|2026-03-19|2026-03-18|1|changed|DECRETO-LEGGE 18 marzo 2026, n. 33 (Disposizioni urgenti in materia di prezzi petroliferi 
+D1|IT:26G00083|2026-05-01|2026-04-30|1|changed|DECRETO-LEGGE 30 aprile 2026, n. 63 (Disposizioni urgenti in materia di prezzi petroliferi
+D1|IT:26G00155|2026-07-28|2026-07-27|1|changed|DECRETO-LEGGE 27 luglio 2026, n. 133 (Disposizioni urgenti in materia di prezzi petrolifer
+D1|IT:26G00169|2026-08-12|2026-08-11|1|changed|DECRETO LEGISLATIVO 7 agosto 2026, n. 148 (Disposizioni integrative e correttive in materi
+D1|IT:26G00178|2026-09-11|2026-09-10|1|changed|DECRETO-LEGGE 10 settembre 2026, n. 157 (Disposizioni urgenti in materia di prezzi petroli
+D1|IT:26G00181|2026-09-18|2026-09-17|1|changed|DECRETO-LEGGE 17 settembre 2026, n. 162 (Disposizioni urgenti per il sostegno economico e 
+diag|mase_excise_change_months|with_policy_timeline_act|change_months_from_2005|with_act_from_2005
+----|-------------------------|------------------------|-----------------------|------------------
+D2|51|30|37|24
+=== Category 2 after S08
+PASS: Category 2 and eu-sanctions validator results, row checksums, 051 views and 070 objects unchanged after S08
+=== negative check 0: a trailing space in a stored text must make the loader fail and roll back
+trailing space ignored by INTERSECT: yes
+
+(1 rows affected)
+PASS: loader THREW on the trailing space (wds.policy_events) and rolled back (counts, checksums and the altered title length unchanged)
+
+(1 rows affected)
+LOADED snapshots=359 events=290 rates=421
+=== negative check 1: an altered stored rate must make the loader fail and roll back
+
+(1 rows affected)
+PASS: loader rejected the altered row
+=== negative check 2: rate_index 0 must violate CK_fuel_excise_rates_index
+PASS: rate_index 0 rejected
+ALL CHECKS PASSED

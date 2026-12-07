@@ -1,0 +1,66 @@
+{
+  "status": "B03A_CERTIFIED_EIGHT_SOURCE_SUBSET",
+  "date": "2026-12-03",
+  "runner_commit": "47b0372e0b7a7c5b09d270a336394820ffbdd783",
+  "runner_blob": "aab765cb6dc9449ff0c98a41bb115709e1a055d3",
+  "evidence_sha256": "f14e9ce588ade72f0a4ff41b071d7d9c823c1547f28f9d036774ad5d1eea8214",
+  "integrated_evidence_sha256": "eaa3a93ea16962856c9e322f931725f0e276b9b6049dbf6a15074b04211c9a3e",
+  "zip_crc": true,
+  "evidence_members": 21,
+  "duplicate_first_evidence_equal": 8,
+  "instance_identity_equal_r1": true,
+  "original_snapshot_hashes_match_b01": 9,
+  "staging": {
+    "files": 103,
+    "bytes": 140148727
+  },
+  "source_replay_pass": 8,
+  "source_counts": {
+    "mase-monthly-prices": 740,
+    "mase-weekly-prices": 2206,
+    "ecb-fx": 7141,
+    "brent-crude": 9132,
+    "eu-oil-bulletin": 319465,
+    "opec-production": 118049,
+    "refinery-capacity": 4045,
+    "oil-imports-stocks": 3771237
+  },
+  "r1_inserted": 2946,
+  "r2_first_inserted": 4229069,
+  "r2_repeat_inserted": 0,
+  "physical_fact_series_rows": 4232015,
+  "total_physical_rows": 4232424,
+  "joins": {
+    "brent_daily_total": 9132,
+    "brent_ecb_daily_pairs": 6642,
+    "mase_brent_month_pairs": 740,
+    "mase_ecb_month_pairs": 668,
+    "mase_eu_week_pairs": 2122,
+    "oil_expanded_numeric": 32320255
+  },
+  "schema_before_after_equal": true,
+  "schema": {
+    "checks": 159,
+    "columns": 1724,
+    "foreign_key_columns": 140,
+    "foreign_keys": 67,
+    "keys": 416,
+    "modules": 62,
+    "objects": 125
+  },
+  "database_files": [
+    {
+      "type": "ROWS",
+      "allocated_kib": 1908736,
+      "used_kib": 1847872
+    },
+    {
+      "type": "LOG",
+      "allocated_kib": 3678208,
+      "used_kib": 2555536
+    }
+  ],
+  "release_assets_consumed": 0,
+  "reviewer_repeat_sql": false,
+  "full_integrated_database": false
+}

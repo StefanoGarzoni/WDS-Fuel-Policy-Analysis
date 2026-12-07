@@ -1,0 +1,1644 @@
+{
+ "dataset": "environmental-regulations",
+ "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+ "gate": "P01",
+ "built_at_utc": "2026-12-03T16:11:20Z",
+ "git_head": "47b0372e0b7a7c5b09d270a336394820ffbdd783",
+ "certified_version": "environmental-regulations-S09-v1",
+ "hash_method": "sha256 of git blob at HEAD and of working file",
+ "preconditions": {
+  "v1_tests_exit_code": 0,
+  "v1_tests_summary": [
+   "Ran 22 tests in 0.532s",
+   "OK"
+  ]
+ },
+ "certified_files": [
+  {
+   "path": "acquire_environmental_regulations.py",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "e94654207795d31165c823244bebc7a03ba3609e71fac6f73f6cbc5ffd2b183f",
+   "sha256_working_tree": "e94654207795d31165c823244bebc7a03ba3609e71fac6f73f6cbc5ffd2b183f",
+   "working_tree_differs": false,
+   "bytes_git_blob": 9068,
+   "certified_sha256": "e94654207795d31165c823244bebc7a03ba3609e71fac6f73f6cbc5ffd2b183f",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "corrections.json",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+   "sha256_working_tree": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+   "working_tree_differs": false,
+   "bytes_git_blob": 24,
+   "certified_sha256": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "load_environmental_regulations_sqlserver.sql",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "c8045dac3d2a3f682a93e4568e8ca8696eb725547aac5c3a5d54bfa931740ccd",
+   "sha256_working_tree": "c8045dac3d2a3f682a93e4568e8ca8696eb725547aac5c3a5d54bfa931740ccd",
+   "working_tree_differs": false,
+   "bytes_git_blob": 667900,
+   "certified_sha256": "c8045dac3d2a3f682a93e4568e8ca8696eb725547aac5c3a5d54bfa931740ccd",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "normalize_environmental_regulations.py",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "d2007acebe6fb05c2bae1ac30ae7df572ee2efa2336a88c8bb2c3f834b1cbc72",
+   "sha256_working_tree": "d2007acebe6fb05c2bae1ac30ae7df572ee2efa2336a88c8bb2c3f834b1cbc72",
+   "working_tree_differs": false,
+   "bytes_git_blob": 35976,
+   "certified_sha256": "d2007acebe6fb05c2bae1ac30ae7df572ee2efa2336a88c8bb2c3f834b1cbc72",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/S07_S08_SQL_RUN.log",
+   "tracked_in_git": false,
+   "git_check_ignore": ".gitignore:16:*.log\tprocessed/S07_S08_SQL_RUN.log",
+   "sha256_working_tree": "a823be38db23d35b9038a8e5936cf5c572af9a88653493fa17f3337c70b387b2",
+   "bytes_working_tree": 2467,
+   "certified_sha256": "a823be38db23d35b9038a8e5936cf5c572af9a88653493fa17f3337c70b387b2",
+   "working_tree_matches_certificate": true
+  },
+  {
+   "path": "processed/act_inventory.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "0f5885c35ca16f168940125013e08af0c01ecbc9640c63e580ea84d0d6052e61",
+   "sha256_working_tree": "0f5885c35ca16f168940125013e08af0c01ecbc9640c63e580ea84d0d6052e61",
+   "working_tree_differs": false,
+   "bytes_git_blob": 12411,
+   "certified_sha256": "0f5885c35ca16f168940125013e08af0c01ecbc9640c63e580ea84d0d6052e61",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/environmental_regulation_certified_rows.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "83a1e92f5784c4c375aef6856ede6d9b997f3d8f215880fffa37aea942587b80",
+   "sha256_working_tree": "83a1e92f5784c4c375aef6856ede6d9b997f3d8f215880fffa37aea942587b80",
+   "working_tree_differs": false,
+   "bytes_git_blob": 4973,
+   "certified_sha256": "83a1e92f5784c4c375aef6856ede6d9b997f3d8f215880fffa37aea942587b80",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/environmental_regulation_events.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "f616cad753de383a0d04bbaa6088e8f99415031aa48929120f495c75cd3f2026",
+   "sha256_working_tree": "f616cad753de383a0d04bbaa6088e8f99415031aa48929120f495c75cd3f2026",
+   "working_tree_differs": false,
+   "bytes_git_blob": 17784,
+   "certified_sha256": "f616cad753de383a0d04bbaa6088e8f99415031aa48929120f495c75cd3f2026",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "processed/environmental_regulation_obligations.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "8943968eb083e30d2f649389485a2ba272e7027cc68ed4208a5a2669cb8567c1",
+   "sha256_working_tree": "8943968eb083e30d2f649389485a2ba272e7027cc68ed4208a5a2669cb8567c1",
+   "working_tree_differs": false,
+   "bytes_git_blob": 73284,
+   "certified_sha256": "8943968eb083e30d2f649389485a2ba272e7027cc68ed4208a5a2669cb8567c1",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "run_sql_validation.sh",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "9f1c1fa01e9de1e4f5ed860ce87d60ec93b753f060173c8a5ba24f10c38cdca6",
+   "sha256_working_tree": "9f1c1fa01e9de1e4f5ed860ce87d60ec93b753f060173c8a5ba24f10c38cdca6",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2820,
+   "certified_sha256": "9f1c1fa01e9de1e4f5ed860ce87d60ec93b753f060173c8a5ba24f10c38cdca6",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "test_environmental_regulations.py",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "ce67f53992890a1d086fc7b4d210f0bcaf99d165d209a10a433efada74cc951c",
+   "sha256_working_tree": "ce67f53992890a1d086fc7b4d210f0bcaf99d165d209a10a433efada74cc951c",
+   "working_tree_differs": false,
+   "bytes_git_blob": 13976,
+   "certified_sha256": "ce67f53992890a1d086fc7b4d210f0bcaf99d165d209a10a433efada74cc951c",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "validate_environmental_regulations_s08.sql",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "59b1b18fafd7313e81aebdebb583c84b6829a028e6f97b7a49889ef34482c114",
+   "sha256_working_tree": "59b1b18fafd7313e81aebdebb583c84b6829a028e6f97b7a49889ef34482c114",
+   "working_tree_differs": false,
+   "bytes_git_blob": 5186,
+   "certified_sha256": "59b1b18fafd7313e81aebdebb583c84b6829a028e6f97b7a49889ef34482c114",
+   "working_tree_matches_certificate": true,
+   "git_blob_matches_certificate": true
+  },
+  {
+   "path": "../../database/schema/001_provenance.sql",
+   "sha256_working_tree": "813b567d603522cff52f2f52541477967e4123a6364009dae49749070f2e4a73",
+   "working_tree_matches_certificate": true
+  },
+  {
+   "path": "../../database/schema/049_policy_events.sql",
+   "sha256_working_tree": "e7cef859c4ab6f8c447afe3b161c57af76c6364e78f29ed8ae029a89b92000df",
+   "working_tree_matches_certificate": true
+  },
+  {
+   "path": "../../database/schema/053_vehicle_regulation_obligations.sql",
+   "sha256_working_tree": "09b3ba0d0a3dc99f624665a18618a60ca440d3512be770d2b029f5af68c8cb6a",
+   "working_tree_matches_certificate": true
+  }
+ ],
+ "raw_manifests": [
+  {
+   "path": "raw/SNAPSHOT_MANIFEST_20261201T171649Z.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "87ae8bcf55a0e6ade501736e9ccab30d9a13e1710dda5a2cb3d4a6e554c28a1f",
+   "sha256_working_tree": "87ae8bcf55a0e6ade501736e9ccab30d9a13e1710dda5a2cb3d4a6e554c28a1f",
+   "working_tree_differs": false,
+   "bytes_git_blob": 27678,
+   "working_tree_matches_certificate": true
+  },
+  {
+   "path": "raw/SNAPSHOT_MANIFEST_20261201T171929Z.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "949743b813b72850df333c0a1fec09eb800c9d32ee2ed87e0f284ae27e4a6ded",
+   "sha256_working_tree": "949743b813b72850df333c0a1fec09eb800c9d32ee2ed87e0f284ae27e4a6ded",
+   "working_tree_differs": false,
+   "bytes_git_blob": 533,
+   "working_tree_matches_certificate": true
+  }
+ ],
+ "raw_inventory_summary": {
+  "files": 74,
+  "status_ok": 74,
+  "tracked": 74,
+  "git_blob_matches_manifest": 74,
+  "working_tree_matches_manifest": 74,
+  "bytes": 22656820
+ },
+ "raw_inventory": [
+  {
+   "path": "raw/20261201T171649Z/eu_31970L0220.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "5394534d475ffeb1983cf203d0b5370b18127688b02d6bfde425d1178e6a64d9",
+   "sha256_working_tree": "5394534d475ffeb1983cf203d0b5370b18127688b02d6bfde425d1178e6a64d9",
+   "working_tree_differs": false,
+   "bytes_git_blob": 54733,
+   "manifest_sha256": "5394534d475ffeb1983cf203d0b5370b18127688b02d6bfde425d1178e6a64d9",
+   "manifest_bytes": 54733,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31988L0077.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "5f60aa73da7d505038235347639ec9a7df162d7920f28a317dac1580f41f451d",
+   "sha256_working_tree": "5f60aa73da7d505038235347639ec9a7df162d7920f28a317dac1580f41f451d",
+   "working_tree_differs": false,
+   "bytes_git_blob": 44513,
+   "manifest_sha256": "5f60aa73da7d505038235347639ec9a7df162d7920f28a317dac1580f41f451d",
+   "manifest_bytes": 44513,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31991L0441.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "78dea5a5c4c590368c1e7b7fdb6ff8a4927391a120cb4c3103f95eef83f3eb27",
+   "sha256_working_tree": "78dea5a5c4c590368c1e7b7fdb6ff8a4927391a120cb4c3103f95eef83f3eb27",
+   "working_tree_differs": false,
+   "bytes_git_blob": 213751,
+   "manifest_sha256": "78dea5a5c4c590368c1e7b7fdb6ff8a4927391a120cb4c3103f95eef83f3eb27",
+   "manifest_bytes": 213751,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31991L0542.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "be8c5cdd3df590ceef54bb4a08e16de0149fd5ba61d2127c08b027af8ee3c598",
+   "sha256_working_tree": "be8c5cdd3df590ceef54bb4a08e16de0149fd5ba61d2127c08b027af8ee3c598",
+   "working_tree_differs": false,
+   "bytes_git_blob": 123212,
+   "manifest_sha256": "be8c5cdd3df590ceef54bb4a08e16de0149fd5ba61d2127c08b027af8ee3c598",
+   "manifest_bytes": 123212,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31994L0012.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "8af728318425d382e89d12a8f017effedbd8449563c313d87f9d00c443e0ea01",
+   "sha256_working_tree": "8af728318425d382e89d12a8f017effedbd8449563c313d87f9d00c443e0ea01",
+   "working_tree_differs": false,
+   "bytes_git_blob": 29943,
+   "manifest_sha256": "8af728318425d382e89d12a8f017effedbd8449563c313d87f9d00c443e0ea01",
+   "manifest_bytes": 29943,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31997L0024.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "7e8f475504e7cd689cb075b9494bb2a5b5d0f60cb24d4947d0ae1dd25f957ef0",
+   "sha256_working_tree": "7e8f475504e7cd689cb075b9494bb2a5b5d0f60cb24d4947d0ae1dd25f957ef0",
+   "working_tree_differs": false,
+   "bytes_git_blob": 807431,
+   "manifest_sha256": "7e8f475504e7cd689cb075b9494bb2a5b5d0f60cb24d4947d0ae1dd25f957ef0",
+   "manifest_bytes": 807431,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31998L0069.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "5a02d698e57253311c12c28c3619e94bcf41245cd1ff9ff2638c2cc2f75977cf",
+   "sha256_working_tree": "5a02d698e57253311c12c28c3619e94bcf41245cd1ff9ff2638c2cc2f75977cf",
+   "working_tree_differs": false,
+   "bytes_git_blob": 179612,
+   "manifest_sha256": "5a02d698e57253311c12c28c3619e94bcf41245cd1ff9ff2638c2cc2f75977cf",
+   "manifest_bytes": 179612,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_31999L0096.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "3784299aefca041e4706c5699bf5ae06a8f1a13f0b0980c434e680a8a7a6ba01",
+   "sha256_working_tree": "3784299aefca041e4706c5699bf5ae06a8f1a13f0b0980c434e680a8a7a6ba01",
+   "working_tree_differs": false,
+   "bytes_git_blob": 303514,
+   "manifest_sha256": "3784299aefca041e4706c5699bf5ae06a8f1a13f0b0980c434e680a8a7a6ba01",
+   "manifest_bytes": 303514,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32005L0055.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b8ba0f023f911c42ef061a09c6c2c046f4bc11c14d08d1e2e412e7eb3a1cfccf",
+   "sha256_working_tree": "b8ba0f023f911c42ef061a09c6c2c046f4bc11c14d08d1e2e412e7eb3a1cfccf",
+   "working_tree_differs": false,
+   "bytes_git_blob": 16338266,
+   "manifest_sha256": "b8ba0f023f911c42ef061a09c6c2c046f4bc11c14d08d1e2e412e7eb3a1cfccf",
+   "manifest_bytes": 16338266,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32007R0715.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "d47a24d1b2194cb4aebd1a62085e39ec79d1e7dbffa8dc3d8db68c907cf568fd",
+   "sha256_working_tree": "d47a24d1b2194cb4aebd1a62085e39ec79d1e7dbffa8dc3d8db68c907cf568fd",
+   "working_tree_differs": false,
+   "bytes_git_blob": 236047,
+   "manifest_sha256": "d47a24d1b2194cb4aebd1a62085e39ec79d1e7dbffa8dc3d8db68c907cf568fd",
+   "manifest_bytes": 236047,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32009L0033.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "30fa7def6715a9054b50bd5e46cbf1af2063f2a8ac07696fa6829a6006cef333",
+   "sha256_working_tree": "30fa7def6715a9054b50bd5e46cbf1af2063f2a8ac07696fa6829a6006cef333",
+   "working_tree_differs": false,
+   "bytes_git_blob": 89475,
+   "manifest_sha256": "30fa7def6715a9054b50bd5e46cbf1af2063f2a8ac07696fa6829a6006cef333",
+   "manifest_bytes": 89475,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32009R0595.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "8ec1cbe4c3f3ba2bb8202b8548d7936593fceaf31cbd2566f2c3b7a73cd481c7",
+   "sha256_working_tree": "8ec1cbe4c3f3ba2bb8202b8548d7936593fceaf31cbd2566f2c3b7a73cd481c7",
+   "working_tree_differs": false,
+   "bytes_git_blob": 185309,
+   "manifest_sha256": "8ec1cbe4c3f3ba2bb8202b8548d7936593fceaf31cbd2566f2c3b7a73cd481c7",
+   "manifest_bytes": 185309,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32013R0168.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "1f5b00df338a63fa67cf27600424b89b4e74b463f257f36c2b17e1e494be726c",
+   "sha256_working_tree": "1f5b00df338a63fa67cf27600424b89b4e74b463f257f36c2b17e1e494be726c",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1053936,
+   "manifest_sha256": "1f5b00df338a63fa67cf27600424b89b4e74b463f257f36c2b17e1e494be726c",
+   "manifest_bytes": 1053936,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32019L1161.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "85da56f53ba5622f0a35c20a620c355af3ad18c4bb36dd6c17c4940f248b295d",
+   "sha256_working_tree": "85da56f53ba5622f0a35c20a620c355af3ad18c4bb36dd6c17c4940f248b295d",
+   "working_tree_differs": false,
+   "bytes_git_blob": 171169,
+   "manifest_sha256": "85da56f53ba5622f0a35c20a620c355af3ad18c4bb36dd6c17c4940f248b295d",
+   "manifest_bytes": 171169,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32024R1257.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "9892e680a8ffd988bb523e1f8c33831e80d64f3270367b5bd9cf181cb60a330f",
+   "sha256_working_tree": "9892e680a8ffd988bb523e1f8c33831e80d64f3270367b5bd9cf181cb60a330f",
+   "working_tree_differs": false,
+   "bytes_git_blob": 501416,
+   "manifest_sha256": "9892e680a8ffd988bb523e1f8c33831e80d64f3270367b5bd9cf181cb60a330f",
+   "manifest_bytes": 501416,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_32011D0833.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "04115f535b6dfb822e22a2443a3d8fc86e1639b91d4dac923c4d7509e13d01b9",
+   "sha256_working_tree": "04115f535b6dfb822e22a2443a3d8fc86e1639b91d4dac923c4d7509e13d01b9",
+   "working_tree_differs": false,
+   "bytes_git_blob": 50770,
+   "manifest_sha256": "04115f535b6dfb822e22a2443a3d8fc86e1639b91d4dac923c4d7509e13d01b9",
+   "manifest_bytes": 50770,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_sparql_dates.rq",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "4d2d9385d51ba0558c0b65bef4e88c22ee4c95e8f5f62b9adb1526a3a7fa1644",
+   "sha256_working_tree": "4d2d9385d51ba0558c0b65bef4e88c22ee4c95e8f5f62b9adb1526a3a7fa1644",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1217,
+   "manifest_sha256": "4d2d9385d51ba0558c0b65bef4e88c22ee4c95e8f5f62b9adb1526a3a7fa1644",
+   "manifest_bytes": 1217,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_sparql_dates.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "14cc7df01d64750ba86cfd9db4ec489be68bea02a76c41d6a44ec69ef2252b44",
+   "sha256_working_tree": "14cc7df01d64750ba86cfd9db4ec489be68bea02a76c41d6a44ec69ef2252b44",
+   "working_tree_differs": false,
+   "bytes_git_blob": 3062,
+   "manifest_sha256": "14cc7df01d64750ba86cfd9db4ec489be68bea02a76c41d6a44ec69ef2252b44",
+   "manifest_bytes": 3062,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_sparql_oj.rq",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "a5a7e003dab7c05bff3d9195e6915b5033e2efcfe4b638f4a40198f62d927217",
+   "sha256_working_tree": "a5a7e003dab7c05bff3d9195e6915b5033e2efcfe4b638f4a40198f62d927217",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1144,
+   "manifest_sha256": "a5a7e003dab7c05bff3d9195e6915b5033e2efcfe4b638f4a40198f62d927217",
+   "manifest_bytes": 1144,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_sparql_oj.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "73c765e50eb047dc42c4a6748b7194124f0ffd5f7f69dd6f5341251c44682561",
+   "sha256_working_tree": "73c765e50eb047dc42c4a6748b7194124f0ffd5f7f69dd6f5341251c44682561",
+   "working_tree_differs": false,
+   "bytes_git_blob": 590,
+   "manifest_sha256": "73c765e50eb047dc42c4a6748b7194124f0ffd5f7f69dd6f5341251c44682561",
+   "manifest_bytes": 590,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_sparql_relations.rq",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b896ccb8a56c9c6f96858a18b23594932d6bf6d3efa174b286efee2a56fda8c9",
+   "sha256_working_tree": "b896ccb8a56c9c6f96858a18b23594932d6bf6d3efa174b286efee2a56fda8c9",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1246,
+   "manifest_sha256": "b896ccb8a56c9c6f96858a18b23594932d6bf6d3efa174b286efee2a56fda8c9",
+   "manifest_bytes": 1246,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/eu_sparql_relations.csv",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "e41a7a5b84e9f1adfb878bb7f6bfb1894bfba7255751eb15f120b487f2fdf71e",
+   "sha256_working_tree": "e41a7a5b84e9f1adfb878bb7f6bfb1894bfba7255751eb15f120b487f2fdf71e",
+   "working_tree_differs": false,
+   "bytes_git_blob": 3061,
+   "manifest_sha256": "e41a7a5b84e9f1adfb878bb7f6bfb1894bfba7255751eb15f120b487f2fdf71e",
+   "manifest_bytes": 3061,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/terms_www_normattiva_it_staticPage_legal.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "509f484af1a0d3725556df42933e8af5eddc5bce920a488db9faaca56dd799e7",
+   "sha256_working_tree": "509f484af1a0d3725556df42933e8af5eddc5bce920a488db9faaca56dd799e7",
+   "working_tree_differs": false,
+   "bytes_git_blob": 33499,
+   "manifest_sha256": "509f484af1a0d3725556df42933e8af5eddc5bce920a488db9faaca56dd799e7",
+   "manifest_bytes": 33499,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/terms_www_normattiva_it_robots_txt.txt",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "5c4616a60d91b6a7730ca7a2932aaf26e4af5a3682c3fe03c8bb8e97a19c2ad1",
+   "sha256_working_tree": "5c4616a60d91b6a7730ca7a2932aaf26e4af5a3682c3fe03c8bb8e97a19c2ad1",
+   "working_tree_differs": false,
+   "bytes_git_blob": 234,
+   "manifest_sha256": "5c4616a60d91b6a7730ca7a2932aaf26e4af5a3682c3fe03c8bb8e97a19c2ad1",
+   "manifest_bytes": 234,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/terms_publications_europa_eu_robots_txt.txt",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "de63106ad6607ba0bf3e313c31871d96ccc7e949ee0e29fa0b1c85a450305a75",
+   "sha256_working_tree": "de63106ad6607ba0bf3e313c31871d96ccc7e949ee0e29fa0b1c85a450305a75",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1989,
+   "manifest_sha256": "de63106ad6607ba0bf3e313c31871d96ccc7e949ee0e29fa0b1c85a450305a75",
+   "manifest_bytes": 1989,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_act.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "936f3cd63df101fbe5f0162f2f8cb75c17ef03ed115860ec41ec9e048a5fd040",
+   "sha256_working_tree": "936f3cd63df101fbe5f0162f2f8cb75c17ef03ed115860ec41ec9e048a5fd040",
+   "working_tree_differs": false,
+   "bytes_git_blob": 76465,
+   "manifest_sha256": "936f3cd63df101fbe5f0162f2f8cb75c17ef03ed115860ec41ec9e048a5fd040",
+   "manifest_bytes": 76465,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "68830c67274a546d8eb62fa33bda85659c82ede3dfd3366a812a87e0e447e8f4",
+   "sha256_working_tree": "68830c67274a546d8eb62fa33bda85659c82ede3dfd3366a812a87e0e447e8f4",
+   "working_tree_differs": false,
+   "bytes_git_blob": 9006,
+   "manifest_sha256": "68830c67274a546d8eb62fa33bda85659c82ede3dfd3366a812a87e0e447e8f4",
+   "manifest_bytes": 9006,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v1_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "036b08f164a1ef7565ba9a09ef411ad2183c7ca413d3f34f5171eecc6650ca78",
+   "sha256_working_tree": "036b08f164a1ef7565ba9a09ef411ad2183c7ca413d3f34f5171eecc6650ca78",
+   "working_tree_differs": false,
+   "bytes_git_blob": 6089,
+   "manifest_sha256": "036b08f164a1ef7565ba9a09ef411ad2183c7ca413d3f34f5171eecc6650ca78",
+   "manifest_bytes": 6089,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v2.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "a0d39ea8daf2bb5617338f6991fa86b844f4f00e0bfafdac34eaf30ec36e3b22",
+   "sha256_working_tree": "a0d39ea8daf2bb5617338f6991fa86b844f4f00e0bfafdac34eaf30ec36e3b22",
+   "working_tree_differs": false,
+   "bytes_git_blob": 11685,
+   "manifest_sha256": "a0d39ea8daf2bb5617338f6991fa86b844f4f00e0bfafdac34eaf30ec36e3b22",
+   "manifest_bytes": 11685,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v2_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "9f7cc6b258435d6772b04e3933eec7a6d294325a4b4cae172cf6b8aad6d60981",
+   "sha256_working_tree": "9f7cc6b258435d6772b04e3933eec7a6d294325a4b4cae172cf6b8aad6d60981",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1845,
+   "manifest_sha256": "9f7cc6b258435d6772b04e3933eec7a6d294325a4b4cae172cf6b8aad6d60981",
+   "manifest_bytes": 1845,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v3.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "80cf12ef3aa21d34f3e0252d3e640da2640f52b9e94088efc591a86be1e08d08",
+   "sha256_working_tree": "80cf12ef3aa21d34f3e0252d3e640da2640f52b9e94088efc591a86be1e08d08",
+   "working_tree_differs": false,
+   "bytes_git_blob": 10884,
+   "manifest_sha256": "80cf12ef3aa21d34f3e0252d3e640da2640f52b9e94088efc591a86be1e08d08",
+   "manifest_bytes": 10884,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v3_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b9f97b708fb86b9bbbd43480ca43a65237608927ace77a7734f58dde20ace143",
+   "sha256_working_tree": "b9f97b708fb86b9bbbd43480ca43a65237608927ace77a7734f58dde20ace143",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1776,
+   "manifest_sha256": "b9f97b708fb86b9bbbd43480ca43a65237608927ace77a7734f58dde20ace143",
+   "manifest_bytes": 1776,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v4.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "0a44beb3cb4e21feca6d44b3b1c182fc0edf9bd0acf53d613de5a74b18c3012f",
+   "sha256_working_tree": "0a44beb3cb4e21feca6d44b3b1c182fc0edf9bd0acf53d613de5a74b18c3012f",
+   "working_tree_differs": false,
+   "bytes_git_blob": 11981,
+   "manifest_sha256": "0a44beb3cb4e21feca6d44b3b1c182fc0edf9bd0acf53d613de5a74b18c3012f",
+   "manifest_bytes": 11981,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v4_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "0116f4d2ca590804f661ffc783072866ac81232a123845e87e4bae37d03d305a",
+   "sha256_working_tree": "0116f4d2ca590804f661ffc783072866ac81232a123845e87e4bae37d03d305a",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2963,
+   "manifest_sha256": "0116f4d2ca590804f661ffc783072866ac81232a123845e87e4bae37d03d305a",
+   "manifest_bytes": 2963,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v5.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "e58a3cfb8eed27bfee2aa6f7c6c21cc2ac4ec0fb3d2ecb497b7231d96c8086fe",
+   "sha256_working_tree": "e58a3cfb8eed27bfee2aa6f7c6c21cc2ac4ec0fb3d2ecb497b7231d96c8086fe",
+   "working_tree_differs": false,
+   "bytes_git_blob": 11636,
+   "manifest_sha256": "e58a3cfb8eed27bfee2aa6f7c6c21cc2ac4ec0fb3d2ecb497b7231d96c8086fe",
+   "manifest_bytes": 11636,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2023_art1_s0_v5_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "d9c2276ddb6443e77df562daa8eb553cee4780401ff1e6ac43ccd1d90dc22c35",
+   "sha256_working_tree": "d9c2276ddb6443e77df562daa8eb553cee4780401ff1e6ac43ccd1d90dc22c35",
+   "working_tree_differs": false,
+   "bytes_git_blob": 1779,
+   "manifest_sha256": "d9c2276ddb6443e77df562daa8eb553cee4780401ff1e6ac43ccd1d90dc22c35",
+   "manifest_bytes": 1779,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_act.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "765fed3e21a58197f412420d5a8a515902ba8872ad687f2f16cc9414cf901437",
+   "sha256_working_tree": "765fed3e21a58197f412420d5a8a515902ba8872ad687f2f16cc9414cf901437",
+   "working_tree_differs": false,
+   "bytes_git_blob": 181733,
+   "manifest_sha256": "765fed3e21a58197f412420d5a8a515902ba8872ad687f2f16cc9414cf901437",
+   "manifest_bytes": 181733,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "9ba5a1369ca9b66951f563e077bcd8cceb66835e869349e0b3db8c39d58ebe99",
+   "sha256_working_tree": "9ba5a1369ca9b66951f563e077bcd8cceb66835e869349e0b3db8c39d58ebe99",
+   "working_tree_differs": false,
+   "bytes_git_blob": 14275,
+   "manifest_sha256": "9ba5a1369ca9b66951f563e077bcd8cceb66835e869349e0b3db8c39d58ebe99",
+   "manifest_bytes": 14275,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v1_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b94ea87d6cb93ada4b6f47bc93e0587bc8ebb69cfd068c5c2ad9d5bf7c0c35ab",
+   "sha256_working_tree": "b94ea87d6cb93ada4b6f47bc93e0587bc8ebb69cfd068c5c2ad9d5bf7c0c35ab",
+   "working_tree_differs": false,
+   "bytes_git_blob": 9610,
+   "manifest_sha256": "b94ea87d6cb93ada4b6f47bc93e0587bc8ebb69cfd068c5c2ad9d5bf7c0c35ab",
+   "manifest_bytes": 9610,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v2.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "f08b8ae62df9c6a71920b4927d0f3cdda4da383cf5ddd6a26f7928ed6dd17d0b",
+   "sha256_working_tree": "f08b8ae62df9c6a71920b4927d0f3cdda4da383cf5ddd6a26f7928ed6dd17d0b",
+   "working_tree_differs": false,
+   "bytes_git_blob": 46664,
+   "manifest_sha256": "f08b8ae62df9c6a71920b4927d0f3cdda4da383cf5ddd6a26f7928ed6dd17d0b",
+   "manifest_bytes": 46664,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v2_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "f5ce892fb7908bae85867190e42b8fae1702cdbbfabfc9d15adc960c5c5bcc9a",
+   "sha256_working_tree": "f5ce892fb7908bae85867190e42b8fae1702cdbbfabfc9d15adc960c5c5bcc9a",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2402,
+   "manifest_sha256": "f5ce892fb7908bae85867190e42b8fae1702cdbbfabfc9d15adc960c5c5bcc9a",
+   "manifest_bytes": 2402,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v3.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "3de5f4ed97c75181ce317c6d4638a2944f7ef94fca4f09fa1c2c6d0b5aad8704",
+   "sha256_working_tree": "3de5f4ed97c75181ce317c6d4638a2944f7ef94fca4f09fa1c2c6d0b5aad8704",
+   "working_tree_differs": false,
+   "bytes_git_blob": 46056,
+   "manifest_sha256": "3de5f4ed97c75181ce317c6d4638a2944f7ef94fca4f09fa1c2c6d0b5aad8704",
+   "manifest_bytes": 46056,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v3_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "f2adc875e063254a76e4043e83d73a9840e5c9983c86bef060d2e32c2c8a7d06",
+   "sha256_working_tree": "f2adc875e063254a76e4043e83d73a9840e5c9983c86bef060d2e32c2c8a7d06",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2088,
+   "manifest_sha256": "f2adc875e063254a76e4043e83d73a9840e5c9983c86bef060d2e32c2c8a7d06",
+   "manifest_bytes": 2088,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v4.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "f84c78d7e1d47a063f4cbb868c90fbcd5ef0232e1a2a7215434cafe463b57db6",
+   "sha256_working_tree": "f84c78d7e1d47a063f4cbb868c90fbcd5ef0232e1a2a7215434cafe463b57db6",
+   "working_tree_differs": false,
+   "bytes_git_blob": 49101,
+   "manifest_sha256": "f84c78d7e1d47a063f4cbb868c90fbcd5ef0232e1a2a7215434cafe463b57db6",
+   "manifest_bytes": 49101,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v4_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "592c4a644948ffe6e1abcc96dca215bc02e7e4ff08095a2c6d57ac1a0b814fe9",
+   "sha256_working_tree": "592c4a644948ffe6e1abcc96dca215bc02e7e4ff08095a2c6d57ac1a0b814fe9",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2008,
+   "manifest_sha256": "592c4a644948ffe6e1abcc96dca215bc02e7e4ff08095a2c6d57ac1a0b814fe9",
+   "manifest_bytes": 2008,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v5.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "d3b9627ee17c34e6eb2a06a8012ad4499c9ff77ca9ed8dffe0550e7388783a11",
+   "sha256_working_tree": "d3b9627ee17c34e6eb2a06a8012ad4499c9ff77ca9ed8dffe0550e7388783a11",
+   "working_tree_differs": false,
+   "bytes_git_blob": 50232,
+   "manifest_sha256": "d3b9627ee17c34e6eb2a06a8012ad4499c9ff77ca9ed8dffe0550e7388783a11",
+   "manifest_bytes": 50232,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v5_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "aace42161121cee539bf4c9e4f3509a467f833a3e42b4c6404870d24328df3e6",
+   "sha256_working_tree": "aace42161121cee539bf4c9e4f3509a467f833a3e42b4c6404870d24328df3e6",
+   "working_tree_differs": false,
+   "bytes_git_blob": 3263,
+   "manifest_sha256": "aace42161121cee539bf4c9e4f3509a467f833a3e42b4c6404870d24328df3e6",
+   "manifest_bytes": 3263,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v6.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "65e48f9cd3c1a7a6ed62a404d39b82a65e2e9e29870f24de5bac7ca82e977f17",
+   "sha256_working_tree": "65e48f9cd3c1a7a6ed62a404d39b82a65e2e9e29870f24de5bac7ca82e977f17",
+   "working_tree_differs": false,
+   "bytes_git_blob": 51243,
+   "manifest_sha256": "65e48f9cd3c1a7a6ed62a404d39b82a65e2e9e29870f24de5bac7ca82e977f17",
+   "manifest_bytes": 51243,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v6_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "ec853edb862dbd8e759c7bb8311f3001fe95fd9c5111d6f6fa2e6b23a32ada4b",
+   "sha256_working_tree": "ec853edb862dbd8e759c7bb8311f3001fe95fd9c5111d6f6fa2e6b23a32ada4b",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2116,
+   "manifest_sha256": "ec853edb862dbd8e759c7bb8311f3001fe95fd9c5111d6f6fa2e6b23a32ada4b",
+   "manifest_bytes": 2116,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v7.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "5e09d556b50d4075ddff8a68f4d36ccafcbd5e2f397e370d19dc9b80ba979cde",
+   "sha256_working_tree": "5e09d556b50d4075ddff8a68f4d36ccafcbd5e2f397e370d19dc9b80ba979cde",
+   "working_tree_differs": false,
+   "bytes_git_blob": 50809,
+   "manifest_sha256": "5e09d556b50d4075ddff8a68f4d36ccafcbd5e2f397e370d19dc9b80ba979cde",
+   "manifest_bytes": 50809,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_121_2021_art4_s0_v7_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "d8157cddab1ea92c2e4dcd33da5b4d528a9ae14ad9bf405cc2b31d2ce9c9191d",
+   "sha256_working_tree": "d8157cddab1ea92c2e4dcd33da5b4d528a9ae14ad9bf405cc2b31d2ce9c9191d",
+   "working_tree_differs": false,
+   "bytes_git_blob": 3270,
+   "manifest_sha256": "d8157cddab1ea92c2e4dcd33da5b4d528a9ae14ad9bf405cc2b31d2ce9c9191d",
+   "manifest_bytes": 3270,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_act.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b6a44dd0feac339d24aa3084517ad5320227cb8415a2a46b28a0e5e4e4c86492",
+   "sha256_working_tree": "b6a44dd0feac339d24aa3084517ad5320227cb8415a2a46b28a0e5e4e4c86492",
+   "working_tree_differs": false,
+   "bytes_git_blob": 529038,
+   "manifest_sha256": "b6a44dd0feac339d24aa3084517ad5320227cb8415a2a46b28a0e5e4e4c86492",
+   "manifest_bytes": 529038,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "d5bede9c12cb9643bd2635a25bf37c3fcdd3193d82d5edc9f9e072839741f0e3",
+   "sha256_working_tree": "d5bede9c12cb9643bd2635a25bf37c3fcdd3193d82d5edc9f9e072839741f0e3",
+   "working_tree_differs": false,
+   "bytes_git_blob": 116670,
+   "manifest_sha256": "d5bede9c12cb9643bd2635a25bf37c3fcdd3193d82d5edc9f9e072839741f0e3",
+   "manifest_bytes": 116670,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v1_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "c7dd6460556c48f1b289dc9cf98109db4159c4454921c0826f7d1b3a583b77f9",
+   "sha256_working_tree": "c7dd6460556c48f1b289dc9cf98109db4159c4454921c0826f7d1b3a583b77f9",
+   "working_tree_differs": false,
+   "bytes_git_blob": 171337,
+   "manifest_sha256": "c7dd6460556c48f1b289dc9cf98109db4159c4454921c0826f7d1b3a583b77f9",
+   "manifest_bytes": 171337,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v44.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "c3c764be18dc2c58a699bd76b8babfaa3f26e9865dc287fa5c149676e700e579",
+   "sha256_working_tree": "c3c764be18dc2c58a699bd76b8babfaa3f26e9865dc287fa5c149676e700e579",
+   "working_tree_differs": false,
+   "bytes_git_blob": 118319,
+   "manifest_sha256": "c3c764be18dc2c58a699bd76b8babfaa3f26e9865dc287fa5c149676e700e579",
+   "manifest_bytes": 118319,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v44_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "2e75e8a426350ecba2436b846e54add1aee05c0824788a2d069399befda3d850",
+   "sha256_working_tree": "2e75e8a426350ecba2436b846e54add1aee05c0824788a2d069399befda3d850",
+   "working_tree_differs": false,
+   "bytes_git_blob": 3018,
+   "manifest_sha256": "2e75e8a426350ecba2436b846e54add1aee05c0824788a2d069399befda3d850",
+   "manifest_bytes": 3018,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v45.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "3155b6841a238935062e917c79df5376c8d263362124d3d182f9ab7a4824375a",
+   "sha256_working_tree": "3155b6841a238935062e917c79df5376c8d263362124d3d182f9ab7a4824375a",
+   "working_tree_differs": false,
+   "bytes_git_blob": 118528,
+   "manifest_sha256": "3155b6841a238935062e917c79df5376c8d263362124d3d182f9ab7a4824375a",
+   "manifest_bytes": 118528,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v45_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "4f2da915be65adc96170e0d71c5213e0c1459fccd1c1d8732d6ee2c9303f3406",
+   "sha256_working_tree": "4f2da915be65adc96170e0d71c5213e0c1459fccd1c1d8732d6ee2c9303f3406",
+   "working_tree_differs": false,
+   "bytes_git_blob": 2982,
+   "manifest_sha256": "4f2da915be65adc96170e0d71c5213e0c1459fccd1c1d8732d6ee2c9303f3406",
+   "manifest_bytes": 2982,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v92.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "4b4848dc3f333dd3134f6d485604bd5bbf6ecf0f4e720287823c7138ddbaabd3",
+   "sha256_working_tree": "4b4848dc3f333dd3134f6d485604bd5bbf6ecf0f4e720287823c7138ddbaabd3",
+   "working_tree_differs": false,
+   "bytes_git_blob": 117634,
+   "manifest_sha256": "4b4848dc3f333dd3134f6d485604bd5bbf6ecf0f4e720287823c7138ddbaabd3",
+   "manifest_bytes": 117634,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_190_2014_art1_s3_v92_updates.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "46a6f0baf6beaaa4566a66aa5b2ea708e768ae0176d2f02c8a52a59aac686d62",
+   "sha256_working_tree": "46a6f0baf6beaaa4566a66aa5b2ea708e768ae0176d2f02c8a52a59aac686d62",
+   "working_tree_differs": false,
+   "bytes_git_blob": 6363,
+   "manifest_sha256": "46a6f0baf6beaaa4566a66aa5b2ea708e768ae0176d2f02c8a52a59aac686d62",
+   "manifest_bytes": 6363,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_act.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "da049193502f92e3cd1e577da361128b30604f43c2d9c1aa68ac560687998fe8",
+   "sha256_working_tree": "da049193502f92e3cd1e577da361128b30604f43c2d9c1aa68ac560687998fe8",
+   "working_tree_differs": false,
+   "bytes_git_blob": 121588,
+   "manifest_sha256": "da049193502f92e3cd1e577da361128b30604f43c2d9c1aa68ac560687998fe8",
+   "manifest_bytes": 121588,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_art1_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "40d6421684ba32ceaf56af86c96d874145b8d12cec810cf69ce83d73233e3d17",
+   "sha256_working_tree": "40d6421684ba32ceaf56af86c96d874145b8d12cec810cf69ce83d73233e3d17",
+   "working_tree_differs": false,
+   "bytes_git_blob": 56221,
+   "manifest_sha256": "40d6421684ba32ceaf56af86c96d874145b8d12cec810cf69ce83d73233e3d17",
+   "manifest_bytes": 56221,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_art2_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "9f4892b25c6010a00d3eb7f6bdbadf8129b4198229506f7a0429bcec52835621",
+   "sha256_working_tree": "9f4892b25c6010a00d3eb7f6bdbadf8129b4198229506f7a0429bcec52835621",
+   "working_tree_differs": false,
+   "bytes_git_blob": 8359,
+   "manifest_sha256": "9f4892b25c6010a00d3eb7f6bdbadf8129b4198229506f7a0429bcec52835621",
+   "manifest_bytes": 8359,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_art4_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "e3b7d0b52caedc3d768efbf6f3be0151ff11c485163963dce2d7fb5704b8cd78",
+   "sha256_working_tree": "e3b7d0b52caedc3d768efbf6f3be0151ff11c485163963dce2d7fb5704b8cd78",
+   "working_tree_differs": false,
+   "bytes_git_blob": 6813,
+   "manifest_sha256": "e3b7d0b52caedc3d768efbf6f3be0151ff11c485163963dce2d7fb5704b8cd78",
+   "manifest_bytes": 6813,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_art7_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "cb99a609cf988ef73890887eba7c00e7150fe1683f3f2e68839811aa147bb8dc",
+   "sha256_working_tree": "cb99a609cf988ef73890887eba7c00e7150fe1683f3f2e68839811aa147bb8dc",
+   "working_tree_differs": false,
+   "bytes_git_blob": 5428,
+   "manifest_sha256": "cb99a609cf988ef73890887eba7c00e7150fe1683f3f2e68839811aa147bb8dc",
+   "manifest_bytes": 5428,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_167_2026_act.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "aaabc49e812dd7bb039dab5c9e6be15f4fe1ca4d3e719064a68a3c1e70baabaf",
+   "sha256_working_tree": "aaabc49e812dd7bb039dab5c9e6be15f4fe1ca4d3e719064a68a3c1e70baabaf",
+   "working_tree_differs": false,
+   "bytes_git_blob": 67584,
+   "manifest_sha256": "aaabc49e812dd7bb039dab5c9e6be15f4fe1ca4d3e719064a68a3c1e70baabaf",
+   "manifest_bytes": 67584,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_167_2026_art1_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "cc488b5b1a3114a89987957a9708d722275432fb3692ddc8a8a87fdfdfe9a40c",
+   "sha256_working_tree": "cc488b5b1a3114a89987957a9708d722275432fb3692ddc8a8a87fdfdfe9a40c",
+   "working_tree_differs": false,
+   "bytes_git_blob": 6043,
+   "manifest_sha256": "cc488b5b1a3114a89987957a9708d722275432fb3692ddc8a8a87fdfdfe9a40c",
+   "manifest_bytes": 6043,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_210_2026_act.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "16ca83e641e483f7c622a75f18b744a32f547eb80d42a30d473ff0aacefb1c75",
+   "sha256_working_tree": "16ca83e641e483f7c622a75f18b744a32f547eb80d42a30d473ff0aacefb1c75",
+   "working_tree_differs": false,
+   "bytes_git_blob": 64892,
+   "manifest_sha256": "16ca83e641e483f7c622a75f18b744a32f547eb80d42a30d473ff0aacefb1c75",
+   "manifest_bytes": 64892,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_L_210_2026_art1_s0_v1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "b874ca66b7117540ec9d6ce6d8842fcc4b02f14b834c07c4019f73b0ca10881f",
+   "sha256_working_tree": "b874ca66b7117540ec9d6ce6d8842fcc4b02f14b834c07c4019f73b0ca10881f",
+   "working_tree_differs": false,
+   "bytes_git_blob": 4442,
+   "manifest_sha256": "b874ca66b7117540ec9d6ce6d8842fcc4b02f14b834c07c4019f73b0ca10881f",
+   "manifest_bytes": 4442,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_annex0.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "1a60116d3dc0fb9af8500fde7dbd718f0bade7dda9bff35aec6e8fa76755bbee",
+   "sha256_working_tree": "1a60116d3dc0fb9af8500fde7dbd718f0bade7dda9bff35aec6e8fa76755bbee",
+   "working_tree_differs": false,
+   "bytes_git_blob": 4087,
+   "manifest_sha256": "1a60116d3dc0fb9af8500fde7dbd718f0bade7dda9bff35aec6e8fa76755bbee",
+   "manifest_bytes": 4087,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_annex1.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "1c6a514c074b23d680d2cf0ad3ea9bc57e0cd555943779e3e26a40b5f6c3f7ab",
+   "sha256_working_tree": "1c6a514c074b23d680d2cf0ad3ea9bc57e0cd555943779e3e26a40b5f6c3f7ab",
+   "working_tree_differs": false,
+   "bytes_git_blob": 4072,
+   "manifest_sha256": "1c6a514c074b23d680d2cf0ad3ea9bc57e0cd555943779e3e26a40b5f6c3f7ab",
+   "manifest_bytes": 4072,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171649Z/it_DL_187_2021_annex2.html",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "929f2aa0f32c6817c9df053e80a4b26d2ba23962f98a75e18cba15ea7273442e",
+   "sha256_working_tree": "929f2aa0f32c6817c9df053e80a4b26d2ba23962f98a75e18cba15ea7273442e",
+   "working_tree_differs": false,
+   "bytes_git_blob": 3068,
+   "manifest_sha256": "929f2aa0f32c6817c9df053e80a4b26d2ba23962f98a75e18cba15ea7273442e",
+   "manifest_bytes": 3068,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171929Z/eu_32026R1214.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "81d2fd9e82c8a375c6155bce6d006e0066e408d85500188a1455c422f8345807",
+   "sha256_working_tree": "81d2fd9e82c8a375c6155bce6d006e0066e408d85500188a1455c422f8345807",
+   "working_tree_differs": false,
+   "bytes_git_blob": 14645,
+   "manifest_sha256": "81d2fd9e82c8a375c6155bce6d006e0066e408d85500188a1455c422f8345807",
+   "manifest_bytes": 14645,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  },
+  {
+   "path": "raw/20261201T171929Z/eu_32026R1216.xhtml",
+   "tracked_in_git": true,
+   "sha256_git_blob_head": "1fd98b4daaa42b43e39e7cd20a901e25f09834010f748f5012325eb20d1acfbe",
+   "sha256_working_tree": "1fd98b4daaa42b43e39e7cd20a901e25f09834010f748f5012325eb20d1acfbe",
+   "working_tree_differs": false,
+   "bytes_git_blob": 15571,
+   "manifest_sha256": "1fd98b4daaa42b43e39e7cd20a901e25f09834010f748f5012325eb20d1acfbe",
+   "manifest_bytes": 15571,
+   "status": "ok",
+   "git_blob_matches_manifest": true,
+   "working_tree_matches_manifest": true
+  }
+ ],
+ "table_profile": {
+  "events": {
+   "rows": 35,
+   "empty_cells_by_column": {
+    "announced_date": 35,
+    "effective_date": 14,
+    "effective_evidence_sha256": 14
+   },
+   "full_row_duplicates": 0,
+   "natural_key_duplicates": 0,
+   "by_type": {
+    "eu_act_adopted": 15,
+    "eu_amendment_checked": 2,
+    "it_act": 6,
+    "it_amending_act": 12
+   }
+  },
+  "obligations": {
+   "rows": 65,
+   "empty_cells_by_column": {
+    "emission_class": 13,
+    "application_date": 1,
+    "application_end_date": 57,
+    "min_share_pct": 59,
+    "act_repeal_date": 27,
+    "repeal_evidence_sha256": 27,
+    "wording_valid_from": 51,
+    "wording_valid_to": 59,
+    "condition_note": 25
+   },
+   "full_row_duplicates": 0,
+   "natural_key_duplicates": 0,
+   "by_jurisdiction": {
+    "EU": 51,
+    "IT": 14
+   },
+   "by_type": {
+    "CIRCULATION_BAN": 7,
+    "NEW_TYPE_APPROVAL_REFUSAL": 20,
+    "NEW_VEHICLE_FIRST_REGISTRATION_BAN": 1,
+    "NEW_VEHICLE_REGISTRATION_SALE_BAN": 23,
+    "PUBLIC_PROCUREMENT_CRITERIA": 1,
+    "PUBLIC_PROCUREMENT_MIN_SHARE": 8,
+    "REGIONAL_PLAN_LIMIT_REQUIRED": 3,
+    "REGIONAL_SEASONAL_LIMIT_PERMITTED": 2
+   },
+   "min_share_pct_zero": 0
+  },
+  "act_inventory": {
+   "rows": 85,
+   "empty_cells_by_column": {
+    "related_base_acts": 35,
+    "reason": 21
+   },
+   "full_row_duplicates": 0,
+   "natural_key_duplicates": 0,
+   "by_status": {
+    "EVENT_ONLY": 14,
+    "NOT_EXTRACTED": 50,
+    "OBLIGATIONS_EXTRACTED": 15,
+    "SETS_EXTRACTED_WORDING": 6
+   }
+  },
+  "certified_rows": {
+   "rows": 98,
+   "empty_cells_by_column": {},
+   "full_row_duplicates": 0,
+   "natural_key_duplicates": 0,
+   "ids_not_in_exports": [],
+   "loaded_obligations_not_certified": [
+    {
+     "obligation_id": "OBL_08468921e0fd85b783a6",
+     "act_code": "IT_DLGS_187_2021",
+     "period_code": "P1"
+    },
+    {
+     "obligation_id": "OBL_3d431be8f0b38cfc2fa3",
+     "act_code": "IT_DLGS_187_2021",
+     "period_code": "P2"
+    }
+   ]
+  }
+ },
+ "temporal_coverage": {
+  "requested_window": "1970-01-01..latest publication (2026-12-01 acquisition)",
+  "events_enacted_range": [
+   "1970-03-20",
+   "2026-11-19"
+  ],
+  "events_by_decade": {
+   "1970s": 1,
+   "1980s": 1,
+   "1990s": 6,
+   "2000s": 4,
+   "2010s": 5,
+   "2020s": 18
+  },
+  "obligation_application_range": [
+   "1992-07-01",
+   "2031-07-01"
+  ],
+  "obligations_by_application_decade": {
+   "1990s": 8,
+   "2000s": 21,
+   "2010s": 12,
+   "2020s": 21,
+   "2030s": 2
+  },
+  "obligations_null_application_date": 1,
+  "years_1970_2026_without_any_event": [
+   1971,
+   1972,
+   1973,
+   1974,
+   1975,
+   1976,
+   1977,
+   1978,
+   1979,
+   1980,
+   1981,
+   1982,
+   1983,
+   1984,
+   1985,
+   1986,
+   1988,
+   1989,
+   1990,
+   1992,
+   1993,
+   1995,
+   1996,
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2006,
+   2008,
+   2010,
+   2011,
+   2012,
+   2015,
+   2016,
+   2017,
+   2018,
+   2020
+  ],
+  "years_1970_1991_with_obligation_application": [],
+  "italian_events_before_2014": []
+ },
+ "inspections": {
+  "semantic_repeats": [
+   {
+    "content": {
+     "obligation_type": "NEW_TYPE_APPROVAL_REFUSAL",
+     "scope_code": "HD_CI_GAS",
+     "emission_class": "row B1",
+     "period_code": "ALL",
+     "application_date": "2005-10-01",
+     "application_end_date": "",
+     "min_share_pct": ""
+    },
+    "rows": [
+     "CELEX_31999L0096 art. 2(4) (CELEX_31999L0096)",
+     "CELEX_32005L0055 art. 2(5) (CELEX_32005L0055)"
+    ]
+   },
+   {
+    "content": {
+     "obligation_type": "NEW_VEHICLE_REGISTRATION_SALE_BAN",
+     "scope_code": "HD_CI_GAS",
+     "emission_class": "row B1",
+     "period_code": "ALL",
+     "application_date": "2006-10-01",
+     "application_end_date": "",
+     "min_share_pct": ""
+    },
+    "rows": [
+     "CELEX_31999L0096 art. 2(5) (CELEX_31999L0096)",
+     "CELEX_32005L0055 art. 2(6) (CELEX_32005L0055)"
+    ]
+   },
+   {
+    "content": {
+     "obligation_type": "NEW_TYPE_APPROVAL_REFUSAL",
+     "scope_code": "HD_CI_GAS",
+     "emission_class": "row B2",
+     "period_code": "ALL",
+     "application_date": "2008-10-01",
+     "application_end_date": "",
+     "min_share_pct": ""
+    },
+    "rows": [
+     "CELEX_31999L0096 art. 2(6) (CELEX_31999L0096)",
+     "CELEX_32005L0055 art. 2(7) (CELEX_32005L0055)"
+    ]
+   },
+   {
+    "content": {
+     "obligation_type": "NEW_VEHICLE_REGISTRATION_SALE_BAN",
+     "scope_code": "HD_CI_GAS",
+     "emission_class": "row B2",
+     "period_code": "ALL",
+     "application_date": "2009-10-01",
+     "application_end_date": "",
+     "min_share_pct": ""
+    },
+    "rows": [
+     "CELEX_31999L0096 art. 2(7) (CELEX_31999L0096)",
+     "CELEX_32005L0055 art. 2(8) (CELEX_32005L0055)"
+    ]
+   },
+   {
+    "content": {
+     "obligation_type": "CIRCULATION_BAN",
+     "scope_code": "BUS_M2_M3_PETROL_DIESEL",
+     "emission_class": "Euro 0",
+     "period_code": "ALL",
+     "application_date": "2019-01-01",
+     "application_end_date": "",
+     "min_share_pct": ""
+    },
+    "rows": [
+     "IT_L_190_2014 art. 1 c. 232 (IT_L_190_2014)",
+     "IT_L_190_2014 art. 1 c. 232 (IT_L_157_2019)"
+    ]
+   },
+   {
+    "content": {
+     "obligation_type": "REGIONAL_SEASONAL_LIMIT_PERMITTED",
+     "scope_code": "DIESEL_CARS_N1_N2_N3",
+     "emission_class": "Euro 5",
+     "period_code": "ALL",
+     "application_date": "2024-10-01",
+     "application_end_date": "",
+     "min_share_pct": ""
+    },
+    "rows": [
+     "IT_DL_121_2023 art. 1 c. 2 first sentence (IT_DL_121_2023)",
+     "IT_DL_121_2023 art. 1 c. 2 first sentence (IT_L_105_2025)"
+    ]
+   }
+  ],
+  "conflicting_vintages": [
+   {
+    "key": {
+     "act_code": "IT_DL_121_2021",
+     "provision": "art. 4 c. 3-bis",
+     "obligation_type": "CIRCULATION_BAN",
+     "scope_code": "TPL_BUS_M2_M3_PETROL_DIESEL",
+     "emission_class": "Euro 2",
+     "period_code": "ALL"
+    },
+    "wordings": [
+     {
+      "event_code": "IT_L_156_2021",
+      "public_known_date": "2021-11-09",
+      "wording_valid_from": "2021-11-10",
+      "wording_valid_to": "2022-12-29",
+      "application_date": "2023-01-01"
+     },
+     {
+      "event_code": "IT_DL_198_2022",
+      "public_known_date": "2022-12-29",
+      "wording_valid_from": "2022-12-30",
+      "wording_valid_to": "2023-12-30",
+      "application_date": "2024-01-01"
+     },
+     {
+      "event_code": "IT_DL_215_2023",
+      "public_known_date": "2023-12-30",
+      "wording_valid_from": "2023-12-31",
+      "wording_valid_to": "",
+      "application_date": "2024-01-31"
+     }
+    ]
+   },
+   {
+    "key": {
+     "act_code": "IT_DL_121_2023",
+     "provision": "art. 1 c. 2 fourth sentence",
+     "obligation_type": "REGIONAL_PLAN_LIMIT_REQUIRED",
+     "scope_code": "DIESEL_CARS_N1_N2_N3",
+     "emission_class": "Euro 5",
+     "period_code": "ALL"
+    },
+    "wordings": [
+     {
+      "event_code": "IT_DL_121_2023",
+      "public_known_date": "2023-09-12",
+      "wording_valid_from": "2023-09-13",
+      "wording_valid_to": "2025-07-19",
+      "application_date": "2025-10-01"
+     },
+     {
+      "event_code": "IT_L_105_2025",
+      "public_known_date": "2025-07-19",
+      "wording_valid_from": "2025-07-20",
+      "wording_valid_to": "2026-09-28",
+      "application_date": "2026-10-01"
+     },
+     {
+      "event_code": "IT_DL_167_2026",
+      "public_known_date": "2026-09-28",
+      "wording_valid_from": "2026-09-29",
+      "wording_valid_to": "",
+      "application_date": "2027-10-01"
+     }
+    ]
+   }
+  ],
+  "same_value_rewordings": [
+   {
+    "key": {
+     "act_code": "IT_L_190_2014",
+     "provision": "art. 1 c. 232",
+     "obligation_type": "CIRCULATION_BAN",
+     "scope_code": "BUS_M2_M3_PETROL_DIESEL",
+     "emission_class": "Euro 0",
+     "period_code": "ALL"
+    },
+    "event_codes": [
+     "IT_L_190_2014",
+     "IT_L_157_2019"
+    ]
+   },
+   {
+    "key": {
+     "act_code": "IT_DL_121_2023",
+     "provision": "art. 1 c. 2 first sentence",
+     "obligation_type": "REGIONAL_SEASONAL_LIMIT_PERMITTED",
+     "scope_code": "DIESEL_CARS_N1_N2_N3",
+     "emission_class": "Euro 5",
+     "period_code": "ALL"
+    },
+    "event_codes": [
+     "IT_DL_121_2023",
+     "IT_L_105_2025"
+    ]
+   }
+  ],
+  "arithmetic_counts": {
+   "wording_chain_pairs": 6,
+   "wording_chain_pairs_ok": 6,
+   "obligations": 65,
+   "known_not_before_setting_publication_ok": 65,
+   "end_not_before_start_ok": 65,
+   "repeal_has_evidence_ok": 65,
+   "share_in_0_100_ok": 65,
+   "events_publication_after_enactment_ok": 35
+  },
+  "arithmetic_failures": [
+   [
+    "applies_on_or_after_act_repeal",
+    "OBL_ade43928575fac9df1ac"
+   ],
+   [
+    "applies_on_or_after_act_repeal",
+    "OBL_0b5c18daa3625f2c7fef"
+   ]
+  ]
+ },
+ "ledger_status": {
+  "ENV-001": "Open; rows flagged `NON_AUTHENTIC_CONSOLIDATED_TEXT`",
+  "ENV-002": "Open; both decree rows excluded from certification",
+  "ENV-003": "Resolved: repealing text used. Raw metadata unchanged. Cellar was not used for any repeal date",
+  "ENV-004": "Open limitation. Where Cellar lists several entry-into-force dates, the earliest is used",
+  "ENV-005": "Retained. Do not read the 2005 row as new information or a second policy shock",
+  "ENV-006": "Retained as written; exemption procedures not encoded",
+  "ENV-007": "Open; see `processed/act_inventory.csv`",
+  "ENV-008": "Open limitation: a row's quote shows the wording that introduced its values, not every later wording in its interval",
+  "ENV-009": "Open; **completeness is not claimed for any period**",
+  "ENV-010": "Resolved"
+ },
+ "open_discrepancies": [
+  "ENV-001",
+  "ENV-002",
+  "ENV-004",
+  "ENV-007",
+  "ENV-008",
+  "ENV-009"
+ ],
+ "gaps": {
+  "ENV-001": {
+   "italian_obligation_rows_non_authentic": 14,
+   "italian_events": 18
+  },
+  "ENV-002": {
+   "rows_with_null_share": 2,
+   "annex_snapshots_graphic_only": 3,
+   "first_period_null_application_date": 1
+  },
+  "ENV-004": {
+   "eu_events_effective_from_cellar_only": 8
+  },
+  "ENV-007": {
+   "cellar_related_not_extracted": 50,
+   "celex_documents": [
+    "CELEX_31974L0290",
+    "CELEX_31977L0102",
+    "CELEX_31978L0665",
+    "CELEX_31983L0351",
+    "CELEX_31988L0076",
+    "CELEX_31988L0436",
+    "CELEX_31989L0458",
+    "CELEX_31989L0491",
+    "CELEX_31993L0059",
+    "CELEX_31996L0001",
+    "CELEX_31996L0044",
+    "CELEX_31996L0069",
+    "CELEX_31998L0077",
+    "CELEX_31999L0102",
+    "CELEX_32001L0001",
+    "CELEX_32001L0027",
+    "CELEX_32001L0100",
+    "CELEX_32002L0051",
+    "CELEX_32002L0080",
+    "CELEX_32003L0076",
+    "CELEX_32003L0077",
+    "CELEX_32005L0030",
+    "CELEX_32005L0078",
+    "CELEX_32006L0027",
+    "CELEX_32006L0051",
+    "CELEX_32006L0072",
+    "CELEX_32006L0096",
+    "CELEX_32007L0046",
+    "CELEX_32008L0074",
+    "CELEX_32008R0692",
+    "CELEX_32009L0108",
+    "CELEX_32011R0566",
+    "CELEX_32011R0582",
+    "CELEX_32012R0459",
+    "CELEX_32013L0060",
+    "CELEX_32014R0133",
+    "CELEX_32014R0134",
+    "CELEX_32018R0858",
+    "CELEX_32019R0129",
+    "CELEX_32019R1242",
+    "CELEX_32020R1694",
+    "CELEX_32024D1254",
+    "CELEX_32024R1252",
+    "CELEX_32024R1689",
+    "CELEX_32024R2838",
+    "CELEX_32024R2847",
+    "CELEX_32026R1738"
+   ],
+   "treaty_or_accession_codes": [
+    "CELEX_11972BN01/10/PT1A16",
+    "CELEX_11994NN01/11/C1",
+    "CELEX_12003TN02/01/A"
+   ],
+   "by_related_base_act": {
+    "31970L0220": 20,
+    "31988L0077": 4,
+    "31997L0024": 7,
+    "32005L0055": 3,
+    "32007R0715": 5,
+    "32009L0033": 1,
+    "32009R0595": 5,
+    "32013R0168": 8
+   }
+  },
+  "ENV-008": {
+   "law_190_2014_versions_acquired": [
+    1,
+    44,
+    45,
+    92
+   ],
+   "law_190_2014_versions_not_acquired": 88
+  },
+  "ENV-009": {
+   "eu_base_acts_event_only": [
+    "CELEX_31970L0220",
+    "CELEX_31988L0077",
+    "CELEX_31997L0024",
+    "CELEX_32013R0168",
+    "CELEX_32026R1214",
+    "CELEX_32026R1216"
+   ],
+   "earliest_obligation_application": "1992-07-01",
+   "italian_events_before_2014": 0
+  }
+ },
+ "documentation": {
+  "certificate_mentions_missing_reverification_note": true
+ }
+}

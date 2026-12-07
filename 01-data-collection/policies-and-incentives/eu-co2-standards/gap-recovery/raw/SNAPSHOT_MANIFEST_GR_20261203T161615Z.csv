@@ -1,0 +1,7 @@
+snapshot_file,source_url,kind,linked_from,retrieved_at_utc,sha256,bytes,content_type,status,http_status
+20261203T161615Z/eu_52017PC0676.choices.html,http://publications.europa.eu/resource/celex/52017PC0676,com_proposal_text,,2026-12-03T16:16:15Z,44fd063ed74a14dbbae7b09eae186b45ddcadd92a94d503e6e13443d9aa05938,1193,application/xhtml+xml,ok,300
+,http://publications.europa.eu/resource/cellar/8fba8f98-c560-11e7-9b01-01aa75ed71a1.0001.03/DOC_1,com_proposal_text,eu_52017PC0676.choices.html,2026-12-03T16:16:16Z,,,,failed: HTTP Error 406: ,406
+,http://publications.europa.eu/resource/cellar/8fba8f98-c560-11e7-9b01-01aa75ed71a1.0001.03/DOC_3,com_proposal_text,eu_52017PC0676.choices.html,2026-12-03T16:16:18Z,,,,failed: HTTP Error 406: ,406
+20261203T161615Z/eu_52021PC0556.choices.html,http://publications.europa.eu/resource/celex/52021PC0556,com_proposal_text,,2026-12-03T16:16:19Z,c47083c135008a9585b7f2a159dd6cedb167923d95f11c6ed4897e8b9c71a65b,1329,application/xhtml+xml,ok,300
+,http://publications.europa.eu/resource/cellar/870b365e-eecc-11eb-a71c-01aa75ed71a1.0001.03/DOC_1,com_proposal_text,eu_52021PC0556.choices.html,2026-12-03T16:16:20Z,,,,failed: HTTP Error 406: ,406
+,http://publications.europa.eu/resource/cellar/870b365e-eecc-11eb-a71c-01aa75ed71a1.0001.03/DOC_2,com_proposal_text,eu_52021PC0556.choices.html,2026-12-03T16:16:21Z,,,,failed: HTTP Error 406: ,406

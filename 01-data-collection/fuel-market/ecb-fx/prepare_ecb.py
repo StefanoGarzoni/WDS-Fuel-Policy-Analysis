@@ -23,6 +23,8 @@ OUT = HERE / "processed"
 SOURCE_ID = "FUEL_MARKET__ECB_FX"
 SOURCE_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
 START_BOUND = date(1970, 1, 1)
+FROZEN_SNAPSHOT_DATE = date(2026, 11, 22)
+FROZEN_SNAPSHOT_SHA256 = "e9eb14dc6b891d182675809374bcc34f2afb3418d1142a3e05fa0bd13637804e"
 RATE_QUANT = Decimal("0.0000000001")
 INVERSE_QUANT = Decimal("0.00000000000001")
 FIELDS = ["source_id", "source_snapshot_sha256", "quote_date",
@@ -31,9 +33,13 @@ FIELDS = ["source_id", "source_snapshot_sha256", "quote_date",
 
 def parse_zip(original: bytes, *, today: date | None = None) -> tuple[list[tuple], dict]:
     """Read one official CSV inside ZIP; reject ambiguity/invalid USD rate."""
-    today = today or date.today()
     if len(original) > 12_000_000 or not original:
         raise ValueError("ECB original ZIP invalid size")
+    digest = hashlib.sha256(original).hexdigest()
+    # The certified immutable vintage must replay against acquisition day.
+    # Unrecognized inputs retain the current-day freshness guard.
+    if today is None:
+        today = FROZEN_SNAPSHOT_DATE if digest == FROZEN_SNAPSHOT_SHA256 else date.today()
     with zipfile.ZipFile(io.BytesIO(original)) as zipf:
         members = [m for m in zipf.infolist() if m.filename.lower().endswith(".csv") and not m.is_dir()]
         if len(members) != 1:
@@ -95,7 +101,6 @@ def parse_zip(original: bytes, *, today: date | None = None) -> tuple[list[tuple
         raise ValueError("ECB historical start does not match documented Euro-era coverage")
     if (today - parsed[-1][0]).days > 10:
         raise ValueError("ECB original snapshot stale relative to download date")
-    digest = hashlib.sha256(original).hexdigest()
     records = [(SOURCE_ID, digest, d.isoformat(), "EUR", "USD",
                 format(a, ".10f"), format(b, ".14f")) for d, a, b in parsed]
     summary = {

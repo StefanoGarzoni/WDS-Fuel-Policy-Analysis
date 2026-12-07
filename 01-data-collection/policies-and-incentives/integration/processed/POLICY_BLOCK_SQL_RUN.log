@@ -1,0 +1,238 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== canonical migrations: 68 files
+=== migrations applied in order
+=== loader pass 1
+--- ev-incentives/load_ev_incentives_sqlserver.sql
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- ecobonus-bookings/load_ecobonus_bookings_sqlserver.sql
+inserted=79
+reconciled=79
+--- environmental-regulations/load_environmental_regulations_sqlserver.sql
+LOADED events=35 obligations=65
+--- local-emission-zones/load_local_emission_zones_sqlserver.sql
+access_restrictions inserted=67
+access_restrictions reconciled=67
+access_restriction_conditions inserted=23
+access_restriction_conditions reconciled=23
+access_restriction_zone_municipalities inserted=560
+access_restriction_zone_municipalities reconciled=560
+--- ev-tax-benefits/load_ev_tax_benefits_sqlserver.sql
+wds.policy_benefits inserted=22
+wds.policy_benefits reconciled=22
+wds.policy_events inserted=12
+wds.policy_events reconciled=12
+--- eu-co2-standards/load_eu_co2_standards_sqlserver.sql
+LOADED events=23 targets=27
+--- afir-charging-mandates/load_afir_charging_mandates_sqlserver.sql
+LOADED events=17 obligations=87
+--- charging-grants/load_charging_grants_sqlserver.sql
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+--- ev-incentives/gap-recovery/load_gap_recovery_sqlserver.sql
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 4 rows
+reconciled wds.incentive_grant_terms: 18 rows
+reconciled wds.incentive_funding: 9 rows
+--- ecobonus-bookings/gap-recovery/load_gap_recovery_sqlserver.sql
+inserted=34
+reconciled=34
+--- environmental-regulations/gap-recovery/load_gap_recovery_sqlserver.sql
+LOADED snapshots=17 events=14 obligations=33
+--- local-emission-zones/gap-recovery/load_gap_recovery_sqlserver.sql
+access_restrictions inserted=19
+access_restrictions reconciled=19
+access_restriction_conditions inserted=6
+access_restriction_conditions reconciled=6
+--- ev-tax-benefits/gap-recovery/load_gap_recovery_sqlserver.sql
+wds.policy_benefits inserted=2
+wds.policy_benefits reconciled=2
+wds.policy_events inserted=2
+wds.policy_events reconciled=2
+--- eu-co2-standards/gap-recovery/load_gap_recovery_sqlserver.sql
+LOADED gap recovery events=10 targets=28 snapshots=12
+--- afir-charging-mandates/gap-recovery/load_gap_recovery_sqlserver.sql
+LOADED gap-recovery events=1 obligations=4
+--- charging-grants/gap-recovery/load_gap_recovery_sqlserver.sql
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 2 rows
+reconciled wds.incentive_grant_terms: 1 rows
+reconciled wds.incentive_funding: 57 rows
+reconciled wds.incentive_application_windows: 1 rows
+=== loader pass 2
+--- ev-incentives/load_ev_incentives_sqlserver.sql
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- ecobonus-bookings/load_ecobonus_bookings_sqlserver.sql
+inserted=0
+reconciled=79
+--- environmental-regulations/load_environmental_regulations_sqlserver.sql
+LOADED events=35 obligations=65
+--- local-emission-zones/load_local_emission_zones_sqlserver.sql
+access_restrictions inserted=0
+access_restrictions reconciled=67
+access_restriction_conditions inserted=0
+access_restriction_conditions reconciled=23
+access_restriction_zone_municipalities inserted=0
+access_restriction_zone_municipalities reconciled=560
+--- ev-tax-benefits/load_ev_tax_benefits_sqlserver.sql
+wds.policy_benefits inserted=0
+wds.policy_benefits reconciled=22
+wds.policy_events inserted=0
+wds.policy_events reconciled=12
+--- eu-co2-standards/load_eu_co2_standards_sqlserver.sql
+LOADED events=23 targets=27
+--- afir-charging-mandates/load_afir_charging_mandates_sqlserver.sql
+LOADED events=17 obligations=87
+--- charging-grants/load_charging_grants_sqlserver.sql
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+--- ev-incentives/gap-recovery/load_gap_recovery_sqlserver.sql
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 4 rows
+reconciled wds.incentive_grant_terms: 18 rows
+reconciled wds.incentive_funding: 9 rows
+--- ecobonus-bookings/gap-recovery/load_gap_recovery_sqlserver.sql
+inserted=0
+reconciled=34
+--- environmental-regulations/gap-recovery/load_gap_recovery_sqlserver.sql
+LOADED snapshots=17 events=14 obligations=33
+--- local-emission-zones/gap-recovery/load_gap_recovery_sqlserver.sql
+access_restrictions inserted=0
+access_restrictions reconciled=19
+access_restriction_conditions inserted=0
+access_restriction_conditions reconciled=6
+--- ev-tax-benefits/gap-recovery/load_gap_recovery_sqlserver.sql
+wds.policy_benefits inserted=0
+wds.policy_benefits reconciled=2
+wds.policy_events inserted=0
+wds.policy_events reconciled=2
+--- eu-co2-standards/gap-recovery/load_gap_recovery_sqlserver.sql
+LOADED gap recovery events=10 targets=28 snapshots=12
+--- afir-charging-mandates/gap-recovery/load_gap_recovery_sqlserver.sql
+LOADED gap-recovery events=1 obligations=4
+--- charging-grants/gap-recovery/load_gap_recovery_sqlserver.sql
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 2 rows
+reconciled wds.incentive_grant_terms: 1 rows
+reconciled wds.incentive_funding: 57 rows
+reconciled wds.incentive_application_windows: 1 rows
+=== census after pass 1 (table, source_id, rows)
+tbl source_id n
+--- --------- -
+access_restriction_conditions POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES 23
+access_restriction_conditions POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY 6
+access_restriction_zone_municipalities POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES 560
+access_restrictions POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES 67
+access_restrictions POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY 19
+charging_obligations POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 87
+charging_obligations POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY 4
+data_sources POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 1
+data_sources POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY 1
+data_sources POLICIES_AND_INCENTIVES__CHARGING_GRANTS 1
+data_sources POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 1
+data_sources POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS 1
+data_sources POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 1
+data_sources POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY 1
+data_sources POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS 1
+data_sources POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY 1
+data_sources POLICIES_AND_INCENTIVES__EV_INCENTIVES 1
+data_sources POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY 1
+data_sources POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS 1
+data_sources POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY 1
+data_sources POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES 1
+data_sources POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY 1
+fleet_co2_targets POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS 27
+fleet_co2_targets POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY 28
+incentive_application_windows POLICIES_AND_INCENTIVES__CHARGING_GRANTS 16
+incentive_application_windows POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 1
+incentive_funding POLICIES_AND_INCENTIVES__CHARGING_GRANTS 49
+incentive_funding POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 57
+incentive_funding POLICIES_AND_INCENTIVES__EV_INCENTIVES 110
+incentive_funding POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY 9
+incentive_grant_terms POLICIES_AND_INCENTIVES__CHARGING_GRANTS 19
+incentive_grant_terms POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 1
+incentive_grant_terms POLICIES_AND_INCENTIVES__EV_INCENTIVES 171
+incentive_grant_terms POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY 18
+incentive_programs POLICIES_AND_INCENTIVES__CHARGING_GRANTS 4
+incentive_programs POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 1
+incentive_programs POLICIES_AND_INCENTIVES__EV_INCENTIVES 1
+incentive_programs POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY 1
+incentive_utilization POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS 79
+incentive_utilization_reported POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS 34
+policy_benefits POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS 22
+policy_benefits POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY 2
+policy_events POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+policy_events POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY 1
+policy_events POLICIES_AND_INCENTIVES__CHARGING_GRANTS 63
+policy_events POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 2
+policy_events POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 35
+policy_events POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY 14
+policy_events POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS 23
+policy_events POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY 10
+policy_events POLICIES_AND_INCENTIVES__EV_INCENTIVES 28
+policy_events POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY 4
+policy_events POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS 12
+policy_events POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY 2
+source_snapshots POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 23
+source_snapshots POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY 1
+source_snapshots POLICIES_AND_INCENTIVES__CHARGING_GRANTS 68
+source_snapshots POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY 2
+source_snapshots POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS 6
+source_snapshots POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 43
+source_snapshots POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY 17
+source_snapshots POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS 24
+source_snapshots POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY 12
+source_snapshots POLICIES_AND_INCENTIVES__EV_INCENTIVES 29
+source_snapshots POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY 5
+source_snapshots POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS 25
+source_snapshots POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY 4
+source_snapshots POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES 7
+source_snapshots POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY 2
+vehicle_regulation_obligations POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 65
+vehicle_regulation_obligations POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY 33
+PASS: second pass changed no count
+=== validators: failing checks must equal the allowed set
+PASS ecobonus-bookings/validate_ecobonus_bookings_s08.sql rc=0 pass_rows=14 allowed_failures=-
+PASS local-emission-zones/validate_local_emission_zones_s08.sql rc=0 pass_rows=25 allowed_failures=-
+PASS ev-tax-benefits/validate_ev_tax_benefits_s08.sql rc=0 pass_rows=26 allowed_failures=-
+PASS charging-grants/validate_charging_grants_s08.sql rc=0 pass_rows=0 allowed_failures=-
+PASS ev-incentives/validate_ev_incentives_s08.sql rc=1 pass_rows=18 allowed_failures=known_before_first_publication
+PASS environmental-regulations/validate_environmental_regulations_s08.sql rc=1 pass_rows=18 allowed_failures=no_obligation_attached_to_another_source,nothing_known_before_first_publication,shared_policy_events_sources_isolated
+PASS afir-charging-mandates/validate_afir_charging_mandates_s08.sql rc=1 pass_rows=25 allowed_failures=no_obligation_attached_to_another_source
+PASS eu-co2-standards/validate_eu_co2_standards_s08.sql rc=1 pass_rows=27 allowed_failures=no_target_attached_to_another_source_event
+PASS ev-incentives/gap-recovery/validate_ev_incentives_s08_source_filtered.sql rc=0 pass_rows=19 allowed_failures=-
+PASS environmental-regulations/gap-recovery/validate_environmental_regulations_s08_source_filtered.sql rc=0 pass_rows=21 allowed_failures=-
+PASS afir-charging-mandates/gap-recovery/validate_afir_charging_mandates_s08_source_filtered.sql rc=0 pass_rows=26 allowed_failures=-
+PASS ev-incentives/gap-recovery/validate_gap_recovery.sql rc=0 pass_rows=22 allowed_failures=-
+PASS ecobonus-bookings/gap-recovery/validate_gap_recovery_s08.sql rc=0 pass_rows=17 allowed_failures=-
+PASS environmental-regulations/gap-recovery/validate_gap_recovery.sql rc=1 pass_rows=15 allowed_failures=v1_and_ev_incentives_counts_unchanged
+PASS local-emission-zones/gap-recovery/validate_gap_recovery.sql rc=0 pass_rows=22 allowed_failures=-
+PASS ev-tax-benefits/gap-recovery/validate_gap_recovery.sql rc=0 pass_rows=22 allowed_failures=-
+PASS eu-co2-standards/gap-recovery/validate_gap_recovery.sql rc=0 pass_rows=27 allowed_failures=-
+PASS afir-charging-mandates/gap-recovery/validate_gap_recovery.sql rc=1 pass_rows=15 allowed_failures=v1_and_other_sources_counts_unchanged
+PASS charging-grants/gap-recovery/validate_gap_recovery.sql rc=0 pass_rows=0 allowed_failures=-
+=== negative check: an altered gap-recovery value must make its loader fail and roll back
+
+(1 rows affected)
+PASS: loader rejected the altered row
+=== constraints
+untrusted_fk untrusted_check wds_tables
+------------ --------------- ----------
+0 0 64
+ALL CHECKS PASSED

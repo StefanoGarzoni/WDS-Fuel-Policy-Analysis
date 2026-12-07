@@ -1,0 +1,91 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 052_incentive_utilization
+--- 068_incentive_utilization_reported
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ecobonus_bookings_sqlserver
+inserted=79
+reconciled=79
+--- load_gap_recovery_sqlserver
+inserted=34
+reconciled=34
+=== pass 2: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 052_incentive_utilization
+--- 068_incentive_utilization_reported
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ecobonus_bookings_sqlserver
+inserted=0
+reconciled=79
+--- load_gap_recovery_sqlserver
+inserted=0
+reconciled=34
+=== v1 S08 regression (unchanged script)
+retrofit_bound_eur=3858400.00 allocation_2026_eur=4000000.00
+check_name actual expected result
+---------- ------ -------- ------
+rows 79 79 PASS
+rows_with_snapshot 79 79 PASS
+headline_total 19567 19567 PASS
+region_total_active 9314 9314 PASS
+region_total_all 19567 19567 PASS
+region_total_completed 10253 10253 PASS
+vehicle_group_total 19567 19567 PASS
+vehicle_subcategory_total 19567 19567 PASS
+retrofit_fuel_total 9637 9637 PASS
+certified_rows 74 74 PASS
+known_before_retrieval 0 0 PASS
+known_after_last_retrieval 79 79 PASS
+program_join_keeps_grain 79 79 PASS
+retrofit_bound_within_allocation 1 1 PASS
+=== gap-recovery S08 checks
+check_name actual expected result
+---------- ------ -------- ------
+rows 34.0000 34.0000 PASS
+rows_r1 25.0000 25.0000 PASS
+rows_r2 9.0000 9.0000 PASS
+rows_with_snapshot 34.0000 34.0000 PASS
+rows_with_reference_date 9.0000 9.0000 PASS
+v1_rows_unchanged 79.0000 79.0000 PASS
+p1_not_registered .0000 .0000 PASS
+no_funding_rows_from_bookings .0000 .0000 PASS
+retrofit_bookings_parts .0000 .0000 PASS
+retrofit_value_parts .0000 .0000 PASS
+retrofit_value_equals_count_x_grant 2.0000 2.0000 PASS
+program_join_keeps_grain 34.0000 34.0000 PASS
+known_before_r1_day_end .0000 .0000 PASS
+known_after_r1_day 25.0000 25.0000 PASS
+known_after_r2_day 34.0000 34.0000 PASS
+reference_not_after_publication .0000 .0000 PASS
+gap-recovery S08: 16 of 16 checks PASS
+=== negative check 1: an altered stored value must make the gap loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+=== negative check 2: an unknown qualifier must violate the CHECK constraint
+PASS: constraint rejected the unknown qualifier
+=== negative check 3: a reference date without basis must violate the CHECK constraint
+PASS: constraint rejected the unstated reference date
+ALL CHECKS PASSED

@@ -6,10 +6,10 @@ Present the research question, evidence, methodology, predictive results and sci
 
 | Workstream / artifact | What it contains |
 | --- | --- |
-| **Research report** | Problem, hypotheses, literature, sources, methodology, results and discussion. |
+| **Research report** | Problem, hypotheses, concise related work, sources, methodology, original Phase 03 results, forecasts and discussion. |
 | **Visual communication** | Figures and tables selected from validated EDA, policy analysis and forecasting. |
 | **Presentation** | Concise narrative from question and data through findings and conclusions. |
-| **References and provenance** | Original dataset and legal sources, release dates, calculation paths and citations. |
+| **References and provenance** | Original dataset and legal sources, literature references, release dates, calculation paths and citations. |
 | **Reproducibility package** | Dependencies, datasets, code commands, model settings and figure/table index. |
 
 ## Workflow

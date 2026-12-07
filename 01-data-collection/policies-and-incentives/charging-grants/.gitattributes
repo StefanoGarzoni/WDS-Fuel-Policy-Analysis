@@ -1,0 +1,2 @@
+# SQL run logs are hashed evidence: keep their CRLF bytes (CG-017).
+processed/*.log -text

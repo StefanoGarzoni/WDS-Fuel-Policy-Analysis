@@ -37,7 +37,7 @@ Do not sum across `dimension` or `geography_level`. For forecasting use `wds.inc
 
 - Transcription and review were done by an AI agent. **No independent human review.** To add one, compare the CSV with the four screenshots.
 - The evidence is screenshots supplied by the owner, not a provider export. Hashes prove the files are unchanged since receipt, not how they were made.
-- **Storage (checked 2026-12-01, after certification):** commit `8901ddd` is on the project GitHub `main`. The four raw screenshots match the manifest SHA-256 and the eight fingerprinted artifacts below match in the committed bytes, which meets the [storage contract](../../README.md#large-immutable-source-archives) for them. This note changes no certified artifact; this certificate and the dataset README were edited after that commit.
+- **Storage (checked 2026-12-01, after certification):** commit `8901ddd` is on the project GitHub `main`. The four raw screenshots match the manifest SHA-256 and the eight fingerprinted artifacts below match in the committed bytes, which meets the [storage contract](../../README.md#large-immutable-source-archives) for them. This note changes no certified artifact; this certificate and the dataset README were edited after that commit. The S07/S08 SQL log was excluded by the root `.gitignore` rule `*.log`; since 2026-12-03 a dataset-local `.gitignore` un-ignores it with unchanged bytes, and it is published once committed (EBB-008).
 - Any change to the files below, or a new capture, requires a new version and recertification.
 
 ## Version fingerprints

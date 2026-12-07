@@ -1,0 +1,148 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+##### STAGE A: this source alone
+=== pass 1: schema + load
+--- 001_provenance
+--- 049_policy_events
+--- 055_charging_obligations
+--- load_afir_charging_mandates_sqlserver
+LOADED events=17 obligations=87
+=== pass 2: schema + load
+--- 001_provenance
+--- 049_policy_events
+--- 055_charging_obligations
+--- load_afir_charging_mandates_sqlserver
+LOADED events=17 obligations=87
+=== S08 checks (stage A)
+check_name result
+---------- ------
+afir_wording_unknown_until_its_publication PASS
+announced_date_null_and_effective_dates_have_evidence PASS
+deadlines_not_before_enactment_of_the_act PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+implementing_regulation_2018_732_application_replaced_on_2020_06_19 PASS
+italian_arera_deadline_wording_replaced_on_2021_11_30 PASS
+italian_rows_all_flagged_non_authentic PASS
+italian_wording_intervals_do_not_overlap PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2012-08-10 PASS
+known_rows_at_2012-08-11 PASS
+known_rows_at_2014-10-27 PASS
+known_rows_at_2014-10-28 PASS
+known_rows_at_2020-06-18 PASS
+known_rows_at_2020-06-19 PASS
+known_rows_at_2021-11-29 PASS
+known_rows_at_2021-11-30 PASS
+known_rows_at_2023-09-21 PASS
+known_rows_at_2026-12-01 PASS
+latest_view_one_row_per_obligation_key PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+one_date_field_per_row_and_value_rows_complete PASS
+pool_power_covers_points_times_individual_power PASS
+row_counts PASS
+jurisdiction rows_loaded first_published last_published
+------------ ----------- --------------- --------------
+EU 76 2014-10-28 2025-06-18
+IT 11 2012-08-11 2021-12-11
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+S08 checks passed: 26
+##### STAGE B: shared wds.policy_events with the other policy sources
+=== pass 1: schema + loads
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 053_vehicle_regulation_obligations
+--- 055_charging_obligations
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_environmental_regulations_sqlserver
+LOADED events=35 obligations=65
+--- load_afir_charging_mandates_sqlserver
+LOADED events=17 obligations=87
+=== pass 2: schema + loads
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 053_vehicle_regulation_obligations
+--- 055_charging_obligations
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_environmental_regulations_sqlserver
+LOADED events=35 obligations=65
+--- load_afir_charging_mandates_sqlserver
+LOADED events=17 obligations=87
+=== S08 checks (stage B)
+check_name result
+---------- ------
+afir_wording_unknown_until_its_publication PASS
+announced_date_null_and_effective_dates_have_evidence PASS
+deadlines_not_before_enactment_of_the_act PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+implementing_regulation_2018_732_application_replaced_on_2020_06_19 PASS
+italian_arera_deadline_wording_replaced_on_2021_11_30 PASS
+italian_rows_all_flagged_non_authentic PASS
+italian_wording_intervals_do_not_overlap PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2012-08-10 PASS
+known_rows_at_2012-08-11 PASS
+known_rows_at_2014-10-27 PASS
+known_rows_at_2014-10-28 PASS
+known_rows_at_2020-06-18 PASS
+known_rows_at_2020-06-19 PASS
+known_rows_at_2021-11-29 PASS
+known_rows_at_2021-11-30 PASS
+known_rows_at_2023-09-21 PASS
+known_rows_at_2026-12-01 PASS
+latest_view_one_row_per_obligation_key PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+one_date_field_per_row_and_value_rows_complete PASS
+pool_power_covers_points_times_individual_power PASS
+row_counts PASS
+jurisdiction rows_loaded first_published last_published
+------------ ----------- --------------- --------------
+EU 76 2014-10-28 2025-06-18
+IT 11 2012-08-11 2021-12-11
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 35
+POLICIES_AND_INCENTIVES__EV_INCENTIVES 28
+S08 checks passed: 26
+##### NEGATIVE CHECKS
+=== negative check 1: an altered stored value must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+rows_after_rollback
+-------------------
+87
+altered_value_still_stored
+--------------------------
+500.0000
+=== negative check 2: a non-positive target must violate the constraint
+PASS: non-positive target rejected
+=== negative check 3: a value on a row without a metric must violate the constraint
+PASS: value without metric rejected
+=== negative check 4: an obligation without its setting event must violate the foreign key
+PASS: unknown event rejected
+ALL CHECKS PASSED

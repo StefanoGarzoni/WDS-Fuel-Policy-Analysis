@@ -4,3 +4,4 @@ load_ev_incentives_sqlserver.sql -text
 run_sql_validation.sh text eol=lf
 validate_ev_incentives_s08.sql -text
 *.py -text
+processed/*.log -text

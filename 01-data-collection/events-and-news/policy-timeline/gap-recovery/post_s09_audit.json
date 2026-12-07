@@ -1,0 +1,355 @@
+{
+ "dataset": "policy-timeline",
+ "certified_version": "policy-timeline-S09-v1",
+ "gate": "post-S09 P01 (POST_S09_RECOVERY.md)",
+ "status": "P01_COMPLETE",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "script": "events-and-news/gap-recovery/p01_audit.py",
+ "hash_method": "SHA-256 of working-tree bytes and of the Git blob at baseline_commit, compared with the certificate table",
+ "fingerprints_checked": 36,
+ "fingerprints_in_git": 36,
+ "fingerprints_mismatched": [],
+ "fingerprints_not_present_locally": [],
+ "rows": {
+  "policy_events": 290,
+  "policy_events_certified": 191,
+  "fuel_excise_rates": 421,
+  "fuel_excise_rates_certified": 287,
+  "acts": 174,
+  "acts_certified": 135
+ },
+ "coverage": {
+  "gazette_publication_first": "1971-05-12",
+  "gazette_publication_last": "2026-09-17",
+  "certified_first": "1971-05-12",
+  "certified_last": "2026-08-11",
+  "requested_floor": "1970-01-01",
+  "years_before_first_act": 1,
+  "certified_by_year": {
+   "1971": 2,
+   "1972": 8,
+   "1973": 1,
+   "1974": 2,
+   "1976": 3,
+   "1977": 4,
+   "1981": 2,
+   "1982": 1,
+   "1983": 10,
+   "1984": 5,
+   "1985": 8,
+   "1986": 29,
+   "1987": 20,
+   "1988": 12,
+   "1989": 17,
+   "1990": 4,
+   "1995": 8,
+   "1996": 1,
+   "1997": 2,
+   "1999": 1,
+   "2000": 8,
+   "2001": 8,
+   "2002": 1,
+   "2005": 2,
+   "2008": 9,
+   "2009": 6,
+   "2010": 1,
+   "2011": 1,
+   "2013": 3,
+   "2015": 1,
+   "2021": 6,
+   "2025": 4,
+   "2026": 1
+  },
+  "mase_cross_check_window": [
+   "1996-02",
+   "2026-10"
+  ],
+  "mase_cross_check_note": "MASE monthly excise component starts 1996-01; earlier excise changes have no independent series in the repository"
+ },
+ "nulls": {
+  "all": {
+   "effective_date": 174,
+   "document_date": 0,
+   "public_known_date": 0
+  },
+  "certified": {
+   "effective_date": 127,
+   "public_known_date": 0
+  },
+  "portal_home_event_url": {
+   "all": 57,
+   "certified": 40
+  }
+ },
+ "duplicates": {
+  "key_source_snapshot_event_code": 0,
+  "event_code_across_snapshots": 0,
+  "physical_rows": 0,
+  "rate_key": 0,
+  "rate_physical_rows": 0
+ },
+ "exclusions": {
+  "PT_017": {
+   "events": 99,
+   "rate_rows": 134,
+   "by_reason": {
+    "text_version_after_entry_into_force": 52,
+    "text_version_after_publication_plus_15_days": 47
+   },
+   "published_2022_or_later": 13
+  }
+ },
+ "units": {
+  "certified_rate_phrases_in_lire": 268,
+  "certified_rate_unit_as_printed": {
+   "ettolitro": 207,
+   "quintale": 35,
+   "1.000 litri": 12,
+   "mille litri": 10,
+   "mille chilogrammi": 7,
+   "mc": 7,
+   "tonnellata": 3,
+   "litro": 2,
+   "metro cubo": 2,
+   "chilogrammo": 2
+  }
+ },
+ "mase_gap_review": {
+  "explained_by_stored_act": 16,
+  "likely_missing_act": 8,
+  "mase_methodology_or_rounding": 6
+ },
+ "ledger": {
+  "open": [
+   "PT-001",
+   "PT-002",
+   "PT-006",
+   "PT-008",
+   "PT-011",
+   "PT-012",
+   "PT-013",
+   "PT-015",
+   "PT-017"
+  ],
+  "corrections_json": false,
+  "conflicting_vintages": "PT-003/PT-007/PT-013: re-acquired articles; the profile keeps the latest copy, L. 244/2007 art. 1 re-acquired byte-identical"
+ },
+ "fingerprints": [
+  {
+   "artifact": "processed/policy_events.csv",
+   "certified_sha256": "4201a9e5ea52defd7e076c911506fa564d3df6edb794a4bf97d788a62f13eae3",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/fuel_excise_rates.csv",
+   "certified_sha256": "481b3ac82d7120ac72c8af7dc85f07b14d60c8996f734830ecf31f7e4f24d1f0",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s09_certified_rows.csv",
+   "certified_sha256": "2e1f92e535dd688f6248c43f37995a18345f32435e5dbfe7db8923bf35df9827",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s06_article_screen.csv",
+   "certified_sha256": "7abe366df593c6d7b70c2e23a77c930ed6f29fee46898bdc1db80407dd4e1c1b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_act_checks.csv",
+   "certified_sha256": "0668af093955d2097d25d3d8e405e471c4d87829afc1859c236da9a9b92a6300",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s05_candidate_acts.csv",
+   "certified_sha256": "4e8fc21f283e2e558e06ffbaa253e3e44fb3682d3b5033d7905d31c385d38f7f",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_article_profile.csv",
+   "certified_sha256": "1d7dc4a303462fe795c5759acc3f4eee7e22dd3e50428a21fb8acf1432ae0a73",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s04_search_hits.csv",
+   "certified_sha256": "009da1c65a0e4aa1f00ceb732dec89e508164cc2706932333dfcf11beeec6cbc",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/s08_mase_excise_gap_review.csv",
+   "certified_sha256": "bfefb2e0958d95ec773056ad232a1cd4599520d66ed0095a00c0caf97913dfef",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/S07_SQL_RUN.log",
+   "certified_sha256": "58f18fd7e086495010a06e5b3400c1601908cc64a08830c707d8c3642b0f7746",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "processed/S08_SQL_RUN.log",
+   "certified_sha256": "43b2009e66b26ac344f8445c8994ab2bfb7053c0ccbb1083c2c1819ff2ae7327",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "acquire_policy_timeline.py",
+   "certified_sha256": "9f619346057b28bd8eb379988eab9d5c4982d0ad3b431cb792a4f143e96315d1",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "profile_policy_timeline.py",
+   "certified_sha256": "a1a2f7aacaaa011e0066a0a03f4bfbe4e2036c4662821209ad692d2f479d9cbc",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_policy_timeline.py",
+   "certified_sha256": "0d0d40445f3d432af563e726baf3178cb20b13a5e734c19120d7b3eb675e6488",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "normalize_policy_timeline.py",
+   "certified_sha256": "65c23e352686a58a669b799dff76afa8c321f1d288b2bdf9bf3e05bf60fa3d18",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "review_mase_excise_gaps.py",
+   "certified_sha256": "d40fb7f20cf5d976fc2b4e8bdb66e0e3f66723f56562e6387750ee4d112f689c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "certify_policy_timeline.py",
+   "certified_sha256": "6e0363f101ba25409c121cf0a5a73adbad3a2228e95228198502d15a40fed78b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "build_loader_policy_timeline.py",
+   "certified_sha256": "cc741cf5551b2d041d78e92d10cac865c5cb13e863b3013d2afe15aa43b75b89",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "build_mase_monthly_s08_loader.py",
+   "certified_sha256": "8e21554e0779607238c57ad54fced638a6bbfbf7843cc5692576dccb25b3d922",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "load_policy_timeline_sqlserver.sql",
+   "certified_sha256": "c8dfc7ac35a3e83dce57a6dd41029fc430d98b91d5d12c727ffc100c3517e21f",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "mase_monthly_s08_loader.sql",
+   "certified_sha256": "e7ec6eedf099396fa3d798e4d535dbd672349a1fefc12d34ae2cd62a2fca0b6a",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_policy_timeline_s07.sql",
+   "certified_sha256": "6fb3bbe37c09f0e380646fbddd0ae3e5a0cba6f4d5d348b2d1f6c02dfa9f1a7c",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "validate_policy_timeline_s08.sql",
+   "certified_sha256": "3f5615a00b9190c84f9ae3231080e592645174fbe4db98295ff784dd3d274a0b",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "run_sql_validation.sh",
+   "certified_sha256": "13020f0ba573527c368b5f7c45bd32cc8581da320336b0e02579402888495962",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261203T221645Z.csv",
+   "certified_sha256": "c73f508506696fcb54df092b54da1aa7e709b415a78ee9c7ccab5a4b57679635",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261203T222504Z.csv",
+   "certified_sha256": "7b8739637b4adcf8eb284d5d78a5785f0b6e7f1664bae6bf0afff524012cea71",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261203T232247Z.csv",
+   "certified_sha256": "8fa4ffa9351bab07ecfc94f8128c75925ef80e10ec6490cfc8f518ab76420f75",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T084536Z.csv",
+   "certified_sha256": "bca94c196f12b7fdac923b484ad5be137a2f596031af859e310a994e5a908f42",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T085545Z.csv",
+   "certified_sha256": "ef3d4ee69c3c56bc018e41de159027c57cba4bc730b7d508a22788e79f656781",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T101201Z.csv",
+   "certified_sha256": "cb5da31c5dfc04a714c1612906d32b0763dc4a8f4a44150a53960177fd8a3ea2",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T101618Z.csv",
+   "certified_sha256": "14c9cbd7fdcc05422f3a297fc437a82d122ab2c61de3adf895fc5b1d21a309c5",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T111220Z.csv",
+   "certified_sha256": "525aaf9fa7a020ce8e0fa79f8d464d11527019712c7eb05675022c80c30799b1",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "raw/SNAPSHOT_MANIFEST_20261204T112556Z.csv",
+   "certified_sha256": "1d1f4752b6e167ad048ed079d2561c31985a5b9016e0ae7271c31b0adc9fe136",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/049_policy_events.sql",
+   "certified_sha256": "e7cef859c4ab6f8c447afe3b161c57af76c6364e78f29ed8ae029a89b92000df",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/069_fuel_excise_rates.sql",
+   "certified_sha256": "60cd440e73bc7745f594361c251186cf40e2f721dcecf8c7af980e1107aabc47",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  },
+  {
+   "artifact": "../../database/schema/070_sanction_energy_provisions.sql",
+   "certified_sha256": "b422a8c1baaa691546bf95503970903d1351099ffd088e708e373a0c87858318",
+   "working_tree_equal": true,
+   "baseline_blob_equal": true
+  }
+ ]
+}

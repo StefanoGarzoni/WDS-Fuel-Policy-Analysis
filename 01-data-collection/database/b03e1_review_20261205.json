@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "review_date": "2026-12-05",
+  "runner_commit": "fd30cc86ca3247f13d6d6e1672de1cc35f0936d8",
+  "runner_blob": "91342910ecd23600d673ea73e30f85da7583917d",
+  "evidence_sha256": "45a65913a502a7f0a98fd3c6f2123084fa5f637d346392ecbc93cd84f8a1d584",
+  "prior_evidence_sha256": "1bed04c1a82a5ae3e4de26ecb882b959d4ee13d3742ff1616fcd60c1f0017f80",
+  "crc_pass": true,
+  "member_sha256": {
+    "final_census.json": "0e52d12467469ed2c73d8dc993d7eb41ff53774d8e684b8161ec25866c275e29",
+    "iea_load.json": "3881535e84781c78422ee0c773a0ff5b425d49ee32ba203b091934351a8ceff0",
+    "inputs.json": "94000325fdac20119fac14e81c79735e0ff9e04ef35712b7c19f7c4749b0a5cb",
+    "instance.json": "120a0e4974a3924716198dd75aa8ffa10c68629472c10fd7c42c54c262cfdafb",
+    "precommit_census.json": "0e52d12467469ed2c73d8dc993d7eb41ff53774d8e684b8161ec25866c275e29",
+    "replay.json": "be43554ac08cbab7b3abce612d7f0517b20937d11466dba8cac30db60047ec35",
+    "summary.json": "ffcf3f737689a0cf7eea75094c835b493d48d4403e42514063c92c86332a884e"
+  },
+  "census": {
+    "primary_datasets": 28,
+    "frozen_primary": 31,
+    "physical_rows": 6262479,
+    "added": 146929,
+    "tables": 64,
+    "migrations": 68,
+    "source_ids": 40,
+    "snapshots": 1773
+  },
+  "delta": {
+    "data_sources": 2,
+    "source_snapshots": 237,
+    "iea_ev_observations": 108874,
+    "iea_chart_documents": 33,
+    "iea_chart_observations": 1551,
+    "iea_trend_supplement_documents": 176,
+    "iea_trend_supplement_cells": 35051,
+    "iea_affordability_supplement_documents": 20,
+    "iea_affordability_supplement_cells": 985
+  },
+  "checks": {
+    "same_instance": true,
+    "schema_equal_B03D": true,
+    "precommit_postcommit_bytes_identical": true,
+    "untrusted_constraints": 0,
+    "git_files": 92,
+    "git_bytes": 82470358,
+    "release_assets": 5,
+    "exact_replay": true,
+    "load_groups": 11,
+    "second_inserted": 0,
+    "actual_check_predicates": 21,
+    "views": 17,
+    "decimal_values": 137684,
+    "decimal_probes": 6,
+    "shared_references": 624,
+    "cross_vintage_pairs": [
+      10904,
+      2152,
+      1338,
+      276
+    ],
+    "corrigendum_pairs": [
+      12,
+      8
+    ]
+  },
+  "limits": [
+    "Review of owner real SQL evidence, not second SQL execution or independent replay of original binary sources.",
+    "B03E2 ACI, B03F historical MIMIT, residual replay, B04-B06, final evidence publication remain open."
+  ]
+}

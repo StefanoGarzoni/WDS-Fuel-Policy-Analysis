@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **charging-grants**
 
-**Stage: S09 · Analysis Ready for a defined subset only, v2** (63 events, 19 grant terms, 49 funding lines, 16 application windows, acts 2012-2026): read [CERTIFICATION.md](CERTIFICATION.md) before use. Completeness is not claimed; see [open issues](DISCREPANCIES.md).
+**Stage: S09 · Analysis Ready for a defined subset only, v2** (63 events, 19 grant terms, 49 funding lines, 16 application windows, acts 2012-2026): read [CERTIFICATION.md](CERTIFICATION.md) before use. **Post-S09 reviewed (P01-P07, 2026-12-03):** additive certificate [charging-grants-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds the 2000-2001 Ministry of Environment grant and the 2018 PNIRE regional amounts under a companion source; not committed yet. Completeness is not claimed; see [open issues](DISCREPANCIES.md).
 
 ## Source and purpose
 
@@ -72,7 +72,7 @@ Refining the project question "How do fiscal and EV policies relate to prices an
 - 2026-12-02, retry: the 6 failed 2026 MIMIT documents, 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T143111Z.csv)).
 - 2026-12-02: Gazzetta Ufficiale n. 232 of 4 October 2022 (DPCM 4 agosto 2022 text; the ELI page has no act text), 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T143240Z.csv)).
 - 2026-12-02 (v2): 14 files, 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T151359Z.csv)): Invitalia business/professional bonus pages and acts, Invitalia legal notes, Normattiva art. 17-septies, GU pages/PDF for the PNIRE DPCMs, the MIMIT press release and Invitalia FAQ for the first 2024 window. The seven 2026 MASE archives already in `20261202T142548Z` are read in place (members extracted to a temporary folder only).
-- About 60 MB, local until committed; the [storage contract](../../README.md#large-immutable-source-archives) requires the GitHub repository.
+- About 60 MB, committed to the GitHub repository under `raw/` as the [storage contract](../../README.md#large-immutable-source-archives) requires: all 126 manifest files and the 4 manifests are tracked at commit `47b0372`, and every git blob equals its manifest SHA-256 ([P01 baseline](gap-recovery/P01_BASELINE_20261203.json)). The S07/S08 SQL logs in `processed/` were excluded by the root `.gitignore` rule `*.log` (CG-017); since 2026-12-03 a dataset-local [.gitignore](.gitignore) un-ignores them, and they are published once committed.
 
 ## What this directory contains
 
@@ -88,6 +88,7 @@ Refining the project question "How do fiscal and EV policies relate to prices an
 | [run_sql_validation.sh](run_sql_validation.sh) | S07/S08 in a disposable SQL Server container ([v2 log](processed/S07_S08_SQL_RUN_v2.log), [v1 log](processed/S07_S08_SQL_RUN.log)) |
 | [validate_charging_grants_s08.sql](validate_charging_grants_s08.sql) | Cross-dataset and temporal checks with ev-incentives |
 | [processed/](processed/) | Programs, events, terms, funding, windows, snapshots CSVs, [S04 profile](processed/S04_PROFILE.md), QA report |
+| [gap-recovery/](gap-recovery/) | Post-S09 P01: [first frozen baseline](gap-recovery/P01_BASELINE_20261203.json) and [completed baseline r2](gap-recovery/P01_BASELINE_20261203_r2.json) (inspections, ledger status, every open gap quantified), built read-only by [build_p01_baseline.py](gap-recovery/build_p01_baseline.py); P02-P07 (search log, acquisition, additive rows, date resolutions, SQL gate, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md)) in the [gap-recovery README](gap-recovery/README.md) |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
 

@@ -1,0 +1,56 @@
+{
+  "release_tag": "official-press-raw-20261204",
+  "decision": "D14",
+  "assets": [
+    {
+      "asset_name": "official-press_raw_20261204T144645Z.tar.gz",
+      "release_tag": "official-press-raw-20261204",
+      "source_folder": "raw/20261204T144645Z",
+      "files": 1,
+      "bytes": 537,
+      "sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
+      "asset_id": 833831047,
+      "status": "uploaded_verified (GitHub digest = local SHA-256)",
+      "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T144645Z.tar.gz",
+      "uploaded_at_utc": "2026-12-04T20:27:17Z"
+    },
+    {
+      "asset_name": "official-press_raw_20261204T144724Z.tar.gz",
+      "release_tag": "official-press-raw-20261204",
+      "source_folder": "raw/20261204T144724Z",
+      "files": 593,
+      "bytes": 16437002,
+      "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
+      "asset_id": 833831024,
+      "status": "uploaded_verified (GitHub digest = local SHA-256)",
+      "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T144724Z.tar.gz",
+      "uploaded_at_utc": "2026-12-04T20:27:17Z"
+    },
+    {
+      "asset_name": "official-press_raw_20261204T152704Z.tar.gz",
+      "release_tag": "official-press-raw-20261204",
+      "source_folder": "raw/20261204T152704Z",
+      "files": 979,
+      "bytes": 27326734,
+      "sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
+      "asset_id": 833831022,
+      "status": "uploaded_verified (GitHub digest = local SHA-256)",
+      "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T152704Z.tar.gz",
+      "uploaded_at_utc": "2026-12-04T20:27:17Z"
+    },
+    {
+      "asset_name": "official-press_raw_20261204T192141Z.tar.gz",
+      "release_tag": "official-press-raw-20261204",
+      "source_folder": "raw/20261204T192141Z",
+      "files": 913,
+      "bytes": 25344725,
+      "sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
+      "asset_id": 833831021,
+      "status": "uploaded_verified (GitHub digest = local SHA-256)",
+      "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T192141Z.tar.gz",
+      "uploaded_at_utc": "2026-12-04T20:27:17Z"
+    }
+  ],
+  "release_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/official-press-raw-20261204",
+  "retrieval": "gh release download official-press-raw-20261204 -p '<asset_name>', then check SHA-256 against this file; members match raw/SNAPSHOT_MANIFEST_*.csv"
+}

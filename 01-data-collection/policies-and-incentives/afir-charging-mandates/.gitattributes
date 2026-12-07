@@ -5,3 +5,5 @@ processed/** -text
 *.sql -text
 *.sh -text
 corrections.json -text
+gap-recovery/processed/** -text
+gap-recovery/*.json -text

@@ -1,5 +1,6 @@
 """Offline synthetic fixtures for ECB source fidelity and exact daily quotation."""
 import csv
+import hashlib
 import io
 import json
 import tempfile
@@ -8,6 +9,7 @@ import zipfile
 from datetime import date, timedelta
 from decimal import Decimal
 from pathlib import Path
+from unittest.mock import patch
 
 from prepare_ecb import parse_zip, run, FIELDS
 from load_ecb_sqlserver import record_key
@@ -49,6 +51,18 @@ class ECBSourceTests(unittest.TestCase):
                          (Decimal(1) / Decimal("1.2345")).quantize(Decimal("0.00000000000001")))
         self.assertEqual(len({record_key((r[0],r[1],date.fromisoformat(r[2]),r[3],r[4],Decimal(r[5]),Decimal(r[6]))) for r in rows}), len(rows))
         self.assertEqual(summary["original_csv_rows"], summary["normalized_rows"])
+
+    def test_frozen_snapshot_replay_without_wall_clock(self):
+        raw = zip_source()
+        expected = parse_zip(raw, today=TODAY)
+        with patch("prepare_ecb.FROZEN_SNAPSHOT_SHA256", hashlib.sha256(raw).hexdigest()):
+            self.assertEqual(parse_zip(raw), expected)
+            with self.assertRaisesRegex(ValueError, "stale"):
+                parse_zip(raw, today=date(2030, 1, 1))
+
+    def test_unrecognized_snapshot_keeps_freshness_guard(self):
+        with self.assertRaisesRegex(ValueError, "stale"):
+            parse_zip(zip_source(), today=date(2030, 1, 1))
 
     def test_reject_invalid_usd(self):
         with self.assertRaisesRegex(ValueError, "Invalid ECB USD"):

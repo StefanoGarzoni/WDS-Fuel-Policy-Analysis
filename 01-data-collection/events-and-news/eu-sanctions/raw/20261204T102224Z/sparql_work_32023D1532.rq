@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?d ?title WHERE { ?w cdm:resource_legal_id_celex "32023D1532"^^<http://www.w3.org/2001/XMLSchema#string> . OPTIONAL { ?w cdm:work_date_document ?d } OPTIONAL { ?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?title } }

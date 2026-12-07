@@ -1,0 +1,24 @@
+{
+  "dlgs_257_2016_listed": 0,
+  "errors": 0,
+  "eu_legal_acts_related": 16,
+  "failures": 0,
+  "gr_failed_rows": 111,
+  "gr_manifests": [
+    "SNAPSHOT_MANIFEST_GR_20261203T161704Z.csv",
+    "SNAPSHOT_MANIFEST_GR_20261203T162332Z.csv",
+    "SNAPSHOT_MANIFEST_GR_20261203T162355Z.csv"
+  ],
+  "gr_raw_files": 135,
+  "obligations": 4,
+  "screening_decisions": {
+    "defer: owner decision": 3,
+    "exclude": 15,
+    "include": 1,
+    "none": 1
+  },
+  "tests_run": 10,
+  "update_days_covered": 1789,
+  "update_days_uncovered": 30,
+  "v1_fingerprints_unchanged": 19
+}

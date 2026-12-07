@@ -1,0 +1,1623 @@
+
+
+
+
+ <!DOCTYPE html>
+<html>
+	<head>
+	    
+		<meta charset="ISO-8859-15">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="viewport" content="width=device-width">
+        <title>Arianna Banca Dati Normativa</title>
+
+ 
+	  <!-- CSS -->
+	  <link href="/web/templates/purity_iii/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.bootstrap.less.css" type="text/css" />
+
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.t3.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.core.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.typography.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.typography.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.forms.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.navigation.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.navigation.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.navbar.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.modules.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.joomla.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.components.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.style.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.style.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.components-addons.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.template.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.template.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.off-canvas.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.off-canvas.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/web/templates/purity_iii/fonts/font-awesome/css/font-awesome.min.css" type="text/css" />
+	  <link rel="stylesheet" href="/web/media/system/css/modal.css" type="text/css" />
+	
+     <style type="text/css">
+			#outerMain {
+				opacity: 0;
+				transition: opacity .5s ease;
+			}						
+		</style> 
+
+		<!-- JQUERY -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery-1.11.1.min.js" ></script>
+
+		<!-- JQUERY UI - BLITZER THEME -->
+		<link type="text/css" rel="stylesheet" href="/applicativi/iterlegcoordweb/jquery/jquery-ui.min.css" 	media="screen" />
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery-ui.min.js" ></script>
+		<!-- JQUERY UI - ITALIAN I18N -->
+		<!-- script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery.ui.datepicker-it.js"></script -->
+
+		<!-- VIS TIMELINE -->
+		<script src="/applicativi/iterlegcoordweb/js/d3.v3.min.js" charset="utf-8"></script>
+		<script src="/applicativi/iterlegcoordweb/js/d3-timeline.js"></script>
+
+		<!-- OVERRIDE WITH FONT AWESOME 4.4.0 -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/font-awesome-4.4.0/css/font-awesome.min.css" type="text/css" />
+  
+		<!-- SCRIPT -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/bootstrap-select/js/bootstrap-select.min.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/bootstrap-select/js/i18n/defaults-it_IT.min.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/bootstrap.min.js?s2b=2.0.1"></script>
+
+		<!-- CSS -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/bootstrap-select/css/bootstrap-select.min.css" type="text/css" />
+		<!-- PREFIXER FREE -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/prefixfree.min.js" ></script>
+
+		<!-- MODERNIZR -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/modernizr.custom.54968.js"></script>
+
+		<!-- RESIZE SENSOR -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/ResizeSensor.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/ElementQueries.js"></script>
+
+
+		<!-- CSS CUSTOM -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/css.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/timeline.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/strutturatesto.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/print.css" type="text/css"  media="print" />
+		
+		<!-- JS CUSTOM -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/funzioni.js"></script>
+
+
+	<script type="text/javascript">
+
+		/*function getCurrentOffsetTop(){
+		   
+			return $('#stickyPagination').offset().top - ($("#headerBanner").height() + 20 + 1);
+		} */
+
+
+		
+		/* function isBodySmallerThanViewport(){
+			// navHeight = 60;
+			// footerHeight = 213;
+			// #outerMain's margin-top = 40; 
+			var height = $("#outerMain")[0].getBoundingClientRect().height + 60 + 213 + 40;
+			return (height <= (window.innerHeight || document.documentElement.clientHeight));
+		} */
+
+		
+		
+
+		/* var doPosition = function(e) {	
+			if (isBodySmallerThanViewport()){
+				$("#t3-footer").addClass("fixed");
+			} else {
+				$("#t3-footer").removeClass("fixed");
+			}
+			
+			if ($('#stickyPaginationWrapper').length > 0) {
+				$('#stickyPaginationWrapper').height($("#stickyPagination").height());
+				$('#stickyPagination').data('bs.affix').options.offset.top = getCurrentOffsetTop();			
+			}
+
+		}; */
+
+		/*
+		$(window).load(function(e) {
+			doPosition(e);
+		})
+		.smartresize(function(e){
+			doPosition(e);
+		});	
+		
+		*/
+		
+	</script>
+
+	<script type="text/javascript">
+		
+		var $buoop = {vs:{i:7,f:15,o:10.6,s:4,n:9}} 
+		$buoop.ol = window.onload; 
+		window.onload=function(){ 
+		 try {if ($buoop.ol) $buoop.ol();}catch (e) {} 
+		 var e = document.createElement("script"); 
+		 e.setAttribute("type", "text/javascript"); 
+		 e.setAttribute("src", "https://browser-update.org/update.js");
+		 document.body.appendChild(e); 
+		}
+	</script>  
+      
+ 
+	 <script type="text/javascript">
+	 	$( document ).ready(function() {
+			 // controllo esistenza div timeline
+			 if ( typeof datiTimeline !== 'undefined' && datiTimeline.length>0 && $('#timeline').length )
+		     {				 
+				 if(datiTimeline[0].times[0].selezionato!='true')
+				 {
+					 $('.formulainiziale').hide();
+					 $('.formulafinale').hide();
+					 $('.conclusione').hide();
+					 $('.bur').hide();
+				 }	 
+				 
+				 
+				 
+				// valorizzo dopo gli estremi legge il periodo di vigenza
+				 for(var i=0;i<datiTimeline.length;i++) { 	 
+					if(datiTimeline[i].times[0].selezionato=='true')
+					{
+						if(datiTimeline[i].times[0].nota.toLowerCase().indexOf(" al ") > 0) {
+							$('#periodoVigente').html(datiTimeline[i].times[0].nota.toLowerCase());
+						}
+						break;
+					}
+				 }	
+			}
+		 });
+	 </script>
+ </head>
+
+<body id="mainbody" class="applicativo" ontouchstart="">
+<a id="top"></a>
+<nav id="headerBanner" class="navbar navbar-inverse navbar-fixed-top">
+	<div class="container">
+        <div class="row">
+			<div class="col-xs-12 col-sm-3 col-md-3 navbar-header">
+			 <a class="navbar-brand" href="/"><img src="/applicativi/iterlegcoordweb/img/logo_crp.gif" /></a>
+			</div>
+		 <div class="col-xs-12 col-sm-6  col-md-5" id="navbar">
+				<h1>Banca Dati Normativa</h1>
+			</div> 
+		 <div class="col-xs-12 col-sm-3  col-md-3" id="navbar-header">	
+		     		<a href="/"><img src="/applicativi/iterlegcoordweb/img/negativo_h36.png"></a>
+   			</div> 
+			<!--/.nav-collapse -->
+            </div> <!-- chiude row-->
+	</div><!--chiude container -->
+</nav>
+
+<div id="outerMain" class="container">
+  <div class="noPrint">
+    <div class="module-ct">
+      <ol class="breadcrumb ">
+        <li class="active"><span class="hasTooltip"><i class="fa fa-map-marker"></i></span></li>
+        <li><a href="/">Home</a></li>
+        <li>Leggi Regionali</li>
+        
+          <li>
+            <span>
+              Legge regionale n. 9 del 14 maggio 2004
+            </span>
+            <a id="btnBack" href="javascript:history.back();" class="btn btn-default btn-back hide">
+              <i class="fa fa-hand-o-left"></i>
+              Torna indietro
+            </a>    
+          </li>
+                     
+      </ol>
+    </div>
+    </div>
+    
+    <!-- TIMELINE -->
+      <div class="noPrint">
+	      <div id="timeline">
+	        <div id="tooltip"></div>
+	      </div>
+      </div>
+        
+    
+    <!-- Gestione timeline e sommario -->
+      <script type="text/javascript">
+      
+		        var datiTimeline = new Array();
+		        
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 18/05/2004 al 22/11/2004",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2004-05-18",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V0",
+		        	         "starting_time":"1084831200000", 
+		        	         "ending_time":  "1101078000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 23/11/2004 al 26/04/2006",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2004-11-23",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V1",
+		        	         "starting_time":"1101164400000", 
+		        	         "ending_time":  "1146002400000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 27/04/2006 al 15/11/2006",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2006-04-27",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V2",
+		        	         "starting_time":"1146088800000", 
+		        	         "ending_time":  "1163545200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 16/11/2006 al 18/01/2007",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2006-11-16",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V3",
+		        	         "starting_time":"1163631600000", 
+		        	         "ending_time":  "1169074800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 19/01/2007 al 25/04/2007",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2007-01-19",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V4",
+		        	         "starting_time":"1169161200000", 
+		        	         "ending_time":  "1177452000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 26/04/2007 al 28/12/2010",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2007-04-26",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V5",
+		        	         "starting_time":"1177538400000", 
+		        	         "ending_time":  "1293490800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 29/12/2010 al 10/07/2011",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2010-12-29",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V6",
+		        	         "starting_time":"1293577200000", 
+		        	         "ending_time":  "1310248800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 11/07/2011 al 27/12/2012",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2011-07-11",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V7",
+		        	         "starting_time":"1310335200000", 
+		        	         "ending_time":  "1356562800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 28/12/2012 al 28/08/2013",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2012-12-28",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V8",
+		        	         "starting_time":"1356649200000", 
+		        	         "ending_time":  "1377640800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 29/08/2013 al 07/02/2019",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2013-08-29",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V9",
+		        	         "starting_time":"1377727200000", 
+		        	         "ending_time":  "1549494000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	  
+		                	   "nota":"dal 08/02/2019",
+		                	 
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-05-14;9@2019-02-08",
+		                	  
+		                	     "color":"#c1392b",
+		                	     "selezionato":"true",
+		                	 
+		                	 
+		                	 "label":"V10",
+		        	         "starting_time":"1549580400000", 
+		        	         "ending_time":  "1796314602107"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		        
+		                           
+		        // renderizzazione timeline
+		        timelineRect(datiTimeline);
+        
+      </script>
+      <!-- FINE TIMELINE -->
+      
+		      <h5 id="titoloDoc"><i class="fa fa-caret-right"></i>
+		          <span class="lead">Legge regionale n. 9 del 14 maggio 2004
+		          
+		          
+		              &nbsp;( Versione vigente <span id="periodoVigente"></span>
+		              
+		          )</span>
+		      </h5>
+      
+      
+      <div class="noPrint" id="spinLoadPage">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+      </div>
+        
+      <div id="main">
+      <a id="boxTitolo"></a>
+      <div class="row">
+        <div class="col-md-12">
+          <div class="panel panel-default">
+              <div class="panel-body" id="titoloAtto">
+                
+                  "Legge finanziaria per l'anno 2004". 
+                  <div class="bur">
+                      (B.U. 18 maggio 2004, n. 19)
+                  </div>
+                
+                  
+              </div>
+          </div>
+        </div>
+    </div>
+
+
+  <!-- blocco sommario dinamico -->
+    
+	    <div class="noPrint row">
+	      <div class="intestazioneSommario col-md-12">
+	      <p>
+          <i class="fa fa-list-alt iconsommario"></i> <a href="javascript:espandi('apri1')"><strong>Sommario</strong>:</a>
+          <span style="float: right;">
+            <span>
+              
+            </span>
+            <span>
+              
+                  <a class="fa fa-newspaper-o noevidenziato" target="_blank" title="Dossier Virtuale Post Vigenza" href="https://www.cr.piemonte.it/dvattivigfo?urn=urn:nir:regione.piemonte:legge:2004-05-14;9"></a>
+              
+            </span>
+            <span><a class="fa fa-expand noevidenziato" title="Riferimenti Attivati" href="riferimentiAttivati.do?numLegge=9&annoLegge=2004"></a></span>&nbsp;&nbsp;
+            <span><a class="fa fa-compress noevidenziato" title="Riferimenti Subiti" href="riferimentiSubiti.do?numLegge=9&annoLegge=2004"></a></span>&nbsp;&nbsp;
+            <span><a class="fa fa-info noevidenziato" title="Iter Legge" href="https://arianna.cr.piemonte.it/iterlegfo/datiiter.do?numLegge=9&amp;annoLegge=2004"></a></span>&nbsp;&nbsp;
+            
+               <span><a class="fa fa-file-text-o noevidenziato" title="Progetto licenziato" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioProgetto.do?urnProgetto=urn:nir:regione.piemonte;consiglio:testo.licenziato.commissione.pdl:7;604,1&amp;tornaIndietro=true&amp;progettoLicenziato=true"></a></span>&nbsp;&nbsp;
+            
+            <span><a class="fa fa-file-text-o noevidenziato" title="Progetto presentato" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioProgetto.do?urnProgetto=urn:nir:regione.piemonte;consiglio:testo.presentato.pdl:7;604&amp;tornaIndietro=true"></a></span>&nbsp;&nbsp;
+          </span> 
+        </p>
+	        <div style="display: none;" id="apri1" class="toc">
+	          <ul>
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap1"><strong><i class="fa fa-caret-down"></i>Capo I.</strong> INTERVENTI IN MATERIA DI TRIBUTI REGIONALI</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art1"><strong><i class="fa fa-caret-down"></i>Art. 1.</strong> (Disposizioni in materia di imposta regionale sulle attività produttive)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art1bis"><strong><i class="fa fa-caret-down"></i>Art. 1 bis.</strong> (...)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap2"><strong><i class="fa fa-caret-down"></i>Capo II.</strong> INTERVENTI IN MATERIA DI BILANCIO E DI CONTABILITÀ REGIONALE</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art2"><strong><i class="fa fa-caret-down"></i>Art. 2.</strong> (Rifinanziamento delle leggi regionali di spesa)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art3"><strong><i class="fa fa-caret-down"></i>Art. 3.</strong> (Aumenti di capitale in società a partecipazione regionale)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art4"><strong><i class="fa fa-caret-down"></i>Art. 4.</strong> (Modifiche alla l.r. 23/2003 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art4bis"><strong><i class="fa fa-caret-down"></i>Art. 4 bis.</strong> (Efficacia temporale di agevolazioni concernenti la tassa automobilistica)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art5"><strong><i class="fa fa-caret-down"></i>Art. 5.</strong> (Tassa regionale per il diritto allo studio universitario e per l'abilitazione all'esercizio professionale. Articolo 3 della l.r. 53/1996 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art6"><strong><i class="fa fa-caret-down"></i>Art. 6.</strong> (Abrogazione del comma 3 dell'articolo 2 della l.r. 41/1992 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art7"><strong><i class="fa fa-caret-down"></i>Art. 7.</strong> (Interpretazione autentica del comma 3 dell'articolo 24 della l.r. 7/2001 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap3"><strong><i class="fa fa-caret-down"></i>Capo III.</strong> PROVVEDIMENTI IN MATERIA DI FINANZA LOCALE</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art8"><strong><i class="fa fa-caret-down"></i>Art. 8.</strong> (Finalità)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art9"><strong><i class="fa fa-caret-down"></i>Art. 9.</strong> (Strumenti di garanzia)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art10"><strong><i class="fa fa-caret-down"></i>Art. 10.</strong> (Utilizzo del fondo)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art11"><strong><i class="fa fa-caret-down"></i>Art. 11.</strong> (Studi di fattibilità)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art12"><strong><i class="fa fa-caret-down"></i>Art. 12.</strong> (Coordinamento di emissioni obbligazionarie)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art13"><strong><i class="fa fa-caret-down"></i>Art. 13.</strong> (Acquisizione di rating per enti di piccole o modeste dimensioni)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art13bis"><strong><i class="fa fa-caret-down"></i>Art. 13 bis.</strong> </a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap4"><strong><i class="fa fa-caret-down"></i>Capo IV.</strong> PROVVEDIMENTI IN MATERIA DI PERSONALE REGIONALE</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art14"><strong><i class="fa fa-caret-down"></i>Art. 14.</strong> (Asilo nido della Regione Piemonte)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art15"><strong><i class="fa fa-caret-down"></i>Art. 15.</strong> (Trattamento economico accessorio del personale)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art16"><strong><i class="fa fa-caret-down"></i>Art. 16.</strong> (Retribuzione prestazioni straordinarie)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art17"><strong><i class="fa fa-caret-down"></i>Art. 17.</strong> (Modifica dell' articolo 1 della l.r. 39/1998 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art18"><strong><i class="fa fa-caret-down"></i>Art. 18.</strong> (Modifica dell' articolo 1, comma 8 bis, della l.r. 39/1998 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap5"><strong><i class="fa fa-caret-down"></i>Capo V.</strong> DISPOSIZIONI IN MATERIA DI SVILUPPO E QUALIFICAZIONE DELL'ARTIGIANATO</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art19"><strong><i class="fa fa-caret-down"></i>Art. 19.</strong> (Disposizioni in materia di consorzi e cooperative di garanzia collettiva fidi)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art19bis"><strong><i class="fa fa-caret-down"></i>Art. 19 bis.</strong> (Sostituzione dell' articolo 22 della legge regionale 9 maggio 1997, n. 21 '' Norme per lo sviluppo e la qualificazione dell'artigianato '')</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap6"><strong><i class="fa fa-caret-down"></i>Capo VI.</strong> PROVVEDIMENTI IN MATERIA DI SANITÀ</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art20"><strong><i class="fa fa-caret-down"></i>Art. 20.</strong> (Parco della Salute)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art21"><strong><i class="fa fa-caret-down"></i>Art. 21.</strong> (Programma assicurativo per rischi di responsabilità civile delle aziende sanitarie regionali)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art21bis"><strong><i class="fa fa-caret-down"></i>Art. 21 bis.</strong> (Liquidazione coatta amministrativa impresa assicurativa)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art22"><strong><i class="fa fa-caret-down"></i>Art. 22.</strong> (Attività di prevenzione per il contrasto del doping, l'abuso dei farmaci e i comportamenti a rischio nella pratica sportiva dilettantistica ed amatoriale)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art23"><strong><i class="fa fa-caret-down"></i>Art. 23.</strong> (Interventi socio-sanitari a sostegno degli anziani non autosufficienti)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art23bis"><strong><i class="fa fa-caret-down"></i>Art. 23 bis.</strong> (Disposizioni in materia di presidi socio-assistenziali)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art24"><strong><i class="fa fa-caret-down"></i>Art. 24.</strong> (Rete regionale per le malattie rare)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art25"><strong><i class="fa fa-caret-down"></i>Art. 25.</strong> (Interventi contro il randagismo)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art25bis"><strong><i class="fa fa-caret-down"></i>Art. 25 bis.</strong> (Variazione della legge regionale 18 gennaio 1995, n. 8 '' Finanziamento, gestione patrimoniale ed economico finanziaria delle Unità Sanitarie Locali e delle Aziende Ospedaliere '' e della legge regionale 4 marzo 2003, n. 2 '' Legge finanziaria per l'anno 2003 '')</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art25ter"><strong><i class="fa fa-caret-down"></i>Art. 25 ter.</strong> (Sostituzione del comma 7 dell'articolo 3 della legge regionale 18 maggio 2004, n. 11 '' Misure straordinarie per i presidi ospedalieri della Commissione Istituti Ospitalieri Valdesi - CIOV '')</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap7"><strong><i class="fa fa-caret-down"></i>Capo VII.</strong> PROVVEDIMENTI IN MATERIA DI INFRASTRUTTURE</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art26"><strong><i class="fa fa-caret-down"></i>Art. 26.</strong> (...)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art27"><strong><i class="fa fa-caret-down"></i>Art. 27.</strong> (Piano nazionale della sicurezza stradale)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art28"><strong><i class="fa fa-caret-down"></i>Art. 28.</strong> (Realizzazione di opere connesse al nodo ferroviario di Novara)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art28bis"><strong><i class="fa fa-caret-down"></i>Art. 28 bis.</strong> (Infrastrutture)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art29"><strong><i class="fa fa-caret-down"></i>Art. 29.</strong> (Agevolazioni per la mobilità dei portatori di handicap)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art30"><strong><i class="fa fa-caret-down"></i>Art. 30.</strong> (Interventi per la sicurezza sui servizi ferroviari)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap8"><strong><i class="fa fa-caret-down"></i>Capo VIII.</strong> PROVVEDIMENTI IN MATERIE DIVERSE</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art31"><strong><i class="fa fa-caret-down"></i>Art. 31.</strong> (Interventi sui beni culturali)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art32"><strong><i class="fa fa-caret-down"></i>Art. 32.</strong> (Contributi per scuole materne)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art33"><strong><i class="fa fa-caret-down"></i>Art. 33.</strong> (Incremento del fondo per gli accordi di programma)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art34"><strong><i class="fa fa-caret-down"></i>Art. 34.</strong> (...)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art34bis"><strong><i class="fa fa-caret-down"></i>Art. 34 bis.</strong> (Modifiche alla legge regionale 3 agosto 2004, n. 20 "Modifiche e integrazioni alla legge regionale 18 marzo 1992, n. 16 - Diritto allo studio universitario - modificata dalla legge regionale 7 dicembre 2000, n. 58")</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art34ter"><strong><i class="fa fa-caret-down"></i>Art. 34 ter.</strong> (Esercizio del diritto di prelazione)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art34quater"><strong><i class="fa fa-caret-down"></i>Art. 34 quater.</strong> (Proroga dei termini per la presentazione delle domande di autorizzazione per gli scarichi di acque reflue domestiche)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art34quinquies"><strong><i class="fa fa-caret-down"></i>Art. 34 quinquies.</strong> (Disposizioni finanziarie per l'anno 2005)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art34sexies"><strong><i class="fa fa-caret-down"></i>Art. 34 sexies.</strong> (Interventi in materia di edilizia residenziale)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="capoToc"><span class="capoToc"><a href="#cap9"><strong><i class="fa fa-caret-down"></i>Capo IX.</strong> DISPOSIZIONI TRANSITORIE E FINALI</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art35"><strong><i class="fa fa-caret-down"></i>Art. 35.</strong> (Norma transitoria)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art36"><strong><i class="fa fa-caret-down"></i>Art. 36.</strong> (Dichiarazione d'urgenza)</a></span></li>
+	              
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoa"><strong><i class="fa fa-caret-down"></i>Allegato A</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatob"><strong><i class="fa fa-caret-down"></i>Allegato B</strong></a></span></li>
+	              
+	            
+	          </ul>
+	        </div>
+	      </div>
+	     </div>
+      
+
+<div class="NIR">
+      <a id="LR" name="LR"></a>
+      <div class="LeggeRegionale">
+      <p class="formulainiziale">
+                   <div class="formulainiziale">
+				<p><div class="formulainiziale">Il Consiglio regionale ha approvato.</div></p>
+				<p><div class="formulainiziale">Il Commissario del Governo ha apposto il</div></p>
+				<div class="preambolo"><div class="formulainiziale"><p><div class="formulainiziale">visto.</div></p> 
+<p><div class="formulainiziale">IL PRESIDENTE DELLA GIUNTA REGIONALE</div></p></div></div>
+				<p><div class="formulainiziale">promulga</div></p>
+				<p><div class="formulainiziale">la seguente legge:</div></p>
+			</div>
+      </p>
+      
+			<div class="articolato" id="articolato">
+			  <div id="tooltipnota"></div>
+			  <!-- id: 914223 --><a id="cap1" name="cap1"></a><div class="capo">
+<div class="num">Capo I.&nbsp;</div><div class="rubrica">INTERVENTI IN MATERIA DI TRIBUTI REGIONALI</div><!-- id: 914227 --><a id="art1" name="art1"></a><div class="articolo">
+<div class="num">Art. 1.&nbsp;</div><div class="rubrica">(Disposizioni in materia di imposta regionale sulle attività produttive)</div><!-- id: 914231 --><a id="art1-com1" name="art1-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								La Regione Piemonte esercita i relativi poteri di accertamento, di riscossione e di utilizzo del gettito come previsti e disciplinati dal
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1997-12-15;446">decreto legislativo 15 dicembre 1997, n. 446</a>
+								(Istituzione dell'imposta regionale sulle attività produttive, revisione degli scaglioni, delle aliquote e delle detrazioni dell'IRPEF e istituzione di una addizionale regionale a tale imposta, nonchè riordino della disciplina dei tributi locali).
+							</div>  
+</div>
+<!-- id: 914236 --><a id="art1-com2" name="art1-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">I poteri di accertamento e di riscossione di cui al comma 1 sono esercitati mediante le competenti Agenzie fiscali.</div>  
+</div>
+<!-- id: 914241 --><a id="art1-com3" name="art1-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">I proventi di tale imposta vengono iscritti nell'Unità Previsionale di Base (UPB) 0902 (Bilanci e Finanze - Titolo I - Entrate proprie della Regione).</div>  
+</div>
+  
+</div>
+<!-- id: 1002675 --><a id="art1bis" name="art1bis"></a><div class="articolo">
+<div class="num">Art. 1 bis.<sup><a class="rifnota" href="#ndr1002675_0">[1]</a><a id="rndr1002675_0"></a></sup>&nbsp;</div><div class="rubrica">(...)</div>  
+</div>
+  
+</div>
+<!-- id: 914245 --><a id="cap2" name="cap2"></a><div class="capo">
+<div class="num">Capo II.&nbsp;</div><div class="rubrica">INTERVENTI IN MATERIA DI BILANCIO E DI CONTABILITÀ REGIONALE</div><!-- id: 914249 --><a id="art2" name="art2"></a><div class="articolo">
+<div class="num">Art. 2.&nbsp;</div><div class="rubrica">(Rifinanziamento delle leggi regionali di spesa)</div><!-- id: 914253 --><a id="art2-com1" name="art2-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								In applicazione di quanto previsto dall'
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-03-04;2@2026-12-03#art30">articolo 30 della legge regionale 4 marzo 2003, n. 2</a>
+								(Legge finanziaria per l'anno 2003), le leggi regionali di cui all'Allegato A sono rifinanziate nell'importo ivi indicato.
+							</div>  
+</div>
+  
+</div>
+<!-- id: 914257 --><a id="art3" name="art3"></a><div class="articolo">
+<div class="num">Art. 3.&nbsp;</div><div class="rubrica">(Aumenti di capitale in società a partecipazione regionale)</div><!-- id: 914261 --><a id="art3-com1" name="art3-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">È istituito nell'UPB 08042 (Programmazione e statistica - Rapp. con società a partecipazione regionale - Titolo II - Spese d'investimento) il "Fondo per la sottoscrizione di azioni o quote in società a partecipazione regionale", con uno stanziamento, in termini di competenza e di cassa, per l'anno finanziario 2004, pari a 4.185.900,00 euro.</div>  
+</div>
+<!-- id: 914265 --><a id="art3-com2" name="art3-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Le società per le quali è autorizzata la ricapitalizzazione sono riportate all'Allegato B.</div>  
+</div>
+<!-- id: 914268 --><a id="art3-com3" name="art3-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">L'autorizzazione di cui al comma 2 riguarda azioni o quote inoptate da parte di altri soci.</div>  
+</div>
+<!-- id: 914272 --><a id="art3-com4" name="art3-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Alla copertura della spesa si provvede mediante riduzione di pari importo dell'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento) del bilancio di previsione per l'anno finanziario 2004.</div>  
+</div>
+  
+</div>
+<!-- id: 914275 --><a id="art4" name="art4"></a><div class="articolo">
+<div class="num">Art. 4.&nbsp;</div><div class="rubrica">
+							(Modifiche alla
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;23@2026-12-03">l.r. 23/2003</a>
+							)
+						</div><!-- id: 914279 --><a id="art4-com1" name="art4-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">Dopo il 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2026-12-03#art2-com3">comma 3 dell'articolo 2 della legge regionale 23 settembre 2003 n. 23</a> (Disposizioni in materia di tasse automobilistiche) è aggiunto il seguente: " 
+<div class="virgolette"><div class="corpo"><div class="comma"><div class="corpo"><div class="num"><div class="corpo">3 bis.</div></div> La facoltà della periodicità quadrimestrale per i versamenti è altresì prevista per le autovetture e gli autoveicoli per trasporto promiscuo persone e cose, alimentati a gasolio e non conformi alla 
+ <a target="_blank" href="http://eur-lex.europa.eu/eli/dir/1991/6/oj/ita">direttiva 91/441/CEE del Consiglio del 26 giugno 1991</a> , concernente il ravvicinamento delle legislazioni degli Stati membri relative alle misure da adottare contro l'inquinamento atmosferico con le emissioni dei veicoli a motore.</div></div></div></div> ".</div></div>
+							</div>  
+</div>
+<!-- id: 914283 --><a id="art4-com2" name="art4-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">Alla 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;23@2026-12-03#art4-com1-letd">lettera d) del comma 1 dell'articolo 4 della l.r. 23/2003</a> le parole " 
+<div class="virgolette"><div class="corpo">autoveicoli speciali</div></div> " sono sostituite con la parola " 
+<div class="virgolette"><div class="corpo">autocaravan</div></div> ".</div></div>
+							</div>  
+</div>
+<!-- id: 914287 --><a id="art4-com3" name="art4-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">Dopo la 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;23@2026-12-03#art5-com1-letc">lettera c) del comma 1 dell'articolo 5 della l.r. 23/2003</a> è aggiunta la seguente: " 
+<div class="virgolette"><div class="corpo"><div class="el"><div class="corpo"><div class="num"><div class="corpo">c bis)</div></div> autobus e autovetture adibite a servizio di noleggio con conducente ( 
+ <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art85">articolo 85 decreto legislativo 30 aprile 1992, n. 285</a></div></div></div></div> "Nuovo codice della strada" 
+<div class="virgolette"><div class="corpo">)</div></div> ".</div></div>
+							</div>  
+</div>
+<!-- id: 914291 --><a id="art4-com4" name="art4-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">Alla 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;23@2026-12-03#art5-com2-letb">lettera b) del comma 2 dell'articolo 5 della l.r. 23/2003</a> dopo la parola " 
+<div class="virgolette"><div class="corpo">incendi</div></div> " sono aggiunte le parole " 
+<div class="virgolette"><div class="corpo">e di protezione civile</div></div> ".</div></div>
+							</div>  
+</div>
+<!-- id: 1028795 --><a id="art4-com5" name="art4-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">								<div class="mod"><div class="corpo">La 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;23@2026-12-03#art5-com2-letg">lettera g) del comma 2 dell'articolo 5 della l.r. 23/2003</a> è sostituita dalla seguente: " 
+<div class="virgolette"><div class="corpo"><div class="el"><div class="corpo"><div class="num"><div class="corpo">g)</div></div> gli autoveicoli elettrici e quelli alimentati a gas metano e a Gas da Petrolio Liquefatti (GPL), già dotati di dispositivo per la circolazione con gas metano o GPL all'atto della immatricolazione</div></div></div></div> ".</div></div>
+							
+						</div><sup><a class="rifnota" href="#ndr1028795_0">[2]</a><a id="rndr1028795_0"></a></sup>  
+</div>
+  
+</div>
+<!-- id: 998882 --><a id="art4bis" name="art4bis"></a><div class="articolo">
+<div class="num">Art. 4 bis.<sup><a class="rifnota" href="#ndr998882_0">[3]</a><a id="rndr998882_0"></a></sup>&nbsp;</div><div class="rubrica">(Efficacia temporale di agevolazioni concernenti la tassa automobilistica) </div><!-- id: 998883 --><a id="art4bis-com1" name="art4bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Ai sensi dell'articolo 2, commi 22 e 23, della legge 24 dicembre 2003, n. 350 (Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato - Legge finanziaria 2004), l'esenzione dalla tassa automobilistica di cui all' articolo 5, comma 2, lettera g), della legge regionale 23 settembre 2003, n. 23 (Disposizioni in materia di tasse automobilistiche), continua ad applicarsi sino al 31 dicembre 2006. A decorrere dal 1° gennaio 2007 agli autoveicoli indicati nella predetta disposizione regionale si applica la disciplina agevolativa prevista dalla normativa statale. </div>  
+</div>
+  
+</div>
+<!-- id: 914299 --><a id="art5" name="art5"></a><div class="articolo">
+<div class="num">Art. 5.&nbsp;</div><div class="rubrica">
+							(Tassa regionale per il diritto allo studio universitario e per l'abilitazione all'esercizio professionale.
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1996;53@2026-12-03#art3">Articolo 3 della l.r. 53/1996</a>
+							)
+						</div><!-- id: 914303 --><a id="art5-com1" name="art5-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								L'importo della tassa regionale per il diritto allo studio universitario di cui all'
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1996-08-01;53@2026-12-03#art3">articolo 3 della legge regionale 1° agosto 1996, n. 53</a>
+								è determinato, a decorrere dall'anno accademico 2004-2005, in euro 110,00.
+							</div>  
+</div>
+<!-- id: 914307 --><a id="art5-com2" name="art5-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Per gli anni successivi la Giunta regionale aggiorna tale importo con riferimento alla variazione annuale dell'indice generale dell'Istituto Centrale di Statistica (ISTAT) dei prezzi al consumo per le famiglie e gli operai.</div>  
+</div>
+  
+</div>
+<!-- id: 914310 --><a id="art6" name="art6"></a><div class="articolo">
+<div class="num">Art. 6.&nbsp;</div><div class="rubrica">
+							(Abrogazione del
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1992;41@2026-12-03#art2-com3">comma 3 dell'articolo 2 della l.r. 41/1992</a>
+							)
+						</div><!-- id: 914313 --><a id="art6-com1" name="art6-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">Il 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1992-08-25;41@2026-12-03#art2-com3">comma 3 dell'articolo 2 della legge regionale 25 agosto 1992, n. 41</a> (Istituzione nel bilancio regionale di un fondo per l'avvio ed il sostegno di iniziative previste da Regolamenti o Direttive Comunitarie) è abrogato.</div></div>
+							</div>  
+</div>
+  
+</div>
+<!-- id: 914317 --><a id="art7" name="art7"></a><div class="articolo">
+<div class="num">Art. 7.&nbsp;</div><div class="rubrica">
+							(Interpretazione autentica del
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2001;7@2026-12-03#art24-com3">comma 3 dell'articolo 24 della l.r. 7/2001</a>
+							)
+						</div><!-- id: 914321 --><a id="art7-com1" name="art7-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								L'espressione "fatta eccezione per le autorizzazioni di spesa di natura obbligatoria" di cui al
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2001-04-11;7@2026-12-03#art24-com3">comma 3 dell'articolo 24 della legge regionale 11 aprile 2001, n. 7</a>
+								(Ordinamento contabile della Regione Piemonte) è intesa nel senso che le variazioni compensative ivi precluse sono solo quelle fra capitoli che prevedano tutti spese di carattere obbligatorio.
+							</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914325 --><a id="cap3" name="cap3"></a><div class="capo">
+<div class="num">Capo III.&nbsp;</div><div class="rubrica">PROVVEDIMENTI IN MATERIA DI FINANZA LOCALE</div><!-- id: 914330 --><a id="art8" name="art8"></a><div class="articolo">
+<div class="num">Art. 8.&nbsp;</div><div class="rubrica">(Finalità)</div><!-- id: 914335 --><a id="art8-com1" name="art8-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al fine di ottimizzare l'impiego delle risorse per la realizzazione di opere pubbliche o di pubblica utilità, ampliando la capacità finanziaria del sistema degli enti locali della regione anche attraverso l'emissione di prestiti obbligazionari o l'utilizzo di nuovi strumenti finanziari, la Regione attua interventi di promozione, coordinamento e garanzia a norma degli articoli seguenti del presente capo.</div>  
+</div>
+  
+</div>
+<!-- id: 914339 --><a id="art9" name="art9"></a><div class="articolo">
+<div class="num">Art. 9.&nbsp;</div><div class="rubrica">(Strumenti di garanzia)</div><!-- id: 914346 --><a id="art9-com1" name="art9-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								Le somme iscritte nel bilancio quali economie da trasferimenti vincolati dallo Stato nelle materie di competenza esclusiva della Regione costituiscono, secondo i principi del federalismo fiscale sanciti dall'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art119">articolo 119 della Costituzione</a>
+								, un fondo unico di garanzia utilizzabile dalla Regione stessa e dal sistema degli enti locali piemontesi secondo le modalità stabilite con apposito provvedimento della Giunta regionale.
+							</div>  
+</div>
+  
+</div>
+<!-- id: 914352 --><a id="art10" name="art10"></a><div class="articolo">
+<div class="num">Art. 10.&nbsp;</div><div class="rubrica">(Utilizzo del fondo)</div><!-- id: 914358 --><a id="art10-com1" name="art10-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Le risorse di cui all'articolo 9 sono utilizzate a garanzia delle iniziative tese a migliorare la situazione finanziaria degli enti locali.</div>  
+</div>
+<!-- id: 914364 --><a id="art10-com2" name="art10-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Le iniziative di cui al comma 1, da concordarsi fra la Regione Piemonte e gli enti locali interessati, prevedono l'utilizzo dei seguenti strumenti:</div><!-- id: 914370 --><a id="art10-com2-leta" name="art10-com2-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">contratti di swap per la rinegoziazione del debito pregresso e per il contenimento dei relativi oneri;</div>  
+</div>
+<!-- id: 914376 --><a id="art10-com2-letb" name="art10-com2-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">
+									finanza di progetto, nel rispetto dei principi e dei criteri direttivi dettati dall'
+									 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;2@2026-12-03#art14-com2">articolo 14, comma 2, della l.r. 2/2003</a>
+									;
+								</div>  
+</div>
+<!-- id: 914383 --><a id="art10-com2-letc" name="art10-com2-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">esternalizzazione dei servizi non essenziali, al fine di contenere i relativi costi, anche mediante gestioni comuni a diversi enti;</div>  
+</div>
+<!-- id: 914389 --><a id="art10-com2-letd" name="art10-com2-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">ogni altra iniziativa ritenuta idonea allo scopo.</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914394 --><a id="art11" name="art11"></a><div class="articolo">
+<div class="num">Art. 11.&nbsp;</div><div class="rubrica">(Studi di fattibilità)</div><!-- id: 914401 --><a id="art11-com1" name="art11-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Lo studio di fattibilità per le opere di costo complessivo superiore a 10 milioni di euro è lo strumento ordinario preliminare ai fini dell'assunzione delle decisioni di investimento da parte delle amministrazioni pubbliche interessate.</div>  
+</div>
+<!-- id: 914406 --><a id="art11-com2" name="art11-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Per le finalità di cui alla presente legge, la Regione Piemonte può intervenire nella predisposizione degli studi di fattibilità tecnica e finanziaria dei progetti, secondo le modalità stabilite mediante apposito provvedimento.</div>  
+</div>
+  
+</div>
+<!-- id: 914413 --><a id="art12" name="art12"></a><div class="articolo">
+<div class="num">Art. 12.&nbsp;</div><div class="rubrica">(Coordinamento di emissioni obbligazionarie)</div><!-- id: 914419 --><a id="art12-com1" name="art12-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Giunta regionale è autorizzata ad effettuare interventi volti ad agevolare le emissioni obbligazionarie da parte degli enti locali.</div>  
+</div>
+<!-- id: 914425 --><a id="art12-com2" name="art12-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">A tal fine, la Giunta adotta misure di coordinamento finalizzate a consentire emissioni congiunte da parte degli enti locali che, a causa delle loro limitate capacità di indebitamento, non possono accedere al mercato del credito in condizioni favorevoli.</div>  
+</div>
+  
+</div>
+<!-- id: 914431 --><a id="art13" name="art13"></a><div class="articolo">
+<div class="num">Art. 13.&nbsp;</div><div class="rubrica">(Acquisizione di rating per enti di piccole o modeste dimensioni)</div><!-- id: 914436 --><a id="art13-com1" name="art13-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Nell'ambito degli interventi e delle misure previste dall'articolo 10, ove le dimensioni degli enti locali interessati sia tale da non consentire l'attribuzione di un rating da parte delle società di valutazione del merito di credito, la Giunta regionale è autorizzata a richiedere a tali società l'assegnazione di uno o più rating alla singola operazione finanziaria, prestando le richieste garanzie.</div>  
+</div>
+  
+</div>
+<!-- id: 998885 --><a id="art13bis" name="art13bis"></a><div class="articolo">
+<div class="num">Art. 13 bis.<sup><a class="rifnota" href="#ndr998885_0">[4]</a><a id="rndr998885_0"></a></sup>&nbsp;</div><div class="rubrica"></div><!-- id: 998886 --><a id="art13bis-com1" name="art13bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">In attuazione dell' articolo 4, comma 38, della l. 350/2003 , con decorrenza dal 1° gennaio 2004 l'introito dei proventi dei canoni derivanti dall'utilizzazione delle acque pubbliche ricadenti nel territorio della Provincia del Verbano Cusio Ossola è annualmente trasferito alla Provincia medesima. </div>  
+</div>
+<!-- id: 998887 --><a id="art13bis-com2" name="art13bis-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Il trasferimento di cui al comma 1 e le modalità di applicazione delle disposizioni di cui all' articolo 4, comma 38, della l. 350/2003 sono definite mediante specifico accordo di programma che determina altresì l'entità della riserva sull'importo da trasferire per il finanziamento delle attività regionali di monitoraggio e studio in materia di risorse idriche. </div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914442 --><a id="cap4" name="cap4"></a><div class="capo">
+<div class="num">Capo IV.&nbsp;</div><div class="rubrica">PROVVEDIMENTI IN MATERIA DI PERSONALE REGIONALE</div><!-- id: 914448 --><a id="art14" name="art14"></a><div class="articolo">
+<div class="num">Art. 14.&nbsp;</div><div class="rubrica">(Asilo nido della Regione Piemonte)</div><!-- id: 914454 --><a id="art14-com1" name="art14-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione finanzia la realizzazione dell'asilo nido regionale. L'asilo può essere aperto non solo ai figli dei dipendenti regionali ma anche ai figli di altri cittadini secondo criteri definiti dalla Giunta regionale, sentita la competente commissione consiliare.</div>  
+</div>
+<!-- id: 914460 --><a id="art14-com2" name="art14-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Per la realizzazione dell'opera di cui al comma 1 si provvede con le risorse di cui alla UPB di nuova istituzione denominata 07992 (Organizzazione Risorse Umane - Direzione - Titolo II - Spese d'investimento). Le relative disponibilità finanziarie, per l'anno 2004, sono incrementate di 590.000,00 euro.</div>  
+</div>
+<!-- id: 914466 --><a id="art14-com3" name="art14-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Alla copertura della spesa di cui al comma 2 si provvede con riduzione di pari importo dell'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento) del bilancio di previsione per l'anno finanziario 2004.</div>  
+</div>
+  
+</div>
+<!-- id: 914472 --><a id="art15" name="art15"></a><div class="articolo">
+<div class="num">Art. 15.&nbsp;</div><div class="rubrica">(Trattamento economico accessorio del personale)</div><!-- id: 914479 --><a id="art15-com1" name="art15-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Le risorse aggiuntive che hanno incrementato, ai sensi dei contratti collettivi, rispettivamente i fondi per la retribuzione di posizione e di risultato per il personale dirigente nonchè le risorse per le politiche di sviluppo del personale delle altre categorie sono acquisite nelle disponibilità per il trattamento accessorio.</div>  
+</div>
+<!-- id: 914486 --><a id="art15-com2" name="art15-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Sono, altresì, acquisite e destinate per i trattamenti accessori, dall'anno 2004, le ulteriori risorse iscritte nell'UPB 09071 (Bilanci e Finanze - Trattamento economico del personale - Titolo I - Spese correnti) del bilancio di previsione per l'anno finanziario 2004 e nella stessa UPB del bilancio pluriennale 2004-2006.</div>  
+</div>
+  
+</div>
+<!-- id: 914495 --><a id="art16" name="art16"></a><div class="articolo">
+<div class="num">Art. 16.&nbsp;</div><div class="rubrica">(Retribuzione prestazioni straordinarie)</div><!-- id: 914503 --><a id="art16-com1" name="art16-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Giunta regionale è autorizzata a disporre il pagamento delle prestazioni straordinarie, autorizzate anche in deroga a quelle retribuibili a norma dei contratti collettivi di lavoro, effettuate dal personale impegnato nelle azioni tecnico-amministrative o di monitoraggio relative alle opere di ricostruzione e messa in sicurezza degli abitati e delle infrastrutture e nella riparazione dei danni subiti da soggetti privati e dalle imprese causati dall'alluvione verificatasi in Piemonte nel mese di ottobre 2000 o dagli eventi per cui è dichiarato lo stato di emergenza.</div>  
+</div>
+<!-- id: 914511 --><a id="art16-com2" name="art16-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">La disposizione di cui al comma 1 si applica anche al personale impiegato nelle attività amministrative regionali riguardanti l'evento "Olimpiadi invernali Torino 2006" nonchè al personale del Consiglio regionale impegnato nelle attività di supporto alle sedute dell'Assemblea e degli altri organismi consiliari istituzionalmente costituiti.</div>  
+</div>
+  
+</div>
+<!-- id: 914518 --><a id="art17" name="art17"></a><div class="articolo">
+<div class="num">Art. 17.&nbsp;</div><div class="rubrica">
+							(Modifica dell'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1998;39@2026-12-03#art1">articolo 1 della l.r. 39/1998</a>
+							)
+						</div><!-- id: 914526 --><a id="art17-com1" name="art17-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">All' 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1998-12-01;39@2026-12-03#art1">articolo 1 della legge regionale 1 dicembre 1998, n. 39</a> (Norme sull'organizzazione degli uffici di comunicazione e sull'ordinamento del personale assegnato) e successive modifiche viene aggiunto il seguente comma: " 
+<div class="virgolette"><div class="corpo"><div class="comma"><div class="corpo"><div class="num"><div class="corpo">5 bis.</div></div> Il limite massimo dei tre quinti stabilito al comma 5 non si applica all'Ufficio di comunicazione dell'Ufficio di Presidenza del Consiglio regionale limitatamente alle quote di risorse finanziarie, assegnate ai Consiglieri segretari, risultanti dal riparto effettuato con deliberazione ai sensi del comma 7.</div></div></div></div> ".</div></div>
+							</div>  
+</div>
+  
+</div>
+<!-- id: 914534 --><a id="art18" name="art18"></a><div class="articolo">
+<div class="num">Art. 18.&nbsp;</div><div class="rubrica">
+							(Modifica dell'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1998;39@2026-12-03#art1-com8bis">articolo 1, comma 8 bis, della l.r. 39/1998</a>
+							)
+						</div><!-- id: 914542 --><a id="art18-com1" name="art18-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								<div class="mod"><div class="corpo">Il 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1998;39@2026-12-03#art1-com8bis">comma 8 bis dell'articolo 1 della l.r. 39/1998</a> è sostituito dal seguente: " 
+<div class="virgolette"><div class="corpo"><div class="comma"><div class="corpo"><div class="num"><div class="corpo">8 bis.</div></div> Le risorse finanziarie di cui all'articolo 1, comma 3, sono incrementabili in misura sufficiente a garantire una somma corrispondente ad un monte ore complessivo di straordinari computato in ragione del limite individuale annuo 1999, per il personale addetto alla guida degli automezzi in dotazione ai componenti della Giunta regionale e dell'Ufficio di Presidenza del Consiglio regionale e la remunerazione delle particolari condizioni di disagio proprie dell'attività svolta. In armonia con i principi di cui all' 
+ <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-30;165~art14-com2">articolo 14, comma 2, del decreto legislativo 30 marzo 2001, n. 165</a> (Norme generali sull'ordinamento del lavoro alle dipendenze delle amministrazioni pubbliche), al personale sopra citato è corrisposta, per il periodo di svolgimento delle mansioni sopra indicate, un'indennità in dodici mensilità, sostitutiva dei compensi per lavoro straordinario e per attività svolta in condizioni particolarmente disagiate. L'indennità viene fissata annualmente con provvedimento della Giunta regionale, d'intesa con l'Ufficio di Presidenza del Consiglio regionale.</div></div></div></div> ".</div></div>
+							</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914550 --><a id="cap5" name="cap5"></a><div class="capo">
+<div class="num">Capo V.&nbsp;</div><div class="rubrica">DISPOSIZIONI IN MATERIA DI SVILUPPO E QUALIFICAZIONE DELL'ARTIGIANATO</div><!-- id: 914558 --><a id="art19" name="art19"></a><div class="articolo">
+<div class="num">Art. 19.&nbsp;</div><div class="rubrica">(Disposizioni in materia di consorzi e cooperative di garanzia collettiva fidi)</div><!-- id: 914567 --><a id="art19-com1" name="art19-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								La Regione concede contributi finanziari per le spese relative sia alle fusioni sia alla costituzione di forme associative previste con provvedimento della Giunta regionale, fra i Confidi di cui all'
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1997-05-09;21@2026-12-03#art10">articolo 10 della legge regionale 9 maggio 1997, n. 21</a>
+								(Norme per lo sviluppo e la qualificazione dell'artigianato), nella misura massima del 50 per cento delle spese dichiarate ammissibili in base ai criteri stabiliti dalla Giunta regionale.
+							</div>  
+</div>
+<!-- id: 914577 --><a id="art19-com2" name="art19-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alle spese necessarie per l'attuazione di quanto disposto dal comma 1 si provvede mediante utilizzo degli stanziamenti dell'UPB 17071 (Commercio e Artigianato - Promozione sviluppo credito artigianato - Titolo I - Spese correnti) del bilancio di previsione per l'anno finanziario 2004.</div>  
+</div>
+  
+</div>
+<!-- id: 998889 --><a id="art19bis" name="art19bis"></a><div class="articolo">
+<div class="num">Art. 19 bis.<sup><a class="rifnota" href="#ndr998889_0">[5]</a><a id="rndr998889_0"></a></sup>&nbsp;</div><div class="rubrica">(Sostituzione dell' articolo 22 della legge regionale 9 maggio 1997, n. 21 '' Norme per lo sviluppo e la qualificazione dell'artigianato '') </div><!-- id: 998890 --><a id="art19bis-com1" name="art19bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">L' articolo 22 della l.r. 21/1997 , come modificata dalla legge regionale 31 agosto 1999, n. 24 é sostituito dal seguente: ''
+       <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            Art. 22. (Salvaguardia e sostegno del lavoro artigiano)
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            1. Per salvaguardare il patrimonio di professionalità di lavoro dipendente e imprenditoriale delle imprese artigiane la Regione concede contributi integrativi all'Ente bilaterale dell'artigianato piemontese (EBAP) e all'EBAP Formazione.
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            2. I contributi regionali sono determinati annualmente nel limite massimo di spesa autorizzato con legge di approvazione del bilancio e sono concessi, in relazione alle finalità contemplate dagli statuti dagli enti di cui al comma 1, per l'attuazione di programmi di intervento predisposti con lo scopo di:
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            a) incoraggiare l'esecuzione di accordi sindacali sottoscritti a salvaguardia dei livelli occupazionali;
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            b) contenere le esigenze finanziarie delle imprese connesse alla realizzazione di piani di riorganizzazione aziendale;
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            c) favorire la ripresa produttiva nei casi di interruzione dell'attività aziendale derivante da eventi dannosi di carattere straordinario ed imprevisto;
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            d) realizzare programmi di aggiornamento tecnico e professionale;
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            e) favorire il sostegno ai lavoratori dipendenti da aziende artigiane piemontesi sospesi dal lavoro a seguito di situazioni straordinarie e prolungate di crisi settoriali.
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            3. Per le finalità di cui al comma 2, lettere a), b), c), e d), il contributo non può superare l'80 per cento della spesa ritenuta ammissibile.
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            4. La concessione ed erogazione dei contributi é disposta dietro richiesta dell'EBAP e dell'EBAP Formazione da presentarsi entro il 31 ottobre di ogni anno, corredata da una relazione illustrativa che documenti le attività finanziate, le caratteristiche del programma e il piano economico - finanziario in esso previste.
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            5. Per le tipologie di intervento di cui al comma 2, lettere a), b), c) ed e) la Giunta regionale definisce i criteri di concessione dei contributi con proprio provvedimento. Per la tipologia di intervento di cui al comma 2, lettera d) i criteri e le modalità di rendicontazione sono determinati con il provvedimento di concessione del contributo.
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            6. Per l'anno 2004 la richiesta di contributo dell'EBAP, per gli interventi di cui al comma 2, lettera e), é presentata entro il 30 novembre 2004.
+            <br><div class="corpo"></div></br><br><div class="corpo"></div></br>
+            7. Per gli interventi di cui al comma 2, lettera e) sono ammissibili ai contributi regionali 2004 le somme erogate dall'EBAP a partire dal 1° gennaio 2004 ''.
+</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914585 --><a id="cap6" name="cap6"></a><div class="capo">
+<div class="num">Capo VI.&nbsp;</div><div class="rubrica">PROVVEDIMENTI IN MATERIA DI SANITÀ</div><!-- id: 914592 --><a id="art20" name="art20"></a><div class="articolo">
+<div class="num">Art. 20.&nbsp;</div><div class="rubrica">(Parco della Salute)</div><!-- id: 914598 --><a id="art20-com1" name="art20-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al fine di favorire l'integrazione dei poli di eccellenza ospedaliera con le attività di ricerca scientifica e tecnologica avanzata, di alta formazione e di aggiornamento professionale degli operatori, viene realizzato il Parco della Salute nella città di Torino utilizzando apposito finanziamento statale.</div>  
+</div>
+<!-- id: 914609 --><a id="art20-com2" name="art20-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla spesa a carico della Regione e relativa all'acquisto dell'area necessaria alla realizzazione dell'Ospedale Molinette 2, prevista in 60,540 milioni di euro, da erogare per 40,540 milioni di euro nell'anno 2004 e per 20 milioni di euro nell'anno 2005 si provvede mediante utilizzazione delle disponibilità iscritte all'UPB 28042 (Programmazione sanitaria - Edilizia ed attrezzature sanitarie - Titolo II - Spese d'investimento) per gli anni 2004 e 2005 e l'istituzione, nell'ambito della stessa UPB, di apposita spesa.</div>  
+</div>
+<!-- id: 914620 --><a id="art20-com3" name="art20-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">
+								Le autorizzazioni di spesa recate dalle leggi regionali 3 luglio 1996, n. 40 (Interventi urgenti di edilizia sanitaria.
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-03-11;67~art20">Articolo 20 legge 11 marzo 1988, n. 67</a>
+								), 24 marzo 2000, n. 24 (Interventi urgenti di edilizia sanitaria.
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-03-11;67~art20">Articolo 20 legge 11 marzo 1988, n. 67</a>
+								), 24 marzo 2000, n. 25 (Impegno finanziario per la realizzazione dell'Ospedale di Alba-Bra) e
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;2@2026-12-03">l.r. 2/2003</a>
+								vengono, conseguentemente, parzialmente trasferite all'anno 2006.
+							</div>  
+</div>
+  
+</div>
+<!-- id: 1024144 --><a id="art21" name="art21"></a><div class="articolo">
+<div class="num">Art. 21.<sup><a class="rifnota" href="#ndr1024144_0">[6]</a><a id="rndr1024144_0"></a></sup>&nbsp;</div><div class="rubrica">(Programma assicurativo per rischi di responsabilità civile delle aziende sanitarie regionali)
+						
+						
+						
+					</div><!-- id: 1024145 --><a id="art21-com1" name="art21-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione promuove la predisposizione di strumenti idonei a migliorare l'efficienza e l'economicità nella gestione dei rischi di responsabilità civile delle aziende sanitarie regionali. A tal fine gestisce, direttamente o tramite l'individuazione di una o più aziende sanitarie regionali cui attribuire il relativo incarico, un programma assicurativo regionale che comprende un fondo speciale sostitutivo o integrativo delle polizze assicurative. </div>  
+</div>
+<!-- id: 1024146 --><a id="art21-com2" name="art21-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Il fondo speciale è destinato al finanziamento degli esborsi che le aziende sanitarie regionali devono sostenere per il risarcimento dei sinistri di valore superiore alla franchigia stabilita dalla Regione. Le polizze assicurative, qualora previste ad integrazione del fondo speciale, sono destinate al finanziamento della quota eccedente l'ammontare del fondo su base annuale e degli esborsi relativi ai singoli sinistri di valore eccedente la franchigia per singolo sinistro. </div>  
+</div>
+<!-- id: 1024147 --><a id="art21-com3" name="art21-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">La Giunta regionale, sentita la commissione consiliare competente, individua:</div><!-- id: 1024148 --><a id="art21-com3-leta" name="art21-com3-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">l'assetto, i criteri e le modalità di gestione del programma assicurativo e i soggetti incaricati della gestione medesima; </div>  
+</div>
+<!-- id: 1024149 --><a id="art21-com3-letb" name="art21-com3-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">l'ammontare del fondo speciale; </div>  
+</div>
+<!-- id: 1024150 --><a id="art21-com3-letc" name="art21-com3-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">l'ammontare della franchigia per singolo sinistro che concorre all'erosione del fondo speciale; </div>  
+</div>
+<!-- id: 1024151 --><a id="art21-com3-letd" name="art21-com3-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">l'ammontare della franchigia frontale fissa e assoluta per sinistro a carico di ciascuna azienda sanitaria regionale che non concorre all'erosione del fondo speciale; </div>  
+</div>
+<!-- id: 1024152 --><a id="art21-com3-lete" name="art21-com3-lete"></a><div class="el">
+<div class="num">e)&nbsp;</div><div class="corpo">la quota della spesa sanitaria di competenza di ogni singola azienda sanitaria regionale da destinarsi al finanziamento del fondo. </div>  
+</div>
+  
+</div>
+<!-- id: 1024153 --><a id="art21-com4" name="art21-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Per assicurare la copertura finanziaria del fondo speciale le aziende sanitarie regionali trasferiscono alla Regione, o alle aziende sanitarie regionali incaricate della gestione del programma, le quote di cui al comma 3, lettera e). </div>  
+</div>
+<!-- id: 1024154 --><a id="art21-com5" name="art21-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">Per assicurare la copertura degli oneri assicurativi connessi alle polizze stipulate dalla Regione, direttamente o tramite una o più aziende sanitarie regionali delegate, si provvede con le somme stanziate sull'UPB DB20091. </div>  
+</div>
+  
+</div>
+<!-- id: 1026813 --><a id="art21bis" name="art21bis"></a><div class="articolo">
+<div class="num">Art. 21 bis.<sup><a class="rifnota" href="#ndr1026813_0">[7]</a><a id="rndr1026813_0"></a></sup>&nbsp;</div><div class="rubrica">(Liquidazione coatta amministrativa impresa assicurativa) </div><!-- id: 1026814 --><a id="art21bis-com1" name="art21bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Nell'ambito del programma assicurativo per i rischi di responsabilità civile delle aziende sanitarie regionali di cui all'articolo 21, qualora l'impresa aggiudicataria della polizza assicurativa integrativa del fondo speciale sia assoggettata a procedura di liquidazione coatta amministrativa, la Giunta regionale è autorizzata ad erogare alle aziende del servizio sanitario regionale, a titolo di anticipazione, con facoltà di rivalsa, le somme a copertura degli esborsi relativi ai sinistri rientranti per valore nei limiti della polizza per la parte di competenza dell'impresa assicurativa. </div>  
+</div>
+<!-- id: 1026815 --><a id="art21bis-com2" name="art21bis-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Le somme percepite dalle aziende sanitarie regionali relativamente ai sinistri di cui al comma 1, a seguito dell'insinuazione nel passivo fallimentare dell'impresa assicurativa sottoposta a procedura di liquidazione coatta amministrativa, sono trasferite alla Regione con le modalità stabilite con provvedimento della Giunta regionale. </div>  
+</div>
+<!-- id: 1026816 --><a id="art21bis-com3" name="art21bis-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Alla spesa di cui al comma 1 si provvede per l'anno 2012 con le risorse finanziarie stanziate nell'UPB DB20151 e per gli anni successivi con le risorse finanziarie individuate secondo le modalità previste dall' articolo 8 della l.r. 7/2001 e dall' articolo 30 della legge regionale 4 marzo 2003, n. 2 (Legge finanziaria per l'anno 2003). </div>  
+</div>
+  
+</div>
+<!-- id: 914725 --><a id="art22" name="art22"></a><div class="articolo">
+<div class="num">Art. 22.&nbsp;</div><div class="rubrica">(Attività di prevenzione per il contrasto del doping, l'abuso dei farmaci e i comportamenti a rischio nella pratica sportiva dilettantistica ed amatoriale)</div><!-- id: 914739 --><a id="art22-com1" name="art22-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								Al fine di tutelare coloro i quali praticano lo sport a livello dilettantistico ed amatoriale nell'ambito delle competenze regionali previste dall'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-12-14;376~art5">articolo 5 della legge 14 dicembre 2000, n. 376</a>
+								(Disciplina della tutela sanitaria delle attività sportive e della lotta contro il doping), la Regione Piemonte, di concerto con le Federazioni sportive, gli enti di promozione sportiva ed il Centro regionale antidoping di Orbassano, promuove iniziative di prevenzione, informazione e monitoraggio delle situazioni a rischio.
+							</div>  
+</div>
+<!-- id: 914752 --><a id="art22-com2" name="art22-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Tali attività sono svolte sulla base di convenzioni annuali appositamente stipulate tra i soggetti di cui al comma 1. Le convenzioni disciplinano altresì i criteri, le metodologie antidoping e i relativi finanziamenti.</div>  
+</div>
+<!-- id: 914771 --><a id="art22-com3" name="art22-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">La copertura della spesa per l'attuazione del presente articolo, stimabile in 500 mila euro, è così articolata:</div><!-- id: 914783 --><a id="art22-com3-leta" name="art22-com3-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">alle spese relative all'utilizzo delle attrezzature del laboratorio del Centro regionale antidoping di Orbassano si fa fronte con gli stanziamenti di cui all'UPB 29992 (Controllo delle attività sanitarie - Direzione - Titolo II - Spese d'investimento);</div>  
+</div>
+<!-- id: 914798 --><a id="art22-com3-letb" name="art22-com3-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">alle spese per le campagne informative e per la formazione sulla tutela della salute si fa fronte con gli stanziamenti della UPB 29061 (Controllo delle attività sanitarie - Organizzazione personale Risorse umane - Titolo I - Spese correnti) e della UPB 06011 (Comunicazione istituzionale della Giunta - Relazioni esterne della Giunta - Titolo I - Spese correnti);</div>  
+</div>
+<!-- id: 914811 --><a id="art22-com3-letc" name="art22-com3-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">alle spese connesse alle attività di contrasto al doping e di controllo antidoping si fa fronte con gli stanziamenti della UPB 21041(Turismo Sport Parchi - Sport - Titolo I - Spese correnti).</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914825 --><a id="art23" name="art23"></a><div class="articolo">
+<div class="num">Art. 23.&nbsp;</div><div class="rubrica">(Interventi socio-sanitari a sostegno degli anziani non autosufficienti)</div><!-- id: 914837 --><a id="art23-com1" name="art23-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al fine di ottimizzare l'effetto degli interventi socio-sanitari a sostegno degli anziani non autosufficienti, gli indirizzi programmatici sulla gestione delle risorse che la Regione a tal scopo destina nell'anno 2004 per il finanziamento delle Aziende Sanitarie Regionali (ASR) e quale contributo agli Enti gestori delle funzioni socio-assistenziali, sono disposti dalla Giunta regionale su proposta degli Assessori alla Sanità e alle Politiche Sociali.</div>  
+</div>
+<!-- id: 914847 --><a id="art23-com2" name="art23-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Per rendere più efficienti ed efficaci gli interventi nel settore sociale e socio-sanitario la Giunta regionale entro il 31 dicembre 2004 riferisce alla commissione competente in merito ai possibili interventi di riorganizzazione di tali settori.</div>  
+</div>
+  
+</div>
+<!-- id: 998892 --><a id="art23bis" name="art23bis"></a><div class="articolo">
+<div class="num">Art. 23 bis.<sup><a class="rifnota" href="#ndr998892_0">[8]</a><a id="rndr998892_0"></a></sup>&nbsp;</div><div class="rubrica">(Disposizioni in materia di presidi socio-assistenziali) </div><!-- id: 998893 --><a id="art23bis-com1" name="art23bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">	In attuazione dell' articolo 65 della legge regionale 8 gennaio 2004, n. 1 (Norme per la realizzazione del sistema regionale integrato di interventi e servizi sociali e riordino della legislazione di riferimento), che ha disposto l'abrogazione della legge regionale 2 aprile 1990, n. 22 (Finanziamento presidi socio-assistenziali), ed a modifica dell'Allegato A della l.r. 9/2004 , lo stanziamento relativo al capitolo 20640 inserito nell'UPB 30032 (Politiche sociali - Rete delle strutture qualità servizi - Titolo II - Spese d'investimento) é ridotto di euro 171.557,09, che sono trasferiti sul capitolo 20480, appartenente alla medesima UPB. </div>  
+</div>
+  
+</div>
+<!-- id: 914858 --><a id="art24" name="art24"></a><div class="articolo">
+<div class="num">Art. 24.&nbsp;</div><div class="rubrica">(Rete regionale per le malattie rare)</div><!-- id: 914875 --><a id="art24-com1" name="art24-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione Piemonte istituisce, ad implementazione del Sistema Sanitario Regionale, la rete regionale per le malattie rare.</div>  
+</div>
+<!-- id: 914887 --><a id="art24-com2" name="art24-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">La misura è finanziata per l'esercizio in corso per 100.000,00 euro mediante gli stanziamenti della UPB 28011 (Programmazione sanitaria - Titolo I - Spese correnti) che presenta la necessaria disponibililtà.</div>  
+</div>
+  
+</div>
+<!-- id: 914902 --><a id="art25" name="art25"></a><div class="articolo">
+<div class="num">Art. 25.&nbsp;</div><div class="rubrica">(Interventi contro il randagismo)</div><!-- id: 914911 --><a id="art25-com1" name="art25-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								La Regione eroga ai comuni contributi regionali integrativi a quelli previsti dalla
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1996-01-31;34">legge 31 gennaio 1996, n. 34</a>
+								(Conversione in legge, con modificazioni, del
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:1995-12-01;509">decreto-legge 1 dicembre 1995, n. 509</a>
+								, recante disposizioni urgenti in materia di strutture e di spese del Servizio sanitario nazionale) in materia di prevenzione del randagismo.
+							</div>  
+</div>
+<!-- id: 914928 --><a id="art25-com2" name="art25-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">L'ammontare dei contributi è fissato per l'anno 2004 in 50 mila euro che vengono iscritti nel bilancio regionale nella UPB 27031 (Sanità pubblica - Sanità animale Igiene degli allevamenti - Titolo I - Spese correnti) 3. Alla copertura finanziaria si provvede con prelievo, di pari ammontare, dalla UPB 09011 (Bilanci e Finanze - Bilanci - Titolo I - Spese correnti).</div>  
+</div>
+  
+</div>
+<!-- id: 998895 --><a id="art25bis" name="art25bis"></a><div class="articolo">
+<div class="num">Art. 25 bis.<sup><a class="rifnota" href="#ndr998895_0">[9]</a><a id="rndr998895_0"></a></sup>&nbsp;</div><div class="rubrica">(Variazione della legge regionale 18 gennaio 1995, n. 8 '' Finanziamento, gestione patrimoniale ed economico finanziaria delle Unità Sanitarie Locali e delle Aziende Ospedaliere '' e della legge regionale 4 marzo 2003, n. 2 '' Legge finanziaria per l'anno 2003 '') </div><!-- id: 998896 --><a id="art25bis-com1" name="art25bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Dopo le parole '' il bilancio consuntivo di esercizio '' del comma 2 dell'articolo 21 della l.r. 8/1995 , viene inserito quanto segue: '' corredato dal rendiconto finanziario predisposto sulla base dei principi di consolidamento del conto settoriale nazionale della sanità ed utilizzabile ai fini della definizione della configurazione del possibile ripiano finanziario, nonché dalla relazione di revisione avente per oggetto il bilancio stesso ed il relativo rendiconto finanziario, ''. </div>  
+</div>
+<!-- id: 998897 --><a id="art25bis-com2" name="art25bis-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">L' articolo 16 della l.r. 2/2003 é abrogato.</div>  
+</div>
+  
+</div>
+<!-- id: 998919 --><a id="art25ter" name="art25ter"></a><div class="articolo">
+<div class="num">Art. 25 ter.<sup><a class="rifnota" href="#ndr998919_0">[10]</a><a id="rndr998919_0"></a></sup>&nbsp;</div><div class="rubrica">(Sostituzione del comma 7 dell'articolo 3 della legge regionale 18 maggio 2004, n. 11 '' Misure straordinarie per i presidi ospedalieri della Commissione Istituti Ospitalieri Valdesi - CIOV '') </div><!-- id: 998920 --><a id="art25ter-com1" name="art25ter-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Il comma 7 dell'articolo 3 della l.r. 11/2004 é sostituito dal seguente: '' 1. I debiti ed i crediti del CIOV, quali risultano dalle scritture contabili e sino alla data di acquisizione definitiva della proprietà, da parte della Regione Piemonte, dei complessi immobiliari e degli altri beni indicati nel presente articolo, nonché i crediti e i debiti che, alla medesima data, sono oggetto di contestazione in sede giudiziale sono trasferiti in capo alla Regione Piemonte che provvede alla relativa gestione liquidatoria con le modalità di cui all'articolo 6, sollevando la CIOV e gli altri coobligati, anche in qualità di garanti, da eventuali richieste di pagamento rivolte nei loro confronti da creditori. Sono esclusi dal trasferimento in capo alla Regione Piemonte i debiti di natura fiscale e previdenziale giuridicamente non trasferibili a terzi ''. </div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 914951 --><a id="cap7" name="cap7"></a><div class="capo">
+<div class="num">Capo VII.&nbsp;</div><div class="rubrica">PROVVEDIMENTI IN MATERIA DI INFRASTRUTTURE</div><!-- id: 1002404 --><a id="art26" name="art26"></a><div class="articolo">
+<div class="num">Art. 26.<sup><a class="rifnota" href="#ndr1002404_0">[11]</a><a id="rndr1002404_0"></a></sup>&nbsp;</div><div class="rubrica">(...)</div>  
+</div>
+<!-- id: 915014 --><a id="art27" name="art27"></a><div class="articolo">
+<div class="num">Art. 27.&nbsp;</div><div class="rubrica">(Piano nazionale della sicurezza stradale)</div><!-- id: 915032 --><a id="art27-com1" name="art27-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								La Regione si impegna a cofinanziare la realizzazione del primo programma di attuazione del Piano nazionale della sicurezza stradale, istituito dall'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-05-17;144~art32">articolo 32 della legge 17 maggio 1999, n. 144</a>
+								(Misure in materia di investimenti, delega al Governo per il riordino degli incentivi all'occupazione e della normativa che disciplina l'INAIL, nonchè disposizioni per il riordino degli enti previdenziali).
+							</div>  
+</div>
+<!-- id: 915045 --><a id="art27-com2" name="art27-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">A tal fine, viene prevista nell'UPB 26022 (Trasporti Viabilità ed impianti fissi - Titolo II - Spese d'investimento) una spesa relativa alla quota di cofinanziamento regionale del Piano nazionale della sicurezza stradale con uno stanziamento per l'anno finanziario 2004 pari a 10 milioni di euro, in termini di competenza e di cassa.</div>  
+</div>
+<!-- id: 915060 --><a id="art27-com3" name="art27-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Alla copertura della spesa si provvede mediante riduzione di pari importo delle dotazioni finanziarie dell'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento) del bilancio di previsione per l'anno finanziario 2004.</div>  
+</div>
+  
+</div>
+<!-- id: 915075 --><a id="art28" name="art28"></a><div class="articolo">
+<div class="num">Art. 28.&nbsp;</div><div class="rubrica">(Realizzazione di opere connesse al nodo ferroviario di Novara)</div><!-- id: 915086 --><a id="art28-com1" name="art28-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione si impegna a contribuire al finanziamento di opere di mitigazione ambientale e di un centro di interscambio passeggeri connessi alla realizzazione del nodo ferroviario di Novara, per un importo complessivo di 24,800 milioni di euro nel periodo 2004-2010.</div>  
+</div>
+<!-- id: 915101 --><a id="art28-com2" name="art28-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">I tempi e le modalità di erogazione del finanziamento sono definiti con un apposito accordo di programma tra la Regione e gli altri soggetti interessati.</div>  
+</div>
+<!-- id: 915115 --><a id="art28-com3" name="art28-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Alla copertura della spesa per gli esercizi finanziari 2004, 2005 e 2006, complessivamente prevista in 11,480 milioni di euro, si provvede con le risorse stanziate all'interno dell''UPB 08032 (Programmazione statistica atti programmazione negoziata - Titolo II - Spese d'investimento), per 2 milioni di euro nell'anno 2004, per 4,740 milioni di euro nell'anno 2005 e per 4,740 milioni di euro nell'anno 2006.</div>  
+</div>
+<!-- id: 915126 --><a id="art28-com4" name="art28-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">
+								Alla copertura della spesa per gli anni successivi fino al 2010, complessivamente prevista in 13,320 milioni di euro, si provvede ai sensi dell'
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;2@2026-12-03#art30">articolo 30 della l.r. 2/2003</a>
+								.
+							</div>  
+</div>
+  
+</div>
+<!-- id: 998924 --><a id="art28bis" name="art28bis"></a><div class="articolo">
+<div class="num">Art. 28 bis.<sup><a class="rifnota" href="#ndr998924_0">[12]</a><a id="rndr998924_0"></a></sup>&nbsp;</div><div class="rubrica">(Infrastrutture) </div><!-- id: 998925 --><a id="art28bis-com1" name="art28bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo"> Si incrementa, per l'anno 2005, di 2 milioni di euro l'UPB 26022 (Trasporti - Viabilità ed impianti fissi - Titolo II - Spese di Investimento) - capitolo 25116 - per il progetto preliminare, definitivo ed esecutivo relativo al potenziamento del ponte sul fiume Ticino in località Oleggio (NO). </div>  
+</div>
+<!-- id: 998926 --><a id="art28bis-com2" name="art28bis-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura si provvede mediante riduzione di pari importo dell'UBP 09012 (Bilanci e Finanze - Bilanci - Titolo II - Spese di investimento). </div>  
+</div>
+  
+</div>
+<!-- id: 915138 --><a id="art29" name="art29"></a><div class="articolo">
+<div class="num">Art. 29.&nbsp;</div><div class="rubrica">(Agevolazioni per la mobilità dei portatori di handicap)</div><!-- id: 915152 --><a id="art29-com1" name="art29-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al fine di migliorare la mobilità dei portatori di handicap sui servizi ferroviari regionali e sulle ferrovie concesse è definito uno stanziamento annuale di 500 mila euro a titolo di contributo in conto capitale a favore delle aziende esercenti, entro la misura massima dell'80 per cento della spesa sostenuta (IVA esclusa), rispetto alle seguenti tipologie di intervento inerenti l'UPB 26032 (Trasporti - Trasporto pubblico locale - Titolo II - Spese d'investimento):</div><!-- id: 915165 --><a id="art29-com1-leta" name="art29-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">interventi sul materiale rotabile per l'accessibilità ai portatori di handicap;</div>  
+</div>
+<!-- id: 915176 --><a id="art29-com1-letb" name="art29-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">attrezzature mobili a terra nelle stazioni e a bordo sul materiale per l'accessibilità ai portatori di handicap.</div>  
+</div>
+  
+</div>
+<!-- id: 915194 --><a id="art29-com2" name="art29-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura della spesa di cui al comma 1 si provvede mediante riduzione di pari importo dell'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento).</div>  
+</div>
+  
+</div>
+<!-- id: 915212 --><a id="art30" name="art30"></a><div class="articolo">
+<div class="num">Art. 30.&nbsp;</div><div class="rubrica">(Interventi per la sicurezza sui servizi ferroviari)</div><!-- id: 915223 --><a id="art30-com1" name="art30-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al fine di garantire le necessarie condizioni di sicurezza agli utenti del trasporto ferroviario regionale è autorizzata la libera circolazione sui servizi ferroviari regionali e sulle ferrovie concesse agli agenti e funzionari delle Forze dell'Ordine, in attività di servizio, appartenenti ai Corpi di Polizia di Stato, Polizia Penitenziaria, Arma dei Carabinieri, Guardia di Finanza e Corpo Forestale. Per compensare i mancati introiti da traffico è riconosciuto alle aziende, che esercitano i predetti servizi ferroviari, un contributo annuale entro il limite di spesa di 370.000,00 euro, iscritti nell'UPB 26031 (Trasporti - Trasporto pubblico locale - Titolo I - Spese correnti) tramite apposito protocollo di intesa fra le stesse e l'amministrazione regionale.</div>  
+</div>
+<!-- id: 915241 --><a id="art30-com2" name="art30-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura della spesa di cui al comma 1 si provvede con riduzione di pari importo dell'UPB 09011 (Bilanci e finanze - Bilanci - Titolo I - Spese correnti).</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 915254 --><a id="cap8" name="cap8"></a><div class="capo">
+<div class="num">Capo VIII.&nbsp;</div><div class="rubrica">PROVVEDIMENTI IN MATERIE DIVERSE</div><!-- id: 915275 --><a id="art31" name="art31"></a><div class="articolo">
+<div class="num">Art. 31.&nbsp;</div><div class="rubrica">(Interventi sui beni culturali)</div><!-- id: 915283 --><a id="art31-com1" name="art31-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione concorre alla realizzazione dell'opera di architettura contemporanea denominata "Chiesa del Sacro Volto" di Torino per un importo complessivo di 5 milioni di euro.</div>  
+</div>
+<!-- id: 915298 --><a id="art31-com2" name="art31-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">La spesa è in aggiunta agli stanziamenti della UPB 31992 (Beni culturali Direzione - Titolo II - Spese d'investimento) nella misura di un milione di euro per l'anno 2004 e di 2,5 milioni di euro per l'anno 2005 e di 1,5 milioni di euro per l'anno 2006.</div>  
+</div>
+<!-- id: 915312 --><a id="art31-com3" name="art31-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Alla copertura si provvede con l'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento) per l'esercizio 2004 con riduzione di 1 milione di euro, per il 2005 con riduzione di 2,5 milioni di euro e per il 2006 con riduzione di 1,5 milioni di euro.</div>  
+</div>
+  
+</div>
+<!-- id: 915326 --><a id="art32" name="art32"></a><div class="articolo">
+<div class="num">Art. 32.&nbsp;</div><div class="rubrica">(Contributi per scuole materne)</div><!-- id: 915339 --><a id="art32-com1" name="art32-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Regione eroga ai Comuni contributi per la realizzazione di lavori di adattamento e riadattamento nonchè di ampliamento di edifici o locali destinati ad uso delle scuole materne comunali o convenzionate con uno stanziamento di 2 milioni di euro per l'anno 2004 da iscriversi nell'UPB 32022 (Attività culturali Istruzione Spettacolo - Edilizia scolastica - Titolo II - Spese d'investimento).</div>  
+</div>
+<!-- id: 915350 --><a id="art32-com2" name="art32-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura si provvede mediante riduzione di pari importo dell'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento).</div>  
+</div>
+  
+</div>
+<!-- id: 915368 --><a id="art33" name="art33"></a><div class="articolo">
+<div class="num">Art. 33.&nbsp;</div><div class="rubrica">(Incremento del fondo per gli accordi di programma)</div><!-- id: 915380 --><a id="art33-com1" name="art33-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La previsione complessiva di spesa dell'UPB 08032 (Programmazione e statistica Val. progetti prop. Atti programmazione negoziata - Titolo II - Spese d'investimento) è incrementata di 600 mila euro finalizzati al finanziamento del fondo per gli accordi di programma.</div>  
+</div>
+<!-- id: 915392 --><a id="art33-com2" name="art33-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura si provvede mediante riduzione di pari importo dell'UPB 09012 (Bilanci e finanze - Bilanci - Titolo II - Spese d'investimento).</div>  
+</div>
+  
+</div>
+<!-- id: 1080358 --><a id="art34" name="art34"></a><div class="articolo">
+<div class="num">Art. 34.<sup><a class="rifnota" href="#ndr1080358_0">[13]</a><a id="rndr1080358_0"></a></sup>&nbsp;</div><div class="rubrica">(...)</div>  
+</div>
+<!-- id: 998928 --><a id="art34bis" name="art34bis"></a><div class="articolo">
+<div class="num">Art. 34 bis.<sup><a class="rifnota" href="#ndr998928_0">[14]</a><a id="rndr998928_0"></a></sup>&nbsp;</div><div class="rubrica">(Modifiche alla legge regionale 3 agosto 2004, n. 20 "Modifiche e integrazioni alla legge regionale 18 marzo 1992, n. 16 - Diritto allo studio universitario - modificata dalla legge regionale 7 dicembre 2000, n. 58") </div><!-- id: 998929 --><a id="art34bis-com1" name="art34bis-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al comma 2 dell'articolo 3 della l.r. 20/2004 sono aggiunte, dopo le parole "i requisiti di merito fissati dalla Giunta regionale" le seguenti: "secondo i criteri previsti, per la valutazione del merito, dalla normativa statale". </div>  
+</div>
+<!-- id: 998930 --><a id="art34bis-com2" name="art34bis-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Al comma 3 dell'articolo 3 della l.r. 20/2004 sono aggiunte, in fine le parole: "in applicazione dei criteri fissati, per la valutazione del merito, dalla normativa statale". </div>  
+</div>
+<!-- id: 998931 --><a id="art34bis-com3" name="art34bis-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Al comma 2 dell'articolo 5 della l.r. 20/2004 sono aggiunte dopo le parole: "Le borse di studio sono concesse sulla base dei criteri fissati dalla Giunta regionale" le seguenti: "in applicazione di quanto disciplinato dalla normativa statale". </div>  
+</div>
+  
+</div>
+<!-- id: 998933 --><a id="art34ter" name="art34ter"></a><div class="articolo">
+<div class="num">Art. 34 ter.<sup><a class="rifnota" href="#ndr998933_0">[15]</a><a id="rndr998933_0"></a></sup>&nbsp;</div><div class="rubrica">(Esercizio del diritto di prelazione) </div><!-- id: 998934 --><a id="art34ter-com1" name="art34ter-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo"> È autorizzata la concessione di un contributo di 500.000,00 euro al Comune di Miasino affinché possa esercitare il diritto di prelazione per l'acquisto di '' Villa Nigra '' in Miasino ai sensi ed attuazione dell' articolo 62 del decreto legislativo 22 gennaio 2004, n. 42 (Codice dei beni culturali e del paesaggio, ai sensi dell' articolo 10 della legge 6 luglio 2002, n. 137 ). </div>  
+</div>
+<!-- id: 998935 --><a id="art34ter-com2" name="art34ter-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Per l'attuazione di quanto autorizzato dal comma 1 é istituito apposito capitolo con la dotazione di 500.000,00 euro all'interno dell'UPB 31992 (Beni culturali - Direzione - Titolo II - Spese di investimento). </div>  
+</div>
+<!-- id: 998936 --><a id="art34ter-com3" name="art34ter-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Alla copertura della maggior spesa si provvede mediante riduzione di pari importo dell'UPB 09012 (Bilanci e Finanze - Bilanci - Titolo II - Spese di investimento). </div>  
+</div>
+  
+</div>
+<!-- id: 998938 --><a id="art34quater" name="art34quater"></a><div class="articolo">
+<div class="num">Art. 34 quater.<sup><a class="rifnota" href="#ndr998938_0">[16]</a><a id="rndr998938_0"></a></sup>&nbsp;</div><div class="rubrica"> (Proroga dei termini per la presentazione delle domande di autorizzazione per gli scarichi di acque reflue domestiche) </div><!-- id: 998939 --><a id="art34quater-com1" name="art34quater-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Il termine di cui all' articolo 2, comma 1, della legge regionale 7 aprile 2003, n. 6 (Disposizioni in materia di autorizzazione agli scarichi delle acque reflue domestiche e modifiche alla legge regionale 30 aprile 1996, n. 22 ) é prorogato sino al 30 giugno 2005 La disposizione di cui al presente comma ha efficacia dal 12 ottobre 2004. </div>  
+</div>
+<!-- id: 998940 --><a id="art34quater-com2" name="art34quater-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Il termine di cui all' articolo 2, comma 3, della l.r. 6/2003 é prorogato sino al 30 giugno 2006. </div>  
+</div>
+  
+</div>
+<!-- id: 998945 --><a id="art34quinquies" name="art34quinquies"></a><div class="articolo">
+<div class="num">Art. 34 quinquies.<sup><a class="rifnota" href="#ndr998945_0">[17]</a><a id="rndr998945_0"></a></sup>&nbsp;</div><div class="rubrica">(Disposizioni finanziarie per l'anno 2005) </div><!-- id: 998946 --><a id="art34quinquies-com1" name="art34quinquies-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo"> Per il completamento delle opere collegate con le Olimpiadi '' Torino 2006 '' é autorizzata, per l'anno 2005, la spesa di 54,5 milioni di euro. </div>  
+</div>
+<!-- id: 998947 --><a id="art34quinquies-com2" name="art34quinquies-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura finanziaria della spesa di cui al comma 1, si provvede in sede di predisposizione del bilancio di previsione per l'anno 2005. </div>  
+</div>
+  
+</div>
+<!-- id: 998949 --><a id="art34sexies" name="art34sexies"></a><div class="articolo">
+<div class="num">Art. 34 sexies.<sup><a class="rifnota" href="#ndr998949_0">[18]</a><a id="rndr998949_0"></a></sup>&nbsp;</div><div class="rubrica">(Interventi in materia di edilizia residenziale) </div><!-- id: 998950 --><a id="art34sexies-com1" name="art34sexies-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">È prevista, per l'anno 2005, l'iscrizione della somma di 7 milioni di euro nell'UPB 18042 (Edilizia - Programmazione e localizzazione risorse - Titolo II - Spese di investimento) del bilancio pluriennale 2004 - 2006. </div>  
+</div>
+<!-- id: 998951 --><a id="art34sexies-com2" name="art34sexies-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo"> Tale iscrizione é finalizzata alla integrazione del programma di edilizia residenziale di cui all' articolo 3, comma 2, della legge 8 febbraio 2001, n. 21 (Misure per ridurre il disagio abitativo ed interventi per aumentare l'offerta di alloggi in locazione). Il programma é volto a porre rimedio alle più manifeste condizioni di disagio abitativo, anche attraverso il recupero ed il riuso di edifici pubblici da destinare, da parte dei Comuni, all'affitto ad anziani ultrasessantacinquenni, il cui reddito convenzionale ai fini dell'edilizia residenziale pubblica non superi, alla data di entrata in vigore della presente legge, l'importo annuo di 23.315,00 euro. </div>  
+</div>
+<!-- id: 998952 --><a id="art34sexies-com3" name="art34sexies-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo"> Alla copertura si provvede mediante riduzione di pari importo nell'UPB 09012 (Bilanci e Finanze - Bilanci - Titolo II - Spese di investimento) del bilancio pluriennale 2004 - 2006. </div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 915494 --><a id="cap9" name="cap9"></a><div class="capo">
+<div class="num">Capo IX.&nbsp;</div><div class="rubrica">DISPOSIZIONI TRANSITORIE E FINALI</div><!-- id: 915510 --><a id="art35" name="art35"></a><div class="articolo">
+<div class="num">Art. 35.&nbsp;</div><div class="rubrica">(Norma transitoria)</div><!-- id: 915530 --><a id="art35-com1" name="art35-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Fino alla approvazione, da parte dello Stato, delle disposizioni di finanziamento dei trasferimenti di risorse previsti in favore delle Regioni e degli Enti locali dai decreti legislativi 31 marzo 1998, n. 112 in materia di conferimento di funzioni agli enti locali, 19 novembre 1997, n. 422, 23 dicembre 1997, n. 469, 4 giugno 1997, n. 143, 29 ottobre 1999, n. 443, relativi a conferimenti, non è possibile procedere all'assunzione di impegni ovvero alla liquidazione di spese sui relativi capitoli del bilancio regionale.</div>  
+</div>
+  
+</div>
+<!-- id: 915546 --><a id="art36" name="art36"></a><div class="articolo">
+<div class="num">Art. 36.&nbsp;</div><div class="rubrica">(Dichiarazione d'urgenza)</div><!-- id: 915557 --><a id="art36-com1" name="art36-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+								La presente legge è dichiarata urgente ai sensi dell'
+								 <a target="_blank" href="http://serviziweb.csi.it/solverweb/SolverServlet?urn=urn:nir:regione.piemonte:statuto:2005-03-04;1">articolo 45 dello Statuto</a>
+								ed entra in vigore il giorno della sua pubblicazione sul Bollettino Ufficiale della Regione Piemonte.
+							</div>  
+</div>
+  
+</div>
+  
+</div>
+
+			</div>
+			
+		<div class="formulafinale">
+      
+				<p>La presente legge regionale sarà pubblicata nel Bollettino Ufficiale della Regione. È fatto obbligo a chiunque spetti di osservarla e di farla osservare come legge della Regione Piemonte.</p>
+			
+    </div>
+		
+		<div class="conclusione">
+      <div class="dataeluogo">Data a Torino, addì 14 maggio 2004</div><div class="sottoscrizioni"><div class="sottoscrivente">Enzo Ghigo</div><div class="visto"></div></div>
+    </div>
+
+		
+		    <div class="col-xs-12"><hr/></div>    
+		    <div class="annessi">
+		      <!-- id: 915596 --><a id="allegatoa" name="allegatoa"></a><div class="annesso">
+<div class="num">Allegato A&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2004009/L2004009A20040518.pdf">Allegato A alla legge finanziari per l'anno 2004</a></p><sup><a class="rifnota" href="#ndrm1083050">[19]</a><a id="rndrm1083050"></a></sup>  
+</div>
+<!-- id: 915603 --><a id="allegatob" name="allegatob"></a><div class="annesso">
+<div class="num">Allegato B&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2004009/L2004009B20040518.pdf">Allegato B alla legge finanziari per l'anno 2004</a></p>  
+</div>
+
+		    </div>
+		
+		
+		<div class="col-xs-12"><hr></div>
+    
+    <!-- blocco note al testo -->
+    
+      <p>Note:</p>  
+	    <div class="notecoordinate">
+			  <p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1002675_0"><strong>[1]</strong></a></sup> <span id="ndr1002675_0">L'articolo 1 bis è stato abrogato <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2006-12-29;37@2026-12-03#art31-com1-letd">dalla lettera d del comma 1 dell'articolo 31 della legge regionale 37 del 2006.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1028795_0"><strong>[2]</strong></a></sup> <span id="ndr1028795_0">Nel comma 5 dell'articolo 4 le parole "	Gas Propano Liquido" sono state sostituite dalle parole "Gas da Petrolio Liquefatti" ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2013-08-12;17@2026-12-03#art31-com2">del comma 2 dell'articolo 31 della legge regionale 17 del 2013.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998882_0"><strong>[3]</strong></a></sup> <span id="ndr998882_0">L'articolo 4 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art2-com1">dal comma 1 dell'articolo 2 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998885_0"><strong>[4]</strong></a></sup> <span id="ndr998885_0">L'articolo 13 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art3-com1">dal comma 1 dell'articolo 3 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998889_0"><strong>[5]</strong></a></sup> <span id="ndr998889_0">L'articolo 19 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art4-com1">dal comma 1 dell'articolo 4 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1024144_0"><strong>[6]</strong></a></sup> <span id="ndr1024144_0">L'articolo 21 è stato sostituito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2011-07-11;10@2026-12-03#art32-com1">dal comma 1 dell'articolo 32 della legge regionale 10 del 2011.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1026813_0"><strong>[7]</strong></a></sup> <span id="ndr1026813_0">L'articolo 21 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2012-12-28;18@2026-12-03#art17-com1">dal comma 1 dell'articolo 17 della legge regionale 18 del 2012.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998892_0"><strong>[8]</strong></a></sup> <span id="ndr998892_0">L'articolo 23 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art5-com1">dal comma 1 dell'articolo 5 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998895_0"><strong>[9]</strong></a></sup> <span id="ndr998895_0">L'articolo 25 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art6-com1">dal comma 1 dell'articolo 6 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998919_0"><strong>[10]</strong></a></sup> <span id="ndr998919_0">L'articolo 25 ter è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art7-com1">dal comma 1 dell'articolo 7 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1002404_0"><strong>[11]</strong></a></sup> <span id="ndr1002404_0">L'articolo 26 è stato abrogato <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2006-04-21;14@2026-12-03#art36-com11">dal comma 11 dell'articolo 36 della legge regionale 14 del 2006.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998924_0"><strong>[12]</strong></a></sup> <span id="ndr998924_0">L'articolo 28 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art8-com1">dal comma 1 dell'articolo 8 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1080358_0"><strong>[13]</strong></a></sup> <span id="ndr1080358_0">L'articolo 34 è stato abrogato <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2019-01-22;1@2026-12-03#art110-com1-letv">dalla lettera v) del comma 1 dell'articolo 110 della legge regionale 1 del 2019.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998928_0"><strong>[14]</strong></a></sup> <span id="ndr998928_0">L'articolo 34 bis è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art9-com1">dal comma 1 dell'articolo 9 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998933_0"><strong>[15]</strong></a></sup> <span id="ndr998933_0">L'articolo 34 ter è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art10-com1">dal comma 1 dell'articolo 10 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998938_0"><strong>[16]</strong></a></sup> <span id="ndr998938_0">L'articolo 34 quater è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art11-com1">dal comma 1 dell'articolo 11 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998945_0"><strong>[17]</strong></a></sup> <span id="ndr998945_0">L'articolo 34 quinquies è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art12-com1">dal comma 1 dell'articolo 12 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr998949_0"><strong>[18]</strong></a></sup> <span id="ndr998949_0">L'articolo 34 sexies è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2004-11-04;31@2026-12-03#art13-com1">dal comma 1 dell'articolo 13 della legge regionale 31 del 2004.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndrm1083050"><strong>[19]</strong></a></sup> <span id="ndrm1083050">Si veda quanto disposto dall'art. 5 della l.r. 31/2004</span></p>
+			</div>
+		    
+    
+    </div> <!-- fine Legge Regionale -->
+    </div> <!-- fine NIR -->
+    <div class="noPrint toTop"><a href="#top"><i style="color:white;" class="fa fa-caret-up"></i></a></div>
+    </div> <!-- fine div main -->
+  </div> <!-- fine outer main -->
+    
+			
+
+ 
+		<footer id="t3-footer" class="wrap t3-footer">
+			<section class="t3-copyright">
+				<div class="container">
+					<div class="custom"></div>
+				</div>
+			</section>
+		</footer>
+
+
+ 
+      <script type="text/javascript">
+        $(function(){
+          $("#outerMain").css('opacity','1');
+        });
+      </script> 
+    </body>
+</html>

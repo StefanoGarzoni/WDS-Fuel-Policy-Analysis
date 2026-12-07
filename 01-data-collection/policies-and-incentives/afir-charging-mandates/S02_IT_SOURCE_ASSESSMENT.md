@@ -84,3 +84,28 @@ The acquisition script was written outside the repository (session scratchpad) b
 
 - Category README lists the dataset as "S02 - Catalogued" while the dataset README says the S01 draft is awaiting owner review: S02 (national scope) now has this evidence, but the owner has not approved the README text.
 - The dataset README source link is EU-only; national sources need to be added by the owner.
+
+## Coverage follow-up (S02, 2026-12-03)
+
+**Status: drafted by an AI agent on 2026-12-03 after a step approval relayed by the coordinating agent; not reviewed by the dataset owner.** Assessment only: nothing was written to `raw/`. Probe responses were kept outside the repository and are not evidence of any value; S03 must snapshot whatever it uses.
+
+### Routes to a systematic enumeration
+
+| Route (URL, retrieval UTC) | What was seen | Decision |
+| --- | --- | --- |
+| `https://dati.normattiva.it/` (2026-12-03T10:43:54Z) and its page "Dati disponibili" (text inside the site bundle `main.6e8b29a757ab848a.js`) | Normattiva Open Data portal (IPZS). Original, point-in-time and multi-version texts; formats Akoma Ntoso XML, NormeInRete XML, JSON, HTML, ELI URIs. Licence text: experimental phase "CC BY 4.0 NC", then "a decorrere dal 1° gennaio 2026 ... con licenza Creative Commons CC BY 4.0" | **Selected as the enumeration route for S03.** Texts stay non-authentic (AFIR-IT-001) |
+| OpenAPI `https://dati.normattiva.it/assets/come_fare_per/openapi-bff-opendata.json` (2026-12-03T10:44Z); base `https://api.normattiva.it/t/normattiva.api/bff-opendata/v1` | Synchronous endpoints: `ricerca/semplice`, `ricerca/avanzata`, `ricerca/aggiornati` (acts updated between two dates), `atto/dettaglio-atto-urn`. Asynchronous collections need an e-mail address for confirmation | Use only the synchronous endpoints; no personal e-mail address is supplied for collections |
+| `POST .../api/v1/ricerca/semplice`, text `2023/1804` (2026-12-03T10:44:36Z) | 5 acts, all legislative decrees: D.Lgs. 10/2026 (VAT consolidated text, GU 2026-01-30), D.Lgs. 5/2026 (implements Directive (EU) 2023/2413, GU 2026-01-20), D.Lgs. 187/2025 (sanctions for Regulation (EU) 2023/2405, GU 2025-12-16), D.Lgs. 81/2025 (tax provisions, GU 2025-06-12), D.Lgs. 199/2021 (current text) | Candidate list for Reg. 2023/1804, see decisions below |
+| Same endpoint, text `16 dicembre 2016, n. 257` and `infrastruttura per i combustibili alternativi` (2026-12-03T10:44:46Z, 10:45:00Z) | 201,350 and 409 hits: the simple search matches single words, not phrases | Not usable as a phrase search; S03 must use `ricerca/aggiornati` or act detail for 257/2016 |
+| `https://dati.normattiva.it/robots.txt` (2026-12-03T10:47:23Z) | HTTP 409, "La pagina richiesta è stata bloccata dai sistemi di protezione del Poligrafico" | Probing stopped at the first rejection; no retry and no bypass. S03 must stop and report if the API rejects it |
+| Normattiva act page `https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-12-16;257` (2026-12-03) | Still "Ultimo aggiornamento all'atto pubblicato il 11/12/2021"; "Entrata in vigore del provvedimento: 14/01/2017" | Normattiva records no amending act for 257/2016 after 2021-12-11 |
+| Normattiva page of D.Lgs. 187/2025 `https://www.normattiva.it/eli/id/2025/12/16//25G00196/CONSOLIDATED` (2026-12-03) | Regulation (EU) 2023/1804 is cited in the preamble ("Visti"); Art. 1 concerns aviation fuels (Reg. 2023/2405) | Lead only; article-level check at S03 |
+| Web searches (2026-12-03), e.g. "regolamento (UE) 2023/1804 AFIR attuazione Italia decreto legislativo sanzioni" | No Italian act described as implementing or sanctioning Regulation (EU) 2023/1804 | Leads only, never evidence |
+
+### Decisions
+
+1. **Regulation (EU) 2023/1804, Italy.** S03 acquires, through Normattiva, the articles of D.Lgs. 5/2026 and the current D.Lgs. 199/2021 that contain "2023/1804", plus the preamble and Art. 1 of D.Lgs. 187/2025. An article enters the obligation scope only if it states a charging-infrastructure obligation, deadline or sanction tied to the Regulation. D.Lgs. 10/2026 and D.Lgs. 81/2025 are tax acts: S03 records the matching article and excludes it with a reason in `act_inventory.csv`, unless it states such an obligation. Absence of an Italian implementing act stays **unproven** (AFIR-IT-003): word search can miss references written differently, e.g. "regolamento AFIR".
+2. **D.Lgs. 257/2016 after 2021.** No amendment after 2021-12-11 is recorded by Normattiva on 2026-12-03, so no new version is to be acquired. S03 confirms this with `ricerca/aggiornati` for 2021-12-11 to the acquisition date. AFIR-IT-004 stays open only for the Gazzetta Ufficiale check.
+3. **Gazzetta Ufficiale.** `https://www.gazzettaufficiale.it/informazioni/note-legali` was requested once more on 2026-12-03T10:45:24Z: HTTP 200 with the page "Request Rejected", support ID recorded; `robots.txt` returns 404. Reuse terms remain unverified; the source stays **blocked**. No alternative client, header or proxy was tried. The owner can ask IPZS for the terms; until then the PNIRE DPCM texts (AFIR-IT-002) stay unacquired.
+4. **Pre-2012 history.** No route shows a national charging-infrastructure act before DL 83/2012. Nothing earlier is fabricated; 1970-01-01 remains a requested minimum.
+5. **Other member states.** Still not assessed (README S01 decision).

@@ -1,0 +1,94 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== 058+060 depend only on 001 and 049
+--- 001_provenance
+--- 049_policy_events
+--- 058_policy_benefits
+--- 060_policy_benefits_validity_basis
+--- load_ev_tax_benefits_sqlserver
+wds.policy_benefits inserted=22
+wds.policy_benefits reconciled=22
+wds.policy_events inserted=12
+wds.policy_events reconciled=12
+=== pass 1: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 058_policy_benefits
+--- 060_policy_benefits_validity_basis
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ev_tax_benefits_sqlserver
+wds.policy_benefits inserted=22
+wds.policy_benefits reconciled=22
+wds.policy_events inserted=12
+wds.policy_events reconciled=12
+=== pass 2: schema + load
+--- 001_provenance
+--- 048_incentive_programs
+--- 049_policy_events
+--- 050_incentive_grant_terms
+--- 051_incentive_views
+--- 058_policy_benefits
+--- 060_policy_benefits_validity_basis
+--- load_ev_incentives_sqlserver
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+--- load_ev_tax_benefits_sqlserver
+wds.policy_benefits inserted=0
+wds.policy_benefits reconciled=22
+wds.policy_events inserted=0
+wds.policy_events reconciled=12
+=== S08 checks
+check_name actual expected result
+---------- ------ -------- ------
+basis_check_rejects_unknown 1 1 PASS
+benefit_rows 22 22 PASS
+current_text_cannot_be_backdated 1 1 PASS
+current_text_rows_not_dated 3 3 PASS
+ev_incentive_events_present 1 1 PASS
+ev_incentives_asof_exemption_5y 14 14 PASS
+ev_incentives_asof_exemption_join 14 14 PASS
+event_rows 12 12 PASS
+events_effective_without_evidence 0 0 PASS
+in_force_1960 1 1 PASS
+in_force_2020 6 6 PASS
+in_force_2020_IT 4 4 PASS
+it_art20_overlapping_versions 0 0 PASS
+known_after_retrieval 22 22 PASS
+known_before_retrieval 0 0 PASS
+known_between_v1_and_v2 14 14 PASS
+piemonte_in_force_each_check_date 6 6 PASS
+regional_in_force_2026_12_01 3 3 PASS
+regional_overlapping_versions 0 0 PASS
+rows_DE 2 2 PASS
+rows_ES 2 2 PASS
+rows_IT 18 18 PASS
+share_check_rejects 1 1 PASS
+shared_event_table_sources 2 2 PASS
+snapshots_without_file 0 0 PASS
+untrusted_or_disabled_constraints 0 0 PASS
+ev-tax-benefits S08 checks passed
+=== negative checks: an altered or extra stored row must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected: altered share
+
+(1 rows affected)
+
+(1 rows affected)
+PASS: loader rejected: altered effective date
+
+(1 rows affected)
+ALL CHECKS PASSED

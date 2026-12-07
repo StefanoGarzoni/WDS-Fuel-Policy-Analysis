@@ -1,0 +1,1217 @@
+{
+  "dataset": "local-emission-zones",
+  "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES",
+  "gate": "post-S09 P01 (POST_S09_RECOVERY.md)",
+  "built_at_utc": "2026-12-03T16:10:51Z",
+  "git_head": "47b0372e0b7a7c5b09d270a336394820ffbdd783",
+  "certified_version": "local-emission-zones-S09-v1 (CERTIFICATION.md, 2026-12-01)",
+  "preconditions": {
+    "category_all_scoped_s09": "category README lists 8 rows, all S09; fuel-taxes/ not read (out of curator scope)"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "65acf9189285fd90fc3eb91f60ac7d80c8d43a9ea9f327b14cbecea0b9daafc9",
+      "sha256_working_tree": "65acf9189285fd90fc3eb91f60ac7d80c8d43a9ea9f327b14cbecea0b9daafc9",
+      "working_tree_differs": false,
+      "bytes": 176
+    },
+    {
+      "path": "acquire_local_emission_zones.py",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "dc9ccf1dc5f9cf7c3979ed818b0652fcd1559f68bf5240cf92e354072f8cee43",
+      "sha256_working_tree": "dc9ccf1dc5f9cf7c3979ed818b0652fcd1559f68bf5240cf92e354072f8cee43",
+      "working_tree_differs": false,
+      "bytes": 4867,
+      "certified_sha256": "dc9ccf1dc5f9cf7c3979ed818b0652fcd1559f68bf5240cf92e354072f8cee43",
+      "matches_certificate": true
+    },
+    {
+      "path": "CERTIFICATION.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "3e4da37b208c1ba35917010db0d1100b116b39cac8bb9698c6af30e40f43a389",
+      "sha256_working_tree": "5b2eed18009f9d47b2d7d7843022d025a8871d63db8cb2d86317fd4bae5436e5",
+      "working_tree_differs": true,
+      "bytes": 7380
+    },
+    {
+      "path": "corrections.json",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "81dfee7a6c4377cc134b83d004d70499d244c65093e58f05f1c0814eb4f9a03f",
+      "sha256_working_tree": "81dfee7a6c4377cc134b83d004d70499d244c65093e58f05f1c0814eb4f9a03f",
+      "working_tree_differs": false,
+      "bytes": 88,
+      "certified_sha256": "81dfee7a6c4377cc134b83d004d70499d244c65093e58f05f1c0814eb4f9a03f",
+      "matches_certificate": true
+    },
+    {
+      "path": "DISCREPANCIES.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "30d8bcd24827f6ee52ffda28959f8e665b42f4001f2b4be20d6a01d6684c043b",
+      "sha256_working_tree": "30d8bcd24827f6ee52ffda28959f8e665b42f4001f2b4be20d6a01d6684c043b",
+      "working_tree_differs": false,
+      "bytes": 5840
+    },
+    {
+      "path": "load_local_emission_zones_sqlserver.sql",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "308b35ac08ed65669351b0236a012f6800f8611aacce7b825043b8b02d86bf77",
+      "sha256_working_tree": "308b35ac08ed65669351b0236a012f6800f8611aacce7b825043b8b02d86bf77",
+      "working_tree_differs": false,
+      "bytes": 226457,
+      "certified_sha256": "308b35ac08ed65669351b0236a012f6800f8611aacce7b825043b8b02d86bf77",
+      "matches_certificate": true
+    },
+    {
+      "path": "normalize_local_emission_zones.py",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "5e5a7534e8fa55a090f1cd2d0eb37dee9c7a2bbbe07626aea9ea78c59947264b",
+      "sha256_working_tree": "5e5a7534e8fa55a090f1cd2d0eb37dee9c7a2bbbe07626aea9ea78c59947264b",
+      "working_tree_differs": false,
+      "bytes": 22142,
+      "certified_sha256": "5e5a7534e8fa55a090f1cd2d0eb37dee9c7a2bbbe07626aea9ea78c59947264b",
+      "matches_certificate": true
+    },
+    {
+      "path": "processed/access_restriction_conditions.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "582a765e5a509b39faf432fe8a9a5c84085a000a9ff39932f12311fe3dff10ae",
+      "sha256_working_tree": "582a765e5a509b39faf432fe8a9a5c84085a000a9ff39932f12311fe3dff10ae",
+      "working_tree_differs": false,
+      "bytes": 39381,
+      "certified_sha256": "582a765e5a509b39faf432fe8a9a5c84085a000a9ff39932f12311fe3dff10ae",
+      "matches_certificate": true
+    },
+    {
+      "path": "processed/access_restriction_zone_municipalities.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "74d498e0e40cbe0b818bc698ad45e8b2d179b7470baeadd0132b9359fa57085f",
+      "sha256_working_tree": "74d498e0e40cbe0b818bc698ad45e8b2d179b7470baeadd0132b9359fa57085f",
+      "working_tree_differs": false,
+      "bytes": 108955,
+      "certified_sha256": "74d498e0e40cbe0b818bc698ad45e8b2d179b7470baeadd0132b9359fa57085f",
+      "matches_certificate": true
+    },
+    {
+      "path": "processed/access_restrictions.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "158e44c5c3ba27899782acd93d305d9f613f7c2bd2a096bfd90dc8d1b49d1cda",
+      "sha256_working_tree": "158e44c5c3ba27899782acd93d305d9f613f7c2bd2a096bfd90dc8d1b49d1cda",
+      "working_tree_differs": false,
+      "bytes": 39977,
+      "certified_sha256": "158e44c5c3ba27899782acd93d305d9f613f7c2bd2a096bfd90dc8d1b49d1cda",
+      "matches_certificate": true
+    },
+    {
+      "path": "processed/S04_PROFILE.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "d4e4cb291ccbebd9b4246ddef5d8d56b8e8a7f9643ac6367b02d122b67222369",
+      "sha256_working_tree": "d4e4cb291ccbebd9b4246ddef5d8d56b8e8a7f9643ac6367b02d122b67222369",
+      "working_tree_differs": false,
+      "bytes": 5207
+    },
+    {
+      "path": "processed/S05_QA_REPORT.json",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "2b66c54c868068030981a8f5ad393067ec4308e7b777789294dee8e4351a6ab7",
+      "sha256_working_tree": "2b66c54c868068030981a8f5ad393067ec4308e7b777789294dee8e4351a6ab7",
+      "working_tree_differs": false,
+      "bytes": 607
+    },
+    {
+      "path": "processed/S05_QA_REPORT.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "ee0d35f3c0b033be3d78dadb162cb9836aef9baf421e167cf58a2cbbdbc748d0",
+      "sha256_working_tree": "ee0d35f3c0b033be3d78dadb162cb9836aef9baf421e167cf58a2cbbdbc748d0",
+      "working_tree_differs": false,
+      "bytes": 2137
+    },
+    {
+      "path": "processed/S06_NORMALIZATION_NOTES.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "89128391ecbee5d40222d30a3c440c36b10603bb3067b681ca18ce3fab7e6979",
+      "sha256_working_tree": "89128391ecbee5d40222d30a3c440c36b10603bb3067b681ca18ce3fab7e6979",
+      "working_tree_differs": false,
+      "bytes": 1500
+    },
+    {
+      "path": "processed/S07_S08_SQL_RUN.log",
+      "tracked_in_git": false,
+      "sha256_working_tree": "dab0049b2e43819df709048fa9e6d5b229f9c75a73fb0a138fbb9b16b6a0fd5b",
+      "bytes": 3409,
+      "certified_sha256": "dab0049b2e43819df709048fa9e6d5b229f9c75a73fb0a138fbb9b16b6a0fd5b",
+      "matches_certificate": true
+    },
+    {
+      "path": "processed/S08_INTEGRATION_VALIDATION.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "2a26dff4a52a4aeec49848e557cb1ec03cfd1f3e956beca6f8f9c6e11fad088b",
+      "sha256_working_tree": "2a26dff4a52a4aeec49848e557cb1ec03cfd1f3e956beca6f8f9c6e11fad088b",
+      "working_tree_differs": false,
+      "bytes": 2215
+    },
+    {
+      "path": "raw/SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "bcd3485ba224b28ee3cbe9cbc6a8d38c254838f7c07b79be59b00d72090614b2",
+      "sha256_working_tree": "bcd3485ba224b28ee3cbe9cbc6a8d38c254838f7c07b79be59b00d72090614b2",
+      "working_tree_differs": false,
+      "bytes": 31954,
+      "certified_sha256": "bcd3485ba224b28ee3cbe9cbc6a8d38c254838f7c07b79be59b00d72090614b2",
+      "matches_certificate": true
+    },
+    {
+      "path": "raw/SNAPSHOT_MANIFEST_20261201T171201Z.csv",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "466ece7c4321d6078490b3d981e061eaf5500ba53c451f2f2a129dfb97a7100f",
+      "sha256_working_tree": "466ece7c4321d6078490b3d981e061eaf5500ba53c451f2f2a129dfb97a7100f",
+      "working_tree_differs": false,
+      "bytes": 415,
+      "certified_sha256": "466ece7c4321d6078490b3d981e061eaf5500ba53c451f2f2a129dfb97a7100f",
+      "matches_certificate": true
+    },
+    {
+      "path": "README.md",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "14d4fbb2da78d404bbd258d30b6aef023efabbe010dd51d8c0df25c716df9553",
+      "sha256_working_tree": "9f363559bb83d434a19313f20ae44d0e6a84bed2a11379f3a7a392db7cc3175d",
+      "working_tree_differs": true,
+      "bytes": 11321
+    },
+    {
+      "path": "run_sql_validation.sh",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "6995fd5b8bab5af9260897d8f09b174171817885a29aff586dac41f6249f2fae",
+      "sha256_working_tree": "6995fd5b8bab5af9260897d8f09b174171817885a29aff586dac41f6249f2fae",
+      "working_tree_differs": false,
+      "bytes": 3358,
+      "certified_sha256": "6995fd5b8bab5af9260897d8f09b174171817885a29aff586dac41f6249f2fae",
+      "matches_certificate": true
+    },
+    {
+      "path": "test_local_emission_zones.py",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "1d5a65ecb30925fa5a8c95aeb9c6eadbc4d3118d8ab9fe92b817aba3a7cfc3df",
+      "sha256_working_tree": "1d5a65ecb30925fa5a8c95aeb9c6eadbc4d3118d8ab9fe92b817aba3a7cfc3df",
+      "working_tree_differs": false,
+      "bytes": 7777,
+      "certified_sha256": "1d5a65ecb30925fa5a8c95aeb9c6eadbc4d3118d8ab9fe92b817aba3a7cfc3df",
+      "matches_certificate": true
+    },
+    {
+      "path": "validate_local_emission_zones_s08.sql",
+      "tracked_in_git": true,
+      "sha256_git_blob_head": "7288490b39405cf07993cd504971fceb15886f5ad6be1cab1c9a4f6d636024f1",
+      "sha256_working_tree": "7288490b39405cf07993cd504971fceb15886f5ad6be1cab1c9a4f6d636024f1",
+      "working_tree_differs": false,
+      "bytes": 5952,
+      "certified_sha256": "7288490b39405cf07993cd504971fceb15886f5ad6be1cab1c9a4f6d636024f1",
+      "matches_certificate": true
+    }
+  ],
+  "raw_inventory": {
+    "manifest_rows": 59,
+    "stored_files": 47,
+    "stored_matching_manifest": 47,
+    "failed_or_excluded_rows": 12,
+    "unlisted_files_on_disk": [],
+    "byte_identical_groups": [
+      [
+        "raw/20261201T170940Z/07_2_dGR_3606_del_28_settembre_2020.pdf",
+        "raw/20261201T170940Z/43_9_dGR_3606_del_28_settembre_2020.pdf"
+      ],
+      [
+        "raw/20261201T170940Z/08_3_allegato1_dGR_3606_del_28_settembre_2020.pdf",
+        "raw/20261201T170940Z/44_10_dGR_3606_del_28_settembre_2020_-_Allegato_1.pdf"
+      ]
+    ],
+    "files": [
+      {
+        "path": "raw/20261201T170940Z/00_page.html",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "81b232feffc9cc870f8d80cfc7e0bfeef7116dfd317499b123ea81e836335b1e",
+        "sha256_working_tree": "81b232feffc9cc870f8d80cfc7e0bfeef7116dfd317499b123ea81e836335b1e",
+        "working_tree_differs": false,
+        "bytes": 545037,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "81b232feffc9cc870f8d80cfc7e0bfeef7116dfd317499b123ea81e836335b1e",
+        "matches_manifest": true,
+        "last_modified": "Tue, 01 Dec 2026 17:01:05 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/01_Elenco_Comuni_Fascia_1_settembre_2026.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "dcea4926420e4a5b3816c9f6430494e08171d48e2027739b5990bc2f935f8615",
+        "sha256_working_tree": "dcea4926420e4a5b3816c9f6430494e08171d48e2027739b5990bc2f935f8615",
+        "working_tree_differs": false,
+        "bytes": 123742,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "dcea4926420e4a5b3816c9f6430494e08171d48e2027739b5990bc2f935f8615",
+        "matches_manifest": true,
+        "last_modified": "Tue, 29 Sep 2026 09:49:09 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/02_Elenco_Comuni_Fascia_2_settembre_2026.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "d4dbc420da097f922ef2b6c273f84241351641807dd75c15a004e6a20f2616b2",
+        "sha256_working_tree": "d4dbc420da097f922ef2b6c273f84241351641807dd75c15a004e6a20f2616b2",
+        "working_tree_differs": false,
+        "bytes": 183772,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "d4dbc420da097f922ef2b6c273f84241351641807dd75c15a004e6a20f2616b2",
+        "matches_manifest": true,
+        "last_modified": "Tue, 29 Sep 2026 09:49:09 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/03_DGR_6846_del_28_settembre_2026_e_Allegato_1.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "8be607153050b2abab9dd8a533f55bb176865dc7564cd9a9c492cca924c0b357",
+        "sha256_working_tree": "8be607153050b2abab9dd8a533f55bb176865dc7564cd9a9c492cca924c0b357",
+        "working_tree_differs": false,
+        "bytes": 352550,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "8be607153050b2abab9dd8a533f55bb176865dc7564cd9a9c492cca924c0b357",
+        "matches_manifest": true,
+        "last_modified": "Tue, 29 Sep 2026 10:43:59 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/04_01_INFOGRAFICA_LIMITAZIONI_PERMANENTI.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "8b02cbe724c32fc437671aea5fe6ff1eebd279d4807ac7e54a3b0ee191a8d03c",
+        "sha256_working_tree": "8b02cbe724c32fc437671aea5fe6ff1eebd279d4807ac7e54a3b0ee191a8d03c",
+        "working_tree_differs": false,
+        "bytes": 752179,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "8b02cbe724c32fc437671aea5fe6ff1eebd279d4807ac7e54a3b0ee191a8d03c",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:47 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/05_mappa_fasce_1_e_2.png",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "5a20b0296930abe210d4454b8a4e81fc73a9f2eb292f60e01f1a9500c8bd6b11",
+        "sha256_working_tree": "5a20b0296930abe210d4454b8a4e81fc73a9f2eb292f60e01f1a9500c8bd6b11",
+        "working_tree_differs": false,
+        "bytes": 211919,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "5a20b0296930abe210d4454b8a4e81fc73a9f2eb292f60e01f1a9500c8bd6b11",
+        "matches_manifest": true,
+        "last_modified": "Fri, 09 Oct 2026 07:42:03 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/06_1_allegato1_dgr_2634_del_24-6-2024.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "54c34b5ccdc3d130608111cba60e134a9fec410696c96608d89016c2be411762",
+        "sha256_working_tree": "54c34b5ccdc3d130608111cba60e134a9fec410696c96608d89016c2be411762",
+        "working_tree_differs": false,
+        "bytes": 173193,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "54c34b5ccdc3d130608111cba60e134a9fec410696c96608d89016c2be411762",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:47 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/07_2_dGR_3606_del_28_settembre_2020.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "23dcf2b9427d8c2cda87787c3d840b2f6e704e2bc6d37be2913a9cdab320a1ab",
+        "sha256_working_tree": "23dcf2b9427d8c2cda87787c3d840b2f6e704e2bc6d37be2913a9cdab320a1ab",
+        "working_tree_differs": false,
+        "bytes": 183854,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "23dcf2b9427d8c2cda87787c3d840b2f6e704e2bc6d37be2913a9cdab320a1ab",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:47 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/08_3_allegato1_dGR_3606_del_28_settembre_2020.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "ff222c49870135b74c7932c4afd1f23253d3152916829045f4841dcb290c2e82",
+        "sha256_working_tree": "ff222c49870135b74c7932c4afd1f23253d3152916829045f4841dcb290c2e82",
+        "working_tree_differs": false,
+        "bytes": 154537,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "ff222c49870135b74c7932c4afd1f23253d3152916829045f4841dcb290c2e82",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:47 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/09_5_decreto_10379_del_27-11-2015_tratte_escluse_Fascia2.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "6e0d47126ff384d866be3b5d04d8702574a6f123c49112bc9da7902e097bbc71",
+        "sha256_working_tree": "6e0d47126ff384d866be3b5d04d8702574a6f123c49112bc9da7902e097bbc71",
+        "working_tree_differs": false,
+        "bytes": 112082,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "6e0d47126ff384d866be3b5d04d8702574a6f123c49112bc9da7902e097bbc71",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:47 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/10_6_Allegato_decreto10379_del_2015_esclusione_tratte_Fascia_2.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "9f34e2e56f5e2f83e5ae67654e9bd3f2836f28c9d7b0371d699de4523c19d8ce",
+        "sha256_working_tree": "9f34e2e56f5e2f83e5ae67654e9bd3f2836f28c9d7b0371d699de4523c19d8ce",
+        "working_tree_differs": false,
+        "bytes": 199362,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "9f34e2e56f5e2f83e5ae67654e9bd3f2836f28c9d7b0371d699de4523c19d8ce",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/11_7_decreto_11254_del_13_10_2008.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "be869fb2ea035ba0299647d96e191436659e74aee71d18dbc3e7c953450f4baa",
+        "sha256_working_tree": "be869fb2ea035ba0299647d96e191436659e74aee71d18dbc3e7c953450f4baa",
+        "working_tree_differs": false,
+        "bytes": 58648,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "be869fb2ea035ba0299647d96e191436659e74aee71d18dbc3e7c953450f4baa",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/12_8_STRADARIO_prov_BG_BS_CO_LO_MN_MI_PV_VA.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "71f9951be1c26e951c92f6edd4bf0b9fd095ee20e3fc71642f5269dc5b478b65",
+        "sha256_working_tree": "71f9951be1c26e951c92f6edd4bf0b9fd095ee20e3fc71642f5269dc5b478b65",
+        "working_tree_differs": false,
+        "bytes": 188819,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "71f9951be1c26e951c92f6edd4bf0b9fd095ee20e3fc71642f5269dc5b478b65",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/13_9_decreto_11447_del_15_10_2008.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "d0ec3e61cd2c4ed90146744d8ecdd2570a5ea46234f8978bba29d4e6b6a010d6",
+        "sha256_working_tree": "d0ec3e61cd2c4ed90146744d8ecdd2570a5ea46234f8978bba29d4e6b6a010d6",
+        "working_tree_differs": false,
+        "bytes": 40885,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "d0ec3e61cd2c4ed90146744d8ecdd2570a5ea46234f8978bba29d4e6b6a010d6",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/14_10_STRADARIO_prov_Como_.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "ab1b5c7406abc664110714e11a3c1444b3b4c1703f8dd0bc957a9a8c53919aa9",
+        "sha256_working_tree": "ab1b5c7406abc664110714e11a3c1444b3b4c1703f8dd0bc957a9a8c53919aa9",
+        "working_tree_differs": false,
+        "bytes": 61642,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "ab1b5c7406abc664110714e11a3c1444b3b4c1703f8dd0bc957a9a8c53919aa9",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/15_11_mappa_deroghe_comune_Como.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "b6a766aaf87e80308abfbcbce4febc7822b767bbf8e447de01955ba9c245312f",
+        "sha256_working_tree": "b6a766aaf87e80308abfbcbce4febc7822b767bbf8e447de01955ba9c245312f",
+        "working_tree_differs": false,
+        "bytes": 6977206,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "b6a766aaf87e80308abfbcbce4febc7822b767bbf8e447de01955ba9c245312f",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:49 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/16_12_mappa_deroghe_comune_Cremona.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "acd7dfa3086d98489ff4d462ab9b9ba65b313d1c7e5c1786a136b4a30411e59a",
+        "sha256_working_tree": "acd7dfa3086d98489ff4d462ab9b9ba65b313d1c7e5c1786a136b4a30411e59a",
+        "working_tree_differs": false,
+        "bytes": 254770,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "acd7dfa3086d98489ff4d462ab9b9ba65b313d1c7e5c1786a136b4a30411e59a",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/17_13_mappa_deroghe_comune_Cura_Carpignano.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "220827ee7e2a56836c04e9438e84e95dc52e299324f3ffdc737e7ca5d5eeba78",
+        "sha256_working_tree": "220827ee7e2a56836c04e9438e84e95dc52e299324f3ffdc737e7ca5d5eeba78",
+        "working_tree_differs": false,
+        "bytes": 161223,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "220827ee7e2a56836c04e9438e84e95dc52e299324f3ffdc737e7ca5d5eeba78",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:48 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/18_14_mappa_deroghe_comune_Dovera.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "7a946501c3b64e8471708a4ba7360a90424b68232340a50d5cfb89579d88db28",
+        "sha256_working_tree": "7a946501c3b64e8471708a4ba7360a90424b68232340a50d5cfb89579d88db28",
+        "working_tree_differs": false,
+        "bytes": 136983,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "7a946501c3b64e8471708a4ba7360a90424b68232340a50d5cfb89579d88db28",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:49 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/19_15_mappa_deroghe_comune_lecco.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "4e6cb870d5194db9af6fd351e412154335ddda53701a118c7dc7ed7e679f2c0a",
+        "sha256_working_tree": "4e6cb870d5194db9af6fd351e412154335ddda53701a118c7dc7ed7e679f2c0a",
+        "working_tree_differs": false,
+        "bytes": 12346054,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "4e6cb870d5194db9af6fd351e412154335ddda53701a118c7dc7ed7e679f2c0a",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:50 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/20_16_mappa_deroghe_comune_Mantova.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "16a3393ed9412992e0374436b168aa2b123f72ff1e5cce60d474c74704e996ff",
+        "sha256_working_tree": "16a3393ed9412992e0374436b168aa2b123f72ff1e5cce60d474c74704e996ff",
+        "working_tree_differs": false,
+        "bytes": 795800,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "16a3393ed9412992e0374436b168aa2b123f72ff1e5cce60d474c74704e996ff",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:49 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/21_17_mappa_deroghe_comune_Milano.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "eded83fc2170f612a53902c86dc01b7b9a3b79249118f6e6e4d429637640eebd",
+        "sha256_working_tree": "eded83fc2170f612a53902c86dc01b7b9a3b79249118f6e6e4d429637640eebd",
+        "working_tree_differs": false,
+        "bytes": 4642435,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "eded83fc2170f612a53902c86dc01b7b9a3b79249118f6e6e4d429637640eebd",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:50 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/22_18_mappa_deroghe_sesto_calende.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "2a987809727e3183c13851337b739e26532db1d98b17083528bddf7f6088edcf",
+        "sha256_working_tree": "2a987809727e3183c13851337b739e26532db1d98b17083528bddf7f6088edcf",
+        "working_tree_differs": false,
+        "bytes": 2856292,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "2a987809727e3183c13851337b739e26532db1d98b17083528bddf7f6088edcf",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:50 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/23_19_mappa_deroghe_comune_Valle_Salimbene.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "ef76528d05dae802a3d2fc18f518c031a9f112e058c53a947163f73369dedd45",
+        "sha256_working_tree": "ef76528d05dae802a3d2fc18f518c031a9f112e058c53a947163f73369dedd45",
+        "working_tree_differs": false,
+        "bytes": 210471,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "ef76528d05dae802a3d2fc18f518c031a9f112e058c53a947163f73369dedd45",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:49 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/24_20_mappa_deroghe_provincia_Brescia.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "2cbbcb39149a0f51106af41d24328ddbab9e5537245860d9b972e01c232c773a",
+        "sha256_working_tree": "2cbbcb39149a0f51106af41d24328ddbab9e5537245860d9b972e01c232c773a",
+        "working_tree_differs": false,
+        "bytes": 793768,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "2cbbcb39149a0f51106af41d24328ddbab9e5537245860d9b972e01c232c773a",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:50 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/25_21_mappa_deroghe_provincia_Como.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "84799ee83562a96b0e5dc960e7c71938f0122533ddee27e7d9f17faeafb135e1",
+        "sha256_working_tree": "84799ee83562a96b0e5dc960e7c71938f0122533ddee27e7d9f17faeafb135e1",
+        "working_tree_differs": false,
+        "bytes": 4879961,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "84799ee83562a96b0e5dc960e7c71938f0122533ddee27e7d9f17faeafb135e1",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/26_22_mappa_deroghe_provincia_Lodi.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "84dbbb3fff425642757b54c49006288ebd9dde948eddb2f1239e17034bea6b0a",
+        "sha256_working_tree": "84dbbb3fff425642757b54c49006288ebd9dde948eddb2f1239e17034bea6b0a",
+        "working_tree_differs": false,
+        "bytes": 2337330,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "84dbbb3fff425642757b54c49006288ebd9dde948eddb2f1239e17034bea6b0a",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/27_23_mappa_deroghe_provincia_Mantova.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "9940ab60f682e2fa1b1987d4fc5e6b5d89642af917ba8d8ffdf65545198b6583",
+        "sha256_working_tree": "9940ab60f682e2fa1b1987d4fc5e6b5d89642af917ba8d8ffdf65545198b6583",
+        "working_tree_differs": false,
+        "bytes": 188701,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "9940ab60f682e2fa1b1987d4fc5e6b5d89642af917ba8d8ffdf65545198b6583",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:50 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/28_24_mappa_deroghe_provincia_Mantova_con_parcheggi.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "ec3d1ee242da3aed67307cac56d5076a46e2584c6d9a586ac7785f9f5ca86d99",
+        "sha256_working_tree": "ec3d1ee242da3aed67307cac56d5076a46e2584c6d9a586ac7785f9f5ca86d99",
+        "working_tree_differs": false,
+        "bytes": 143975,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "ec3d1ee242da3aed67307cac56d5076a46e2584c6d9a586ac7785f9f5ca86d99",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:50 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/29_26_mappa_deroghe_provincia_Pavia.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "14049c42dd57994056e5900669c3ad29a4d87eaa10c4eb7e23c955825280fcd1",
+        "sha256_working_tree": "14049c42dd57994056e5900669c3ad29a4d87eaa10c4eb7e23c955825280fcd1",
+        "working_tree_differs": false,
+        "bytes": 261688,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "14049c42dd57994056e5900669c3ad29a4d87eaa10c4eb7e23c955825280fcd1",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/30_27_mappa_deroghe_provincia_Pavia_zona_Est.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "613b4e291295aff431ca4b28691c7febd86b57f0490e8bb4d4459887064f1626",
+        "sha256_working_tree": "613b4e291295aff431ca4b28691c7febd86b57f0490e8bb4d4459887064f1626",
+        "working_tree_differs": false,
+        "bytes": 244496,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "613b4e291295aff431ca4b28691c7febd86b57f0490e8bb4d4459887064f1626",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/31_28_mappa_deroghe_provincia_Pavia_zona_Nord_Ovest.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "c0069895be3ece489bcad0583154940f7540105c7fb1f31dc97716f4d3620aac",
+        "sha256_working_tree": "c0069895be3ece489bcad0583154940f7540105c7fb1f31dc97716f4d3620aac",
+        "working_tree_differs": false,
+        "bytes": 248684,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "c0069895be3ece489bcad0583154940f7540105c7fb1f31dc97716f4d3620aac",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/32_29_mappa_deroghe_provincia_Pavia_zona_Sud_Ovest.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "929ead4f882ff4db2945ca9de67e3e88bf130d9336dbbd99fc102678374ae4d4",
+        "sha256_working_tree": "929ead4f882ff4db2945ca9de67e3e88bf130d9336dbbd99fc102678374ae4d4",
+        "working_tree_differs": false,
+        "bytes": 257389,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "929ead4f882ff4db2945ca9de67e3e88bf130d9336dbbd99fc102678374ae4d4",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/33_30_mappa_deroghe_provincia_Varese.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "43ed5b40f2181ab97e6158bab4dde53b08cc007b9cd2c487def4a4f9111f2592",
+        "sha256_working_tree": "43ed5b40f2181ab97e6158bab4dde53b08cc007b9cd2c487def4a4f9111f2592",
+        "working_tree_differs": false,
+        "bytes": 4716309,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "43ed5b40f2181ab97e6158bab4dde53b08cc007b9cd2c487def4a4f9111f2592",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 12:05:52 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/34_FAQ_ARIA_aggiornamento_novembre_2026_rev.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "46401420b514a1becc7e0fe17e0d606d95dbfce3c64e98dc122a90d586ecc6fa",
+        "sha256_working_tree": "46401420b514a1becc7e0fe17e0d606d95dbfce3c64e98dc122a90d586ecc6fa",
+        "working_tree_differs": false,
+        "bytes": 248192,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "46401420b514a1becc7e0fe17e0d606d95dbfce3c64e98dc122a90d586ecc6fa",
+        "matches_manifest": true,
+        "last_modified": "Mon, 30 Nov 2026 09:55:51 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/35_2_DGR_4843_del_28-07-2025.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "86c8b59ae4c01872d249340565f2f61ff5a744003cd2d512bda74d0c88fcc145",
+        "sha256_working_tree": "86c8b59ae4c01872d249340565f2f61ff5a744003cd2d512bda74d0c88fcc145",
+        "working_tree_differs": false,
+        "bytes": 202404,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "86c8b59ae4c01872d249340565f2f61ff5a744003cd2d512bda74d0c88fcc145",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:15 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/36_4_Allegato_2_DGR_4843_del_28-07-2025.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "597433bc7c1d5da7a8b0dda006dbc262ac64866cf9ea625ddacc66879a9bb354",
+        "sha256_working_tree": "597433bc7c1d5da7a8b0dda006dbc262ac64866cf9ea625ddacc66879a9bb354",
+        "working_tree_differs": false,
+        "bytes": 292140,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "597433bc7c1d5da7a8b0dda006dbc262ac64866cf9ea625ddacc66879a9bb354",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:15 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/37_5_Allegato_3_DGR_4843_del_28-07-2025.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "a6d40c8f6a4b909fc88715510d660649e4ad233d8bd336c24f2fb30b2239ed09",
+        "sha256_working_tree": "a6d40c8f6a4b909fc88715510d660649e4ad233d8bd336c24f2fb30b2239ed09",
+        "working_tree_differs": false,
+        "bytes": 167073,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "a6d40c8f6a4b909fc88715510d660649e4ad233d8bd336c24f2fb30b2239ed09",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:15 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/38_6_Allegato_4_DGR_4843_del_28-07-2025.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "4c790617d3476de6d5ec4c5259f26467f6a9d1ac6bc6bc4ead18b8dec1ef14bf",
+        "sha256_working_tree": "4c790617d3476de6d5ec4c5259f26467f6a9d1ac6bc6bc4ead18b8dec1ef14bf",
+        "working_tree_differs": false,
+        "bytes": 237769,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "4c790617d3476de6d5ec4c5259f26467f6a9d1ac6bc6bc4ead18b8dec1ef14bf",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:15 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/39_7_DGR_2634_24_giugno_2024_e_allegati.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "f4648330b2c5e4e247336b041bb8929299a6453a33c8c93314577b2db8157b35",
+        "sha256_working_tree": "f4648330b2c5e4e247336b041bb8929299a6453a33c8c93314577b2db8157b35",
+        "working_tree_differs": false,
+        "bytes": 2831453,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "f4648330b2c5e4e247336b041bb8929299a6453a33c8c93314577b2db8157b35",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:17 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/40_8_dgr_n._1008_del_25-9-2023_e_allegati.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "9d84a2039e07d3aaeab3d05beedbf7634a38ab9c502b3c8f2cc4c52072cc3d92",
+        "sha256_working_tree": "9d84a2039e07d3aaeab3d05beedbf7634a38ab9c502b3c8f2cc4c52072cc3d92",
+        "working_tree_differs": false,
+        "bytes": 837538,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "9d84a2039e07d3aaeab3d05beedbf7634a38ab9c502b3c8f2cc4c52072cc3d92",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:16 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/41_11_dGR_4993_del_5_luglio_2021_Criteri_tavolo_Aria.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "e13b02d8ace7b3e11643c3102ca525059132dbb0728e15e86920268a21f9251d",
+        "sha256_working_tree": "e13b02d8ace7b3e11643c3102ca525059132dbb0728e15e86920268a21f9251d",
+        "working_tree_differs": false,
+        "bytes": 186250,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "e13b02d8ace7b3e11643c3102ca525059132dbb0728e15e86920268a21f9251d",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:16 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/42_12_dGR_4993_del_5_luglio_2021_-_Allegato.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "3b706cd66f52a14a35d0f4bdf1068701ee67346f62e627ef0b76892a3e9d08ff",
+        "sha256_working_tree": "3b706cd66f52a14a35d0f4bdf1068701ee67346f62e627ef0b76892a3e9d08ff",
+        "working_tree_differs": false,
+        "bytes": 136478,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "3b706cd66f52a14a35d0f4bdf1068701ee67346f62e627ef0b76892a3e9d08ff",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:16 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/43_9_dGR_3606_del_28_settembre_2020.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "23dcf2b9427d8c2cda87787c3d840b2f6e704e2bc6d37be2913a9cdab320a1ab",
+        "sha256_working_tree": "23dcf2b9427d8c2cda87787c3d840b2f6e704e2bc6d37be2913a9cdab320a1ab",
+        "working_tree_differs": false,
+        "bytes": 183854,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "23dcf2b9427d8c2cda87787c3d840b2f6e704e2bc6d37be2913a9cdab320a1ab",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:16 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/44_10_dGR_3606_del_28_settembre_2020_-_Allegato_1.pdf",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "ff222c49870135b74c7932c4afd1f23253d3152916829045f4841dcb290c2e82",
+        "sha256_working_tree": "ff222c49870135b74c7932c4afd1f23253d3152916829045f4841dcb290c2e82",
+        "working_tree_differs": false,
+        "bytes": 154537,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "ff222c49870135b74c7932c4afd1f23253d3152916829045f4841dcb290c2e82",
+        "matches_manifest": true,
+        "last_modified": "Tue, 13 Jan 2026 10:45:16 GMT"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-misure-permanenti-generatori-di-calore-a-biomassa-legnosa/allegati/1_INFOGRAFICA_LIMITAZIONI+PERMANENTI+STUFE.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-misure-permanenti-generatori-di-calore-a-biomassa-legnosa/allegati/2_dgr+4720+del+14-7-2025+allegato.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-misure-permanenti-generatori-di-calore-a-biomassa-legnosa/allegati/3_DECRETO+N.+5817+DEL+23.04.2025.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-misure-permanenti-generatori-di-calore-a-biomassa-legnosa/allegati/2_dgr_3649_16_12_2024_con+allegato.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-misure-permanenti-generatori-di-calore-a-biomassa-legnosa/allegati/4_dgr+4360+del+11+10+2021+con+allegati.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-disposizioni-combustione-in-loco-residui-vegetali/allegati/5_Allegato+3+DGR+4843+del+28-07-2025.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-disposizioni-combustione-in-loco-residui-vegetali/allegati/1_DIVIETO+COMBUSTIONI+ALL%27APERTO+2025.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-disposizioni-combustione-in-loco-residui-vegetali/allegati/4_dgr+2634+del+24-6-2024.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-disposizioni-copertura-stoccaggi-e-tecniche-distribuzione-effluenti/allegati/Copertura_stoccaggi_effluenti_zootecnici_2026.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-disposizioni-copertura-stoccaggi-e-tecniche-distribuzione-effluenti/allegati/Distribuzione_stoccaggi_effluenti_zootecnici_2026.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "source_url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/20-qualita-dell-aria/red-misure-permanenti-per-migliorare-qualita-aria/acc-disposizioni-copertura-stoccaggi-e-tecniche-distribuzione-effluenti/allegati/3_allegato+6+dgr+2634+del+24-6-24.pdf",
+        "status": "excluded: not a vehicle-circulation measure folder"
+      },
+      {
+        "path": "raw/20261201T170940Z/note_legali.html",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "2d99c9aef6f189a55472c23caa08938c9f6f0ed7d2d12ba14aa352da43985873",
+        "sha256_working_tree": "2d99c9aef6f189a55472c23caa08938c9f6f0ed7d2d12ba14aa352da43985873",
+        "working_tree_differs": false,
+        "bytes": 352684,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "2d99c9aef6f189a55472c23caa08938c9f6f0ed7d2d12ba14aa352da43985873",
+        "matches_manifest": true,
+        "last_modified": "Tue, 01 Dec 2026 17:08:01 GMT"
+      },
+      {
+        "path": "raw/20261201T170940Z/robots.txt",
+        "tracked_in_git": true,
+        "sha256_git_blob_head": "eaeaa8d3511d1622227d89707d995b8b1f0902f5b86fdbe58882d1cef260d4d7",
+        "sha256_working_tree": "eaeaa8d3511d1622227d89707d995b8b1f0902f5b86fdbe58882d1cef260d4d7",
+        "working_tree_differs": false,
+        "bytes": 23,
+        "manifest": "SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+        "manifest_sha256": "eaeaa8d3511d1622227d89707d995b8b1f0902f5b86fdbe58882d1cef260d4d7",
+        "matches_manifest": true,
+        "last_modified": "Wed, 15 Apr 2026 06:56:27 GMT"
+      },
+      {
+        "manifest": "SNAPSHOT_MANIFEST_20261201T171201Z.csv",
+        "source_url": "https://www.regione.lombardia.it/wps/wcm/connect/4282e8f2-786b-4385-832e-d52506347332/Allegato+1+DGR+4843+del+28-07-2025.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4282e8f2-786b-4385-832e-d52506347332-pxlfj27",
+        "status": "failed: response is not the expected PDF/PNG"
+      }
+    ]
+  },
+  "coverage": {
+    "geography": "IT-25 (Lombardy), regional acts only",
+    "acts": [
+      "DGR_3606_2020",
+      "DGR_1008_2023",
+      "DGR_2634_2024",
+      "DGR_4843_2025",
+      "DGR_6846_2026"
+    ],
+    "enacted_dates": [
+      "2020-09-28",
+      "2023-09-25",
+      "2024-06-24",
+      "2025-07-28",
+      "2026-09-28"
+    ],
+    "stated_start_dates": [
+      "2021-01-11",
+      "2024-04-01",
+      "2024-10-01",
+      "2025-10-01",
+      "2026-10-01",
+      "2027-10-01",
+      "2028-10-01"
+    ],
+    "grain": "one row per act version x vehicle category x fuel x Euro class x area"
+  },
+  "table_profile": {
+    "access_restrictions": {
+      "rows": 67,
+      "empty_cells_by_column": {
+        "area_text_original": 1,
+        "zone_definition_act": 24,
+        "days_code": 4,
+        "all_day": 4,
+        "time_from": 20,
+        "time_to": 20,
+        "season_from_mmdd": 4,
+        "season_to_mmdd": 4,
+        "announced_date": 67,
+        "effective_date": 16,
+        "replaced_by_act": 17,
+        "replacement_effective_date": 39,
+        "supporting_snapshot_sha256": 64,
+        "quality_flag": 60
+      },
+      "full_row_duplicates": 0,
+      "rows_by_act_and_record_type": {
+        "DGR_3606_2020|ANNEX_RULE": 12,
+        "DGR_1008_2023|ANNEX_RULE": 16,
+        "DGR_2634_2024|ANNEX_RULE": 16,
+        "DGR_2634_2024|ANNEX_SCHEDULED_RULE": 3,
+        "DGR_4843_2025|SCHEDULE_RESTATED_BY_LATER_ACT": 3,
+        "DGR_6846_2026|ANNEX_RULE": 16,
+        "DGR_6846_2026|POSTPONEMENT": 1
+      },
+      "natural_key_duplicates": 0,
+      "euro_class_zero_rows": 22
+    },
+    "access_restriction_conditions": {
+      "rows": 23,
+      "empty_cells_by_column": {},
+      "full_row_duplicates": 0
+    },
+    "access_restriction_zone_municipalities": {
+      "rows": 560,
+      "empty_cells_by_column": {},
+      "full_row_duplicates": 0
+    }
+  },
+  "semantic_repeats": {
+    "regimes": 20,
+    "regimes_in_more_than_one_act": 16,
+    "regimes_by_act_count": {
+      "4": 11,
+      "1": 4,
+      "3": 5
+    },
+    "annex_rows_that_restate_an_earlier_act": 43,
+    "condition_texts_identical_across_acts": 8
+  },
+  "conflicting_vintages": [
+    {
+      "vehicle_category": "AUTOVEICOLI_EXCL_TPL_M3",
+      "fuel": "diesel",
+      "euro_class": "4",
+      "by_act": {
+        "DGR_3606_2020": [
+          {
+            "record_type": "ANNEX_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "10-01",
+            "season_to_mmdd": "03-31",
+            "effective_date": "2021-01-11"
+          }
+        ],
+        "DGR_1008_2023": [
+          {
+            "record_type": "ANNEX_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "01-01",
+            "season_to_mmdd": "12-31",
+            "effective_date": "2024-04-01"
+          }
+        ],
+        "DGR_2634_2024": [
+          {
+            "record_type": "ANNEX_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "01-01",
+            "season_to_mmdd": "12-31",
+            "effective_date": "2024-10-01"
+          }
+        ],
+        "DGR_6846_2026": [
+          {
+            "record_type": "ANNEX_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "01-01",
+            "season_to_mmdd": "12-31",
+            "effective_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "vehicle_category": "M1",
+      "fuel": "diesel",
+      "euro_class": "5",
+      "by_act": {
+        "DGR_2634_2024": [
+          {
+            "record_type": "ANNEX_SCHEDULED_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "01-01",
+            "season_to_mmdd": "12-31",
+            "effective_date": "2025-10-01"
+          }
+        ],
+        "DGR_4843_2025": [
+          {
+            "record_type": "SCHEDULE_RESTATED_BY_LATER_ACT",
+            "area_code": "URBAN_AREAS_OVER_100000_MILANO_BRESCIA_MONZA_BERGAMO",
+            "all_day": "",
+            "time_from": "",
+            "time_to": "",
+            "season_from_mmdd": "",
+            "season_to_mmdd": "",
+            "effective_date": "2026-10-01"
+          }
+        ]
+      }
+    },
+    {
+      "vehicle_category": "M2_N1_N2",
+      "fuel": "diesel",
+      "euro_class": "5",
+      "by_act": {
+        "DGR_2634_2024": [
+          {
+            "record_type": "ANNEX_SCHEDULED_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "01-01",
+            "season_to_mmdd": "12-31",
+            "effective_date": "2026-10-01"
+          }
+        ],
+        "DGR_4843_2025": [
+          {
+            "record_type": "SCHEDULE_RESTATED_BY_LATER_ACT",
+            "area_code": "URBAN_AREAS_OVER_100000_MILANO_BRESCIA_MONZA_BERGAMO",
+            "all_day": "",
+            "time_from": "",
+            "time_to": "",
+            "season_from_mmdd": "",
+            "season_to_mmdd": "",
+            "effective_date": "2027-10-01"
+          }
+        ]
+      }
+    },
+    {
+      "vehicle_category": "N3_M3",
+      "fuel": "diesel",
+      "euro_class": "5",
+      "by_act": {
+        "DGR_2634_2024": [
+          {
+            "record_type": "ANNEX_SCHEDULED_RULE",
+            "area_code": "FASCIA_1_URBAN_AND_FASCIA_2_OVER_30000_URBAN",
+            "all_day": "0",
+            "time_from": "07:30",
+            "time_to": "19:30",
+            "season_from_mmdd": "01-01",
+            "season_to_mmdd": "12-31",
+            "effective_date": "2027-10-01"
+          }
+        ],
+        "DGR_4843_2025": [
+          {
+            "record_type": "SCHEDULE_RESTATED_BY_LATER_ACT",
+            "area_code": "URBAN_AREAS_OVER_100000_MILANO_BRESCIA_MONZA_BERGAMO",
+            "all_day": "",
+            "time_from": "",
+            "time_to": "",
+            "season_from_mmdd": "",
+            "season_to_mmdd": "",
+            "effective_date": "2028-10-01"
+          }
+        ]
+      }
+    }
+  ],
+  "start_dates_by_act": {
+    "DGR_3606_2020": [
+      "2021-01-11"
+    ],
+    "DGR_1008_2023": [
+      "2024-04-01"
+    ],
+    "DGR_2634_2024": [
+      "2024-10-01",
+      "2025-10-01",
+      "2026-10-01",
+      "2027-10-01"
+    ],
+    "DGR_4843_2025": [
+      "2026-10-01",
+      "2027-10-01",
+      "2028-10-01"
+    ],
+    "DGR_6846_2026": [
+      "2027-10-01",
+      "NULL"
+    ]
+  },
+  "arithmetic": [
+    {
+      "check": "Fascia 1 positions are 1..207",
+      "passed": true
+    },
+    {
+      "check": "Fascia 2 positions are 1..354 without 280 (LEZ-012)",
+      "passed": true
+    },
+    {
+      "check": "zone rows 207 + 353 = 560",
+      "passed": true
+    },
+    {
+      "check": "4843 Euro 5 dates = 2634 dates + 1 year",
+      "passed": true
+    },
+    {
+      "check": "certified subset = 48 rules, 17 conditions",
+      "passed": true
+    }
+  ],
+  "ledger_status": {
+    "LEZ-001": "Open, blocked",
+    "LEZ-002": "Open",
+    "LEZ-003": "Open",
+    "LEZ-004": "Open",
+    "LEZ-005": "Open",
+    "LEZ-006": "Open",
+    "LEZ-007": "Open",
+    "LEZ-008": "Open",
+    "LEZ-009": "Open, source ambiguity",
+    "LEZ-010": "Open, source ambiguity",
+    "LEZ-011": "Open",
+    "LEZ-012": "Open; extraction cause excluded",
+    "LEZ-013": "Open, owner review"
+  },
+  "gaps": {
+    "LEZ-001": {
+      "gap": "Comune di Milano Area B / Area C not acquired (robots.txt HTTP 403)",
+      "rows": 0,
+      "scope": "outside the owner-accepted scope 'Lombardy regional acts only' (2026-12-03)"
+    },
+    "LEZ-002": {
+      "gap": "Annex 1 of DGR 4843/2025 not acquired",
+      "annex_rule_rows_missing": "unknown (annex unseen)",
+      "rows_affected": 3,
+      "conditions_missing_for_act": "DGR_4843_2025 has 0 condition rows"
+    },
+    "LEZ-003": {
+      "gap": "BURL publication dates of DGR 4843/2025 and DGR 6846/2026 not acquired",
+      "rows_with_null_effective_date": 16,
+      "rows_excluded_from_certification": 22,
+      "replacement_effective_date_null_for_2634": 19
+    },
+    "LEZ-004": {
+      "gap": "Euro 5 category calendar after the 2027-10-01 postponement not stated",
+      "rows": 1
+    },
+    "LEZ-005": {
+      "gap": "only the 'settembre 2026' zone lists; DGR 2578/14 and earlier list vintages not acquired",
+      "list_vintages": [
+        "settembre 2026"
+      ]
+    },
+    "LEZ-006": {
+      "gap": "exclusion changes cannot be attributed to 4843 or 6846 (4843 annex missing)"
+    },
+    "LEZ-007": {
+      "gap": "Allegato 2 of DGR 6846 (agreement with Comune di Milano) not in the file"
+    },
+    "LEZ-008": {
+      "gap": "cited acts not acquired (2055/2019, 4173/2020, 6545/2022, 6661/2022, 2578/14, earlier regimes)",
+      "earliest_enacted_date": "2020-09-28",
+      "earliest_stated_start": "2021-01-11",
+      "requested_start": "1970-01-01",
+      "rows_fabricated": 0,
+      "status": "no row before DGR 3606/2020; the page lists decrees from 2008; no documented search for earlier regional acts"
+    },
+    "LEZ-009": {
+      "gap": "DGR 1008 recital vs operative date (source ambiguity)",
+      "rows": 1
+    },
+    "LEZ-010": {
+      "gap": "area wording 'nei Comuni' vs urban road network (source ambiguity)"
+    },
+    "LEZ-011": {
+      "gap": "excluded road sections and derogation maps not normalized",
+      "raw_files": 25
+    },
+    "LEZ-012": {
+      "gap": "Fascia 2 printed numbering skips 280",
+      "rows": 353
+    },
+    "LEZ-013": {
+      "gap": "reuse terms: all rights reserved unless licensed; owner review"
+    },
+    "P01-LOG": {
+      "gap": "S07/S08 SQL run log cited by CERTIFICATION.md is ignored by git (*.log)",
+      "ignored_by_git_now": true,
+      "log_tracked": false
+    },
+    "P01-PUBLIC-DATE": {
+      "gap": "no public-known (publication) date for any row; known_at uses retrieval 2026-12-01 only (RQ4)",
+      "rows": 67
+    }
+  }
+}

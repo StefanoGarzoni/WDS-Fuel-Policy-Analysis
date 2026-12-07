@@ -1,6 +1,6 @@
 # Integrated database reconstruction — implementation checkpoint
 
-**Status:** schema bootstrap candidate, offline fixture tested; real SQL execution, source loading, integrated validation and backup/restore pending. No database deployment or backup is claimed. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 
 ## Required release contract
 
@@ -112,6 +112,65 @@ All ten mobility selected P01–P07 dispositions complete. [Joint certificate](.
 
 [Metadata inventory](B01_METADATA_INVENTORY_20261203.md), [scope](build_scope_20261203.json), [asset pins](build_assets_20261203.json), [combined owner gate](verify_build_inputs.py). 31 primary S09 documents (Category 2 subsets conditional on their exact certifications), 40 in-scope source IDs, 129 private assets, additional CIF branch archive, 67 frozen migrations. Metadata checks complete, fresh byte retrieval and real schema bootstrap pending. B03 adapters and raw replay, B04 integrated data checks, B05/B06 backup/restore remain separate.
 
-## Category 4 isolated extension — MASE R9-R3 S09 (2026-12-04)
+## B01 retrieval checkpoint — 2026-12-03
 
-[Certificate and exact replay](../socioeconomic-demand/fuel-consumption/CERTIFICATION.md) and [release pins](../socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json). Apply additive 069 after unchanged 001–068, reproduce R5–R8 from four private assets and load three source scopes using tested loader. Expected/verified 983,925 candidates, 1,074,148 evidence, 724 snapshots, 1,023 decisions, 1,353 core refs. Real SQL Server 2022 scoped test passed; no update to frozen B01–B06 manifests or existing database. New category-wide build adapters/backup/restore pending.
+[Independent review](b01_retrieval_review_20261203.json): 1,980 Git files, 129 Release assets, CIF reconstruction verified from owner evidence and remote pins. B01 retrieval complete; full raw replay still pending. B02 retry only (corrected initializer; no DDL change) via `verify_build_inputs.py --prior-evidence <reviewed ZIP>`. B03–B06 remain open.
+
+B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review](b02_r2_review_20261203.json). R3 corrects object classification and adds independent censuses and raw diagnostics. B02 remains open pending actual SQL evidence; B01 retrieval remains verified.
+
+## B02 certified — 2026-12-03
+
+[Independent evidence review](b02_schema_review_20261203.json). All 67 migrations / 116 batches executed together on fixed Windows PC, real SQL Server 2022 Developer 16.0.4325.4. 63 tables, 54 views bound, eight inline table-valued functions, 159 trusted CHECKs, 67 trusted FKs, all 57 catalog table targets present. One source and one snapshot seed only; zero source facts. Actual CHAR(2) probe confirms trailing spaces caused R2 metadata error. Disposable container removed. B01 retrieval remains certified; no new downloads. B03 source replay and integrated load, B04 joins, B05/B06 backup/restore remain pending. No DDL change.
+
+## B03A staged — 2026-12-03
+
+[First integrated source-load candidate](B03A_INTEGRATED_LOAD_20261203.md): eight fuel sources, 4,232,015 physical fact/series rows, exact source replay and two loads on a dedicated persistent local candidate instance. Actual SQL pending. B03B+ must add the other certified scopes; do not claim a complete project database. B02 DDL remains unchanged.
+
+## B03A R1 outcome / R2 correction — 2026-12-03
+
+[Owner evidence review](b03a_r1_review_20261203.json): schema and exact source replay/load for both MASE sources PASS, 2,946 facts committed, both reimports zero. ECB stopped before load because frozen 2026-11-22 acquisition was incorrectly assessed against wall clock. R2 binds original certified hashes and acquisition date for ECB and Brent, keeps all original freshness/future-date/value/QA checks and preserves the 103-file frozen staging inventory. Standalone ECB parser also fixes the default clock only for its known immutable hash. No source data or DDL changed. Exact original parser verified by Git blob and eight synthetic regression cases PASS; corrected complete integrated runner compiled and self-test PASS. R2 continues independent sources after source-scoped failure only if canonical schema remains unchanged, records phase and traceback, and refuses integrated PASS if any source fails. Resume same persistent container and volume, preserve all successful facts. Real SQL R2 pending; no fresh Release download.
+
+## B03A certified — 2026-12-03
+
+[Independent review](b03a_review_20261203.json): R2 evidence ZIP CRC/SHA and all eight duplicate first-result JSONs match; nine snapshot path/hashes match original B01 Git audit; persistent instance identity unchanged from R1. Eight frozen raw replays and source loads PASS, 2,946 earlier facts plus 4,229,069 new facts/series, zero second inserts, 4,232,015 fact/series rows and 4,232,424 total physical rows. All six integrated join/census checks PASS; 32,320,255 Eurostat numeric cells reconstructed. B02 schema before/after equal. Data/log allocated 1,908,736/3,678,208 KiB; not a MIMIT capacity estimate. No new download; no reviewer rerun of SQL. B03A selected subset complete; B03B+ and B04–B06 open. Preserve the instance, named volume, cache and original evidence ZIPs; complete binary evidence publication pending.
+
+## B03B staged — 2026-12-03
+
+[Six-source candidate](B03B_INTEGRATED_LOAD_20261203.md): MIMIT daily, CIF wholesale/margins, Ember, EAFO, UNRAE. 307,914 added analytical rows/cells and 10,879 separate native tokens, expected cumulative 4,539,929 facts/series and 4,576,830 physical rows. Reuse exact B03A container/volume and cached source inputs; no new DDL or downloads. Actual SQL pending. Earlier mobility raw baseline replay and remaining adapters/mass load/B04–B06 open.
+
+## B03B certified — 2026-12-03
+
+[Independent evidence review](b03b_review_20261203.json): actual persistent instance PASS; ZIP SHA/CRC and all nine members verified; eight asset identities and 40 baseline export/source pins matched B01. All 63 table counts match expectation, prior nonzero analytical table counts, six joins and schema preserved, exact same instance. Six further sources integrated; 14/31 primary selected datasets, 4,539,929 analytical facts/series, 4,576,830 total physical rows, 10,879 distinct native UNRAE tokens. Zero second inserts; all reported typed checks zero. Daily and CIF original replay and latest mobility replay PASS. Mobility baseline full raw replay still pending. Data/log allocated 2,170,880/3,678,208 KiB. No new downloads or reviewer SQL rerun. B03C+ and B04–B06 open. Preserve instance, volume, cache and original evidence; binary evidence retention pending.
+
+## B03C staged - 2026-12-03
+
+[Four mobility scopes](B03C_INTEGRATED_LOAD_20261203.md): electricity, Motus-E, MIMIT public charging costs, Eurostat charging/regional transport. 1,534,883 analytical positions and 1,536,712 total physical rows added if the gate passes. Reuse B03B instance; real SQL pending.
+
+## B03C R1 partial / R2 correction — 2026-12-03
+
+[Evidence review](b03c_r1_review_20261203.json): Motus-E, MIMIT charging, Eurostat national/regional committed and exact readback twice with zero repeat inserts and reported CHECK violations; same instance, prior 63-table scope, schema and shared old-scope fingerprints preserved. 17/31 primary selected datasets, 5,185,762 physical rows. Electricity replay and table loads passed but its final MASE join raised SQL 468; transaction rolled back all 927,768 facts and six sources/six snapshots. R2 explicitly uses the existing binary collation on MASE.country_code at the comparison only, validates live collation metadata and binds the join before any load; no DDL/data edits. Reverify all four groups; three committed groups must have zero first and second inserts, then require 6,113,542 total rows. Local compilation/self-test (positive and negative metadata fixtures) PASS; real R2 SQL pending. No new download; preserve cache and instance. R2 runner blob `3ff5669714e1e763b10e0f3940587cbe238da761`.
+
+## B03D staged — 2026-12-03
+
+[Fiscal Policies & Incentives block](B03D_INTEGRATED_LOAD_20261203.md): 15 source IDs, 16 certified loaders and 2,008 physical rows. Additive migration 068 (renumbered from 069, so the canonical sequence 001-068 is contiguous). Expected cumulative total: 6,115,550. Disposable full-schema proof and runner self-test PASS. Owner real SQL on the persistent instance is pending after B03C R2. B04-B06 remain open.
+
+## B03C certified — 2026-12-05
+
+[Independent evidence review](b03c_review_20261205.json): B03C R2 actual SQL PASS on the same persistent instance. ZIP SHA/CRC and ten members verified; eight asset identities match B01; previous B03B counts, joins, schema, shared fingerprints and R1 input evidence reconciled. All four original replays, exact readbacks twice and 29 reported CHECK predicate evaluations PASS; all repeated inserts zero, and Motus-E, MIMIT charging and Eurostat first inserts on R2 also zero. Electricity 927,768 positions and 12 provenance rows added, actual binary-collation join 444 pairs. All 63 table counts equal expected, 6,113,542 physical rows, 18/31 originally selected primary datasets. 23 source IDs / 1,268 snapshots. Data/log allocated 2,760,704/3,678,208 KiB. No new release downloads or reviewer SQL rerun. B03D policy additive block, remaining mobility and MIMIT historical scopes, full baseline replay, B04–B06 and binary evidence publication remain open.
+
+## B03D R2 guarded — 2026-12-05
+
+[Execution contract](B03D_INTEGRATED_LOAD_20261203.md#b03d-r2-guarded-execution--2026-12-05): exact certified B03C prerequisite; audit updated 1,284-file policy subtree and 268 snapshot references, checksum-protected local checkpoint before 068, fresh isolated SQL sessions for pinned loaders and validators, full additive schema delta and content fingerprints. No policy data or DDL changes. Actual persistent SQL pending; full raw replay and B04-B06 open.
+
+## B03E1 certified / B03E2 staged — 2026-12-05
+
+**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+B03E2 reuses pinned stock and turnover exports; batch-level transactions and a verified B03E1 checkpoint enable safe restart. Real SQL and B03F capacity planning pending.
+
+## B03E2 certified / B03F0 staged — 2026-12-05
+
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+The earlier B03E1/B03E2 candidate section is historical. Historical MIMIT full load is not authorized by capacity trial; physical host storage, final backup and independent restore must be budgeted separately.
+
+## Category 4 numbered extension (2026-12-07)
+[Checkpoint](../socioeconomic-demand/CAT4_NUMBERED_INTEGRATION_20261207.md). 078 is unchanged MASE DDL previously numbered 069; 079–081 reproduce tested native/document/oil statements. Frozen 001–068 build and main 069–077 untouched. Full numbered schema execution and Cat4 integration pending; do not extend the earlier persistent instance under this gate.

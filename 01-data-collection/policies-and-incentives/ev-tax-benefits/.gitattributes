@@ -1,0 +1,3 @@
+# SQL run logs are hashed evidence: keep their bytes (DISC-EVT-007).
+processed/*.log -text
+gap-recovery/processed/*.log -text

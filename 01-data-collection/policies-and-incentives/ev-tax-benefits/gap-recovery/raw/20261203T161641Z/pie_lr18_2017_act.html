@@ -1,0 +1,1345 @@
+
+
+
+
+ <!DOCTYPE html>
+<html>
+	<head>
+	    
+		<meta charset="ISO-8859-15">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="viewport" content="width=device-width">
+        <title>Arianna Banca Dati Normativa</title>
+
+ 
+	  <!-- CSS -->
+	  <link href="/web/templates/purity_iii/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.bootstrap.less.css" type="text/css" />
+
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.t3.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.core.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.typography.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.typography.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.forms.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.navigation.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.navigation.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.navbar.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.modules.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.joomla.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.components.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.style.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.style.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.components-addons.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.template.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.template.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.local.less.themes.crp.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.megamenu.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/plugins.system.t3.base-bs3.less.off-canvas.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/ris/css/assets/templates.purity_iii.less.off-canvas.less.css" type="text/css" />
+	  <link rel="stylesheet" href="/web/templates/purity_iii/fonts/font-awesome/css/font-awesome.min.css" type="text/css" />
+	  <link rel="stylesheet" href="/web/media/system/css/modal.css" type="text/css" />
+	
+     <style type="text/css">
+			#outerMain {
+				opacity: 0;
+				transition: opacity .5s ease;
+			}						
+		</style> 
+
+		<!-- JQUERY -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery-1.11.1.min.js" ></script>
+
+		<!-- JQUERY UI - BLITZER THEME -->
+		<link type="text/css" rel="stylesheet" href="/applicativi/iterlegcoordweb/jquery/jquery-ui.min.css" 	media="screen" />
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery-ui.min.js" ></script>
+		<!-- JQUERY UI - ITALIAN I18N -->
+		<!-- script type="text/javascript" src="/applicativi/iterlegcoordweb/jquery/jquery.ui.datepicker-it.js"></script -->
+
+		<!-- VIS TIMELINE -->
+		<script src="/applicativi/iterlegcoordweb/js/d3.v3.min.js" charset="utf-8"></script>
+		<script src="/applicativi/iterlegcoordweb/js/d3-timeline.js"></script>
+
+		<!-- OVERRIDE WITH FONT AWESOME 4.4.0 -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/font-awesome-4.4.0/css/font-awesome.min.css" type="text/css" />
+  
+		<!-- SCRIPT -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/bootstrap-select/js/bootstrap-select.min.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/bootstrap-select/js/i18n/defaults-it_IT.min.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/bootstrap.min.js?s2b=2.0.1"></script>
+
+		<!-- CSS -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/bootstrap-select/css/bootstrap-select.min.css" type="text/css" />
+		<!-- PREFIXER FREE -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/prefixfree.min.js" ></script>
+
+		<!-- MODERNIZR -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/modernizr.custom.54968.js"></script>
+
+		<!-- RESIZE SENSOR -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/ResizeSensor.js"></script>
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/ElementQueries.js"></script>
+
+
+		<!-- CSS CUSTOM -->
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/css.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/timeline.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/strutturatesto.css" type="text/css" /> 
+		<link rel="stylesheet" href="/applicativi/iterlegcoordweb/css/print.css" type="text/css"  media="print" />
+		
+		<!-- JS CUSTOM -->
+		<script type="text/javascript" src="/applicativi/iterlegcoordweb/js/funzioni.js"></script>
+
+
+	<script type="text/javascript">
+
+		/*function getCurrentOffsetTop(){
+		   
+			return $('#stickyPagination').offset().top - ($("#headerBanner").height() + 20 + 1);
+		} */
+
+
+		
+		/* function isBodySmallerThanViewport(){
+			// navHeight = 60;
+			// footerHeight = 213;
+			// #outerMain's margin-top = 40; 
+			var height = $("#outerMain")[0].getBoundingClientRect().height + 60 + 213 + 40;
+			return (height <= (window.innerHeight || document.documentElement.clientHeight));
+		} */
+
+		
+		
+
+		/* var doPosition = function(e) {	
+			if (isBodySmallerThanViewport()){
+				$("#t3-footer").addClass("fixed");
+			} else {
+				$("#t3-footer").removeClass("fixed");
+			}
+			
+			if ($('#stickyPaginationWrapper').length > 0) {
+				$('#stickyPaginationWrapper').height($("#stickyPagination").height());
+				$('#stickyPagination').data('bs.affix').options.offset.top = getCurrentOffsetTop();			
+			}
+
+		}; */
+
+		/*
+		$(window).load(function(e) {
+			doPosition(e);
+		})
+		.smartresize(function(e){
+			doPosition(e);
+		});	
+		
+		*/
+		
+	</script>
+
+	<script type="text/javascript">
+		
+		var $buoop = {vs:{i:7,f:15,o:10.6,s:4,n:9}} 
+		$buoop.ol = window.onload; 
+		window.onload=function(){ 
+		 try {if ($buoop.ol) $buoop.ol();}catch (e) {} 
+		 var e = document.createElement("script"); 
+		 e.setAttribute("type", "text/javascript"); 
+		 e.setAttribute("src", "https://browser-update.org/update.js");
+		 document.body.appendChild(e); 
+		}
+	</script>  
+      
+ 
+	 <script type="text/javascript">
+	 	$( document ).ready(function() {
+			 // controllo esistenza div timeline
+			 if ( typeof datiTimeline !== 'undefined' && datiTimeline.length>0 && $('#timeline').length )
+		     {				 
+				 if(datiTimeline[0].times[0].selezionato!='true')
+				 {
+					 $('.formulainiziale').hide();
+					 $('.formulafinale').hide();
+					 $('.conclusione').hide();
+					 $('.bur').hide();
+				 }	 
+				 
+				 
+				 
+				// valorizzo dopo gli estremi legge il periodo di vigenza
+				 for(var i=0;i<datiTimeline.length;i++) { 	 
+					if(datiTimeline[i].times[0].selezionato=='true')
+					{
+						if(datiTimeline[i].times[0].nota.toLowerCase().indexOf(" al ") > 0) {
+							$('#periodoVigente').html(datiTimeline[i].times[0].nota.toLowerCase());
+						}
+						break;
+					}
+				 }	
+			}
+		 });
+	 </script>
+ </head>
+
+<body id="mainbody" class="applicativo" ontouchstart="">
+<a id="top"></a>
+<nav id="headerBanner" class="navbar navbar-inverse navbar-fixed-top">
+	<div class="container">
+        <div class="row">
+			<div class="col-xs-12 col-sm-3 col-md-3 navbar-header">
+			 <a class="navbar-brand" href="/"><img src="/applicativi/iterlegcoordweb/img/logo_crp.gif" /></a>
+			</div>
+		 <div class="col-xs-12 col-sm-6  col-md-5" id="navbar">
+				<h1>Banca Dati Normativa</h1>
+			</div> 
+		 <div class="col-xs-12 col-sm-3  col-md-3" id="navbar-header">	
+		     		<a href="/"><img src="/applicativi/iterlegcoordweb/img/negativo_h36.png"></a>
+   			</div> 
+			<!--/.nav-collapse -->
+            </div> <!-- chiude row-->
+	</div><!--chiude container -->
+</nav>
+
+<div id="outerMain" class="container">
+  <div class="noPrint">
+    <div class="module-ct">
+      <ol class="breadcrumb ">
+        <li class="active"><span class="hasTooltip"><i class="fa fa-map-marker"></i></span></li>
+        <li><a href="/">Home</a></li>
+        <li>Leggi Regionali</li>
+        
+          <li>
+            <span>
+              Legge regionale n. 18 del 22 novembre 2017
+            </span>
+            <a id="btnBack" href="javascript:history.back();" class="btn btn-default btn-back hide">
+              <i class="fa fa-hand-o-left"></i>
+              Torna indietro
+            </a>    
+          </li>
+                     
+      </ol>
+    </div>
+    </div>
+    
+    <!-- TIMELINE -->
+      <div class="noPrint">
+	      <div id="timeline">
+	        <div id="tooltip"></div>
+	      </div>
+      </div>
+        
+    
+    <!-- Gestione timeline e sommario -->
+      <script type="text/javascript">
+      
+		        var datiTimeline = new Array();
+		        
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 23/11/2017 al 17/12/2018",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-11-22;18@2017-11-23",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V0",
+		        	         "starting_time":"1511391600000", 
+		        	         "ending_time":  "1545001200000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 18/12/2018 al 09/12/2019",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-11-22;18@2018-12-18",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V1",
+		        	         "starting_time":"1545087600000", 
+		        	         "ending_time":  "1575846000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 10/12/2019 al 28/05/2020",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-11-22;18@2019-12-10",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V2",
+		        	         "starting_time":"1575932400000", 
+		        	         "ending_time":  "1590616800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 29/05/2020 al 15/12/2021",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-11-22;18@2020-05-29",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V3",
+		        	         "starting_time":"1590703200000", 
+		        	         "ending_time":  "1639522800000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	 
+		                	 
+		                	   "nota":"dal 16/12/2021 al 23/11/2023",
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-11-22;18@2021-12-16",
+		                	 
+		                	 
+		                	     "color":"lightgrey",
+		                	     "selezionato":"false",
+		                	 
+		                	 "label":"V4",
+		        	         "starting_time":"1639609200000", 
+		        	         "ending_time":  "1700694000000"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		                    
+		           datiTimeline.push(
+		        		  {
+		        			  times: [
+		                  {
+		                	  
+		                	   "nota":"dal 24/11/2023",
+		                	 
+		                	   
+		                	 "urn":"./dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-11-22;18@2023-11-24",
+		                	  
+		                	     "color":"#c1392b",
+		                	     "selezionato":"true",
+		                	 
+		                	 
+		                	 "label":"V5",
+		        	         "starting_time":"1700780400000", 
+		        	         "ending_time":  "1796314604086"
+		        	        }
+		                ]
+		        		  }
+		        	 );
+		        
+		                           
+		        // renderizzazione timeline
+		        timelineRect(datiTimeline);
+        
+      </script>
+      <!-- FINE TIMELINE -->
+      
+		      <h5 id="titoloDoc"><i class="fa fa-caret-right"></i>
+		          <span class="lead">Legge regionale n. 18 del 22 novembre 2017
+		          
+		          
+		              &nbsp;( Versione vigente <span id="periodoVigente"></span>
+		              
+		          )</span>
+		      </h5>
+      
+      
+      <div class="noPrint" id="spinLoadPage">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+      </div>
+        
+      <div id="main">
+      <a id="boxTitolo"></a>
+      <div class="row">
+        <div class="col-md-12">
+          <div class="panel panel-default">
+              <div class="panel-body" id="titoloAtto">
+                
+                  "Assestamento del bilancio di previsione finanziario 2017 - 2019 e disposizioni finanziarie". 
+                  <div class="bur">
+                      (B.U. 23 novembre 2017, 1&deg; suppl.  al n. 47)
+                  </div>
+                
+                  
+              </div>
+          </div>
+        </div>
+    </div>
+
+
+  <!-- blocco sommario dinamico -->
+    
+	    <div class="noPrint row">
+	      <div class="intestazioneSommario col-md-12">
+	      <p>
+          <i class="fa fa-list-alt iconsommario"></i> <a href="javascript:espandi('apri1')"><strong>Sommario</strong>:</a>
+          <span style="float: right;">
+            <span>
+              
+                  <a class="fa fa-book noevidenziato" target="_blank" title="Dossier Virtuale" href="https://arianna.cr.piemonte.it/iterlegfo/dossierPagina.do?numLegge=18&amp;annoLegge=2017"></a>
+              
+            </span>
+            <span>
+              
+                  <a class="fa fa-newspaper-o noevidenziato" target="_blank" title="Dossier Virtuale Post Vigenza" href="https://www.cr.piemonte.it/dvattivigfo?urn=urn:nir:regione.piemonte:legge:2017-11-22;18"></a>
+              
+            </span>
+            <span><a class="fa fa-expand noevidenziato" title="Riferimenti Attivati" href="riferimentiAttivati.do?numLegge=18&annoLegge=2017"></a></span>&nbsp;&nbsp;
+            <span><a class="fa fa-compress noevidenziato" title="Riferimenti Subiti" href="riferimentiSubiti.do?numLegge=18&annoLegge=2017"></a></span>&nbsp;&nbsp;
+            <span><a class="fa fa-info noevidenziato" title="Iter Legge" href="https://arianna.cr.piemonte.it/iterlegfo/datiiter.do?numLegge=18&amp;annoLegge=2017"></a></span>&nbsp;&nbsp;
+            
+               <span><a class="fa fa-file-text-o noevidenziato" title="Progetto licenziato" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioProgetto.do?urnProgetto=urn:nir:regione.piemonte;consiglio:testo.licenziato.commissione.pdl:10;272,1&amp;tornaIndietro=true&amp;progettoLicenziato=true"></a></span>&nbsp;&nbsp;
+            
+            <span><a class="fa fa-file-text-o noevidenziato" title="Progetto presentato" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioProgetto.do?urnProgetto=urn:nir:regione.piemonte;consiglio:testo.presentato.pdl:10;272&amp;tornaIndietro=true"></a></span>&nbsp;&nbsp;
+          </span> 
+        </p>
+	        <div style="display: none;" id="apri1" class="toc">
+	          <ul>
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art1"><strong><i class="fa fa-caret-down"></i>Art. 1.</strong> (Stato di previsione delle entrate e delle spese. Variazioni al bilancio di previsione finanziario 2017-2019)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art2"><strong><i class="fa fa-caret-down"></i>Art. 2.</strong> (Saldo finanziario dell'esercizio precedente a seguito dell'approvazione del rendiconto generale per l'anno finanziario 2016)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art3"><strong><i class="fa fa-caret-down"></i>Art. 3.</strong> (Fondo di cassa)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art4"><strong><i class="fa fa-caret-down"></i>Art. 4.</strong> (Accantonamenti a fondi)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art5"><strong><i class="fa fa-caret-down"></i>Art. 5.</strong> (Fondo per potenziali contenziosi)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art6"><strong><i class="fa fa-caret-down"></i>Art. 6.</strong> (Residui attivi e passivi risultanti dal rendiconto generale 2016)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art7"><strong><i class="fa fa-caret-down"></i>Art. 7.</strong> (Integrazione dell'elenco delle spese obbligatorie e d'ordine)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art8"><strong><i class="fa fa-caret-down"></i>Art. 8.</strong> (Riduzione del debito fuori bilancio)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art9"><strong><i class="fa fa-caret-down"></i>Art. 9.</strong> (Contributo straordinario all'Ente di gestione delle aree protette della Valle Sesia)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art10"><strong><i class="fa fa-caret-down"></i>Art. 10.</strong> (Accordo di finanziamento con il Fondo europeo per gli investimenti per la costituzione e gestione di un Fondo multiregionale di garanzia supportato dal FEASR)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art11"><strong><i class="fa fa-caret-down"></i>Art. 11.</strong> (...)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art12"><strong><i class="fa fa-caret-down"></i>Art. 12.</strong> (Anticipo risorse messa in sicurezza della strada provinciale n.75)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art13"><strong><i class="fa fa-caret-down"></i>Art. 13.</strong> (Costituzione del fondo per il finanziamento di progetti di sviluppo turistico dei territori montani)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art14"><strong><i class="fa fa-caret-down"></i>Art. 14.</strong> (Restituzione di economie su fondi giacenti presso Finpiemonte S.p.A.)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art15"><strong><i class="fa fa-caret-down"></i>Art. 15.</strong> (Armonizzazione dei sistemi contabili e degli schemi di bilancio ai sensi del d.lgs. 118/2011 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art16"><strong><i class="fa fa-caret-down"></i>Art. 16.</strong> (Disposizioni per favorire l'estinzione delle comunità montane)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art17"><strong><i class="fa fa-caret-down"></i>Art. 17.</strong> (Disposizioni in materia di impiego del volontariato di protezione civile)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art18"><strong><i class="fa fa-caret-down"></i>Art. 18.</strong> (...)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art19"><strong><i class="fa fa-caret-down"></i>Art. 19.</strong> (Incremento del patrimonio della Fondazione per il libro, la musica e la cultura)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art20"><strong><i class="fa fa-caret-down"></i>Art. 20.</strong> (Modifiche alla legge regionale 23 settembre 2003, n. 23 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art21"><strong><i class="fa fa-caret-down"></i>Art. 21.</strong> (Modifiche alla legge regionale 14 ottobre 2008, n. 30 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art22"><strong><i class="fa fa-caret-down"></i>Art. 22.</strong> (Modifiche alla legge regionale 5 febbraio 2014, n. 1)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art23"><strong><i class="fa fa-caret-down"></i>Art. 23.</strong> (Modifiche alla legge regionale 22 dicembre 2015, n. 26 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art24"><strong><i class="fa fa-caret-down"></i>Art. 24.</strong> (Modifiche alla legge regionale 11 luglio 2016, n. 14 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art25"><strong><i class="fa fa-caret-down"></i>Art. 25.</strong> (Modifiche alla legge regionale 5 dicembre 2016, n. 24 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art26"><strong><i class="fa fa-caret-down"></i>Art. 26.</strong> (Modifiche alla legge regionale 14 aprile 2017, n. 6 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art27"><strong><i class="fa fa-caret-down"></i>Art. 27.</strong> (Modifiche alla legge regionale 25 ottobre 2017, n. 15 )</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art28"><strong><i class="fa fa-caret-down"></i>Art. 28.</strong> (Aggiornamento degli allegati alla l.r. 6/2017 ed approvazione ulteriori allegati)</a></span></li>
+	              
+	              
+	            
+	              
+	                <li class="articoloToc"><span class="articoloToc"><a href="#art29"><strong><i class="fa fa-caret-down"></i>Art. 29.</strong> (Dichiarazione d'urgenza)</a></span></li>
+	              
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoa"><strong><i class="fa fa-caret-down"></i>Allegato A</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatob"><strong><i class="fa fa-caret-down"></i>Allegato B</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoc"><strong><i class="fa fa-caret-down"></i>Allegato C</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatod"><strong><i class="fa fa-caret-down"></i>Allegato D</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoe"><strong><i class="fa fa-caret-down"></i>Allegato E</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatof"><strong><i class="fa fa-caret-down"></i>Allegato F</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatog"><strong><i class="fa fa-caret-down"></i>Allegato G</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoh"><strong><i class="fa fa-caret-down"></i>Allegato H</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoi"><strong><i class="fa fa-caret-down"></i>Allegato I</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatol"><strong><i class="fa fa-caret-down"></i>Allegato L</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatom"><strong><i class="fa fa-caret-down"></i>Allegato M</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegaton"><strong><i class="fa fa-caret-down"></i>Allegato N</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoo"><strong><i class="fa fa-caret-down"></i>Allegato O</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatop"><strong><i class="fa fa-caret-down"></i>Allegato P</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegatoq"><strong><i class="fa fa-caret-down"></i>Allegato Q</strong></a></span></li>
+	              
+	            
+	              
+	              
+	                <li class="annessoToc"><span class="annessoToc"><a href="#allegator"><strong><i class="fa fa-caret-down"></i>Allegato R</strong></a></span></li>
+	              
+	            
+	          </ul>
+	        </div>
+	      </div>
+	     </div>
+      
+
+<div class="NIR">
+      <a id="LR" name="LR"></a>
+      <div class="LeggeRegionale">
+      <p class="formulainiziale">
+                   <div class="formulainiziale">
+				<p><div class="formulainiziale">Il Consiglio regionale ha approvato</div></p>
+				<p><div class="formulainiziale">IL PRESIDENTE DELLA GIUNTA REGIONALE</div></p>
+				<p><div class="formulainiziale">Promulga</div></p>
+				<p><div class="formulainiziale">la seguente legge:</div></p>
+			</div>
+      </p>
+      
+			<div class="articolato" id="articolato">
+			  <div id="tooltipnota"></div>
+			  <!-- id: 1058943 --><a id="art1" name="art1"></a><div class="articolo">
+<div class="num">Art. 1.&nbsp;</div><div class="rubrica">(Stato di previsione delle entrate e delle spese. Variazioni al bilancio di previsione finanziario 2017-2019)</div><!-- id: 1058945 --><a id="art1-com1" name="art1-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Nel bilancio di previsione finanziario 2017-2019 di cui alla
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-04-14;6@2026-12-03">legge regionale 14 aprile 2017, n. 6</a>
+							(Bilancio di previsione finanziario 2017-2019) sono autorizzati gli aggiornamenti e le variazioni allo stato di previsione dell'entrata e della spesa, riportati nell'allegato A, ai sensi degli articoli 50 e 51 del
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-06-23;118">decreto legislativo 23 giugno 2011, n. 118</a>
+							(Disposizioni in materia di armonizzazione dei sistemi contabili e degli schemi di bilancio delle Regioni, degli enti locali e dei loro organismi, a norma degli articoli 1 e 2 della
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2009-05-05;42">legge 5 maggio 2009, n. 42</a>
+							).
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1058947 --><a id="art2" name="art2"></a><div class="articolo">
+<div class="num">Art. 2.&nbsp;</div><div class="rubrica">(Saldo finanziario dell'esercizio precedente a seguito dell'approvazione del rendiconto generale per l'anno finanziario 2016)</div><!-- id: 1058949 --><a id="art2-com1" name="art2-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							In base all'articolo 6, comma 1 del rendiconto generale per l'esercizio finanziario 2016, approvato con
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-08-02;11@2026-12-03">legge regionale 2 agosto 2017, n. 11</a>
+							(Rendiconto generale per l'esercizio finanziario 2016) ed in coerenza con il giudizio di parificazione del rendiconto 2016 della Regione da parte della Corte dei conti - Sezione di controllo per il Piemonte, assunto con dispositivo n. 55/2017/SECPIE/PARI del 7 luglio 2017, il disavanzo di amministrazione alla chiusura dell'esercizio finanziario 2016 è determinato in euro 1.484.870.078,71.
+						</div>  
+</div>
+<!-- id: 1058951 --><a id="art2-com2" name="art2-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+							Ai sensi dell'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;11@2026-12-03#art6-com4">articolo 6, comma 4 della l.r. 11/2017</a>
+							, al disavanzo di amministrazione di cui al comma 1 è sottratto, quale parte disponibile, l'importo complessivo pari ad euro 7.562.571.142,15, di cui è disposto il riassorbimento in quote costanti negli esercizi successivi, come previsto in applicazione delle vigenti normative di cui alla deliberazione del Consiglio regionale 13 settembre 2016, n. 162-29636, allegata alla
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-09-16;17@2026-12-03">legge regionale 16 settembre 2016, n. 17</a>
+							(Rendiconto generale per l'esercizio finanziario 2015).
+						</div>  
+</div>
+<!-- id: 1058953 --><a id="art2-com3" name="art2-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">
+							La quota del risultato di amministrazione al 31 dicembre 2016 vincolata per il recupero della quota del disavanzo al 31 dicembre 2014, di competenza degli esercizi successivi al 2016, determinata in euro 366.772.610,58, ai sensi dell'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;11@2026-12-03#art6-com3">articolo 6, comma 3 della l.r. 11/2017</a>
+							, è iscritta per il medesimo importo in entrata all'esercizio 2017 ed in spesa sul medesimo esercizio per un importo non superiore al valore dell'ammortamento del disavanzo di competenza; la quota residua dell'avanzo vincolato, pari ad euro 191.374.871,95, ai sensi del principio applicato della contabilità finanziaria di cui all'allegato 4/2 al
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011;118">d.lgs. 118/2011</a>
+							, punto 9.2, costituisce la copertura del fondo vincolato stanziato in spesa, corrispondente al fondo pluriennale iscritto in entrata degli esercizi successivi.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1058955 --><a id="art3" name="art3"></a><div class="articolo">
+<div class="num">Art. 3.&nbsp;</div><div class="rubrica">(Fondo di cassa)</div><!-- id: 1058957 --><a id="art3-com1" name="art3-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Il fondo di cassa all'inizio dell'esercizio finanziario 2017 è determinato in euro 502.523.805,57 in conformità con quanto disposto dall'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;11@2026-12-03#art5">articolo 5 della l.r. 11/2017</a>
+							.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1058959 --><a id="art4" name="art4"></a><div class="articolo">
+<div class="num">Art. 4.&nbsp;</div><div class="rubrica">(Accantonamenti a fondi)</div><!-- id: 1058961 --><a id="art4-com1" name="art4-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Nell'esercizio 2017 del bilancio di previsione finanziario 2017-2019, gli importi iscritti all'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;6@2026-12-03#art3">articolo 3 della l.r. 6/2017</a>
+							, in applicazione della parte accantonata del risultato di amministrazione presunto 2016, sono aggiornati sulla base dell'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;11@2026-12-03#art6-com2">articolo 6, comma 2 della l.r. 11/2017</a>
+							al valore complessivo di euro 5.700.595.705,63, così composto:
+						</div><!-- id: 1058963 --><a id="art4-com1-leta" name="art4-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">fondo crediti di dubbia esigibilità al 31 dicembre 2016 derivante da riaccertamento straordinario dei residui per un importo pari a euro 537.126.442,50;</div>  
+</div>
+<!-- id: 1058965 --><a id="art4-com1-letb" name="art4-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">fondo per l'iscrizione di residui perenti regionali al 31 dicembre 2016 per un importo pari a euro 112.233.741,08;</div>  
+</div>
+<!-- id: 1058967 --><a id="art4-com1-letc" name="art4-com1-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">
+								fondo vincolato per la copertura delle perdite delle società partecipate, ai sensi dell'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2013-12-27;147~art1-com551">articolo 1, comma 551, della legge 27 dicembre 2013, n. 147</a>
+								(Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato "Legge di stabilità 2014"), per un importo pari a euro 13.000.000,00;
+							</div>  
+</div>
+<!-- id: 1058969 --><a id="art4-com1-letd" name="art4-com1-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">
+								fondo rischi contenzioso per un importo pari a euro 137.960.130,73, di cui euro 60.469.648,30 per sentenza della Corte d'Appello di Torino n. 465/10 del 12 dicembre 2012, euro 22.741.094,18 per sentenza della Corte Costituzionale n. 188 del 24 luglio 2015, euro 54.749.387,77 per eventuale riassunzione di oneri già trasferiti al Commissario straordinario ai sensi della
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190">legge 23 dicembre 2014, n. 190</a>
+								(Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato "Legge di stabilità 2015");
+							</div>  
+</div>
+<!-- id: 1058971 --><a id="art4-com1-lete" name="art4-com1-lete"></a><div class="el">
+<div class="num">e)&nbsp;</div><div class="corpo">altri accantonamenti per un importo pari a euro 250.230.670,53, di cui euro 49.378.886,55 per iscrizione spese relative al trasporto pubblico locale ai sensi della deliberazione della Corte dei conti n. 92/2016/SCRPIE/PARI del 12 luglio 2016, euro 182.818.182,49 per recepimento nella competenza dell'esercizio 2016 di spese impegnate negli esercizi successivi in applicazione del principio della competenza finanziaria potenziata, euro 18.033.601,49 per iscrizione di spese già finanziate dallo Stato o dall'Unione europea;</div>  
+</div>
+<!-- id: 1058973 --><a id="art4-com1-letf" name="art4-com1-letf"></a><div class="el">
+<div class="num">f)&nbsp;</div><div class="corpo">
+								fondo anticipazioni liquidità ai sensi del
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-04-08;35">decreto-legge 8 aprile 2013, n. 35</a>
+								(Disposizioni urgenti per il pagamento dei debiti scaduti della pubblica amministrazione, per il riequilibrio finanziario degli enti territoriali, nonché in materia di versamento di tributi degli enti locali), convertito con modificazioni dalla
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2013-06-06;64">legge 6 giugno 2013, n. 64</a>
+								e rifinanziamenti: euro 4.650.044.721,27, di cui euro 3.039.313.610,92 derivante dalle anticipazioni per contratti stipulati dalla Regione come previsto dall'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2015-12-28;208~art1-com701">articolo 1, comma 701, della legge 28 dicembre 2015, n. 208</a>
+								(Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato "Legge di stabilità 2016") e euro 1.761.731.110,35 derivanti dai contratti stipulati dal Commissario straordinario ai sensi della
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014;190">legge 190/2014</a>
+								come previsto dall'
+								 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2015;208~art1-com701">articolo 1, comma 701 della legge 208/2015</a>
+								, al netto dei contributi erogati al medesimo Commissario straordinario nel 2015 per euro 151.000.000,00.
+							</div>  
+</div>
+  
+</div>
+  
+</div>
+<!-- id: 1058975 --><a id="art5" name="art5"></a><div class="articolo">
+<div class="num">Art. 5.&nbsp;</div><div class="rubrica">(Fondo per potenziali contenziosi)</div><!-- id: 1058977 --><a id="art5-com1" name="art5-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Nella missione 20 (Fondi e accantonamenti), programma 20.03 (Altri fondi) del bilancio di previsione finanziario 2017-2019 è iscritto il fondo occorrente per far fronte ad oneri derivanti da potenziali contenziosi.</div>  
+</div>
+<!-- id: 1058979 --><a id="art5-com2" name="art5-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Al prelievo di somme dai fondi di cui al comma 1, la Giunta regionale provvede con provvedimento amministrativo.</div>  
+</div>
+  
+</div>
+<!-- id: 1058981 --><a id="art6" name="art6"></a><div class="articolo">
+<div class="num">Art. 6.&nbsp;</div><div class="rubrica">(Residui attivi e passivi risultanti dal rendiconto generale 2016)</div><!-- id: 1058983 --><a id="art6-com1" name="art6-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							I dati presunti dei residui attivi e passivi riportati rispettivamente nello stato di previsione delle entrate e delle spese del bilancio per l'esercizio finanziario 2017 sono aggiornati in conformità ai corrispondenti dati di fine esercizio definiti dal rendiconto generale per l'esercizio finanziario 2016, approvato con
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;11@2026-12-03">l.r. 11/2017</a>
+							.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1058985 --><a id="art7" name="art7"></a><div class="articolo">
+<div class="num">Art. 7.&nbsp;</div><div class="rubrica">(Integrazione dell'elenco delle spese obbligatorie e d'ordine)</div><!-- id: 1058987 --><a id="art7-com1" name="art7-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							L'elenco delle spese obbligatorie e d'ordine di cui all'allegato 13 della
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;6@2026-12-03">l.r. 6/2017</a>
+							è integrato dai capitoli 169972, 185871, 295532, 182898.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1058989 --><a id="art8" name="art8"></a><div class="articolo">
+<div class="num">Art. 8.&nbsp;</div><div class="rubrica">(Riduzione del debito fuori bilancio)</div><!-- id: 1058991 --><a id="art8-com1" name="art8-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							A seguito delle istruttorie di revoca dei contributi disposte dagli uffici regionali, il debito fuori bilancio di cui all'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-12-05;24@2026-12-03#art8">articolo 8 della legge regionale 5 dicembre 2016, n. 24</a>
+							(Assestamento del bilancio di previsione finanziario 2016-2018 e disposizioni finanziarie), relativo ai finanziamenti erogati a valere sul fondo regionale per il potenziamento e la qualificazione degli impianti e delle attrezzature sportive dall'Istituto per il credito sportivo nel periodo dal 2000 al 2014, è ridotto dell'importo di euro 789.400,00 a valere sull'esercizio 2018 nell'ambito della missione 20 (Fondi e accantonamenti), programma 20.03 (Altri fondi), titolo 2 (Spese in conto capitale) del bilancio di previsione finanziario 2017-2019.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1058993 --><a id="art9" name="art9"></a><div class="articolo">
+<div class="num">Art. 9.&nbsp;</div><div class="rubrica">(Contributo straordinario all'Ente di gestione delle aree protette della Valle Sesia)</div><!-- id: 1058995 --><a id="art9-com1" name="art9-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">A seguito della sentenza esecutiva della Corte d'Appello di Torino n. 431/2017 del 15 maggio 2017 è riconosciuto all'Ente di gestione delle aree protette della Valle Sesia un contributo straordinario pari all'importo del giudicato.</div>  
+</div>
+<!-- id: 1058997 --><a id="art9-com2" name="art9-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Il contributo di cui al comma 1 è quantificato in euro 144.305,10, cui si fa fronte con le risorse iscritte per l'anno 2017 nell'ambito della missione 20 (Fondi e accantonamenti), programma 20.01 (Fondo di riserva) del bilancio di previsione finanziario 2017-2019.</div>  
+</div>
+<!-- id: 1058999 --><a id="art9-com3" name="art9-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Al prelievo di somme dal fondo per spese impreviste di cui al comma 2, la Giunta regionale provvede con provvedimento amministrativo.</div>  
+</div>
+  
+</div>
+<!-- id: 1059001 --><a id="art10" name="art10"></a><div class="articolo">
+<div class="num">Art. 10.&nbsp;</div><div class="rubrica">(Accordo di finanziamento con il Fondo europeo per gli investimenti per la costituzione e gestione di un Fondo multiregionale di garanzia supportato dal FEASR)</div><!-- id: 1059003 --><a id="art10-com1" name="art10-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Giunta regionale è autorizzata alla sottoscrizione dell'accordo di finanziamento con il Fondo europeo per gli investimenti per la costituzione e gestione di un Fondo multiregionale di garanzia supportato dal FEASR.</div>  
+</div>
+<!-- id: 1059005 --><a id="art10-com2" name="art10-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+							Per la copertura delle eventuali spese relative a commissioni di gestione, spese impreviste, interessi negativi, perdite di tesoreria e comunque tutti i costi posti a carico della Regione in relazione ai contenuti dell'accordo di cui al comma 1, sono utilizzate le quote di cofinanziamento regionale e gli aiuti di Stato aggiuntivi al PSR 2007-2013 trasferite all'Organismo pagatore regionale, istituito con
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2002-06-21;16@2026-12-03">legge regionale 21 giugno 2002, n. 16</a>
+							(Istituzione in Piemonte dell'Organismo per le erogazioni in agricoltura di aiuti, contributi e premi comunitari) e non utilizzate per un importo massimo stimato in euro 1.000.000,00.
+						</div>  
+</div>
+<!-- id: 1059007 --><a id="art10-com3" name="art10-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Nell'anno in cui la Regione provvede al pagamento delle spese di cui al comma 2, i fondi destinati alla loro copertura sono versati alla Regione dall'Organismo pagatore regionale ed introitati nel titolo 3 (Entrate extratributarie), tipologia 500 (Rimborsi e altre entrate correnti) del bilancio di previsione finanziario 2017-2019 su apposito capitolo di entrata di nuova istituzione denominato "Restituzione fondi trasferiti all'Organismo pagatore regionale per il cofinanziamento e gli aiuti di Stato aggiuntivi al PSR 2007-2013".</div>  
+</div>
+<!-- id: 1059009 --><a id="art10-com4" name="art10-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Le somme di cui al comma 3 sono iscritte in spesa nella missione 16 (Agricoltura, politiche agroalimentari e pesca), programma 16.01 (Sviluppo del settore agricolo e del sistema agroalimentare) del bilancio di previsione finanziario 2017-2019 sul capitolo di nuova istituzione denominato "Spese derivanti dall'Accordo di finanziamento con il Fondo europeo per gli investimenti per la costituzione e gestione di un Fondo multiregionale di garanzia supportato dal FEASR" ed utilizzate solo a seguito dell'avvenuto versamento da parte dell'Organismo pagatore regionale alla Regione.</div>  
+</div>
+  
+</div>
+<!-- id: 1083571 --><a id="art11" name="art11"></a><div class="articolo">
+<div class="num">Art. 11.<sup><a class="rifnota" href="#ndr1083571_0">[1]</a><a id="rndr1083571_0"></a></sup>&nbsp;</div><div class="rubrica">(...)</div>  
+</div>
+<!-- id: 1059021 --><a id="art12" name="art12"></a><div class="articolo">
+<div class="num">Art. 12.&nbsp;</div><div class="rubrica">(Anticipo risorse messa in sicurezza della strada provinciale n.75)</div><!-- id: 1059023 --><a id="art12-com1" name="art12-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Al fine di fare fronte all'evento franoso che ha interessato la strada provinciale n. 75 di Valle Cannobina e di provvedere alla messa in sicurezza del versante e rifacimento del fondo stradale, è iscritto nella missione 11 (Soccorso civile), programma 11.02 (Interventi a seguito di calamità naturali) del bilancio di previsione finanziario 2017-2019 uno stanziamento di euro 1.050.000,00 a titolo di anticipo da erogare alla Provincia del Verbano Cusio Ossola, con diritto di rivalsa di pari importo sulle risorse dello stanziamento triennale 2018-2020 sulla viabilità provinciale previsto dal fondo statale per lo sviluppo e la coesione.</div>  
+</div>
+  
+</div>
+<!-- id: 1059025 --><a id="art13" name="art13"></a><div class="articolo">
+<div class="num">Art. 13.&nbsp;</div><div class="rubrica">(Costituzione del fondo per il finanziamento di progetti di sviluppo turistico dei territori montani)</div><!-- id: 1094412 --><a id="art13-com1" name="art13-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">E' costituito presso Finpiemonte S.p.A. un fondo pluriennale per favorire investimenti   concessi tramite procedure ad evidenza pubblica o tramite accordi di programma con gli enti locali e per la concessione di garanzie su finanziamenti da parte delle imprese private, destinato a finanziare progetti di sviluppo turistico volti a promuovere l'attrattività dei territori montani, l'escursionismo e gli sport della montagna, anche attraverso la migliore fruibilità di rifugi, bivacchi, sentieri, piste di sci e impianti di risalita.</div><sup><a class="rifnota" href="#ndr1094412_0">[2]</a><a id="rndr1094412_0"></a></sup>  
+</div>
+<!-- id: 1094414 --><a id="art13-com2" name="art13-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Il fondo di cui al comma 1 è articolato in un fondo di garanzia per il sostegno degli investimenti privati e in un fondo per favorire investimenti concessi tramite procedure ad evidenza pubblica o tramite accordi di programma con gli enti locali.</div><sup><a class="rifnota" href="#ndr1094414_0">[3]</a><a id="rndr1094414_0"></a></sup>  
+</div>
+<!-- id: 1059031 --><a id="art13-com3" name="art13-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Sono autorizzati a richiedere il sostegno al fondo di garanzia esclusivamente i soggetti privati che operano nello stesso ambito territoriale oggetto degli appositi accordi di programma stipulati ai sensi del comma 1, con esclusione dei soggetti già destinatari di altre risorse regionali.</div>  
+</div>
+<!-- id: 1059033 --><a id="art13-com4" name="art13-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Alla copertura di quanto previsto dal presente articolo, si provvede tramite l'iscrizione in entrata nel bilancio di previsione finanziario 2017-2019, al titolo 3 (Entrate extratributarie), tipologia 500 (Rimborsi e altre entrate correnti) delle somme di:</div><!-- id: 1059035 --><a id="art13-com4-leta" name="art13-com4-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">
+								euro 10.000.000,00 della liquidità dovuta da Finpiemonte S.p.A., di cui all'allegato C) dell'
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-04-06;6@2026-12-03#art19-com3">articolo 19, comma 3 della legge regionale 6 aprile 2016, n. 6</a>
+								(Bilancio di previsione finanziario 2016-2018);
+							</div>  
+</div>
+<!-- id: 1059037 --><a id="art13-com4-letb" name="art13-com4-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">euro 10.000.000,00 provenienti dalle economie giacenti sui conti correnti di Finpiemonte S.p.A., non compresi nell'allegato C) di cui alla lettera a) ed individuati nell'allegato B) alla presente legge denominato "Costituzione del fondo per il finanziamento di progetti di sviluppo turistico dei territori montani".</div>  
+</div>
+  
+</div>
+<!-- id: 1059039 --><a id="art13-com5" name="art13-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">Le somme di cui al comma 4 sono iscritte in spesa nella missione 20 (Fondi e accantonamenti), programma 20.03 (Altri fondi) del bilancio di previsione finanziario 2017-2019 in un apposito fondo per il finanziamento di progetti di sviluppo turistico dei territori montani.</div>  
+</div>
+<!-- id: 1059041 --><a id="art13-com6" name="art13-com6"></a><div class="comma">
+<div class="num">6.&nbsp;</div><div class="corpo">Alla copertura di quanto previsto dal presente articolo si provvede,altresì, tramite la riduzione fino a euro 4.500.000,00 degli importi iscritti nell'ambito della missione 20 (Fondi e accantonamenti), programma 20.03 (Altri fondi) del bilancio di previsione finanziario 2017-2019, rispettivamente per euro 3.000.000,00 a valere sul fondo per investimenti da destinare al turismo invernale e fino ad euro 1.500.000,00 a valere sul fondo investimenti per la stabilità finanziaria.</div>  
+</div>
+<!-- id: 1059043 --><a id="art13-com7" name="art13-com7"></a><div class="comma">
+<div class="num">7.&nbsp;</div><div class="corpo">L'iscrizione delle somme di cui ai commi 4 e 5 ed il prelievo dai fondi di cui ai commi 5 e 6 sono disposti dalla Giunta regionale con provvedimento amministrativo.</div>  
+</div>
+<!-- id: 1085948 --><a id="art13-com7bis" name="art13-com7bis"></a><div class="comma">
+<div class="num">7 bis.&nbsp;</div><div class="corpo">Al fine di sostenere la ripresa delle attività turistiche sospese per effetto dei provvedimenti legislativi nazionali derivanti dall'emergenza da Covid-19, per l'anno finanziario 2020, gli importi destinati alla garanzia dei finanziamenti alle imprese private di cui al comma 2 sono destinati alla copertura del Bonus turismo una tantum a fondo perduto di cui all' articolo 4 bis della legge regionale 8 luglio 1999, n. 18 (Interventi regionali a sostegno dell'offerta turistica).</div><sup><a class="rifnota" href="#ndr1085948_0">[4]</a><a id="rndr1085948_0"></a></sup>  
+</div>
+  
+</div>
+<!-- id: 1059045 --><a id="art14" name="art14"></a><div class="articolo">
+<div class="num">Art. 14.&nbsp;</div><div class="rubrica">(Restituzione di economie su fondi giacenti presso Finpiemonte S.p.A.)</div><!-- id: 1059047 --><a id="art14-com1" name="art14-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Le economie sui fondi già trasferiti a Finpiemonte S.p.A., relative al finanziamento di interventi conclusi, ancora giacenti presso i fondi medesimi a seguito di rinunce, minori liquidazioni o rientri, sono restituite alla Regione previa apposita comunicazione da parte dell' ente strumentale stesso.</div>  
+</div>
+<!-- id: 1059049 --><a id="art14-com2" name="art14-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">L'iscrizione delle somme di cui al comma 1 avviene con bilanciamento in entrata e in spesa nell'esercizio in cui le restituzioni si manifestano e l'utilizzo delle medesime in spesa è autorizzato solo a seguito dell'avvenuto accertamento dell'entrata.</div>  
+</div>
+<!-- id: 1059051 --><a id="art14-com3" name="art14-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Le risorse restituite nell'esercizio 2017 sono iscritte in entrata nel titolo 3 (Entrate extratributarie), tipologia 500 (Rimborsi e altre entrate correnti) del bilancio di previsione finanziario 2017-2019 e in spesa in un apposito fondo per il finanziamento di investimenti e accordi di programma, nell'ambito della missione 20 (Fondi e accantonamenti), programma 20.03 (Altri fondi) del bilancio di previsione finanziario 2017-2019.</div>  
+</div>
+<!-- id: 1059053 --><a id="art14-com4" name="art14-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Le iscrizioni di cui al comma 3 non riguardano le economie già destinate con:</div><!-- id: 1059055 --><a id="art14-com4-leta" name="art14-com4-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">
+								l'allegato C) dell'
+								 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016;6@2026-12-03#art19-com3">articolo 19, comma 3 della l.r. 6/2016</a>
+								;
+							</div>  
+</div>
+<!-- id: 1059057 --><a id="art14-com4-letb" name="art14-com4-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">l'articolo 13, comma 4, lettera b) della presente legge;</div>  
+</div>
+<!-- id: 1059059 --><a id="art14-com4-letc" name="art14-com4-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">l'articolo 10, comma 2 della presente legge.</div>  
+</div>
+  
+</div>
+<!-- id: 1059061 --><a id="art14-com5" name="art14-com5"></a><div class="comma">
+<div class="num">5.&nbsp;</div><div class="corpo">L'iscrizione in entrata e in spesa delle risorse ed il prelievo dai fondi di cui al comma 3, sono disposti dalla Giunta regionale con proprio provvedimento amministrativo.</div>  
+</div>
+  
+</div>
+<!-- id: 1059063 --><a id="art15" name="art15"></a><div class="articolo">
+<div class="num">Art. 15.&nbsp;</div><div class="rubrica">
+						(Armonizzazione dei sistemi contabili e degli schemi di bilancio ai sensi del
+						 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011;118">d.lgs. 118/2011</a>
+						)
+					</div><!-- id: 1059065 --><a id="art15-com1" name="art15-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Ai sensi dell'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011;118~art1">articolo 1 del d.lgs. 118/2011</a>
+							, a decorrere dal 1° gennaio 2015 è cessata l'efficacia delle norme della
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2001-04-11;7@2026-12-03">legge regionale 11 aprile 2001, n. 7</a>
+							(Ordinamento contabile della Regione Piemonte) incompatibili con il medesimo decreto legislativo e relativi allegati.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059067 --><a id="art16" name="art16"></a><div class="articolo">
+<div class="num">Art. 16.&nbsp;</div><div class="rubrica">(Disposizioni per favorire l'estinzione delle comunità montane)</div><!-- id: 1059069 --><a id="art16-com1" name="art16-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Al fine di favorire la conclusione del processo di superamento delle comunità montane disposto al
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2012-09-28;11@2026-12-03#cap4">capo IV della legge regionale 28 settembre 2012, n. 11</a>
+							(Disposizioni organiche in materia di Enti Locali) in deroga a quanto disposto dall'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2014-03-14;3@2026-12-03#art6">articolo 6 della legge regionale 14 marzo 2014, n. 3</a>
+							(Legge sulla montagna), la somma complessiva di euro 600.000,00 a valere sugli stanziamenti disposti sul capitolo 151888 della missione 9 (Sviluppo sostenibile e tutela del territorio e dell'ambiente), programma 09.07 (Sviluppo sostenibile territorio montano, piccoli comuni), titolo 1 (Spese correnti) del bilancio di previsione regionale 2017 è destinata per euro 400.000,00 alle comunità montane di cui all'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016;24@2026-12-03#art24-com1">articolo 24, comma 1 della l.r. 24/2016</a>
+							e per euro 200.000,00 al saldo dei contributi regionali riconosciuti alle comunità montane per la realizzazione di progetti integrati ai sensi della deliberazione della Giunta regionale 2 marzo 2004, n. 41-11889 (
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:1999-07-02;16@2026-12-03">Legge regionale 2 luglio 1999, n. 16</a>
+							, art. 29. Ordine del giorno del Consiglio regionale n. 1058 del 9/9/1999. Criteri per l'assegnazione delle risorse alle comunità montane per l'anno 2004).
+						</div>  
+</div>
+<!-- id: 1059071 --><a id="art16-com2" name="art16-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">I criteri per il riparto delle risorse di cui al comma 1 sono definiti con deliberazione della Giunta regionale, tenuto conto delle esigenze connesse alla conclusione delle attività di liquidazione dichiarate dai commissari liquidatori.</div>  
+</div>
+  
+</div>
+<!-- id: 1059073 --><a id="art17" name="art17"></a><div class="articolo">
+<div class="num">Art. 17.&nbsp;</div><div class="rubrica">(Disposizioni in materia di impiego del volontariato di protezione civile)</div><!-- id: 1059075 --><a id="art17-com1" name="art17-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							Al fine di favorire l'impiego del volontariato di protezione civile nelle attività di soccorso ed assistenza in occasione degli eventi classificabili ai sensi dell'articolo 2, comma 1, lettere a) e b) della
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-24;225">legge 24 febbraio 1992, n. 225</a>
+							(Istituzione del Servizio nazionale della protezione civile) e secondo quanto disposto dall'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-04-14;7@2026-12-03#art19">articolo 19 della legge regionale 14 aprile 2003, n. 7</a>
+							(Disposizioni in materia di protezione civile) e dall'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/regolafo/dettaglioRegolamento.do?urnRegolamento=urn:nir:regione.piemonte:regolamento:2012-07-23;5@2017-11-23#art14">articolo 14 del regolamento regionale 23 luglio 2012, n. 5</a>
+							(Regolamento regionale del volontariato di protezione civile. Abrogazione del
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/regolafo/dettaglioRegolamento.do?urnRegolamento=urn:nir:regione.piemonte:regolamento:2004-10-18;9-r@2017-11-23">regolamento regionale 18 ottobre 2004, n. 9/R</a>
+							), la Regione sostiene direttamente le spese relative ai rimborsi ai datori di lavoro degli emolumenti versati al lavoratore impegnato come volontario nell'attività di emergenza, nonché ai lavoratori autonomi, impegnati come volontari nelle medesime attività, per il mancato guadagno giornaliero. Tali emolumenti sono calcolati in conformità alla normativa statale.
+						</div>  
+</div>
+<!-- id: 1059077 --><a id="art17-com2" name="art17-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+							I rimborsi di cui al comma 1 sono riconosciuti, nei limiti delle disponibilità di bilancio, per l'attività dei volontari aderenti alle organizzazioni iscritte nell'elenco territoriale delle organizzazioni di volontariato di protezione civile della Regione Piemonte istituito con deliberazione della Giunta regionale 24 febbraio 2014, n. 35-7149 (Istituzione dell'elenco territoriale delle organizzazioni di volontariato di protezione civile della Regione Piemonte in attuazione della
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.consiglio.ministri:direttiva:2012-11-09">Direttiva del presidente del Consiglio dei Ministri del 9.11.2012</a>
+							concernente "Indirizzi operativi volti ad assicurare l'unitaria partecipazione delle organizzazioni di volontariato alle attività di protezione civile").
+						</div>  
+</div>
+<!-- id: 1059079 --><a id="art17-com3" name="art17-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">
+							I rimborsi sono effettuati secondo le disposizioni di cui al
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2001-02-08;194">decreto del Presidente della Repubblica 8 febbraio 2001, n. 194</a>
+							(Regolamento recante nuova disciplina della partecipazione delle organizzazioni di volontariato alle attività di protezione civile) e dei successivi provvedimenti attuativi.
+						</div>  
+</div>
+<!-- id: 1059081 --><a id="art17-com4" name="art17-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">Agli oneri finanziari derivanti dall'attuazione del comma 1, quantificati in euro 100.000,00 annui, si fa fronte con le dotazioni della missione 11 (Soccorso civile), programma 11.01 (Sistema di protezione civile) del bilancio di previsione finanziario 2017-2019. A tal fine è istituito un apposito capitolo denominato "Rimborsi ai datori di lavoro dei volontari impegnati in attività di protezione civile di competenza regionale", che presenta la necessaria dotazione finanziaria.</div>  
+</div>
+  
+</div>
+<!-- id: 1103886 --><a id="art18" name="art18"></a><div class="articolo">
+<div class="num">Art. 18.<sup><a class="rifnota" href="#ndr1103886_0">[5]</a><a id="rndr1103886_0"></a></sup>&nbsp;</div><div class="rubrica">(...)</div>  
+</div>
+<!-- id: 1059119 --><a id="art19" name="art19"></a><div class="articolo">
+<div class="num">Art. 19.&nbsp;</div><div class="rubrica">(Incremento del patrimonio della Fondazione per il libro, la musica e la cultura)</div><!-- id: 1059121 --><a id="art19-com1" name="art19-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">La Giunta regionale è autorizzata ad incrementare il patrimonio indisponibile della Fondazione per il libro, la musica e la cultura per un importo complessivo massimo pari a euro 1.500.000,00.</div>  
+</div>
+<!-- id: 1059123 --><a id="art19-com2" name="art19-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">Alla copertura degli oneri derivanti dall'intervento di cui al comma 1, si provvede mediante le risorse stanziate nella missione 01 (Servizi istituzionali, generali e di gestione), programma 01.03 (Gestione economica, finanziaria, programmazione, provveditorato), titolo 2 (Spese in conto capitale) del bilancio di previsione finanziario 2017-2019, che presenta la necessaria dotazione finanziaria.</div>  
+</div>
+  
+</div>
+<!-- id: 1059125 --><a id="art20" name="art20"></a><div class="articolo">
+<div class="num">Art. 20.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2026-12-03">legge regionale 23 settembre 2003, n. 23</a>
+						)
+					</div><!-- id: 1059127 --><a id="art20-com1" name="art20-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							<div class="mod"><div class="corpo">All' 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23@2026-12-03#art5-com2-letg">articolo 5, comma 2, lettera g) della legge regionale 23 settembre 2003, n. 23</a> (Disposizioni in materia di tasse automobilistiche) all'inizio del periodo le parole " 
+<div class="virgolette"><div class="corpo">gli autoveicoli elettrici e quelli</div></div> " sono sostituite dalle seguenti: " 
+<div class="virgolette"><div class="corpo">gli autoveicoli, i motoveicoli e ciclomotori elettrici e gli autoveicoli</div></div> ".</div></div>
+						</div>  
+</div>
+<!-- id: 1059129 --><a id="art20-com2" name="art20-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+							<div class="mod"><div class="corpo">All' 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003;23@2026-12-03#art5-com2-letg">articolo 5, comma 2, lettera g) della l.r. 23/2003</a> , dopo le parole " 
+<div class="virgolette"><div class="corpo">quelli a doppia alimentazione</div></div> " sono aggiunte le seguenti: " 
+<div class="virgolette"><div class="corpo">benzina/elettrica con potenza complessiva non superiore a 100 kilowatt</div></div> ".</div></div>
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059131 --><a id="art21" name="art21"></a><div class="articolo">
+<div class="num">Art. 21.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2008-10-14;30@2026-12-03">legge regionale 14 ottobre 2008, n. 30</a>
+						)
+					</div><!-- id: 1059133 --><a id="art21-com1" name="art21-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							<div class="mod"><div class="corpo">Il 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2008-10-14;30@2026-12-03#art5-com3">comma 3 dell'articolo 5 della legge regionale 14 ottobre 2008, n. 30</a> (Norme per la tutela della salute, il risanamento dell'ambiente, la bonifica e lo smaltimento dell'amianto) è sostituito dal seguente: " 
+<div class="virgolette"><div class="corpo"><div class="comma"><div class="corpo"><div class="num"><div class="corpo">3.</div></div> Per piccolo quantitativo si intende una quantità di manufatti in cemento amianto uguale o inferiore a 250 metri quadrati.</div></div></div></div> ".</div></div>
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059135 --><a id="art22" name="art22"></a><div class="articolo">
+<div class="num">Art. 22.&nbsp;</div><div class="rubrica">						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2014-02-05@2026-12-03">legge regionale 5 febbraio 2014, n. 1</a>)
+					
+					
+				</div><!-- id: 1059137 --><a id="art22-com1" name="art22-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo"> L'allegato C di cui all'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2014-02-05;1@2026-12-03#art9-com5">articolo 9, comma 5 della legge regionale 5 febbraio 2014, n. 1</a>
+							(Legge finanziaria per l'anno 2014) è sostituito dall'allegato C alla presente legge.
+						
+					</div>  
+</div>
+  
+</div>
+<!-- id: 1059139 --><a id="art23" name="art23"></a><div class="articolo">
+<div class="num">Art. 23.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-22;26@2026-12-03">legge regionale 22 dicembre 2015, n. 26</a>
+						)
+					</div><!-- id: 1059141 --><a id="art23-com1" name="art23-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							<div class="mod"><div class="corpo">L' 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2015-12-22;26@2026-12-03#art11">articolo 11 della legge regionale 22 dicembre 2015, n. 26</a> (Disposizioni collegate alla manovra finanziaria per l'anno 2015) è sostituito dal seguente: " 
+<div class="virgolette"><div class="corpo"><div class="articolo"><div class="corpo"><div class="num"><div class="corpo">Art. 11.</div></div> (Restituzione di debiti da Società di Committenza Regione Piemonte S.p.A.) 
+<div class="comma"><div class="corpo"><div class="num"><div class="corpo">1.</div></div> Anche al fine di applicare quanto previsto all' 
+ <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-23;190~art1-com629">articolo 1, comma 629, della legge 23 dicembre 2014, n. 190</a> (Disposizioni per la formazione del bilancio annuale e pluriennale dello Stato 'legge di stabilità 2015'), la Società di Committenza Regione Piemonte (SCR) S.p.A. restituisce alla Regione debiti per un importo complessivo pari ad euro 107.866.309,82 così come ripartiti nell'allegato A, destinati esclusivamente al rimborso di spese eseguite dalla medesima con mandato senza rappresentanza.</div></div> 
+<div class="comma"><div class="corpo"><div class="num"><div class="corpo">2.</div></div> Le somme di cui al comma 1 sono iscritte con bilanciamento degli importi nel bilancio di previsione finanziario 2017-2019: 
+<div class="el"><div class="corpo"><div class="num"><div class="corpo">a)</div></div> su apposito capitolo di entrata istituito nel titolo 3 (Entrate extratributarie), tipologia 500 (Rimborsi e altre entrate correnti), denominato "Restituzione di debiti da SCR-Piemonte destinati al rimborso di spese effettuate da SCR-Piemonte con mandato senza rappresentanza";</div></div> 
+<div class="el"><div class="corpo"><div class="num"><div class="corpo">b)</div></div> su apposito capitolo vincolato di spesa istituito nella missione 01 (Servizi istituzionali, generali e di gestione), programma 01.03 (Gestione economica, finanziaria, programmazione, provveditorato), denominato "Rimborso di spese effettuate da SCR-Piemonte con mandato senza rappresentanza".</div></div></div></div> 
+<div class="comma"><div class="corpo"><div class="num"><div class="corpo">3.</div></div> Le somme iscritte al capitolo di spesa di cui al comma 2, lettera b), sono utilizzabili solo a seguito dell'avvenuto accertamento delle entrate disposte da SCR-Piemonte S.p.A.</div></div></div></div></div></div> ".</div></div>
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059143 --><a id="art24" name="art24"></a><div class="articolo">
+<div class="num">Art. 24.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-07-11;14@2026-12-03">legge regionale 11 luglio 2016, n. 14</a>
+						)
+					</div><!-- id: 1059145 --><a id="art24-com1" name="art24-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							<div class="mod"><div class="corpo">All' 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-07-11;14@2026-12-03#art25-com1">articolo 25, comma 1 della legge regionale 11 luglio 2016, n. 14</a> (Nuove disposizioni in materia di organizzazione dell'attività di promozione, accoglienza e informazione turistica in Piemonte), le parole " 
+<div class="virgolette"><div class="corpo">del bilancio regionale per l'anno 2017</div></div> " sono sostituite dalle seguenti: " 
+<div class="virgolette"><div class="corpo">del bilancio di previsione finanziario 2017-2019</div></div> ".</div></div>
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059147 --><a id="art25" name="art25"></a><div class="articolo">
+<div class="num">Art. 25.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-12-05;24@2026-12-03">legge regionale 5 dicembre 2016, n. 24</a>
+						)
+					</div><!-- id: 1059149 --><a id="art25-com1" name="art25-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							L'allegato B di cui all'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016-12-05;24@2026-12-03#art16-com1">articolo 16, comma 1 della legge regionale 5 dicembre 2016, n. 24</a>
+							(Assestamento del bilancio di previsione finanziario 2016-2018 e disposizioni finanziarie) è sostituito dall'allegato E alla presente legge.
+						</div>  
+</div>
+<!-- id: 1059151 --><a id="art25-com2" name="art25-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+							All'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2016;24@2026-12-03#art16-com2">articolo 16, comma 2 della l.r. 24/2016</a>
+							, l'importo di euro 193.417,96 è sostituito con l'importo di euro 191.669,00.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059153 --><a id="art26" name="art26"></a><div class="articolo">
+<div class="num">Art. 26.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-04-14;6@2026-12-03">legge regionale 14 aprile 2017, n. 6</a>
+						)
+					</div><!-- id: 1059155 --><a id="art26-com1" name="art26-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							<div class="mod"><div class="corpo">All' 
+ <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-04-14;6@2026-12-03#art17-com1">articolo 17, comma 1 legge regionale 14 aprile 2017, n. 6</a> (Bilancio di previsione finanziario 2017-2019), le parole " 
+<div class="virgolette"><div class="corpo">si fa fronte con le risorse finanziarie della missione 20, programma 20.01 del medesimo bilancio</div></div> " sono sostituite con le seguenti: " 
+<div class="virgolette"><div class="corpo">si fa fronte con le risorse finanziarie della missione 20 (Fondi e accantonamenti), programma 20.03 (Altri fondi) del medesimo bilancio</div></div> ".</div></div>
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059157 --><a id="art27" name="art27"></a><div class="articolo">
+<div class="num">Art. 27.&nbsp;</div><div class="rubrica">
+						(Modifiche alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-10-25;15@2026-12-03">legge regionale 25 ottobre 2017, n. 15</a>
+						)
+					</div><!-- id: 1059159 --><a id="art27-com1" name="art27-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							L'allegato 1 di cui all'
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017-10-25;15@2026-12-03#art1-com2">articolo 1, comma 2, della legge regionale 25 ottobre 2017, n. 15</a>
+							(Bilancio consolidato del gruppo 'Regione Piemonte' per l'anno 2016) è sostituito dall'allegato F alla presente legge.
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059161 --><a id="art28" name="art28"></a><div class="articolo">
+<div class="num">Art. 28.&nbsp;</div><div class="rubrica">
+						(Aggiornamento degli allegati alla
+						 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;6@2026-12-03">l.r. 6/2017</a>
+						ed approvazione ulteriori allegati)
+					</div><!-- id: 1059163 --><a id="art28-com1" name="art28-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">Sono approvati i seguenti allegati alla presente legge recanti il dato assestato delle risorse oggetto delle variazioni di bilancio indicate nell'allegato A dell'articolo 1 della presente legge:
+							
+						
+						
+						
+						
+					</div><!-- id: 1059165 --><a id="art28-com1-leta" name="art28-com1-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">il prospetto delle entrate di bilancio per titoli e tipologie per ciascuno degli anni considerati nel bilancio triennale (allegato G);</div>  
+</div>
+<!-- id: 1059167 --><a id="art28-com1-letb" name="art28-com1-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">il prospetto delle spese di bilancio per missioni, programmi e titoli per ciascuno degli anni considerati nel bilancio triennale (allegato H);</div>  
+</div>
+<!-- id: 1059169 --><a id="art28-com1-letc" name="art28-com1-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">l'aggiornamento della nota integrativa del bilancio di previsione 2017-2019 (allegato I).</div>  
+</div>
+  
+</div>
+<!-- id: 1059171 --><a id="art28-com2" name="art28-com2"></a><div class="comma">
+<div class="num">2.&nbsp;</div><div class="corpo">
+							Per effetto delle variazioni allo stato di previsione delle entrate e delle spese derivanti dalla presente legge sono inoltre aggiornati gli allegati di cui all'articolo 2, comma 1, lettere b), d), e), h), i), l), m), n), della
+							 <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2017;6@2026-12-03">l.r. 6/2017</a>
+							.
+						</div>  
+</div>
+<!-- id: 1059173 --><a id="art28-com3" name="art28-com3"></a><div class="comma">
+<div class="num">3.&nbsp;</div><div class="corpo">Ai sensi del comma 2 sono approvati i seguenti allegati alla presente legge:</div><!-- id: 1059175 --><a id="art28-com3-leta" name="art28-com3-leta"></a><div class="el">
+<div class="num">a)&nbsp;</div><div class="corpo">il quadro generale riassuntivo delle entrate per titoli e delle spese per titoli (allegato L);</div>  
+</div>
+<!-- id: 1059177 --><a id="art28-com3-letb" name="art28-com3-letb"></a><div class="el">
+<div class="num">b)&nbsp;</div><div class="corpo">il prospetto di verifica del rispetto dei vincoli di finanza pubblica (allegato M);</div>  
+</div>
+<!-- id: 1059179 --><a id="art28-com3-letc" name="art28-com3-letc"></a><div class="el">
+<div class="num">c)&nbsp;</div><div class="corpo">il prospetto dimostrativo dell'equilibrio di bilancio per ciascuno degli anni considerati nel bilancio triennale (allegato N);</div>  
+</div>
+<!-- id: 1059181 --><a id="art28-com3-letd" name="art28-com3-letd"></a><div class="el">
+<div class="num">d)&nbsp;</div><div class="corpo">il prospetto concernente la composizione, per missioni e programmi, del fondo pluriennale vincolato (allegato O);</div>  
+</div>
+<!-- id: 1059183 --><a id="art28-com3-lete" name="art28-com3-lete"></a><div class="el">
+<div class="num">e)&nbsp;</div><div class="corpo">il prospetto concernente la composizione del fondo crediti di dubbia esigibilità per ciascuno degli anni considerati nel bilancio triennale (allegato P);</div>  
+</div>
+<!-- id: 1059185 --><a id="art28-com3-letf" name="art28-com3-letf"></a><div class="el">
+<div class="num">f)&nbsp;</div><div class="corpo">il prospetto illustrativo del rispetto dei vincoli di indebitamento (allegato Q).</div>  
+</div>
+  
+</div>
+<!-- id: 1059187 --><a id="art28-com4" name="art28-com4"></a><div class="comma">
+<div class="num">4.&nbsp;</div><div class="corpo">
+							E' allegata alla presente legge, in ottemperanza alla previsione di cui all'
+							 <a target="_blank" href="http://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011;118~art11-com3-leth">articolo 11, comma 3, lettera h) del d.lgs. 118/2011</a>
+							, la relazione del Collegio dei revisori dei conti della Regione (allegato R).
+						</div>  
+</div>
+  
+</div>
+<!-- id: 1059189 --><a id="art29" name="art29"></a><div class="articolo">
+<div class="num">Art. 29.&nbsp;</div><div class="rubrica">(Dichiarazione d'urgenza)</div><!-- id: 1059191 --><a id="art29-com1" name="art29-com1"></a><div class="comma">
+<div class="num">1.&nbsp;</div><div class="corpo">
+							La presente legge è dichiarata urgente ai sensi dell'
+							 <a target="_blank" href="http://serviziweb.csi.it/solverweb/SolverServlet?urn=urn:nir:regione.piemonte:statuto:2005-03-04;1">articolo 47 dello Statuto</a>
+							ed entra in vigore il giorno della sua pubblicazione sul Bollettino Ufficiale della Regione Piemonte.
+						</div>  
+</div>
+  
+</div>
+
+			</div>
+			
+		<div class="formulafinale">
+      
+				<p>La presente legge regionale sarà pubblicata nel Bollettino Ufficiale della Regione. E' fatto obbligo a chiunque spetti di osservarla e di farla osservare come legge della Regione Piemonte.</p>
+			
+    </div>
+		
+		<div class="conclusione">
+      <div class="dataeluogo">Data a Torino, addì 22 novembre 2017</div><div class="sottoscrizioni"><div class="sottoscrivente">Sergio Chiamparino</div><div class="visto"></div></div>
+    </div>
+
+		
+		    <div class="col-xs-12"><hr/></div>    
+		    <div class="annessi">
+		      <!-- id: 1059197 --><a id="allegatoa" name="allegatoa"></a><div class="annesso">
+<div class="num">Allegato A&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018A20171123.pdf">(art. 1)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059198 --><a id="allegatob" name="allegatob"></a><div class="annesso">
+<div class="num">Allegato B&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018B20171123.pdf">(art. 13)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059199 --><a id="allegatoc" name="allegatoc"></a><div class="annesso">
+<div class="num">Allegato C&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018C20171123.pdf">(art. 22) che sostituisce l'allegato C di cui all'art. 9, c. 5 della l.r. 1/2014</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059200 --><a id="allegatod" name="allegatod"></a><div class="annesso">
+<div class="num">Allegato D&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018D20171123.pdf">(art. 23) che sostituisce l'allegato A di cui all'art. 11, c. 1 della l.r. 26/2015</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059201 --><a id="allegatoe" name="allegatoe"></a><div class="annesso">
+<div class="num">Allegato E&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018E20171123.pdf">(art. 25) che sostituisce l'allegato B di cui all'art. 16, c. 1 della l.r. 24/2016</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059202 --><a id="allegatof" name="allegatof"></a><div class="annesso">
+<div class="num">Allegato F&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018F20171123.pdf">(art. 27) che sostituisce l'allegato 1 di cui all'art. 1, c. 2 della l.r. 15/2017</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059203 --><a id="allegatog" name="allegatog"></a><div class="annesso">
+<div class="num">Allegato G&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018G20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059204 --><a id="allegatoh" name="allegatoh"></a><div class="annesso">
+<div class="num">Allegato H&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018H20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059205 --><a id="allegatoi" name="allegatoi"></a><div class="annesso">
+<div class="num">Allegato I&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018I20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059206 --><a id="allegatol" name="allegatol"></a><div class="annesso">
+<div class="num">Allegato L&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018L20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059207 --><a id="allegatom" name="allegatom"></a><div class="annesso">
+<div class="num">Allegato M&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018M20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059208 --><a id="allegaton" name="allegaton"></a><div class="annesso">
+<div class="num">Allegato N&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018N20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059209 --><a id="allegatoo" name="allegatoo"></a><div class="annesso">
+<div class="num">Allegato O&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018O20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059210 --><a id="allegatop" name="allegatop"></a><div class="annesso">
+<div class="num">Allegato P&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018P20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059211 --><a id="allegatoq" name="allegatoq"></a><div class="annesso">
+<div class="num">Allegato Q&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018Q20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+<!-- id: 1059212 --><a id="allegator" name="allegator"></a><div class="annesso">
+<div class="num">Allegato R&nbsp;</div><p> <a target="_blank" href="http://www.cr.piemonte.it/arianna/dwd/leggi/L2017018/L2017018R20171123.pdf">(art. 28)</a></p>
+							<p></p>  
+</div>
+
+		    </div>
+		
+		
+		<div class="col-xs-12"><hr></div>
+    
+    <!-- blocco note al testo -->
+    
+      <p>Note:</p>  
+	    <div class="notecoordinate">
+			  <p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1083571_0"><strong>[1]</strong></a></sup> <span id="ndr1083571_0">L'articolo 11 è stato abrogato <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2019-12-10;22@2026-12-03#art22-com4">dal comma 4 dell'articolo 22 della legge regionale 22 del 2019.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1094412_0"><strong>[2]</strong></a></sup> <span id="ndr1094412_0">Nel comma 1 dell'articolo 13 dopo la parola "investimenti" sono state aggiunte le parole "concessi tramite procedure ad evidenza pubblica o"  ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2021-12-15;33@2026-12-03#art2-com1">del comma 1 dell'articolo 2 della legge regionale 33 del 2021.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1094414_0"><strong>[3]</strong></a></sup> <span id="ndr1094414_0">Nel comma 2 dell'articolo 13 dopo le parole "fondo per favorire investimenti" sono aggiunte le seguenti: "concessi tramite procedure ad evidenza pubblica o" ad opera <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2021-12-15;33@2026-12-03#art2-com2">del comma 2 dell'articolo 2 della legge regionale 33 del 2021.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1085948_0"><strong>[4]</strong></a></sup> <span id="ndr1085948_0">Il comma 7 bis dell'articolo 13 è stato inserito <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2020-05-29;13@2026-12-03#art49-com1">dal comma 1 dell'articolo 49 della legge regionale 13 del 2020.</a></span></p>
+<p><i class="fa fa-caret-right iconnota"></i><sup><a href="#rndr1103886_0"><strong>[5]</strong></a></sup> <span id="ndr1103886_0">L'articolo 18 è stato abrogato <a target="_blank" href="https://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2023-11-03;30@2026-12-03#art35-com1-letg">dalla lettera g) del comma 1 dell'articolo 35 della legge regionale 30 del 2023.</a>
+L'art. 34 comma 3 della l.r. 30/2023 dispone che fino all'adozione della deliberazione della Giunta regionale di cui al comma 1, le autorizzazioni sono rilasciate ai sensi dell' articolo 18 della legge regionale 22 novembre 2017, n. 18 </span></p>
+
+			</div>
+		    
+    
+    </div> <!-- fine Legge Regionale -->
+    </div> <!-- fine NIR -->
+    <div class="noPrint toTop"><a href="#top"><i style="color:white;" class="fa fa-caret-up"></i></a></div>
+    </div> <!-- fine div main -->
+  </div> <!-- fine outer main -->
+    
+			
+
+ 
+		<footer id="t3-footer" class="wrap t3-footer">
+			<section class="t3-copyright">
+				<div class="container">
+					<div class="custom"></div>
+				</div>
+			</section>
+		</footer>
+
+
+ 
+      <script type="text/javascript">
+        $(function(){
+          $("#outerMain").css('opacity','1');
+        });
+      </script> 
+    </body>
+</html>

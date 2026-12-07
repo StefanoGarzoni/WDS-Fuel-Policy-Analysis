@@ -36,3 +36,5 @@ Current remote checkpoint: Cat4 66e4ee1a65be633e07178cf60e4a10e93b257a6e; main 6
 [Road and canonical document PASS](CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
 
 [Canonical native sample PASS](CAT4_CANONICAL_NATIVE_PASS_20261207.md): actual SQL 30/30 scopes, 41 batches, 91,293 positions, exact readback/replay/rollback/visibility PASS. Prior road evidence archived. Full canonical load remains unexecuted; no S09 increment.
+
+[Full bounded oil effective-vintage PASS](CAT4_OIL_EFFECTIVE_PASS_20261207.md): 67/67 batches, 57,676,050 raw positions, 32,471,084 refreshed numeric observations, 151,522 revisions exact SQL and rollback. [Numbered integration checkpoint](CAT4_NUMBERED_INTEGRATION_20261207.md): main 001–077 preserved; 078–081 staged. Full canonical load and S08/S09 pending.

@@ -2,7 +2,7 @@
 
 [Project](../../README.md) → [Phase 01](../README.md) → Category 1
 
-**Status (2026-11-26): 13/13 datasets S09.** Each certificate applies to its own acquired source scope. [Project acquisition horizon](../README.md#temporal-acquisition-and-certification-policy-updated-2026-11-22): 1970–latest published data where available; study window 2019–2025. No imputed history or persistent SQL deployment.
+**Status (2026-11-26): 13/13 datasets S09.** Each certificate applies to its own acquired source scope. [Project acquisition horizon](../README.md#temporal-acquisition-and-certification-policy-updated-2026-11-22): 1970–latest published data where available; study window 2019–2025. No imputed history; the persistent integration checkpoint is below.
 
 ## Dataset directories
 
@@ -37,3 +37,9 @@ Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-li
 ## Shared SQL destinations
 
 [Database architecture](../database/README.md) · [ER and table registry](../database/ER.md) · [Source catalog](../database/source_catalog.csv). The table lists verified SQL contracts, not a deployed shared database. Keep source vintage, product, unit, service, frequency and quote basis explicit. See each dataset's certificate and discrepancy register for exact counts, proof and limits.
+
+## Persistent integration — 2026-12-05
+
+11/13 selected datasets loaded through B03A–B03B, including MIMIT current prices/registry and CIF wholesale/margins. [Build contract and current census](../database/BUILD_RESTORE.md). The two historical MIMIT scopes (385,935,154 price facts and 94,609,790 station-day facts) remain B03F; capacity, streaming loads and full integrated joins must be verified before final backup/restore.
+
+**B03F capacity gate (2026-12-05):** [B03F0 whole-quarter pilot](../database/B03F0_CAPACITY_20261205.md) staged, no historical persistent load yet. Measure lossless PAGE compression and backup capacity before the 47 original quarter pairs are loaded.

@@ -1,0 +1,46 @@
+{
+  "tests_run": 14,
+  "failures": 0,
+  "errors": 0,
+  "events": 14,
+  "obligations": 33,
+  "snapshots_registered": 17,
+  "obligations_by_type": {
+    "EEC_TYPE_APPROVAL_DOCUMENT_REFUSAL": 11,
+    "LIMIT_APPLIES_NEW_TYPES": 1,
+    "LIMIT_APPLIES_NEW_VEHICLES": 1,
+    "NEW_TYPE_APPROVAL_REFUSAL": 6,
+    "NEW_VEHICLE_FIRST_REGISTRATION_BAN": 1,
+    "NEW_VEHICLE_REGISTRATION_SALE_BAN": 7,
+    "PUBLIC_PROCUREMENT_MIN_SHARE": 6
+  },
+  "obligations_by_jurisdiction": {
+    "EU": 27,
+    "IT": 6
+  },
+  "application_date_range": [
+    "1975-10-01",
+    "2026-01-01"
+  ],
+  "scan_by_disposition": {
+    "DEFERRED_IMPLEMENTING": 3,
+    "DEFERRED_OBD": 2,
+    "DEFERRED_TWO_THREE_WHEEL": 10,
+    "EXCLUDED_ACCESSION_TREATY": 3,
+    "NOT_TRANSCRIBED_RELATIVE_DATES": 1,
+    "NO_CHANGE_TO_EXTRACTED_DATES": 3,
+    "NO_DATED_OBLIGATION": 6,
+    "OUT_OF_SCOPE_CO2": 1,
+    "OUT_OF_SCOPE_FRAMEWORK": 2,
+    "OUT_OF_SCOPE_HORIZONTAL": 5,
+    "TEXT_NOT_AVAILABLE": 1,
+    "TRANSCRIBED": 12,
+    "TRANSCRIBED_PARTLY": 1
+  },
+  "authenticity_results": {
+    "WORDING_IDENTICAL_AFTER_TYPOGRAPHIC_NORMALIZATION": 2,
+    "DATE_CONFIRMED_BY_AMENDING_TEXT": 1,
+    "PERIOD_CONFIRMED": 2
+  },
+  "source_corrections": 0
+}

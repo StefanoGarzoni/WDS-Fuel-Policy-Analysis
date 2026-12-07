@@ -1,0 +1,3 @@
+snapshot_file,source_url,kind,linked_from,retrieved_at_utc,sha256,bytes,content_type,status
+20261204T102130Z/sparql_title_actions-destabilising-the-situation-in-Ukraine.rq,http://publications.europa.eu/webapi/rdf/sparql,query,actions destabilising the situation in Ukraine,2026-12-04T10:21:30Z,8f2f45d360a9113c1bd9753c3eba37ee75828e204647bfc32786ec68ad00e98e,436,application/sparql-query,ok
+20261204T102130Z/sparql_title_actions-destabilising-the-situation-in-Ukraine.csv,http://publications.europa.eu/webapi/rdf/sparql,eu_metadata,sparql_title_actions-destabilising-the-situation-in-Ukraine.rq,2026-12-04T10:21:30Z,5c6ab2820a9d66f749e088c52d661d0cb2d261670644e260b662e8741da19a87,131802,text/csv,ok

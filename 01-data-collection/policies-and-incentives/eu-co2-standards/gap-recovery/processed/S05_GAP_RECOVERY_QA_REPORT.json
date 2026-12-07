@@ -1,0 +1,19 @@
+{
+ "tests_run": 15,
+ "failures": 0,
+ "errors": 0,
+ "events": 10,
+ "targets": 28,
+ "resolutions": {
+  "RESOLVED": 4,
+  "OPEN": 3
+ },
+ "outputs_sha256": {
+  "gr_events.csv": "4627df6fa16896ebdc4f47c7055bed27ab56a6135244221b0ad47479f557d61c",
+  "gr_fleet_targets.csv": "6ed6ae15edbcad337e1d04a5c637367bf5e9b8a58c530fb8b7f9aa697dbaccac",
+  "gr_date_resolutions.csv": "b372edd1ae87f083eaf583ddc97fb7fa1f385c8b1898588d7ee9d9b3f14f81da",
+  "gr_manifests.csv": "82de652ee791b666881e394f50c326d03ee5cc40ba5e75b92c7978c1e1cd0aec",
+  "corrections.json": "caa422ee0cb013b26115d0c96c1d80acb44038eaa0d2793b72c5c98f1d6d7b6b",
+  "load_gap_recovery_sqlserver.sql": "87ea5c8b6c54af5b78524085f1628c474876a71600f94fc039c7379634ae1754"
+ }
+}

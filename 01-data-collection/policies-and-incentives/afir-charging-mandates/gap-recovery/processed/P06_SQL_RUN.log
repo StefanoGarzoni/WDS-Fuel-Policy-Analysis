@@ -1,0 +1,183 @@
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + ev-incentives, environmental-regulations and S09 v1 loaders
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+LOADED events=35 obligations=65
+LOADED events=17 obligations=87
+=== pass 2: schema + ev-incentives, environmental-regulations and S09 v1 loaders
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+LOADED events=35 obligations=65
+LOADED events=17 obligations=87
+=== S09 v1 S08 checks before the additive rows (regression)
+check_name result
+---------- ------
+afir_wording_unknown_until_its_publication PASS
+announced_date_null_and_effective_dates_have_evidence PASS
+deadlines_not_before_enactment_of_the_act PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+implementing_regulation_2018_732_application_replaced_on_2020_06_19 PASS
+italian_arera_deadline_wording_replaced_on_2021_11_30 PASS
+italian_rows_all_flagged_non_authentic PASS
+italian_wording_intervals_do_not_overlap PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2012-08-10 PASS
+known_rows_at_2012-08-11 PASS
+known_rows_at_2014-10-27 PASS
+known_rows_at_2014-10-28 PASS
+known_rows_at_2020-06-18 PASS
+known_rows_at_2020-06-19 PASS
+known_rows_at_2021-11-29 PASS
+known_rows_at_2021-11-30 PASS
+known_rows_at_2023-09-21 PASS
+known_rows_at_2026-12-01 PASS
+latest_view_one_row_per_obligation_key PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+one_date_field_per_row_and_value_rows_complete PASS
+pool_power_covers_points_times_individual_power PASS
+row_counts PASS
+jurisdiction rows_loaded first_published last_published
+------------ ----------- --------------- --------------
+EU 76 2014-10-28 2025-06-18
+IT 11 2012-08-11 2021-12-11
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 35
+POLICIES_AND_INCENTIVES__EV_INCENTIVES 28
+S08 checks passed: 26
+=== additive loader pass 1
+LOADED gap-recovery events=1 obligations=4
+=== additive loader pass 2
+LOADED gap-recovery events=1 obligations=4
+=== additive checks
+check_name result
+---------- ------
+additive_known_at_2024-06-27 PASS
+additive_known_at_2024-06-28 PASS
+additive_known_at_2026-12-03 PASS
+additive_known_at_never_leaks_future_publication PASS
+additive_row_counts PASS
+afir_006_resolution_not_applied_to_v1_row PASS
+best_efforts_flag_on_art_38_only PASS
+cross_source_afir_event_precedes_tent_redefinition PASS
+every_additive_obligation_joins_its_setting_event PASS
+foreign_keys_and_checks_trusted PASS
+lineage_every_additive_row_on_its_snapshot PASS
+no_key_collision_with_v1 PASS
+tent_event_dates_separate_and_ordered PASS
+tent_targets_original_units PASS
+v1_and_other_sources_counts_unchanged PASS
+v1_latest_view_unchanged_by_companion PASS
+provision metric_code comparator target_value target_unit deadline_date
+--------- ----------- ---------- ------------ ----------- -------------
+Art. 10(2) third and fourth sentences NONE NULL NULL NULL NULL
+Art. 38(1)(b) MAX_DISTANCE_FROM_TERMINAL MAX 3.0000 km 2030-12-31
+Art. 38(1)(b) STATIONS_PER_TERMINAL MIN 1.0000 recharging stations dedicated to heavy-duty vehicles per terminal 2030-12-31
+Art. 41(1)(c) STATIONS_PER_HUB MIN 1.0000 recharging stations dedicated to buses and coaches per multimodal passenger hub 2030-12-31
+Gap-recovery checks passed: 16
+=== S09 v1 loader rerun with the additive rows present
+LOADED events=17 obligations=87
+=== interaction: unfiltered v1 S08 with the additive rows present (expected to fail on no_obligation_attached_to_another_source)
+check_name result
+---------- ------
+afir_wording_unknown_until_its_publication PASS
+announced_date_null_and_effective_dates_have_evidence PASS
+deadlines_not_before_enactment_of_the_act PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+implementing_regulation_2018_732_application_replaced_on_2020_06_19 PASS
+italian_arera_deadline_wording_replaced_on_2021_11_30 PASS
+italian_rows_all_flagged_non_authentic PASS
+italian_wording_intervals_do_not_overlap PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2012-08-10 PASS
+known_rows_at_2012-08-11 PASS
+known_rows_at_2014-10-27 PASS
+known_rows_at_2014-10-28 PASS
+known_rows_at_2020-06-18 PASS
+known_rows_at_2020-06-19 PASS
+known_rows_at_2021-11-29 PASS
+known_rows_at_2021-11-30 PASS
+known_rows_at_2023-09-21 PASS
+known_rows_at_2026-12-01 PASS
+latest_view_one_row_per_obligation_key PASS
+no_obligation_attached_to_another_source FAIL
+no_wording_known_before_its_setting_event PASS
+one_date_field_per_row_and_value_rows_complete PASS
+pool_power_covers_points_times_individual_power PASS
+row_counts PASS
+jurisdiction rows_loaded first_published last_published
+------------ ----------- --------------- --------------
+EU 76 2014-10-28 2025-06-18
+IT 11 2012-08-11 2021-12-11
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY 1
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 35
+POLICIES_AND_INCENTIVES__EV_INCENTIVES 28
+Msg 52000, Level 16, State 1, Server dd5664bf7c3c, Line 85
+S08 check failed
+MEASURED: unfiltered v1 S08 failed as expected
+=== v1 S08 (source-filtered copy) with the additive rows present
+check_name result
+---------- ------
+afir_wording_unknown_until_its_publication PASS
+announced_date_null_and_effective_dates_have_evidence PASS
+deadlines_not_before_enactment_of_the_act PASS
+every_obligation_joins_setting_event_and_act PASS
+foreign_keys_and_checks_trusted PASS
+implementing_regulation_2018_732_application_replaced_on_2020_06_19 PASS
+italian_arera_deadline_wording_replaced_on_2021_11_30 PASS
+italian_rows_all_flagged_non_authentic PASS
+italian_wording_intervals_do_not_overlap PASS
+known_at_never_leaks_future_publication PASS
+known_rows_at_2012-08-10 PASS
+known_rows_at_2012-08-11 PASS
+known_rows_at_2014-10-27 PASS
+known_rows_at_2014-10-28 PASS
+known_rows_at_2020-06-18 PASS
+known_rows_at_2020-06-19 PASS
+known_rows_at_2021-11-29 PASS
+known_rows_at_2021-11-30 PASS
+known_rows_at_2023-09-21 PASS
+known_rows_at_2026-12-01 PASS
+latest_view_one_row_per_obligation_key PASS
+no_obligation_attached_to_another_source PASS
+no_wording_known_before_its_setting_event PASS
+one_date_field_per_row_and_value_rows_complete PASS
+pool_power_covers_points_times_individual_power PASS
+row_counts PASS
+jurisdiction rows_loaded first_published last_published
+------------ ----------- --------------- --------------
+EU 76 2014-10-28 2025-06-18
+IT 11 2012-08-11 2021-12-11
+source_id policy_events_rows
+--------- ------------------
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES 17
+POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY 1
+POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS 35
+POLICIES_AND_INCENTIVES__EV_INCENTIVES 28
+S08 checks passed: 26
+=== negative check 1: an altered additive target must make the additive loader fail and roll back
+
+(1 rows affected)
+PASS: additive loader rejected the altered row
+additive_rows_after_rollback
+----------------------------
+4
+=== negative check 2: an additive obligation whose setting event is missing must violate the foreign key
+PASS: dangling setting event rejected
+ALL CHECKS PASSED

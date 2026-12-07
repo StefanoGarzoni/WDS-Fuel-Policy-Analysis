@@ -1,0 +1,45 @@
+Run: 2026-12-02T15:16:51Z ./run_sql_validation.sh (v2 extension)
+ 
+-
+Microsoft SQL Server 2022 (RTM-CU28) (KB5125472) - 16.0.4325.4 (X64) 
+	Nov  4 2026 14:09:11 
+	Copyright (C) 2022 Microsoft Corporation
+	Developer Edition (64-bit) on Linux (Ubuntu 22.04.5 LTS) <X64>
+=== pass 1: schema + load
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+=== pass 2: schema + load
+reconciled wds.incentive_programs: 4 rows
+reconciled wds.policy_events: 63 rows
+reconciled wds.incentive_grant_terms: 19 rows
+reconciled wds.incentive_funding: 49 rows
+reconciled wds.incentive_application_windows: 16 rows
+=== row counts
+   
+- -
+snapshots 68
+programs 4
+events 63
+terms 19
+funding 49
+windows 16
+=== S08: load ev-incentives into the same shared tables, then cross-dataset checks
+reconciled wds.incentive_programs: 1 rows
+reconciled wds.policy_events: 28 rows
+reconciled wds.incentive_grant_terms: 171 rows
+reconciled wds.incentive_funding: 110 rows
+S08 shared acts with ev-incentives, dates equal: 3
+S08 DPCM 4 agosto 2022 home-charger terms equal across sources
+S08 no window opens before its act; every term has a dated act
+S08 month x open-window rows: 9
+S08 MASE annual allocations reconcile to stated totals
+S08 ALL CHECKS PASSED
+=== negative check: an altered stored percent must make the loader fail
+
+(1 rows affected)
+PASS: loader rejected the altered row
+ALL CHECKS PASSED
+exit=0

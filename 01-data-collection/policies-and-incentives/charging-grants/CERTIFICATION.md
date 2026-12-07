@@ -39,10 +39,11 @@ Acts dated 2012-08-07 to 2026-10-27, from 68 raw snapshots in four immutable acq
 
 ## Limits (see [DISCREPANCIES.md](DISCREPANCIES.md))
 
-- History starts 2012 (PNIRE); no national charging grant before DL 83/2012 was identified. PNIRE regional allocations (DM/DD 503/2015 and the 2018 agreement's Allegato 1 table) are not normalized (CG-014, CG-016); the DPCM 18 aprile 2016 is dated from its citation only (CG-015).
+- History starts 2012 (PNIRE); no national charging grant before DL 83/2012 was identified. **Superseded by the additive certificate [charging-grants-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) (2026-12-03): DM Ambiente 22 dicembre 2000 co-financed EV charging columns from 2001 (CG-019); the PNIRE regional table is now normalized (CG-016) and the DPCM 18 aprile 2016 text acquired (CG-015).** PNIRE regional allocations (DM/DD 503/2015 and the 2018 agreement's Allegato 1 table) are not normalized (CG-014, CG-016); the DPCM 18 aprile 2016 is dated from its citation only (CG-015).
 - MASE window timestamps, the first 2024 MIMIT window's time and closing date, and public-known dates for 55 of 63 events are not proven (CG-004, CG-005, CG-008). Use `document_date` for chronology.
 - MASE 40% and PNIRE 50% are upper bounds (CG-009); concession totals are decree-level commitments, re-determined at final payment; beneficiaries are not normalized (CG-011). Invitalia pages and annexes: non-commercial reuse with citation (CG-013).
-- Verified only in a disposable container; no persistent database deployment is claimed. Raw files are local until committed (storage contract).
+- Verified only in a disposable container; no persistent database deployment is claimed. Raw files are committed to the GitHub repository (storage contract); the S07/S08 SQL logs were not, because the root `.gitignore` excludes `*.log` (CG-017). Post-certification note (2026-12-03): a dataset-local `.gitignore` un-ignores them with unchanged bytes; they are published once committed. No certified artifact changed.
+- Fingerprint byte form (found at post-S09 P01, not changed here): the six CSV fingerprints above are SHA-256 of the CRLF working-tree bytes, the loader fingerprint of the LF git-blob bytes. See the [P01 baseline](gap-recovery/P01_BASELINE_20261203.json).
 
 Re-certify by re-running `python test_charging_grants.py --report` and `./run_sql_validation.sh` after any new snapshot. Reading the archive members needs a libarchive `bsdtar` (Windows `tar.exe`, or `BSDTAR=...`).
 

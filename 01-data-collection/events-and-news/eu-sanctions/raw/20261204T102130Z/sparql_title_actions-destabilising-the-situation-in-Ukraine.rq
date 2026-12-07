@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?celex ?d ?title WHERE { ?e cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?title ; cdm:expression_belongs_to_work ?w . ?title bif:contains '"actions destabilising the situation in Ukraine"' . ?w cdm:resource_legal_id_celex ?celex . OPTIONAL { ?w cdm:work_date_document ?d } } ORDER BY ?celex

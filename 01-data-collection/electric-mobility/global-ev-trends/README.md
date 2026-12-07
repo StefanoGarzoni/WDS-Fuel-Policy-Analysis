@@ -50,3 +50,5 @@ Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), ret
 **Cumulative P05 candidate:** [review](gap-recovery/CUMULATIVE_CANDIDATE_20261202.md), 35,051 new source-native positions, 176 snapshots, 168 charts; two exact replays and coordinate audit PASS. Both old IEA scopes remain unchanged; proposed 065, real SQL, archive publication pending.
 
 **Current post-S09 status: P07 closed (selected scope).** [Certificate](gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new native positions, 95,336 total trend positions, 176 additional snapshots, 065 certified; joint 043/045 regression PASS. Three private assets verified. Earlier candidate statuses below/above are historical.
+
+**Persistent integration (2026-12-05):** B03E1 PASS, baseline and 065 supplement replayed exactly and loaded with affordability on the same persistent database. [Evidence review](../../database/b03e1_review_20261205.json). Final B04–B06 remain open.

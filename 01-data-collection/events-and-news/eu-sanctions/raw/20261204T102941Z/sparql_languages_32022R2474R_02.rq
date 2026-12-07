@@ -1,0 +1,2 @@
+PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+SELECT DISTINCT ?lang WHERE { ?w cdm:resource_legal_id_celex "32022R2474R(02)"^^<http://www.w3.org/2001/XMLSchema#string> . ?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language ?lang . } ORDER BY ?lang

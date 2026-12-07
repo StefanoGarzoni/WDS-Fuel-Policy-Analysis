@@ -1,0 +1,548 @@
+[
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "b40b3777bac8b76435e0f41d09dc51d6a9259df1d87c591ef03dd302484ad186",
+  "key": {
+   "event_code": "AVV_20240628_105"
+  },
+  "field": "site_publication_date",
+  "original": null,
+  "value": "2024-06-28",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "b40b3777bac8b76435e0f41d09dc51d6a9259df1d87c591ef03dd302484ad186",
+  "key": {
+   "event_code": "AVV_20240628_105"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-06-28",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "b40b3777bac8b76435e0f41d09dc51d6a9259df1d87c591ef03dd302484ad186",
+  "key": {
+   "event_code": "AVV_20240628_105"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "site",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "67a225de1a6850a35dbfd04f342f1058e99885761a5a724aebcd743cc9a9514b",
+  "key": {
+   "event_code": "AVV_20240628_106"
+  },
+  "field": "site_publication_date",
+  "original": null,
+  "value": "2024-06-28",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "67a225de1a6850a35dbfd04f342f1058e99885761a5a724aebcd743cc9a9514b",
+  "key": {
+   "event_code": "AVV_20240628_106"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-06-28",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "67a225de1a6850a35dbfd04f342f1058e99885761a5a724aebcd743cc9a9514b",
+  "key": {
+   "event_code": "AVV_20240628_106"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "site",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "f8db26a642599cecb4f24acaa53a925cddc7657bdf30e590ef909a00380ffe55",
+  "key": {
+   "event_code": "AVV_20241014_142"
+  },
+  "field": "site_publication_date",
+  "original": null,
+  "value": "2024-10-14",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "f8db26a642599cecb4f24acaa53a925cddc7657bdf30e590ef909a00380ffe55",
+  "key": {
+   "event_code": "AVV_20241014_142"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-10-14",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "f8db26a642599cecb4f24acaa53a925cddc7657bdf30e590ef909a00380ffe55",
+  "key": {
+   "event_code": "AVV_20241014_142"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "site",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "42663c6682a01ce560a2af88722281ce64c06780415f1c3b9ea1a4200f7754be",
+  "key": {
+   "event_code": "AVV_20241014_143"
+  },
+  "field": "site_publication_date",
+  "original": null,
+  "value": "2024-10-14",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "42663c6682a01ce560a2af88722281ce64c06780415f1c3b9ea1a4200f7754be",
+  "key": {
+   "event_code": "AVV_20241014_143"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-10-14",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-004",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "42663c6682a01ce560a2af88722281ce64c06780415f1c3b9ea1a4200f7754be",
+  "key": {
+   "event_code": "AVV_20241014_143"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "site",
+  "basis": "site",
+  "evidence_sha256": "ab560376605b1df3d549a23b6c5ed2e60f3cb7777cb2acf002153c4f314f78db"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "640f112939b2c289b696e93f635c1dd3f64d44c07b81a19c80bb70f0a7d1cfdb",
+  "key": {
+   "event_code": "DM_20230112_10"
+  },
+  "field": "gazette_publication_date",
+  "original": null,
+  "value": "2023-02-13",
+  "basis": "gazette",
+  "evidence_sha256": "09d0758aa6f502805a98f8635d5264bb8f3d0f030efed488f96f3c4ab671c34d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "640f112939b2c289b696e93f635c1dd3f64d44c07b81a19c80bb70f0a7d1cfdb",
+  "key": {
+   "event_code": "DM_20230112_10"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2023-02-13",
+  "basis": "gazette",
+  "evidence_sha256": "09d0758aa6f502805a98f8635d5264bb8f3d0f030efed488f96f3c4ab671c34d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "640f112939b2c289b696e93f635c1dd3f64d44c07b81a19c80bb70f0a7d1cfdb",
+  "key": {
+   "event_code": "DM_20230112_10"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "gazette",
+  "basis": "gazette",
+  "evidence_sha256": "09d0758aa6f502805a98f8635d5264bb8f3d0f030efed488f96f3c4ab671c34d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e5839f14f40fd764b00ef1eea776d428407d71e68d2fe700140d51dd938f4eb7",
+  "key": {
+   "event_code": "DM_20230112_11"
+  },
+  "field": "gazette_publication_date",
+  "original": null,
+  "value": "2023-02-13",
+  "basis": "gazette",
+  "evidence_sha256": "09d0758aa6f502805a98f8635d5264bb8f3d0f030efed488f96f3c4ab671c34d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e5839f14f40fd764b00ef1eea776d428407d71e68d2fe700140d51dd938f4eb7",
+  "key": {
+   "event_code": "DM_20230112_11"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2023-02-13",
+  "basis": "gazette",
+  "evidence_sha256": "09d0758aa6f502805a98f8635d5264bb8f3d0f030efed488f96f3c4ab671c34d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e5839f14f40fd764b00ef1eea776d428407d71e68d2fe700140d51dd938f4eb7",
+  "key": {
+   "event_code": "DM_20230112_11"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "gazette",
+  "basis": "gazette",
+  "evidence_sha256": "09d0758aa6f502805a98f8635d5264bb8f3d0f030efed488f96f3c4ab671c34d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e",
+  "key": {
+   "event_code": "DM_20240318_110"
+  },
+  "field": "gazette_publication_date",
+  "original": null,
+  "value": "2024-05-02",
+  "basis": "gazette",
+  "evidence_sha256": "3f8b35baba8f449136b1752753ea9f1b78d0c808a2783ad52c1f819504efba9a"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e",
+  "key": {
+   "event_code": "DM_20240318_110"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-05-02",
+  "basis": "gazette",
+  "evidence_sha256": "3f8b35baba8f449136b1752753ea9f1b78d0c808a2783ad52c1f819504efba9a"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e",
+  "key": {
+   "event_code": "DM_20240318_110"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "gazette",
+  "basis": "gazette",
+  "evidence_sha256": "3f8b35baba8f449136b1752753ea9f1b78d0c808a2783ad52c1f819504efba9a"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4",
+  "key": {
+   "event_code": "DM_20240318_109"
+  },
+  "field": "gazette_publication_date",
+  "original": null,
+  "value": "2024-05-02",
+  "basis": "gazette",
+  "evidence_sha256": "3f8b35baba8f449136b1752753ea9f1b78d0c808a2783ad52c1f819504efba9a"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4",
+  "key": {
+   "event_code": "DM_20240318_109"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-05-02",
+  "basis": "gazette",
+  "evidence_sha256": "3f8b35baba8f449136b1752753ea9f1b78d0c808a2783ad52c1f819504efba9a"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4",
+  "key": {
+   "event_code": "DM_20240318_109"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "gazette",
+  "basis": "gazette",
+  "evidence_sha256": "3f8b35baba8f449136b1752753ea9f1b78d0c808a2783ad52c1f819504efba9a"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "da961e7a88db88b19a17cb35bd8931cae9d72d06814ab06bfae372713b4cdbe2",
+  "key": {
+   "event_code": "DD_20231031_OPEN"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2023-11-07",
+  "basis": "press_release",
+  "evidence_sha256": "2e75ab76504002782d6425337254a277831b40adf7a06d8e839a92b5271ab158"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "da961e7a88db88b19a17cb35bd8931cae9d72d06814ab06bfae372713b4cdbe2",
+  "key": {
+   "event_code": "DD_20231031_OPEN"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "press_release",
+  "basis": "press_release",
+  "evidence_sha256": "2e75ab76504002782d6425337254a277831b40adf7a06d8e839a92b5271ab158"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "30e0d9c4e1f2bdaf20559c24697abc2e16da47761e6ba51044427d725449c89f",
+  "key": {
+   "event_code": "DD_20240207_OPEN"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-02-14",
+  "basis": "press_release",
+  "evidence_sha256": "7eb593a12a34b1176758a38ae72be7086f7a81ac74134c90e96208358ef6a0e9"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "30e0d9c4e1f2bdaf20559c24697abc2e16da47761e6ba51044427d725449c89f",
+  "key": {
+   "event_code": "DD_20240207_OPEN"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "press_release",
+  "basis": "press_release",
+  "evidence_sha256": "7eb593a12a34b1176758a38ae72be7086f7a81ac74134c90e96208358ef6a0e9"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "a0cf3bc58ae136c436780db54ea4430eabebd8373b9f1c00e2931330df2ac589",
+  "key": {
+   "event_code": "DD_20240612"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2024-07-02",
+  "basis": "press_release",
+  "evidence_sha256": "ce5a2217709000384d55d1d4e11e3d75c17db6a6ab4556422db05e96c432febb"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "a0cf3bc58ae136c436780db54ea4430eabebd8373b9f1c00e2931330df2ac589",
+  "key": {
+   "event_code": "DD_20240612"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "press_release",
+  "basis": "press_release",
+  "evidence_sha256": "ce5a2217709000384d55d1d4e11e3d75c17db6a6ab4556422db05e96c432febb"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "edc282c36a21ef4973da60a0628aa30db8a93f6ee4dbee55062f99b1e14bf1b8",
+  "key": {
+   "event_code": "DD_20260911_OPEN"
+  },
+  "field": "public_known_date",
+  "original": null,
+  "value": "2026-09-15",
+  "basis": "press_release",
+  "evidence_sha256": "95d628b760c26a7dbf52911f5fc3698c53e31d475222a8e1bb3836b83f4c9e3d"
+ },
+ {
+  "issue": "CG-008",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "edc282c36a21ef4973da60a0628aa30db8a93f6ee4dbee55062f99b1e14bf1b8",
+  "key": {
+   "event_code": "DD_20260911_OPEN"
+  },
+  "field": "public_date_basis",
+  "original": "not_proven",
+  "value": "press_release",
+  "basis": "press_release",
+  "evidence_sha256": "95d628b760c26a7dbf52911f5fc3698c53e31d475222a8e1bb3836b83f4c9e3d"
+ },
+ {
+  "issue": "CG-020",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "3187f92cd13590597e9760515c759f05213948a1476c7c92d24aeecec94abcaa",
+  "key": {
+   "event_code": "DL_20200814_104"
+  },
+  "field": "effective_date",
+  "original": null,
+  "value": "2020-08-15",
+  "basis": "act_rule_from_gazette_date",
+  "evidence_sha256": "3187f92cd13590597e9760515c759f05213948a1476c7c92d24aeecec94abcaa"
+ },
+ {
+  "issue": "CG-020",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "3187f92cd13590597e9760515c759f05213948a1476c7c92d24aeecec94abcaa",
+  "key": {
+   "event_code": "DL_20200814_104"
+  },
+  "field": "effective_evidence_sha256",
+  "original": null,
+  "value": "3187f92cd13590597e9760515c759f05213948a1476c7c92d24aeecec94abcaa",
+  "basis": "act_rule_from_gazette_date",
+  "evidence_sha256": "3187f92cd13590597e9760515c759f05213948a1476c7c92d24aeecec94abcaa"
+ },
+ {
+  "issue": "CG-020",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4",
+  "key": {
+   "event_code": "DM_20240318_109"
+  },
+  "field": "effective_date",
+  "original": null,
+  "value": "2024-05-03",
+  "basis": "act_rule_from_gazette_date",
+  "evidence_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4"
+ },
+ {
+  "issue": "CG-020",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4",
+  "key": {
+   "event_code": "DM_20240318_109"
+  },
+  "field": "effective_evidence_sha256",
+  "original": null,
+  "value": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4",
+  "basis": "act_rule_from_gazette_date",
+  "evidence_sha256": "e62ae71198c4751148b77b90923386d59e4600c55ff818fc18c0767fe0183fd4"
+ },
+ {
+  "issue": "CG-020",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e",
+  "key": {
+   "event_code": "DM_20240318_110"
+  },
+  "field": "effective_date",
+  "original": null,
+  "value": "2024-05-03",
+  "basis": "act_rule_from_gazette_date",
+  "evidence_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e"
+ },
+ {
+  "issue": "CG-020",
+  "table": "wds.policy_events",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e",
+  "key": {
+   "event_code": "DM_20240318_110"
+  },
+  "field": "effective_evidence_sha256",
+  "original": null,
+  "value": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e",
+  "basis": "act_rule_from_gazette_date",
+  "evidence_sha256": "028b6f07e22c84b42f56a555d4fc753340e1ad58532574a44526bae6325d538e"
+ },
+ {
+  "issue": "CG-005",
+  "table": "wds.incentive_application_windows",
+  "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+  "source_snapshot_sha256": "a0cf3bc58ae136c436780db54ea4430eabebd8373b9f1c00e2931330df2ac589",
+  "key": {
+   "window_id": "W016"
+  },
+  "field": "opens_at_local",
+  "original": null,
+  "value": "2024-07-08 12:00",
+  "basis": "press_release",
+  "evidence_sha256": "ce5a2217709000384d55d1d4e11e3d75c17db6a6ab4556422db05e96c432febb"
+ }
+]

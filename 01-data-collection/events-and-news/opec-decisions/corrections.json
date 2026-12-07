@@ -1,0 +1,6 @@
+{
+  "dataset": "opec-decisions",
+  "source_id": "EVENTS_AND_NEWS__OPEC_DECISIONS",
+  "note": "Exact-key corrections for processed outputs only; raw files are never changed. Entry schema: {issue_id, file_sha256, release_key, table_ref, row, col, field, original, replacement, evidence}. Each entry needs its issue ID in DISCREPANCIES.md, independent authoritative evidence and the original value it replaces (checked by normalize_opec_decisions.py). None applied at S06 (2026-12-05): no discrepancy has independent evidence of a replacement value (OD-013 kept as printed by D20 item 6; OD-014 rounding and OD-016 separators are source forms, not errors).",
+  "corrections": []
+}

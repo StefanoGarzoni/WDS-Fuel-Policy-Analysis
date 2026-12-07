@@ -4,3 +4,5 @@ processed/*.csv -text
 *.py -text
 *.sql -text
 run_sql_validation.sh text eol=lf
+# SQL run logs are hashed evidence: keep their bytes (LEZ-014).
+processed/*.log -text

@@ -1,0 +1,6 @@
+# Hashed files keep their exact bytes on every OS; the shell script must not get CRLF.
+processed/* -text
+*.json -text
+*.py -text
+*.sql -text
+*.sh text eol=lf

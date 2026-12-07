@@ -1,0 +1,164 @@
+{
+ "dataset": "policy-timeline",
+ "status": "P01_TARGETS_NOT_ACQUISITION_PROOF",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "targets": [
+  {
+   "id": "PT-G1",
+   "gap": "MASE excise-change months with no stored act, reachable on Normattiva (PT-012/PT-013 leads)",
+   "count": 5,
+   "count_unit": "months",
+   "classification": "P02_search",
+   "owner_download_needed": false,
+   "access": "Normattiva Open Data (automated, permitted, 1 s spacing; D6/D7)",
+   "reason": "2008-03/2008-05 need L. 244/2007 art. 1 c. 290-291 and 2014-03/2015-01 need L. 190/2014 art. 1 beyond comma 100: both stop at comma 100 on the endpoint used (PT-013). Bounded probe of other Normattiva Open Data routes (bulk/collection export, article-level comma requests); 1996-02 has only a weak lead (L. 549/1995). Stop at the first refusal",
+   "evidence": "processed/s08_mase_excise_gap_review.csv; DISCREPANCIES.md PT-012, PT-013",
+   "items": [
+    {
+     "month": "1996-02",
+     "lead": "L. 549/1995 (095G0612, GU 1995-12-29; search tags: accisa carburanti, aliquote di accisa sulla benzina)"
+    },
+    {
+     "month": "2008-03",
+     "lead": "Decree under L. 244/2007 art. 1 c. 290-291 (VAT compensation, 'accisa mobile'): stored DL 21/2022 art. 1 and DL 5/2023 art. 2 cite that decree mechanism"
+    },
+    {
+     "month": "2008-05",
+     "lead": "End of the 2008-03 cut (same decree mechanism)"
+    },
+    {
+     "month": "2014-03",
+     "lead": "L. 9/2014 (14G00023, GU 2014-02-21, converts DL 145/2013; all three excise search tags)"
+    },
+    {
+     "month": "2015-01",
+     "lead": "L. 190/2014 (14G00203, GU 2014-12-29; four excise search tags)"
+    }
+   ]
+  },
+  {
+   "id": "PT-G2",
+   "gap": "MASE excise-change months with no stored act and no Normattiva lead (decree-set, ADM)",
+   "count": 3,
+   "count_unit": "months",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "Gazzetta Ufficiale and ADM excluded by D6 (blocked / reproduction forbidden)",
+   "reason": "No act lead in the stored search hits; a ministerial or ADM measure is the likely instrument and is not on Normattiva. Reopening needs an owner decision on D6",
+   "evidence": "processed/s08_mase_excise_gap_review.csv; DISCREPANCIES.md PT-001",
+   "items": [
+    {
+     "month": "2011-07",
+     "lead": "None in the stored search hits (DL 98/2011, GU 2011-07-06, is too late for a full-month value)"
+    },
+    {
+     "month": "2011-11",
+     "lead": "None in the stored search hits"
+    },
+    {
+     "month": "2012-08",
+     "lead": "None in the stored search hits"
+    }
+   ]
+  },
+  {
+   "id": "PT-G3",
+   "gap": "Events whose served article version starts after entry into force (content at publication not proven)",
+   "count": 99,
+   "count_unit": "events",
+   "classification": "P02_search",
+   "owner_download_needed": false,
+   "access": "Normattiva Open Data (automated)",
+   "reason": "13 of them published 2022 or later, including the 2022 excise-cut articles and DL 5/2023 (RQ2, RQ3). One bounded probe for an original-version (originario / dated multivigenza) request on Normattiva; the PT-013 probe 'versione: 1' returned the same bytes. If no route exists, the exclusion stays a source limit",
+   "evidence": "processed/s09_certified_rows.csv (certified = no); DISCREPANCIES.md PT-017",
+   "items": [
+    "IT:22G00032:1.1",
+    "IT:22G00032:1.2",
+    "IT:22G00128:8.1",
+    "IT:22G00154:4.1",
+    "IT:22G00189:2.1",
+    "IT:23G00007:1.1",
+    "IT:23G00007:1.2",
+    "IT:25G00052:3.1",
+    "IT:26G00052:2.1",
+    "IT:26G00083:1.1",
+    "IT:26G00155:1.1",
+    "IT:26G00178:1.1",
+    "IT:26G00181:1.1"
+   ]
+  },
+  {
+   "id": "PT-G4",
+   "gap": "2022 excise-cut extension decrees, DL 74/2012 ADM measure, Allegato I D.Lgs. 504/1995, MIMIT decree 31 March 2023",
+   "count": null,
+   "count_unit": "acts (number not asserted)",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "Not on Normattiva; Gazzetta and ADM excluded by D6; MEF pages 404",
+   "reason": "D6 search already done at S02/S03 with a documented outcome; no new evidence. Official-press items from 2022-10-22 can be read descriptively (P03), never as legal dates",
+   "evidence": "DISCREPANCIES.md PT-001, PT-002"
+  },
+  {
+   "id": "PT-G5",
+   "gap": "Ministerial-decree events with the portal home as event_url",
+   "count": 57,
+   "count_unit": "events",
+   "classification": "P05_derived",
+   "owner_download_needed": false,
+   "access": "Stored act JSON (no acquisition)",
+   "reason": "40 certified. A URN can be derived from the stored act metadata in a new S06 revision; no value is invented meanwhile",
+   "evidence": "DISCREPANCIES.md PT-011"
+  },
+  {
+   "id": "PT-G6",
+   "gap": "Acts served only as abrogation placeholders",
+   "count": 17,
+   "count_unit": "acts",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "Normattiva serves no text",
+   "reason": "Content reaches the dataset only through the absorbing act",
+   "evidence": "DISCREPANCIES.md PT-008"
+  },
+  {
+   "id": "PT-G7",
+   "gap": "New acts published after the last snapshot (2026-12-04) and refresh of the four title searches",
+   "count": null,
+   "count_unit": "acts (to be measured)",
+   "classification": "P02_search",
+   "owner_download_needed": false,
+   "access": "Normattiva Open Data (automated)",
+   "reason": "Last stored in-scope act 2026-09-17; MASE monthly shows no unexplained excise change after 2026-01 up to 2026-10. Bundle with PT-G1/PT-G3 in one acquisition run; a new act needs a new snapshot and version",
+   "evidence": "processed/policy_events.csv; processed/s08_mase_excise_gap_review.csv"
+  },
+  {
+   "id": "PT-G8",
+   "gap": "Requested floor 1970-01-01 to first in-scope act",
+   "count": 0,
+   "count_unit": "acts found",
+   "classification": "no_gap_evidence",
+   "owner_download_needed": false,
+   "access": "-",
+   "reason": "The title searches cover the whole Normattiva corpus; the first in-scope act is 1971-05-12. Nothing before it is claimed or inferred",
+   "evidence": "CERTIFICATION.md (History)"
+  },
+  {
+   "id": "PT-G9",
+   "gap": "Excise changes before 1996 with no independent cross-check series",
+   "count": 25,
+   "count_unit": "years",
+   "classification": "P03_review",
+   "owner_download_needed": false,
+   "access": "Repository only (Category 1 read only)",
+   "reason": "Check whether any certified Category 1 series gives pre-1996 Italian excise levels; otherwise keep as a documented limit",
+   "evidence": "processed/s08_mase_excise_gap_review.csv (starts 1996-02)"
+  }
+ ],
+ "summary": {
+  "P02_search": 3,
+  "P03_review": 1,
+  "P05_derived": 1,
+  "known_source_limit": 3,
+  "no_gap_evidence": 1
+ }
+}

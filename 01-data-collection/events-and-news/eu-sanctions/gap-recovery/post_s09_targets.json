@@ -1,0 +1,92 @@
+{
+ "dataset": "eu-sanctions",
+ "status": "P01_TARGETS_NOT_ACQUISITION_PROOF",
+ "baseline_commit": "4c08645a07b47706b8ad4f627ddaaaeede291688",
+ "targets": [
+  {
+   "id": "EUS-G1",
+   "gap": "Acts of the two regimes published in the OJ after the acquisition (last stored OJ date 2026-11-26, retrieval 2026-12-04)",
+   "count": null,
+   "count_unit": "acts (to be measured)",
+   "classification": "P02_search",
+   "owner_download_needed": false,
+   "access": "EUR-Lex / Cellar SPARQL (automated, permitted; method of S03)",
+   "reason": "Bounded refresh of the Cellar relation lists of the 7 base acts; a new act needs a new snapshot and version",
+   "evidence": "CERTIFICATION.md (Certified scope)"
+  },
+  {
+   "id": "EUS-G2",
+   "gap": "Acts needed for the crude-oil analysis with no provision row",
+   "count": 7,
+   "count_unit": "acts",
+   "classification": "P05_derived",
+   "owner_download_needed": false,
+   "access": "Stored XHTML (no acquisition)",
+   "reason": "Energy term only in recitals or amendments by reference; needs an S06 rule change, no row is created by hand",
+   "evidence": "DISCREPANCIES.md EUS-005; processed/s08_open_case_review.csv"
+  },
+  {
+   "id": "EUS-G3",
+   "gap": "Application / transition-end dates left NULL (several different dates in one provision)",
+   "count": 30,
+   "count_unit": "provision columns",
+   "classification": "known_limit_by_design",
+   "owner_download_needed": false,
+   "access": "-",
+   "reason": "Different deadlines per contract, product or Member State; the verbatim phrases are kept, no date is chosen",
+   "evidence": "DISCREPANCIES.md EUS-007"
+  },
+  {
+   "id": "EUS-G4",
+   "gap": "Own snapshot of the EUR-Lex legal notice (stored response was a WAF challenge)",
+   "count": 1,
+   "count_unit": "page",
+   "classification": "P02_search",
+   "owner_download_needed": false,
+   "access": "One plain retry; if challenged again, an owner browser save (no bypass)",
+   "reason": "Reuse terms are evidenced by the Category 2 snapshot meanwhile",
+   "evidence": "DISCREPANCIES.md EUS-002"
+  },
+  {
+   "id": "EUS-G5",
+   "gap": "Corrigenda without an English language version",
+   "count": 232,
+   "count_unit": "corrigenda",
+   "classification": "known_source_limit",
+   "owner_download_needed": false,
+   "access": "Cellar metadata only",
+   "reason": "No English text exists; they correct other language versions",
+   "evidence": "DISCREPANCIES.md EUS-001"
+  },
+  {
+   "id": "EUS-G6",
+   "gap": "Refined-product join (refined-wholesale) not run",
+   "count": 1,
+   "count_unit": "join",
+   "classification": "P03_review",
+   "owner_download_needed": false,
+   "access": "Repository only",
+   "reason": "Analytical join, no acquisition; needs a SQL-only loader of the Category 1 dataset (P06 bundle)",
+   "evidence": "CERTIFICATION.md (Not covered)"
+  },
+  {
+   "id": "EUS-G7",
+   "gap": "Requested floor 1970-01-01 to the first act of each regime (Iran 2007, Russia 2014)",
+   "count": 0,
+   "count_unit": "acts found",
+   "classification": "out_of_scope",
+   "owner_download_needed": false,
+   "access": "-",
+   "reason": "The regimes start with their first acts; other EU regimes are outside D5",
+   "evidence": "CERTIFICATION.md (Coverage)"
+  }
+ ],
+ "summary": {
+  "P02_search": 2,
+  "P03_review": 1,
+  "P05_derived": 1,
+  "known_limit_by_design": 1,
+  "known_source_limit": 1,
+  "out_of_scope": 1
+ }
+}
