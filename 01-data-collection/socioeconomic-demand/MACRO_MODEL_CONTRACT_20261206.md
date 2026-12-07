@@ -61,3 +61,5 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 [Road publication and canonical document owner gate](CAT4_ROAD_CANONICAL_GATE_20261207.md): nine pinned official MIT PDFs, two road exports and 81,475 document positions scope-aware SQL candidate. Owner rights scan/publication/SQL pending; no S09 increment.
 
 [Road and canonical document PASS](CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
+
+[Canonical native owner gate](CAT4_CANONICAL_NATIVE_GATE_20261207.md): scope/batch-aware native persistence staged, all 30 actual prefix samples with canonical registry binding, transactional replay/rollback and sample visibility guard planned. Full candidate proofs unchanged; no full canonical certification or new S09.
