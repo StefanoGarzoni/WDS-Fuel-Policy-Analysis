@@ -27,23 +27,23 @@ write=g.write
 
 # Native physical representations retain the previously tested columns. The
 # additional scope/batch keys prevent collisions across flows and vintages.
-BATCH_FK='FOREIGN KEY(scope_key,batch_no) REFERENCES wds.cat4_native_batches(scope_key,batch_no)'
-K='scope_key CHAR(64) NOT NULL,batch_no INT NOT NULL,'
+BATCH_FK='FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)'
+K='scope_id INT NOT NULL,batch_no INT NOT NULL,'
 DDL=[
 "CREATE SCHEMA cat4_stage",
-"""CREATE TABLE wds.cat4_native_scopes(scope_key CHAR(64) PRIMARY KEY, source_id VARCHAR(64) NOT NULL REFERENCES wds.data_sources(source_id), provider VARCHAR(16) NOT NULL CHECK(provider IN ('Eurostat','ISTAT')), scope_code VARCHAR(64) NOT NULL, export_sha CHAR(64) NOT NULL, mode VARCHAR(16) NOT NULL CHECK(mode IN ('FULL','SAMPLE')), header NVARCHAR(MAX) NOT NULL CHECK(ISJSON(header)=1), expected_batches INT NOT NULL CHECK(expected_batches>0), expected_series BIGINT NOT NULL CHECK(expected_series>0), expected_numeric BIGINT NOT NULL CHECK(expected_numeric>=0), expected_missing BIGINT NOT NULL CHECK(expected_missing>=0), complete BIT NOT NULL DEFAULT 0, UNIQUE(scope_key,source_id), UNIQUE(source_id,provider,scope_code,export_sha,mode))""",
-"""CREATE TABLE wds.cat4_native_originals(scope_key CHAR(64) NOT NULL, source_id VARCHAR(64) NOT NULL, original_sha CHAR(64) NOT NULL, role VARCHAR(16) NOT NULL CHECK(role IN ('DATA','METADATA')), PRIMARY KEY(scope_key,original_sha,role), FOREIGN KEY(scope_key,source_id) REFERENCES wds.cat4_native_scopes(scope_key,source_id), FOREIGN KEY(source_id,original_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256))""",
-"""CREATE TABLE wds.cat4_native_batches(scope_key CHAR(64) NOT NULL REFERENCES wds.cat4_native_scopes(scope_key), batch_no INT NOT NULL CHECK(batch_no>0), first_series INT NOT NULL, last_series INT NOT NULL, series_count BIGINT NOT NULL, numeric_count BIGINT NOT NULL CHECK(numeric_count>=0), missing_count BIGINT NOT NULL CHECK(missing_count>=0), fingerprint CHAR(64) NOT NULL, PRIMARY KEY(scope_key,batch_no), CHECK(first_series>0 AND last_series>=first_series AND series_count=last_series-first_series+1))""",
-f"CREATE TABLE wds.cat4_euro_axis({K}pos INT NOT NULL CHECK(pos>0),raw_period VARBINARY(128) NOT NULL,PRIMARY KEY(scope_key,batch_no,pos),{BATCH_FK})",
-f"CREATE TABLE wds.cat4_euro_series({K}row_id INT NOT NULL CHECK(row_id>=2),native_key VARBINARY(512) NOT NULL,geo VARCHAR(32) NOT NULL,PRIMARY KEY(scope_key,batch_no,row_id),UNIQUE(scope_key,row_id),UNIQUE(scope_key,native_key),{BATCH_FK})",
-f"CREATE TABLE wds.cat4_euro_numeric({K}row_id INT NOT NULL,pos INT NOT NULL,raw_token VARBINARY(128) NOT NULL,projected DECIMAL(38,12) NULL,PRIMARY KEY(scope_key,batch_no,row_id,pos),FOREIGN KEY(scope_key,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_key,batch_no,row_id),FOREIGN KEY(scope_key,batch_no,pos) REFERENCES wds.cat4_euro_axis(scope_key,batch_no,pos))",
-f"CREATE TABLE wds.cat4_euro_missing({K}row_id INT NOT NULL,first_pos INT NOT NULL,last_pos INT NOT NULL,raw_token VARBINARY(128) NOT NULL,PRIMARY KEY(scope_key,batch_no,row_id,first_pos),FOREIGN KEY(scope_key,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_key,batch_no,row_id),FOREIGN KEY(scope_key,batch_no,first_pos) REFERENCES wds.cat4_euro_axis(scope_key,batch_no,pos),FOREIGN KEY(scope_key,batch_no,last_pos) REFERENCES wds.cat4_euro_axis(scope_key,batch_no,pos),CHECK(first_pos<=last_pos))",
-f"CREATE TABLE wds.cat4_istat_response({K}response_sha CHAR(64) NOT NULL,payload NVARCHAR(2048) NOT NULL,PRIMARY KEY(scope_key,batch_no,response_sha),{BATCH_FK})",
-f"CREATE TABLE wds.cat4_istat_series({K}sid INT NOT NULL CHECK(sid>0),dimension_key NVARCHAR(2048) NOT NULL,dimension_sha CHAR(64) NOT NULL,PRIMARY KEY(scope_key,batch_no,sid),UNIQUE(scope_key,sid),UNIQUE(scope_key,dimension_sha),{BATCH_FK})",
-f"CREATE TABLE wds.cat4_istat_obs({K}sid INT NOT NULL,period VARCHAR(16) NOT NULL,raw_value NVARCHAR(128) NULL,series_attrs NVARCHAR(2048) NOT NULL,obs_attrs NVARCHAR(2048) NOT NULL,present INT NOT NULL CHECK(present IN (0,1)),projected DECIMAL(38,12) NULL,PRIMARY KEY(scope_key,batch_no,sid,period),FOREIGN KEY(scope_key,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_key,batch_no,sid))",
-f"CREATE TABLE wds.cat4_istat_binding({K}response_sha CHAR(64) NOT NULL,ordinal INT NOT NULL,sid INT NOT NULL,periods NVARCHAR(MAX) NOT NULL,PRIMARY KEY(scope_key,batch_no,response_sha,ordinal),FOREIGN KEY(scope_key,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_key,batch_no,sid),FOREIGN KEY(scope_key,batch_no,response_sha) REFERENCES wds.cat4_istat_response(scope_key,batch_no,response_sha))",
-"""CREATE VIEW wds.v_cat4_euro_numeric_native AS SELECT f.source_id,f.scope_code,f.export_sha,n.scope_key,n.batch_no,s.row_id,s.native_key,s.geo,a.raw_period,n.raw_token,n.projected FROM wds.cat4_euro_numeric n JOIN wds.cat4_native_scopes f ON f.scope_key=n.scope_key JOIN wds.cat4_euro_series s ON s.scope_key=n.scope_key AND s.batch_no=n.batch_no AND s.row_id=n.row_id JOIN wds.cat4_euro_axis a ON a.scope_key=n.scope_key AND a.batch_no=n.batch_no AND a.pos=n.pos WHERE f.complete=1 AND f.mode='FULL'""",
-"""CREATE VIEW wds.v_cat4_istat_numeric_native AS SELECT f.source_id,f.scope_code,f.export_sha,o.scope_key,o.batch_no,s.sid,s.dimension_key,o.period,o.raw_value,o.series_attrs,o.obs_attrs,o.present,o.projected FROM wds.cat4_istat_obs o JOIN wds.cat4_native_scopes f ON f.scope_key=o.scope_key JOIN wds.cat4_istat_series s ON s.scope_key=o.scope_key AND s.batch_no=o.batch_no AND s.sid=o.sid WHERE f.complete=1 AND f.mode='FULL' AND o.raw_value IS NOT NULL AND DATALENGTH(o.raw_value)>0""",
+"""CREATE TABLE wds.cat4_native_scopes(scope_id INT IDENTITY(1,1) PRIMARY KEY, scope_key CHAR(64) NOT NULL UNIQUE, source_id VARCHAR(64) NOT NULL REFERENCES wds.data_sources(source_id), provider VARCHAR(16) NOT NULL CHECK(provider IN ('Eurostat','ISTAT')), scope_code VARCHAR(64) NOT NULL, export_sha CHAR(64) NOT NULL, mode VARCHAR(16) NOT NULL CHECK(mode IN ('FULL','SAMPLE')), header NVARCHAR(MAX) NOT NULL CHECK(ISJSON(header)=1), expected_batches INT NOT NULL CHECK(expected_batches>0), expected_series BIGINT NOT NULL CHECK(expected_series>0), expected_numeric BIGINT NOT NULL CHECK(expected_numeric>=0), expected_missing BIGINT NOT NULL CHECK(expected_missing>=0), complete BIT NOT NULL DEFAULT 0, UNIQUE(scope_id,source_id), UNIQUE(source_id,provider,scope_code,export_sha,mode))""",
+"""CREATE TABLE wds.cat4_native_originals(scope_id INT NOT NULL, source_id VARCHAR(64) NOT NULL, original_sha CHAR(64) NOT NULL, role VARCHAR(16) NOT NULL CHECK(role IN ('DATA','METADATA')), PRIMARY KEY(scope_id,original_sha,role), FOREIGN KEY(scope_id,source_id) REFERENCES wds.cat4_native_scopes(scope_id,source_id), FOREIGN KEY(source_id,original_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256))""",
+"""CREATE TABLE wds.cat4_native_batches(scope_id INT NOT NULL REFERENCES wds.cat4_native_scopes(scope_id), batch_no INT NOT NULL CHECK(batch_no>0), first_series INT NOT NULL, last_series INT NOT NULL, series_count BIGINT NOT NULL, numeric_count BIGINT NOT NULL CHECK(numeric_count>=0), missing_count BIGINT NOT NULL CHECK(missing_count>=0), fingerprint CHAR(64) NOT NULL, PRIMARY KEY(scope_id,batch_no), CHECK(first_series>0 AND last_series>=first_series AND series_count=last_series-first_series+1))""",
+f"CREATE TABLE wds.cat4_euro_axis({K}pos INT NOT NULL CHECK(pos>0),raw_period VARBINARY(128) NOT NULL,PRIMARY KEY(scope_id,batch_no,pos),{BATCH_FK})",
+f"CREATE TABLE wds.cat4_euro_series({K}row_id INT NOT NULL CHECK(row_id>=2),native_key VARBINARY(512) NOT NULL,geo VARCHAR(32) NOT NULL,PRIMARY KEY(scope_id,batch_no,row_id),UNIQUE(scope_id,row_id),UNIQUE(scope_id,native_key),{BATCH_FK})",
+f"CREATE TABLE wds.cat4_euro_numeric({K}row_id INT NOT NULL,pos INT NOT NULL,raw_token VARBINARY(128) NOT NULL,projected DECIMAL(38,12) NULL,PRIMARY KEY(scope_id,batch_no,row_id,pos),FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id),FOREIGN KEY(scope_id,batch_no,pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos))",
+f"CREATE TABLE wds.cat4_euro_missing({K}row_id INT NOT NULL,first_pos INT NOT NULL,last_pos INT NOT NULL,raw_token VARBINARY(128) NOT NULL,PRIMARY KEY(scope_id,batch_no,row_id,first_pos),FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id),FOREIGN KEY(scope_id,batch_no,first_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos),FOREIGN KEY(scope_id,batch_no,last_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos),CHECK(first_pos<=last_pos))",
+f"CREATE TABLE wds.cat4_istat_response({K}response_sha CHAR(64) NOT NULL,payload NVARCHAR(2048) NOT NULL,PRIMARY KEY(scope_id,batch_no,response_sha),{BATCH_FK})",
+f"CREATE TABLE wds.cat4_istat_series({K}sid INT NOT NULL CHECK(sid>0),dimension_key NVARCHAR(2048) NOT NULL,dimension_sha CHAR(64) NOT NULL,PRIMARY KEY(scope_id,batch_no,sid),UNIQUE(scope_id,sid),UNIQUE(scope_id,dimension_sha),{BATCH_FK})",
+f"CREATE TABLE wds.cat4_istat_obs({K}sid INT NOT NULL,period VARCHAR(16) NOT NULL,raw_value NVARCHAR(128) NULL,series_attrs NVARCHAR(2048) NOT NULL,obs_attrs NVARCHAR(2048) NOT NULL,present INT NOT NULL CHECK(present IN (0,1)),projected DECIMAL(38,12) NULL,PRIMARY KEY(scope_id,batch_no,sid,period),FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid))",
+f"CREATE TABLE wds.cat4_istat_binding({K}response_sha CHAR(64) NOT NULL,ordinal INT NOT NULL,sid INT NOT NULL,periods NVARCHAR(MAX) NOT NULL,PRIMARY KEY(scope_id,batch_no,response_sha,ordinal),FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid),FOREIGN KEY(scope_id,batch_no,response_sha) REFERENCES wds.cat4_istat_response(scope_id,batch_no,response_sha))",
+"""CREATE VIEW wds.v_cat4_euro_numeric_native AS SELECT f.source_id,f.scope_code,f.export_sha,f.scope_key,n.scope_id,n.batch_no,s.row_id,s.native_key,s.geo,a.raw_period,n.raw_token,n.projected FROM wds.cat4_euro_numeric n JOIN wds.cat4_native_scopes f ON f.scope_id=n.scope_id JOIN wds.cat4_euro_series s ON s.scope_id=n.scope_id AND s.batch_no=n.batch_no AND s.row_id=n.row_id JOIN wds.cat4_euro_axis a ON a.scope_id=n.scope_id AND a.batch_no=n.batch_no AND a.pos=n.pos WHERE f.complete=1 AND f.mode='FULL'""",
+"""CREATE VIEW wds.v_cat4_istat_numeric_native AS SELECT f.source_id,f.scope_code,f.export_sha,f.scope_key,o.scope_id,o.batch_no,s.sid,s.dimension_key,o.period,o.raw_value,o.series_attrs,o.obs_attrs,o.present,o.projected FROM wds.cat4_istat_obs o JOIN wds.cat4_native_scopes f ON f.scope_id=o.scope_id JOIN wds.cat4_istat_series s ON s.scope_id=o.scope_id AND s.batch_no=o.batch_no AND s.sid=o.sid WHERE f.complete=1 AND f.mode='FULL' AND o.raw_value IS NOT NULL AND DATALENGTH(o.raw_value)>0""",
 ]
 # Explicit column names and text-to-binary comparison preserve exact tokens,
 # case, flags, whitespace, NULL versus empty; never compare via collation.
@@ -171,12 +171,13 @@ def verify_istat_sample(c,path,q):
 def copy_batch(cur,provider,key,no,insert):
  counts={}
  for stage,dest,colstr,textstr in SPECS[provider]:
-  cols=colstr.split(',');txt=set(textstr.split(','));cmp=','.join('CONVERT(varbinary(max),'+v+')' if v in txt else v for v in cols);target='wds.'+dest;st='cat4_stage.'+stage
+  cols=colstr.split(',');txt=set(textstr.split(','));binary={'raw_period','native_key','raw_token'}
+  cmp=','.join(('CONVERT(varbinary(max),'+v+') AS '+v+',DATALENGTH('+v+') AS len_'+v) if v in txt or v in binary else v for v in cols);target='wds.'+dest;st='cat4_stage.'+stage
   n=scalar(cur,'SELECT COUNT_BIG(*) FROM '+st)
-  if insert:cur.execute('INSERT INTO '+target+' (scope_key,batch_no,'+colstr+') SELECT ?,?,'+colstr+' FROM '+st,key,no)
-  req(scalar(cur,'SELECT COUNT_BIG(*) FROM '+target+' WHERE scope_key=? AND batch_no=?',key,no)==n,'canonical row count '+dest)
+  if insert:cur.execute('INSERT INTO '+target+' (scope_id,batch_no,'+colstr+') SELECT ?,?,'+colstr+' FROM '+st,key,no)
+  req(scalar(cur,'SELECT COUNT_BIG(*) FROM '+target+' WHERE scope_id=? AND batch_no=?',key,no)==n,'canonical row count '+dest)
   a='SELECT '+cmp+' FROM '+st
-  z='SELECT '+cmp+' FROM '+target+' WHERE scope_key=? AND batch_no=?'
+  z='SELECT '+cmp+' FROM '+target+' WHERE scope_id=? AND batch_no=?'
   for left,right in ((a,z),(z,a)):
    req(scalar(cur,'SELECT COUNT_BIG(*) FROM ('+left+' EXCEPT '+right+') AS delta',key,no)==0,'canonical payload conflict '+dest)
   counts[dest]=n
@@ -198,17 +199,20 @@ def scope_meta(inp,parts,mode):
   q=inp['qa'];req(values[8]==q['series'] and values[9:11]==tuple(q['counts' if euro else 'unique'][k] for k in ('numeric','missing')),'full plan census')
  return values
 def ensure_scope(cur,meta,refs):
- key,sid=meta[:2];got=row(cur,'SELECT scope_key,source_id,provider,scope_code,export_sha,mode,header,expected_batches,expected_series,expected_numeric,expected_missing,complete FROM wds.cat4_native_scopes WHERE scope_key=?',key)
+ key,sid=meta[:2];query='SELECT scope_id,scope_key,source_id,provider,scope_code,export_sha,mode,header,expected_batches,expected_series,expected_numeric,expected_missing,complete FROM wds.cat4_native_scopes WHERE scope_key=?'
+ got=row(cur,query,key)
  if got is None:
   cur.execute('INSERT INTO wds.cat4_native_scopes(scope_key,source_id,provider,scope_code,export_sha,mode,header,expected_batches,expected_series,expected_numeric,expected_missing) VALUES(?,?,?,?,?,?,?,?,?,?,?)',meta)
-  cur.executemany('INSERT INTO wds.cat4_native_originals VALUES(?,?,?,?)',[(key,sid,h,role) for h,role in refs])
- else:req(got[:-1]==meta,'scope metadata conflict')
- req(sorted(tuple(r) for r in cur.execute('SELECT original_sha,role FROM wds.cat4_native_originals WHERE scope_key=?',key))==refs,'scope original binding conflict')
-def persist_batch(cur,meta,no,p,provider):
- key=meta[0];q=p['qa'];euro=provider=='Eurostat';counts=q['counts' if euro else 'unique'];identity=(key,no,p['first'],p['last'],q['series'],counts['numeric'],counts['missing'],q['matrix_sha256' if euro else 'semantic_sha256'])
- got=row(cur,'SELECT scope_key,batch_no,first_series,last_series,series_count,numeric_count,missing_count,fingerprint FROM wds.cat4_native_batches WHERE scope_key=? AND batch_no=?',key,no)
+  got=row(cur,query,key);req(got is not None,'inserted scope missing')
+  cur.executemany('INSERT INTO wds.cat4_native_originals VALUES(?,?,?,?)',[(got[0],sid,h,role) for h,role in refs])
+ req(got[1:-1]==meta,'scope metadata conflict')
+ req(sorted(tuple(r) for r in cur.execute('SELECT original_sha,role FROM wds.cat4_native_originals WHERE scope_id=?',got[0]))==refs,'scope original binding conflict')
+ return got[0]
+def persist_batch(cur,scope_id,no,p,provider):
+ key=scope_id;q=p['qa'];euro=provider=='Eurostat';counts=q['counts' if euro else 'unique'];identity=(key,no,p['first'],p['last'],q['series'],counts['numeric'],counts['missing'],q['matrix_sha256' if euro else 'semantic_sha256'])
+ got=row(cur,'SELECT scope_id,batch_no,first_series,last_series,series_count,numeric_count,missing_count,fingerprint FROM wds.cat4_native_batches WHERE scope_id=? AND batch_no=?',key,no)
  if got is None:
-  req(not scalar(cur,'SELECT complete FROM wds.cat4_native_scopes WHERE scope_key=?',key),'completed scope immutable')
+  req(not scalar(cur,'SELECT complete FROM wds.cat4_native_scopes WHERE scope_id=?',key),'completed scope immutable')
   cur.execute('INSERT INTO wds.cat4_native_batches VALUES(?,?,?,?,?,?,?,?)',identity)
  else:req(got==identity,'batch identity conflict')
  rows=copy_batch(cur,provider,key,no,got is None)
@@ -227,13 +231,13 @@ def load_batch(conn,inp,source,meta,no,p,guard,inject=False):
    _,n=i.load(stage,p['path'],True,guard)
    verified=i.verify(stage,p['path'],p['qa']) if meta[5]=='FULL' else verify_istat_sample(stage,p['path'],p['qa'])
    req(n==sum(p['qa']['unique'].values()),'staging ISTAT census')
-  ensure_registry(cur,inp,source);ensure_scope(cur,meta,inp['refs'])
+  ensure_registry(cur,inp,source);scope_id=ensure_scope(cur,meta,inp['refs'])
   if inject:
-   if euro:cur.execute("UPDATE wds.cat4_euro_series SET geo='__CONFLICT__' WHERE scope_key=? AND batch_no=? AND row_id=?",meta[0],no,p['first'])
-   else:cur.execute("UPDATE wds.cat4_istat_series SET dimension_sha=REPLICATE('0',64) WHERE scope_key=? AND batch_no=? AND sid=?",meta[0],no,p['first'])
-  result=persist_batch(cur,meta,no,p,provider)
+   if euro:cur.execute("UPDATE wds.cat4_euro_series SET geo='__CONFLICT__' WHERE scope_id=? AND batch_no=? AND row_id=?",scope_id,no,p['first'])
+   else:cur.execute("UPDATE wds.cat4_istat_series SET dimension_sha=REPLICATE('0',64) WHERE scope_id=? AND batch_no=? AND sid=?",scope_id,no,p['first'])
+  result=persist_batch(cur,scope_id,no,p,provider)
   req(not inject,'deliberate conflict unexpectedly accepted')
-  req(persist_batch(cur,meta,no,p,provider)['inserted']==0,'repeat inside transaction')
+  req(persist_batch(cur,scope_id,no,p,provider)['inserted']==0,'repeat inside transaction')
   if euro:s.execute('DROP VIEW numeric_direct')
   for t in (('numeric_cell','missing_run','series','axis','flow') if euro else ('native_binding','native_obs','native_series','native_response','native_scope_header')):s.execute('DROP TABLE '+t)
   guard();conn.commit()
@@ -243,16 +247,21 @@ def load_batch(conn,inp,source,meta,no,p,guard,inject=False):
 def finish(conn,meta,first):
  cur=conn.cursor();key=meta[0]
  try:
-  rows=[tuple(r) for r in cur.execute('SELECT batch_no,first_series,last_series,series_count,numeric_count,missing_count FROM wds.cat4_native_batches WHERE scope_key=? ORDER BY batch_no',key)]
+  rows=[tuple(r) for r in cur.execute('SELECT batch_no,first_series,last_series,series_count,numeric_count,missing_count FROM wds.cat4_native_batches WHERE scope_id=(SELECT scope_id FROM wds.cat4_native_scopes WHERE scope_key=?) ORDER BY batch_no',key)]
   req(len(rows)==meta[7] and tuple(sum(r[j] for r in rows) for j in (3,4,5))==meta[8:11],'complete scope census')
   for no,r in enumerate(rows,1):req(r[0]==no and r[1]==first,'batch coverage');first=r[2]+1
   cur.execute('UPDATE wds.cat4_native_scopes SET complete=1 WHERE scope_key=? AND complete=0',key);conn.commit()
  except BaseException:conn.rollback();raise
 def run_scope(conn,inp,source,work,guard,mode='FULL',conflict=False):
  """Reusable full loader; full mode partitions Eurostat, never exposes partial scopes."""
+ req(digest(inp['path'])==inp['pin'],'input changed since preflight')
  parts=plan(inp,work,mode);meta=scope_meta(inp,parts,mode);reports=[]
  for no,p in enumerate(parts,1):
   a=load_batch(conn,inp,source,meta,no,p,guard);reports.append(a)
+  if mode=='SAMPLE' and conflict and no==1 and len(parts)>1:
+   try:finish(conn,meta,parts[0]['first'])
+   except ValueError as ex:req('complete scope census' in str(ex),'unexpected incomplete error')
+   else:raise AssertionError('incomplete scope accepted')
  finish(conn,meta,parts[0]['first'])
  # Owner sample gate replays every batch in new transactions. Full mode is
  # callable independently for production; repeated invocation verifies all rows.
@@ -304,10 +313,20 @@ def sql_gate(repo,inputs,sources,paths,out):
   req(len(reports)==30 and all(x['committed_repeat_zero'] for x in reports) and sum(x['conflict_rollback']=='PASS' for x in reports)==2,'sample proof census')
   req(scalar(cur,"SELECT COUNT(*) FROM wds.cat4_native_scopes WHERE complete=1 AND mode='SAMPLE'")==30,'sample scope count')
   req(scalar(cur,'SELECT COUNT_BIG(*) FROM wds.v_cat4_euro_numeric_native')==scalar(cur,'SELECT COUNT_BIG(*) FROM wds.v_cat4_istat_numeric_native')==0,'sample leakage')
+  # Isolated transactional view fixture: demonstrate both visible complete FULL
+  # and invisible incomplete FULL without persisting any fabricated FULL scope.
+  for provider,view in [('Eurostat','v_cat4_euro_numeric_native'),('ISTAT','v_cat4_istat_numeric_native')]:
+   selected=next(r for r in reports if r['provider']==provider and r['numeric']>0);key=selected['scope_key']
+   cur.execute("UPDATE wds.cat4_native_scopes SET mode='FULL' WHERE scope_key=?",key)
+   req(scalar(cur,'SELECT COUNT_BIG(*) FROM wds.'+view)==selected['numeric'],'complete full view fixture')
+   cur.execute('UPDATE wds.cat4_native_scopes SET complete=0 WHERE scope_key=?',key)
+   req(scalar(cur,'SELECT COUNT_BIG(*) FROM wds.'+view)==0,'incomplete scope leakage')
+   conn.rollback()
+  req(scalar(cur,"SELECT COUNT(*) FROM wds.cat4_native_scopes WHERE complete=1 AND mode='SAMPLE'")==30,'view fixture rollback')
   req(scalar(cur,"SELECT COUNT(*) FROM wds.source_snapshots WHERE source_id='CAT4_FIXTURE_ONLY' AND raw_file_path='fixture-only'")==1,'unrelated registry')
   req(scalar(cur,'SELECT COUNT(*) FROM sys.foreign_keys WHERE is_disabled=1 OR is_not_trusted=1')==0,'FK trust')
   req(scalar(cur,'SELECT COUNT(*) FROM sys.check_constraints WHERE is_disabled=1 OR is_not_trusted=1')==0,'CHECK trust')
-  write(out,{'status':'CAT4_CANONICAL_NATIVE_SAMPLE_SQL_PASS_NOT_FULL_CERTIFICATION','server_version':version,'image_id':image,'scopes':reports,'sample_leakage':'NONE','unrelated_registry':'PASS','final_sample_free_bytes':guard()})
+  write(out,{'status':'CAT4_CANONICAL_NATIVE_SAMPLE_SQL_PASS_NOT_FULL_CERTIFICATION','server_version':version,'image_id':image,'scopes':reports,'sample_leakage':'NONE','complete_full_view_fixture':'PASS','incomplete_full_view_fixture':'PASS','unrelated_registry':'PASS','final_sample_free_bytes':guard()})
  finally:
   try:
    if conn is not None:conn.close()
