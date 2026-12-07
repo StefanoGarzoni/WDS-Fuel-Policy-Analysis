@@ -57,3 +57,5 @@ Physical storage evidence: [sample benchmark](S05_STORAGE_BENCHMARK_20261206.md)
 [Closure review and historical supplement](S06_CLOSURE_REVIEW_20261206.md): Closure review and three SQL evidence publications PASS; 42,510 additional historical native positions locally replayed. Bounded road review staged; canonical integration, rights/dispositions and S09 pending.
 
 [Road supplement and fixed-PC inputs](S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): owner targeted review PASS; 1457 selected road positions, 573 repeated equal CNIT keys, 645 distinct CNIT keys, eight MIT unit-conflict positions held. Local normalization PASS, final transfer consolidation staged; canonical SQL and S09 pending.
+
+[Road publication and canonical document owner gate](CAT4_ROAD_CANONICAL_GATE_20261207.md): nine pinned official MIT PDFs, two road exports and 81,475 document positions scope-aware SQL candidate. Owner rights scan/publication/SQL pending; no S09 increment.

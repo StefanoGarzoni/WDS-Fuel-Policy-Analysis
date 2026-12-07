@@ -8,3 +8,5 @@
 | WDS_CAT4_OPEN_STRUCTURED.zip | 128603602 | 34 exports (22 ISTAT, 12 Eurostat) |
 
 34 export bindings cover exactly the 76 original SHA keys. Shared receipts and attribution member hashes match in both packages. Raw package 78 manifested members; structured package 39 manifested members; each also contains manifest.json. Nine quarantined ANAS objects absent. The versioned index plus exact shared receipts member and package manifests provide remote retrievability. No new S09. Selected MIT/CNIT document scope (nine original PDFs, two structured exports) not yet published. Further material scope/rights dispositions and canonical SQL are pending. Main unchanged. No repeat upload or fixed-PC task. Future transfers should expose progress and use bounded timeouts.
+
+[Road publication and canonical document owner gate](CAT4_ROAD_CANONICAL_GATE_20261207.md): nine pinned official MIT PDFs, two road exports and 81,475 document positions scope-aware SQL candidate. Owner rights scan/publication/SQL pending; no S09 increment.
