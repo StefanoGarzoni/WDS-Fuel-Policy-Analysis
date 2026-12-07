@@ -9,3 +9,5 @@ Canonical document candidate uses tested physical source keys and exact raw payl
 Return WDS_CAT4_ROAD_CANONICAL_*_EVIDENCE.zip and terminal. Do not prepare fixed-PC transfer now.
 
 Pre-owner static follow-up: corrected helper guard to existing g.req, explicitly recheck prior release IDs, sizes and digests before Git archival or road release, verify private writable origin, and use constant open-release path. Owner compile/fixture/real execution still pending.
+
+[Road rights disposition R2](CAT4_ROAD_RIGHTS_R2_20261207.md): two CNIT historical PDFs and 326 pre-2009 positions held; seven PDFs and 1131 road supplement positions staged for publication and canonical SQL (81149 document positions total). Original statistical evidence archive verified on Git. Owner R2 pending; no S09 increment.

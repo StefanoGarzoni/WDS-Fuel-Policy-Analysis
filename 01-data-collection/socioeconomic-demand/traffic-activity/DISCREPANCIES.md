@@ -22,3 +22,5 @@
 - TA-A04: 260 printed road percentage cells from 8 tables of 4 MIT reports; 85 candidate comparison keys, 17 discordant across editions. Source variants preserved, no automatic revision selection or level reconstruction. [Review](../S05_MIT_ROAD_SUMMARY_20261206.md).
 
 - TA-A05: [road supplement](../S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): 573 equal cross-edition CNIT keys, 645 distinct keys; preserve original publications without summing. Five reported total/component differences of one unit of printed scale retained; eight MIT table 3.1 unit-conflict positions excluded from analytical use; 16 stock/share context positions not imported as duplicate ACI facts. Local selected normalization PASS; canonical SQL and overall audit pending.
+
+[Road rights disposition R2](../CAT4_ROAD_RIGHTS_R2_20261207.md): two CNIT historical PDFs and 326 pre-2009 positions held; seven PDFs and 1131 road supplement positions staged for publication and canonical SQL (81149 document positions total). Original statistical evidence archive verified on Git. Owner R2 pending; no S09 increment.
