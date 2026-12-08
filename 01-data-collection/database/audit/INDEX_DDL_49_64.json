@@ -1,0 +1,101 @@
+{
+  "reviewed_commit": "cd508b52ba4146c113e04033a0a313e3f70391c0",
+  "rows": [
+    {
+      "migration": "049_policy_events.sql",
+      "blob": "7c164b1e08b2f99d9df9518fac6cbf61c6c4baf1",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "050_incentive_grant_terms.sql",
+      "blob": "c9d598115d9953e282e416df0b468a61d796b7ee",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "051_incentive_views.sql",
+      "blob": "c99145ad3dd250d78ec7f7e24d96a57966116366",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "052_incentive_utilization.sql",
+      "blob": "09fe4b204b937e5e5f9fa0f43ce701d4e0ba51cf",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "053_vehicle_regulation_obligations.sql",
+      "blob": "1b7a5cd2c5806fa34aa80b3e9a446b93fb25da47",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "054_access_restrictions.sql",
+      "blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "055_charging_obligations.sql",
+      "blob": "b77e7e85426e4be47899a5890ae774793ee3e5ec",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "056_electricity_complementary.sql",
+      "blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "057_electricity_complementary_views.sql",
+      "blob": "583cff4dbe2aaf2aa4c661bdc0fd59b9e395cafc",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "058_policy_benefits.sql",
+      "blob": "09ad8c5868d86523957a168d74baf4791bbd4b4e",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "059_incentive_application_windows.sql",
+      "blob": "372d9604478cb78db851e4ef05955973a1a55b09",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "060_policy_benefits_validity_basis.sql",
+      "blob": "f696dd086c39b0d878fd1b68cdec6f688fa3569e",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "061_fleet_co2_targets.sql",
+      "blob": "a40a699258b695e73e44ad0a324ff02da00f6d54",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "062_aci_turnover.sql",
+      "blob": "0557b743bb06f0b5eb5f386803dda8dc174f6366",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "063_aci_turnover_views.sql",
+      "blob": "2d0e1d4a21008115fb847b1a0542521dc374a748",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "064_eurostat_regional_transport.sql",
+      "blob": "2aa1e31999dd915f23f7fee2a97318acfaad4c41",
+      "events": [],
+      "suspicious": []
+    }
+  ]
+}

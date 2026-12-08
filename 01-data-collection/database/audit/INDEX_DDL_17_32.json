@@ -1,0 +1,130 @@
+{
+  "reviewed_commit": "cd508b52ba4146c113e04033a0a313e3f70391c0",
+  "rows": [
+    {
+      "migration": "017_eurostat_oil_supply.sql",
+      "blob": "0b364de24c46b6855ba9682cbaa0f172f7624325",
+      "events": [
+        {
+          "line": 40,
+          "statement": "CREATE INDEX IX_wds_oil_supply_nz_geo_month ON wds.oil_supply_nonzero(geo_code,period_start,dataset_code,product_code) INCLUDE(quantity_thousand_tonnes,stock_flow_code,partner_code)"
+        },
+        {
+          "line": 79,
+          "statement": "CREATE INDEX IX_wds_oil_supply_zero_geo_month ON wds.oil_supply_zero_runs(geo_code,dataset_code,first_period,last_period) INCLUDE(number_of_months,product_code,stock_flow_code,partner_code)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "018_eurostat_oil_supply_view.sql",
+      "blob": "5fd75593be453b12e168fbb59a586507b95cf727",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "019_mimit_current_daily_join_view.sql",
+      "blob": "9221af61e04757409e994031e0bd72bd046015fe",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "020_eia_opec_crude_production.sql",
+      "blob": "2d1dc36e4366ff6fc52e063a48c25560bae5fed6",
+      "events": [
+        {
+          "line": 63,
+          "statement": "CREATE INDEX IX_oil_production_geo_time ON wds.oil_production(geo_code,frequency,period_start) INCLUDE(quantity_thousand_bpd_derived,source_is_numeric,original_value_text)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "021_eia_opec_crude_production_view.sql",
+      "blob": "d73358049c5f189495b7542ded79ab510eacf758",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "022_undata_refinery_capacity.sql",
+      "blob": "d1dd957d817832db4bf2088a463de75da3d2e7bc",
+      "events": [
+        {
+          "line": 45,
+          "statement": "CREATE INDEX IX_wds_refinery_capacity_time ON wds.refinery_capacity([year],country_or_area_original) INCLUDE(capacity_thousand_metric_tonnes_derived,estimated_source_flag)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "023_undata_refinery_capacity_view.sql",
+      "blob": "e00dbda1ceaf52a948d1204b586f3d5bfc3e6488",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "024_mimit_registry_original_manager_unbounded.sql",
+      "blob": "331a35deabb41d063d90a071374226ff5208264d",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "025_mimit_price_original_fuel_binary_key.sql",
+      "blob": "c5d17f191a2a5ca4bd6e2308c4764d061c820b63",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "026_reported_fuel_market_observations.sql",
+      "blob": "7257bcc9b8b3be4078945dab7c437a110b87a62e",
+      "events": [
+        {
+          "line": 39,
+          "statement": "CREATE INDEX IX_wds_reported_fuel_series ON wds.reported_fuel_market_observations (source_id,series,product,period_start,period_end,unit)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "027_reported_fuel_market_views.sql",
+      "blob": "0b6bca89d403bd0671240b77b6dc11c4abbfc34d",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "028_reported_fuel_market_recovery.sql",
+      "blob": "c26b58d7f81b30b0e8177719b8c4314618729d26",
+      "events": [
+        {
+          "line": 41,
+          "statement": "CREATE INDEX IX_wds_recovery_series ON wds.reported_fuel_market_recovery_observations(source_id,series,product,period_start,period_end,unit)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "029_reported_fuel_market_recovery_views.sql",
+      "blob": "e10e6cafcb50d02de90f28a0a84acd0ff5d446c0",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "030_electricity_prices.sql",
+      "blob": "f1c9c0d8c249abaad066e0871ed479e55f0b90b0",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "031_electricity_prices_view.sql",
+      "blob": "dd0bc178730e9826a729cf1a80ec615c73474eb0",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "032_ev_registrations.sql",
+      "blob": "b3a0cba47a1a90cf921cecd02381150b60797f71",
+      "events": [],
+      "suspicious": []
+    }
+  ]
+}

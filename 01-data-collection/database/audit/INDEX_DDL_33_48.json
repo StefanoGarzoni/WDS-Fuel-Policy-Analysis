@@ -1,0 +1,101 @@
+{
+  "reviewed_commit": "cd508b52ba4146c113e04033a0a313e3f70391c0",
+  "rows": [
+    {
+      "migration": "033_ev_fleet_impact.sql",
+      "blob": "9614490da15d0650e30a0b58cc9b0be93741aca1",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "034_ev_registrations_view.sql",
+      "blob": "f8fbf4e5b462a426c513ef2ccf8e5a5dda76f411",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "035_unrae_registration_observations.sql",
+      "blob": "b70b20b25924f6cdcbb5e0b22cb0a4d7495480d4",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "036_unrae_registration_views.sql",
+      "blob": "748d347f1a0307dd8c28d1983dbde28e173f68d9",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "037_aci_vehicle_fleet.sql",
+      "blob": "4669848436baf0cd639b709cc78681bb3e187dd0",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "038_aci_vehicle_fleet_views.sql",
+      "blob": "3226d7fa85896292a360d85585dc4604c875452d",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "039_charging_infrastructure.sql",
+      "blob": "2d7d02d9bd70e6f55b3c4b9f6c73c2ae724315e1",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "040_charging_infrastructure_views.sql",
+      "blob": "24bcb444987360fbe650d1663be447705d4e886e",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "041_motus_workbook_native.sql",
+      "blob": "d02256bb57c43026022c85c7817880dbbdfe01df",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "042_eurostat_charging.sql",
+      "blob": "832372d31ae420b9c78fac8fb1747ff4e3a5f648",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "043_iea_ev_observations.sql",
+      "blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "044_mimit_charging.sql",
+      "blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "045_iea_affordability.sql",
+      "blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "046_eafo_companion_precision.sql",
+      "blob": "6b3f73ba736086cca307def66194592004a553a8",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "047_unrae_european_market_observations.sql",
+      "blob": "0acd6d04b0f9a4607cc1e51cccf820112e36f76d",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "048_incentive_programs.sql",
+      "blob": "45d7e11747e143d33230a7bd76896405eb9a9d79",
+      "events": [],
+      "suspicious": []
+    }
+  ]
+}

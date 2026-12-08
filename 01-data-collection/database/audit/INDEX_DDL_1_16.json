@@ -1,0 +1,139 @@
+{
+  "reviewed_commit": "cd508b52ba4146c113e04033a0a313e3f70391c0",
+  "rows": [
+    {
+      "migration": "001_provenance.sql",
+      "blob": "0920446f1e0674812a7310d8033e1db436c5d79a",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "002_fuel_prices.sql",
+      "blob": "2b025ba5fc153c8b572bfd36036023ff4a3f424a",
+      "events": [
+        {
+          "line": 41,
+          "statement": "CREATE INDEX IX_wds_fuel_prices_country_period ON wds.fuel_prices (country_code, period_start, frequency, fuel_type)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "003_mase_source_seed.sql",
+      "blob": "213981d5912dee3087de190fdce3d29f55fffe2e",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "004_monthly_view.sql",
+      "blob": "b215f9515c7c18b05b483338210e1d1be27c069f",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "005_weekly_source_report_date.sql",
+      "blob": "4a9fb33c531b8decf08e752e9c30ad5743c982d9",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "006_weekly_view.sql",
+      "blob": "f1f2a52446228baab34b520eef004c9d2fb6bb54",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "007_station_fuel_prices.sql",
+      "blob": "e0c8e5039d034c10d9503988c6fcc879ad4b6c2e",
+      "events": [
+        {
+          "line": 31,
+          "statement": "CREATE INDEX IX_wds_station_price_date_fuel ON wds.station_fuel_prices (snapshot_date, fuel_type, is_self) INCLUDE (price_eur_per_unit, station_id, source_id)"
+        },
+        {
+          "line": 34,
+          "statement": "CREATE INDEX IX_wds_station_price_station_date ON wds.station_fuel_prices (station_id, snapshot_date)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "008_station_registry_snapshots.sql",
+      "blob": "1d39585ac5b60a83cf9a34681c04bd4af668550e",
+      "events": [
+        {
+          "line": 50,
+          "statement": "CREATE INDEX IX_wds_station_registry_station_date ON wds.station_registry_snapshots (station_id, snapshot_date) INCLUDE (source_brand, source_municipality, source_province, latitude, longitude)"
+        },
+        {
+          "line": 53,
+          "statement": "CREATE INDEX IX_wds_station_registry_province_date ON wds.station_registry_snapshots (source_province, snapshot_date, station_id)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "009_station_price_registry_view.sql",
+      "blob": "f37ad17c3575867c23440cc3dc19b4d091c21b2e",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "010_exchange_rates.sql",
+      "blob": "0c4ae27b9b0e06a3433522af325ec53a9e1e4fd7",
+      "events": [
+        {
+          "line": 25,
+          "statement": "CREATE INDEX IX_wds_exchange_rates_date ON wds.exchange_rates (quote_date) INCLUDE (usd_per_eur, eur_per_usd, source_id)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "011_exchange_rates_monthly_view.sql",
+      "blob": "183816fc0a1c81ff3c46e532a32e5702655f13db",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "012_oil_market_prices.sql",
+      "blob": "85c993bc386df5a818716511411a046b4028f785",
+      "events": [
+        {
+          "line": 23,
+          "statement": "CREATE INDEX IX_wds_oil_market_date ON wds.oil_market_prices (observation_date, commodity_code, source_id) INCLUDE (price_per_unit, quote_currency, quote_unit)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "013_brent_fx_daily_view.sql",
+      "blob": "e43280df4bf6c21e6083a44f9d8b4269edb0df53",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "014_brent_monthly_view.sql",
+      "blob": "3e5d790fa86b09b57ba674f9624ae6201ba7652a",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "015_eu_oil_bulletin_prices.sql",
+      "blob": "5396542cf10317ae897f83537a84663530d42663",
+      "events": [
+        {
+          "line": 39,
+          "statement": "CREATE INDEX IX_wds_eu_oil_country_week ON wds.eu_oil_bulletin_prices (geography_code,period_start,product_code,tax_status) INCLUDE (price_per_original_unit,source_snapshot_sha256)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "016_eu_oil_bulletin_road_fuels_view.sql",
+      "blob": "137992b9cbc85ad713d3594dbf469544f85b8834",
+      "events": [],
+      "suspicious": []
+    }
+  ]
+}

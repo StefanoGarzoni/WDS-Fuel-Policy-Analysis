@@ -1,0 +1,130 @@
+{
+  "reviewed_commit": "cd508b52ba4146c113e04033a0a313e3f70391c0",
+  "rows": [
+    {
+      "migration": "065_iea_trend_supplement.sql",
+      "blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "066_iea_affordability_supplement.sql",
+      "blob": "a70cc474ad66ef334d48458f05be4f6e6d044686",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "067_unrae_november_native_tokens.sql",
+      "blob": "3f6ecbdd9c9f7c5e67782781ae2ef8d3eef9c498",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "068_incentive_utilization_reported.sql",
+      "blob": "e15048d3bb31e78f6bb48e2649d027115be833db",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "069_fuel_excise_rates.sql",
+      "blob": "895d7a0b4e76ddd47dd6e06ee4764af939233d61",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "070_sanction_energy_provisions.sql",
+      "blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83",
+      "events": [
+        {
+          "line": 51,
+          "statement": "CREATE UNIQUE INDEX UX_sanction_act_regimes_principal ON wds.sanction_act_regimes (source_id, source_snapshot_sha256, event_code) WHERE is_principal = 1"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "071_news_events.sql",
+      "blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b",
+      "events": [
+        {
+          "line": 109,
+          "statement": "CREATE UNIQUE INDEX UX_news_event_relevance_adopted ON wds.news_event_relevance (source_id, source_snapshot_sha256, item_url) WHERE is_adopted_rule = 1"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "072_official_press_monthly_view.sql",
+      "blob": "150a27f6e988a90ee1e913d882d95ad6c9aec0aa",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "073_market_events.sql",
+      "blob": "192a719ffa76a3a6896905d2893c021a883d322a",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "074_opec_decisions_analysis_views.sql",
+      "blob": "3acf05180807c26f57d04d7bc6a7ff468f521694",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "075_opec_target_views_v2.sql",
+      "blob": "d726690e8e422ea3db6a5f673debaa3b8cbf1168",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "076_sanction_provisions_by_reference.sql",
+      "blob": "3daa97ffab41c27fd1e9136d813d6fb580db01a8",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "077_policy_timeline_monthly_view_act_key.sql",
+      "blob": "f7b3eb97a2ccb9af5a1b00e0e7a33ddeeadceaef",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "078_fuel_demand.sql",
+      "blob": "2b175b3a12018bf3ed20592a594262e327a6dde7",
+      "events": [
+        {
+          "line": 69,
+          "statement": "CREATE UNIQUE INDEX UX_wds_fuel_demand_evidence_matrix ON wds.fuel_demand_evidence(source_id,snapshot_sha256,locator_kind,sheet_index,row_no,column_no) WHERE page IS NULL"
+        },
+        {
+          "line": 70,
+          "statement": "CREATE UNIQUE INDEX UX_wds_fuel_demand_evidence_pdf ON wds.fuel_demand_evidence(source_id,snapshot_sha256,page,bbox) WHERE page IS NOT NULL"
+        },
+        {
+          "line": 71,
+          "statement": "CREATE INDEX IX_wds_fuel_demand_evidence_fact ON wds.fuel_demand_evidence(source_id,fact_value_id) INCLUDE(revision,quality_flag)"
+        }
+      ],
+      "suspicious": []
+    },
+    {
+      "migration": "079_cat4_document_native.sql",
+      "blob": "049cace58e62bd6cb37e20b8184f024788b63c56",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "080_cat4_native_scopes.sql",
+      "blob": "fe040f6913d4153bcce92de06b23d09891ba592f",
+      "events": [],
+      "suspicious": []
+    },
+    {
+      "migration": "081_cat4_oil_revision_overlay.sql",
+      "blob": "fae7f2c574f89515c47c94d685747b5b055bbe3f",
+      "events": [],
+      "suspicious": []
+    }
+  ]
+}
