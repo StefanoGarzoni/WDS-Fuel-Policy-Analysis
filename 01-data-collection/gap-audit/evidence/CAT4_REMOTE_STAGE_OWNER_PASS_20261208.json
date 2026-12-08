@@ -1,0 +1,653 @@
+{
+  "assets": [
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_CAT4_OPEN_RAW.zip",
+      "sha256": "bbd499405c70428811dc1f4ec72836d6c64cc1e721d5f231f59a164f06fbbad0"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_CAT4_OPEN_STRUCTURED.zip",
+      "sha256": "56501a0bfe98ab01dda8e5d35c509b9369868d0063aae6c82e50a228ee7933c3"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_CAT4_ROAD_RAW.zip",
+      "sha256": "c26fa743e4bcf1d22b04c8c66c52b2307b7b9113904810541faf8df7e0ec8410"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_CAT4_ROAD_STRUCTURED.zip",
+      "sha256": "1e8c776a2eb9a6ed888ded819cca2af6806f432d861f4457fe250e3326d07621"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_CAT4_FINAL_MATERIAL_RAW.zip",
+      "sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip",
+      "sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+      "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip",
+      "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+      "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059"
+    },
+    {
+      "mode": "CACHE_EXACT",
+      "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+      "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996"
+    },
+    {
+      "mode": "CACHE_EXACT",
+      "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+      "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d"
+    },
+    {
+      "mode": "FRESH_DOWNLOAD",
+      "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+      "sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a"
+    }
+  ],
+  "canonical_files": {
+    "document_cells.jsonl": {
+      "bytes": 105751220,
+      "sha256": "3bf468698c885f7277a01271e0d70ddbdbfc38f7664ec87975d61bd69a1d4ce6"
+    },
+    "document_objects.json": {
+      "bytes": 25478,
+      "sha256": "d2b66234c92f4af1fcddcf2794060627ef415df1741b666e1bcb4a0199ced4f2"
+    },
+    "document_snapshots.json": {
+      "bytes": 10144,
+      "sha256": "8a01d5b6786202127657382dac80dcdd2076341f9a492882827b1c89e6b80074"
+    },
+    "oil_pairs.json": {
+      "bytes": 666,
+      "sha256": "66bdd62234c46333022064dd9d5f14bdac94fd5c31b2111fc41407f8bec2a072"
+    },
+    "oil_revisions.jsonl": {
+      "bytes": 156131450,
+      "sha256": "046f2e976e12f5325eab2ac141b4731370fdbc4a4c53336cd69a01da161f2ecd"
+    },
+    "oil_snapshots.json": {
+      "bytes": 1188,
+      "sha256": "556fe7188a8673434c3750488c9c24ad3b06efc06603d13b814320e5777d778b"
+    }
+  },
+  "documents": {
+    "baseline": 81149,
+    "baseline_fingerprint": "6c27fc4b8ed60a3b550ff9e1986b96977da167d6ee82bb9f14ca7c13113e9865",
+    "final_fingerprint": "123f7818015c3e50712229d3f8e237bb71e68ed817261138016ad52cc3744f8d",
+    "material_delta": 2702,
+    "mileage": 4753,
+    "mileage_fingerprint": "a7d2be1238fabf1cedd58c7f1cfbac269caad3426dfb9e86e7bee4d7b005e005",
+    "objects": 86,
+    "snapshots": 28,
+    "total": 88604
+  },
+  "input_commit": "65b50dfd0b12db803dc77294da84fa7fb5e887c4",
+  "limits": "MASE four input assets pinned and staged, separate deterministic R5–R9 assembly not executed. No integrated SQL or full raw-native renormalization.",
+  "native": [
+    {
+      "code": "nama_10r_2hhinc",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\nama_10r_2hhinc.jsonl.gz",
+      "pin": "e1166ad817b1a4eed89d6be0ee21293d5568970b170340d9c1972d13feb74738",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "2ee8ab19ccd919b39c9f35fa759838bb9b42dc192db1c945ed994bad7823f152",
+          "DATA"
+        ],
+        [
+          "943453e93ac3653b8637e486b2c3d981a4ffdea383cb55631b552f009e5081d6",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME"
+    },
+    {
+      "code": "prc_hicp_manr",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\prc_hicp_manr.jsonl.gz",
+      "pin": "d7c01072d3b228b2396d9c0543dce1098c0b6fc07702be8197dd78e6fd29b3a2",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "4db73b4df63c0c8273de6f0a020bc98c2405a2d1e99ceec1cef02317664b3c76",
+          "METADATA"
+        ],
+        [
+          "a4f410418b5a8479098d4c13fd00147a85bd7148a32d79f45e08ad320e93c054",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__INFLATION_HICP"
+    },
+    {
+      "code": "prc_hicp_midx",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\prc_hicp_midx.jsonl.gz",
+      "pin": "04f2d8be2f6b403667c4ba7bcffd3e7728b2150e7cb1ec0f085fb2593a1e0d9d",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "65d88b104d6c1d70f7479e874eb165d78b7f85f5679597915c5f4a43cb6c7b43",
+          "METADATA"
+        ],
+        [
+          "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__INFLATION_HICP"
+    },
+    {
+      "code": "prc_hicp_minr",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\prc_hicp_minr.jsonl.gz",
+      "pin": "48ae5ce448d21f3d398b779de7ff6881126f7be378fdf0b9dbe486f9f353cfa0",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "56a4c38a6ad015cd64f96a1a60c049707ee1aa2490453450e45df21898652790",
+          "METADATA"
+        ],
+        [
+          "790ca8ce05013b1ac6889e17c3b4a45034201e5c54e7bfaa4a3362c187b2baff",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__INFLATION_HICP"
+    },
+    {
+      "code": "prc_hicp_mmor",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\prc_hicp_mmor.jsonl.gz",
+      "pin": "76e8b4a732590323d18b177b1a63c7161a8f1d83cf810e102a1bac7b042779a9",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "8e1dd450eb1b84b74e80e773d85e870467218e9f16b6b91ff35bc090d8ed097e",
+          "METADATA"
+        ],
+        [
+          "ff2318e891f9834c5275d5e9e13bc4a5ee07aed6aabbb37f7eded8ec3a92453f",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__INFLATION_HICP"
+    },
+    {
+      "code": "prc_hicp_mv12r",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\prc_hicp_mv12r.jsonl.gz",
+      "pin": "4c2d868879f83b55d443ad41ca11e36af3286c1b6c30e5ecb604db9f35dfb7d6",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "663a15abe66bde2421956d6bb3d846a0816d6987daa670de52c0c7a928a43167",
+          "METADATA"
+        ],
+        [
+          "ee6844626a32cb20a78f5824b5fe9ebe8fd75ac78d920e15de8c71eab54f0eb5",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__INFLATION_HICP"
+    },
+    {
+      "code": "road_go_ta_tott",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\road_go_ta_tott.jsonl.gz",
+      "pin": "eb5d25f5146dd649d6632e3460cb944438d80891d1c9d376eeed0c77e86a2250",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "06654e42a85f90f16231e8d22a3e8cd9d62785fc1ef675d43218b3c00a3642a9",
+          "METADATA"
+        ],
+        [
+          "2ea7e781a6702ce2e173c81ad4dfcb475c9577a0a763ab9248d22ebfe01636a7",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY"
+    },
+    {
+      "code": "road_go_tq_tott",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\road_go_tq_tott.jsonl.gz",
+      "pin": "ade3b44067192b82e6eb65b10d1510da56b4e86f503108b352fd8fe0e9c507f8",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "56116b222e0f0d754f56cc39ad65df5b04ad1863a0d3e497a88669593df60b2e",
+          "METADATA"
+        ],
+        [
+          "facb4e072105f7d83ec46ec0b5d6a40aebbb104ba7907a5dca2dc332a348da90",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY"
+    },
+    {
+      "code": "tour_occ_arm",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\tour_occ_arm.jsonl.gz",
+      "pin": "3156760b1d1f15f78c7f43d5b380e451bbbee6ab6675776fc0f9c4430cfb8b57",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "3129caaef84e3393f3463dcf0dc9042295a2108256d959dd151ab05949c043fb",
+          "DATA"
+        ],
+        [
+          "70ff440f2ec6ec16d8af207497fe06470b18522987d30c047e6346eabc71cab7",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+    },
+    {
+      "code": "tour_occ_nim",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\tour_occ_nim.jsonl.gz",
+      "pin": "fe9274953ffa4bd3b5337e6d63f6e2e453334dc18ee07ac7072ef1d2e2647629",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "71c256a8834536ba8da73512d0eaf0f60680bcbb1289ec681a6d47326824592a",
+          "DATA"
+        ],
+        [
+          "9ace662242792d71885f9f93542bc33a3ca0fe4ab70237b1cee34bafaf0221a3",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+    },
+    {
+      "code": "tour_occ_nin2m",
+      "path": "native-euro\\eurostat-native-3ff2a8e779a3\\tour_occ_nin2m.jsonl.gz",
+      "pin": "9915e581d49ba9337a4db7e97cec591c6d26b2cc7dae0f0edda294b3342aba2d",
+      "provider": "Eurostat",
+      "refs": [
+        [
+          "b44ab795aa6eee28da48ba8c882a408d85331ef0803269c84bfd962ed0565588",
+          "DATA"
+        ],
+        [
+          "be95cbcebf71faa6b417077dbdb7617c4a2f33483bb94e88374a61f1bbfb22ee",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+    },
+    {
+      "code": "activity_rate_monthly",
+      "path": "native-istat\\istat-native-90b269b5695e\\activity_rate_monthly.jsonl.gz",
+      "pin": "7007b0d487c27155f6cd5d7f0ae372a0a0a4f42c455b90e0b1db8f539ecd28cc",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "075dccffd0d59dcfea16dc76102cfed897bd876c363a1b0ace707acac7d52fdf",
+          "DATA"
+        ],
+        [
+          "7a5f5d687183f4c6f01135c4ed3402b15a03b5ccbd7c8c326993fbb98300850c",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "employed_monthly",
+      "path": "native-istat\\istat-native-90b269b5695e\\employed_monthly.jsonl.gz",
+      "pin": "5e80f0efbea59ccbe769e21c13eec0b96c1edc3d6d500acf1534f52df92c57f4",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "47faa4137a7780a7dfa4680f61dc6ac782051f080de0be281adc3f12c344e45a",
+          "METADATA"
+        ],
+        [
+          "e90aa2f556a4d5146aaf749f7d97d5a1d5887fb29840a3ab2fd01b8969d84ca5",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "employment_rate_monthly",
+      "path": "native-istat\\istat-native-90b269b5695e\\employment_rate_monthly.jsonl.gz",
+      "pin": "e3e394de8e7561090a8e9035d0ace0fde5a249edb349a87d43bee1a7856e8779",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "25003d10e84bda85650794dd43026f975467a70aef8d973eaccb3b4703b0e4be",
+          "DATA"
+        ],
+        [
+          "9b3c41c7fcb6753456476a242eaa9a47570c7c8805a89f91eede83d54f0516d6",
+          "METADATA"
+        ],
+        [
+          "af6da5a2e67d569a8addba2ee85ef4993463d42e32a75b8aebbf6c19a62d4b8e",
+          "DATA"
+        ],
+        [
+          "b6e4dd6d6d929f1ed207ff22b018702ac2401c8b9fcdded2d70e8dd172b3fc64",
+          "DATA"
+        ],
+        [
+          "c0e2190d6192579d9127b8544c3c6d31848f9c80fbefd988a44ee665f5f91aeb",
+          "DATA"
+        ],
+        [
+          "d8a07e7cb122d1656c7170156656ca3efd671605a764e7a376666bbdcaf4296b",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "employment_rate_regional",
+      "path": "native-istat\\istat-native-90b269b5695e\\employment_rate_regional.jsonl.gz",
+      "pin": "493a3c6664bce0b0c923ab5b355ec47e05d22dcfcc088a7c981180f9b7afec77",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "0ae8b24e8e96e0b9085576e437c49cb26f6f0c995bde1256b47f5a69ee8c2ed8",
+          "METADATA"
+        ],
+        [
+          "e5c14541a06b4108ab3e053f128ecd5260c333eaf526dee486856d90db34b0bd",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "gdp_quarterly",
+      "path": "native-istat\\istat-native-90b269b5695e\\gdp_quarterly.jsonl.gz",
+      "pin": "973060684c71dae12835dcb522f8bb95db9a431fb5b420e78f3e9dfbb42aafc5",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "7a0f3dd86075f66f2b61c91d7cf93a5c0852663980079b01ad0e4a36c26fe9f3",
+          "DATA"
+        ],
+        [
+          "8b17edfc29800740d3f170ad4ff0dd7d2c94b6cb210a5a6273664cdb1cd3497d",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "gdp_territorial",
+      "path": "native-istat\\istat-native-90b269b5695e\\gdp_territorial.jsonl.gz",
+      "pin": "04eaa988cd39779d028c6e0d6b1a7def9666c1d5fb6929181c6e5a28ba39585a",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "806c898caba17621ca151e69d792b40e028e0f7d9978a89967f772c3406110dc",
+          "DATA"
+        ],
+        [
+          "91b61e93705acea23b8659e39b9a2ab2650880d5d892e1ac8c35adb7f36cdc76",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "industrial_2005",
+      "path": "native-istat\\istat-native-90b269b5695e\\industrial_2005.jsonl.gz",
+      "pin": "4151cde39d68f3a9b09e32d8eae9abea2da6f0b7eec2ecf0ef9a4f16b80b52a5",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "081f91e2987601dc75f64ffb5b838eed0b63677ee2cfaf1445f46bce5dafe4ad",
+          "DATA"
+        ],
+        [
+          "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "industrial_2010",
+      "path": "native-istat\\istat-native-90b269b5695e\\industrial_2010.jsonl.gz",
+      "pin": "25535caf1ebdf392269ef7f361ca1df54120201164ceffd025a54a0aaf0cd476",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "7969afa42132cc8dac080f7aa06f2e494ac3df8d80a3d299c36a966552c72c59",
+          "DATA"
+        ],
+        [
+          "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "industrial_2015",
+      "path": "native-istat\\istat-native-90b269b5695e\\industrial_2015.jsonl.gz",
+      "pin": "89fbbfd8a9bb0befe50712af658c0c7800256aa0479987792ef7fdcf7c6d9b53",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "a9e7df9ed4d7a4ed7ad9f4126bbc9b0a73b4e135c779d2cfe7ed54f86fd4a14a",
+          "DATA"
+        ],
+        [
+          "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "industrial_2021",
+      "path": "native-istat\\istat-native-90b269b5695e\\industrial_2021.jsonl.gz",
+      "pin": "249aa0fc86bf398e072fff1ef81c196f33b7adf1b33c6fa900e80487d6736802",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "dc4895aff5adc39919c1078f30d05bc8ad6175c6330030e0aee345fead22812e",
+          "DATA"
+        ],
+        [
+          "ff4859aad4c416e7cc4d62a92b799b3054fc0283b5c78f97e331dd3bb5fa6a0e",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "labour_force_historical",
+      "path": "native-istat\\istat-native-90b269b5695e\\labour_force_historical.jsonl.gz",
+      "pin": "b02e8770b3e54a3205883d386641ac7486d7c1b89ce8d59ef2d8336908d5ffac",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "cd74ca7dbcb015b53cd5e59129068bbce2683f2dfbb266c86049e7459d390dea",
+          "METADATA"
+        ],
+        [
+          "e7ca791e8b6e5f188056a6ad311e36faf19f71273d2efc592702a95ad4f2b768",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "national_accounts_employment_quarterly",
+      "path": "native-istat\\istat-native-90b269b5695e\\national_accounts_employment_quarterly.jsonl.gz",
+      "pin": "3ed6f2fc00f9b2c3697900e9078b0e8c6ad9e12de9fbcab3773ddcd404937127",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "1bfaf07820d3fd03f750518b66e03f93aa51f96b5828e9ee1613f51deb453de0",
+          "METADATA"
+        ],
+        [
+          "c480fdb13f9193fad614e5f7e14d44bcad8e9cb98359a62644cf10d25b2bff4b",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "production_value_added_annual",
+      "path": "native-istat\\istat-native-90b269b5695e\\production_value_added_annual.jsonl.gz",
+      "pin": "efe7bae0dd6220585f48ce00a74c49321a2f87fe2383ed9354be081847e476d6",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "2ed7f78d87df6da700cabd3cf75638d17b6ae7326b6ae457e2d97d2f4cd66a47",
+          "DATA"
+        ],
+        [
+          "a0750349dd589bec4ba4f58c348c369e167864d3e5d2db61ce2418c393d93d3b",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "resources_uses_quarterly",
+      "path": "native-istat\\istat-native-90b269b5695e\\resources_uses_quarterly.jsonl.gz",
+      "pin": "de80374f24bf757fe7c55dfd0f722c62a7b1f4c06f50595cbe4f508222cdea4e",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "29de6f08707abe82402f670139e7bb876610f90434084555b721eb4ebb55a5e8",
+          "DATA"
+        ],
+        [
+          "ef56576e8abcb59c49bab5dcf7ca556342751e5a35e9e1ec0fc42a069ed8c99e",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "tourism",
+      "path": "native-istat\\istat-native-90b269b5695e\\tourism.jsonl.gz",
+      "pin": "c5455e2827aea01ce42aa62b07e5ccf957eb2203da738b2d62db67185825035a",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "0cd00d5aff64c79a83f649bb2497aa872c9d3017fa76edc90ed1052f248e41ad",
+          "DATA"
+        ],
+        [
+          "378a82980f8831b17288761c002e1eb6f0ae3e6be572acdac3b400990c66a44f",
+          "DATA"
+        ],
+        [
+          "4985a352121cd74b7c00caa8b2af6d7a5e8c81558114d0506f247b937aeefcdf",
+          "METADATA"
+        ],
+        [
+          "6a68423f678ebfdfde749ec7b7eb31dcce5bab41af0ac6ca8408ce8e138030f1",
+          "DATA"
+        ],
+        [
+          "b1d430824e8cc834837f48d43885446e155f2adba41923673d8660b59804ccad",
+          "DATA"
+        ],
+        [
+          "f4e2e0f0df9d1f4bcf5a62403907c6a72cedf0f21a9267755c7930035cee755b",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+    },
+    {
+      "code": "unemployed_monthly",
+      "path": "native-istat\\istat-native-90b269b5695e\\unemployed_monthly.jsonl.gz",
+      "pin": "1aa741a43a26eca4d4d2f545c8236b85daa2bb5c1aeb1ab56476af12690eb5fc",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "251678af2cca9671b00fee85988c13551da4cca53d0f0dbcf123a2aaa701cebd",
+          "METADATA"
+        ],
+        [
+          "ebe4a99e2891af52f70a27c6811cedbbbd5ecafe93b7f276f0f42908b1182b5b",
+          "DATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "unemployment_rate_historical",
+      "path": "native-istat\\istat-native-90b269b5695e\\unemployment_rate_historical.jsonl.gz",
+      "pin": "82c0f33bab4b35229ebe6c05f03777df75c6473715e824c1b85bad28ea376069",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "b8fb26e45816f581bf6a411826836b2214c9553621c1fa46046712c6006f98dc",
+          "DATA"
+        ],
+        [
+          "e718eef176c984e2adb3659574bf2049e1dcdd3499acf8637d23d5e98cd743b8",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "unemployment_rate_monthly",
+      "path": "native-istat\\istat-native-90b269b5695e\\unemployment_rate_monthly.jsonl.gz",
+      "pin": "03172d9aa5c429e8271cb49c681c25bbbb5ac87e0b6f9b3cf1e69dcdf887e9b8",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "7a57ec5b19fb5282c2e54080ea03042084032ffaf55e9b2491878e66ced3017f",
+          "DATA"
+        ],
+        [
+          "e8908980442f593f7aaec1dd814b6c5cc07a64def2d6eb3dddcdd6552b9e4ca7",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    },
+    {
+      "code": "value_added_territorial",
+      "path": "native-istat\\istat-native-90b269b5695e\\value_added_territorial.jsonl.gz",
+      "pin": "d7a6fef60f6b6d764911386a2bb9c8bdd9c8d9c9f8a2f40aed8d2126a0498f7f",
+      "provider": "ISTAT",
+      "refs": [
+        [
+          "59c2481dfe0f4d2bbe07ee301dc18cc303ff9ddcbd4a0d563f9d5199bb81935f",
+          "DATA"
+        ],
+        [
+          "9c176d1e5e5eb7812097bdbf1bb3ed84f082f6020bcb739e0428fdd8db5bc9a2",
+          "METADATA"
+        ]
+      ],
+      "source": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS"
+    }
+  ],
+  "oil": {
+    "pairs": 2,
+    "revisions": 151522,
+    "status": "CANDIDATE_NOT_ACTIVATED"
+  },
+  "status": "CAT4_REMOTE_STAGE_PASS_NO_SQL"
+}
