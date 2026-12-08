@@ -107,7 +107,7 @@ def extracts(z,rows):
         d=dict(json.loads(key))
         if d.get('REF_AREA')!='IT':continue
         req(d.get('DATA_TYPE_AGGR')=='B1GQ_B_W2_S1' and d.get('FREQ')=='Q','GDP scope')
-        add(rows,'gdp_quarterly',[key,sa,oa], 'IT','Q',p,raw,'prior_sql_extract:gdp:'+sha(key.encode())+':'+p)
+        add(rows,'gdp_quarterly',key, 'IT','Q',p,raw,'prior_sql_extract:gdp:'+sha(key.encode())+':'+p+':'+sha(js([sa,oa]).encode()))
 
 def price_periods(prices):
     c=collections.Counter()
@@ -156,7 +156,12 @@ def sql(rows,prices):
         actual=sorted(tuple(r) for r in cur.execute(q));want=expected(rows,prices)
         req(actual==want and actual,'SQL period join exact readback')
         req(all(x[2]=='IT' and x[-1]=={'M':1,'Q':3,'A':12}[x[3]] for x in actual),'geography/grain guard')
-        return {'status':'BOUNDED_REAL_S08_PERIOD_JOIN_PASS','server_version':version,'control_rows':len(rows),'price_rows':len(prices),'joined_rows':len(actual),'joined_by_scope':dict(collections.Counter(x[0] for x in actual)),'exact_join_sha256':sha(js(actual).encode()),'rule':'Retrospective national IT same-grain period association only. Annual/quarter price month coverage, not monthly broadcast or average. No release-time inference, regional mapping, provider sum, vintage splice or permanent load.'}
+        monthly=sorted(tuple(r) for r in cur.execute("SELECT c.scope,c.series,c.period,c.token,p.fuel,p.price FROM #controls c JOIN #price p ON c.period=p.month WHERE c.geo='IT' AND c.grain='M'"))
+        pm={(m,f):Decimal(v) for m,f,v in prices}
+        want_month=sorted((r[0],r[1],r[4],r[5],r[7],pm[r[4],r[7]]) for r in want if r[3]=='M')
+        req(monthly==want_month and monthly,'exact monthly price value join')
+        req({r[0] for r in actual}=={r[0] for r in rows},'unmatched entire analytical scope')
+        return {'monthly_price_value_pairs':len(monthly),'monthly_price_value_sha256':sha(js([list(r[:-1])+[str(r[-1])] for r in monthly]).encode()),'status':'BOUNDED_REAL_S08_PERIOD_JOIN_PASS','server_version':version,'control_rows':len(rows),'price_rows':len(prices),'joined_rows':len(actual),'joined_by_scope':dict(collections.Counter(x[0] for x in actual)),'exact_join_sha256':sha(js(actual).encode()),'rule':'Retrospective national IT same-grain period association only. Annual/quarter price month coverage, not monthly broadcast or average. No release-time inference, regional mapping, provider sum, vintage splice or permanent load.'}
     finally:
         if conn is not None:conn.close()
         if created:run('docker','rm','-f','-v',name)
@@ -176,6 +181,9 @@ def main(a):
     gates={};error=None
     try:
         latest,native,numbered=[verified(a.downloads,s) for s in (FINAL,NATIVE,NUMBERED)];gates['prior_proofs']='PASS'
+        with zipfile.ZipFile(numbered) as z:
+            t=json.loads(z.read('tourism_join_qa.json'))
+            req(t['status']=='BOUNDED_REAL_S08_TOURISM_PASS' and t['provider_pairs']==1008 and t['price_pairs']==168 and t['months']==84,'prior tourism join')
         with zipfile.ZipFile(latest) as z:
             p=json.loads(z.read('publication_report.json'));s=json.loads(z.read('sql_qa.json'))
             req(s['delta_rows']==2702 and s['delta_visible_candidates']==2351 and not any(s['repeat'].values()),'delta SQL proof')
@@ -191,7 +199,13 @@ def main(a):
         with zipfile.ZipFile(native) as z:extracts(z,rows)
         req(len(rows)==len({(r[0],r[1],r[4]) for r in rows}),'duplicate analytical native key')
         counts=collections.Counter((r[0],r[2],r[3]) for r in rows)
-        write(out/'selected_coverage.json',{'status':'NATIVE_STUDY_COVERAGE_PASS','counts':[{'scope':s,'geo':g,'grain':f,'numeric':n} for (s,g,f),n in sorted(counts.items())],'details':coverage,'rows_sha256':sha(js(sorted(rows)).encode()),'rule':'Missing observations are not filled; regional prefixes are not geographic concordances; all GDP editions and HICP classification/base/rate scopes remain distinct.'})
+        period_sets=collections.defaultdict(set)
+        for scope,series,geo,grain,p,token,loc in rows:period_sets[scope,series,geo,grain].add(p)
+        full={'M':MONTHS,'Q':{f'{y}-Q{q}' for y in range(2019,2026) for q in range(1,5)},'A':{str(y) for y in range(2019,2026)}}
+        gaps=collections.Counter();series_counts=collections.Counter()
+        for (scope,series,geo,grain),ps in period_sets.items():
+            gaps[scope,geo,grain]+=len(full[grain]-ps);series_counts[scope,geo,grain]+=1
+        write(out/'selected_coverage.json',{'prior_tourism_join':t,'series_gaps':[{'scope':s,'geo':g,'grain':f,'nonempty_series':series_counts[s,g,f],'missing_periods_within_nonempty_series':n} for (s,g,f),n in sorted(gaps.items())],'status':'NATIVE_STUDY_COVERAGE_PASS','counts':[{'scope':s,'geo':g,'grain':f,'numeric':n} for (s,g,f),n in sorted(counts.items())],'details':coverage,'rows_sha256':sha(js(sorted(rows)).encode()),'rule':'Missing observations are not filled; regional prefixes are not geographic concordances; all GDP editions and HICP classification/base/rate scopes remain distinct.'})
         gates['coverage']='PASS';print('S08_SELECTED_COVERAGE_PASS',len(rows),flush=True)
         req(shutil.disk_usage(a.downloads).free>=4*GIB,'4 GiB scratch guard')
         report=sql(rows,prices);write(out/'s08_sql_qa.json',report);gates['sql']='PASS';print(report['status'],report['joined_rows'],flush=True)
