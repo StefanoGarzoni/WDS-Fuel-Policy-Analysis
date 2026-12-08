@@ -14,9 +14,10 @@
       "CAT4_STAGE_REQUIRED": 12,
       "HISTORICAL_BACKUP_NOT_LOAD_INPUT": 2,
       "HISTORICAL_EVIDENCE_NOT_REQUIRED_BY_SELECTED_STAGE": 4,
-      "C5_RAW_SOURCE_ARCHIVE": 4,
+      "C5_RAW_SOURCE_ARCHIVE": 3,
       "BLOCK_REQUIRED_INPUT": 122,
-      "REDUNDANT_ACI_DELIVERY_ARCHIVE_NOT_ADDITIONAL_LOAD": 7
+      "REDUNDANT_ACI_DELIVERY_ARCHIVE_NOT_ADDITIONAL_LOAD": 7,
+      "C5_SUPERSEDED_OP002_ARCHIVE_NOT_CERTIFIED_INPUT": 1
     }
   },
   "architecture": [
@@ -2274,7 +2275,7 @@
       "bytes": 16437002,
       "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
       "state": "uploaded",
-      "role": "C5_RAW_SOURCE_ARCHIVE",
+      "role": "C5_SUPERSEDED_OP002_ARCHIVE_NOT_CERTIFIED_INPUT",
       "proof": "Upload digest equals local SHA-256; metadata match; no new byte replay"
     },
     {
@@ -3779,6 +3780,7 @@
     "OPEC raw originals D19 owner local only; deterministic frozen structured SQL generation does not require originals.",
     "MIMIT normalized files reproducible from pinned raw, not all stored; Cat4 stage does not repeat full raw-native or MASE assembly.",
     "Official press 4 archives have upload digest and metadata evidence, no fresh byte readback in this audit.",
-    "Git blob pins identify exact bytes; SHA256 where certified recorded in linked manifests. Not a new SQL or data certification."
+    "Git blob pins identify exact bytes; SHA256 where certified recorded in linked manifests. Not a new SQL or data certification.",
+    "Official press 144724Z is a retained superseded OP-002 archive, not certified source input; no manifest expected for its 593 members."
   ]
 }
