@@ -1,0 +1,1160 @@
+{
+  "status": "CATALOG_ROUTING_RECONCILED_LOADER_AUDIT_PENDING",
+  "reviewed_commit": "a979ea4ce2d2b232eea1c8c48e05739b3c208787",
+  "source_catalog_blob": "9f34fb3a7a08b6d673c0c5e1d33914ab63858730",
+  "counts": {
+    "catalog": 63,
+    "active_datasets": 42,
+    "excluded_datasets": 1,
+    "physical_catalog_ids": 61,
+    "logical_consumer": 1,
+    "excluded": 1
+  },
+  "datasets": [
+    {
+      "category": "fuel-market",
+      "dataset": "mase-monthly-prices",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "MASE_MONTHLY_FUEL_PRICES",
+          "category": "fuel-market",
+          "dataset_slug": "mase-monthly-prices",
+          "sql_target": "wds.fuel_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://sisen.mase.gov.it/dgsaie/prezzi-mensili-carburanti",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_prices"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mase-weekly-prices",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__MASE_WEEKLY_PRICES",
+          "category": "fuel-market",
+          "dataset_slug": "mase-weekly-prices",
+          "sql_target": "wds.fuel_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_prices"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mimit-station-prices",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__MIMIT_STATION_PRICES",
+          "category": "fuel-market",
+          "dataset_slug": "mimit-station-prices",
+          "sql_target": "wds.station_fuel_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.station_fuel_prices"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mimit-daily-prices",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__MIMIT_DAILY_PRICES",
+          "category": "fuel-market",
+          "dataset_slug": "mimit-daily-prices",
+          "sql_target": "wds.station_fuel_prices + wds.station_registry_snapshots",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.station_fuel_prices",
+            "wds.station_registry_snapshots"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "mimit-station-registry",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__MIMIT_STATION_REGISTRY",
+          "category": "fuel-market",
+          "dataset_slug": "mimit-station-registry",
+          "sql_target": "wds.stations + wds.station_registry_snapshots",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.station_registry_snapshots",
+            "wds.stations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "eu-oil-bulletin",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__EU_OIL_BULLETIN",
+          "category": "fuel-market",
+          "dataset_slug": "eu-oil-bulletin",
+          "sql_target": "wds.eu_oil_bulletin_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.eu_oil_bulletin_prices"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "brent-crude",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__BRENT_CRUDE",
+          "category": "fuel-market",
+          "dataset_slug": "brent-crude",
+          "sql_target": "wds.oil_market_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.oil_market_prices"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "ecb-fx",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__ECB_FX",
+          "category": "fuel-market",
+          "dataset_slug": "ecb-fx",
+          "sql_target": "wds.exchange_rates",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.exchange_rates"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "refined-wholesale",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__REFINED_WHOLESALE",
+          "category": "fuel-market",
+          "dataset_slug": "refined-wholesale",
+          "sql_target": "wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations",
+          "design_status": "ddl_defined",
+          "official_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.reported_fuel_market_observations",
+            "wds.reported_fuel_market_recovery_observations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "retail-margins",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__RETAIL_MARGINS",
+          "category": "fuel-market",
+          "dataset_slug": "retail-margins",
+          "sql_target": "wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations",
+          "design_status": "ddl_defined",
+          "official_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.reported_fuel_market_observations",
+            "wds.reported_fuel_market_recovery_observations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "refinery-capacity",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__REFINERY_CAPACITY",
+          "category": "fuel-market",
+          "dataset_slug": "refinery-capacity",
+          "sql_target": "wds.refinery_capacity",
+          "design_status": "ddl_defined",
+          "official_url": "https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.refinery_capacity"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "oil-imports-stocks",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__OIL_IMPORTS_STOCKS",
+          "category": "fuel-market",
+          "dataset_slug": "oil-imports-stocks",
+          "sql_target": "wds.oil_supply_nonzero + wds.oil_supply_zero_runs",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/databrowser/product/view/nrg_stk_oilm",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.oil_supply_nonzero",
+            "wds.oil_supply_zero_runs"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "fuel-market",
+      "dataset": "opec-production",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "FUEL_MARKET__OPEC_PRODUCTION",
+          "category": "fuel-market",
+          "dataset_slug": "opec-production",
+          "sql_target": "wds.oil_production + wds.oil_production_series",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.eia.gov/opendata/bulk/INTL.zip",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.oil_production",
+            "wds.oil_production_series"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "ev-incentives",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+          "category": "policies-and-incentives",
+          "dataset_slug": "ev-incentives",
+          "sql_target": "wds.incentive_programs",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/incentivi/ecobonus-automotive",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.incentive_programs"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "ev-incentives-gap-recovery",
+          "sql_target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.gazzettaufficiale.it/eli/gu/2012/08/11/187/so/171/sg/pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.incentive_grant_terms",
+            "wds.incentive_programs",
+            "wds.policy_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "ecobonus-bookings",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS",
+          "category": "policies-and-incentives",
+          "dataset_slug": "ecobonus-bookings",
+          "sql_target": "wds.incentive_utilization + wds.incentive_utilization_reported",
+          "design_status": "ddl_defined",
+          "official_url": "https://ecobonus.mimit.gov.it/dati-e-numeri",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.incentive_utilization",
+            "wds.incentive_utilization_reported"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "environmental-regulations",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+          "category": "policies-and-incentives",
+          "dataset_slug": "environmental-regulations",
+          "sql_target": "wds.policy_events + wds.vehicle_regulation_obligations",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.normattiva.it/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.policy_events",
+            "wds.vehicle_regulation_obligations"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "environmental-regulations-gap-recovery",
+          "sql_target": "wds.policy_events + wds.vehicle_regulation_obligations",
+          "design_status": "ddl_defined",
+          "official_url": "https://publications.europa.eu/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.policy_events",
+            "wds.vehicle_regulation_obligations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "local-emission-zones",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES",
+          "category": "policies-and-incentives",
+          "dataset_slug": "local-emission-zones",
+          "sql_target": "wds.access_restrictions",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.regione.lombardia.it/ambiente-e-territorio/qualita-dell-aria/misure-permanenti-per-migliorare-la-qualita-dell-aria",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.access_restrictions"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "local-emission-zones-gap-recovery",
+          "sql_target": "wds.access_restrictions + wds.access_restriction_conditions",
+          "design_status": "ddl_defined",
+          "official_url": "https://baranzate-api.municipiumapp.it/s3/501/allegati/ufficio-tecnico/dgr-4843_2025-e-allegati.pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.access_restriction_conditions",
+            "wds.access_restrictions"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "ev-tax-benefits",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+          "category": "policies-and-incentives",
+          "dataset_slug": "ev-tax-benefits",
+          "sql_target": "wds.policy_benefits + wds.policy_events",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1953-02-05;39",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.policy_benefits",
+            "wds.policy_events"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "ev-tax-benefits-gap-recovery",
+          "sql_target": "wds.policy_benefits + wds.policy_events",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.regione.campania.it/normativa/userFile/documents/attachments/1906_36_2020Vigente.pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.policy_benefits",
+            "wds.policy_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "eu-co2-standards",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+          "category": "policies-and-incentives",
+          "dataset_slug": "eu-co2-standards",
+          "sql_target": "wds.policy_events + wds.fleet_co2_targets",
+          "design_status": "ddl_defined",
+          "official_url": "https://eur-lex.europa.eu/eli/reg/2019/631/oj",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fleet_co2_targets",
+            "wds.policy_events"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "eu-co2-standards-gap-recovery",
+          "sql_target": "wds.policy_events + wds.fleet_co2_targets",
+          "design_status": "ddl_defined",
+          "official_url": "https://eur-lex.europa.eu/eli/dec_impl/2023/1623/oj",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fleet_co2_targets",
+            "wds.policy_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "afir-charging-mandates",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+          "category": "policies-and-incentives",
+          "dataset_slug": "afir-charging-mandates",
+          "sql_target": "wds.policy_events + wds.charging_obligations",
+          "design_status": "ddl_defined",
+          "official_url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.charging_obligations",
+            "wds.policy_events"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "afir-charging-mandates-gap-recovery",
+          "sql_target": "wds.policy_events + wds.charging_obligations",
+          "design_status": "ddl_defined",
+          "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1679/oj",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.charging_obligations",
+            "wds.policy_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "policies-and-incentives",
+      "dataset": "charging-grants",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "category": "policies-and-incentives",
+          "dataset_slug": "charging-grants",
+          "sql_target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms + wds.incentive_funding + wds.incentive_application_windows",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/incentivi/bonus-colonnine-domestiche",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.incentive_application_windows",
+            "wds.incentive_funding",
+            "wds.incentive_grant_terms",
+            "wds.incentive_programs",
+            "wds.policy_events"
+          ]
+        },
+        {
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+          "category": "policies-and-incentives",
+          "dataset_slug": "charging-grants-gap-recovery",
+          "sql_target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms + wds.incentive_funding + wds.incentive_application_windows",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.gazzettaufficiale.it/eli/gu/2001/04/05/80/sg/pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.incentive_application_windows",
+            "wds.incentive_funding",
+            "wds.incentive_grant_terms",
+            "wds.incentive_programs",
+            "wds.policy_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "ev-registrations",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__EV_REGISTRATIONS",
+          "category": "electric-mobility",
+          "dataset_slug": "ev-registrations",
+          "sql_target": "wds.ev_registrations + wds.ev_fleet_impact",
+          "design_status": "ddl_defined",
+          "official_url": "https://ember-energy.org/data/monthly-ev-sales-data/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.ev_fleet_impact",
+            "wds.ev_registrations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "italy-registrations",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__ITALY_REGISTRATIONS",
+          "category": "electric-mobility",
+          "dataset_slug": "italy-registrations",
+          "sql_target": "wds.unrae_registration_observations + wds.unrae_report_snapshots + wds.unrae_european_market_observations + wds.unrae_november_native_tokens",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.unrae.it/dati-statistici/immatricolazioni",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.unrae_european_market_observations",
+            "wds.unrae_november_native_tokens",
+            "wds.unrae_registration_observations",
+            "wds.unrae_report_snapshots"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "aci-fleet",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_FLEET",
+          "category": "electric-mobility",
+          "dataset_slug": "aci-fleet",
+          "sql_target": "wds.vehicle_fleet + wds.aci_source_sheets + wds.aci_source_rows + wds.aci_stock_matrix_rows + wds.aci_snapshot_metadata",
+          "design_status": "ddl_defined",
+          "official_url": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.aci_snapshot_metadata",
+            "wds.aci_source_rows",
+            "wds.aci_source_sheets",
+            "wds.aci_stock_matrix_rows",
+            "wds.vehicle_fleet"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON",
+          "category": "electric-mobility",
+          "dataset_slug": "aci-fleet/gap-recovery/istat-tax-paid",
+          "sql_target": "wds.vehicle_fleet",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.istat.it/it/files/2011/03/sommariostatistichestoriche1926-1985_pp201-300.pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.vehicle_fleet"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER",
+          "category": "electric-mobility",
+          "dataset_slug": "aci-turnover",
+          "sql_target": "wds.aci_turnover_source_rows + wds.aci_turnover_observations",
+          "design_status": "ddl_defined",
+          "official_url": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.aci_turnover_observations",
+            "wds.aci_turnover_source_rows"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND",
+          "category": "electric-mobility",
+          "dataset_slug": "aci-turnover-autotrend",
+          "sql_target": "wds.aci_turnover_source_rows + wds.aci_turnover_observations",
+          "design_status": "ddl_defined",
+          "official_url": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/auto-trend/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.aci_turnover_observations",
+            "wds.aci_turnover_source_rows"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "charging-infrastructure",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+          "category": "electric-mobility",
+          "dataset_slug": "charging-infrastructure",
+          "sql_target": "wds.charging_infrastructure + wds.charging_source_documents + wds.eafo_companion_observations",
+          "design_status": "ddl_defined",
+          "official_url": "https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.charging_infrastructure",
+            "wds.charging_source_documents",
+            "wds.eafo_companion_observations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "motus-e-charging",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__MOTUS_E_CHARGING",
+          "category": "electric-mobility",
+          "dataset_slug": "motus-e-charging",
+          "sql_target": "wds.charging_infrastructure + wds.charging_source_documents + wds.motus_workbook_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.charging_infrastructure",
+            "wds.charging_source_documents",
+            "wds.motus_workbook_cells"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "eurostat-charging",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__EUROSTAT_CHARGING",
+          "category": "electric-mobility",
+          "dataset_slug": "eurostat-charging",
+          "sql_target": "wds.eurostat_charging_observations + wds.eurostat_regional_transport",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.eurostat_charging_observations",
+            "wds.eurostat_regional_transport"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "electricity-prices",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELECTRICITY_PRICES",
+          "category": "electric-mobility",
+          "dataset_slug": "electricity-prices",
+          "sql_target": "wds.electricity_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.electricity_prices"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205",
+          "category": "electric-mobility",
+          "dataset_slug": "electricity-prices-nrg_pc_205",
+          "sql_target": "wds.electricity_nonhousehold_prices",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_205?format=TSV&compressed=true",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.electricity_nonhousehold_prices"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_204_C",
+          "category": "electric-mobility",
+          "dataset_slug": "electricity-prices-nrg_pc_204_c",
+          "sql_target": "wds.electricity_price_components",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_204_c?format=TSV&compressed=true",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.electricity_price_components"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205_C",
+          "category": "electric-mobility",
+          "dataset_slug": "electricity-prices-nrg_pc_205_c",
+          "sql_target": "wds.electricity_price_components",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_205_c?format=TSV&compressed=true",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.electricity_price_components"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_204_H",
+          "category": "electric-mobility",
+          "dataset_slug": "electricity-prices-household",
+          "sql_target": "wds.electricity_historical_annex",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/nrg_prc_e_sims_an_Historical_data_(prior_to_2007.gz",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.electricity_historical_annex"
+          ]
+        },
+        {
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205_H",
+          "category": "electric-mobility",
+          "dataset_slug": "electricity-prices-non_household",
+          "sql_target": "wds.electricity_historical_annex",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/nrg_prc_e_sims_an_Historical_data_(_prior_to_200.gz",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.electricity_historical_annex"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "public-charging-costs",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS",
+          "category": "electric-mobility",
+          "dataset_slug": "public-charging-costs",
+          "sql_target": "wds.mimit_charging_reports + wds.mimit_charging_observations",
+          "design_status": "ddl_defined",
+          "official_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.mimit_charging_observations",
+            "wds.mimit_charging_reports"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "global-ev-trends",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS",
+          "category": "electric-mobility",
+          "dataset_slug": "global-ev-trends",
+          "sql_target": "wds.iea_ev_observations + wds.iea_trend_supplement_documents + wds.iea_trend_supplement_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.iea_ev_observations",
+            "wds.iea_trend_supplement_cells",
+            "wds.iea_trend_supplement_documents"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "electric-mobility",
+      "dataset": "vehicle-affordability",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY",
+          "category": "electric-mobility",
+          "dataset_slug": "vehicle-affordability",
+          "sql_target": "wds.iea_ev_observations + wds.iea_chart_documents + wds.iea_chart_observations + wds.iea_affordability_supplement_documents + wds.iea_affordability_supplement_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.iea.org/reports/global-ev-outlook-2026",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.iea_affordability_supplement_cells",
+            "wds.iea_affordability_supplement_documents",
+            "wds.iea_chart_documents",
+            "wds.iea_chart_observations",
+            "wds.iea_ev_observations"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "fuel-consumption",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "fuel-consumption",
+          "sql_target": "wds.fuel_demand + wds.fuel_demand_evidence",
+          "design_status": "ddl_defined",
+          "official_url": "https://sisen.mase.gov.it/dgsaie/consumi-petroliferi",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_demand",
+            "wds.fuel_demand_evidence"
+          ]
+        },
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_ENV",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "fuel-consumption/istat-environmental",
+          "sql_target": "wds.fuel_demand + wds.fuel_demand_evidence",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mase.gov.it/sites/default/files/archivio/biblioteca/Annuario_statistiche_ambientali_2009.pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_demand",
+            "wds.fuel_demand_evidence"
+          ]
+        },
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_HISTORY",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "fuel-consumption/istat-history",
+          "sql_target": "wds.fuel_demand + wds.fuel_demand_evidence",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.istat.it/wp-content/uploads/2019/03/cap_1.pdf",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_demand",
+            "wds.fuel_demand_evidence"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "economic-controls",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "economic-controls",
+          "sql_target": "wds.cat4_istat_* + wds.cat4_document_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://esploradati.istat.it/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.cat4_document_cells",
+            "wds.cat4_istat_binding",
+            "wds.cat4_istat_obs",
+            "wds.cat4_istat_response",
+            "wds.cat4_istat_series"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "regional-income",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "regional-income",
+          "sql_target": "wds.cat4_euro_*",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_2hhinc",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.cat4_euro_axis",
+            "wds.cat4_euro_missing",
+            "wds.cat4_euro_numeric",
+            "wds.cat4_euro_series"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "inflation-hicp",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "inflation-hicp",
+          "sql_target": "wds.cat4_euro_*",
+          "design_status": "ddl_defined",
+          "official_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.cat4_euro_axis",
+            "wds.cat4_euro_missing",
+            "wds.cat4_euro_numeric",
+            "wds.cat4_euro_series"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "traffic-activity",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "traffic-activity",
+          "sql_target": "wds.cat4_euro_* + wds.cat4_document_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mit.gov.it/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.cat4_document_cells",
+            "wds.cat4_euro_axis",
+            "wds.cat4_euro_missing",
+            "wds.cat4_euro_numeric",
+            "wds.cat4_euro_series"
+          ]
+        },
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY_ISTAT_MILEAGE",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "traffic-activity/istat-mileage",
+          "sql_target": "wds.cat4_document_objects + wds.cat4_document_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2021/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.cat4_document_cells",
+            "wds.cat4_document_objects"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "tourism-seasonality",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "tourism-seasonality",
+          "sql_target": "wds.cat4_euro_* + wds.cat4_istat_* + wds.cat4_document_cells",
+          "design_status": "ddl_defined",
+          "official_url": "https://esploradati.istat.it/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.cat4_document_cells",
+            "wds.cat4_euro_axis",
+            "wds.cat4_euro_missing",
+            "wds.cat4_euro_numeric",
+            "wds.cat4_euro_series",
+            "wds.cat4_istat_binding",
+            "wds.cat4_istat_obs",
+            "wds.cat4_istat_response",
+            "wds.cat4_istat_series"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "socioeconomic-demand",
+      "dataset": "oil-stock-import-controls",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS",
+          "category": "socioeconomic-demand",
+          "dataset_slug": "oil-stock-import-controls",
+          "sql_target": "wds.v_oil_supply_all_observed + wds.v_cat4_oil_supply_candidate (reuse FUEL_MARKET__OIL_IMPORTS_STOCKS)",
+          "design_status": "candidate",
+          "official_url": "https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm",
+          "role": "LOGICAL_REUSE",
+          "direct_targets": [
+            "wds.v_cat4_oil_supply_candidate",
+            "wds.v_oil_supply_all_observed"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "events-and-news",
+      "dataset": "policy-timeline",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE",
+          "category": "events-and-news",
+          "dataset_slug": "policy-timeline",
+          "sql_target": "wds.policy_events + wds.fuel_excise_rates",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.normattiva.it/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_excise_rates",
+            "wds.policy_events"
+          ]
+        },
+        {
+          "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY",
+          "category": "events-and-news",
+          "dataset_slug": "policy-timeline-gap-recovery",
+          "sql_target": "wds.policy_events + wds.fuel_excise_rates",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.normattiva.it/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.fuel_excise_rates",
+            "wds.policy_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "events-and-news",
+      "dataset": "official-press",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+          "category": "events-and-news",
+          "dataset_slug": "official-press",
+          "sql_target": "wds.news_events + wds.news_event_act_links + wds.news_event_relevance + wds.news_snapshot_lineage",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/notizie-stampa",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.news_event_act_links",
+            "wds.news_event_relevance",
+            "wds.news_events",
+            "wds.news_snapshot_lineage"
+          ]
+        },
+        {
+          "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY",
+          "category": "events-and-news",
+          "dataset_slug": "official-press-gap-recovery",
+          "sql_target": "wds.news_events + wds.news_event_relevance",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.mimit.gov.it/it/notizie-stampa",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.news_event_relevance",
+            "wds.news_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "events-and-news",
+      "dataset": "opec-decisions",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "EVENTS_AND_NEWS__OPEC_DECISIONS",
+          "category": "events-and-news",
+          "dataset_slug": "opec-decisions",
+          "sql_target": "wds.market_events + wds.market_event_decisions + wds.market_event_quantities + wds.market_event_snapshot_lineage",
+          "design_status": "ddl_defined",
+          "official_url": "https://www.opec.org/",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.market_event_decisions",
+            "wds.market_event_quantities",
+            "wds.market_event_snapshot_lineage",
+            "wds.market_events"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "events-and-news",
+      "dataset": "eu-sanctions",
+      "status": "S09_ACTIVE",
+      "sources": [
+        {
+          "source_id": "EVENTS_AND_NEWS__EU_SANCTIONS",
+          "category": "events-and-news",
+          "dataset_slug": "eu-sanctions",
+          "sql_target": "wds.policy_events + wds.sanction_energy_provisions + wds.sanction_act_regimes + wds.sanction_energy_provisions_by_reference",
+          "design_status": "ddl_defined",
+          "official_url": "https://eur-lex.europa.eu/eli/reg/2014/833/oj/eng",
+          "role": "PHYSICAL_CATALOG_ID",
+          "direct_targets": [
+            "wds.policy_events",
+            "wds.sanction_act_regimes",
+            "wds.sanction_energy_provisions",
+            "wds.sanction_energy_provisions_by_reference"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "events-and-news",
+      "dataset": "gdelt",
+      "status": "EXCLUDED_D13",
+      "sources": [
+        {
+          "source_id": "EVENTS_AND_NEWS__GDELT_NEWS",
+          "category": "events-and-news",
+          "dataset_slug": "gdelt-news",
+          "sql_target": "wds.news_events",
+          "design_status": "candidate",
+          "official_url": "https://www.gdeltproject.org/data.html",
+          "role": "EXCLUDED",
+          "direct_targets": [
+            "wds.news_events"
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": "Catalog routing and object name existence only; actual physical source IDs and loader coverage require verification. Wildcards refer to schema families, not proof each source writes each object. Shared auxiliary tables in original static dictionary. Mileage source appended after tested SQL/publication."
+}

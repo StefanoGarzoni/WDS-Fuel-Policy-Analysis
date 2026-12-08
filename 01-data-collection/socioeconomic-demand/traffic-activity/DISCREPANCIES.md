@@ -41,3 +41,5 @@ The eight held MIT Table 3.1 mileage values match ISTAT 2021 Prospetto 1; correc
 ## M2 original replay — 2026-12-08
 
 [Primary ISTAT mileage review](../../gap-audit/M2_MILEAGE_REVIEW_20261208.md). Five originals verified, 48 statistical sheets, 4753 exact physical positions, 4559 numeric and 194 explicit dashes. 8/8 first-edition XLSX/PDF rounding matches confirm MIT unit hold; do not overwrite MIT source or sum versions. Revised 2021 and 2023 comparable only on new methodology and compatible classifications. 34 unlabelled positions held in context; 52 Tav 1 generic-view candidates; other breakdowns remain queryable via explicit source dimensions. 2021 fuel-sales adjustment is an endogeneity caveat. Candidate source-specific SQL and remote publication pending; existing scoped S09 unchanged. No new physical table.
+
+Mileage owner additive SQL and publication PASS; prior MIT held rows unchanged. [Review](../../gap-audit/M2_MILEAGE_OWNER_PASS_20261208.md).

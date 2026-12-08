@@ -253,3 +253,7 @@ Review source-to-table loader coverage and the exact 42 active dataset mappings,
 ## Pending M2 companion source
 
 [ISTAT mileage recovery](../gap-audit/M2_MILEAGE_REVIEW_20261208.md) proposes one additional source identity routed to existing 001/079 registries and document cells, with annual reference month 0 and edition/physical coordinate in the payload. No new table, no change to 81 migrations. Current 62 catalog entries stay until owner SQL/publication PASS; after that reconcile 63 and regenerate source mapping in final audit. Do not equate PRA fleet, circulating stock, annual mean and vehicle-km.
+
+## Current mileage companion (owner PASS)
+
+The companion source is now registered and SQL-tested under existing document objects/cells. 63 catalog records; table/DDL counts unchanged. [Current routing](audit/DATASET_SOURCE_ROUTING_20261208.json). Earlier pending checkpoint superseded; original census JSON is historical (62 records).

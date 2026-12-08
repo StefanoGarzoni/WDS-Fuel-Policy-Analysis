@@ -1,0 +1,105 @@
+{
+  "status": "MILEAGE_ADDITIVE_S09_PASS_COVERAGE_5_OF_6",
+  "evidence": {
+    "name": "WDS_M2_MILEAGE_CLOSURE_20261208-201259-249980_EVIDENCE.zip",
+    "sha256": "3a511a7a9a32c73ebe1bc21141b60196c25b53f7b2505ce41fa73ffa5c7764e9",
+    "crc": "PASS",
+    "output_hashes_verified": 5,
+    "archived_commit": "a979ea4ce2d2b232eea1c8c48e05739b3c208787",
+    "coverage_blob": "40d1a51c8ff5e5212b52221e3b8a8ccce7418f76",
+    "coverage_sha256": "b0e7f94ab268d46ed161e0ef135acb3e9d8147136417fb4d3cc3cf61f4e8f568"
+  },
+  "mileage": {
+    "rows": 4753,
+    "numeric": 4559,
+    "objects": 48,
+    "snapshots": 3,
+    "view_candidates": 52,
+    "repeat_inserts": 0,
+    "conflict_rollback": "PASS",
+    "sql_version": "16.0.4325.4",
+    "release_id": 474212521,
+    "assets": [
+      {
+        "name": "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+        "id": 851900445,
+        "bytes": 13407882,
+        "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55"
+      },
+      {
+        "name": "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip",
+        "id": 851901432,
+        "bytes": 5817779,
+        "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013"
+      }
+    ],
+    "owner_fresh_readback": "PASS",
+    "reviewer_remote_metadata": "PASS",
+    "new_tables": 0
+  },
+  "coverage": {
+    "eu": {
+      "series": 16,
+      "each_numeric": 356,
+      "each_expected": 365,
+      "all_missing_dates": [
+        "2019-04-22",
+        "2019-12-23",
+        "2019-12-30",
+        "2020-04-13",
+        "2020-12-28",
+        "2021-01-04",
+        "2021-04-05",
+        "2021-12-27",
+        "2022-04-18"
+      ]
+    },
+    "ember": {
+      "rows": 47014,
+      "series": 32,
+      "numeric": 2688,
+      "expected": 2688,
+      "scope": "baseline registrations field only; additive snapshots distinct"
+    },
+    "eia": {
+      "rows": 117527,
+      "series": 12,
+      "numeric": 546,
+      "expected": 546,
+      "scope": "IT DE FR ES OPEC World, annual and monthly not additive"
+    },
+    "household": {
+      "rows": 239085,
+      "represented_eur_series": 129,
+      "full_14": 60,
+      "partial_9": 12,
+      "empty": 57,
+      "modern_core": 840,
+      "scope": "2019-2025 14 semesters; legacy and totals not automatically gaps"
+    },
+    "oil": {
+      "stocks": {
+        "represented_series": 7128,
+        "full_84": 1911,
+        "empty_study": 54,
+        "numeric": 510549
+      },
+      "imports": {
+        "represented_series": 21936,
+        "full_84": 494,
+        "empty_study": 313,
+        "numeric": 1256514
+      },
+      "core": "O4000/THS_T/STKCL_NAT for all four countries and O4000/THS_T/TOTAL partner all four: each 84/84. Sparse export does not enumerate entirely missing native series."
+    },
+    "nonhousehold": {
+      "status": "TARGETED_RETRY_PENDING",
+      "error": "freq",
+      "cause": "normalized header uses frequency and consumption instead of native freq/nrg_cons",
+      "runner_blob": "d472f08aa1031cdaa0cdd223f58a193eb6c02f25",
+      "runner_sha256": "3e12cfca5dc07ec73cc910e473ef46230a032a8ffa53ba5580de470aaee496af",
+      "offline_test": "PASS",
+      "new_source_refresh": false
+    }
+  }
+}

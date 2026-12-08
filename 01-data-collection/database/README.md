@@ -15,7 +15,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | Artifact | Purpose |
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
-| [source_catalog.csv](source_catalog.csv) | Registry of 62 catalog records at the 2026-12-08 audit-branch checkpoint (including logical consumers/exclusions); source IDs, dataset paths and table destinations. Final physical/logical mapping to be reconciled in M3/M4 |
+| [source_catalog.csv](source_catalog.csv) | Registry of 63 catalog records after ISTAT mileage companion addition; source IDs, dataset paths and table destinations. Final physical/logical mapping to be reconciled in M3/M4 |
 | [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
@@ -385,3 +385,5 @@ Effect on a v1 validator: once the policy-timeline companion is loaded, `validat
 
 **Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 ACI existing 037/038/062/063 populated; no logical DDL changes. B03F0 measures PAGE compression of existing MIMIT indexes in a temporary database, leaving the persistent instance unchanged.
+
+Current routing: [63 catalog records mapped to the 42 active datasets and one exclusion](audit/DATASET_SOURCE_ROUTING_20261208.json). This is a static routing census, not proof of actual complete loader coverage.

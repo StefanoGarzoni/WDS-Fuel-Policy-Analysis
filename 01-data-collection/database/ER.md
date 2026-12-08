@@ -964,3 +964,7 @@ ACI tables populated with native rows, matrix rows and typed facts separately. B
 ## Current ER verification boundary — 2026-12-08
 
 81 numbered migrations on the audit branch, 77 on parallel main; all 77 shared filenames and blob SHA values identical. 078–081 add 19 physical tables; exact object list and reuse constraints in the [delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md#architecture-checkpoint-not-final-er-approval). Main's independent B03F0 capacity/B03F1 preparation must be preserved at consolidation. Final exhaustive DDL-to-ER and source-to-table reconciliation is pending M3/M4; this is not yet a frozen final ER. Physical database execution remains a separate workstream.
+
+## 2026-12-08 additive ISTAT mileage
+
+The existing 079 document tables accommodate the new companion source (3 snapshots/48 objects/4753 positions). No new entity or FK. [Source routing](audit/DATASET_SOURCE_ROUTING_20261208.json) and [owner review](../gap-audit/M2_MILEAGE_OWNER_PASS_20261208.md).
