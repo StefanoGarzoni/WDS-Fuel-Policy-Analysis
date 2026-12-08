@@ -1,12 +1,13 @@
 {
-  "status": "M2_BOUNDED_DISPOSITIONS_42_ACTIVE_ONE_MATERIAL_LEGAL_REVIEW_OPEN",
+  "status": "M2_BOUNDED_REVIEW_COMPLETE_SOURCE_CONSTRAINED_EXTENSION_EXPLICIT",
   "reviewed_commit": "1a6e4882b6f48dd237a79871892225528078d6a8",
-  "scope": "All 43 register entries assigned an explicit bounded collection disposition. 42 active certificates retained, one excluded. Not universal source completeness; legal original capture/scope pending; other documented limitations not silently recertified.",
+  "scope": "All 43 dispositions reviewed; 42 active S09 scopes unchanged, one excluded. Legal extension not acquired or certified, retained as an explicit material limitation; review closure is not universal completeness.",
   "counts": {
     "active": 42,
     "excluded": 1,
     "dispositions": 43,
-    "open_material_legal_review": 1
+    "open_material_legal_review": 0,
+    "material_legal_extension_not_acquired": 1
   },
   "rows": [
     {
@@ -185,8 +186,8 @@
       "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
       "blob": "3c4d9b38fe0524c2b040c14fbb19e50ffd621eb8",
       "status": "S09_ACTIVE",
-      "disposition": "MATERIAL_LEGAL_ORIGINAL_PENDING",
-      "rationale": "Prior MEF TLS and Legifrance policy gate blocked raw acquisition. Official indexed L421-49 2022–2025 and initial 2025 article 119 can now be read as legal leads, but registration-tax enabling rule differs from recurring ownership tax and regional decisions. Lombardia administrative summary updated 2026 cannot prove 2019–2025 versions. No certified new rows; exact original captures and scope decision still pending.",
+      "disposition": "SOURCE_CONSTRAINED_UNCERTIFIED_EXTENSION",
+      "rationale": "Bounded investigation complete. Prior MEF TLS, Lombardia WAF and Legifrance acquisition restrictions prevented verified raw capture. Official rendered French registration-tax versions are leads only, not annual ownership-tax or regional implementation evidence. Lombardia 2026 summary cannot certify historic versions. Keep material geographic/temporal gaps visible; no new facts, no imputation, reopen only if exact original and rights evidence becomes available.",
       "known_gap": "14 regions unassessed; FR/Lombardy/Bolzano, parking/registration scope gaps; distinguish FR registration tax"
     },
     {

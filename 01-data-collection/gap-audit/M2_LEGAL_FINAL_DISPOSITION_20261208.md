@@ -1,0 +1,9 @@
+# Final bounded legal gap disposition — 2026-12-08
+
+Decision: retain the existing S09 certified scope. No additional legal facts or SQL changes. This is a curator decision to finish the bounded acquisition review, not a declaration that all jurisdictions were examined or that uncovered tax benefits are zero.
+
+- France: [historical L421-49](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044603193/2022-01-01) rendered text describes an exemption from regional registration tax for exclusively electric/hydrogen vehicles from 2022-01-01 until the 2025-02-16 change. [Law 2025-127 article 119](https://www.legifrance.gouv.fr/eli/loi/2025/2/14/2025-127/jo/article_119) and later code text indicate regional power to halve or zero that rate. Neither proves each regional decision nor an annual ownership-tax exemption. No certified original archive acquired; 2019 historical page unavailable in the bounded review.
+- Lombardia: indexed official LR 24/2018 article 5 amendment is a lead to hybrid first-registration rules starting in 2019; primary historical versions could not be captured (previous MEF TLS / Lombardia WAF). [2026 administrative summary](https://www.regione.lombardia.it/bollo-auto-e-tributi-regionali/tassa-automobilistica-bollo-auto/esenzione-bollo-per-acquisto-auto-a-basse-emissioni-e-agevolazioni-per-veicoli-ibridi---anno-2026) is not sufficient historic evidence. No new fact accepted.
+- Preserve the existing France, Lombardia, Bolzano, other-region, parking and registration scope gaps. No bypass of access restrictions. Do not equate taxes of differing types or infer zero/absence of a benefit. Reopen only on acquisition of exact dated originals, applicable regional acts and reuse evidence.
+
+M2 quantitative gates and certified rows are unchanged. The receiving team must respect these limits. Any extension is a new bounded acquisition and validation task, not a silent edit of certified data.

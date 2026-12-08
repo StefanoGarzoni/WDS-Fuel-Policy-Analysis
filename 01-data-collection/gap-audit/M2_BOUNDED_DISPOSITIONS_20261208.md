@@ -1,6 +1,6 @@
 # M2 bounded gap disposition (2026-12-08)
 
-**All 43 catalogued datasets reviewed; one material legal source review open.** 42 active S09 scopes unchanged. No further bulk acquisition justified from current evidence. The classification is a review decision, not a statement that all possible data exist or were acquired.
+**All 43 catalogued datasets reviewed; bounded review complete, one material legal extension not acquired.** 42 active S09 scopes unchanged. No further bulk acquisition justified from current evidence. The classification is a review decision, not a statement that all possible data exist or were acquired.
 
 | Dataset | Disposition | Decision |
 | --- | --- | --- |
@@ -21,7 +21,7 @@
 | ecobonus-bookings | SOURCE_LIMIT | Prior manual dashboard snapshots only cover certified 2024 observations; no equivalent official historical export found. Missing years not zero. |
 | environmental-regulations | DEFINED_LEGAL_SCOPE | Preserve certified event/obligation scope and six resolved shares; no comprehensive legal-universe claim. |
 | local-emission-zones | DEFINED_LEGAL_SCOPE | Owner accepted Lombardia regional acts only; GR1 adds DGR 4843/2025 annex. Excluded municipalities and other regions; unknown public dates remain unknown. |
-| ev-tax-benefits | MATERIAL_LEGAL_ORIGINAL_PENDING | Prior MEF TLS and Legifrance policy gate blocked raw acquisition. Official indexed L421-49 2022–2025 and initial 2025 article 119 can now be read as legal leads, but registration-tax enabling rule differs from recurring ownership tax and regional decisions. Lombardia administrative summary updated 2026 cannot prove 2019–2025 versions. No certified new rows; exact original captures and scope decision still pending. |
+| ev-tax-benefits | SOURCE_CONSTRAINED_UNCERTIFIED_EXTENSION | Bounded investigation complete. Prior MEF TLS, Lombardia WAF and Legifrance acquisition restrictions prevented verified raw capture. Official rendered French registration-tax versions are leads only, not annual ownership-tax or regional implementation evidence. Lombardia 2026 summary cannot certify historic versions. Keep material geographic/temporal gaps visible; no new facts, no imputation, reopen only if exact original and rights evidence becomes available. |
 | eu-co2-standards | DEFINED_LEGAL_SCOPE | Dated base and additive targets only; no law-universe inference. |
 | afir-charging-mandates | DEFINED_LEGAL_SCOPE | Eight exclusions/two deferrals retained; no extrapolated mandates. |
 | charging-grants | DEFINED_LEGAL_SCOPE | Selected Italian grant windows; no inference of zero in uncovered years. |
@@ -48,4 +48,7 @@
 | eu-sanctions | DEFINED_LEGAL_SCOPE | Certified source/legal timing, multi-date and missing EN exceptions retained; WAF respected. |
 | gdelt | EXCLUDED | D13 explicit exclusion, no reopening. |
 
-[Exact disposition register](M2_BOUNDED_DISPOSITIONS_20261208.json). M2.1 six frozen quantitative gates PASS; M2.2 remains open only for legal original/scope review. Existing limits, exclusions and source-rights exceptions remain explicit. No arbitrary imputation or new fact ingestion. No SQL or main mutation.
+[Exact disposition register](M2_BOUNDED_DISPOSITIONS_20261208.json). M2.1 six frozen quantitative gates PASS; M2.2 bounded investigation complete; material legal extension remains explicitly uncertified. Existing limits, exclusions and source-rights exceptions remain explicit. No arbitrary imputation or new fact ingestion. No SQL or main mutation.
+
+
+See [final legal disposition](M2_LEGAL_FINAL_DISPOSITION_20261208.md). This does not certify the missing legal coverage.
