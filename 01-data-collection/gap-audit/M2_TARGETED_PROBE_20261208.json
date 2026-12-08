@@ -1,0 +1,24 @@
+{
+  "name": "WDS_M2_TARGETED_PROBE_HANDOFF_20261208.zip",
+  "bytes": 5879,
+  "sha256": "6c35a46faa2d28e782062c8cdc706477d5a034640f14c62fbc23f0783b62a341",
+  "manifest_sha256": "4ccd266328a04c8a11a4717b3d606608168b176cc457b0376dc8584e6803df1d",
+  "runner": {
+    "name": "run_m2_targeted_probe.py",
+    "bytes": 12302,
+    "sha256": "ca9d979da7a23b24d2ab4da010f173f2fa18a7b7c9a2145a5cfcba7f54e7ab6c",
+    "git_blob_computed": "05776715939d94faad9caea27367433c6b23d613"
+  },
+  "verification": "ZIP integrity, Python compile and offline self-test passed. Actual owner-side network execution pending. Manifest indexes handoff, not proof of remote artifact availability.",
+  "request_count": 8,
+  "scope": [
+    "MASE weekly original JSON",
+    "Eurostat exact income series query",
+    "MIT Q3 2021 original report",
+    "MEF Lombardia art. 48 two versions",
+    "Legifrance historical 2019, 2022 and 2025 law"
+  ],
+  "output": "WDS_M2_TARGETED_*_EVIDENCE.zip",
+  "sql": false,
+  "publication": false
+}
