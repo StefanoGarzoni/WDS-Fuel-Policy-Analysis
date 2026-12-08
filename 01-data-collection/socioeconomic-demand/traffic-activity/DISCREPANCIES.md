@@ -36,3 +36,8 @@ Keep native freight and printed road metrics/units/network and benchmark distinc
 ## M2 unit reconciliation — 2026-12-08
 
 The eight held MIT Table 3.1 mileage values match ISTAT 2021 Prospetto 1; correct scale is million vehicle-km, not the printed MIT thousand. Original MIT records remain held. The ISTAT primary report (published 2025-06-05) and new 2023/updated 2021 release (published 2026-09-04) are candidate primary source vintages. [Review and exact printed candidate values](../../gap-audit/M2_OWNER_ALERTS_REVIEW_20261208.json). Original-byte acquisition and replay pending; no S09 increment, no new DDL, no duplication of ACI stock. MIT Q3 2021 original acquired but plotted weekly curves not reconstructed as data; explicit narrative percentages are contextual only.
+
+
+## M2 original replay — 2026-12-08
+
+[Primary ISTAT mileage review](../../gap-audit/M2_MILEAGE_REVIEW_20261208.md). Five originals verified, 48 statistical sheets, 4753 exact physical positions, 4559 numeric and 194 explicit dashes. 8/8 first-edition XLSX/PDF rounding matches confirm MIT unit hold; do not overwrite MIT source or sum versions. Revised 2021 and 2023 comparable only on new methodology and compatible classifications. 34 unlabelled positions held in context; 52 Tav 1 generic-view candidates; other breakdowns remain queryable via explicit source dimensions. 2021 fuel-sales adjustment is an endogeneity caveat. Candidate source-specific SQL and remote publication pending; existing scoped S09 unchanged. No new physical table.

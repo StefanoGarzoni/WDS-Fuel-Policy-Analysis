@@ -411,7 +411,7 @@
       "gap": "120 IT quarterly, 222 other quarterly, 24 annual missing slots; 9 ANAS+2 CNIT holds, AISCAT third-party; new MIT 2021 Q3 candidate",
       "next": "TARGETED_PROBE; M2 key audit",
       "availability": "shared releases and certificates; prior verified scopes preserved",
-      "latest_m2_review_20261208": "MIT Q3 2021 original received, mainly unlabelled graphs in road chapter; no inferred weekly/quarter values. Eight MIT 2021 unit holds corroborated by original ISTAT page 2. Acquire first and revised 2021/2023 ISTAT statistical annexes and review material scope; retain source editions separately."
+      "latest_m2_review_20261208": "MIT Q3 2021 original received, mainly unlabelled graphs in road chapter; no inferred weekly/quarter values. Eight MIT 2021 unit holds corroborated by original ISTAT page 2. Acquire first and revised 2021/2023 ISTAT statistical annexes and review material scope; retain source editions separately. Five ISTAT originals received and offline replay PASS, 4753 positions (4559 numeric, 194 dash), 8/8 MIT scale reconciliation. New companion identity candidate with existing 079, SQL/publication pending; see M2_MILEAGE_HANDOFF_20261208.json."
     },
     {
       "category": "socioeconomic-demand",
@@ -491,5 +491,6 @@
       "availability": "Not applicable"
     }
   ],
-  "latest_review": "M2_OWNER_ALERTS_REVIEW_20261208.json"
+  "latest_review": "M2_OWNER_ALERTS_REVIEW_20261208.json",
+  "latest_mileage_review": "M2_MILEAGE_REVIEW_20261208.md"
 }

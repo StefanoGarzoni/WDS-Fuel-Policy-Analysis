@@ -1,0 +1,102 @@
+{
+  "status": "OFFLINE_ORIGINAL_REPLAY_PASS_SQL_AND_REMOTE_PUBLICATION_PENDING",
+  "reviewed_commit": "8fc3007fb97977b18734ac53dda4ab62065ab750",
+  "main_observed": "f98bf8740bd56525da971e10ca22eb18a941c008",
+  "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY_ISTAT_MILEAGE",
+  "source_catalog_candidate": {
+    "category": "socioeconomic-demand",
+    "dataset_slug": "traffic-activity/istat-mileage",
+    "sql_target": "wds.cat4_document_objects + wds.cat4_document_cells",
+    "design_status": "ddl_defined after owner SQL and publication pass"
+  },
+  "new_dataset_folders": 0,
+  "new_ddl": 0,
+  "expected_catalog_count_after_pass": 63,
+  "counts": {
+    "positions": 4753,
+    "numeric": 4559,
+    "published_nonnumeric": 194,
+    "unlabelled": 34,
+    "generic_view_candidates": 52,
+    "objects": 48,
+    "workbooks": 3
+  },
+  "editions": [
+    {
+      "edition": "2021_original",
+      "reference_year": 2021,
+      "publication": "2025-06-05",
+      "numeric": 1422,
+      "published_nonnumeric": 89,
+      "unlabelled": 28,
+      "vehicle_km_thousands": "419815211",
+      "workbook_sha256": "75bcfec8b9a1b2cc123ea36858e0cea3fd1b776aa9b918d9dd5b9b3eb79041a8"
+    },
+    {
+      "edition": "2021_revised",
+      "reference_year": 2021,
+      "publication": "2026-09-04",
+      "numeric": 1531,
+      "published_nonnumeric": 88,
+      "unlabelled": 1,
+      "vehicle_km_thousands": "428960771",
+      "workbook_sha256": "d8c761b3b213525e9ef67f695e5382c41d296907ccfb86495abaf0b6a2bd3e27"
+    },
+    {
+      "edition": "2023",
+      "reference_year": 2023,
+      "publication": "2026-09-04",
+      "numeric": 1606,
+      "published_nonnumeric": 17,
+      "unlabelled": 5,
+      "vehicle_km_thousands": "471661009",
+      "workbook_sha256": "ae97de6525a19fc6d2e3d1b898ecca55ce6423d9ed2ddb77756eeea900ea90af"
+    }
+  ],
+  "pdfs": [
+    {
+      "name": "Le-percorrenze-dei-veicoli-stradali-circolanti.pdf",
+      "pages": 24,
+      "sha256": "c96c2b9afcdabdd92bae08ab400786cda0daf0c8a1a3fec7ba80a17dae90f4d5"
+    },
+    {
+      "name": "FOCUS-Percorrenze-veicoli-2023.pdf",
+      "pages": 25,
+      "sha256": "af2b1514c6738976751e87a0d1d9771d4f4b3a227e649b490aa8a4f915cea3cb"
+    }
+  ],
+  "context_originals": [
+    {
+      "name": "mit_2021q3.pdf",
+      "sha256": "acb10d62448f2cac0805400231278b551dc61e26da6721b35f29dfee2da64741",
+      "role": "no graph extraction"
+    },
+    {
+      "name": "euro_income.json",
+      "sha256": "9eecce376bac58cea3591673cdce09bbd5005dd21c4de026cc4a4349e01217e8",
+      "role": "exact source availability diagnostic, no duplicate ingestion"
+    }
+  ],
+  "reconciled_mit_cells": 8,
+  "local_sqlite_exact_readback_repeat_zero": true,
+  "canonical_payload_sha256": "a7d2be1238fabf1cedd58c7f1cfbac269caad3426dfb9e86e7bee4d7b005e005",
+  "handoff": {
+    "name": "WDS_M2_MILEAGE_CLOSURE_HANDOFF_20261208.zip",
+    "bytes": 10130742,
+    "sha256": "0e5dc4bec12a68c1c412e73aed90d2732daa94aa72ef83b1e48e2e7e86b515b1",
+    "manifest_sha256": "ff2bf4b223723f6dcafe909e84bfee541dbf094636cb97b786119464177c2ea3",
+    "members": 17,
+    "runner_sha256": "e9acf2974c180ef36adfe2228f8d31232c4279d5a0b53c372b939a28b7eb02f9",
+    "extractor_sha256": "40553eacddb922d0ac2cb8773e763a7eff3b37476d01d635d610f174728580ad",
+    "coverage_sha256": "bda0f906a593f9c73726e4d6f3a4b44909987f90413daa9811f65715d68328cf",
+    "source_manifest_sha256": "2950fb9423a9029218e52bba52304645ce2ba1dea723785c0e1fa98799122db9",
+    "offline_qa_sha256": "38007bafaf85db0566ff334051e51fdb9d2c8af36f62119f2fa19e75cf7237c9",
+    "release_tag": "m2-istat-mileage-20261208",
+    "release_assets": [
+      "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+      "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip"
+    ],
+    "owner_output": "WDS_M2_MILEAGE_CLOSURE_*_EVIDENCE.zip",
+    "status": "local archive prepared; no remote asset claim"
+  }
+}

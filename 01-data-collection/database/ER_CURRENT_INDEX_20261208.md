@@ -249,3 +249,7 @@ Later definitions override earlier ones in numbered order. No view is a separate
 ## Remaining before final ER freeze
 
 Review source-to-table loader coverage and the exact 42 active dataset mappings, including companion identities and derived/helper roles; check actual unique/filtered indexes and constraints against all DDL; produce readable relationship diagrams by domain and reconcile main's independent work. Compare semantic grains/units and analytical view eligibility; no assertion that static extraction replaces the receiving team's integrated SQL validation. The 15 tables previously represented only by grouped names are now individually enumerated above. No new source or schema modifications in this checkpoint.
+
+## Pending M2 companion source
+
+[ISTAT mileage recovery](../gap-audit/M2_MILEAGE_REVIEW_20261208.md) proposes one additional source identity routed to existing 001/079 registries and document cells, with annual reference month 0 and edition/physical coordinate in the payload. No new table, no change to 81 migrations. Current 62 catalog entries stay until owner SQL/publication PASS; after that reconcile 63 and regenerate source mapping in final audit. Do not equate PRA fleet, circulating stock, annual mean and vehicle-km.
