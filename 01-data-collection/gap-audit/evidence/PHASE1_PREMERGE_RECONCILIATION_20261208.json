@@ -1,0 +1,38 @@
+{
+  "status": "PREMERGE_RECONCILIATION_PASS_TARGETED_C5_GATE_PENDING",
+  "main_parent": "f98bf8740bd56525da971e10ca22eb18a941c008",
+  "audit_parent": "a9fa5834b90f46dfcaaae5a752a53902392b1dd5",
+  "reconciliation_commit": "4b86f241c6f904b00679746e96e239388ab9008b",
+  "reconciliation_tree": "78a0fcdc8522337a31e5e5c7b707f3ebbef384d7",
+  "main_commits_preserved": 4,
+  "main_changed_files": 10,
+  "main_exact_files_preserved": 5,
+  "main_documentation_overlaps_reconciled": 5,
+  "numbered_migrations": 81,
+  "main_numbered_migrations_preserved": 77,
+  "path_blob_reference_checks": 1390,
+  "mismatches": 0,
+  "deleted_files": 0,
+  "global_index_blob": "fba48fc6e5fee051d15797cd0407d1451e278329",
+  "targeted_gate": {
+    "path": "01-data-collection/gap-audit/verify_final_c5_retrieval.py",
+    "git_blob": "bfe05a6401ea5c86212a6e5359c5ace6d4363ee3",
+    "sha256": "31dd6f7c6a9f65a10855fb68c0b06747124872b2ea8e4088dc7be9415f330df9",
+    "local_exact_source_compile": "PASS",
+    "tar_positive_negative_fixture": "PASS",
+    "mock_git_and_gh_end_to_end": "PASS_NO_REPO_CHANGES",
+    "actual_private_release_and_generation": "PENDING",
+    "expected_archives": 4,
+    "archive_bytes": 69108998,
+    "expected_total_members": 2486,
+    "manifest_bound_members": 1893,
+    "superseded_op002_members": 593,
+    "expected_sql_generators": 3
+  },
+  "limits": [
+    "No new SQL execution; receiving DB workstream unchanged.",
+    "C5 gate tests only fresh private release byte retrieval and three generator hashes; no OPEC originals, no B01 or Cat4 re-download.",
+    "Local gate tests used synthetic fixtures; actual owner report required before final acceptance.",
+    "main not modified."
+  ]
+}
