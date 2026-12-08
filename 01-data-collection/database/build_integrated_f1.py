@@ -192,14 +192,18 @@ def main():
             c.execute('ALTER INDEX ALL ON wds.['+t+'] REBUILD WITH (DATA_COMPRESSION=PAGE,MAXDOP=2)')
         req(all(x['compression']=='PAGE' for t in (PT,RT) for x in p.footprint(c)[t]['indexes']),'PAGE index metadata')
         req(prior_fingerprints(c)==marker['prior_fingerprints'] and d.schema_snapshot(a,c)==schema,'compression prior regression')
-        put(q.out/'compressed_baseline.json',{'footprint':p.footprint(c),'database_files':file_sizes(c),'capacity':p.capacity(a,q.cache,q.out,st,80*GIB)})
+        if 'compressed_baseline' not in marker:
+            req(not pdays and not rdays,'missing pre-history compressed measurement')
+            marker['compressed_baseline']={'footprint':p.footprint(c),'database_files':file_sizes(c),'capacity':p.capacity(a,q.cache,q.out,st,80*GIB)}
+            tmp=mark.with_suffix('.tmp');put(tmp,marker);tmp.replace(mark)
+        put(q.out/'compressed_baseline.json',marker['compressed_baseline'])
         status['compression']='PASS'
         con=connect(False);cur=con.cursor()
         cur.execute('SET XACT_ABORT ON; SET NOCOUNT OFF; SET ANSI_NULLS ON; SET ANSI_PADDING ON; SET ANSI_WARNINGS ON; SET ARITHABORT ON; SET CONCAT_NULL_YIELDS_NULL ON; SET QUOTED_IDENTIFIER ON; SET NUMERIC_ROUNDABORT OFF')
         provenance(cur,paths,True);con.commit()
         rsql='INSERT INTO wds.station_registry_snapshots ('+','.join(rv.SQL_COLS)+') VALUES ('+','.join('?' for _ in rv.SQL_COLS)+')'
         psql='INSERT INTO wds.station_fuel_prices ('+','.join(pn.SQL_COLUMNS)+') VALUES ('+','.join('?' for _ in pn.SQL_COLUMNS)+')'
-        first={'prices':0,'registry':0};added={'prices':0,'registry':0};daily={}
+        first={'prices':0,'registry':0};added={'prices':0,'registry':0};daily={};growth=[]
         existing_stations=station_ids(cur);con.commit()
         for i,day in enumerate(sorted(pp),1):
             p.capacity(a,q.cache,q.out,st,80*GIB)
@@ -222,6 +226,8 @@ def main():
             put(q.out/'load_progress.json',{'verified':first,'inserted_this_run':added,'days':daily})
             if i%5==0 or i==90:
                 c.execute('CHECKPOINT')
+                growth.append({'day':day,'verified':dict(first),'footprint':p.footprint(c),'database_files':file_sizes(c),'capacity':p.capacity(a,q.cache,q.out,st,80*GIB)})
+                put(q.out/'growth.json',growth)
                 print('B03F1_LOAD',i,90,first,added,flush=True)
         req(first=={'prices':PN,'registry':RN} and sum(v['unmatched'] for v in daily.values())==2160,'first census')
         req(added=={'prices':PN-sum(pdays.values()),'registry':RN-sum(rdays.values())},'first insert census')
@@ -241,7 +247,10 @@ def main():
         after=p.footprint(c);req(all(x['compression']=='PAGE' for t in (PT,RT) for x in after[t]['indexes']),'final PAGE metadata')
         put(q.out/'final_census.json',{'counts':counts,'schema_after':schema,'prior_counts':old['counts'],'prior_fingerprints':marker['prior_fingerprints'],'station_ids':len(allids),'new_stations':len(allids-initial),'historical_quarters_complete':['2019Q1'],'instance':st})
         put(q.out/'verification.json',{'first_exact':first,'second_exact':second,'first_inserted_this_run':added,'second_inserted':0,'join_days':90,'unmatched':2160,'trusted_constraints':True,'prior_content_unchanged':True})
-        put(q.out/'after.json',{'footprint':after,'database_files':file_sizes(c),'capacity':p.capacity(a,q.cache,q.out,st,80*GIB)})
+        basefp=marker['compressed_baseline']['footprint'];delta={t:after[t]['reserved_bytes']-basefp[t]['reserved_bytes'] for t in (PT,RT)}
+        req(all(v>0 for v in delta.values()),'positive measured historical growth')
+        est={t:round(delta[t]*p.FULL[t]/n) for t,n in ((PT,PN),(RT,RN))}
+        put(q.out/'after.json',{'footprint':after,'database_files':file_sizes(c),'capacity':p.capacity(a,q.cache,q.out,st,80*GIB),'history_reserved_byte_delta':delta,'extrapolated_history_bytes':est,'extrapolated_history_total_bytes':sum(est.values()),'estimate_only':True})
         status['integration']='PASS'
     except Exception as exc:
         import traceback
