@@ -108,7 +108,7 @@ def full_census(d,c,old,pdays,rdays,pr,rs,stations,initial):
     want['stations']+=len(stations-initial)
     req(actual==want,'persistent global census');return actual
 def self_test():
-    req(PN+RN==10408803,'scope')
+    req(PN+RN==10408803 and len(IDS)==2 and len(REGISTRY)==2,'scope')
     subset_days({'2019-01-01':3},{'2019-01-01':3,'2019-01-02':4})
     for bad in ({'2019-01-01':2},{'2018-01-01':3}):
         try:subset_days(bad,{'2019-01-01':3})
@@ -133,7 +133,7 @@ def main():
         bare=q.cache/'git_objects';req(a.oid(bare,'refs/wds/base')==p.BASE,'frozen Git cache')
         root=work/'frozen';proof=p.stage(a,bare,ga,root);paths,assets=p.assets(a,q.repo,q.cache,root)
         req(assets==f0['inputs.json']['assets'],'original asset identity vs pilot')
-        p.capacity(a,q.cache,q.out,st,100*GIB)
+        req(min(shutil.disk_usage(q.cache).free,shutil.disk_usage(q.out).free)>=100*GIB,'physical host capacity before spool')
         # Reuse the exact normalized outputs of the passed pilot, not its unchecked spool.
         prev=q.b03f0.parent/'work';pnorm=prev/'prices.csv.gz';rnorm=prev/'registry.csv.gz'
         pq=f0['price_qa.json'];rq=f0['registry_qa.json']
@@ -162,6 +162,8 @@ def main():
             try:admin=connect(True);break
             except pyodbc.Error:time.sleep(2)
         req(admin is not None,'SQL unavailable');c=admin.cursor()
+        c.execute('SET XACT_ABORT ON; SET NOCOUNT OFF; SET ANSI_NULLS ON; SET ANSI_PADDING ON; SET ANSI_WARNINGS ON; SET ARITHABORT ON; SET CONCAT_NULL_YIELDS_NULL ON; SET QUOTED_IDENTIFIER ON; SET NUMERIC_ROUNDABORT OFF')
+        p.capacity(a,q.cache,q.out,st,100*GIB)
         req(tuple(c.execute("SELECT DB_NAME(),CONVERT(nvarchar(128),SERVERPROPERTY('ProductVersion')),recovery_model_desc FROM sys.databases WHERE database_id=DB_ID()").fetchone())==(st['database'],e['server_version'],'SIMPLE'),'SQL identity/version/recovery')
         schema=d.schema_snapshot(a,c);req(schema==old['schema_after'] and schema['untrusted'][0]['n']==0,'prior schema')
         pr,rs=provenance(c,paths);pdays=scoped(c,PT,PRICE);rdays=scoped(c,RT,REG)
@@ -170,7 +172,10 @@ def main():
         mark=q.cache/'b03f1_checkpoint.json';marker=read(mark) if mark.is_file() else None
         fp,stations=baseline(c,old,bool(pr or rs or pdays or rdays),marker)
         initial=set(marker['prior_station_ids']) if marker else stations
-        req(initial<=stations<=initial|ids,'station dimension scope')
+        committed_ids=set()
+        for day in pdays:
+            committed_ids.update(r[4] for r in rv.expected_for_day(rp[day]))
+        req(stations==initial|committed_ids and stations<=initial|ids,'station dimension matches committed days')
         full_census(d,c,old,pdays,rdays,pr,rs,stations,initial)
         # Each committed day must be atomic across both original feeds.
         req(set(pdays)==set(rdays),'non-atomic partial pair')
@@ -187,6 +192,7 @@ def main():
             c.execute('ALTER INDEX ALL ON wds.['+t+'] REBUILD WITH (DATA_COMPRESSION=PAGE,MAXDOP=2)')
         req(all(x['compression']=='PAGE' for t in (PT,RT) for x in p.footprint(c)[t]['indexes']),'PAGE index metadata')
         req(prior_fingerprints(c)==marker['prior_fingerprints'] and d.schema_snapshot(a,c)==schema,'compression prior regression')
+        put(q.out/'compressed_baseline.json',{'footprint':p.footprint(c),'database_files':file_sizes(c),'capacity':p.capacity(a,q.cache,q.out,st,80*GIB)})
         status['compression']='PASS'
         con=connect(False);cur=con.cursor()
         cur.execute('SET XACT_ABORT ON; SET NOCOUNT OFF; SET ANSI_NULLS ON; SET ANSI_PADDING ON; SET ANSI_WARNINGS ON; SET ARITHABORT ON; SET CONCAT_NULL_YIELDS_NULL ON; SET QUOTED_IDENTIFIER ON; SET NUMERIC_ROUNDABORT OFF')
