@@ -1,0 +1,5 @@
+# Handoff routing checkpoint (2026-12-08)
+
+[Machine-readable routing and prior asset reconciliation](M4_HANDOFF_ROUTING_INDEX_20261208.json): 43 dataset entries, 42 active and one exclusion. All 43 certificate paths/blob pins matched current Git tree. All 129 B01 previously fresh-downloaded assets match current release metadata, so do not repeat those 9.65 GB solely for this audit. Preserve original B01 retrieval evidence and separately verify new material release bindings. All 151 live assets already inventoried, not all are load inputs.
+
+MIMIT 94 raw archives present, normalized bulk exports are reproducible but not all remotely stored. OPEC D19 is an existing owner-approved rights exception (5970 originals local-only, no upload). Remaining work: exact per-source loader roles and inputs, shared C4 remote replay (not old owner-local caches), structured MIMIT reproducibility, Category 5/2 exact pin mapping, index/semantic review and final main reconciliation. Receiving-team full SQL build remains separate.

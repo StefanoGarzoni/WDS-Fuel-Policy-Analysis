@@ -1,0 +1,475 @@
+{
+  "status": "M2_BOUNDED_DISPOSITIONS_42_ACTIVE_ONE_MATERIAL_LEGAL_REVIEW_OPEN",
+  "reviewed_commit": "1a6e4882b6f48dd237a79871892225528078d6a8",
+  "scope": "All 43 register entries assigned an explicit bounded collection disposition. 42 active certificates retained, one excluded. Not universal source completeness; legal original capture/scope pending; other documented limitations not silently recertified.",
+  "counts": {
+    "active": 42,
+    "excluded": 1,
+    "dispositions": 43,
+    "open_material_legal_review": 1
+  },
+  "rows": [
+    {
+      "dataset": "mase-monthly-prices",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/mase-monthly-prices/CERTIFICATION.md",
+      "blob": "d7b377d3f6364855a9029fa003b02ca8e18f9326",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "84 study months; earlier history and unknown publication timing retained as limitations.",
+      "known_gap": "Earlier source history not certified; release timing unknown"
+    },
+    {
+      "dataset": "mase-weekly-prices",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/mase-weekly-prices/CERTIFICATION.md",
+      "blob": "7d55efe082f5c0fa89ad274b3a952360d0ac0b31",
+      "status": "S09_ACTIVE",
+      "disposition": "ACCESS_LIMIT",
+      "rationale": "Two study weeks remain absent from frozen original; repeat policy check returned 403 before acquisition. No cross-provider fill.",
+      "known_gap": "32 historical gaps; two study weeks Dec 2019; monthly 162/166 matches"
+    },
+    {
+      "dataset": "mimit-station-prices",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/mimit-station-prices/CERTIFICATION.md",
+      "blob": "43943cf0c2aa688dfba99d6525ef3875ac4c4a7f",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "47 original quarters, 2548/2557 usable study days. Unmapped labels remain NULL family/unit. Full normalized large-file delivery/replay is M4, not a coverage deficit.",
+      "known_gap": "196 quarantined, 3 duplicates; 98394059 without validated family/unit; inspect exact study day coverage"
+    },
+    {
+      "dataset": "mimit-daily-prices",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/mimit-daily-prices/CERTIFICATION.md",
+      "blob": "19da2fa89985fe030b3a3ad386ecc521633e3147",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "One observation day only; do not extend into a panel.",
+      "known_gap": "Four coordinate issues; not a historical panel"
+    },
+    {
+      "dataset": "mimit-station-registry",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/mimit-station-registry/CERTIFICATION.md",
+      "blob": "7f1789cd2c6ed359304f4aaff8e852cecae7e60d",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "47 quarters; 2554/2557 usable study days. Same-day join only; historical registry is not daily current feed.",
+      "known_gap": "Source day and coordinate limits; same original release assets"
+    },
+    {
+      "dataset": "eu-oil-bulletin",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/eu-oil-bulletin/CERTIFICATION.md",
+      "blob": "988ffe8683b6dc63e566b6012ed9ed529500fd13",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "All 16 study series 356/365; nine shared calendar absences, no product/country-specific additional holes in selected keys.",
+      "known_gap": "49 missing weeks, 104769 absent price cells, 43 inversions; study country-specific gaps not yet quantified"
+    },
+    {
+      "dataset": "brent-crude",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/brent-crude/CERTIFICATION.md",
+      "blob": "d594ff1b9ad102e967eaa33ad109be40bb26374d",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "Business/trading-day definition, no calendar interpolation.",
+      "known_gap": "Nontrading days not automatically missing"
+    },
+    {
+      "dataset": "ecb-fx",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/ecb-fx/CERTIFICATION.md",
+      "blob": "6a149be87ddf4409eb53350cc3f40de152c23c47",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "Business-day definition and EUR start; no predecessor-currency substitution.",
+      "known_gap": "Nonbusiness days; earlier EUR series not available as same definition"
+    },
+    {
+      "dataset": "refined-wholesale",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/refined-wholesale/CERTIFICATION.md",
+      "blob": "fa0313fe50bac02afa08433c5d609678c9cbc91e",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "293/293 FIGISC monthly periods; separate MIMIT and CIF methods, no splicing.",
+      "known_gap": "Separate methodologies; earlier historical limits; no automatic splice"
+    },
+    {
+      "dataset": "retail-margins",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/retail-margins/CERTIFICATION.md",
+      "blob": "3b5e7f14d125b54a798176fdf433922d6167c7ef",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "Complete frozen FIGISC monthly axis; separate annual and monthly and MIMIT method.",
+      "known_gap": "Separate series/methods; annual and monthly not interchangeable"
+    },
+    {
+      "dataset": "refinery-capacity",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/refinery-capacity/CERTIFICATION.md",
+      "blob": "5b1d9b5a062a9613aedcd3798dd19acd781cd656",
+      "status": "S09_ACTIVE",
+      "disposition": "SOURCE_RELEASE_LIMIT",
+      "rationale": "UNdata refinery source still shows last update 2025-12-15 in indexed record; no same-definition 2025 evidence. Next update 2027-01-15 shown on another energy flow page, not guaranteed capacity coverage. Concawe facility-level scope remains separate.",
+      "known_gap": "2025 not certified; not plant-level census"
+    },
+    {
+      "dataset": "oil-imports-stocks",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/oil-imports-stocks/CERTIFICATION.md",
+      "blob": "26bb0d2ecdd1b6ae8deb947a458dfa1b83220b63",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "Selected national stock/total imports 84/84 each; sparse wider series limitations retained. Overlay separately governed.",
+      "known_gap": "25355795 missing; not zeros; Cat4 overlay"
+    },
+    {
+      "dataset": "opec-production",
+      "category": "fuel-market",
+      "path": "01-data-collection/fuel-market/opec-production/CERTIFICATION.md",
+      "blob": "1445e24cade04d480c4eca3ae998107ad45b1a96",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "Selected EIA 546/546; production not quota.",
+      "known_gap": "8461 missing; EIA definition not quota"
+    },
+    {
+      "dataset": "ev-incentives",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "95033ea264963d1cbf5d93e982c72a123f1e7a96",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Certified primary acts and companion additions only. Gazette rights and program-universe completeness not inferred.",
+      "known_gap": "Gazette reuse unverified; not exhaustive program universe"
+    },
+    {
+      "dataset": "ecobonus-bookings",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "5e162a031a0871ee105f023096ad640f18346187",
+      "status": "S09_ACTIVE",
+      "disposition": "SOURCE_LIMIT",
+      "rationale": "Prior manual dashboard snapshots only cover certified 2024 observations; no equivalent official historical export found. Missing years not zero.",
+      "known_gap": "2019–23 and 2025 history absent; 7 manual views, no official historical export found; no internal dashboard API"
+    },
+    {
+      "dataset": "environmental-regulations",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "2c26492ed763d831aef1c579b3f6ba43fe287271",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Preserve certified event/obligation scope and six resolved shares; no comprehensive legal-universe claim.",
+      "known_gap": "Six shares resolved; exact legal scope limits"
+    },
+    {
+      "dataset": "local-emission-zones",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "1aca163bf160ca3b56940a21d419be457c3aed9a",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Owner accepted Lombardia regional acts only; GR1 adds DGR 4843/2025 annex. Excluded municipalities and other regions; unknown public dates remain unknown.",
+      "known_gap": "16 rules without certified start publication; pre-2020 scope; municipal exclusion; other regions not inferred"
+    },
+    {
+      "dataset": "ev-tax-benefits",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "3c4d9b38fe0524c2b040c14fbb19e50ffd621eb8",
+      "status": "S09_ACTIVE",
+      "disposition": "MATERIAL_LEGAL_ORIGINAL_PENDING",
+      "rationale": "Prior MEF TLS and Legifrance policy gate blocked raw acquisition. Official indexed L421-49 2022–2025 and initial 2025 article 119 can now be read as legal leads, but registration-tax enabling rule differs from recurring ownership tax and regional decisions. Lombardia administrative summary updated 2026 cannot prove 2019–2025 versions. No certified new rows; exact original captures and scope decision still pending.",
+      "known_gap": "14 regions unassessed; FR/Lombardy/Bolzano, parking/registration scope gaps; distinguish FR registration tax"
+    },
+    {
+      "dataset": "eu-co2-standards",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "e96316f8dab5376a5ebbf607ee013f950d9cbcb8",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Dated base and additive targets only; no law-universe inference.",
+      "known_gap": "Dated scope not full law universe"
+    },
+    {
+      "dataset": "afir-charging-mandates",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "e4309224e7016639f748ed4f32bd52e7dcceddcc",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Eight exclusions/two deferrals retained; no extrapolated mandates.",
+      "known_gap": "8 excluded, 2 deferred; no obligation extrapolation"
+    },
+    {
+      "dataset": "charging-grants",
+      "category": "policies-and-incentives",
+      "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+      "blob": "c2ec15316044442be8d64959b20f25f454688c5b",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Selected Italian grant windows; no inference of zero in uncovered years.",
+      "known_gap": "No assumption of complete programs or years"
+    },
+    {
+      "dataset": "ev-registrations",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/ev-registrations/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "bda861ba0f54be079436c7a3e9bbfc34f216f913",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "32 baseline series x84 complete, additive vintages distinct.",
+      "known_gap": "Selected Ember; geography/time variation"
+    },
+    {
+      "dataset": "italy-registrations",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "5cc601a018307f384383b28472069a5e7448baaa",
+      "status": "S09_ACTIVE",
+      "disposition": "HISTORICAL_LIMIT",
+      "rationale": "Nine gaps in 2010–11 outside study; previous 83 attempts and 14 recoveries, no unchanged search.",
+      "known_gap": "9 missing months all 2010–11; prior 83 attempts, 14/35 recovered; 21 hints, 26 unknown dates, 72 credit pages deferred"
+    },
+    {
+      "dataset": "aci-fleet",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "ca2a8ffcd179eae470a20592beb91784c2cb1f0f",
+      "status": "S09_ACTIVE",
+      "disposition": "HISTORICAL_LIMIT",
+      "rationale": "Six early PRA years outside study; stock and turnover keep separate grains.",
+      "known_gap": "Six early PRA years 1970, 1972–74, 1976–77 missing; 366 conflicts"
+    },
+    {
+      "dataset": "charging-infrastructure",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/charging-infrastructure/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "4b60ea91466dd60c4dfa30c2242dfeaa6efdfb11",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_SOURCE_SCOPE",
+      "rationale": "Prior recovered selected documents and unresolved 404/deferred/map references; no automatic HDV coverage or repeat of unchanged URLs.",
+      "known_gap": "11 404, 38 deferred, 87 map refs, older HDV coverage limited"
+    },
+    {
+      "dataset": "motus-e-charging",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "bfabf7872496ccff381375d26ae18b3328190c1a",
+      "status": "S09_ACTIVE",
+      "disposition": "RIGHTS_SCOPE",
+      "rationale": "National 25/25 quarter series; paid report and partial territorial coverage retained as limitations.",
+      "known_gap": "Paid 2023 full report, partial territorial, 25 conflict groups"
+    },
+    {
+      "dataset": "eurostat-charging",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "12939938f321ddf655d39bbc4b4e8268a97538d8",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "Nine national country-year gaps retained, no automatic EAFO/Motus-E backfill.",
+      "known_gap": "Nine national country-years missing; experimental NUTS; 2011 stock axis absent"
+    },
+    {
+      "dataset": "electricity-prices",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "8d1ece65dbed2fd162432e2855100f3a48ec350c",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "840/840 modern household; 1173/1176 modern nonhousehold; three DE highest-band 2019S1 missing; total band later starts, no imputation.",
+      "known_gap": "DE high band 3 missing 2019S1; 40 early IT null; annex definitions"
+    },
+    {
+      "dataset": "public-charging-costs",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "3f7384b858eda01f5327214abb06b451ebde9090",
+      "status": "S09_ACTIVE",
+      "disposition": "SOURCE_LIMIT",
+      "rationale": "Selected 32 series complete November 2024–October 2026; no comparable pre-2024 series established; raster deferrals not guessed.",
+      "known_gap": "Pre-2024 comparable source not confirmed; 40 raster vintages deferred"
+    },
+    {
+      "dataset": "global-ev-trends",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "f324bbd02a5bd0e4f15d6e0d49d47d186e4ed4cd",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_SOURCE_SCOPE",
+      "rationale": "Historical, scenario and chart scopes separate; older editions limitations.",
+      "known_gap": "Older editions and chart scope limitations"
+    },
+    {
+      "dataset": "vehicle-affordability",
+      "category": "electric-mobility",
+      "path": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "8e272cde60213283ee05e28ec4ff9e4476b54ef1",
+      "status": "S09_ACTIVE",
+      "disposition": "SOURCE_LIMIT",
+      "rationale": "2020 absent, IT/FR later years and ES absent in comparable MSRP; alternative TCO not same measure.",
+      "known_gap": "2020 absent, IT/FR after 2022, ES absent; GEO 2026 search no equivalent national MSRP replacement"
+    },
+    {
+      "dataset": "fuel-consumption",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/fuel-consumption/CERTIFICATION.md",
+      "blob": "a7af988f7032ac9668dd9236659db01bfbf57be4",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "2002–25 core complete; R9 Oct 2026 included; channel nonadditivity and restricted cells preserved.",
+      "known_gap": "July 2023 Tab11 wrong duplicate May; 13 definitive lubricant conflicts, 24 prelim-v-blank, 4 mixed historical; 1996–02 no new links; 138 UNEM held"
+    },
+    {
+      "dataset": "economic-controls",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/economic-controls/CERTIFICATION.md",
+      "blob": "1890f8efb615e595f92e1f396d9a8b0b24f76544",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "18 tested native scopes, GDP older vintage tails not holes. No claim all broader keys complete.",
+      "known_gap": "207 missing GDP slots all older vintage tails, zero internal; no claim all other native scopes complete"
+    },
+    {
+      "dataset": "regional-income",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/regional-income/CERTIFICATION.md",
+      "blob": "6b16dacb58bf9e7131f98770ee363873ebe06991",
+      "status": "S09_ACTIVE",
+      "disposition": "SOURCE_LIMIT",
+      "rationale": "Exact owner query reconfirms 7 absent country-years, no different income indicator substitution.",
+      "known_gap": "7 national country-years absent; exact series net disposable income EUR/capita"
+    },
+    {
+      "dataset": "inflation-hicp",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/inflation-hicp/CERTIFICATION.md",
+      "blob": "3a5993ff127647664220e413c2f780f588fba447",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "44 selected series 84/84; native missing positions retained; full simultaneous HICP persistence is receiving-team task.",
+      "known_gap": "Other native missing remain; simultaneous persistence not yet verified"
+    },
+    {
+      "dataset": "traffic-activity",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/traffic-activity/CERTIFICATION.md",
+      "blob": "b8669b86361391f2daf6c6851bf721240138844d",
+      "status": "S09_ACTIVE",
+      "disposition": "FROZEN_SCOPE",
+      "rationale": "ISTAT mileage 4753-position additive S09; 8 MIT scale holds reconciled, prior missing slots retained; Q3 2021 curves not digitized as exact values.",
+      "known_gap": "120 IT quarterly, 222 other quarterly, 24 annual missing slots; rights holds; MIT Q3 2021 original contextual only, no graph values; 8 held MIT unit cells reconciled to certified ISTAT primary source"
+    },
+    {
+      "dataset": "tourism-seasonality",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/tourism-seasonality/CERTIFICATION.md",
+      "blob": "d8f02a05ce0b69255464b3f7bfad62d5ff3549dc",
+      "status": "S09_ACTIVE",
+      "disposition": "HISTORICAL_LIMIT",
+      "rationale": "12 mapped series 84/84; 2025 definition break, pre-study deferrals and historical holes explicit.",
+      "known_gap": "2025 break, 1939–55 gaps; 419 pre-study sheets deferred"
+    },
+    {
+      "dataset": "oil-stock-import-controls",
+      "category": "socioeconomic-demand",
+      "path": "01-data-collection/socioeconomic-demand/oil-stock-import-controls/CERTIFICATION.md",
+      "blob": "afa6d156e4356148448d58a1f12a180b696b6578",
+      "status": "S09_ACTIVE",
+      "disposition": "LOGICAL_REUSE",
+      "rationale": "No new study revisions; use C1 base; candidate overlay not activated or duplicate feed.",
+      "known_gap": "No study revisions; overlay not physically activated"
+    },
+    {
+      "dataset": "policy-timeline",
+      "category": "events-and-news",
+      "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "5d9e973ceeb4534444b69524642213ec6f7248fd",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Certified companion union and separate vintages; exclusions retained.",
+      "known_gap": "99 excluded originals retained; old view v1 only"
+    },
+    {
+      "dataset": "official-press",
+      "category": "events-and-news",
+      "path": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "4a6787b023243c0fa7bbc37fed7aeb729ee42c6b",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_SOURCE_SCOPE",
+      "rationale": "2022-10-22 onward frozen publisher scope; 30 updated excluded, prior historical material not acquired.",
+      "known_gap": "30 updated excluded; before 2022-10-22 not acquired; first text unavailable; 1 irrelevant local D24"
+    },
+    {
+      "dataset": "opec-decisions",
+      "category": "events-and-news",
+      "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "b722d2d0c863b2a69e9b986b57c51c39f7b26937",
+      "status": "S09_ACTIVE",
+      "disposition": "OWNER_APPROVED_RIGHTS_EXCEPTION",
+      "rationale": "D19 owner-approved local-only 5970 originals; no shared raw upload, D24 declined candidates. Exact replay from repo impossible; minimal facts with attribution only.",
+      "known_gap": "5970 originals local-only D19; 25 new candidates declined D24"
+    },
+    {
+      "dataset": "eu-sanctions",
+      "category": "events-and-news",
+      "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md",
+      "blob": "9471d930a2744b623ed860f69ce6eea980cfbf59",
+      "status": "S09_ACTIVE",
+      "disposition": "DEFINED_LEGAL_SCOPE",
+      "rationale": "Certified source/legal timing, multi-date and missing EN exceptions retained; WAF respected.",
+      "known_gap": "30 multi-date nulls; 232 corrigenda no EN; earlier scope; WAF D24"
+    },
+    {
+      "dataset": "gdelt",
+      "category": "events-and-news",
+      "path": "01-data-collection/events-and-news/S03_GDELT_CLOSURE_DECISION_20261204.md",
+      "blob": "a2d4e1f3f1d0813dc14a6694308ffa0993f23004",
+      "status": "EXCLUDED_D13",
+      "disposition": "EXCLUDED",
+      "rationale": "D13 explicit exclusion, no reopening.",
+      "known_gap": "Explicit exclusion"
+    }
+  ],
+  "external_checks": [
+    {
+      "source": "UNdata refinery capacity",
+      "url": "https://data.un.org/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131",
+      "date": "2026-12-08",
+      "finding": "Indexed official page last update 2025-12-15; direct page open unsuccessful, no 2025 same-definition data certified."
+    },
+    {
+      "source": "Legifrance L421-49 historical",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044603193/2022-01-01",
+      "date": "2026-12-08",
+      "finding": "Official rendered text effective 2022-01-01 to 2025-02-16, exclusive electricity/hydrogen exemption in regional registration-tax section. Read-only text, original bytes not acquired."
+    },
+    {
+      "source": "Legifrance initial article 119",
+      "url": "https://www.legifrance.gouv.fr/eli/loi/2025/2/14/2025-127/jo/article_119",
+      "date": "2026-12-08",
+      "finding": "Initial law published 2025-02-15, regional decision allows half or zero rate; not actual regional rate or ownership-tax exemption. No exact effective-date assertion beyond source reviewed; original bytes not acquired."
+    },
+    {
+      "source": "Legifrance 2019 version",
+      "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069577/LEGISCTA000006179837/2019-02-08",
+      "date": "2026-12-08",
+      "finding": "Direct rendered page unavailable; no data absence inference."
+    },
+    {
+      "source": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/bollo-auto-e-tributi-regionali/tassa-automobilistica-bollo-auto/esenzione-bollo-per-acquisto-auto-a-basse-emissioni-e-agevolazioni-per-veicoli-ibridi---anno-2026",
+      "date": "2026-12-08",
+      "finding": "Current administrative guidance, references post-study 2025 law effective in 2026; cannot establish exact historic legal versions."
+    }
+  ]
+}
