@@ -1,0 +1,5332 @@
+{
+  "status": "STATIC_DDL_CENSUS_COMPLETE_SEMANTIC_RECONCILIATION_PENDING",
+  "reviewed_commit": "6169c9d170bd4250408c7b8af2b6c8d7d94645b5",
+  "scope": "81 actual numbered DDL files, all blob pins checked. Lexical declaration/CREATE TABLE clause census, including dynamic view declarations; ALTER previews are not a complete final metadata reconstruction. Initial FK edges only, SQL Server catalog not queried. No integrated deployment.",
+  "counts": {
+    "migrations": 81,
+    "tables": 95,
+    "views": 70,
+    "functions": 22,
+    "schemas": 2,
+    "alter_table_events": 11,
+    "initial_fk_clauses": 113,
+    "catalog_records": 62
+  },
+  "parts": [
+    {
+      "path": "DDL_STATIC_001_016.json",
+      "git_blob": "16588287e4832c603c1bdcaef04b87541c886ec3"
+    },
+    {
+      "path": "DDL_STATIC_017_032.json",
+      "git_blob": "9732740af35badb3dab3eb90393c075521a1b559"
+    },
+    {
+      "path": "DDL_STATIC_033_048.json",
+      "git_blob": "1485352c8e28488804df0609f156df101ef1e302"
+    },
+    {
+      "path": "DDL_STATIC_049_064.json",
+      "git_blob": "a5713b2be1a7e136f6fa3acd429062f78232a4ae"
+    },
+    {
+      "path": "DDL_STATIC_065_081.json",
+      "git_blob": "b5e9e790442a0839e0883442a8737caaf20b0ea4"
+    }
+  ],
+  "source_catalog_blob": "30a493524825f8a8cc7aa6da8258e9b1e762886a",
+  "er_blob": "475bd33870db256e7e8d3fa11d4213edd030ad5a",
+  "objects": [
+    {
+      "name": "wds.access_restrictions_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.access_restrictions_known_at",
+          "line": 94,
+          "dynamic": false,
+          "migration": "054_access_restrictions.sql",
+          "git_blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a"
+        }
+      ]
+    },
+    {
+      "name": "wds.charging_obligations_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.charging_obligations_known_at",
+          "line": 55,
+          "dynamic": false,
+          "migration": "055_charging_obligations.sql",
+          "git_blob": "b77e7e85426e4be47899a5890ae774793ee3e5ec"
+        }
+      ]
+    },
+    {
+      "name": "wds.fleet_co2_targets_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.fleet_co2_targets_known_at",
+          "line": 54,
+          "dynamic": false,
+          "migration": "061_fleet_co2_targets.sql",
+          "git_blob": "a40a699258b695e73e44ad0a324ff02da00f6d54"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_excise_rates_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.fuel_excise_rates_known_at",
+          "line": 37,
+          "dynamic": false,
+          "migration": "069_fuel_excise_rates.sql",
+          "git_blob": "895d7a0b4e76ddd47dd6e06ee4764af939233d61"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_terms_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.incentive_terms_known_at",
+          "line": 12,
+          "dynamic": false,
+          "migration": "051_incentive_views.sql",
+          "git_blob": "c99145ad3dd250d78ec7f7e24d96a57966116366"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_utilization_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.incentive_utilization_known_at",
+          "line": 38,
+          "dynamic": false,
+          "migration": "052_incentive_utilization.sql",
+          "git_blob": "09fe4b204b937e5e5f9fa0f43ce701d4e0ba51cf"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_utilization_reported_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.incentive_utilization_reported_known_at",
+          "line": 38,
+          "dynamic": false,
+          "migration": "068_incentive_utilization_reported.sql",
+          "git_blob": "e15048d3bb31e78f6bb48e2649d027115be833db"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_event_decisions_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.market_event_decisions_known_at",
+          "line": 177,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_event_quantities_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.market_event_quantities_known_at",
+          "line": 186,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_events_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.market_events_known_at",
+          "line": 169,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_event_act_links_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.news_event_act_links_known_at",
+          "line": 157,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_event_relevance_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.news_event_relevance_known_at",
+          "line": 146,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_events_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.news_events_known_at",
+          "line": 137,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.opec_decisions_first_publication_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.opec_decisions_first_publication_known_at",
+          "line": 13,
+          "dynamic": false,
+          "migration": "074_opec_decisions_analysis_views.sql",
+          "git_blob": "3acf05180807c26f57d04d7bc6a7ff468f521694"
+        }
+      ]
+    },
+    {
+      "name": "wds.policy_benefits_in_force_on",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.policy_benefits_in_force_on",
+          "line": 52,
+          "dynamic": false,
+          "migration": "058_policy_benefits.sql",
+          "git_blob": "09ad8c5868d86523957a168d74baf4791bbd4b4e"
+        }
+      ]
+    },
+    {
+      "name": "wds.policy_benefits_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.policy_benefits_known_at",
+          "line": 56,
+          "dynamic": false,
+          "migration": "058_policy_benefits.sql",
+          "git_blob": "09ad8c5868d86523957a168d74baf4791bbd4b4e"
+        }
+      ]
+    },
+    {
+      "name": "wds.policy_timeline_events_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.policy_timeline_events_known_at",
+          "line": 27,
+          "dynamic": false,
+          "migration": "069_fuel_excise_rates.sql",
+          "git_blob": "895d7a0b4e76ddd47dd6e06ee4764af939233d61"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_act_regimes_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_act_regimes_known_at",
+          "line": 81,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_energy_provisions_by_reference_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_energy_provisions_by_reference_known_at",
+          "line": 35,
+          "dynamic": false,
+          "migration": "076_sanction_provisions_by_reference.sql",
+          "git_blob": "3daa97ffab41c27fd1e9136d813d6fb580db01a8"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_energy_provisions_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_energy_provisions_known_at",
+          "line": 71,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_events_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_events_known_at",
+          "line": 58,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.vehicle_regulation_obligations_known_at",
+      "type": "FUNCTION",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.vehicle_regulation_obligations_known_at",
+          "line": 47,
+          "dynamic": false,
+          "migration": "053_vehicle_regulation_obligations.sql",
+          "git_blob": "1b7a5cd2c5806fa34aa80b3e9a446b93fb25da47"
+        }
+      ]
+    },
+    {
+      "name": "cat4_stage",
+      "type": "SCHEMA",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "SCHEMA",
+          "name": "cat4_stage",
+          "line": 1,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds",
+      "type": "SCHEMA",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "SCHEMA",
+          "name": "wds",
+          "line": 2,
+          "dynamic": true,
+          "migration": "001_provenance.sql",
+          "git_blob": "0920446f1e0674812a7310d8033e1db436c5d79a"
+        }
+      ]
+    },
+    {
+      "name": "wds.access_restriction_conditions",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.access_restriction_conditions",
+          "line": 57,
+          "dynamic": false,
+          "migration": "054_access_restrictions.sql",
+          "git_blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a"
+        }
+      ]
+    },
+    {
+      "name": "wds.access_restriction_zone_municipalities",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.access_restriction_zone_municipalities",
+          "line": 76,
+          "dynamic": false,
+          "migration": "054_access_restrictions.sql",
+          "git_blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a"
+        }
+      ]
+    },
+    {
+      "name": "wds.access_restrictions",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.access_restrictions",
+          "line": 4,
+          "dynamic": false,
+          "migration": "054_access_restrictions.sql",
+          "git_blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a"
+        }
+      ]
+    },
+    {
+      "name": "wds.aci_snapshot_metadata",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_snapshot_metadata",
+          "line": 3,
+          "dynamic": false,
+          "migration": "037_aci_vehicle_fleet.sql",
+          "git_blob": "4669848436baf0cd639b709cc78681bb3e187dd0"
+        }
+      ]
+    },
+    {
+      "name": "wds.aci_source_rows",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_source_rows",
+          "line": 33,
+          "dynamic": false,
+          "migration": "037_aci_vehicle_fleet.sql",
+          "git_blob": "4669848436baf0cd639b709cc78681bb3e187dd0"
+        }
+      ]
+    },
+    {
+      "name": "wds.aci_source_sheets",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_source_sheets",
+          "line": 15,
+          "dynamic": false,
+          "migration": "037_aci_vehicle_fleet.sql",
+          "git_blob": "4669848436baf0cd639b709cc78681bb3e187dd0"
+        }
+      ]
+    },
+    {
+      "name": "wds.aci_stock_matrix_rows",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_stock_matrix_rows",
+          "line": 44,
+          "dynamic": false,
+          "migration": "037_aci_vehicle_fleet.sql",
+          "git_blob": "4669848436baf0cd639b709cc78681bb3e187dd0"
+        }
+      ]
+    },
+    {
+      "name": "wds.aci_turnover_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_turnover_observations",
+          "line": 17,
+          "dynamic": false,
+          "migration": "062_aci_turnover.sql",
+          "git_blob": "0557b743bb06f0b5eb5f386803dda8dc174f6366"
+        }
+      ]
+    },
+    {
+      "name": "wds.aci_turnover_source_rows",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_turnover_source_rows",
+          "line": 3,
+          "dynamic": false,
+          "migration": "062_aci_turnover.sql",
+          "git_blob": "0557b743bb06f0b5eb5f386803dda8dc174f6366"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_document_cells",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_document_cells",
+          "line": 3,
+          "dynamic": false,
+          "migration": "079_cat4_document_native.sql",
+          "git_blob": "049cace58e62bd6cb37e20b8184f024788b63c56"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_document_objects",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_document_objects",
+          "line": 1,
+          "dynamic": false,
+          "migration": "079_cat4_document_native.sql",
+          "git_blob": "049cace58e62bd6cb37e20b8184f024788b63c56"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_axis",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_axis",
+          "line": 9,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_missing",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_missing",
+          "line": 15,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_numeric",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_numeric",
+          "line": 13,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_series",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_series",
+          "line": 11,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_binding",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_binding",
+          "line": 23,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_obs",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_obs",
+          "line": 21,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_response",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_response",
+          "line": 17,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_series",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_series",
+          "line": 19,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_native_batches",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_native_batches",
+          "line": 7,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_native_originals",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_native_originals",
+          "line": 5,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_native_scopes",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_native_scopes",
+          "line": 3,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_oil_revision_pairs",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_oil_revision_pairs",
+          "line": 1,
+          "dynamic": false,
+          "migration": "081_cat4_oil_revision_overlay.sql",
+          "git_blob": "fae7f2c574f89515c47c94d685747b5b055bbe3f"
+        }
+      ]
+    },
+    {
+      "name": "wds.cat4_oil_revisions",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_oil_revisions",
+          "line": 3,
+          "dynamic": false,
+          "migration": "081_cat4_oil_revision_overlay.sql",
+          "git_blob": "fae7f2c574f89515c47c94d685747b5b055bbe3f"
+        }
+      ]
+    },
+    {
+      "name": "wds.charging_infrastructure",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.charging_infrastructure",
+          "line": 27,
+          "dynamic": false,
+          "migration": "039_charging_infrastructure.sql",
+          "git_blob": "2d7d02d9bd70e6f55b3c4b9f6c73c2ae724315e1"
+        }
+      ]
+    },
+    {
+      "name": "wds.charging_obligations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.charging_obligations",
+          "line": 7,
+          "dynamic": false,
+          "migration": "055_charging_obligations.sql",
+          "git_blob": "b77e7e85426e4be47899a5890ae774793ee3e5ec"
+        }
+      ]
+    },
+    {
+      "name": "wds.charging_source_documents",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.charging_source_documents",
+          "line": 3,
+          "dynamic": false,
+          "migration": "039_charging_infrastructure.sql",
+          "git_blob": "2d7d02d9bd70e6f55b3c4b9f6c73c2ae724315e1"
+        }
+      ]
+    },
+    {
+      "name": "wds.data_sources",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.data_sources",
+          "line": 6,
+          "dynamic": false,
+          "migration": "001_provenance.sql",
+          "git_blob": "0920446f1e0674812a7310d8033e1db436c5d79a"
+        }
+      ]
+    },
+    {
+      "name": "wds.eafo_companion_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 53,
+          "dynamic": false,
+          "migration": "039_charging_infrastructure.sql",
+          "git_blob": "2d7d02d9bd70e6f55b3c4b9f6c73c2ae724315e1"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 9,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations DROP CONSTRAINT CK_eafo_companion_cell",
+          "migration": "046_eafo_companion_precision.sql",
+          "git_blob": "6b3f73ba736086cca307def66194592004a553a8"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 10,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations ALTER COLUMN value decimal(38,20) NULL",
+          "migration": "046_eafo_companion_precision.sql",
+          "git_blob": "6b3f73ba736086cca307def66194592004a553a8"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 11,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations WITH CHECK ADD CONSTRAINT CK_eafo_companion_cell CHECK(row_no>0 AND column_no>0 AND ((cell_state='numeric' AND value IS NOT NULL AND value>=0) OR (cell_state='blank' AND value IS NULL AND DATALENGTH(original_value)=0)))",
+          "migration": "046_eafo_companion_precision.sql",
+          "git_blob": "6b3f73ba736086cca307def66194592004a553a8"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 16,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations WITH CHECK ADD CONSTRAINT CK_eafo_companion_share_fraction CHECK(metric<>'companion_fleet_share_fraction' OR value IS NULL OR value<=1)",
+          "migration": "046_eafo_companion_precision.sql",
+          "git_blob": "6b3f73ba736086cca307def66194592004a553a8"
+        }
+      ]
+    },
+    {
+      "name": "wds.electricity_historical_annex",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_historical_annex",
+          "line": 41,
+          "dynamic": false,
+          "migration": "056_electricity_complementary.sql",
+          "git_blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920"
+        }
+      ]
+    },
+    {
+      "name": "wds.electricity_nonhousehold_prices",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_nonhousehold_prices",
+          "line": 3,
+          "dynamic": false,
+          "migration": "056_electricity_complementary.sql",
+          "git_blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920"
+        }
+      ]
+    },
+    {
+      "name": "wds.electricity_price_components",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_price_components",
+          "line": 23,
+          "dynamic": false,
+          "migration": "056_electricity_complementary.sql",
+          "git_blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920"
+        }
+      ]
+    },
+    {
+      "name": "wds.electricity_prices",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_prices",
+          "line": 3,
+          "dynamic": false,
+          "migration": "030_electricity_prices.sql",
+          "git_blob": "f1c9c0d8c249abaad066e0871ed479e55f0b90b0"
+        }
+      ]
+    },
+    {
+      "name": "wds.eu_oil_bulletin_fx_references",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eu_oil_bulletin_fx_references",
+          "line": 47,
+          "dynamic": false,
+          "migration": "015_eu_oil_bulletin_prices.sql",
+          "git_blob": "5396542cf10317ae897f83537a84663530d42663"
+        }
+      ]
+    },
+    {
+      "name": "wds.eu_oil_bulletin_prices",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eu_oil_bulletin_prices",
+          "line": 7,
+          "dynamic": false,
+          "migration": "015_eu_oil_bulletin_prices.sql",
+          "git_blob": "5396542cf10317ae897f83537a84663530d42663"
+        }
+      ]
+    },
+    {
+      "name": "wds.eurostat_charging_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eurostat_charging_observations",
+          "line": 4,
+          "dynamic": false,
+          "migration": "042_eurostat_charging.sql",
+          "git_blob": "832372d31ae420b9c78fac8fb1747ff4e3a5f648"
+        }
+      ]
+    },
+    {
+      "name": "wds.eurostat_regional_transport",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eurostat_regional_transport",
+          "line": 3,
+          "dynamic": false,
+          "migration": "064_eurostat_regional_transport.sql",
+          "git_blob": "2aa1e31999dd915f23f7fee2a97318acfaad4c41"
+        }
+      ]
+    },
+    {
+      "name": "wds.ev_fleet_impact",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.ev_fleet_impact",
+          "line": 3,
+          "dynamic": false,
+          "migration": "033_ev_fleet_impact.sql",
+          "git_blob": "9614490da15d0650e30a0b58cc9b0be93741aca1"
+        }
+      ]
+    },
+    {
+      "name": "wds.ev_registrations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.ev_registrations",
+          "line": 3,
+          "dynamic": false,
+          "migration": "032_ev_registrations.sql",
+          "git_blob": "b3a0cba47a1a90cf921cecd02381150b60797f71"
+        }
+      ]
+    },
+    {
+      "name": "wds.exchange_rates",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.exchange_rates",
+          "line": 7,
+          "dynamic": false,
+          "migration": "010_exchange_rates.sql",
+          "git_blob": "0c4ae27b9b0e06a3433522af325ec53a9e1e4fd7"
+        }
+      ]
+    },
+    {
+      "name": "wds.fleet_co2_targets",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fleet_co2_targets",
+          "line": 11,
+          "dynamic": false,
+          "migration": "061_fleet_co2_targets.sql",
+          "git_blob": "a40a699258b695e73e44ad0a324ff02da00f6d54"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_demand",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand",
+          "line": 8,
+          "dynamic": false,
+          "migration": "078_fuel_demand.sql",
+          "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_demand_core_map",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand_core_map",
+          "line": 93,
+          "dynamic": false,
+          "migration": "078_fuel_demand.sql",
+          "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_demand_decisions",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand_decisions",
+          "line": 76,
+          "dynamic": false,
+          "migration": "078_fuel_demand.sql",
+          "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_demand_evidence",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand_evidence",
+          "line": 43,
+          "dynamic": false,
+          "migration": "078_fuel_demand.sql",
+          "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_excise_rates",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_excise_rates",
+          "line": 7,
+          "dynamic": false,
+          "migration": "069_fuel_excise_rates.sql",
+          "git_blob": "895d7a0b4e76ddd47dd6e06ee4764af939233d61"
+        }
+      ]
+    },
+    {
+      "name": "wds.fuel_prices",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_prices",
+          "line": 5,
+          "dynamic": false,
+          "migration": "002_fuel_prices.sql",
+          "git_blob": "2b025ba5fc153c8b572bfd36036023ff4a3f424a"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.fuel_prices",
+          "line": 5,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.fuel_prices ADD source_report_date DATE NULL",
+          "migration": "005_weekly_source_report_date.sql",
+          "git_blob": "4a9fb33c531b8decf08e752e9c30ad5743c982d9"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_affordability_supplement_cells",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_affordability_supplement_cells",
+          "line": 20,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_affordability_supplement_documents",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_affordability_supplement_documents",
+          "line": 3,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_chart_documents",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_chart_documents",
+          "line": 16,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_chart_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_chart_observations",
+          "line": 33,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_ev_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_ev_observations",
+          "line": 3,
+          "dynamic": false,
+          "migration": "043_iea_ev_observations.sql",
+          "git_blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_trend_supplement_cells",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_trend_supplement_cells",
+          "line": 21,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.iea_trend_supplement_documents",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_trend_supplement_documents",
+          "line": 4,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_application_windows",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_application_windows",
+          "line": 5,
+          "dynamic": false,
+          "migration": "059_incentive_application_windows.sql",
+          "git_blob": "372d9604478cb78db851e4ef05955973a1a55b09"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_funding",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_funding",
+          "line": 31,
+          "dynamic": false,
+          "migration": "050_incentive_grant_terms.sql",
+          "git_blob": "c9d598115d9953e282e416df0b468a61d796b7ee"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_grant_terms",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_grant_terms",
+          "line": 3,
+          "dynamic": false,
+          "migration": "050_incentive_grant_terms.sql",
+          "git_blob": "c9d598115d9953e282e416df0b468a61d796b7ee"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_programs",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_programs",
+          "line": 3,
+          "dynamic": false,
+          "migration": "048_incentive_programs.sql",
+          "git_blob": "45d7e11747e143d33230a7bd76896405eb9a9d79"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_utilization",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_utilization",
+          "line": 4,
+          "dynamic": false,
+          "migration": "052_incentive_utilization.sql",
+          "git_blob": "09fe4b204b937e5e5f9fa0f43ce701d4e0ba51cf"
+        }
+      ]
+    },
+    {
+      "name": "wds.incentive_utilization_reported",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_utilization_reported",
+          "line": 6,
+          "dynamic": false,
+          "migration": "068_incentive_utilization_reported.sql",
+          "git_blob": "e15048d3bb31e78f6bb48e2649d027115be833db"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_event_decisions",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_event_decisions",
+          "line": 47,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_event_quantities",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_event_quantities",
+          "line": 87,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_event_snapshot_lineage",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_event_snapshot_lineage",
+          "line": 146,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.market_events",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_events",
+          "line": 12,
+          "dynamic": false,
+          "migration": "073_market_events.sql",
+          "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a"
+        }
+      ]
+    },
+    {
+      "name": "wds.mimit_charging_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.mimit_charging_observations",
+          "line": 21,
+          "dynamic": false,
+          "migration": "044_mimit_charging.sql",
+          "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d"
+        }
+      ]
+    },
+    {
+      "name": "wds.mimit_charging_reports",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.mimit_charging_reports",
+          "line": 3,
+          "dynamic": false,
+          "migration": "044_mimit_charging.sql",
+          "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d"
+        }
+      ]
+    },
+    {
+      "name": "wds.motus_workbook_cells",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.motus_workbook_cells",
+          "line": 3,
+          "dynamic": false,
+          "migration": "041_motus_workbook_native.sql",
+          "git_blob": "d02256bb57c43026022c85c7817880dbbdfe01df"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_event_act_links",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_event_act_links",
+          "line": 56,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_event_relevance",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_event_relevance",
+          "line": 84,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_events",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_events",
+          "line": 11,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.news_snapshot_lineage",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_snapshot_lineage",
+          "line": 115,
+          "dynamic": false,
+          "migration": "071_news_events.sql",
+          "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b"
+        }
+      ]
+    },
+    {
+      "name": "wds.oil_market_prices",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_market_prices",
+          "line": 7,
+          "dynamic": false,
+          "migration": "012_oil_market_prices.sql",
+          "git_blob": "85c993bc386df5a818716511411a046b4028f785"
+        }
+      ]
+    },
+    {
+      "name": "wds.oil_production",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_production",
+          "line": 37,
+          "dynamic": false,
+          "migration": "020_eia_opec_crude_production.sql",
+          "git_blob": "2d1dc36e4366ff6fc52e063a48c25560bae5fed6"
+        }
+      ]
+    },
+    {
+      "name": "wds.oil_production_series",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_production_series",
+          "line": 11,
+          "dynamic": false,
+          "migration": "020_eia_opec_crude_production.sql",
+          "git_blob": "2d1dc36e4366ff6fc52e063a48c25560bae5fed6"
+        }
+      ]
+    },
+    {
+      "name": "wds.oil_supply_month_calendar",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_supply_month_calendar",
+          "line": 86,
+          "dynamic": false,
+          "migration": "017_eurostat_oil_supply.sql",
+          "git_blob": "0b364de24c46b6855ba9682cbaa0f172f7624325"
+        }
+      ]
+    },
+    {
+      "name": "wds.oil_supply_nonzero",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_supply_nonzero",
+          "line": 10,
+          "dynamic": false,
+          "migration": "017_eurostat_oil_supply.sql",
+          "git_blob": "0b364de24c46b6855ba9682cbaa0f172f7624325"
+        }
+      ]
+    },
+    {
+      "name": "wds.oil_supply_zero_runs",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_supply_zero_runs",
+          "line": 47,
+          "dynamic": false,
+          "migration": "017_eurostat_oil_supply.sql",
+          "git_blob": "0b364de24c46b6855ba9682cbaa0f172f7624325"
+        }
+      ]
+    },
+    {
+      "name": "wds.policy_benefits",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.policy_benefits",
+          "line": 4,
+          "dynamic": false,
+          "migration": "058_policy_benefits.sql",
+          "git_blob": "09ad8c5868d86523957a168d74baf4791bbd4b4e"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.policy_benefits",
+          "line": 7,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.policy_benefits DROP CONSTRAINT CK_policy_benefits_basis",
+          "migration": "060_policy_benefits_validity_basis.sql",
+          "git_blob": "f696dd086c39b0d878fd1b68cdec6f688fa3569e"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.policy_benefits",
+          "line": 8,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.policy_benefits WITH CHECK ADD CONSTRAINT CK_policy_benefits_basis CHECK( (validity_basis='CONSOLIDATED_CURRENT_AT_RETRIEVAL' AND valid_from IS NULL AND valid_to IS NULL) OR (validity_basis IN('NORMATTIVA_VERSION_INTERVAL','STATED_EFFECTIVE_DATE','BOE_FECHA_VIGENCIA', 'ARIANNA_VERSION_INTERVAL','STATED_ENTRY_INTO_FORCE_RULE') AND valid_from IS NOT NULL))",
+          "migration": "060_policy_benefits_validity_basis.sql",
+          "git_blob": "f696dd086c39b0d878fd1b68cdec6f688fa3569e"
+        }
+      ]
+    },
+    {
+      "name": "wds.policy_events",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.policy_events",
+          "line": 4,
+          "dynamic": false,
+          "migration": "049_policy_events.sql",
+          "git_blob": "7c164b1e08b2f99d9df9518fac6cbf61c6c4baf1"
+        }
+      ]
+    },
+    {
+      "name": "wds.refinery_capacity",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.refinery_capacity",
+          "line": 10,
+          "dynamic": false,
+          "migration": "022_undata_refinery_capacity.sql",
+          "git_blob": "d1dd957d817832db4bf2088a463de75da3d2e7bc"
+        }
+      ]
+    },
+    {
+      "name": "wds.reported_fuel_market_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.reported_fuel_market_observations",
+          "line": 6,
+          "dynamic": false,
+          "migration": "026_reported_fuel_market_observations.sql",
+          "git_blob": "7257bcc9b8b3be4078945dab7c437a110b87a62e"
+        }
+      ]
+    },
+    {
+      "name": "wds.reported_fuel_market_recovery_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.reported_fuel_market_recovery_observations",
+          "line": 5,
+          "dynamic": false,
+          "migration": "028_reported_fuel_market_recovery.sql",
+          "git_blob": "c26b58d7f81b30b0e8177719b8c4314618729d26"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_act_regimes",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.sanction_act_regimes",
+          "line": 35,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_energy_provisions",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.sanction_energy_provisions",
+          "line": 6,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.sanction_energy_provisions_by_reference",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.sanction_energy_provisions_by_reference",
+          "line": 8,
+          "dynamic": false,
+          "migration": "076_sanction_provisions_by_reference.sql",
+          "git_blob": "3daa97ffab41c27fd1e9136d813d6fb580db01a8"
+        }
+      ]
+    },
+    {
+      "name": "wds.source_snapshots",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.source_snapshots",
+          "line": 18,
+          "dynamic": false,
+          "migration": "001_provenance.sql",
+          "git_blob": "0920446f1e0674812a7310d8033e1db436c5d79a"
+        }
+      ]
+    },
+    {
+      "name": "wds.station_fuel_prices",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 9,
+          "dynamic": false,
+          "migration": "007_station_fuel_prices.sql",
+          "git_blob": "e0c8e5039d034c10d9503988c6fcc879ad4b6c2e"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 12,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_fuel_prices ADD source_fuel_label_sha256 AS ISNULL(CONVERT(BINARY(32),HASHBYTES('SHA2_256',CONVERT(VARBINARY(200),source_fuel_label))), CONVERT(BINARY(32),0x00)) PERSISTED",
+          "migration": "025_mimit_price_original_fuel_binary_key.sql",
+          "git_blob": "c5d17f191a2a5ca4bd6e2308c4764d061c820b63"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 23,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_fuel_prices DROP CONSTRAINT PK_wds_station_fuel_prices",
+          "migration": "025_mimit_price_original_fuel_binary_key.sql",
+          "git_blob": "c5d17f191a2a5ca4bd6e2308c4764d061c820b63"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 32,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_fuel_prices ADD CONSTRAINT PK_wds_station_fuel_prices_source_binary PRIMARY KEY (source_id,snapshot_date,station_id,source_fuel_label_sha256,is_self)",
+          "migration": "025_mimit_price_original_fuel_binary_key.sql",
+          "git_blob": "c5d17f191a2a5ca4bd6e2308c4764d061c820b63"
+        }
+      ]
+    },
+    {
+      "name": "wds.station_registry_snapshots",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.station_registry_snapshots",
+          "line": 19,
+          "dynamic": false,
+          "migration": "008_station_registry_snapshots.sql",
+          "git_blob": "1d39585ac5b60a83cf9a34681c04bd4af668550e"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_registry_snapshots",
+          "line": 12,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_registry_snapshots ALTER COLUMN source_manager NVARCHAR(MAX) NULL",
+          "migration": "024_mimit_registry_original_manager_unbounded.sql",
+          "git_blob": "331a35deabb41d063d90a071374226ff5208264d"
+        }
+      ]
+    },
+    {
+      "name": "wds.stations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.stations",
+          "line": 10,
+          "dynamic": false,
+          "migration": "008_station_registry_snapshots.sql",
+          "git_blob": "1d39585ac5b60a83cf9a34681c04bd4af668550e"
+        }
+      ]
+    },
+    {
+      "name": "wds.unrae_european_market_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_european_market_observations",
+          "line": 3,
+          "dynamic": false,
+          "migration": "047_unrae_european_market_observations.sql",
+          "git_blob": "0acd6d04b0f9a4607cc1e51cccf820112e36f76d"
+        }
+      ]
+    },
+    {
+      "name": "wds.unrae_november_native_tokens",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_november_native_tokens",
+          "line": 3,
+          "dynamic": false,
+          "migration": "067_unrae_november_native_tokens.sql",
+          "git_blob": "3f6ecbdd9c9f7c5e67782781ae2ef8d3eef9c498"
+        }
+      ]
+    },
+    {
+      "name": "wds.unrae_registration_observations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_registration_observations",
+          "line": 19,
+          "dynamic": false,
+          "migration": "035_unrae_registration_observations.sql",
+          "git_blob": "b70b20b25924f6cdcbb5e0b22cb0a4d7495480d4"
+        }
+      ]
+    },
+    {
+      "name": "wds.unrae_report_snapshots",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_report_snapshots",
+          "line": 3,
+          "dynamic": false,
+          "migration": "035_unrae_registration_observations.sql",
+          "git_blob": "b70b20b25924f6cdcbb5e0b22cb0a4d7495480d4"
+        }
+      ]
+    },
+    {
+      "name": "wds.vehicle_fleet",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.vehicle_fleet",
+          "line": 61,
+          "dynamic": false,
+          "migration": "037_aci_vehicle_fleet.sql",
+          "git_blob": "4669848436baf0cd639b709cc78681bb3e187dd0"
+        }
+      ]
+    },
+    {
+      "name": "wds.vehicle_regulation_obligations",
+      "type": "TABLE",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.vehicle_regulation_obligations",
+          "line": 4,
+          "dynamic": false,
+          "migration": "053_vehicle_regulation_obligations.sql",
+          "git_blob": "1b7a5cd2c5806fa34aa80b3e9a446b93fb25da47"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_access_restriction_euro5_schedule",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_access_restriction_euro5_schedule",
+          "line": 98,
+          "dynamic": false,
+          "migration": "054_access_restrictions.sql",
+          "git_blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_aci_autotrend_national",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_autotrend_national",
+          "line": 2,
+          "dynamic": false,
+          "migration": "063_aci_turnover_views.sql",
+          "git_blob": "2d0e1d4a21008115fb847b1a0542521dc374a748"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_aci_fleet_matrix_cells",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_fleet_matrix_cells",
+          "line": 8,
+          "dynamic": false,
+          "migration": "038_aci_vehicle_fleet_views.sql",
+          "git_blob": "3226d7fa85896292a360d85585dc4604c875452d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_aci_national_passenger_stock",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_national_passenger_stock",
+          "line": 15,
+          "dynamic": false,
+          "migration": "038_aci_vehicle_fleet_views.sql",
+          "git_blob": "3226d7fa85896292a360d85585dc4604c875452d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_aci_source_cells",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_source_cells",
+          "line": 2,
+          "dynamic": false,
+          "migration": "038_aci_vehicle_fleet_views.sql",
+          "git_blob": "3226d7fa85896292a360d85585dc4604c875452d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_aci_turnover_counts",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_turnover_counts",
+          "line": 6,
+          "dynamic": false,
+          "migration": "063_aci_turnover_views.sql",
+          "git_blob": "2d0e1d4a21008115fb847b1a0542521dc374a748"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_brent_eur_daily",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_brent_eur_daily",
+          "line": 4,
+          "dynamic": false,
+          "migration": "013_brent_fx_daily_view.sql",
+          "git_blob": "e43280df4bf6c21e6083a44f9d8b4269edb0df53"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_brent_monthly",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_brent_monthly",
+          "line": 3,
+          "dynamic": false,
+          "migration": "014_brent_monthly_view.sql",
+          "git_blob": "3e5d790fa86b09b57ba674f9624ae6201ba7652a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_cat4_document_numeric_candidates",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "VIEW",
+          "name": "wds.v_cat4_document_numeric_candidates",
+          "line": 5,
+          "dynamic": false,
+          "migration": "079_cat4_document_native.sql",
+          "git_blob": "049cace58e62bd6cb37e20b8184f024788b63c56"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_cat4_euro_numeric_native",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "VIEW",
+          "name": "wds.v_cat4_euro_numeric_native",
+          "line": 25,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_cat4_istat_numeric_native",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "VIEW",
+          "name": "wds.v_cat4_istat_numeric_native",
+          "line": 27,
+          "dynamic": false,
+          "migration": "080_cat4_native_scopes.sql",
+          "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_cat4_oil_supply_candidate",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_cat4_oil_supply_candidate",
+          "line": 7,
+          "dynamic": false,
+          "migration": "081_cat4_oil_revision_overlay.sql",
+          "git_blob": "fae7f2c574f89515c47c94d685747b5b055bbe3f"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_eafo_quarterly_public_points",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eafo_quarterly_public_points",
+          "line": 2,
+          "dynamic": false,
+          "migration": "040_charging_infrastructure_views.sql",
+          "git_blob": "24bcb444987360fbe650d1663be447705d4e886e"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_eia_opec_world_production",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eia_opec_world_production",
+          "line": 4,
+          "dynamic": false,
+          "migration": "021_eia_opec_crude_production_view.sql",
+          "git_blob": "d73358049c5f189495b7542ded79ab510eacf758"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_electricity_components_eur",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_electricity_components_eur",
+          "line": 7,
+          "dynamic": false,
+          "migration": "057_electricity_complementary_views.sql",
+          "git_blob": "583cff4dbe2aaf2aa4c661bdc0fd59b9e395cafc"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_ember_monthly_ev_share",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_ember_monthly_ev_share",
+          "line": 1,
+          "dynamic": false,
+          "migration": "034_ev_registrations_view.sql",
+          "git_blob": "f8fbf4e5b462a426c513ef2ccf8e5a5dda76f411"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_eu_oil_bulletin_road_fuels",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eu_oil_bulletin_road_fuels",
+          "line": 4,
+          "dynamic": false,
+          "migration": "016_eu_oil_bulletin_road_fuels_view.sql",
+          "git_blob": "137992b9cbc85ad713d3594dbf469544f85b8834"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_eurostat_charging_annual_points",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eurostat_charging_annual_points",
+          "line": 27,
+          "dynamic": false,
+          "migration": "042_eurostat_charging.sql",
+          "git_blob": "832372d31ae420b9c78fac8fb1747ff4e3a5f648"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_eurostat_regional_charging",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eurostat_regional_charging",
+          "line": 34,
+          "dynamic": false,
+          "migration": "064_eurostat_regional_transport.sql",
+          "git_blob": "2aa1e31999dd915f23f7fee2a97318acfaad4c41"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_eurostat_regional_vehicle_stock",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eurostat_regional_vehicle_stock",
+          "line": 37,
+          "dynamic": false,
+          "migration": "064_eurostat_regional_transport.sql",
+          "git_blob": "2aa1e31999dd915f23f7fee2a97318acfaad4c41"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_exchange_rates_monthly",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_exchange_rates_monthly",
+          "line": 3,
+          "dynamic": false,
+          "migration": "011_exchange_rates_monthly_view.sql",
+          "git_blob": "183816fc0a1c81ff3c46e532a32e5702655f13db"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_fuel_demand_core_monthly",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_demand_core_monthly",
+          "line": 127,
+          "dynamic": false,
+          "migration": "078_fuel_demand.sql",
+          "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_fuel_demand_native_resolved",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_demand_native_resolved",
+          "line": 112,
+          "dynamic": false,
+          "migration": "078_fuel_demand.sql",
+          "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_fuel_market_all_reported",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_market_all_reported",
+          "line": 2,
+          "dynamic": true,
+          "migration": "029_reported_fuel_market_recovery_views.sql",
+          "git_blob": "e10e6cafcb50d02de90f28a0a84acd0ff5d446c0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_fuel_market_all_series",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_market_all_series",
+          "line": 15,
+          "dynamic": true,
+          "migration": "029_reported_fuel_market_recovery_views.sql",
+          "git_blob": "e10e6cafcb50d02de90f28a0a84acd0ff5d446c0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_fuel_prices_monthly",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_prices_monthly",
+          "line": 2,
+          "dynamic": false,
+          "migration": "004_monthly_view.sql",
+          "git_blob": "b215f9515c7c18b05b483338210e1d1be27c069f"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_fuel_prices_weekly",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_prices_weekly",
+          "line": 2,
+          "dynamic": false,
+          "migration": "006_weekly_view.sql",
+          "git_blob": "f1f2a52446228baab34b520eef004c9d2fb6bb54"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_household_electricity_eur_kwh",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_household_electricity_eur_kwh",
+          "line": 1,
+          "dynamic": false,
+          "migration": "031_electricity_prices_view.sql",
+          "git_blob": "dd0bc178730e9826a729cf1a80ec615c73474eb0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_annual",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_annual",
+          "line": 60,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_corrigendum_values",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_corrigendum_values",
+          "line": 54,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_price_means",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_price_means",
+          "line": 68,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_printed_claims",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_printed_claims",
+          "line": 51,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_supplement_native_chart_positions",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_supplement_native_chart_positions",
+          "line": 47,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_tco_country",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_tco_country",
+          "line": 58,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_affordability_trend_chart_references",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_trend_chart_references",
+          "line": 70,
+          "dynamic": false,
+          "migration": "066_iea_affordability_supplement.sql",
+          "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_chart_numeric_positions",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_chart_numeric_positions",
+          "line": 72,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_2025_vintage",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_2025_vintage",
+          "line": 55,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_2026_canonical",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_2026_canonical",
+          "line": 32,
+          "dynamic": false,
+          "migration": "043_iea_ev_observations.sql",
+          "git_blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90"
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_2026_canonical",
+          "line": 2,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_historical",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_historical",
+          "line": 41,
+          "dynamic": false,
+          "migration": "043_iea_ev_observations.sql",
+          "git_blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_legacy",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_legacy",
+          "line": 47,
+          "dynamic": false,
+          "migration": "043_iea_ev_observations.sql",
+          "git_blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90"
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_legacy",
+          "line": 11,
+          "dynamic": false,
+          "migration": "045_iea_affordability.sql",
+          "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_legacy_supplement",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_legacy_supplement",
+          "line": 62,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_model_assumptions",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_model_assumptions",
+          "line": 65,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_periodic_supplement",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_periodic_supplement",
+          "line": 68,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_ev_projections",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_projections",
+          "line": 44,
+          "dynamic": false,
+          "migration": "043_iea_ev_observations.sql",
+          "git_blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_iea_trend_chart_native_positions",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_trend_chart_native_positions",
+          "line": 73,
+          "dynamic": false,
+          "migration": "065_iea_trend_supplement.sql",
+          "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_incentive_terms",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_incentive_terms",
+          "line": 4,
+          "dynamic": false,
+          "migration": "051_incentive_views.sql",
+          "git_blob": "c99145ad3dd250d78ec7f7e24d96a57966116366"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_mimit_charging_estimates",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_estimates",
+          "line": 51,
+          "dynamic": false,
+          "migration": "044_mimit_charging.sql",
+          "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_mimit_charging_exact_prices",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_exact_prices",
+          "line": 47,
+          "dynamic": false,
+          "migration": "044_mimit_charging.sql",
+          "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_mimit_charging_headlines",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_headlines",
+          "line": 55,
+          "dynamic": false,
+          "migration": "044_mimit_charging.sql",
+          "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_mimit_charging_survey",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_survey",
+          "line": 57,
+          "dynamic": false,
+          "migration": "044_mimit_charging.sql",
+          "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_mimit_current_daily_price_registry",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_current_daily_price_registry",
+          "line": 5,
+          "dynamic": false,
+          "migration": "019_mimit_current_daily_join_view.sql",
+          "git_blob": "9221af61e04757409e994031e0bd72bd046015fe"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_mimit_report_components",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_report_components",
+          "line": 10,
+          "dynamic": true,
+          "migration": "027_reported_fuel_market_views.sql",
+          "git_blob": "0b6bca89d403bd0671240b77b6dc11c4abbfc34d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_motus_charging_observations_exact",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_motus_charging_observations_exact",
+          "line": 16,
+          "dynamic": false,
+          "migration": "041_motus_workbook_native.sql",
+          "git_blob": "d02256bb57c43026022c85c7817880dbbdfe01df"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_nonhousehold_electricity_eur_kwh",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_nonhousehold_electricity_eur_kwh",
+          "line": 1,
+          "dynamic": false,
+          "migration": "057_electricity_complementary_views.sql",
+          "git_blob": "583cff4dbe2aaf2aa4c661bdc0fd59b9e395cafc"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_official_press_monthly_mase",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_official_press_monthly_mase",
+          "line": 9,
+          "dynamic": false,
+          "migration": "072_official_press_monthly_view.sql",
+          "git_blob": "150a27f6e988a90ee1e913d882d95ad6c9aec0aa"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_oil_supply_all_observed",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_oil_supply_all_observed",
+          "line": 5,
+          "dynamic": false,
+          "migration": "018_eurostat_oil_supply_view.sql",
+          "git_blob": "5fd75593be453b12e168fbb59a586507b95cf727"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_opec_decisions_first_publication",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_decisions_first_publication",
+          "line": 42,
+          "dynamic": false,
+          "migration": "074_opec_decisions_analysis_views.sql",
+          "git_blob": "3acf05180807c26f57d04d7bc6a7ff468f521694"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_opec_decisions_monthly",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_decisions_monthly",
+          "line": 52,
+          "dynamic": false,
+          "migration": "074_opec_decisions_analysis_views.sql",
+          "git_blob": "3acf05180807c26f57d04d7bc6a7ff468f521694"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_opec_target_production_country_month",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_production_country_month",
+          "line": 108,
+          "dynamic": false,
+          "migration": "074_opec_decisions_analysis_views.sql",
+          "git_blob": "3acf05180807c26f57d04d7bc6a7ff468f521694"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_opec_target_production_country_month_v2",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_production_country_month_v2",
+          "line": 15,
+          "dynamic": false,
+          "migration": "075_opec_target_views_v2.sql",
+          "git_blob": "d726690e8e422ea3db6a5f673debaa3b8cbf1168"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_opec_target_vs_eia_country_month",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_vs_eia_country_month",
+          "line": 134,
+          "dynamic": false,
+          "migration": "074_opec_decisions_analysis_views.sql",
+          "git_blob": "3acf05180807c26f57d04d7bc6a7ff468f521694"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_opec_target_vs_eia_country_month_v2",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_vs_eia_country_month_v2",
+          "line": 41,
+          "dynamic": false,
+          "migration": "075_opec_target_views_v2.sql",
+          "git_blob": "d726690e8e422ea3db6a5f673debaa3b8cbf1168"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_policy_timeline_monthly_excise",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_policy_timeline_monthly_excise",
+          "line": 50,
+          "dynamic": false,
+          "migration": "069_fuel_excise_rates.sql",
+          "git_blob": "895d7a0b4e76ddd47dd6e06ee4764af939233d61"
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_policy_timeline_monthly_excise",
+          "line": 8,
+          "dynamic": false,
+          "migration": "077_policy_timeline_monthly_view_act_key.sql",
+          "git_blob": "f7b3eb97a2ccb9af5a1b00e0e7a33ddeeadceaef"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_recovery_report_components",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_recovery_report_components",
+          "line": 21,
+          "dynamic": true,
+          "migration": "029_reported_fuel_market_recovery_views.sql",
+          "git_blob": "e10e6cafcb50d02de90f28a0a84acd0ff5d446c0"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_refinery_capacity_observed",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_refinery_capacity_observed",
+          "line": 3,
+          "dynamic": false,
+          "migration": "023_undata_refinery_capacity_view.sql",
+          "git_blob": "e00dbda1ceaf52a948d1204b586f3d5bfc3e6488"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_reported_fuel_market_series",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_reported_fuel_market_series",
+          "line": 2,
+          "dynamic": true,
+          "migration": "027_reported_fuel_market_views.sql",
+          "git_blob": "0b6bca89d403bd0671240b77b6dc11c4abbfc34d"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_sanction_events_brent",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_sanction_events_brent",
+          "line": 92,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_sanction_monthly_mase",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_sanction_monthly_mase",
+          "line": 108,
+          "dynamic": false,
+          "migration": "070_sanction_energy_provisions.sql",
+          "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_station_prices_with_registry",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_station_prices_with_registry",
+          "line": 4,
+          "dynamic": false,
+          "migration": "009_station_price_registry_view.sql",
+          "git_blob": "f37ad17c3575867c23440cc3dc19b4d091c21b2e"
+        }
+      ]
+    },
+    {
+      "name": "wds.v_unrae_monthly_ev_counts",
+      "type": "VIEW",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_unrae_monthly_ev_counts",
+          "line": 3,
+          "dynamic": false,
+          "migration": "036_unrae_registration_views.sql",
+          "git_blob": "748d347f1a0307dd8c28d1983dbde28e173f68d9"
+        }
+      ]
+    }
+  ],
+  "initial_fk_edges": [
+    {
+      "child": "wds.access_restriction_conditions",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "054_access_restrictions.sql",
+      "clause": "CONSTRAINT FK_access_restriction_conditions_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.access_restriction_zone_municipalities",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "054_access_restrictions.sql",
+      "clause": "CONSTRAINT FK_access_restriction_zone_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.access_restrictions",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "054_access_restrictions.sql",
+      "clause": "CONSTRAINT FK_access_restrictions_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.access_restrictions",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "054_access_restrictions.sql",
+      "clause": "CONSTRAINT FK_access_restrictions_supporting FOREIGN KEY(source_id,supporting_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.aci_snapshot_metadata",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "037_aci_vehicle_fleet.sql",
+      "clause": "CONSTRAINT FK_aci_snapshot_metadata FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.aci_source_rows",
+      "parent": "wds.aci_source_sheets",
+      "columns": "sheet_id",
+      "migration": "037_aci_vehicle_fleet.sql",
+      "clause": "CONSTRAINT FK_aci_row_sheet FOREIGN KEY(sheet_id) REFERENCES wds.aci_source_sheets(sheet_id)"
+    },
+    {
+      "child": "wds.aci_source_sheets",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "037_aci_vehicle_fleet.sql",
+      "clause": "CONSTRAINT FK_aci_sheet_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.aci_stock_matrix_rows",
+      "parent": "wds.aci_source_rows",
+      "columns": "sheet_id,row_no",
+      "migration": "037_aci_vehicle_fleet.sql",
+      "clause": "CONSTRAINT FK_aci_matrix_row FOREIGN KEY(sheet_id,row_no) REFERENCES wds.aci_source_rows(sheet_id,row_no)"
+    },
+    {
+      "child": "wds.aci_turnover_observations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "062_aci_turnover.sql",
+      "clause": "CONSTRAINT FK_aci_turnover_fact_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.aci_turnover_source_rows",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "062_aci_turnover.sql",
+      "clause": "CONSTRAINT FK_aci_turnover_rows_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.cat4_document_cells",
+      "parent": "wds.cat4_document_objects",
+      "columns": "object_key",
+      "migration": "079_cat4_document_native.sql",
+      "clause": "object_key CHAR(64) NOT NULL REFERENCES wds.cat4_document_objects(object_key)"
+    },
+    {
+      "child": "wds.cat4_document_objects",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "079_cat4_document_native.sql",
+      "clause": "FOREIGN KEY(source_id,parent_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.cat4_euro_axis",
+      "parent": "wds.cat4_native_batches",
+      "columns": "scope_id,batch_no",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+    },
+    {
+      "child": "wds.cat4_euro_missing",
+      "parent": "wds.cat4_euro_series",
+      "columns": "scope_id,batch_no,row_id",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id)"
+    },
+    {
+      "child": "wds.cat4_euro_missing",
+      "parent": "wds.cat4_euro_axis",
+      "columns": "scope_id,batch_no,pos",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,first_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+    },
+    {
+      "child": "wds.cat4_euro_missing",
+      "parent": "wds.cat4_euro_axis",
+      "columns": "scope_id,batch_no,pos",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,last_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+    },
+    {
+      "child": "wds.cat4_euro_numeric",
+      "parent": "wds.cat4_euro_series",
+      "columns": "scope_id,batch_no,row_id",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id)"
+    },
+    {
+      "child": "wds.cat4_euro_numeric",
+      "parent": "wds.cat4_euro_axis",
+      "columns": "scope_id,batch_no,pos",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+    },
+    {
+      "child": "wds.cat4_euro_series",
+      "parent": "wds.cat4_native_batches",
+      "columns": "scope_id,batch_no",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+    },
+    {
+      "child": "wds.cat4_istat_binding",
+      "parent": "wds.cat4_istat_series",
+      "columns": "scope_id,batch_no,sid",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid)"
+    },
+    {
+      "child": "wds.cat4_istat_binding",
+      "parent": "wds.cat4_istat_response",
+      "columns": "scope_id,batch_no,response_sha",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,response_sha) REFERENCES wds.cat4_istat_response(scope_id,batch_no,response_sha)"
+    },
+    {
+      "child": "wds.cat4_istat_obs",
+      "parent": "wds.cat4_istat_series",
+      "columns": "scope_id,batch_no,sid",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid)"
+    },
+    {
+      "child": "wds.cat4_istat_response",
+      "parent": "wds.cat4_native_batches",
+      "columns": "scope_id,batch_no",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+    },
+    {
+      "child": "wds.cat4_istat_series",
+      "parent": "wds.cat4_native_batches",
+      "columns": "scope_id,batch_no",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+    },
+    {
+      "child": "wds.cat4_native_batches",
+      "parent": "wds.cat4_native_scopes",
+      "columns": "scope_id",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "scope_id INT NOT NULL REFERENCES wds.cat4_native_scopes(scope_id)"
+    },
+    {
+      "child": "wds.cat4_native_originals",
+      "parent": "wds.cat4_native_scopes",
+      "columns": "scope_id,source_id",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(scope_id,source_id) REFERENCES wds.cat4_native_scopes(scope_id,source_id)"
+    },
+    {
+      "child": "wds.cat4_native_originals",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "FOREIGN KEY(source_id,original_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.cat4_native_scopes",
+      "parent": "wds.data_sources",
+      "columns": "source_id",
+      "migration": "080_cat4_native_scopes.sql",
+      "clause": "source_id VARCHAR(64) NOT NULL REFERENCES wds.data_sources(source_id)"
+    },
+    {
+      "child": "wds.cat4_oil_revision_pairs",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "081_cat4_oil_revision_overlay.sql",
+      "clause": "FOREIGN KEY(source_id,old_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.cat4_oil_revision_pairs",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "081_cat4_oil_revision_overlay.sql",
+      "clause": "FOREIGN KEY(source_id,new_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.cat4_oil_revisions",
+      "parent": "wds.cat4_oil_revision_pairs",
+      "columns": "pair_key",
+      "migration": "081_cat4_oil_revision_overlay.sql",
+      "clause": "pair_key CHAR(64) NOT NULL REFERENCES wds.cat4_oil_revision_pairs(pair_key)"
+    },
+    {
+      "child": "wds.charging_infrastructure",
+      "parent": "wds.charging_source_documents",
+      "columns": "source_id,document_id,snapshot_sha256",
+      "migration": "039_charging_infrastructure.sql",
+      "clause": "CONSTRAINT FK_charging_infrastructure_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.charging_obligations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "055_charging_obligations.sql",
+      "clause": "CONSTRAINT FK_co_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.charging_obligations",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "055_charging_obligations.sql",
+      "clause": "CONSTRAINT FK_co_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.charging_source_documents",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "039_charging_infrastructure.sql",
+      "clause": "CONSTRAINT FK_charging_document_snapshot FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.eafo_companion_observations",
+      "parent": "wds.charging_source_documents",
+      "columns": "source_id,document_id,snapshot_sha256",
+      "migration": "039_charging_infrastructure.sql",
+      "clause": "CONSTRAINT FK_eafo_companion_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.electricity_historical_annex",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "056_electricity_complementary.sql",
+      "clause": "CONSTRAINT FK_elec_annex_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.electricity_nonhousehold_prices",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "056_electricity_complementary.sql",
+      "clause": "CONSTRAINT FK_elec_nonhouse_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.electricity_price_components",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "056_electricity_complementary.sql",
+      "clause": "CONSTRAINT FK_elec_components_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.electricity_prices",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "030_electricity_prices.sql",
+      "clause": "CONSTRAINT FK_wds_electricity_prices_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.eu_oil_bulletin_fx_references",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "015_eu_oil_bulletin_prices.sql",
+      "clause": "CONSTRAINT FK_wds_eu_oil_fx_refs_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.eu_oil_bulletin_prices",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "015_eu_oil_bulletin_prices.sql",
+      "clause": "CONSTRAINT FK_wds_eu_oil_bulletin_prices_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.eurostat_charging_observations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "042_eurostat_charging.sql",
+      "clause": "CONSTRAINT FK_eurostat_charging_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.eurostat_regional_transport",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "064_eurostat_regional_transport.sql",
+      "clause": "CONSTRAINT FK_eurostat_regional_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.ev_fleet_impact",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "033_ev_fleet_impact.sql",
+      "clause": "CONSTRAINT FK_wds_ev_fleet_impact_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.ev_registrations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "032_ev_registrations.sql",
+      "clause": "CONSTRAINT FK_wds_ev_registrations_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.exchange_rates",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "010_exchange_rates.sql",
+      "clause": "CONSTRAINT FK_wds_exchange_rates_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.fleet_co2_targets",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "061_fleet_co2_targets.sql",
+      "clause": "CONSTRAINT FK_fct_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.fleet_co2_targets",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "061_fleet_co2_targets.sql",
+      "clause": "CONSTRAINT FK_fct_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.fuel_demand",
+      "parent": "wds.data_sources",
+      "columns": "source_id",
+      "migration": "078_fuel_demand.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_demand_source FOREIGN KEY(source_id) REFERENCES wds.data_sources(source_id)"
+    },
+    {
+      "child": "wds.fuel_demand_core_map",
+      "parent": "wds.fuel_demand",
+      "columns": "source_id,fact_value_id",
+      "migration": "078_fuel_demand.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_demand_core_map_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id)"
+    },
+    {
+      "child": "wds.fuel_demand_decisions",
+      "parent": "wds.data_sources",
+      "columns": "source_id",
+      "migration": "078_fuel_demand.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_demand_decisions_source FOREIGN KEY(source_id) REFERENCES wds.data_sources(source_id)"
+    },
+    {
+      "child": "wds.fuel_demand_decisions",
+      "parent": "wds.fuel_demand",
+      "columns": "source_id,observation_key,fact_value_id",
+      "migration": "078_fuel_demand.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_demand_decisions_selected FOREIGN KEY(source_id,observation_key,selected_fact_id) REFERENCES wds.fuel_demand(source_id,observation_key,fact_value_id)"
+    },
+    {
+      "child": "wds.fuel_demand_evidence",
+      "parent": "wds.fuel_demand",
+      "columns": "source_id,fact_value_id",
+      "migration": "078_fuel_demand.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_demand_evidence_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id)"
+    },
+    {
+      "child": "wds.fuel_demand_evidence",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "078_fuel_demand.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_demand_evidence_snapshot FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.fuel_excise_rates",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "069_fuel_excise_rates.sql",
+      "clause": "CONSTRAINT FK_fuel_excise_rates_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.fuel_excise_rates",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "069_fuel_excise_rates.sql",
+      "clause": "CONSTRAINT FK_fuel_excise_rates_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.fuel_prices",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "002_fuel_prices.sql",
+      "clause": "CONSTRAINT FK_wds_fuel_prices_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_affordability_supplement_cells",
+      "parent": "wds.iea_affordability_supplement_documents",
+      "columns": "source_id,source_snapshot_sha256",
+      "migration": "066_iea_affordability_supplement.sql",
+      "clause": "CONSTRAINT FK_iea_aff_supp_cell_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_affordability_supplement_documents(source_id,source_snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_affordability_supplement_documents",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "066_iea_affordability_supplement.sql",
+      "clause": "CONSTRAINT FK_iea_aff_supp_doc_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_chart_documents",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "045_iea_affordability.sql",
+      "clause": "CONSTRAINT FK_iea_chart_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_chart_observations",
+      "parent": "wds.iea_chart_documents",
+      "columns": "source_id,source_snapshot_sha256",
+      "migration": "045_iea_affordability.sql",
+      "clause": "CONSTRAINT FK_iea_chart_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_chart_documents(source_id,source_snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_ev_observations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "043_iea_ev_observations.sql",
+      "clause": "CONSTRAINT FK_iea_ev_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_trend_supplement_cells",
+      "parent": "wds.iea_trend_supplement_documents",
+      "columns": "source_id,source_snapshot_sha256",
+      "migration": "065_iea_trend_supplement.sql",
+      "clause": "CONSTRAINT FK_iea_trend_supp_cell_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_trend_supplement_documents(source_id,source_snapshot_sha256)"
+    },
+    {
+      "child": "wds.iea_trend_supplement_documents",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "065_iea_trend_supplement.sql",
+      "clause": "CONSTRAINT FK_iea_trend_supp_doc_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.incentive_application_windows",
+      "parent": "wds.policy_events",
+      "columns": "source_id,source_snapshot_sha256,event_code",
+      "migration": "059_incentive_application_windows.sql",
+      "clause": "CONSTRAINT FK_application_windows_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)"
+    },
+    {
+      "child": "wds.incentive_funding",
+      "parent": "wds.policy_events",
+      "columns": "source_id,source_snapshot_sha256,event_code",
+      "migration": "050_incentive_grant_terms.sql",
+      "clause": "CONSTRAINT FK_funding_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)"
+    },
+    {
+      "child": "wds.incentive_grant_terms",
+      "parent": "wds.policy_events",
+      "columns": "source_id,source_snapshot_sha256,event_code",
+      "migration": "050_incentive_grant_terms.sql",
+      "clause": "CONSTRAINT FK_grant_terms_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)"
+    },
+    {
+      "child": "wds.incentive_programs",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "048_incentive_programs.sql",
+      "clause": "CONSTRAINT FK_incentive_programs_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.incentive_utilization",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "052_incentive_utilization.sql",
+      "clause": "CONSTRAINT FK_incentive_utilization_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.incentive_utilization_reported",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "068_incentive_utilization_reported.sql",
+      "clause": "CONSTRAINT FK_incentive_utilization_reported_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.market_event_decisions",
+      "parent": "wds.market_events",
+      "columns": "source_id, release_key",
+      "migration": "073_market_events.sql",
+      "clause": "CONSTRAINT FK_market_event_decisions_event FOREIGN KEY (source_id, release_key) REFERENCES wds.market_events(source_id, release_key)"
+    },
+    {
+      "child": "wds.market_event_decisions",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "073_market_events.sql",
+      "clause": "CONSTRAINT FK_market_event_decisions_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.market_event_quantities",
+      "parent": "wds.market_events",
+      "columns": "source_id, release_key",
+      "migration": "073_market_events.sql",
+      "clause": "CONSTRAINT FK_market_event_quantities_event FOREIGN KEY (source_id, release_key) REFERENCES wds.market_events(source_id, release_key)"
+    },
+    {
+      "child": "wds.market_event_quantities",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "073_market_events.sql",
+      "clause": "CONSTRAINT FK_market_event_quantities_file FOREIGN KEY (source_id, file_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.market_event_snapshot_lineage",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "073_market_events.sql",
+      "clause": "CONSTRAINT FK_market_event_snapshot_lineage_snapshot FOREIGN KEY (source_id, snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.market_events",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "073_market_events.sql",
+      "clause": "CONSTRAINT FK_market_events_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.mimit_charging_observations",
+      "parent": "wds.mimit_charging_reports",
+      "columns": "source_id,source_snapshot_sha256",
+      "migration": "044_mimit_charging.sql",
+      "clause": "CONSTRAINT FK_mimit_observations_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.mimit_charging_reports(source_id,source_snapshot_sha256)"
+    },
+    {
+      "child": "wds.mimit_charging_reports",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "044_mimit_charging.sql",
+      "clause": "CONSTRAINT FK_mimit_reports_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.motus_workbook_cells",
+      "parent": "wds.charging_source_documents",
+      "columns": "source_id,document_id,snapshot_sha256",
+      "migration": "041_motus_workbook_native.sql",
+      "clause": "CONSTRAINT FK_motus_workbook_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.news_event_act_links",
+      "parent": "wds.news_events",
+      "columns": "source_id, source_snapshot_sha256, item_url",
+      "migration": "071_news_events.sql",
+      "clause": "CONSTRAINT FK_news_event_act_links_item FOREIGN KEY (source_id, source_snapshot_sha256, item_url) REFERENCES wds.news_events(source_id, source_snapshot_sha256, item_url)"
+    },
+    {
+      "child": "wds.news_event_act_links",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "071_news_events.sql",
+      "clause": "CONSTRAINT FK_news_event_act_links_act FOREIGN KEY (linked_source_id, linked_source_snapshot_sha256, linked_event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.news_event_relevance",
+      "parent": "wds.news_events",
+      "columns": "source_id, source_snapshot_sha256, item_url",
+      "migration": "071_news_events.sql",
+      "clause": "CONSTRAINT FK_news_event_relevance_item FOREIGN KEY (source_id, source_snapshot_sha256, item_url) REFERENCES wds.news_events(source_id, source_snapshot_sha256, item_url)"
+    },
+    {
+      "child": "wds.news_events",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "071_news_events.sql",
+      "clause": "CONSTRAINT FK_news_events_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.news_events",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "071_news_events.sql",
+      "clause": "CONSTRAINT FK_news_events_listing_snapshot FOREIGN KEY (source_id, listing_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.news_snapshot_lineage",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "071_news_events.sql",
+      "clause": "CONSTRAINT FK_news_snapshot_lineage_snapshot FOREIGN KEY (source_id, snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.oil_market_prices",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "012_oil_market_prices.sql",
+      "clause": "CONSTRAINT FK_wds_oil_market_prices_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.oil_production",
+      "parent": "wds.oil_production_series",
+      "columns": "source_id,original_series_id",
+      "migration": "020_eia_opec_crude_production.sql",
+      "clause": "CONSTRAINT FK_oil_production_series FOREIGN KEY(source_id,original_series_id) REFERENCES wds.oil_production_series(source_id,original_series_id)"
+    },
+    {
+      "child": "wds.oil_production",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "020_eia_opec_crude_production.sql",
+      "clause": "CONSTRAINT FK_oil_production_snapshots FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.oil_production_series",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "020_eia_opec_crude_production.sql",
+      "clause": "CONSTRAINT FK_oil_production_series_snapshots FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.oil_supply_nonzero",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "017_eurostat_oil_supply.sql",
+      "clause": "CONSTRAINT FK_wds_oil_supply_nonzero_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.oil_supply_zero_runs",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "017_eurostat_oil_supply.sql",
+      "clause": "CONSTRAINT FK_wds_oil_supply_zero_runs_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.policy_benefits",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "058_policy_benefits.sql",
+      "clause": "CONSTRAINT FK_policy_benefits_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.policy_events",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "049_policy_events.sql",
+      "clause": "CONSTRAINT FK_policy_events_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.refinery_capacity",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "022_undata_refinery_capacity.sql",
+      "clause": "CONSTRAINT FK_wds_refinery_capacity_snapshots FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.reported_fuel_market_observations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "026_reported_fuel_market_observations.sql",
+      "clause": "CONSTRAINT FK_wds_reported_fuel_source FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.reported_fuel_market_recovery_observations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "028_reported_fuel_market_recovery.sql",
+      "clause": "CONSTRAINT FK_wds_recovery_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.sanction_act_regimes",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "070_sanction_energy_provisions.sql",
+      "clause": "CONSTRAINT FK_sanction_act_regimes_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.sanction_energy_provisions",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "070_sanction_energy_provisions.sql",
+      "clause": "CONSTRAINT FK_sanction_energy_provisions_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.sanction_energy_provisions",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "070_sanction_energy_provisions.sql",
+      "clause": "CONSTRAINT FK_sanction_energy_provisions_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.sanction_energy_provisions_by_reference",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "076_sanction_provisions_by_reference.sql",
+      "clause": "CONSTRAINT FK_sanction_energy_provisions_by_reference_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    },
+    {
+      "child": "wds.source_snapshots",
+      "parent": "wds.data_sources",
+      "columns": "source_id",
+      "migration": "001_provenance.sql",
+      "clause": "CONSTRAINT FK_wds_snapshot_source FOREIGN KEY (source_id) REFERENCES wds.data_sources(source_id)"
+    },
+    {
+      "child": "wds.station_fuel_prices",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "007_station_fuel_prices.sql",
+      "clause": "CONSTRAINT FK_wds_station_prices_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots (source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.station_registry_snapshots",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "008_station_registry_snapshots.sql",
+      "clause": "CONSTRAINT FK_wds_station_registry_source_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.station_registry_snapshots",
+      "parent": "wds.stations",
+      "columns": "station_id",
+      "migration": "008_station_registry_snapshots.sql",
+      "clause": "CONSTRAINT FK_wds_station_registry_station FOREIGN KEY (station_id) REFERENCES wds.stations(station_id)"
+    },
+    {
+      "child": "wds.unrae_european_market_observations",
+      "parent": "wds.unrae_report_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "047_unrae_european_market_observations.sql",
+      "clause": "CONSTRAINT FK_wds_unrae_european_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.unrae_november_native_tokens",
+      "parent": "wds.unrae_report_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "067_unrae_november_native_tokens.sql",
+      "clause": "CONSTRAINT FK_unrae_november_native_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.unrae_registration_observations",
+      "parent": "wds.unrae_report_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "035_unrae_registration_observations.sql",
+      "clause": "CONSTRAINT FK_wds_unrae_observation_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.unrae_report_snapshots",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "035_unrae_registration_observations.sql",
+      "clause": "CONSTRAINT FK_wds_unrae_report_snapshots FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.vehicle_fleet",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id,snapshot_sha256",
+      "migration": "037_aci_vehicle_fleet.sql",
+      "clause": "CONSTRAINT FK_vehicle_fleet_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+    },
+    {
+      "child": "wds.vehicle_fleet",
+      "parent": "wds.aci_source_rows",
+      "columns": "sheet_id,row_no",
+      "migration": "037_aci_vehicle_fleet.sql",
+      "clause": "CONSTRAINT FK_vehicle_fleet_row FOREIGN KEY(source_sheet_id,source_row_no) REFERENCES wds.aci_source_rows(sheet_id,row_no)"
+    },
+    {
+      "child": "wds.vehicle_regulation_obligations",
+      "parent": "wds.source_snapshots",
+      "columns": "source_id, snapshot_sha256",
+      "migration": "053_vehicle_regulation_obligations.sql",
+      "clause": "CONSTRAINT FK_vro_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+    },
+    {
+      "child": "wds.vehicle_regulation_obligations",
+      "parent": "wds.policy_events",
+      "columns": "source_id, source_snapshot_sha256, event_code",
+      "migration": "053_vehicle_regulation_obligations.sql",
+      "clause": "CONSTRAINT FK_vro_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+    }
+  ],
+  "catalog": [
+    {
+      "source_id": "MASE_MONTHLY_FUEL_PRICES",
+      "category": "fuel-market",
+      "dataset_slug": "mase-monthly-prices",
+      "sql_target": "wds.fuel_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://sisen.mase.gov.it/dgsaie/prezzi-mensili-carburanti",
+      "target_tokens": [
+        "wds.fuel_prices"
+      ],
+      "resolved_targets": [
+        "wds.fuel_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__MASE_WEEKLY_PRICES",
+      "category": "fuel-market",
+      "dataset_slug": "mase-weekly-prices",
+      "sql_target": "wds.fuel_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://sisen.mase.gov.it/dgsaie/prezzi-settimanali-carburanti",
+      "target_tokens": [
+        "wds.fuel_prices"
+      ],
+      "resolved_targets": [
+        "wds.fuel_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__MIMIT_STATION_PRICES",
+      "category": "fuel-market",
+      "dataset_slug": "mimit-station-prices",
+      "sql_target": "wds.station_fuel_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-archivio-prezzi",
+      "target_tokens": [
+        "wds.station_fuel_prices"
+      ],
+      "resolved_targets": [
+        "wds.station_fuel_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__MIMIT_DAILY_PRICES",
+      "category": "fuel-market",
+      "dataset_slug": "mimit-daily-prices",
+      "sql_target": "wds.station_fuel_prices + wds.station_registry_snapshots",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
+      "target_tokens": [
+        "wds.station_fuel_prices",
+        "wds.station_registry_snapshots"
+      ],
+      "resolved_targets": [
+        "wds.station_fuel_prices",
+        "wds.station_registry_snapshots"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__MIMIT_STATION_REGISTRY",
+      "category": "fuel-market",
+      "dataset_slug": "mimit-station-registry",
+      "sql_target": "wds.stations + wds.station_registry_snapshots",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti",
+      "target_tokens": [
+        "wds.stations",
+        "wds.station_registry_snapshots"
+      ],
+      "resolved_targets": [
+        "wds.station_registry_snapshots",
+        "wds.stations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__EU_OIL_BULLETIN",
+      "category": "fuel-market",
+      "dataset_slug": "eu-oil-bulletin",
+      "sql_target": "wds.eu_oil_bulletin_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "target_tokens": [
+        "wds.eu_oil_bulletin_prices"
+      ],
+      "resolved_targets": [
+        "wds.eu_oil_bulletin_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__BRENT_CRUDE",
+      "category": "fuel-market",
+      "dataset_slug": "brent-crude",
+      "sql_target": "wds.oil_market_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls",
+      "target_tokens": [
+        "wds.oil_market_prices"
+      ],
+      "resolved_targets": [
+        "wds.oil_market_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__ECB_FX",
+      "category": "fuel-market",
+      "dataset_slug": "ecb-fx",
+      "sql_target": "wds.exchange_rates",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+      "target_tokens": [
+        "wds.exchange_rates"
+      ],
+      "resolved_targets": [
+        "wds.exchange_rates"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__REFINED_WHOLESALE",
+      "category": "fuel-market",
+      "dataset_slug": "refined-wholesale",
+      "sql_target": "wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations",
+      "design_status": "ddl_defined",
+      "official_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti",
+      "target_tokens": [
+        "wds.reported_fuel_market_observations",
+        "wds.reported_fuel_market_recovery_observations"
+      ],
+      "resolved_targets": [
+        "wds.reported_fuel_market_observations",
+        "wds.reported_fuel_market_recovery_observations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__RETAIL_MARGINS",
+      "category": "fuel-market",
+      "dataset_slug": "retail-margins",
+      "sql_target": "wds.reported_fuel_market_observations + wds.reported_fuel_market_recovery_observations",
+      "design_status": "ddl_defined",
+      "official_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/relazione-trimestrale-carburanti",
+      "target_tokens": [
+        "wds.reported_fuel_market_observations",
+        "wds.reported_fuel_market_recovery_observations"
+      ],
+      "resolved_targets": [
+        "wds.reported_fuel_market_observations",
+        "wds.reported_fuel_market_recovery_observations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__REFINERY_CAPACITY",
+      "category": "fuel-market",
+      "dataset_slug": "refinery-capacity",
+      "sql_target": "wds.refinery_capacity",
+      "design_status": "ddl_defined",
+      "official_url": "https://data.un.org/legacy/Data.aspx?d=EDATA&f=cmID%3ACR%3BtrID%3A131",
+      "target_tokens": [
+        "wds.refinery_capacity"
+      ],
+      "resolved_targets": [
+        "wds.refinery_capacity"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__OIL_IMPORTS_STOCKS",
+      "category": "fuel-market",
+      "dataset_slug": "oil-imports-stocks",
+      "sql_target": "wds.oil_supply_nonzero + wds.oil_supply_zero_runs",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/databrowser/product/view/nrg_stk_oilm",
+      "target_tokens": [
+        "wds.oil_supply_nonzero",
+        "wds.oil_supply_zero_runs"
+      ],
+      "resolved_targets": [
+        "wds.oil_supply_nonzero",
+        "wds.oil_supply_zero_runs"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "FUEL_MARKET__OPEC_PRODUCTION",
+      "category": "fuel-market",
+      "dataset_slug": "opec-production",
+      "sql_target": "wds.oil_production + wds.oil_production_series",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.eia.gov/opendata/bulk/INTL.zip",
+      "target_tokens": [
+        "wds.oil_production",
+        "wds.oil_production_series"
+      ],
+      "resolved_targets": [
+        "wds.oil_production",
+        "wds.oil_production_series"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+      "category": "policies-and-incentives",
+      "dataset_slug": "ev-incentives",
+      "sql_target": "wds.incentive_programs",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/incentivi/ecobonus-automotive",
+      "target_tokens": [
+        "wds.incentive_programs"
+      ],
+      "resolved_targets": [
+        "wds.incentive_programs"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "ev-incentives-gap-recovery",
+      "sql_target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.gazzettaufficiale.it/eli/gu/2012/08/11/187/so/171/sg/pdf",
+      "target_tokens": [
+        "wds.incentive_programs",
+        "wds.policy_events",
+        "wds.incentive_grant_terms"
+      ],
+      "resolved_targets": [
+        "wds.incentive_grant_terms",
+        "wds.incentive_programs",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__ECOBONUS_BOOKINGS",
+      "category": "policies-and-incentives",
+      "dataset_slug": "ecobonus-bookings",
+      "sql_target": "wds.incentive_utilization + wds.incentive_utilization_reported",
+      "design_status": "ddl_defined",
+      "official_url": "https://ecobonus.mimit.gov.it/dati-e-numeri",
+      "target_tokens": [
+        "wds.incentive_utilization",
+        "wds.incentive_utilization_reported"
+      ],
+      "resolved_targets": [
+        "wds.incentive_utilization",
+        "wds.incentive_utilization_reported"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+      "category": "policies-and-incentives",
+      "dataset_slug": "environmental-regulations",
+      "sql_target": "wds.policy_events + wds.vehicle_regulation_obligations",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.normattiva.it/",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.vehicle_regulation_obligations"
+      ],
+      "resolved_targets": [
+        "wds.policy_events",
+        "wds.vehicle_regulation_obligations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "environmental-regulations-gap-recovery",
+      "sql_target": "wds.policy_events + wds.vehicle_regulation_obligations",
+      "design_status": "ddl_defined",
+      "official_url": "https://publications.europa.eu/",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.vehicle_regulation_obligations"
+      ],
+      "resolved_targets": [
+        "wds.policy_events",
+        "wds.vehicle_regulation_obligations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES",
+      "category": "policies-and-incentives",
+      "dataset_slug": "local-emission-zones",
+      "sql_target": "wds.access_restrictions",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.regione.lombardia.it/ambiente-e-territorio/qualita-dell-aria/misure-permanenti-per-migliorare-la-qualita-dell-aria",
+      "target_tokens": [
+        "wds.access_restrictions"
+      ],
+      "resolved_targets": [
+        "wds.access_restrictions"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+      "category": "policies-and-incentives",
+      "dataset_slug": "ev-tax-benefits",
+      "sql_target": "wds.policy_benefits + wds.policy_events",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1953-02-05;39",
+      "target_tokens": [
+        "wds.policy_benefits",
+        "wds.policy_events"
+      ],
+      "resolved_targets": [
+        "wds.policy_benefits",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "ev-tax-benefits-gap-recovery",
+      "sql_target": "wds.policy_benefits + wds.policy_events",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.regione.campania.it/normativa/userFile/documents/attachments/1906_36_2020Vigente.pdf",
+      "target_tokens": [
+        "wds.policy_benefits",
+        "wds.policy_events"
+      ],
+      "resolved_targets": [
+        "wds.policy_benefits",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+      "category": "policies-and-incentives",
+      "dataset_slug": "eu-co2-standards",
+      "sql_target": "wds.policy_events + wds.fleet_co2_targets",
+      "design_status": "ddl_defined",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2019/631/oj",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.fleet_co2_targets"
+      ],
+      "resolved_targets": [
+        "wds.fleet_co2_targets",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "eu-co2-standards-gap-recovery",
+      "sql_target": "wds.policy_events + wds.fleet_co2_targets",
+      "design_status": "ddl_defined",
+      "official_url": "https://eur-lex.europa.eu/eli/dec_impl/2023/1623/oj",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.fleet_co2_targets"
+      ],
+      "resolved_targets": [
+        "wds.fleet_co2_targets",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+      "category": "policies-and-incentives",
+      "dataset_slug": "afir-charging-mandates",
+      "sql_target": "wds.policy_events + wds.charging_obligations",
+      "design_status": "ddl_defined",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.charging_obligations"
+      ],
+      "resolved_targets": [
+        "wds.charging_obligations",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "afir-charging-mandates-gap-recovery",
+      "sql_target": "wds.policy_events + wds.charging_obligations",
+      "design_status": "ddl_defined",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1679/oj",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.charging_obligations"
+      ],
+      "resolved_targets": [
+        "wds.charging_obligations",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+      "category": "policies-and-incentives",
+      "dataset_slug": "charging-grants",
+      "sql_target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms + wds.incentive_funding + wds.incentive_application_windows",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/incentivi/bonus-colonnine-domestiche",
+      "target_tokens": [
+        "wds.incentive_programs",
+        "wds.policy_events",
+        "wds.incentive_grant_terms",
+        "wds.incentive_funding",
+        "wds.incentive_application_windows"
+      ],
+      "resolved_targets": [
+        "wds.incentive_application_windows",
+        "wds.incentive_funding",
+        "wds.incentive_grant_terms",
+        "wds.incentive_programs",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "charging-grants-gap-recovery",
+      "sql_target": "wds.incentive_programs + wds.policy_events + wds.incentive_grant_terms + wds.incentive_funding + wds.incentive_application_windows",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.gazzettaufficiale.it/eli/gu/2001/04/05/80/sg/pdf",
+      "target_tokens": [
+        "wds.incentive_programs",
+        "wds.policy_events",
+        "wds.incentive_grant_terms",
+        "wds.incentive_funding",
+        "wds.incentive_application_windows"
+      ],
+      "resolved_targets": [
+        "wds.incentive_application_windows",
+        "wds.incentive_funding",
+        "wds.incentive_grant_terms",
+        "wds.incentive_programs",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__EV_REGISTRATIONS",
+      "category": "electric-mobility",
+      "dataset_slug": "ev-registrations",
+      "sql_target": "wds.ev_registrations + wds.ev_fleet_impact",
+      "design_status": "ddl_defined",
+      "official_url": "https://ember-energy.org/data/monthly-ev-sales-data/",
+      "target_tokens": [
+        "wds.ev_registrations",
+        "wds.ev_fleet_impact"
+      ],
+      "resolved_targets": [
+        "wds.ev_fleet_impact",
+        "wds.ev_registrations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ITALY_REGISTRATIONS",
+      "category": "electric-mobility",
+      "dataset_slug": "italy-registrations",
+      "sql_target": "wds.unrae_registration_observations + wds.unrae_report_snapshots + wds.unrae_european_market_observations + wds.unrae_november_native_tokens",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.unrae.it/dati-statistici/immatricolazioni",
+      "target_tokens": [
+        "wds.unrae_registration_observations",
+        "wds.unrae_report_snapshots",
+        "wds.unrae_european_market_observations",
+        "wds.unrae_november_native_tokens"
+      ],
+      "resolved_targets": [
+        "wds.unrae_european_market_observations",
+        "wds.unrae_november_native_tokens",
+        "wds.unrae_registration_observations",
+        "wds.unrae_report_snapshots"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_FLEET",
+      "category": "electric-mobility",
+      "dataset_slug": "aci-fleet",
+      "sql_target": "wds.vehicle_fleet + wds.aci_source_sheets + wds.aci_source_rows + wds.aci_stock_matrix_rows + wds.aci_snapshot_metadata",
+      "design_status": "ddl_defined",
+      "official_url": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/",
+      "target_tokens": [
+        "wds.vehicle_fleet",
+        "wds.aci_source_sheets",
+        "wds.aci_source_rows",
+        "wds.aci_stock_matrix_rows",
+        "wds.aci_snapshot_metadata"
+      ],
+      "resolved_targets": [
+        "wds.aci_snapshot_metadata",
+        "wds.aci_source_rows",
+        "wds.aci_source_sheets",
+        "wds.aci_stock_matrix_rows",
+        "wds.vehicle_fleet"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+      "category": "electric-mobility",
+      "dataset_slug": "charging-infrastructure",
+      "sql_target": "wds.charging_infrastructure + wds.charging_source_documents + wds.eafo_companion_observations",
+      "design_status": "ddl_defined",
+      "official_url": "https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/infrastructure",
+      "target_tokens": [
+        "wds.charging_infrastructure",
+        "wds.charging_source_documents",
+        "wds.eafo_companion_observations"
+      ],
+      "resolved_targets": [
+        "wds.charging_infrastructure",
+        "wds.charging_source_documents",
+        "wds.eafo_companion_observations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__MOTUS_E_CHARGING",
+      "category": "electric-mobility",
+      "dataset_slug": "motus-e-charging",
+      "sql_target": "wds.charging_infrastructure + wds.charging_source_documents + wds.motus_workbook_cells",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.motus-e.org/studi_e_ricerche/le-infrastrutture-di-ricarica-a-uso-pubblico-in-italiasettima-edizione/",
+      "target_tokens": [
+        "wds.charging_infrastructure",
+        "wds.charging_source_documents",
+        "wds.motus_workbook_cells"
+      ],
+      "resolved_targets": [
+        "wds.charging_infrastructure",
+        "wds.charging_source_documents",
+        "wds.motus_workbook_cells"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__EUROSTAT_CHARGING",
+      "category": "electric-mobility",
+      "dataset_slug": "eurostat-charging",
+      "sql_target": "wds.eurostat_charging_observations + wds.eurostat_regional_transport",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/databrowser/product/page/road_if_rchev",
+      "target_tokens": [
+        "wds.eurostat_charging_observations",
+        "wds.eurostat_regional_transport"
+      ],
+      "resolved_targets": [
+        "wds.eurostat_charging_observations",
+        "wds.eurostat_regional_transport"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELECTRICITY_PRICES",
+      "category": "electric-mobility",
+      "dataset_slug": "electricity-prices",
+      "sql_target": "wds.electricity_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table?lang=en",
+      "target_tokens": [
+        "wds.electricity_prices"
+      ],
+      "resolved_targets": [
+        "wds.electricity_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__PUBLIC_CHARGING_COSTS",
+      "category": "electric-mobility",
+      "dataset_slug": "public-charging-costs",
+      "sql_target": "wds.mimit_charging_reports + wds.mimit_charging_observations",
+      "design_status": "ddl_defined",
+      "official_url": "https://osservaprezzi.mise.gov.it/garante-per-la-sorveglianza-dei-prezzi/monitoraggi-2/carburanti/approfondimenti-mensili-ricarica-elettrica-per-autovetture",
+      "target_tokens": [
+        "wds.mimit_charging_reports",
+        "wds.mimit_charging_observations"
+      ],
+      "resolved_targets": [
+        "wds.mimit_charging_observations",
+        "wds.mimit_charging_reports"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS",
+      "category": "electric-mobility",
+      "dataset_slug": "global-ev-trends",
+      "sql_target": "wds.iea_ev_observations + wds.iea_trend_supplement_documents + wds.iea_trend_supplement_cells",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer",
+      "target_tokens": [
+        "wds.iea_ev_observations",
+        "wds.iea_trend_supplement_documents",
+        "wds.iea_trend_supplement_cells"
+      ],
+      "resolved_targets": [
+        "wds.iea_ev_observations",
+        "wds.iea_trend_supplement_cells",
+        "wds.iea_trend_supplement_documents"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY",
+      "category": "electric-mobility",
+      "dataset_slug": "vehicle-affordability",
+      "sql_target": "wds.iea_ev_observations + wds.iea_chart_documents + wds.iea_chart_observations + wds.iea_affordability_supplement_documents + wds.iea_affordability_supplement_cells",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.iea.org/reports/global-ev-outlook-2026",
+      "target_tokens": [
+        "wds.iea_ev_observations",
+        "wds.iea_chart_documents",
+        "wds.iea_chart_observations",
+        "wds.iea_affordability_supplement_documents",
+        "wds.iea_affordability_supplement_cells"
+      ],
+      "resolved_targets": [
+        "wds.iea_affordability_supplement_cells",
+        "wds.iea_affordability_supplement_documents",
+        "wds.iea_chart_documents",
+        "wds.iea_chart_observations",
+        "wds.iea_ev_observations"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "fuel-consumption",
+      "sql_target": "wds.fuel_demand + wds.fuel_demand_evidence",
+      "design_status": "ddl_defined",
+      "official_url": "https://sisen.mase.gov.it/dgsaie/consumi-petroliferi",
+      "target_tokens": [
+        "wds.fuel_demand",
+        "wds.fuel_demand_evidence"
+      ],
+      "resolved_targets": [
+        "wds.fuel_demand",
+        "wds.fuel_demand_evidence"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_ENV",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "fuel-consumption/istat-environmental",
+      "sql_target": "wds.fuel_demand + wds.fuel_demand_evidence",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mase.gov.it/sites/default/files/archivio/biblioteca/Annuario_statistiche_ambientali_2009.pdf",
+      "target_tokens": [
+        "wds.fuel_demand",
+        "wds.fuel_demand_evidence"
+      ],
+      "resolved_targets": [
+        "wds.fuel_demand",
+        "wds.fuel_demand_evidence"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_HISTORY",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "fuel-consumption/istat-history",
+      "sql_target": "wds.fuel_demand + wds.fuel_demand_evidence",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.istat.it/wp-content/uploads/2019/03/cap_1.pdf",
+      "target_tokens": [
+        "wds.fuel_demand",
+        "wds.fuel_demand_evidence"
+      ],
+      "resolved_targets": [
+        "wds.fuel_demand",
+        "wds.fuel_demand_evidence"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "economic-controls",
+      "sql_target": "wds.cat4_istat_* + wds.cat4_document_cells",
+      "design_status": "ddl_defined",
+      "official_url": "https://esploradati.istat.it/",
+      "target_tokens": [
+        "wds.cat4_istat_*",
+        "wds.cat4_document_cells"
+      ],
+      "resolved_targets": [
+        "wds.cat4_document_cells",
+        "wds.cat4_istat_binding",
+        "wds.cat4_istat_obs",
+        "wds.cat4_istat_response",
+        "wds.cat4_istat_series"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "regional-income",
+      "sql_target": "wds.cat4_euro_*",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/databrowser/product/page/nama_10r_2hhinc",
+      "target_tokens": [
+        "wds.cat4_euro_*"
+      ],
+      "resolved_targets": [
+        "wds.cat4_euro_axis",
+        "wds.cat4_euro_missing",
+        "wds.cat4_euro_numeric",
+        "wds.cat4_euro_series"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "inflation-hicp",
+      "sql_target": "wds.cat4_euro_*",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_midx/default/table?lang=en",
+      "target_tokens": [
+        "wds.cat4_euro_*"
+      ],
+      "resolved_targets": [
+        "wds.cat4_euro_axis",
+        "wds.cat4_euro_missing",
+        "wds.cat4_euro_numeric",
+        "wds.cat4_euro_series"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "traffic-activity",
+      "sql_target": "wds.cat4_euro_* + wds.cat4_document_cells",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mit.gov.it/",
+      "target_tokens": [
+        "wds.cat4_euro_*",
+        "wds.cat4_document_cells"
+      ],
+      "resolved_targets": [
+        "wds.cat4_document_cells",
+        "wds.cat4_euro_axis",
+        "wds.cat4_euro_missing",
+        "wds.cat4_euro_numeric",
+        "wds.cat4_euro_series"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "tourism-seasonality",
+      "sql_target": "wds.cat4_euro_* + wds.cat4_istat_* + wds.cat4_document_cells",
+      "design_status": "ddl_defined",
+      "official_url": "https://esploradati.istat.it/",
+      "target_tokens": [
+        "wds.cat4_euro_*",
+        "wds.cat4_istat_*",
+        "wds.cat4_document_cells"
+      ],
+      "resolved_targets": [
+        "wds.cat4_document_cells",
+        "wds.cat4_euro_axis",
+        "wds.cat4_euro_missing",
+        "wds.cat4_euro_numeric",
+        "wds.cat4_euro_series",
+        "wds.cat4_istat_binding",
+        "wds.cat4_istat_obs",
+        "wds.cat4_istat_response",
+        "wds.cat4_istat_series"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "SOCIOECONOMIC_DEMAND__OIL_STOCK_IMPORT_CONTROLS",
+      "category": "socioeconomic-demand",
+      "dataset_slug": "oil-stock-import-controls",
+      "sql_target": "wds.v_oil_supply_all_observed + wds.v_cat4_oil_supply_candidate (reuse FUEL_MARKET__OIL_IMPORTS_STOCKS)",
+      "design_status": "candidate",
+      "official_url": "https://ec.europa.eu/eurostat/databrowser/product/view/nrg_ti_oilm",
+      "target_tokens": [
+        "wds.v_oil_supply_all_observed",
+        "wds.v_cat4_oil_supply_candidate"
+      ],
+      "resolved_targets": [
+        "wds.v_cat4_oil_supply_candidate",
+        "wds.v_oil_supply_all_observed"
+      ],
+      "unresolved_targets": [],
+      "role": "LOGICAL_REUSE_CANDIDATE_OVERLAY"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE",
+      "category": "events-and-news",
+      "dataset_slug": "policy-timeline",
+      "sql_target": "wds.policy_events + wds.fuel_excise_rates",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.normattiva.it/",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.fuel_excise_rates"
+      ],
+      "resolved_targets": [
+        "wds.fuel_excise_rates",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__GDELT_NEWS",
+      "category": "events-and-news",
+      "dataset_slug": "gdelt-news",
+      "sql_target": "wds.news_events",
+      "design_status": "candidate",
+      "official_url": "https://www.gdeltproject.org/data.html",
+      "target_tokens": [
+        "wds.news_events"
+      ],
+      "resolved_targets": [
+        "wds.news_events"
+      ],
+      "unresolved_targets": [],
+      "role": "EXCLUDED_D13"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+      "category": "events-and-news",
+      "dataset_slug": "official-press",
+      "sql_target": "wds.news_events + wds.news_event_act_links + wds.news_event_relevance + wds.news_snapshot_lineage",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/notizie-stampa",
+      "target_tokens": [
+        "wds.news_events",
+        "wds.news_event_act_links",
+        "wds.news_event_relevance",
+        "wds.news_snapshot_lineage"
+      ],
+      "resolved_targets": [
+        "wds.news_event_act_links",
+        "wds.news_event_relevance",
+        "wds.news_events",
+        "wds.news_snapshot_lineage"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__OPEC_DECISIONS",
+      "category": "events-and-news",
+      "dataset_slug": "opec-decisions",
+      "sql_target": "wds.market_events + wds.market_event_decisions + wds.market_event_quantities + wds.market_event_snapshot_lineage",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.opec.org/",
+      "target_tokens": [
+        "wds.market_events",
+        "wds.market_event_decisions",
+        "wds.market_event_quantities",
+        "wds.market_event_snapshot_lineage"
+      ],
+      "resolved_targets": [
+        "wds.market_event_decisions",
+        "wds.market_event_quantities",
+        "wds.market_event_snapshot_lineage",
+        "wds.market_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__EU_SANCTIONS",
+      "category": "events-and-news",
+      "dataset_slug": "eu-sanctions",
+      "sql_target": "wds.policy_events + wds.sanction_energy_provisions + wds.sanction_act_regimes + wds.sanction_energy_provisions_by_reference",
+      "design_status": "ddl_defined",
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2014/833/oj/eng",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.sanction_energy_provisions",
+        "wds.sanction_act_regimes",
+        "wds.sanction_energy_provisions_by_reference"
+      ],
+      "resolved_targets": [
+        "wds.policy_events",
+        "wds.sanction_act_regimes",
+        "wds.sanction_energy_provisions",
+        "wds.sanction_energy_provisions_by_reference"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON",
+      "category": "electric-mobility",
+      "dataset_slug": "aci-fleet/gap-recovery/istat-tax-paid",
+      "sql_target": "wds.vehicle_fleet",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.istat.it/it/files/2011/03/sommariostatistichestoriche1926-1985_pp201-300.pdf",
+      "target_tokens": [
+        "wds.vehicle_fleet"
+      ],
+      "resolved_targets": [
+        "wds.vehicle_fleet"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_205",
+      "category": "electric-mobility",
+      "dataset_slug": "electricity-prices-nrg_pc_205",
+      "sql_target": "wds.electricity_nonhousehold_prices",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_205?format=TSV&compressed=true",
+      "target_tokens": [
+        "wds.electricity_nonhousehold_prices"
+      ],
+      "resolved_targets": [
+        "wds.electricity_nonhousehold_prices"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_204_C",
+      "category": "electric-mobility",
+      "dataset_slug": "electricity-prices-nrg_pc_204_c",
+      "sql_target": "wds.electricity_price_components",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_204_c?format=TSV&compressed=true",
+      "target_tokens": [
+        "wds.electricity_price_components"
+      ],
+      "resolved_targets": [
+        "wds.electricity_price_components"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_205_C",
+      "category": "electric-mobility",
+      "dataset_slug": "electricity-prices-nrg_pc_205_c",
+      "sql_target": "wds.electricity_price_components",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_pc_205_c?format=TSV&compressed=true",
+      "target_tokens": [
+        "wds.electricity_price_components"
+      ],
+      "resolved_targets": [
+        "wds.electricity_price_components"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_204_H",
+      "category": "electric-mobility",
+      "dataset_slug": "electricity-prices-household",
+      "sql_target": "wds.electricity_historical_annex",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/nrg_prc_e_sims_an_Historical_data_(prior_to_2007.gz",
+      "target_tokens": [
+        "wds.electricity_historical_annex"
+      ],
+      "resolved_targets": [
+        "wds.electricity_historical_annex"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ELEC_205_H",
+      "category": "electric-mobility",
+      "dataset_slug": "electricity-prices-non_household",
+      "sql_target": "wds.electricity_historical_annex",
+      "design_status": "ddl_defined",
+      "official_url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/nrg_prc_e_sims_an_Historical_data_(_prior_to_200.gz",
+      "target_tokens": [
+        "wds.electricity_historical_annex"
+      ],
+      "resolved_targets": [
+        "wds.electricity_historical_annex"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER",
+      "category": "electric-mobility",
+      "dataset_slug": "aci-turnover",
+      "sql_target": "wds.aci_turnover_source_rows + wds.aci_turnover_observations",
+      "design_status": "ddl_defined",
+      "official_url": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/",
+      "target_tokens": [
+        "wds.aci_turnover_source_rows",
+        "wds.aci_turnover_observations"
+      ],
+      "resolved_targets": [
+        "wds.aci_turnover_observations",
+        "wds.aci_turnover_source_rows"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND",
+      "category": "electric-mobility",
+      "dataset_slug": "aci-turnover-autotrend",
+      "sql_target": "wds.aci_turnover_source_rows + wds.aci_turnover_observations",
+      "design_status": "ddl_defined",
+      "official_url": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/auto-trend/",
+      "target_tokens": [
+        "wds.aci_turnover_source_rows",
+        "wds.aci_turnover_observations"
+      ],
+      "resolved_targets": [
+        "wds.aci_turnover_observations",
+        "wds.aci_turnover_source_rows"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY",
+      "category": "policies-and-incentives",
+      "dataset_slug": "local-emission-zones-gap-recovery",
+      "sql_target": "wds.access_restrictions + wds.access_restriction_conditions",
+      "design_status": "ddl_defined",
+      "official_url": "https://baranzate-api.municipiumapp.it/s3/501/allegati/ufficio-tecnico/dgr-4843_2025-e-allegati.pdf",
+      "target_tokens": [
+        "wds.access_restrictions",
+        "wds.access_restriction_conditions"
+      ],
+      "resolved_targets": [
+        "wds.access_restriction_conditions",
+        "wds.access_restrictions"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY",
+      "category": "events-and-news",
+      "dataset_slug": "policy-timeline-gap-recovery",
+      "sql_target": "wds.policy_events + wds.fuel_excise_rates",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.normattiva.it/",
+      "target_tokens": [
+        "wds.policy_events",
+        "wds.fuel_excise_rates"
+      ],
+      "resolved_targets": [
+        "wds.fuel_excise_rates",
+        "wds.policy_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    },
+    {
+      "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY",
+      "category": "events-and-news",
+      "dataset_slug": "official-press-gap-recovery",
+      "sql_target": "wds.news_events + wds.news_event_relevance",
+      "design_status": "ddl_defined",
+      "official_url": "https://www.mimit.gov.it/it/notizie-stampa",
+      "target_tokens": [
+        "wds.news_events",
+        "wds.news_event_relevance"
+      ],
+      "resolved_targets": [
+        "wds.news_event_relevance",
+        "wds.news_events"
+      ],
+      "unresolved_targets": [],
+      "role": "CATALOGUED_PHYSICAL_SOURCE_CANDIDATE"
+    }
+  ],
+  "shared_target_candidates": [
+    {
+      "name": "wds.fuel_prices",
+      "sources": [
+        "MASE_MONTHLY_FUEL_PRICES",
+        "FUEL_MARKET__MASE_WEEKLY_PRICES"
+      ]
+    },
+    {
+      "name": "wds.station_fuel_prices",
+      "sources": [
+        "FUEL_MARKET__MIMIT_STATION_PRICES",
+        "FUEL_MARKET__MIMIT_DAILY_PRICES"
+      ]
+    },
+    {
+      "name": "wds.station_registry_snapshots",
+      "sources": [
+        "FUEL_MARKET__MIMIT_DAILY_PRICES",
+        "FUEL_MARKET__MIMIT_STATION_REGISTRY"
+      ]
+    },
+    {
+      "name": "wds.reported_fuel_market_observations",
+      "sources": [
+        "FUEL_MARKET__REFINED_WHOLESALE",
+        "FUEL_MARKET__RETAIL_MARGINS"
+      ]
+    },
+    {
+      "name": "wds.reported_fuel_market_recovery_observations",
+      "sources": [
+        "FUEL_MARKET__REFINED_WHOLESALE",
+        "FUEL_MARKET__RETAIL_MARGINS"
+      ]
+    },
+    {
+      "name": "wds.incentive_programs",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+        "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.incentive_grant_terms",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.policy_events",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+        "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+        "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+        "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+        "EVENTS_AND_NEWS__POLICY_TIMELINE",
+        "EVENTS_AND_NEWS__EU_SANCTIONS",
+        "EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.vehicle_regulation_obligations",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+        "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.access_restrictions",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES",
+        "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.policy_benefits",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+        "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.fleet_co2_targets",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+        "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.charging_obligations",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+        "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.incentive_application_windows",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.incentive_funding",
+      "sources": [
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+        "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.vehicle_fleet",
+      "sources": [
+        "ELECTRIC_MOBILITY__ACI_FLEET",
+        "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON"
+      ]
+    },
+    {
+      "name": "wds.charging_infrastructure",
+      "sources": [
+        "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+        "ELECTRIC_MOBILITY__MOTUS_E_CHARGING"
+      ]
+    },
+    {
+      "name": "wds.charging_source_documents",
+      "sources": [
+        "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+        "ELECTRIC_MOBILITY__MOTUS_E_CHARGING"
+      ]
+    },
+    {
+      "name": "wds.iea_ev_observations",
+      "sources": [
+        "ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS",
+        "ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY"
+      ]
+    },
+    {
+      "name": "wds.fuel_demand",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION",
+        "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_ENV",
+        "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_HISTORY"
+      ]
+    },
+    {
+      "name": "wds.fuel_demand_evidence",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION",
+        "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_ENV",
+        "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_HISTORY"
+      ]
+    },
+    {
+      "name": "wds.cat4_document_cells",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+        "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_binding",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_obs",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_response",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_istat_series",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_axis",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+        "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+        "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_missing",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+        "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+        "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_numeric",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+        "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+        "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.cat4_euro_series",
+      "sources": [
+        "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+        "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+        "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+        "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY"
+      ]
+    },
+    {
+      "name": "wds.fuel_excise_rates",
+      "sources": [
+        "EVENTS_AND_NEWS__POLICY_TIMELINE",
+        "EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.news_event_relevance",
+      "sources": [
+        "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+        "EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.news_events",
+      "sources": [
+        "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+        "EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY"
+      ]
+    },
+    {
+      "name": "wds.electricity_price_components",
+      "sources": [
+        "ELECTRIC_MOBILITY__ELEC_204_C",
+        "ELECTRIC_MOBILITY__ELEC_205_C"
+      ]
+    },
+    {
+      "name": "wds.electricity_historical_annex",
+      "sources": [
+        "ELECTRIC_MOBILITY__ELEC_204_H",
+        "ELECTRIC_MOBILITY__ELEC_205_H"
+      ]
+    },
+    {
+      "name": "wds.aci_turnover_observations",
+      "sources": [
+        "ELECTRIC_MOBILITY__ACI_TURNOVER",
+        "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND"
+      ]
+    },
+    {
+      "name": "wds.aci_turnover_source_rows",
+      "sources": [
+        "ELECTRIC_MOBILITY__ACI_TURNOVER",
+        "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND"
+      ]
+    }
+  ],
+  "catalog_unresolved_targets": [],
+  "tables_without_explicit_catalog_target": [
+    "wds.access_restriction_zone_municipalities",
+    "wds.cat4_document_objects",
+    "wds.cat4_native_batches",
+    "wds.cat4_native_originals",
+    "wds.cat4_native_scopes",
+    "wds.cat4_oil_revision_pairs",
+    "wds.cat4_oil_revisions",
+    "wds.data_sources",
+    "wds.eu_oil_bulletin_fx_references",
+    "wds.fuel_demand_core_map",
+    "wds.fuel_demand_decisions",
+    "wds.oil_supply_month_calendar",
+    "wds.source_snapshots"
+  ],
+  "er_missing_exact_table_name_candidates": [
+    "wds.cat4_document_cells",
+    "wds.cat4_euro_axis",
+    "wds.cat4_euro_missing",
+    "wds.cat4_euro_numeric",
+    "wds.cat4_euro_series",
+    "wds.cat4_istat_binding",
+    "wds.cat4_istat_obs",
+    "wds.cat4_istat_response",
+    "wds.cat4_istat_series",
+    "wds.cat4_native_batches",
+    "wds.cat4_native_originals",
+    "wds.cat4_oil_revisions",
+    "wds.fuel_demand_core_map",
+    "wds.fuel_demand_decisions",
+    "wds.fuel_demand_evidence"
+  ],
+  "unknown_initial_fk_targets": [],
+  "alter_table_review": [
+    {
+      "name": "wds.eafo_companion_observations",
+      "migration": "046_eafo_companion_precision.sql",
+      "statement": "ALTER TABLE wds.eafo_companion_observations DROP CONSTRAINT CK_eafo_companion_cell"
+    },
+    {
+      "name": "wds.eafo_companion_observations",
+      "migration": "046_eafo_companion_precision.sql",
+      "statement": "ALTER TABLE wds.eafo_companion_observations ALTER COLUMN value decimal(38,20) NULL"
+    },
+    {
+      "name": "wds.eafo_companion_observations",
+      "migration": "046_eafo_companion_precision.sql",
+      "statement": "ALTER TABLE wds.eafo_companion_observations WITH CHECK ADD CONSTRAINT CK_eafo_companion_cell CHECK(row_no>0 AND column_no>0 AND ((cell_state='numeric' AND value IS NOT NULL AND value>=0) OR (cell_state='blank' AND value IS NULL AND DATALENGTH(original_value)=0)))"
+    },
+    {
+      "name": "wds.eafo_companion_observations",
+      "migration": "046_eafo_companion_precision.sql",
+      "statement": "ALTER TABLE wds.eafo_companion_observations WITH CHECK ADD CONSTRAINT CK_eafo_companion_share_fraction CHECK(metric<>'companion_fleet_share_fraction' OR value IS NULL OR value<=1)"
+    },
+    {
+      "name": "wds.fuel_prices",
+      "migration": "005_weekly_source_report_date.sql",
+      "statement": "ALTER TABLE wds.fuel_prices ADD source_report_date DATE NULL"
+    },
+    {
+      "name": "wds.policy_benefits",
+      "migration": "060_policy_benefits_validity_basis.sql",
+      "statement": "ALTER TABLE wds.policy_benefits DROP CONSTRAINT CK_policy_benefits_basis"
+    },
+    {
+      "name": "wds.policy_benefits",
+      "migration": "060_policy_benefits_validity_basis.sql",
+      "statement": "ALTER TABLE wds.policy_benefits WITH CHECK ADD CONSTRAINT CK_policy_benefits_basis CHECK( (validity_basis='CONSOLIDATED_CURRENT_AT_RETRIEVAL' AND valid_from IS NULL AND valid_to IS NULL) OR (validity_basis IN('NORMATTIVA_VERSION_INTERVAL','STATED_EFFECTIVE_DATE','BOE_FECHA_VIGENCIA', 'ARIANNA_VERSION_INTERVAL','STATED_ENTRY_INTO_FORCE_RULE') AND valid_from IS NOT NULL))"
+    },
+    {
+      "name": "wds.station_fuel_prices",
+      "migration": "025_mimit_price_original_fuel_binary_key.sql",
+      "statement": "ALTER TABLE wds.station_fuel_prices ADD source_fuel_label_sha256 AS ISNULL(CONVERT(BINARY(32),HASHBYTES('SHA2_256',CONVERT(VARBINARY(200),source_fuel_label))), CONVERT(BINARY(32),0x00)) PERSISTED"
+    },
+    {
+      "name": "wds.station_fuel_prices",
+      "migration": "025_mimit_price_original_fuel_binary_key.sql",
+      "statement": "ALTER TABLE wds.station_fuel_prices DROP CONSTRAINT PK_wds_station_fuel_prices"
+    },
+    {
+      "name": "wds.station_fuel_prices",
+      "migration": "025_mimit_price_original_fuel_binary_key.sql",
+      "statement": "ALTER TABLE wds.station_fuel_prices ADD CONSTRAINT PK_wds_station_fuel_prices_source_binary PRIMARY KEY (source_id,snapshot_date,station_id,source_fuel_label_sha256,is_self)"
+    },
+    {
+      "name": "wds.station_registry_snapshots",
+      "migration": "024_mimit_registry_original_manager_unbounded.sql",
+      "statement": "ALTER TABLE wds.station_registry_snapshots ALTER COLUMN source_manager NVARCHAR(MAX) NULL"
+    }
+  ]
+}
