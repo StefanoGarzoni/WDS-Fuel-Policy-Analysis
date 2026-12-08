@@ -1,0 +1,37 @@
+{
+  "status": "STAGED_NOT_EXECUTED_SQL_OR_PUBLICATION",
+  "owner_evidence": {
+    "name": "WDS_CAT4_FINAL_MATERIAL_20261208-170830-897809_EVIDENCE.zip",
+    "bytes": 3445450,
+    "sha256": "2f48b44e806cd589872d6eb92617130d04f54ed90e62389bd1e4def6dda067a5",
+    "verified_members": 40
+  },
+  "handoff": {
+    "name": "WDS_CAT4_FINAL_INCREMENTAL_HANDOFF_20261208.zip",
+    "bytes": 12222,
+    "sha256": "eaaaf92d054bbd84e941476cd40a931dec6e382f954588f535ea419fcabae246",
+    "manifest_sha256": "4bdb8f002d79615042c80a013969db73321164358ac6f416a9a103f9b83574ef",
+    "members": {
+      "run_cat4_final_incremental.py": {
+        "bytes": 25706,
+        "sha256": "aae62daac8bd481ac9ac0d0d54714b13d09f0877c48850e11c511ff6cf18d4f3"
+      },
+      "visual_road_rows.json": {
+        "bytes": 28695,
+        "sha256": "4638d453503ffed24d863b9cc9fca64b07d3f22e409f44e16044cee16f7e72f8"
+      }
+    }
+  },
+  "scope": {
+    "macro": 2337,
+    "tourism": 155,
+    "road": 210,
+    "total": 2702,
+    "numeric": 2485,
+    "published_nonnumeric": 217,
+    "new_raw_pdf": 13,
+    "reused_raw": 6,
+    "prior_document_cells": 81149,
+    "visual_added": 32
+  }
+}

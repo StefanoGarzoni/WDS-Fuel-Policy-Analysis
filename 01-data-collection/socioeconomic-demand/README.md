@@ -108,3 +108,6 @@ S05 owner gate review (2026-12-06): [verified evidence and oil sparse normalizat
 
 
 [Material review PASS and bounded candidates](CAT4_MATERIAL_REVIEW_PASS_20261207.md): 6/6 gates, 333 actual independently extracted new candidate positions, selected macro/visual original replay staged. No S09 increment or repeated full SQL. Actual new source publication and additive SQL pending.
+
+
+[Final material original replay PASS and incremental gate](CAT4_FINAL_MATERIAL_INCREMENTAL_20261208.md): 2670 original-replayed positions, 32 additional visual printed road values, total delta 2702. Incremental SQL/publication staged, no S09 increment; no full native gate repetition.
