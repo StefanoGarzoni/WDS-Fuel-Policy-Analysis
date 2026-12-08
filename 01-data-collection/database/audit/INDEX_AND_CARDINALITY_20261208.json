@@ -1,0 +1,4856 @@
+{
+  "status": "STATIC_INDEX_AND_FK_CARDINALITY_RECONCILED",
+  "reviewed_commit": "cd508b52ba4146c113e04033a0a313e3f70391c0",
+  "method": "Read all pinned numbered DDL; explicit CREATE INDEX declarations plus final PK/UNIQUE clauses after 11 ALTERs from dictionary. FK multiplicities derived from declared nullability and unfiltered uniqueness; filtered uniqueness not generalized. CHECK predicates and application invariants may further restrict cardinalities. Not live SQL metadata or performance test.",
+  "counts": {
+    "migrations": 81,
+    "explicit_indexes": 19,
+    "explicit_nonunique": 15,
+    "filtered_unique": 4,
+    "unique_constraints": 35,
+    "primary_keys": 95,
+    "foreign_keys": 113,
+    "optional_child_links": 3,
+    "max_one_child": 12
+  },
+  "indexes": [
+    {
+      "migration": "002_fuel_prices.sql",
+      "line": 41,
+      "name": "IX_wds_fuel_prices_country_period",
+      "table": "wds.fuel_prices",
+      "unique": false,
+      "key_columns": [
+        "country_code",
+        "period_start",
+        "frequency",
+        "fuel_type"
+      ],
+      "included_columns": [],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_fuel_prices_country_period ON wds.fuel_prices (country_code, period_start, frequency, fuel_type)"
+    },
+    {
+      "migration": "007_station_fuel_prices.sql",
+      "line": 31,
+      "name": "IX_wds_station_price_date_fuel",
+      "table": "wds.station_fuel_prices",
+      "unique": false,
+      "key_columns": [
+        "snapshot_date",
+        "fuel_type",
+        "is_self"
+      ],
+      "included_columns": [
+        "price_eur_per_unit",
+        "station_id",
+        "source_id"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_station_price_date_fuel ON wds.station_fuel_prices (snapshot_date, fuel_type, is_self) INCLUDE (price_eur_per_unit, station_id, source_id)"
+    },
+    {
+      "migration": "007_station_fuel_prices.sql",
+      "line": 34,
+      "name": "IX_wds_station_price_station_date",
+      "table": "wds.station_fuel_prices",
+      "unique": false,
+      "key_columns": [
+        "station_id",
+        "snapshot_date"
+      ],
+      "included_columns": [],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_station_price_station_date ON wds.station_fuel_prices (station_id, snapshot_date)"
+    },
+    {
+      "migration": "008_station_registry_snapshots.sql",
+      "line": 50,
+      "name": "IX_wds_station_registry_station_date",
+      "table": "wds.station_registry_snapshots",
+      "unique": false,
+      "key_columns": [
+        "station_id",
+        "snapshot_date"
+      ],
+      "included_columns": [
+        "source_brand",
+        "source_municipality",
+        "source_province",
+        "latitude",
+        "longitude"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_station_registry_station_date ON wds.station_registry_snapshots (station_id, snapshot_date) INCLUDE (source_brand, source_municipality, source_province, latitude, longitude)"
+    },
+    {
+      "migration": "008_station_registry_snapshots.sql",
+      "line": 53,
+      "name": "IX_wds_station_registry_province_date",
+      "table": "wds.station_registry_snapshots",
+      "unique": false,
+      "key_columns": [
+        "source_province",
+        "snapshot_date",
+        "station_id"
+      ],
+      "included_columns": [],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_station_registry_province_date ON wds.station_registry_snapshots (source_province, snapshot_date, station_id)"
+    },
+    {
+      "migration": "010_exchange_rates.sql",
+      "line": 25,
+      "name": "IX_wds_exchange_rates_date",
+      "table": "wds.exchange_rates",
+      "unique": false,
+      "key_columns": [
+        "quote_date"
+      ],
+      "included_columns": [
+        "usd_per_eur",
+        "eur_per_usd",
+        "source_id"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_exchange_rates_date ON wds.exchange_rates (quote_date) INCLUDE (usd_per_eur, eur_per_usd, source_id)"
+    },
+    {
+      "migration": "012_oil_market_prices.sql",
+      "line": 23,
+      "name": "IX_wds_oil_market_date",
+      "table": "wds.oil_market_prices",
+      "unique": false,
+      "key_columns": [
+        "observation_date",
+        "commodity_code",
+        "source_id"
+      ],
+      "included_columns": [
+        "price_per_unit",
+        "quote_currency",
+        "quote_unit"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_oil_market_date ON wds.oil_market_prices (observation_date, commodity_code, source_id) INCLUDE (price_per_unit, quote_currency, quote_unit)"
+    },
+    {
+      "migration": "015_eu_oil_bulletin_prices.sql",
+      "line": 39,
+      "name": "IX_wds_eu_oil_country_week",
+      "table": "wds.eu_oil_bulletin_prices",
+      "unique": false,
+      "key_columns": [
+        "geography_code",
+        "period_start",
+        "product_code",
+        "tax_status"
+      ],
+      "included_columns": [
+        "price_per_original_unit",
+        "source_snapshot_sha256"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_eu_oil_country_week ON wds.eu_oil_bulletin_prices (geography_code,period_start,product_code,tax_status) INCLUDE (price_per_original_unit,source_snapshot_sha256)"
+    },
+    {
+      "migration": "017_eurostat_oil_supply.sql",
+      "line": 40,
+      "name": "IX_wds_oil_supply_nz_geo_month",
+      "table": "wds.oil_supply_nonzero",
+      "unique": false,
+      "key_columns": [
+        "geo_code",
+        "period_start",
+        "dataset_code",
+        "product_code"
+      ],
+      "included_columns": [
+        "quantity_thousand_tonnes",
+        "stock_flow_code",
+        "partner_code"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_oil_supply_nz_geo_month ON wds.oil_supply_nonzero(geo_code,period_start,dataset_code,product_code) INCLUDE(quantity_thousand_tonnes,stock_flow_code,partner_code)"
+    },
+    {
+      "migration": "017_eurostat_oil_supply.sql",
+      "line": 79,
+      "name": "IX_wds_oil_supply_zero_geo_month",
+      "table": "wds.oil_supply_zero_runs",
+      "unique": false,
+      "key_columns": [
+        "geo_code",
+        "dataset_code",
+        "first_period",
+        "last_period"
+      ],
+      "included_columns": [
+        "number_of_months",
+        "product_code",
+        "stock_flow_code",
+        "partner_code"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_oil_supply_zero_geo_month ON wds.oil_supply_zero_runs(geo_code,dataset_code,first_period,last_period) INCLUDE(number_of_months,product_code,stock_flow_code,partner_code)"
+    },
+    {
+      "migration": "020_eia_opec_crude_production.sql",
+      "line": 63,
+      "name": "IX_oil_production_geo_time",
+      "table": "wds.oil_production",
+      "unique": false,
+      "key_columns": [
+        "geo_code",
+        "frequency",
+        "period_start"
+      ],
+      "included_columns": [
+        "quantity_thousand_bpd_derived",
+        "source_is_numeric",
+        "original_value_text"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_oil_production_geo_time ON wds.oil_production(geo_code,frequency,period_start) INCLUDE(quantity_thousand_bpd_derived,source_is_numeric,original_value_text)"
+    },
+    {
+      "migration": "022_undata_refinery_capacity.sql",
+      "line": 45,
+      "name": "IX_wds_refinery_capacity_time",
+      "table": "wds.refinery_capacity",
+      "unique": false,
+      "key_columns": [
+        "year",
+        "country_or_area_original"
+      ],
+      "included_columns": [
+        "capacity_thousand_metric_tonnes_derived",
+        "estimated_source_flag"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_refinery_capacity_time ON wds.refinery_capacity([year],country_or_area_original) INCLUDE(capacity_thousand_metric_tonnes_derived,estimated_source_flag)"
+    },
+    {
+      "migration": "026_reported_fuel_market_observations.sql",
+      "line": 39,
+      "name": "IX_wds_reported_fuel_series",
+      "table": "wds.reported_fuel_market_observations",
+      "unique": false,
+      "key_columns": [
+        "source_id",
+        "series",
+        "product",
+        "period_start",
+        "period_end",
+        "unit"
+      ],
+      "included_columns": [],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_reported_fuel_series ON wds.reported_fuel_market_observations (source_id,series,product,period_start,period_end,unit)"
+    },
+    {
+      "migration": "028_reported_fuel_market_recovery.sql",
+      "line": 41,
+      "name": "IX_wds_recovery_series",
+      "table": "wds.reported_fuel_market_recovery_observations",
+      "unique": false,
+      "key_columns": [
+        "source_id",
+        "series",
+        "product",
+        "period_start",
+        "period_end",
+        "unit"
+      ],
+      "included_columns": [],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_recovery_series ON wds.reported_fuel_market_recovery_observations(source_id,series,product,period_start,period_end,unit)"
+    },
+    {
+      "migration": "070_sanction_energy_provisions.sql",
+      "line": 51,
+      "name": "UX_sanction_act_regimes_principal",
+      "table": "wds.sanction_act_regimes",
+      "unique": true,
+      "key_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "included_columns": [],
+      "filter": "is_principal = 1",
+      "statement": "CREATE UNIQUE INDEX UX_sanction_act_regimes_principal ON wds.sanction_act_regimes (source_id, source_snapshot_sha256, event_code) WHERE is_principal = 1"
+    },
+    {
+      "migration": "071_news_events.sql",
+      "line": 109,
+      "name": "UX_news_event_relevance_adopted",
+      "table": "wds.news_event_relevance",
+      "unique": true,
+      "key_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url"
+      ],
+      "included_columns": [],
+      "filter": "is_adopted_rule = 1",
+      "statement": "CREATE UNIQUE INDEX UX_news_event_relevance_adopted ON wds.news_event_relevance (source_id, source_snapshot_sha256, item_url) WHERE is_adopted_rule = 1"
+    },
+    {
+      "migration": "078_fuel_demand.sql",
+      "line": 69,
+      "name": "UX_wds_fuel_demand_evidence_matrix",
+      "table": "wds.fuel_demand_evidence",
+      "unique": true,
+      "key_columns": [
+        "source_id",
+        "snapshot_sha256",
+        "locator_kind",
+        "sheet_index",
+        "row_no",
+        "column_no"
+      ],
+      "included_columns": [],
+      "filter": "page IS NULL",
+      "statement": "CREATE UNIQUE INDEX UX_wds_fuel_demand_evidence_matrix ON wds.fuel_demand_evidence(source_id,snapshot_sha256,locator_kind,sheet_index,row_no,column_no) WHERE page IS NULL"
+    },
+    {
+      "migration": "078_fuel_demand.sql",
+      "line": 70,
+      "name": "UX_wds_fuel_demand_evidence_pdf",
+      "table": "wds.fuel_demand_evidence",
+      "unique": true,
+      "key_columns": [
+        "source_id",
+        "snapshot_sha256",
+        "page",
+        "bbox"
+      ],
+      "included_columns": [],
+      "filter": "page IS NOT NULL",
+      "statement": "CREATE UNIQUE INDEX UX_wds_fuel_demand_evidence_pdf ON wds.fuel_demand_evidence(source_id,snapshot_sha256,page,bbox) WHERE page IS NOT NULL"
+    },
+    {
+      "migration": "078_fuel_demand.sql",
+      "line": 71,
+      "name": "IX_wds_fuel_demand_evidence_fact",
+      "table": "wds.fuel_demand_evidence",
+      "unique": false,
+      "key_columns": [
+        "source_id",
+        "fact_value_id"
+      ],
+      "included_columns": [
+        "revision",
+        "quality_flag"
+      ],
+      "filter": null,
+      "statement": "CREATE INDEX IX_wds_fuel_demand_evidence_fact ON wds.fuel_demand_evidence(source_id,fact_value_id) INCLUDE(revision,quality_flag)"
+    }
+  ],
+  "uniqueness": {
+    "wds.data_sources": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "category",
+          "dataset_slug"
+        ],
+        "definition": "CONSTRAINT UQ_wds_data_sources_path UNIQUE (category, dataset_slug)"
+      }
+    ],
+    "wds.source_snapshots": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.fuel_prices": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "country_code",
+          "period_start",
+          "frequency",
+          "fuel_type",
+          "fuel_grade",
+          "service_mode"
+        ]
+      }
+    ],
+    "wds.station_fuel_prices": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_date",
+          "station_id",
+          "source_fuel_label_sha256",
+          "is_self"
+        ]
+      }
+    ],
+    "wds.station_registry_snapshots": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_date",
+          "station_id"
+        ]
+      }
+    ],
+    "wds.stations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "station_id"
+        ]
+      }
+    ],
+    "wds.exchange_rates": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "quote_date",
+          "base_currency",
+          "quote_currency"
+        ]
+      }
+    ],
+    "wds.oil_market_prices": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "observation_date",
+          "commodity_code",
+          "quote_currency",
+          "quote_unit"
+        ]
+      }
+    ],
+    "wds.eu_oil_bulletin_fx_references": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "period_start",
+          "geography_code",
+          "source_price_sheet"
+        ]
+      }
+    ],
+    "wds.eu_oil_bulletin_prices": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "period_start",
+          "geography_code",
+          "product_code",
+          "tax_status"
+        ]
+      }
+    ],
+    "wds.oil_supply_month_calendar": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "dataset_code",
+          "period_start"
+        ]
+      }
+    ],
+    "wds.oil_supply_nonzero": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "dataset_code",
+          "original_series_key",
+          "period_start"
+        ]
+      }
+    ],
+    "wds.oil_supply_zero_runs": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "dataset_code",
+          "original_series_key",
+          "first_period"
+        ]
+      }
+    ],
+    "wds.oil_production": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "original_series_id",
+          "period_start"
+        ]
+      }
+    ],
+    "wds.oil_production_series": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "original_series_id"
+        ]
+      }
+    ],
+    "wds.refinery_capacity": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "country_or_area_original",
+          "year"
+        ]
+      }
+    ],
+    "wds.reported_fuel_market_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "observation_id"
+        ]
+      }
+    ],
+    "wds.reported_fuel_market_recovery_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "observation_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_snapshot_sha256",
+          "pdf_page",
+          "locator"
+        ],
+        "definition": "CONSTRAINT UQ_wds_recovery_cell UNIQUE(source_snapshot_sha256,pdf_page,locator)"
+      }
+    ],
+    "wds.electricity_prices": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "frequency",
+          "siec",
+          "consumption",
+          "unit",
+          "tax",
+          "currency",
+          "geo",
+          "period"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "source_row",
+          "source_column"
+        ],
+        "definition": "CONSTRAINT UQ_wds_electricity_prices_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)"
+      }
+    ],
+    "wds.ev_registrations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "area",
+          "area_type",
+          "frequency",
+          "source_date",
+          "drivetrain"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "source_row"
+        ],
+        "definition": "CONSTRAINT UQ_wds_ev_registrations_row UNIQUE(source_id,source_snapshot_sha256,source_row)"
+      }
+    ],
+    "wds.ev_fleet_impact": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "area",
+          "area_type",
+          "latest_date"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "source_row"
+        ],
+        "definition": "CONSTRAINT UQ_wds_ev_fleet_impact_row UNIQUE(source_id,source_snapshot_sha256,source_row)"
+      }
+    ],
+    "wds.unrae_registration_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "cell_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "page",
+          "table_key",
+          "row_no",
+          "column_no"
+        ],
+        "definition": "CONSTRAINT UQ_wds_unrae_physical_cell UNIQUE(source_id,source_snapshot_sha256,page,table_key,row_no,column_no)"
+      }
+    ],
+    "wds.unrae_report_snapshots": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.aci_snapshot_metadata": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.aci_source_rows": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "sheet_id",
+          "row_no"
+        ]
+      }
+    ],
+    "wds.aci_source_sheets": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "sheet_id"
+        ]
+      }
+    ],
+    "wds.aci_stock_matrix_rows": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "sheet_id",
+          "row_no"
+        ]
+      }
+    ],
+    "wds.vehicle_fleet": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "fact_id"
+        ]
+      }
+    ],
+    "wds.charging_infrastructure": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "document_id",
+          "row_no",
+          "column_no"
+        ]
+      }
+    ],
+    "wds.charging_source_documents": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "document_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "document_id",
+          "snapshot_sha256"
+        ],
+        "definition": "CONSTRAINT UQ_charging_doc_snapshot UNIQUE(source_id,document_id,snapshot_sha256)"
+      }
+    ],
+    "wds.eafo_companion_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "document_id",
+          "row_no",
+          "column_no"
+        ]
+      }
+    ],
+    "wds.motus_workbook_cells": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "document_id",
+          "row_no",
+          "column_no"
+        ]
+      }
+    ],
+    "wds.eurostat_charging_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "dataset_code",
+          "frequency",
+          "dimension_code",
+          "member_code",
+          "geo",
+          "observation_year",
+          "unit"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "dataset_code",
+          "flat_index"
+        ],
+        "definition": "CONSTRAINT UQ_eurostat_charging_position UNIQUE(source_id,source_snapshot_sha256,dataset_code,flat_index)"
+      }
+    ],
+    "wds.iea_ev_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "locator"
+        ]
+      }
+    ],
+    "wds.mimit_charging_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "locator"
+        ]
+      }
+    ],
+    "wds.mimit_charging_reports": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.iea_chart_documents": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.iea_chart_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "representation",
+          "source_row",
+          "source_column",
+          "component"
+        ]
+      }
+    ],
+    "wds.unrae_european_market_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "cell_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "page",
+          "table_key",
+          "row_no",
+          "column_no"
+        ],
+        "definition": "CONSTRAINT UQ_wds_unrae_european_physical UNIQUE(source_id,source_snapshot_sha256,page,table_key,row_no,column_no)"
+      }
+    ],
+    "wds.incentive_programs": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "program_code"
+        ]
+      }
+    ],
+    "wds.policy_events": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "event_code"
+        ]
+      }
+    ],
+    "wds.incentive_funding": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "funding_id"
+        ]
+      }
+    ],
+    "wds.incentive_grant_terms": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "term_id"
+        ]
+      }
+    ],
+    "wds.incentive_utilization": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "observation_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "program_code",
+          "report_scope",
+          "geography_level",
+          "geography_name",
+          "dimension",
+          "entity_label",
+          "booking_status",
+          "measure_code"
+        ],
+        "definition": "CONSTRAINT UQ_incentive_utilization_natural UNIQUE(source_id,source_snapshot_sha256,program_code,report_scope, geography_level,geography_name,dimension,entity_label,booking_status,measure_code)"
+      }
+    ],
+    "wds.vehicle_regulation_obligations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "obligation_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "act_code",
+          "provision",
+          "obligation_type",
+          "scope_code",
+          "emission_class",
+          "period_code",
+          "event_code"
+        ],
+        "definition": "CONSTRAINT UQ_vehicle_regulation_obligations_natural UNIQUE (source_id, act_code, provision, obligation_type, scope_code, emission_class, period_code, event_code)"
+      }
+    ],
+    "wds.access_restriction_conditions": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "act_code",
+          "condition_type"
+        ]
+      }
+    ],
+    "wds.access_restriction_zone_municipalities": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "zone_code",
+          "list_position"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "zone_code",
+          "province_code",
+          "municipality_name_original"
+        ],
+        "definition": "CONSTRAINT UQ_access_restriction_zone_name UNIQUE(source_id,source_snapshot_sha256,zone_code,province_code,municipality_name_original)"
+      }
+    ],
+    "wds.access_restrictions": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "restriction_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "jurisdiction_code",
+          "act_code",
+          "record_type",
+          "vehicle_category",
+          "fuel",
+          "euro_class",
+          "area_code"
+        ],
+        "definition": "CONSTRAINT UQ_access_restrictions_natural UNIQUE(source_id,source_snapshot_sha256,jurisdiction_code,act_code, record_type,vehicle_category,fuel,euro_class,area_code)"
+      }
+    ],
+    "wds.charging_obligations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "obligation_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "act_code",
+          "provision",
+          "obligation_type",
+          "scope_code",
+          "metric_code",
+          "period_code",
+          "event_code"
+        ],
+        "definition": "CONSTRAINT UQ_charging_obligations_natural UNIQUE (source_id, act_code, provision, obligation_type, scope_code, metric_code, period_code, event_code)"
+      }
+    ],
+    "wds.electricity_historical_annex": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "frequency",
+          "product",
+          "consom",
+          "unit",
+          "tax",
+          "currency",
+          "geo",
+          "period"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "source_row",
+          "source_column"
+        ],
+        "definition": "CONSTRAINT UQ_elec_annex_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)"
+      }
+    ],
+    "wds.electricity_nonhousehold_prices": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "frequency",
+          "siec",
+          "consumption",
+          "unit",
+          "tax",
+          "currency",
+          "geo",
+          "period"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "source_row",
+          "source_column"
+        ],
+        "definition": "CONSTRAINT UQ_elec_nonhouse_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)"
+      }
+    ],
+    "wds.electricity_price_components": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "frequency",
+          "consumption",
+          "component",
+          "currency",
+          "geo",
+          "period"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "source_row",
+          "source_column"
+        ],
+        "definition": "CONSTRAINT UQ_elec_components_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)"
+      }
+    ],
+    "wds.policy_benefits": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "benefit_code"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "jurisdiction_code",
+          "act_code",
+          "provision",
+          "text_version_label",
+          "powertrain"
+        ],
+        "definition": "CONSTRAINT UQ_policy_benefits_natural UNIQUE(source_id,jurisdiction_code,act_code,provision,text_version_label,powertrain)"
+      }
+    ],
+    "wds.incentive_application_windows": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "window_id"
+        ]
+      }
+    ],
+    "wds.fleet_co2_targets": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "target_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "act_code",
+          "provision",
+          "vehicle_category",
+          "metric_code",
+          "period_code",
+          "event_code"
+        ],
+        "definition": "CONSTRAINT UQ_fleet_co2_targets_natural UNIQUE (source_id, act_code, provision, vehicle_category, metric_code, period_code, event_code)"
+      }
+    ],
+    "wds.aci_turnover_observations": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "fact_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "member_sha256",
+          "sheet",
+          "row_no",
+          "column_no"
+        ],
+        "definition": "CONSTRAINT UQ_aci_turnover_coordinate UNIQUE(source_id,source_snapshot_sha256,member_sha256,sheet,row_no,column_no)"
+      }
+    ],
+    "wds.aci_turnover_source_rows": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "member_sha256",
+          "sheet",
+          "row_no"
+        ]
+      }
+    ],
+    "wds.eurostat_regional_transport": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "dataset_code",
+          "flat_index"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "dataset_code",
+          "frequency",
+          "geo",
+          "observation_year",
+          "unit",
+          "access_code",
+          "power_code",
+          "vehicle_code"
+        ],
+        "definition": "CONSTRAINT UQ_eurostat_regional_native UNIQUE(source_id,source_snapshot_sha256,dataset_code,frequency,geo,observation_year,unit,access_code,power_code,vehicle_code)"
+      }
+    ],
+    "wds.iea_trend_supplement_cells": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "locator"
+        ]
+      }
+    ],
+    "wds.iea_trend_supplement_documents": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.iea_affordability_supplement_cells": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "locator"
+        ]
+      }
+    ],
+    "wds.iea_affordability_supplement_documents": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.unrae_november_native_tokens": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "page",
+          "line_no",
+          "token_no"
+        ]
+      }
+    ],
+    "wds.incentive_utilization_reported": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "observation_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "program_code",
+          "scope",
+          "segment",
+          "measure_code"
+        ],
+        "definition": "CONSTRAINT UQ_incentive_utilization_reported_natural UNIQUE(source_id,source_snapshot_sha256,program_code,scope,segment,measure_code)"
+      }
+    ],
+    "wds.fuel_excise_rates": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "event_code",
+          "rate_index"
+        ]
+      }
+    ],
+    "wds.sanction_act_regimes": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "event_code",
+          "regime"
+        ]
+      },
+      {
+        "kind": "FILTERED_UNIQUE_INDEX",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "event_code"
+        ],
+        "filter": "is_principal = 1",
+        "index": "UX_sanction_act_regimes_principal"
+      }
+    ],
+    "wds.sanction_energy_provisions": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "event_code",
+          "provision_ref"
+        ]
+      }
+    ],
+    "wds.news_event_act_links": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "item_url",
+          "act_key",
+          "linked_source_id",
+          "linked_event_code"
+        ]
+      }
+    ],
+    "wds.news_event_relevance": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "item_url",
+          "rule_version"
+        ]
+      },
+      {
+        "kind": "FILTERED_UNIQUE_INDEX",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "item_url"
+        ],
+        "filter": "is_adopted_rule = 1",
+        "index": "UX_news_event_relevance_adopted"
+      }
+    ],
+    "wds.news_events": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "item_url"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "publisher",
+          "item_url",
+          "published_date"
+        ],
+        "definition": "CONSTRAINT UQ_news_events_natural UNIQUE NONCLUSTERED (source_id, publisher, item_url, published_date)"
+      }
+    ],
+    "wds.news_snapshot_lineage": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.market_event_decisions": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "release_key",
+          "decision_index"
+        ]
+      }
+    ],
+    "wds.market_event_quantities": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "release_key",
+          "table_ref",
+          "row",
+          "col"
+        ]
+      }
+    ],
+    "wds.market_event_snapshot_lineage": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      }
+    ],
+    "wds.market_events": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "release_key"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ],
+        "definition": "CONSTRAINT UQ_market_events_page UNIQUE (source_id, source_snapshot_sha256)"
+      }
+    ],
+    "wds.sanction_energy_provisions_by_reference": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256",
+          "event_code",
+          "provision_ref"
+        ]
+      }
+    ],
+    "wds.fuel_demand": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "fact_value_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "observation_key",
+          "fact_value_id"
+        ],
+        "definition": "CONSTRAINT UQ_wds_fuel_demand_scope_value UNIQUE(source_id,observation_key,fact_value_id)"
+      }
+    ],
+    "wds.fuel_demand_core_map": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "month",
+          "product",
+          "family"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "fact_value_id"
+        ],
+        "definition": "CONSTRAINT UQ_wds_fuel_demand_core_map_fact UNIQUE(source_id,fact_value_id)"
+      }
+    ],
+    "wds.fuel_demand_decisions": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "observation_key"
+        ]
+      }
+    ],
+    "wds.fuel_demand_evidence": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "evidence_id"
+        ]
+      },
+      {
+        "kind": "FILTERED_UNIQUE_INDEX",
+        "columns": [
+          "source_id",
+          "snapshot_sha256",
+          "locator_kind",
+          "sheet_index",
+          "row_no",
+          "column_no"
+        ],
+        "filter": "page IS NULL",
+        "index": "UX_wds_fuel_demand_evidence_matrix"
+      },
+      {
+        "kind": "FILTERED_UNIQUE_INDEX",
+        "columns": [
+          "source_id",
+          "snapshot_sha256",
+          "page",
+          "bbox"
+        ],
+        "filter": "page IS NOT NULL",
+        "index": "UX_wds_fuel_demand_evidence_pdf"
+      }
+    ],
+    "wds.cat4_document_cells": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "cell_key"
+        ]
+      }
+    ],
+    "wds.cat4_document_objects": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "object_key"
+        ]
+      }
+    ],
+    "wds.cat4_euro_axis": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "pos"
+        ]
+      }
+    ],
+    "wds.cat4_euro_missing": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "row_id",
+          "first_pos"
+        ]
+      }
+    ],
+    "wds.cat4_euro_numeric": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "row_id",
+          "pos"
+        ]
+      }
+    ],
+    "wds.cat4_euro_series": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "row_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "scope_id",
+          "row_id"
+        ],
+        "definition": "UNIQUE(scope_id,row_id)"
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "scope_id",
+          "native_key"
+        ],
+        "definition": "UNIQUE(scope_id,native_key)"
+      }
+    ],
+    "wds.cat4_istat_binding": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "response_sha",
+          "ordinal"
+        ]
+      }
+    ],
+    "wds.cat4_istat_obs": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "sid",
+          "period"
+        ]
+      }
+    ],
+    "wds.cat4_istat_response": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "response_sha"
+        ]
+      }
+    ],
+    "wds.cat4_istat_series": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no",
+          "sid"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "scope_id",
+          "sid"
+        ],
+        "definition": "UNIQUE(scope_id,sid)"
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "scope_id",
+          "dimension_sha"
+        ],
+        "definition": "UNIQUE(scope_id,dimension_sha)"
+      }
+    ],
+    "wds.cat4_native_batches": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "batch_no"
+        ]
+      }
+    ],
+    "wds.cat4_native_originals": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id",
+          "original_sha",
+          "role"
+        ]
+      }
+    ],
+    "wds.cat4_native_scopes": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "scope_id"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "scope_key"
+        ],
+        "definition": "scope_key CHAR(64) NOT NULL UNIQUE"
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "scope_id",
+          "source_id"
+        ],
+        "definition": "UNIQUE(scope_id,source_id)"
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "provider",
+          "scope_code",
+          "export_sha",
+          "mode"
+        ],
+        "definition": "UNIQUE(source_id,provider,scope_code,export_sha,mode)"
+      }
+    ],
+    "wds.cat4_oil_revision_pairs": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "pair_key"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "dataset_code",
+          "old_sha",
+          "new_sha"
+        ],
+        "definition": "UNIQUE(source_id,dataset_code,old_sha,new_sha)"
+      }
+    ],
+    "wds.cat4_oil_revisions": [
+      {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "revision_key"
+        ]
+      },
+      {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "pair_key",
+          "original_series_key",
+          "period_start"
+        ],
+        "definition": "UNIQUE(pair_key,original_series_key,period_start)"
+      }
+    ]
+  },
+  "foreign_key_cardinalities": [
+    {
+      "child": "wds.source_snapshots",
+      "parent": "wds.data_sources",
+      "child_columns": [
+        "source_id"
+      ],
+      "parent_columns": [
+        "source_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_prices",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.station_fuel_prices",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.station_registry_snapshots",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.station_registry_snapshots",
+      "parent": "wds.stations",
+      "child_columns": [
+        "station_id"
+      ],
+      "parent_columns": [
+        "station_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "station_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.exchange_rates",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.oil_market_prices",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.eu_oil_bulletin_fx_references",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.eu_oil_bulletin_prices",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.oil_supply_nonzero",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.oil_supply_zero_runs",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.oil_production",
+      "parent": "wds.oil_production_series",
+      "child_columns": [
+        "source_id",
+        "original_series_id"
+      ],
+      "parent_columns": [
+        "source_id",
+        "original_series_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "original_series_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.oil_production",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.oil_production_series",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.refinery_capacity",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.reported_fuel_market_observations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.reported_fuel_market_recovery_observations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.electricity_prices",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.ev_registrations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.ev_fleet_impact",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.unrae_registration_observations",
+      "parent": "wds.unrae_report_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.unrae_report_snapshots",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.aci_snapshot_metadata",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.aci_source_rows",
+      "parent": "wds.aci_source_sheets",
+      "child_columns": [
+        "sheet_id"
+      ],
+      "parent_columns": [
+        "sheet_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "sheet_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.aci_source_sheets",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.aci_stock_matrix_rows",
+      "parent": "wds.aci_source_rows",
+      "child_columns": [
+        "sheet_id",
+        "row_no"
+      ],
+      "parent_columns": [
+        "sheet_id",
+        "row_no"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "sheet_id",
+          "row_no"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "sheet_id",
+          "nullable": false
+        },
+        {
+          "column": "row_no",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.vehicle_fleet",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.vehicle_fleet",
+      "parent": "wds.aci_source_rows",
+      "child_columns": [
+        "source_sheet_id",
+        "source_row_no"
+      ],
+      "parent_columns": [
+        "sheet_id",
+        "row_no"
+      ],
+      "child_to_parent": "0..1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_sheet_id",
+          "nullable": true
+        },
+        {
+          "column": "source_row_no",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.charging_infrastructure",
+      "parent": "wds.charging_source_documents",
+      "child_columns": [
+        "source_id",
+        "document_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "document_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "UNIQUE_CONSTRAINT",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "document_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.charging_source_documents",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.eafo_companion_observations",
+      "parent": "wds.charging_source_documents",
+      "child_columns": [
+        "source_id",
+        "document_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "document_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "UNIQUE_CONSTRAINT",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "document_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.motus_workbook_cells",
+      "parent": "wds.charging_source_documents",
+      "child_columns": [
+        "source_id",
+        "document_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "document_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "UNIQUE_CONSTRAINT",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "document_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.eurostat_charging_observations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_ev_observations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.mimit_charging_observations",
+      "parent": "wds.mimit_charging_reports",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.mimit_charging_reports",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_chart_documents",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_chart_observations",
+      "parent": "wds.iea_chart_documents",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.unrae_european_market_observations",
+      "parent": "wds.unrae_report_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.incentive_programs",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.policy_events",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.incentive_funding",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "measure_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "measure_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.incentive_grant_terms",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "measure_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "measure_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.incentive_utilization",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.vehicle_regulation_obligations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.vehicle_regulation_obligations",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "event_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "event_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.access_restriction_conditions",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.access_restriction_zone_municipalities",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.access_restrictions",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.access_restrictions",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "supporting_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "0..1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "supporting_snapshot_sha256",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "child": "wds.charging_obligations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.charging_obligations",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "event_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "event_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.electricity_historical_annex",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.electricity_nonhousehold_prices",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.electricity_price_components",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.policy_benefits",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.incentive_application_windows",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "measure_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "measure_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fleet_co2_targets",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fleet_co2_targets",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "event_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "event_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.aci_turnover_observations",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.aci_turnover_source_rows",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.eurostat_regional_transport",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_trend_supplement_cells",
+      "parent": "wds.iea_trend_supplement_documents",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_trend_supplement_documents",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_affordability_supplement_cells",
+      "parent": "wds.iea_affordability_supplement_documents",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.iea_affordability_supplement_documents",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.unrae_november_native_tokens",
+      "parent": "wds.unrae_report_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.incentive_utilization_reported",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_excise_rates",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_excise_rates",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.sanction_act_regimes",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.sanction_energy_provisions",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.sanction_energy_provisions",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.news_event_act_links",
+      "parent": "wds.news_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "item_url",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.news_event_act_links",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "linked_source_id",
+        "linked_source_snapshot_sha256",
+        "linked_event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "linked_source_id",
+          "nullable": false
+        },
+        {
+          "column": "linked_source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "linked_event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.news_event_relevance",
+      "parent": "wds.news_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "item_url",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.news_events",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.news_events",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "listing_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "listing_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.news_snapshot_lineage",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.market_event_decisions",
+      "parent": "wds.market_events",
+      "child_columns": [
+        "source_id",
+        "release_key"
+      ],
+      "parent_columns": [
+        "source_id",
+        "release_key"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "release_key",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.market_event_decisions",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.market_event_quantities",
+      "parent": "wds.market_events",
+      "child_columns": [
+        "source_id",
+        "release_key"
+      ],
+      "parent_columns": [
+        "source_id",
+        "release_key"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "release_key",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.market_event_quantities",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "file_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "file_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.market_event_snapshot_lineage",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "snapshot_sha256"
+        ]
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.market_events",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "source_snapshot_sha256"
+        ],
+        "definition": "CONSTRAINT UQ_market_events_page UNIQUE (source_id, source_snapshot_sha256)"
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.sanction_energy_provisions_by_reference",
+      "parent": "wds.policy_events",
+      "child_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "parent_columns": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "source_snapshot_sha256",
+          "nullable": false
+        },
+        {
+          "column": "event_code",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_demand",
+      "parent": "wds.data_sources",
+      "child_columns": [
+        "source_id"
+      ],
+      "parent_columns": [
+        "source_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_demand_core_map",
+      "parent": "wds.fuel_demand",
+      "child_columns": [
+        "source_id",
+        "fact_value_id"
+      ],
+      "parent_columns": [
+        "source_id",
+        "fact_value_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "UNIQUE_CONSTRAINT",
+        "columns": [
+          "source_id",
+          "fact_value_id"
+        ],
+        "definition": "CONSTRAINT UQ_wds_fuel_demand_core_map_fact UNIQUE(source_id,fact_value_id)"
+      },
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "fact_value_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_demand_decisions",
+      "parent": "wds.data_sources",
+      "child_columns": [
+        "source_id"
+      ],
+      "parent_columns": [
+        "source_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_demand_decisions",
+      "parent": "wds.fuel_demand",
+      "child_columns": [
+        "source_id",
+        "observation_key",
+        "selected_fact_id"
+      ],
+      "parent_columns": [
+        "source_id",
+        "observation_key",
+        "fact_value_id"
+      ],
+      "child_to_parent": "0..1",
+      "parent_to_children": "0..1",
+      "child_unique_basis": {
+        "kind": "PRIMARY_KEY",
+        "columns": [
+          "source_id",
+          "observation_key"
+        ]
+      },
+      "parent_key": "UNIQUE_CONSTRAINT",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "observation_key",
+          "nullable": false
+        },
+        {
+          "column": "selected_fact_id",
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_demand_evidence",
+      "parent": "wds.fuel_demand",
+      "child_columns": [
+        "source_id",
+        "fact_value_id"
+      ],
+      "parent_columns": [
+        "source_id",
+        "fact_value_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "fact_value_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.fuel_demand_evidence",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "snapshot_sha256",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_document_cells",
+      "parent": "wds.cat4_document_objects",
+      "child_columns": [
+        "object_key"
+      ],
+      "parent_columns": [
+        "object_key"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "object_key",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_document_objects",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "parent_sha"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "parent_sha",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_axis",
+      "parent": "wds.cat4_native_batches",
+      "child_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_missing",
+      "parent": "wds.cat4_euro_series",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "row_id"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "row_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "row_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_missing",
+      "parent": "wds.cat4_euro_axis",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "first_pos"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "pos"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "first_pos",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_missing",
+      "parent": "wds.cat4_euro_axis",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "last_pos"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "pos"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "last_pos",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_numeric",
+      "parent": "wds.cat4_euro_series",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "row_id"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "row_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "row_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_numeric",
+      "parent": "wds.cat4_euro_axis",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "pos"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "pos"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "pos",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_euro_series",
+      "parent": "wds.cat4_native_batches",
+      "child_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_istat_binding",
+      "parent": "wds.cat4_istat_series",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "sid"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "sid"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "sid",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_istat_binding",
+      "parent": "wds.cat4_istat_response",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "response_sha"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "response_sha"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "response_sha",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_istat_obs",
+      "parent": "wds.cat4_istat_series",
+      "child_columns": [
+        "scope_id",
+        "batch_no",
+        "sid"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no",
+        "sid"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        },
+        {
+          "column": "sid",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_istat_response",
+      "parent": "wds.cat4_native_batches",
+      "child_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_istat_series",
+      "parent": "wds.cat4_native_batches",
+      "child_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "batch_no"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "batch_no",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_native_batches",
+      "parent": "wds.cat4_native_scopes",
+      "child_columns": [
+        "scope_id"
+      ],
+      "parent_columns": [
+        "scope_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_native_originals",
+      "parent": "wds.cat4_native_scopes",
+      "child_columns": [
+        "scope_id",
+        "source_id"
+      ],
+      "parent_columns": [
+        "scope_id",
+        "source_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "UNIQUE_CONSTRAINT",
+      "child_column_nullability": [
+        {
+          "column": "scope_id",
+          "nullable": false
+        },
+        {
+          "column": "source_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_native_originals",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "original_sha"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "original_sha",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_native_scopes",
+      "parent": "wds.data_sources",
+      "child_columns": [
+        "source_id"
+      ],
+      "parent_columns": [
+        "source_id"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_oil_revision_pairs",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "old_sha"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "old_sha",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_oil_revision_pairs",
+      "parent": "wds.source_snapshots",
+      "child_columns": [
+        "source_id",
+        "new_sha"
+      ],
+      "parent_columns": [
+        "source_id",
+        "snapshot_sha256"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "source_id",
+          "nullable": false
+        },
+        {
+          "column": "new_sha",
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "child": "wds.cat4_oil_revisions",
+      "parent": "wds.cat4_oil_revision_pairs",
+      "child_columns": [
+        "pair_key"
+      ],
+      "parent_columns": [
+        "pair_key"
+      ],
+      "child_to_parent": "1",
+      "parent_to_children": "0..N",
+      "child_unique_basis": null,
+      "parent_key": "PRIMARY_KEY",
+      "child_column_nullability": [
+        {
+          "column": "pair_key",
+          "nullable": false
+        }
+      ]
+    }
+  ]
+}

@@ -261,3 +261,7 @@ The companion source is now registered and SQL-tested under existing document ob
 ## Current domain relationship and shared-key review
 
 [Source-aware diagrams](ER_DOMAIN_RELATIONSHIPS_20261208.md) cover all 95 table definitions and 113 FK clauses. [Shared table review](audit/SHARED_TABLE_SEMANTIC_REVIEW_20261208.json) enumerates keys, exact sources and nonadditivity rules. Actual loader dispatch and index/cardinality review remain pending.
+
+## Static index and relationship constraint review
+
+[Index and cardinality audit](ER_KEY_CARDINALITIES_20261208.md) enumerates 19 explicit indexes, all declared PK/UNIQUE keys and FK multiplicities. Filtered uniqueness not generalized. Runtime metadata validation remains separate.
