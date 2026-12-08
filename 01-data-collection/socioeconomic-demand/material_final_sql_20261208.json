@@ -1,0 +1,31 @@
+{
+  "baseline_full_offline_cells": 81149,
+  "baseline_sql_seed_cells": 22,
+  "baseline_sql_seed_unchanged": "PASS",
+  "conflict_rollback": "PASS",
+  "delta_rows": 2702,
+  "delta_states": {
+    "numeric": 2485,
+    "published_nonnumeric": 217
+  },
+  "delta_visible_candidates": 2351,
+  "final_free_bytes": 19413688320,
+  "first": {
+    "wds.cat4_document_cells": 2702,
+    "wds.cat4_document_objects": 16,
+    "wds.data_sources": 0,
+    "wds.source_snapshots": 13
+  },
+  "image": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "payload_sha256": "123f7818015c3e50712229d3f8e237bb71e68ed817261138016ad52cc3744f8d",
+  "repeat": {
+    "wds.cat4_document_cells": 0,
+    "wds.cat4_document_objects": 0,
+    "wds.data_sources": 0,
+    "wds.source_snapshots": 0
+  },
+  "scope": "001/079 actual SQL, all delta rows, one prior cell per prior object; full prior canonical data collision checked offline. No simultaneous whole-category DB claim.",
+  "status": "CAT4_FINAL_MATERIAL_INCREMENTAL_SQL_PASS",
+  "unprojectable_numeric": 134,
+  "version": "16.0.4325.4"
+}

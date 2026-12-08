@@ -1,0 +1,159 @@
+{
+  "assets": {
+    "WDS_CAT4_FINAL_MATERIAL_RAW.zip": {
+      "bytes": 56292237,
+      "members": {
+        "ATTRIBUTION.json": {
+          "bytes": 308,
+          "sha256": "5e133bf2eeddf24e7cdbb911aaba452a18b7e915d2ed4e21ad13aaf362c0c37a"
+        },
+        "provenance/receipts.json": {
+          "bytes": 30464,
+          "sha256": "ac2b1e62b9476a0352c56117e44da50314cb7f0d6683e09d7e5bdf5cd7b2ae97"
+        },
+        "raw/01db4d09341c6bf6bb02d1d7e09d5893ffc88e3b857e5b2783182d70caf770ed": {
+          "bytes": 4826662,
+          "sha256": "01db4d09341c6bf6bb02d1d7e09d5893ffc88e3b857e5b2783182d70caf770ed"
+        },
+        "raw/079dea00ac24aa7f139f828ea30042ef4dbf8baa2fca6d657c10f72e9c2ecb37": {
+          "bytes": 4521878,
+          "sha256": "079dea00ac24aa7f139f828ea30042ef4dbf8baa2fca6d657c10f72e9c2ecb37"
+        },
+        "raw/3b678c0a37fa1b77191acc01748b85f05f4d50baf368b21b492b6b9031a08582": {
+          "bytes": 4186740,
+          "sha256": "3b678c0a37fa1b77191acc01748b85f05f4d50baf368b21b492b6b9031a08582"
+        },
+        "raw/55567666ad96450670130c69dfd8c93f044d69e66ba7435b004f9fa9e19d867a": {
+          "bytes": 8400243,
+          "sha256": "55567666ad96450670130c69dfd8c93f044d69e66ba7435b004f9fa9e19d867a"
+        },
+        "raw/613f9d5a4493055c032e69f107585e851f72fdb282cb1072c8e949ea427005a2": {
+          "bytes": 2864614,
+          "sha256": "613f9d5a4493055c032e69f107585e851f72fdb282cb1072c8e949ea427005a2"
+        },
+        "raw/7238df4347cc58d5889e21d50041291032430b34c6b5eba224b4b64655a4e72e": {
+          "bytes": 1888747,
+          "sha256": "7238df4347cc58d5889e21d50041291032430b34c6b5eba224b4b64655a4e72e"
+        },
+        "raw/7e9bd993595b2705f0d6c2c6f05cee3f95226db7735ecb820c264c5ebb408145": {
+          "bytes": 5533434,
+          "sha256": "7e9bd993595b2705f0d6c2c6f05cee3f95226db7735ecb820c264c5ebb408145"
+        },
+        "raw/81df4faa13d94577350dc7513e1b19d41c583949e116260dce9d7327759fa33d": {
+          "bytes": 3633197,
+          "sha256": "81df4faa13d94577350dc7513e1b19d41c583949e116260dce9d7327759fa33d"
+        },
+        "raw/826f2d6058c7e13a091a5ec7f7967a6b6d327e9a850f3714b596397e8d47f0cc": {
+          "bytes": 4782536,
+          "sha256": "826f2d6058c7e13a091a5ec7f7967a6b6d327e9a850f3714b596397e8d47f0cc"
+        },
+        "raw/908b58387c47533d335e213c3a5d12c45dd159ab23d1a819d306d6cfb38c89f3": {
+          "bytes": 3379241,
+          "sha256": "908b58387c47533d335e213c3a5d12c45dd159ab23d1a819d306d6cfb38c89f3"
+        },
+        "raw/98cef84ad0b86d12c9283f3a3b8c6aa39b987d91b45652ee30a3242c1fd4e7bd": {
+          "bytes": 4576471,
+          "sha256": "98cef84ad0b86d12c9283f3a3b8c6aa39b987d91b45652ee30a3242c1fd4e7bd"
+        },
+        "raw/a7dd06160eec644dca3de9a15ef8f3dbb44cc86e64a7ef72a25e4b32862152f4": {
+          "bytes": 4604946,
+          "sha256": "a7dd06160eec644dca3de9a15ef8f3dbb44cc86e64a7ef72a25e4b32862152f4"
+        },
+        "raw/ff95db50243ef281e79f7f581000a0307438a887da613db21529b16bab879b81": {
+          "bytes": 3056494,
+          "sha256": "ff95db50243ef281e79f7f581000a0307438a887da613db21529b16bab879b81"
+        }
+      },
+      "sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a"
+    },
+    "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip": {
+      "bytes": 2711909,
+      "members": {
+        "ATTRIBUTION.json": {
+          "bytes": 308,
+          "sha256": "5e133bf2eeddf24e7cdbb911aaba452a18b7e915d2ed4e21ad13aaf362c0c37a"
+        },
+        "provenance/receipts.json": {
+          "bytes": 30464,
+          "sha256": "ac2b1e62b9476a0352c56117e44da50314cb7f0d6683e09d7e5bdf5cd7b2ae97"
+        },
+        "qa/candidate_discrepancies.json": {
+          "bytes": 21546,
+          "sha256": "7702a237e6234decae4bb07bcac8b9b997b18877ee17dc5f16d4a2d4e427b30f"
+        },
+        "qa/canonical_payload.json": {
+          "bytes": 259,
+          "sha256": "b64db883b7183d523b61b4dda58b9c911fcd2780e44f913e778039e3133c2a82"
+        },
+        "replay/run_cat4_final_incremental.py": {
+          "bytes": 25706,
+          "sha256": "aae62daac8bd481ac9ac0d0d54714b13d09f0877c48850e11c511ff6cf18d4f3"
+        },
+        "replay/visual_road_rows.json": {
+          "bytes": 28695,
+          "sha256": "4638d453503ffed24d863b9cc9fca64b07d3f22e409f44e16044cee16f7e72f8"
+        },
+        "selected/macro.json": {
+          "bytes": 2266262,
+          "sha256": "e83abaeafe3871329d548dd43733923cc55a09324580eebcb4a354c662088a53"
+        },
+        "selected/road.json": {
+          "bytes": 193636,
+          "sha256": "8612680e2b9827bac97dd9a1235fe4300cc77d4380e0c8ae11d7ee511e45ccb2"
+        },
+        "selected/tourism.json": {
+          "bytes": 142221,
+          "sha256": "30ee7309cb9bd4547671c8cad5cdcbd6622f8d46ea0b7bf8be1e53c2d40b0e73"
+        }
+      },
+      "sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f"
+    }
+  },
+  "new_raw_objects": 13,
+  "published": {
+    "WDS_CAT4_FINAL_MATERIAL_RAW.zip": {
+      "bytes": 56292237,
+      "fresh_readback": "PASS",
+      "id": 851258373,
+      "sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip"
+    },
+    "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip": {
+      "bytes": 2711909,
+      "fresh_readback": "PASS",
+      "id": 851261653,
+      "sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip"
+    }
+  },
+  "release_id": 474007615,
+  "reused_raw_objects": 6,
+  "scope_counts": {
+    "macro": 2337,
+    "road": 210,
+    "tourism": 155
+  },
+  "source_paths": {
+    "01db4d09341c6bf6bb02d1d7e09d5893ffc88e3b857e5b2783182d70caf770ed": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/01db4d09341c6bf6bb02d1d7e09d5893ffc88e3b857e5b2783182d70caf770ed",
+    "079dea00ac24aa7f139f828ea30042ef4dbf8baa2fca6d657c10f72e9c2ecb37": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/079dea00ac24aa7f139f828ea30042ef4dbf8baa2fca6d657c10f72e9c2ecb37",
+    "3b678c0a37fa1b77191acc01748b85f05f4d50baf368b21b492b6b9031a08582": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/3b678c0a37fa1b77191acc01748b85f05f4d50baf368b21b492b6b9031a08582",
+    "50d91b5ed6b6aae329cfa0393e9bb692ee91989e631cbe0875bbab802c34d95d": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-selected-road-inputs-20261207/WDS_CAT4_ROAD_RAW.zip!/raw/50d91b5ed6b6aae329cfa0393e9bb692ee91989e631cbe0875bbab802c34d95d",
+    "55567666ad96450670130c69dfd8c93f044d69e66ba7435b004f9fa9e19d867a": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/55567666ad96450670130c69dfd8c93f044d69e66ba7435b004f9fa9e19d867a",
+    "613f9d5a4493055c032e69f107585e851f72fdb282cb1072c8e949ea427005a2": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/613f9d5a4493055c032e69f107585e851f72fdb282cb1072c8e949ea427005a2",
+    "7238df4347cc58d5889e21d50041291032430b34c6b5eba224b4b64655a4e72e": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/7238df4347cc58d5889e21d50041291032430b34c6b5eba224b4b64655a4e72e",
+    "7d8040d0cb24a164468cdfcbb0c67787f257d05a848a91138b7606cbb961a51f": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-open-statistical-inputs-20261207/WDS_CAT4_OPEN_RAW.zip!/raw/7d8040d0cb24a164468cdfcbb0c67787f257d05a848a91138b7606cbb961a51f",
+    "7e9bd993595b2705f0d6c2c6f05cee3f95226db7735ecb820c264c5ebb408145": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/7e9bd993595b2705f0d6c2c6f05cee3f95226db7735ecb820c264c5ebb408145",
+    "81df4faa13d94577350dc7513e1b19d41c583949e116260dce9d7327759fa33d": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/81df4faa13d94577350dc7513e1b19d41c583949e116260dce9d7327759fa33d",
+    "826f2d6058c7e13a091a5ec7f7967a6b6d327e9a850f3714b596397e8d47f0cc": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/826f2d6058c7e13a091a5ec7f7967a6b6d327e9a850f3714b596397e8d47f0cc",
+    "8a86a38e7b3ecf7f95172740a9f7bf89a6cf07e99f69ad11148cc2d007291f46": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-selected-road-inputs-20261207/WDS_CAT4_ROAD_RAW.zip!/raw/8a86a38e7b3ecf7f95172740a9f7bf89a6cf07e99f69ad11148cc2d007291f46",
+    "8e6e5609febe1a21344e550f06e9066b0d2783ac853f765d960dd08114cf83e9": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-open-statistical-inputs-20261207/WDS_CAT4_OPEN_RAW.zip!/raw/8e6e5609febe1a21344e550f06e9066b0d2783ac853f765d960dd08114cf83e9",
+    "908b58387c47533d335e213c3a5d12c45dd159ab23d1a819d306d6cfb38c89f3": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/908b58387c47533d335e213c3a5d12c45dd159ab23d1a819d306d6cfb38c89f3",
+    "96204f6cff53d61ee1c217d00873688eda4d722d686111b32bdeb1951e9e31d2": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-selected-road-inputs-20261207/WDS_CAT4_ROAD_RAW.zip!/raw/96204f6cff53d61ee1c217d00873688eda4d722d686111b32bdeb1951e9e31d2",
+    "98cef84ad0b86d12c9283f3a3b8c6aa39b987d91b45652ee30a3242c1fd4e7bd": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/98cef84ad0b86d12c9283f3a3b8c6aa39b987d91b45652ee30a3242c1fd4e7bd",
+    "a7dd06160eec644dca3de9a15ef8f3dbb44cc86e64a7ef72a25e4b32862152f4": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/a7dd06160eec644dca3de9a15ef8f3dbb44cc86e64a7ef72a25e4b32862152f4",
+    "d9951ef3e7dd55190a29a88501b5b646e13a6ce1a948aa4013b427ead1e26784": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-selected-road-inputs-20261207/WDS_CAT4_ROAD_RAW.zip!/raw/d9951ef3e7dd55190a29a88501b5b646e13a6ce1a948aa4013b427ead1e26784",
+    "ff95db50243ef281e79f7f581000a0307438a887da613db21529b16bab879b81": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/cat4-final-material-20261208/WDS_CAT4_FINAL_MATERIAL_RAW.zip!/raw/ff95db50243ef281e79f7f581000a0307438a887da613db21529b16bab879b81"
+  },
+  "status": "CAT4_FINAL_MATERIAL_PUBLICATION_PASS",
+  "tag": "cat4-final-material-20261208"
+}
