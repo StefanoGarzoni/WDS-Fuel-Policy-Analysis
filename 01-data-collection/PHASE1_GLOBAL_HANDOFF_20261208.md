@@ -32,3 +32,9 @@ Every loader must be called on the single target with source-scoped exact typed 
 ## Final acceptance
 
 Premerge static review has matched 1390 path/blob references across the selected manifests and classified all 151 release assets. Main reconciliation must preserve independent B03F0 and B03F1 work. Final acceptance must record actual post-reconciliation tree checks and any remaining targeted retrieval evidence. No final physical database or final main release is asserted by this document.
+
+### Premerge reconciliation result
+
+[Recorded evidence](gap-audit/evidence/PHASE1_PREMERGE_RECONCILIATION_20261208.json): merged latest main into work branch at 4b86f241c6f904b00679746e96e239388ab9008b. All four independent main commits preserved; 77 shared migration bytes unchanged, all 81 numbered migrations contiguous, no files deleted, all 1390 selected path/blob checks matched. Main remains unchanged until acceptance.
+
+[Targeted final C5 check](gap-audit/verify_final_c5_retrieval.py) (Python 3.11+, Git, authenticated gh) downloads only the four original press archives (69,108,998 bytes) and verifies sizes, hashes, member counts and the three certified source manifests; superseded OP-002 is archive-only. Stages only three C5 source folders from a pinned Git commit and compares the deterministic generated SQL hashes with certified values. No Docker, SQL, database mutation, Cat4 replay or repeated B01 downloads. Exact code compiled, positive/negative fixture and mock Git/gh end-to-end pass; actual owner remote check is still required. Run with `python -B verify_final_c5_retrieval.py --repo <repo> --ref <pinned-commit> --out <new-folder-outside-repo>` and return final_c5_report.json. This is the remaining targeted retrieval evidence, not a new scientific gate.
