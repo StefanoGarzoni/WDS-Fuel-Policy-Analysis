@@ -1,0 +1,22 @@
+{
+  "canonical_payload_sha256": "a7d2be1238fabf1cedd58c7f1cfbac269caad3426dfb9e86e7bee4d7b005e005",
+  "conflict_rollback": "PASS",
+  "final_free_bytes": 27841675264,
+  "first": {
+    "wds.cat4_document_cells": 4753,
+    "wds.cat4_document_objects": 48,
+    "wds.data_sources": 1,
+    "wds.source_snapshots": 3
+  },
+  "image": "sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f",
+  "repeat": {
+    "wds.cat4_document_cells": 0,
+    "wds.cat4_document_objects": 0,
+    "wds.data_sources": 0,
+    "wds.source_snapshots": 0
+  },
+  "scope": "001/079 scratch only; no physical integrated DB or prior full baseline rerun. Ref_month=0 annual. Publication date stored in payload; no invented timestamp.",
+  "status": "M2_MILEAGE_SCOPED_SQL_PASS",
+  "version": "16.0.4325.4",
+  "view_candidates": 52
+}

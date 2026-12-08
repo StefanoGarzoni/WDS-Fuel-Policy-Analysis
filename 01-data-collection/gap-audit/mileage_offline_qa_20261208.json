@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "generic_view_candidates": 52,
+    "markers": 194,
+    "numeric": 4559,
+    "objects": 48,
+    "positions": 4753,
+    "unlabelled": 34,
+    "workbooks": 3
+  },
+  "notes": [
+    "No assumed zero for dash, no synthetic blank cells. All published numeric OOXML values preserved as lexical strings; unlabelled projections NULL.",
+    "Only national Tav 1 distance totals/means generic candidates; all other source-native breakdowns and stock context preserved, excluded from generic view. Explicit selection by edition, table, dimensions, and total/component role required.",
+    "Revised 2021 and 2023 comparable under new methodology; first 2021 version separate. Publication after study cutoff makes data retrospective. ISTAT 2021 estimation uses fuel-sales correction, so avoid treating mileage as exogenous independent fuel-demand control.",
+    "No physical source identity duplication with ACI/MIT; one new companion source in existing traffic dataset, no new table."
+  ],
+  "profiles": [
+    {
+      "edition": "2021_original",
+      "file": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti.xlsx",
+      "generic_view_candidates": 16,
+      "numeric": 1422,
+      "published_nonnumeric": 89,
+      "sheets": 16,
+      "unlabelled": 28
+    },
+    {
+      "edition": "2021_revised",
+      "file": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2021.xlsx",
+      "generic_view_candidates": 18,
+      "numeric": 1531,
+      "published_nonnumeric": 88,
+      "sheets": 16,
+      "unlabelled": 1
+    },
+    {
+      "edition": "2023",
+      "file": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2023.xlsx",
+      "generic_view_candidates": 18,
+      "numeric": 1606,
+      "published_nonnumeric": 17,
+      "sheets": 16,
+      "unlabelled": 5
+    }
+  ],
+  "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY_ISTAT_MILEAGE",
+  "sqlite_exact_repeat_zero": true,
+  "status": "OFFLINE_ORIGINAL_REPLAY_PASS_SQL_AND_PUBLICATION_PENDING"
+}

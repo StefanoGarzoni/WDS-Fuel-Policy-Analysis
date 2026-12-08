@@ -1,0 +1,93 @@
+{
+  "sources": [
+    {
+      "filename": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2021.xlsx",
+      "bytes": 70099,
+      "sha256": "d8c761b3b213525e9ef67f695e5382c41d296907ccfb86495abaf0b6a2bd3e27",
+      "provider": "ISTAT",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/",
+      "publication_date": "2026-09-04",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "role": "canonical workbook original",
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated"
+    },
+    {
+      "filename": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2023.xlsx",
+      "bytes": 101151,
+      "sha256": "ae97de6525a19fc6d2e3d1b898ecca55ce6423d9ed2ddb77756eeea900ea90af",
+      "provider": "ISTAT",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/",
+      "publication_date": "2026-09-04",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "role": "canonical workbook original",
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated"
+    },
+    {
+      "filename": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti.xlsx",
+      "bytes": 81156,
+      "sha256": "75bcfec8b9a1b2cc123ea36858e0cea3fd1b776aa9b918d9dd5b9b3eb79041a8",
+      "provider": "ISTAT",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2021/",
+      "publication_date": "2025-06-05",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "role": "canonical workbook original",
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated"
+    },
+    {
+      "filename": "FOCUS-Percorrenze-veicoli-2023.pdf",
+      "bytes": 1236293,
+      "sha256": "af2b1514c6738976751e87a0d1d9771d4f4b3a227e649b490aa8a4f915cea3cb",
+      "provider": "ISTAT",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/",
+      "publication_date": "2026-09-04",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "role": "methodology and rounded reference only",
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "pages": 25,
+      "explicit_restrictive_notice_text_hits": []
+    },
+    {
+      "filename": "Le-percorrenze-dei-veicoli-stradali-circolanti.pdf",
+      "bytes": 1122012,
+      "sha256": "c96c2b9afcdabdd92bae08ab400786cda0daf0c8a1a3fec7ba80a17dae90f4d5",
+      "provider": "ISTAT",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2021/",
+      "publication_date": "2025-06-05",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "role": "methodology and rounded reference only",
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "pages": 24,
+      "explicit_restrictive_notice_text_hits": []
+    },
+    {
+      "filename": "euro_income.json",
+      "bytes": 2792,
+      "sha256": "9eecce376bac58cea3591673cdce09bbd5005dd21c4de026cc4a4349e01217e8",
+      "provider": "Eurostat",
+      "source_page": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2hhinc?lang=EN&freq=A&unit=EUR_HAB&direct=BAL&na_item=B6N&geo=IT&geo=DE&geo=FR&geo=ES&time=2024&time=2025",
+      "license": "EU reuse policy subject to exceptions",
+      "legal_terms": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "role": "diagnostic exact income coverage only, not new canonical source",
+      "acquisition": "verified prior owner probe"
+    },
+    {
+      "filename": "mit_2021q3.pdf",
+      "bytes": 10777714,
+      "sha256": "acb10d62448f2cac0805400231278b551dc61e26da6721b35f29dfee2da64741",
+      "provider": "MIT",
+      "source_page": "https://www.mit.gov.it/nfsmitgov/files/media/notizia/2021-11/Report%20Osservatorio%20TPL.pdf",
+      "license": "CC BY 3.0 IT unless indicated otherwise",
+      "legal_terms": "https://www.mit.gov.it/note-legali",
+      "role": "contextual original, no inferred plotted data",
+      "acquisition": "verified prior owner probe",
+      "pages": 129,
+      "explicit_restrictive_notice_text_hits": []
+    }
+  ],
+  "rights_scope": "Publisher default terms verified, attribution retained, specific exceptions and third-party rights prevail; text scan does not prove absence of all restrictions. No claim of independent official byte download for owner-supplied files. No third-party held ANAS/CNIT materials."
+}

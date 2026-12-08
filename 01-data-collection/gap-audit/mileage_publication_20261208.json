@@ -1,0 +1,217 @@
+{
+  "assets": {
+    "WDS_M2_ISTAT_MILEAGE_RAW.zip": {
+      "bytes": 13407882,
+      "members": {
+        "ATTRIBUTION.txt": {
+          "bytes": 332,
+          "sha256": "b9a13e40d9a0a1edb0730903b1fe1876a1e48b0e69e0fb784a9ddbf4b70b3751"
+        },
+        "provenance/probe_receipts.json": {
+          "bytes": 7617,
+          "sha256": "79366f08d358fe621c921392b5b1fe6aa0a5b238b648b5c7209afa20a2684cc1"
+        },
+        "provenance/source_manifest.json": {
+          "bytes": 5014,
+          "sha256": "2950fb9423a9029218e52bba52304645ce2ba1dea723785c0e1fa98799122db9"
+        },
+        "raw/Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2021.xlsx": {
+          "bytes": 70099,
+          "sha256": "d8c761b3b213525e9ef67f695e5382c41d296907ccfb86495abaf0b6a2bd3e27"
+        },
+        "raw/Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2023.xlsx": {
+          "bytes": 101151,
+          "sha256": "ae97de6525a19fc6d2e3d1b898ecca55ce6423d9ed2ddb77756eeea900ea90af"
+        },
+        "raw/Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti.xlsx": {
+          "bytes": 81156,
+          "sha256": "75bcfec8b9a1b2cc123ea36858e0cea3fd1b776aa9b918d9dd5b9b3eb79041a8"
+        },
+        "raw/FOCUS-Percorrenze-veicoli-2023.pdf": {
+          "bytes": 1236293,
+          "sha256": "af2b1514c6738976751e87a0d1d9771d4f4b3a227e649b490aa8a4f915cea3cb"
+        },
+        "raw/Le-percorrenze-dei-veicoli-stradali-circolanti.pdf": {
+          "bytes": 1122012,
+          "sha256": "c96c2b9afcdabdd92bae08ab400786cda0daf0c8a1a3fec7ba80a17dae90f4d5"
+        },
+        "raw/euro_income.json": {
+          "bytes": 2792,
+          "sha256": "9eecce376bac58cea3591673cdce09bbd5005dd21c4de026cc4a4349e01217e8"
+        },
+        "raw/mit_2021q3.pdf": {
+          "bytes": 10777714,
+          "sha256": "acb10d62448f2cac0805400231278b551dc61e26da6721b35f29dfee2da64741"
+        }
+      },
+      "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55"
+    },
+    "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip": {
+      "bytes": 5817779,
+      "members": {
+        "ATTRIBUTION.txt": {
+          "bytes": 332,
+          "sha256": "b9a13e40d9a0a1edb0730903b1fe1876a1e48b0e69e0fb784a9ddbf4b70b3751"
+        },
+        "provenance/probe_receipts.json": {
+          "bytes": 7617,
+          "sha256": "79366f08d358fe621c921392b5b1fe6aa0a5b238b648b5c7209afa20a2684cc1"
+        },
+        "provenance/source_manifest.json": {
+          "bytes": 5014,
+          "sha256": "2950fb9423a9029218e52bba52304645ce2ba1dea723785c0e1fa98799122db9"
+        },
+        "qa/sql_qa.json": {
+          "bytes": 836,
+          "sha256": "42d0ea95c04d5b9550d7924c42d2dbbb403c6a747e3f436c5ecb3319e26d21b5"
+        },
+        "replay/audit_frozen_coverage.py": {
+          "bytes": 7755,
+          "sha256": "bda0f906a593f9c73726e4d6f3a4b44909987f90413daa9811f65715d68328cf"
+        },
+        "replay/prepare_mileage.py": {
+          "bytes": 10991,
+          "sha256": "40553eacddb922d0ac2cb8773e763a7eff3b37476d01d635d610f174728580ad"
+        },
+        "replay/run_m2_mileage_closure.py": {
+          "bytes": 15538,
+          "sha256": "e9acf2974c180ef36adfe2228f8d31232c4279d5a0b53c372b939a28b7eb02f9"
+        },
+        "selected/mileage_cells.jsonl": {
+          "bytes": 5710936,
+          "sha256": "71bd8a96c34ac3664965aa24bb77736e30ea188a741a27b83dbb9b59c38b535d"
+        },
+        "selected/mileage_objects.json": {
+          "bytes": 49515,
+          "sha256": "0ff8dfaf65d7e10b49fd86e53ac8d305f8cecca3dfdb6981c7c41e977ccc92a9"
+        },
+        "selected/mileage_qa.json": {
+          "bytes": 2013,
+          "sha256": "38007bafaf85db0566ff334051e51fdb9d2c8af36f62119f2fa19e75cf7237c9"
+        },
+        "selected/mileage_reconciliation.json": {
+          "bytes": 2143,
+          "sha256": "fad617531ac9bf44a54eb629ae5377176072520797ac44eb90e64a0b1af5da82"
+        },
+        "selected/mileage_snapshots.json": {
+          "bytes": 1307,
+          "sha256": "79ea8883e67fff501895861626326742ddb708f1c1c56478aef58e772e4622b1"
+        }
+      },
+      "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013"
+    }
+  },
+  "canonical_workbooks": 3,
+  "context_originals": 4,
+  "published": {
+    "WDS_M2_ISTAT_MILEAGE_RAW.zip": {
+      "bytes": 13407882,
+      "fresh_readback": "PASS",
+      "id": 851900445,
+      "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/m2-istat-mileage-20261208/WDS_M2_ISTAT_MILEAGE_RAW.zip"
+    },
+    "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip": {
+      "bytes": 5817779,
+      "fresh_readback": "PASS",
+      "id": 851901432,
+      "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013",
+      "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/m2-istat-mileage-20261208/WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip"
+    }
+  },
+  "release_id": 474212521,
+  "rows": 4753,
+  "source_originals": [
+    {
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "bytes": 70099,
+      "filename": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2021.xlsx",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "provider": "ISTAT",
+      "publication_date": "2026-09-04",
+      "role": "canonical workbook original",
+      "sha256": "d8c761b3b213525e9ef67f695e5382c41d296907ccfb86495abaf0b6a2bd3e27",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/"
+    },
+    {
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "bytes": 101151,
+      "filename": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2023.xlsx",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "provider": "ISTAT",
+      "publication_date": "2026-09-04",
+      "role": "canonical workbook original",
+      "sha256": "ae97de6525a19fc6d2e3d1b898ecca55ce6423d9ed2ddb77756eeea900ea90af",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/"
+    },
+    {
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "bytes": 81156,
+      "filename": "Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti.xlsx",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "provider": "ISTAT",
+      "publication_date": "2025-06-05",
+      "role": "canonical workbook original",
+      "sha256": "75bcfec8b9a1b2cc123ea36858e0cea3fd1b776aa9b918d9dd5b9b3eb79041a8",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2021/"
+    },
+    {
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "bytes": 1236293,
+      "explicit_restrictive_notice_text_hits": [],
+      "filename": "FOCUS-Percorrenze-veicoli-2023.pdf",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "pages": 25,
+      "provider": "ISTAT",
+      "publication_date": "2026-09-04",
+      "role": "methodology and rounded reference only",
+      "sha256": "af2b1514c6738976751e87a0d1d9771d4f4b3a227e649b490aa8a4f915cea3cb",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/"
+    },
+    {
+      "acquisition": "owner-supplied official original; direct byte retrieval not independently repeated",
+      "bytes": 1122012,
+      "explicit_restrictive_notice_text_hits": [],
+      "filename": "Le-percorrenze-dei-veicoli-stradali-circolanti.pdf",
+      "legal_terms": "https://www.istat.it/note-legali/",
+      "license": "CC BY 4.0 unless otherwise stated",
+      "pages": 24,
+      "provider": "ISTAT",
+      "publication_date": "2025-06-05",
+      "role": "methodology and rounded reference only",
+      "sha256": "c96c2b9afcdabdd92bae08ab400786cda0daf0c8a1a3fec7ba80a17dae90f4d5",
+      "source_page": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2021/"
+    },
+    {
+      "acquisition": "verified prior owner probe",
+      "bytes": 2792,
+      "filename": "euro_income.json",
+      "legal_terms": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "license": "EU reuse policy subject to exceptions",
+      "provider": "Eurostat",
+      "role": "diagnostic exact income coverage only, not new canonical source",
+      "sha256": "9eecce376bac58cea3591673cdce09bbd5005dd21c4de026cc4a4349e01217e8",
+      "source_page": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2hhinc?lang=EN&freq=A&unit=EUR_HAB&direct=BAL&na_item=B6N&geo=IT&geo=DE&geo=FR&geo=ES&time=2024&time=2025"
+    },
+    {
+      "acquisition": "verified prior owner probe",
+      "bytes": 10777714,
+      "explicit_restrictive_notice_text_hits": [],
+      "filename": "mit_2021q3.pdf",
+      "legal_terms": "https://www.mit.gov.it/note-legali",
+      "license": "CC BY 3.0 IT unless indicated otherwise",
+      "pages": 129,
+      "provider": "MIT",
+      "role": "contextual original, no inferred plotted data",
+      "sha256": "acb10d62448f2cac0805400231278b551dc61e26da6721b35f29dfee2da64741",
+      "source_page": "https://www.mit.gov.it/nfsmitgov/files/media/notizia/2021-11/Report%20Osservatorio%20TPL.pdf"
+    }
+  ],
+  "sql_source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY_ISTAT_MILEAGE",
+  "status": "M2_MILEAGE_PUBLICATION_PASS",
+  "tag": "m2-istat-mileage-20261208"
+}
