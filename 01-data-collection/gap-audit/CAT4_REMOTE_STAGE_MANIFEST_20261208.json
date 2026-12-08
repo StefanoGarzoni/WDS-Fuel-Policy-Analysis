@@ -1,0 +1,403 @@
+{
+  "status": "REMOTE_STAGE_CANDIDATE_ACTUAL_PRIVATE_ASSET_REPLAY_PENDING",
+  "repository": "StefanoGarzoni/WDS-Fuel-Policy-Analysis",
+  "input_commit": "65b50dfd0b12db803dc77294da84fa7fb5e887c4",
+  "runner": {
+    "path": "01-data-collection/gap-audit/stage_cat4_remote.py",
+    "git_blob": "723fec0dc1c77005c1c1892c4e490ba38803b5d5",
+    "sha256": "06fdfabdac94ad32233f150732e07de99113a5df2080f5f0be0268d7278f38c0",
+    "bytes": 19534,
+    "local_fixture": "PASS",
+    "actual_mileage_payload": "PASS"
+  },
+  "assets": [
+    {
+      "tag": "cat4-open-statistical-inputs-20261207",
+      "release_id": 472002637,
+      "asset_id": 844630733,
+      "name": "WDS_CAT4_OPEN_RAW.zip",
+      "bytes": 1049005528,
+      "sha256": "bbd499405c70428811dc1f4ec72836d6c64cc1e721d5f231f59a164f06fbbad0",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/socioeconomic-demand/open_publication_20261207.json",
+      "role": "ORIGINAL_AND_PROVENANCE"
+    },
+    {
+      "tag": "cat4-open-statistical-inputs-20261207",
+      "release_id": 472002637,
+      "asset_id": 844683575,
+      "name": "WDS_CAT4_OPEN_STRUCTURED.zip",
+      "bytes": 128603602,
+      "sha256": "56501a0bfe98ab01dda8e5d35c509b9369868d0063aae6c82e50a228ee7933c3",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/socioeconomic-demand/open_publication_20261207.json",
+      "role": "STRUCTURED_AND_PROVENANCE"
+    },
+    {
+      "tag": "cat4-selected-road-inputs-20261207",
+      "release_id": 472064725,
+      "asset_id": 844837821,
+      "name": "WDS_CAT4_ROAD_RAW.zip",
+      "bytes": 58853838,
+      "sha256": "c26fa743e4bcf1d22b04c8c66c52b2307b7b9113904810541faf8df7e0ec8410",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/socioeconomic-demand/road_publication_20261207.json",
+      "role": "ORIGINAL_AND_PROVENANCE"
+    },
+    {
+      "tag": "cat4-selected-road-inputs-20261207",
+      "release_id": 472064725,
+      "asset_id": 844840881,
+      "name": "WDS_CAT4_ROAD_STRUCTURED.zip",
+      "bytes": 98765,
+      "sha256": "1e8c776a2eb9a6ed888ded819cca2af6806f432d861f4457fe250e3326d07621",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/socioeconomic-demand/road_publication_20261207.json",
+      "role": "STRUCTURED_AND_PROVENANCE"
+    },
+    {
+      "tag": "cat4-final-material-20261208",
+      "release_id": 474007615,
+      "asset_id": 851258373,
+      "name": "WDS_CAT4_FINAL_MATERIAL_RAW.zip",
+      "bytes": 56292237,
+      "sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/socioeconomic-demand/material_final_publication_20261208.json",
+      "members": {
+        "ATTRIBUTION.json": {
+          "bytes": 308,
+          "sha256": "5e133bf2eeddf24e7cdbb911aaba452a18b7e915d2ed4e21ad13aaf362c0c37a"
+        },
+        "provenance/receipts.json": {
+          "bytes": 30464,
+          "sha256": "ac2b1e62b9476a0352c56117e44da50314cb7f0d6683e09d7e5bdf5cd7b2ae97"
+        },
+        "raw/01db4d09341c6bf6bb02d1d7e09d5893ffc88e3b857e5b2783182d70caf770ed": {
+          "bytes": 4826662,
+          "sha256": "01db4d09341c6bf6bb02d1d7e09d5893ffc88e3b857e5b2783182d70caf770ed"
+        },
+        "raw/079dea00ac24aa7f139f828ea30042ef4dbf8baa2fca6d657c10f72e9c2ecb37": {
+          "bytes": 4521878,
+          "sha256": "079dea00ac24aa7f139f828ea30042ef4dbf8baa2fca6d657c10f72e9c2ecb37"
+        },
+        "raw/3b678c0a37fa1b77191acc01748b85f05f4d50baf368b21b492b6b9031a08582": {
+          "bytes": 4186740,
+          "sha256": "3b678c0a37fa1b77191acc01748b85f05f4d50baf368b21b492b6b9031a08582"
+        },
+        "raw/55567666ad96450670130c69dfd8c93f044d69e66ba7435b004f9fa9e19d867a": {
+          "bytes": 8400243,
+          "sha256": "55567666ad96450670130c69dfd8c93f044d69e66ba7435b004f9fa9e19d867a"
+        },
+        "raw/613f9d5a4493055c032e69f107585e851f72fdb282cb1072c8e949ea427005a2": {
+          "bytes": 2864614,
+          "sha256": "613f9d5a4493055c032e69f107585e851f72fdb282cb1072c8e949ea427005a2"
+        },
+        "raw/7238df4347cc58d5889e21d50041291032430b34c6b5eba224b4b64655a4e72e": {
+          "bytes": 1888747,
+          "sha256": "7238df4347cc58d5889e21d50041291032430b34c6b5eba224b4b64655a4e72e"
+        },
+        "raw/7e9bd993595b2705f0d6c2c6f05cee3f95226db7735ecb820c264c5ebb408145": {
+          "bytes": 5533434,
+          "sha256": "7e9bd993595b2705f0d6c2c6f05cee3f95226db7735ecb820c264c5ebb408145"
+        },
+        "raw/81df4faa13d94577350dc7513e1b19d41c583949e116260dce9d7327759fa33d": {
+          "bytes": 3633197,
+          "sha256": "81df4faa13d94577350dc7513e1b19d41c583949e116260dce9d7327759fa33d"
+        },
+        "raw/826f2d6058c7e13a091a5ec7f7967a6b6d327e9a850f3714b596397e8d47f0cc": {
+          "bytes": 4782536,
+          "sha256": "826f2d6058c7e13a091a5ec7f7967a6b6d327e9a850f3714b596397e8d47f0cc"
+        },
+        "raw/908b58387c47533d335e213c3a5d12c45dd159ab23d1a819d306d6cfb38c89f3": {
+          "bytes": 3379241,
+          "sha256": "908b58387c47533d335e213c3a5d12c45dd159ab23d1a819d306d6cfb38c89f3"
+        },
+        "raw/98cef84ad0b86d12c9283f3a3b8c6aa39b987d91b45652ee30a3242c1fd4e7bd": {
+          "bytes": 4576471,
+          "sha256": "98cef84ad0b86d12c9283f3a3b8c6aa39b987d91b45652ee30a3242c1fd4e7bd"
+        },
+        "raw/a7dd06160eec644dca3de9a15ef8f3dbb44cc86e64a7ef72a25e4b32862152f4": {
+          "bytes": 4604946,
+          "sha256": "a7dd06160eec644dca3de9a15ef8f3dbb44cc86e64a7ef72a25e4b32862152f4"
+        },
+        "raw/ff95db50243ef281e79f7f581000a0307438a887da613db21529b16bab879b81": {
+          "bytes": 3056494,
+          "sha256": "ff95db50243ef281e79f7f581000a0307438a887da613db21529b16bab879b81"
+        }
+      },
+      "role": "ORIGINAL_AND_PROVENANCE"
+    },
+    {
+      "tag": "cat4-final-material-20261208",
+      "release_id": 474007615,
+      "asset_id": 851261653,
+      "name": "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip",
+      "bytes": 2711909,
+      "sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/socioeconomic-demand/material_final_publication_20261208.json",
+      "members": {
+        "ATTRIBUTION.json": {
+          "bytes": 308,
+          "sha256": "5e133bf2eeddf24e7cdbb911aaba452a18b7e915d2ed4e21ad13aaf362c0c37a"
+        },
+        "provenance/receipts.json": {
+          "bytes": 30464,
+          "sha256": "ac2b1e62b9476a0352c56117e44da50314cb7f0d6683e09d7e5bdf5cd7b2ae97"
+        },
+        "qa/candidate_discrepancies.json": {
+          "bytes": 21546,
+          "sha256": "7702a237e6234decae4bb07bcac8b9b997b18877ee17dc5f16d4a2d4e427b30f"
+        },
+        "qa/canonical_payload.json": {
+          "bytes": 259,
+          "sha256": "b64db883b7183d523b61b4dda58b9c911fcd2780e44f913e778039e3133c2a82"
+        },
+        "replay/run_cat4_final_incremental.py": {
+          "bytes": 25706,
+          "sha256": "aae62daac8bd481ac9ac0d0d54714b13d09f0877c48850e11c511ff6cf18d4f3"
+        },
+        "replay/visual_road_rows.json": {
+          "bytes": 28695,
+          "sha256": "4638d453503ffed24d863b9cc9fca64b07d3f22e409f44e16044cee16f7e72f8"
+        },
+        "selected/macro.json": {
+          "bytes": 2266262,
+          "sha256": "e83abaeafe3871329d548dd43733923cc55a09324580eebcb4a354c662088a53"
+        },
+        "selected/road.json": {
+          "bytes": 193636,
+          "sha256": "8612680e2b9827bac97dd9a1235fe4300cc77d4380e0c8ae11d7ee511e45ccb2"
+        },
+        "selected/tourism.json": {
+          "bytes": 142221,
+          "sha256": "30ee7309cb9bd4547671c8cad5cdcbd6622f8d46ea0b7bf8be1e53c2d40b0e73"
+        }
+      },
+      "role": "STRUCTURED_AND_PROVENANCE"
+    },
+    {
+      "tag": "m2-istat-mileage-20261208",
+      "release_id": 474212521,
+      "asset_id": 851900445,
+      "name": "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+      "bytes": 13407882,
+      "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/gap-audit/mileage_publication_20261208.json",
+      "members": {
+        "ATTRIBUTION.txt": {
+          "bytes": 332,
+          "sha256": "b9a13e40d9a0a1edb0730903b1fe1876a1e48b0e69e0fb784a9ddbf4b70b3751"
+        },
+        "provenance/probe_receipts.json": {
+          "bytes": 7617,
+          "sha256": "79366f08d358fe621c921392b5b1fe6aa0a5b238b648b5c7209afa20a2684cc1"
+        },
+        "provenance/source_manifest.json": {
+          "bytes": 5014,
+          "sha256": "2950fb9423a9029218e52bba52304645ce2ba1dea723785c0e1fa98799122db9"
+        },
+        "raw/Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2021.xlsx": {
+          "bytes": 70099,
+          "sha256": "d8c761b3b213525e9ef67f695e5382c41d296907ccfb86495abaf0b6a2bd3e27"
+        },
+        "raw/Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti-2023.xlsx": {
+          "bytes": 101151,
+          "sha256": "ae97de6525a19fc6d2e3d1b898ecca55ce6423d9ed2ddb77756eeea900ea90af"
+        },
+        "raw/Allegato-statistico_Le-percorrenze-dei-veicoli-stradali-circolanti.xlsx": {
+          "bytes": 81156,
+          "sha256": "75bcfec8b9a1b2cc123ea36858e0cea3fd1b776aa9b918d9dd5b9b3eb79041a8"
+        },
+        "raw/FOCUS-Percorrenze-veicoli-2023.pdf": {
+          "bytes": 1236293,
+          "sha256": "af2b1514c6738976751e87a0d1d9771d4f4b3a227e649b490aa8a4f915cea3cb"
+        },
+        "raw/Le-percorrenze-dei-veicoli-stradali-circolanti.pdf": {
+          "bytes": 1122012,
+          "sha256": "c96c2b9afcdabdd92bae08ab400786cda0daf0c8a1a3fec7ba80a17dae90f4d5"
+        },
+        "raw/euro_income.json": {
+          "bytes": 2792,
+          "sha256": "9eecce376bac58cea3591673cdce09bbd5005dd21c4de026cc4a4349e01217e8"
+        },
+        "raw/mit_2021q3.pdf": {
+          "bytes": 10777714,
+          "sha256": "acb10d62448f2cac0805400231278b551dc61e26da6721b35f29dfee2da64741"
+        }
+      },
+      "role": "ORIGINAL_AND_PROVENANCE"
+    },
+    {
+      "tag": "m2-istat-mileage-20261208",
+      "release_id": 474212521,
+      "asset_id": 851901432,
+      "name": "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip",
+      "bytes": 5817779,
+      "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013",
+      "state": "uploaded",
+      "verify_member_manifest": true,
+      "manifest_path": "01-data-collection/gap-audit/mileage_publication_20261208.json",
+      "members": {
+        "ATTRIBUTION.txt": {
+          "bytes": 332,
+          "sha256": "b9a13e40d9a0a1edb0730903b1fe1876a1e48b0e69e0fb784a9ddbf4b70b3751"
+        },
+        "provenance/probe_receipts.json": {
+          "bytes": 7617,
+          "sha256": "79366f08d358fe621c921392b5b1fe6aa0a5b238b648b5c7209afa20a2684cc1"
+        },
+        "provenance/source_manifest.json": {
+          "bytes": 5014,
+          "sha256": "2950fb9423a9029218e52bba52304645ce2ba1dea723785c0e1fa98799122db9"
+        },
+        "qa/sql_qa.json": {
+          "bytes": 836,
+          "sha256": "42d0ea95c04d5b9550d7924c42d2dbbb403c6a747e3f436c5ecb3319e26d21b5"
+        },
+        "replay/audit_frozen_coverage.py": {
+          "bytes": 7755,
+          "sha256": "bda0f906a593f9c73726e4d6f3a4b44909987f90413daa9811f65715d68328cf"
+        },
+        "replay/prepare_mileage.py": {
+          "bytes": 10991,
+          "sha256": "40553eacddb922d0ac2cb8773e763a7eff3b37476d01d635d610f174728580ad"
+        },
+        "replay/run_m2_mileage_closure.py": {
+          "bytes": 15538,
+          "sha256": "e9acf2974c180ef36adfe2228f8d31232c4279d5a0b53c372b939a28b7eb02f9"
+        },
+        "selected/mileage_cells.jsonl": {
+          "bytes": 5710936,
+          "sha256": "71bd8a96c34ac3664965aa24bb77736e30ea188a741a27b83dbb9b59c38b535d"
+        },
+        "selected/mileage_objects.json": {
+          "bytes": 49515,
+          "sha256": "0ff8dfaf65d7e10b49fd86e53ac8d305f8cecca3dfdb6981c7c41e977ccc92a9"
+        },
+        "selected/mileage_qa.json": {
+          "bytes": 2013,
+          "sha256": "38007bafaf85db0566ff334051e51fdb9d2c8af36f62119f2fa19e75cf7237c9"
+        },
+        "selected/mileage_reconciliation.json": {
+          "bytes": 2143,
+          "sha256": "fad617531ac9bf44a54eb629ae5377176072520797ac44eb90e64a0b1af5da82"
+        },
+        "selected/mileage_snapshots.json": {
+          "bytes": 1307,
+          "sha256": "79ea8883e67fff501895861626326742ddb708f1c1c56478aef58e772e4622b1"
+        }
+      },
+      "role": "STRUCTURED_AND_PROVENANCE"
+    },
+    {
+      "tag": "cat4-mase-r4-primary-20261203",
+      "release_id": 468881661,
+      "asset_id": 831237067,
+      "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+      "bytes": 25393732,
+      "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+      "state": "uploaded",
+      "verify_member_manifest": false,
+      "manifest_path": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "role": "MASE_R9_REPLAY_INPUT"
+    },
+    {
+      "tag": "cat4-mase-r4-primary-20261203",
+      "release_id": 468881661,
+      "asset_id": 831237851,
+      "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+      "bytes": 132426525,
+      "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+      "state": "uploaded",
+      "verify_member_manifest": false,
+      "manifest_path": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "role": "MASE_R9_REPLAY_INPUT"
+    },
+    {
+      "tag": "cat4-mase-r8-delta-20261204",
+      "release_id": 469058250,
+      "asset_id": 831824460,
+      "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+      "bytes": 469005,
+      "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+      "state": "uploaded",
+      "verify_member_manifest": false,
+      "manifest_path": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "role": "MASE_R9_REPLAY_INPUT"
+    },
+    {
+      "tag": "cat4-mase-r8-delta-20261204",
+      "release_id": 469058250,
+      "asset_id": 831824599,
+      "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+      "bytes": 4182744,
+      "sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a",
+      "state": "uploaded",
+      "verify_member_manifest": false,
+      "manifest_path": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "role": "MASE_R9_REPLAY_INPUT"
+    }
+  ],
+  "helpers": {
+    "run_cat4_canonical_native_gate.py": "d381c9ea47f4722ecf60efda09d2db04fd4695b0",
+    "cat4_split_matrix_gate.py": "2349dfab9f4635c69fa50b74109906d2e177cfdb",
+    "cat4_batched_matrix_gate.py": "400415d5839213ffe725217d5306e27d5a8c11c6",
+    "run_cat4_remaining_gate_r2.py": "a29247cd00c48b01aa68ea0b8d57a8a668354823",
+    "run_cat4_final_incremental.py": "0bd2ac23667d728db4aaeee02a9c47ef377e1a81",
+    "run_cat4_road_canonical_gate_r2.py": "3f05751c010c84160ed805a4a6bd1c23f4a2f1fb",
+    "prepare_road_supplement.py": "747b75db82a48dc10123fd71de1d0682e8e1c865",
+    "prepare_cat4_handoff.py": "64f4c41143189e1ac4d15d1291448ccb78fe9512",
+    "publish_cat4_open_inputs.py": "2d31d18883802bc0995fdfc4f8d7c04ace16ee82",
+    "run_cat4_doc_oil_gate.py": "347752f001cc4bb6fe4cff96dbf931c526c00437"
+  },
+  "proofs": [
+    {
+      "name": "WDS_CAT4_OPEN_PUBLICATION_20261207-093434-284044_EVIDENCE.zip",
+      "sha256": "f0a34fe2dc576efc9af29c6ecf1021fd993db0c536e5a8571e2c1c4591c0d8dd",
+      "git_blob": "6c051b1ac52f145dca2741e17402795f012077e7"
+    },
+    {
+      "name": "WDS_CAT4_NATIVE_BATCHED_20261206-152137-684660_EVIDENCE.zip",
+      "sha256": "08792e9aaebbaaf597777f2566f3e44ce69694cfc1ebe55ee8b4b29f5519a41d",
+      "git_blob": "694d1e52ed2306f0f8d25190bc03f42ee12a766b"
+    },
+    {
+      "name": "WDS_CAT4_REMAINING_20261206-184204-115168_EVIDENCE.zip",
+      "sha256": "ab62f1397716f1766fc41e8e89506cdf63224dbd8b21f07bfa12481d09511ddc",
+      "git_blob": "7504f2f82793f574b678c24f99808dd554e93ddb"
+    }
+  ],
+  "expected": {
+    "native_scopes": 30,
+    "native_numeric": 47522741,
+    "native_missing": 27360381,
+    "document_baseline": 81149,
+    "material_additive": 2702,
+    "mileage_additive": 4753,
+    "documents": 88604,
+    "oil_candidate_revisions": 151522,
+    "oil_candidate_pairs": 2
+  },
+  "native_source_catalog_identity": {
+    "historical_blob": "9cf944ba787ac9396ccf69ee57ed402acfec67c6",
+    "current_blob": "9f34fb3a7a08b6d673c0c5e1d33914ab63858730",
+    "identity_projection_rows_unchanged": 5,
+    "projection": [
+      "source_id",
+      "category",
+      "dataset_slug",
+      "official_url"
+    ]
+  },
+  "notes": "Only selected release assets; 4 MASE original/candidate packages staged for existing R9 assembly. Older S03 archives preserved separately. No owner-local historical transfer ZIP or cache required; no SQL, publication or source refresh."
+}
