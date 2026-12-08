@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "review_date": "2026-12-08",
+  "runner_commit": "62b7e7fb17c9b43afb196085acf49dd404653db9",
+  "runner_blob": "fece9236b7820e50be8d608618819b74105873da",
+  "evidence_sha256": "3e019897a81c2035665d2d0e5a35ad27ec0e424093d97e9d10a87796097b72c3",
+  "evidence_bytes": 9519,
+  "crc_pass": true,
+  "member_sha256": {
+    "after.json": "cddb88ea9b21110e12df4e59fda2cde4927956e0dfd3fde467f14748de233032",
+    "compressed.json": "4bdf7b0c2cfa0f33e2cd0e53262648f683735e9a6c95919bcca4afe6e074b5bf",
+    "inputs.json": "4c11b53f792f150edd26e8f8d3b152ab2183cfcba67f236f9d39a2ec375e3022",
+    "load.json": "6891d97251022c040b1a5826007f4065156226c151c543302abbcdfcaa2658f8",
+    "price_qa.json": "78f026fd927a65b24061e074353af15adfaec617425c696b0daf44f609b59b20",
+    "prior.json": "5924031dab1ccffeb03bd27d14e50a9220dfef0580e59113d678df001ef55988",
+    "projection.json": "92a95c5827aa115aea164fbda89eafee3e85bbec3eda1d09f5b3fcd81d8abf86",
+    "registry_qa.json": "fa84ff8a58a50bde822bf4814d02fa8ab928ab56ea2d3ab5e995b059e0cd5152",
+    "summary.json": "c888bf4a3edf6bd1ba5791e8eecbd47560a329ff1a3c87da58623bf8dc83c8b0",
+    "uncompressed.json": "c666692c8b017da8ba3c0946c8c9f25f68c25aace4dc720387cf8e4eb37d6dca",
+    "verification.json": "19937e748a44350ee952ad0a8203d77d9e50d92ce519c56a208d4920a47a8a9e"
+  },
+  "prior_evidence_sha256": "096781adf40e4500040d190ad13d32eef737e50751666cf7a732ebf72db10f64",
+  "checks": {
+    "prior_and_after_all_64_counts_equal_b03e2": true,
+    "physical_rows_unchanged": 13748528,
+    "logical_schema_equal_reported": true,
+    "exact_original_replay": true,
+    "price_rows": 8398152,
+    "registry_rows": 2010651,
+    "station_ids": 22976,
+    "days": 90,
+    "joined": 8395992,
+    "unmatched": 2160,
+    "repeat_inserts": 0,
+    "trusted_constraints": true,
+    "page_indexes": 6,
+    "pilot_cleanup": true,
+    "pilot_backup_cleanup": true
+  },
+  "measurements": {
+    "prices_uncompressed_bytes": 5899796480,
+    "prices_page_bytes": 391503872,
+    "registry_uncompressed_bytes": 1847574528,
+    "registry_page_bytes": 476766208,
+    "total_uncompressed_bytes": 7747371008,
+    "total_page_bytes": 868270080,
+    "host_free_after": 178411368448,
+    "docker_virtual_free_after": 1009385324544,
+    "pilot_backup_bytes": 490987520,
+    "pilot_backup_sha256": "745de4370c5c8248ace0c3679d7bbed60ae10069618bd4d912be8712ff36b9b4",
+    "verifyonly_pass": true,
+    "actual_restore_tested": false
+  },
+  "projection": {
+    "uncompressed_bytes": 358060137177,
+    "page_bytes": 40425374532,
+    "rough_history_backup_bytes": 22667502719,
+    "planning_margin_fraction": 0.3,
+    "minimum_additional_live_bytes": 74027823372,
+    "minimum_live_plus_backup_bytes": 103495576906,
+    "margin_vs_host_free": 74915791542
+  },
+  "limitations": [
+    "Owner executed SQL; reviewer independently reconciled actual ZIP SHA/CRC, all 11 JSON members, row counts, index bytes, extrapolation and previous uploaded B03E2 counts. Not an independent second SQL execution.",
+    "Single quarter after index rebuild is not a full-history capacity bound or measurement of incremental PAGE insert growth; restore and later categories must be budgeted separately.",
+    "No historical rows added to persistent database. Original ZIP remains owner evidence; binary publication pending."
+  ]
+}

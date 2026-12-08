@@ -947,3 +947,8 @@ IEA 043/045/065/066 tables populated in the persistent build. ACI 037/038/062/06
 
 **Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 ACI tables populated with native rows, matrix rows and typed facts separately. B03F0 tests physical compression of existing MIMIT 007/008/025 indexes without changing the persistent logical schema.
+
+## Physical capacity checkpoint — 2026-12-08
+
+**Capacity checkpoint (2026-12-08):** [B03F0 PASS](b03f0_review_20261208.json), 10,408,803 original rows, six PAGE indexes, measured 7.747 GB to 0.868 GB, no change to B03E2. Estimated 40.43 GB additional full-history indexes/data, 178.41 GB host free after trial; one-quarter extrapolation only. [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged, real SQL pending. Persistent census remains 29/31, 13,748,528 rows; remaining categories and final restore open.
+007/008/025 logical schema unchanged. PAGE indexes only in temporary test so far; B03F1 applies physical compression to persistent station tables, subject to owner gate.
