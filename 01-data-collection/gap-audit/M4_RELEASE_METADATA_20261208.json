@@ -1,0 +1,3771 @@
+{
+  "status": "REMOTE_RELEASE_METADATA_AUDIT_PARTIAL_MANIFEST_BINDING",
+  "reviewed_commit": "5a48e4637b92784a54ae344902ebfb939055b08c",
+  "scope": "All 38 current release metadata pages observed; 15 explicit manifests matched by tag, asset name, size, SHA-256 digest and optional ID. This is metadata verification only, not a byte download; historical mobility base archives and remaining source-specific manifest bindings still to review. Release assets include backups and evidence, not all are load inputs.",
+  "counts": {
+    "releases": 38,
+    "assets": 151,
+    "bytes": 11539375648,
+    "with_sha256": 151,
+    "manifest_entries": 126,
+    "matched": 126,
+    "missing_or_mismatched": 0
+  },
+  "assets": [
+    {
+      "tag": "m2-istat-mileage-20261208",
+      "release_id": 474212521,
+      "asset_id": 851900445,
+      "name": "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+      "bytes": 13407882,
+      "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55",
+      "state": "uploaded"
+    },
+    {
+      "tag": "m2-istat-mileage-20261208",
+      "release_id": 474212521,
+      "asset_id": 851901432,
+      "name": "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip",
+      "bytes": 5817779,
+      "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-final-material-20261208",
+      "release_id": 474007615,
+      "asset_id": 851258373,
+      "name": "WDS_CAT4_FINAL_MATERIAL_RAW.zip",
+      "bytes": 56292237,
+      "sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-final-material-20261208",
+      "release_id": 474007615,
+      "asset_id": 851261653,
+      "name": "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip",
+      "bytes": 2711909,
+      "sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-selected-road-inputs-20261207",
+      "release_id": 472064725,
+      "asset_id": 844837821,
+      "name": "WDS_CAT4_ROAD_RAW.zip",
+      "bytes": 58853838,
+      "sha256": "c26fa743e4bcf1d22b04c8c66c52b2307b7b9113904810541faf8df7e0ec8410",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-selected-road-inputs-20261207",
+      "release_id": 472064725,
+      "asset_id": 844840881,
+      "name": "WDS_CAT4_ROAD_STRUCTURED.zip",
+      "bytes": 98765,
+      "sha256": "1e8c776a2eb9a6ed888ded819cca2af6806f432d861f4457fe250e3326d07621",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-open-statistical-inputs-20261207",
+      "release_id": 472002637,
+      "asset_id": 844630733,
+      "name": "WDS_CAT4_OPEN_RAW.zip",
+      "bytes": 1049005528,
+      "sha256": "bbd499405c70428811dc1f4ec72836d6c64cc1e721d5f231f59a164f06fbbad0",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-open-statistical-inputs-20261207",
+      "release_id": 472002637,
+      "asset_id": 844683575,
+      "name": "WDS_CAT4_OPEN_STRUCTURED.zip",
+      "bytes": 128603602,
+      "sha256": "56501a0bfe98ab01dda8e5d35c509b9369868d0063aae6c82e50a228ee7933c3",
+      "state": "uploaded"
+    },
+    {
+      "tag": "events-and-news-category-close-20261205",
+      "release_id": 470516988,
+      "asset_id": 837591509,
+      "name": "WDS_cat5_close_7647e288d100.bak",
+      "bytes": 113373184,
+      "sha256": "e98419a6d367ea2c89464b9983e82a0883c2144a1eead240a45b73e9b768eaf6",
+      "state": "uploaded"
+    },
+    {
+      "tag": "events-and-news-category-close-20261205",
+      "release_id": 470516988,
+      "asset_id": 837614621,
+      "name": "WDS_cat5_close_7647e288d100_20261205T174319Z.bak",
+      "bytes": 113373184,
+      "sha256": "02198d80b2f7b702310290c5e342a575abe58f57941f8a83f3333af44e0c3fed",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-istat-controls-s03-20261205",
+      "release_id": 470401749,
+      "asset_id": 837055063,
+      "name": "WDS_CAT4_ISTAT_CONTROLS_20261204-210312_EVIDENCE.zip",
+      "bytes": 38172796,
+      "sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-istat-controls-s03-20261205",
+      "release_id": 470401749,
+      "asset_id": 837057899,
+      "name": "WDS_CAT4_ISTAT_EMPLOYMENT_R3_20261205-150811_EVIDENCE.zip",
+      "bytes": 1984285,
+      "sha256": "8c7dc01c3ab51149c9fcff9ecd614ec3a845cf4eea9d0b4c43d111f60736fb74",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-eurostat-macro-s03-20261205",
+      "release_id": 470496204,
+      "asset_id": 837489279,
+      "name": "WDS_CAT4_EUROSTAT_MACRO_20261205-160358_EVIDENCE.zip",
+      "bytes": 74878857,
+      "sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "official-press-raw-20261204",
+      "release_id": 469677926,
+      "asset_id": 833831047,
+      "name": "official-press_raw_20261204T144645Z.tar.gz",
+      "bytes": 537,
+      "sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
+      "state": "uploaded"
+    },
+    {
+      "tag": "official-press-raw-20261204",
+      "release_id": 469677926,
+      "asset_id": 833831024,
+      "name": "official-press_raw_20261204T144724Z.tar.gz",
+      "bytes": 16437002,
+      "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
+      "state": "uploaded"
+    },
+    {
+      "tag": "official-press-raw-20261204",
+      "release_id": 469677926,
+      "asset_id": 833831022,
+      "name": "official-press_raw_20261204T152704Z.tar.gz",
+      "bytes": 27326734,
+      "sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
+      "state": "uploaded"
+    },
+    {
+      "tag": "official-press-raw-20261204",
+      "release_id": 469677926,
+      "asset_id": 833831021,
+      "name": "official-press_raw_20261204T192141Z.tar.gz",
+      "bytes": 25344725,
+      "sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-mase-r8-delta-20261204",
+      "release_id": 469058250,
+      "asset_id": 831824460,
+      "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+      "bytes": 469005,
+      "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-mase-r8-delta-20261204",
+      "release_id": 469058250,
+      "asset_id": 833685511,
+      "name": "WDS_CAT4_MASE_R9_R3_20261204-130404_EVIDENCE.zip",
+      "bytes": 25398,
+      "sha256": "0681038c55d3f384951a21a78e952d55cfefc78e72c43c02a6d66339c0f9901f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-mase-r8-delta-20261204",
+      "release_id": 469058250,
+      "asset_id": 831824599,
+      "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+      "bytes": 4182744,
+      "sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-final-three-20261202",
+      "release_id": 467412838,
+      "asset_id": 826165218,
+      "name": "WDS_C3_FINAL_ACQUISITION_20261202-220303.zip",
+      "bytes": 20559998,
+      "sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-final-three-20261202",
+      "release_id": 467412838,
+      "asset_id": 826165215,
+      "name": "WDS_C3_FINAL_NORMALIZED_20261202.zip",
+      "bytes": 1836833,
+      "sha256": "4ac584deba6b4deb0d2bd1d4b087b9e13386c6eb92ab1833db5dab5acf3ab438",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-mase-r4-primary-20261203",
+      "release_id": 468881661,
+      "asset_id": 831237851,
+      "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+      "bytes": 132426525,
+      "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cat4-mase-r4-primary-20261203",
+      "release_id": 468881661,
+      "asset_id": 831237067,
+      "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+      "bytes": 25393732,
+      "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+      "state": "uploaded"
+    },
+    {
+      "tag": "iea-trends-supplement-20261202",
+      "release_id": 466819547,
+      "asset_id": 823857764,
+      "name": "WDS_IEA_TRENDS_NORMALIZED_20261202.zip",
+      "bytes": 818979,
+      "sha256": "4137b43edf8eed63a93b271559d990399b046c903618714fb2fdd045d132cf65",
+      "state": "uploaded"
+    },
+    {
+      "tag": "iea-trends-supplement-20261202",
+      "release_id": 466819547,
+      "asset_id": 823857777,
+      "name": "WDS_IEA_TRENDS_POST_S09_20261202-190016.zip",
+      "bytes": 36218496,
+      "sha256": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+      "state": "uploaded"
+    },
+    {
+      "tag": "iea-trends-supplement-20261202",
+      "release_id": 466819547,
+      "asset_id": 823857768,
+      "name": "WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip",
+      "bytes": 53915016,
+      "sha256": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf",
+      "state": "uploaded"
+    },
+    {
+      "tag": "iea-affordability-supplement-20261202",
+      "release_id": 466855167,
+      "asset_id": 823975699,
+      "name": "WDS_IEA_AFFORDABILITY_NORMALIZED_20261202.zip",
+      "bytes": 43349,
+      "sha256": "e2ba7b22d6dd2bd9f215b8ba8be63682b065d349e81e4456e619062a3cea0d28",
+      "state": "uploaded"
+    },
+    {
+      "tag": "iea-affordability-supplement-20261202",
+      "release_id": 466855167,
+      "asset_id": 823975700,
+      "name": "WDS_IEA_AFFORDABILITY_POST_S09_20261202-211353.zip",
+      "bytes": 53688419,
+      "sha256": "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2",
+      "state": "uploaded"
+    },
+    {
+      "tag": "eurostat-charging-regional-20261202",
+      "release_id": 466667625,
+      "asset_id": 823352975,
+      "name": "WDS_EUROSTAT_CHARGING_POST_S09_20261202-182006.zip",
+      "bytes": 1571898,
+      "sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+      "state": "uploaded"
+    },
+    {
+      "tag": "eurostat-charging-regional-20261202",
+      "release_id": 466667625,
+      "asset_id": 823352976,
+      "name": "WDS_EUROSTAT_REGIONAL_NORMALIZED_20261202.zip",
+      "bytes": 4771030,
+      "sha256": "6a705f5e93b04a88334dc06e6813f58b68beed30c9cf86aa2896b07ebf3e4669",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-electricity-post-s09-20261202",
+      "release_id": 466281082,
+      "asset_id": 822174343,
+      "name": "WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+      "bytes": 3979620,
+      "sha256": "479273fe0ed2a4152559ce95bcb8abf1fd913406ae960ace26b99704345609e8",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-electricity-post-s09-20261202",
+      "release_id": 466281082,
+      "asset_id": 822174245,
+      "name": "WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "bytes": 105688,
+      "sha256": "344c9be85a70b5cc6dec1990c6894137a7a23fdf7ed54ea19f090338d8578d4b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-electricity-post-s09-20261202",
+      "release_id": 466281082,
+      "asset_id": 822174129,
+      "name": "WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "bytes": 547554,
+      "sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-turnover-20261202",
+      "release_id": 466591015,
+      "asset_id": 823091629,
+      "name": "WDS_ACI_AUTOTREND_JAN2024_20261202.zip",
+      "bytes": 664332,
+      "sha256": "e59606d792fef2437e715c42b94cffda6a2ec31309ebc59ac28c1d74b400d166",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-turnover-20261202",
+      "release_id": 466591015,
+      "asset_id": 823090553,
+      "name": "WDS_ACI_POST_S09_20261202-162950.zip",
+      "bytes": 18076339,
+      "sha256": "36097f4730b22b5a0185ea3a7801dc91c3cc9a88fbaa569c062ba353f84733f3",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-turnover-20261202",
+      "release_id": 466591015,
+      "asset_id": 823092343,
+      "name": "WDS_ACI_TURNOVER_FINAL_HANDOFF.zip",
+      "bytes": 20310,
+      "sha256": "c69ebc0177200de019ec75989674a3ad325cdc0aef220a24d0fef12f4ac89766",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-turnover-20261202",
+      "release_id": 466591015,
+      "asset_id": 823091751,
+      "name": "WDS_ACI_TURNOVER_NORMALIZED_20261202.zip",
+      "bytes": 8982218,
+      "sha256": "6d262731d22980538cfa853493fda715183925e5c787cb138f01d5d6ee9a1d73",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-unrae-credit-mobility-20260903",
+      "release_id": 464830492,
+      "asset_id": 817589090,
+      "name": "WDS_UNRAE_CREDIT_OTHER_EDITIONS_REVIEW.zip",
+      "bytes": 2010059,
+      "sha256": "07b35511d6d23248d8a2d411085aec4c291e936379c2ee1c89a1e94e6e867f39",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-unrae-credit-mobility-20260219",
+      "release_id": 464772349,
+      "asset_id": 817433862,
+      "name": "WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip",
+      "bytes": 1651904,
+      "sha256": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-unrae-credit-mobility-2023-2025",
+      "release_id": 464830194,
+      "asset_id": 817588060,
+      "name": "WDS_UNRAE_CREDIT_OTHER_EDITIONS_RETRY.zip",
+      "bytes": 8346414,
+      "sha256": "7669404b4100ef726eba1e6b869f763c1716dc6b97651bc5ffaf7b48f8011760",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-motus-e-post-s09-originals-20261201",
+      "release_id": 465267377,
+      "asset_id": 818795775,
+      "name": "WDS_MOTUS_POST_S09_NEW_ORIGINALS_20261201.zip",
+      "bytes": 1494201,
+      "sha256": "794578d10a38a88caba81bb321b69e985332be694085c158bb90fb349512ddd1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-mimit-charging-october-20261201",
+      "release_id": 465947182,
+      "asset_id": 821114966,
+      "name": "WDS_MIMIT_FINAL_20261201-202846_EVIDENCE.zip",
+      "bytes": 683113,
+      "sha256": "49c09c81fcc36e3b800ab7b1068c5623bc775d543fa02ebfcb04c4112671adb5",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-unrae-r3-20261130",
+      "release_id": 463300570,
+      "asset_id": 812472192,
+      "name": "WDS_UNRAE_GAP_R3_20261130-120903.zip",
+      "bytes": 89050817,
+      "sha256": "2bd443b0180fc80096513ed924c90604b1523b4fdf68ce94b1b37b03fa568f3b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-motus-e-charging-archive-20261129",
+      "release_id": 462660821,
+      "asset_id": 809858251,
+      "name": "a047561053e94895a1ae-WDS_MOTUS_20261129_151412.zip",
+      "bytes": 183213452,
+      "sha256": "a047561053e94895a1ae8ac75fe2e363351103a03bfe46676c8befbf19229e76",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-italy-registrations-archive-20261129",
+      "release_id": 463078880,
+      "asset_id": 811775968,
+      "name": "d20d4cb0ffca45762469-WDS_UNRAE_20261126_153548.zip",
+      "bytes": 196110552,
+      "sha256": "d20d4cb0ffca45762469e94d1a59987786a86c9c564138273e0ae1e2b44ed21f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811925269,
+      "name": "27a0d10df532af9247cb-WDS_ACI_SQL_PART_06.zip",
+      "bytes": 94371970,
+      "sha256": "27a0d10df532af9247cb42be34de3832be614a42e603da6a2b600ec0079f1fb0",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811919681,
+      "name": "2b1e7de265cea43d3955-WDS_ACI_SQL_PART_05.zip",
+      "bytes": 94371970,
+      "sha256": "2b1e7de265cea43d395515c875b5d5e549c9bf8a005ce186bdfbbb88cd37eb16",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811907064,
+      "name": "3d50295ddfad6e39d48f-WDS_ACI_SQL_PART_02.zip",
+      "bytes": 94371970,
+      "sha256": "3d50295ddfad6e39d48fbab9d7f1510e84ba94182a2a472b3cbf16d4ffb52823",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811917772,
+      "name": "50a8592854403e8069a3-WDS_ACI_SQL_PART_04.zip",
+      "bytes": 31259728,
+      "sha256": "50a8592854403e8069a39393190c8835a740db2d8428d1ac397d430481aa1b16",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811912282,
+      "name": "55d0a1b8e3205dd9b936-WDS_ACI_SQL_PART_03.zip",
+      "bytes": 94371970,
+      "sha256": "55d0a1b8e3205dd9b936e96cc5a3b7cd6c911bb84d8c342961beb61d09bfc44e",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 809836670,
+      "name": "6e52aa7c54ea61f3fbe2-aci_matrix_rows.csv.gz",
+      "bytes": 269957387,
+      "sha256": "6e52aa7c54ea61f3fbe259ff84b8cec5666af963d07b670fb36cca678eab1b58",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 809824622,
+      "name": "89ece425a56aa7e5d3bd-WDS_ACI_20261126_205553.zip",
+      "bytes": 270334689,
+      "sha256": "89ece425a56aa7e5d3bdc4b641189b099aefea51169502be7f0bd9e92753e26e",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811929895,
+      "name": "90c6e391a92aef845ba4-WDS_ACI_SQL_PART_07.zip",
+      "bytes": 81213837,
+      "sha256": "90c6e391a92aef845ba463a29d5bd784d4701c1c945341893eea07be2068d4ba",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 809846226,
+      "name": "e47bbc80dccbd0196839-aci_source_rows.csv.gz",
+      "bytes": 310433522,
+      "sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+      "state": "uploaded"
+    },
+    {
+      "tag": "electric-mobility-aci-fleet-archive-20261129",
+      "release_id": 462654350,
+      "asset_id": 811901577,
+      "name": "e569ef1aba4d1db3180d-WDS_ACI_SQL_PART_01.zip",
+      "bytes": 94371970,
+      "sha256": "e569ef1aba4d1db3180d1de156c6334c355fce4307e32c84e4da9a7c39132a0f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "cif-med-original-handoff-20261124",
+      "release_id": 457968409,
+      "asset_id": 791124570,
+      "name": "WDS_CIF_MED_SOURCE_HANDOFF.zip",
+      "bytes": 72479652,
+      "sha256": "ce236d714fa0d67cfba20f9ceb2441bced85a74dade049cc093a8ec0056fbc9d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2026",
+      "release_id": 454019790,
+      "asset_id": 777026655,
+      "name": "mimit_anagrafica_2026_Q1.tar.gz",
+      "bytes": 111864236,
+      "sha256": "74ce4a7d7e46eddf4d36cb37ce374a2c19c9a47271219e38aee6a0a53001233f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2026",
+      "release_id": 454019790,
+      "asset_id": 777030829,
+      "name": "mimit_anagrafica_2026_Q2.tar.gz",
+      "bytes": 110994430,
+      "sha256": "f2842ee833931ff09039a36e61c62d75409fe98043aec6335fe3b31e22862377",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2026",
+      "release_id": 454019790,
+      "asset_id": 777034969,
+      "name": "mimit_anagrafica_2026_Q3.tar.gz",
+      "bytes": 111386435,
+      "sha256": "41f4c0d9c3b89cba3c6534f1d688c1bf1db3988425630d92c44b1d0365fe351f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2026",
+      "release_id": 454019790,
+      "asset_id": 777029523,
+      "name": "mimit_prezzi_2026_Q1.tar.gz",
+      "bytes": 48463462,
+      "sha256": "6be3c660290018ad24509a5a913c8c9e17a26f5e3aaf94af26ecbba8866c26b8",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2026",
+      "release_id": 454019790,
+      "asset_id": 777033655,
+      "name": "mimit_prezzi_2026_Q2.tar.gz",
+      "bytes": 51132540,
+      "sha256": "0e7dea9a4247a666f584cb5118d81dbd936382dde4a53cfd20f0e9097a8442b4",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2026",
+      "release_id": 454019790,
+      "asset_id": 777038251,
+      "name": "mimit_prezzi_2026_Q3.tar.gz",
+      "bytes": 51564119,
+      "sha256": "6ec064ec4fe74f2381345df9762aaa5004422fb9871a30dc95c4d411077967a2",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777007170,
+      "name": "mimit_anagrafica_2025_Q1.tar.gz",
+      "bytes": 111623752,
+      "sha256": "53f7ef6976f0d9ef1d2cf0b7de99ece8d695795200c8e56ea5984ea0783ecf08",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777011237,
+      "name": "mimit_anagrafica_2025_Q2.tar.gz",
+      "bytes": 113447193,
+      "sha256": "525a9f3f2680190e7a6055837f993821bf224ba48ea1335cf9619590451157e3",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777016917,
+      "name": "mimit_anagrafica_2025_Q3.tar.gz",
+      "bytes": 115436788,
+      "sha256": "cece59637ca0a139d6c4ca8a9baab38cb00f89637bacd77142d51c8f409e758b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777021581,
+      "name": "mimit_anagrafica_2025_Q4.tar.gz",
+      "bytes": 116096358,
+      "sha256": "46695b11ba84db3e3e4657fa5bc0d1f3bbf698bb2631d97646b0c186cded4544",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777009814,
+      "name": "mimit_prezzi_2025_Q1.tar.gz",
+      "bytes": 47296353,
+      "sha256": "b32a75105f1af6d3f7cb9b4ae76e557cb2cc63a0b319b9ecb803d50d0c5a1663",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777015140,
+      "name": "mimit_prezzi_2025_Q2.tar.gz",
+      "bytes": 48157051,
+      "sha256": "08823f71c51ca912476cf7fdc63300399b619ba5059515e1226fae2051e17695",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777020063,
+      "name": "mimit_prezzi_2025_Q3.tar.gz",
+      "bytes": 48832350,
+      "sha256": "740fe21c3d272206f6cdb2150c8ac1e62ace4a0d979007a164cb99492d319729",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2025",
+      "release_id": 454015839,
+      "asset_id": 777024961,
+      "name": "mimit_prezzi_2025_Q4.tar.gz",
+      "bytes": 48803955,
+      "sha256": "c0a114996e94b349ac86df22f31b92c9794032ae6e6aac97e7a5eebc76e21f45",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 776988142,
+      "name": "mimit_anagrafica_2024_Q1.tar.gz",
+      "bytes": 109859991,
+      "sha256": "ec95eadad8b21a53d59ed303fec0fc42168fcb575c7e87cdcd4b2fa93690947b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 776993264,
+      "name": "mimit_anagrafica_2024_Q2.tar.gz",
+      "bytes": 110730782,
+      "sha256": "7ad5adebccbc56aded0c4a574a3fda509deab4dd9bd63b3398249070bc429eff",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 776997472,
+      "name": "mimit_anagrafica_2024_Q3.tar.gz",
+      "bytes": 112628699,
+      "sha256": "ca03abc4ef4704266e9514a9b1861760db5591be24c1519eecf3e8b539052f84",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 777002388,
+      "name": "mimit_anagrafica_2024_Q4.tar.gz",
+      "bytes": 113468754,
+      "sha256": "aa3d225644a0a259ca526fd730bbd8a95f818498bf702c2b0a7b9977c3e697d8",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 776991782,
+      "name": "mimit_prezzi_2024_Q1.tar.gz",
+      "bytes": 48505529,
+      "sha256": "782715dedc10cbcf675825fc83008ca4abb01d89cafebb906a3fa57546bf7458",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 776996236,
+      "name": "mimit_prezzi_2024_Q2.tar.gz",
+      "bytes": 48738828,
+      "sha256": "09ac534c45a8aefcd11bd86fb606fd6264df21b363eab83b918ed88d7aba11fa",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 777000733,
+      "name": "mimit_prezzi_2024_Q3.tar.gz",
+      "bytes": 49312402,
+      "sha256": "6418dc1b89074e1ebbec1b95f02dd78f8fa365e0f45887b2b573ef5617f4a0a6",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2024",
+      "release_id": 454011577,
+      "asset_id": 777005695,
+      "name": "mimit_prezzi_2024_Q4.tar.gz",
+      "bytes": 48773602,
+      "sha256": "92874cf53c3cd978f06075546d69fb6418408bc713a8e3f353870816b63fe3ad",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776971406,
+      "name": "mimit_anagrafica_2023_Q1.tar.gz",
+      "bytes": 105427087,
+      "sha256": "b1aae786c3ded855fb217bfe5b75cbe38e2bb641f06bd24773a1ded3863fd3cc",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776975326,
+      "name": "mimit_anagrafica_2023_Q2.tar.gz",
+      "bytes": 108186044,
+      "sha256": "560b48a4cfc2c27aa6b54c5c67e96add38ba30bf4195d747422d031a62d97b65",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776979309,
+      "name": "mimit_anagrafica_2023_Q3.tar.gz",
+      "bytes": 110452750,
+      "sha256": "de6893f4a4d85360ccbe55a616214593aa0270fc2adaf8de058e06ac1d2bef23",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776983175,
+      "name": "mimit_anagrafica_2023_Q4.tar.gz",
+      "bytes": 110569782,
+      "sha256": "7acf42caf116f52a4be8a050438ceecad45e52ff7028c2bad1519715fd65f9dd",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776974201,
+      "name": "mimit_prezzi_2023_Q1.tar.gz",
+      "bytes": 48992765,
+      "sha256": "a8cace7099eb4f2edbe8bf9bc9a1dbc51009a85eeee85bcc2318bb584b3fb75b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776978143,
+      "name": "mimit_prezzi_2023_Q2.tar.gz",
+      "bytes": 49185617,
+      "sha256": "c8938f2b280c57cc903df34b7b4206329068712889d5e9235785925136093255",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776981778,
+      "name": "mimit_prezzi_2023_Q3.tar.gz",
+      "bytes": 49440287,
+      "sha256": "b1b719db8d8070a1b98793a6578d8caeb29616c8edddc4a637680828df48d2b0",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2023",
+      "release_id": 454007682,
+      "asset_id": 776986182,
+      "name": "mimit_prezzi_2023_Q4.tar.gz",
+      "bytes": 49106774,
+      "sha256": "8010d1274bc2a3ced9f0fb7c0888c23c338e2a680b8fba3aec26524f26a14369",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776954551,
+      "name": "mimit_anagrafica_2022_Q1.tar.gz",
+      "bytes": 104565969,
+      "sha256": "77675b28e79497549393250412b9aa8bc3d1bfe47ce84c6578c7b456aab49303",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776959430,
+      "name": "mimit_anagrafica_2022_Q2.tar.gz",
+      "bytes": 104886120,
+      "sha256": "f1c7f48c671d4f052a486bec310cd213dbcf347cb62cd4f9805746a7f1142911",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776963793,
+      "name": "mimit_anagrafica_2022_Q3.tar.gz",
+      "bytes": 107719851,
+      "sha256": "930e7c920792d3c71f1dba11dddf46aaa26bc0657109f5f12ed356ae3b59569f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776967801,
+      "name": "mimit_anagrafica_2022_Q4.tar.gz",
+      "bytes": 106922984,
+      "sha256": "4a9dcc403b2511315155386a9d2674285d9755e55176228e1a8791021f7e352b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776957822,
+      "name": "mimit_prezzi_2022_Q1.tar.gz",
+      "bytes": 55982193,
+      "sha256": "e49017e61a5d99f80c69c6c606c5faf84ea9c9c4ab84518396e3e0b300cfc51d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776962307,
+      "name": "mimit_prezzi_2022_Q2.tar.gz",
+      "bytes": 55492137,
+      "sha256": "1cb810fbd769ce0720273d4c1d9804a04b46c20b5d373c3991d054485eeaa5e3",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776966511,
+      "name": "mimit_prezzi_2022_Q3.tar.gz",
+      "bytes": 51688374,
+      "sha256": "34d74762968b39e9ede7f6aef0d7ca64532c91e7abf18fc3ab154a7c8224dbb6",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2022",
+      "release_id": 454003528,
+      "asset_id": 776970111,
+      "name": "mimit_prezzi_2022_Q4.tar.gz",
+      "bytes": 49698969,
+      "sha256": "d11a11003a3f63ae85f8794672eb12365122f34ed293cd978b7f6347425cb2c1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776929145,
+      "name": "mimit_anagrafica_2021_Q1.tar.gz",
+      "bytes": 111526999,
+      "sha256": "d11ba792b4a6d472b5a73ceb464270d377caf40f0008eb946ac6c8099faae2ef",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776933983,
+      "name": "mimit_anagrafica_2021_Q2.tar.gz",
+      "bytes": 105310901,
+      "sha256": "7e95d129bebdb86ebcdda8aef697a0bd006174ee02e57be06406c3d6328ef2c8",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776938015,
+      "name": "mimit_anagrafica_2021_Q3.tar.gz",
+      "bytes": 107660259,
+      "sha256": "96a0217a982f2660c5aefc9b4d5e56b50f4ec2a388db5238271c24e723b06f75",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776942771,
+      "name": "mimit_anagrafica_2021_Q4.tar.gz",
+      "bytes": 109015473,
+      "sha256": "e2e747b0376dc24d2a6f5aafc2f69e6c81c81492692bb405f679adbce417e564",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776932361,
+      "name": "mimit_prezzi_2021_Q1.tar.gz",
+      "bytes": 60250757,
+      "sha256": "8c9c875996ec58a8d3a0dc71bccb2af84b51e0ef31f85ce2c20d27f0c25ebc49",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776936801,
+      "name": "mimit_prezzi_2021_Q2.tar.gz",
+      "bytes": 52750401,
+      "sha256": "7fa2504d112cee115509346fc1d4a6730f23d1b4564487026bc5a47204b75080",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776941080,
+      "name": "mimit_prezzi_2021_Q3.tar.gz",
+      "bytes": 61304172,
+      "sha256": "04e63aa56e9173b8ae5bb1d017a2c0511bd0e0b1a0717f389749f4a6c06a8ea7",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2021",
+      "release_id": 453997193,
+      "asset_id": 776945753,
+      "name": "mimit_prezzi_2021_Q4.tar.gz",
+      "bytes": 61292833,
+      "sha256": "72e00befad77b331ac641124aa366c66a03bf61b262d80d91aaf321813946663",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776907045,
+      "name": "mimit_anagrafica_2020_Q1.tar.gz",
+      "bytes": 114575368,
+      "sha256": "b89723372a081b2fd0dc36b4f4a6d6932fe4ab8ea6a16028eb0555ed06e61eea",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776912252,
+      "name": "mimit_anagrafica_2020_Q2.tar.gz",
+      "bytes": 115282005,
+      "sha256": "d4e1257db1f90d096b51d787672d27e85eae39bb787dca85ac31ad76caafd9ec",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776917669,
+      "name": "mimit_anagrafica_2020_Q3.tar.gz",
+      "bytes": 117412899,
+      "sha256": "a6a81496c6f31e35b45430f6a5bc920b91c04aa27cd183aa8580cf077fd169e1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776923479,
+      "name": "mimit_anagrafica_2020_Q4.tar.gz",
+      "bytes": 116995675,
+      "sha256": "9a9619ba65b4ab870878f58555b53fb73b4c5d73f383e4d4af1a4a0d325197bf",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776910131,
+      "name": "mimit_prezzi_2020_Q1.tar.gz",
+      "bytes": 64158500,
+      "sha256": "7cd7b426a33a17138ee5ded989f27fd7952ea9bff230ab2e9d42aa506bef4dfa",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776915830,
+      "name": "mimit_prezzi_2020_Q2.tar.gz",
+      "bytes": 59425726,
+      "sha256": "3c9cf70843cfa55a7862f07a6674da404cbdf4730844a3b381178de7a5f255b6",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776921583,
+      "name": "mimit_prezzi_2020_Q3.tar.gz",
+      "bytes": 62549046,
+      "sha256": "eed96330558aab3cb914c8aae876c9c1f67b49615d3d2d900075c74328a6b8a9",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2020",
+      "release_id": 453992529,
+      "asset_id": 776926790,
+      "name": "mimit_prezzi_2020_Q4.tar.gz",
+      "bytes": 67298760,
+      "sha256": "b4233235a1561af239fc408e06bd24f67c18e1433e2d821da89d5fc67c6bdf25",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776886563,
+      "name": "mimit_anagrafica_2019_Q1.tar.gz",
+      "bytes": 109202772,
+      "sha256": "48b50ae74f168d8d3bdb15e981365a70948a06f415c975d70ad45b5cd612ca66",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776891954,
+      "name": "mimit_anagrafica_2019_Q2.tar.gz",
+      "bytes": 111846070,
+      "sha256": "11ba97c12ccd3b2048beda060d6a90d0b1df977b6b04f93b47ff47836d03a807",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776896966,
+      "name": "mimit_anagrafica_2019_Q3.tar.gz",
+      "bytes": 114226085,
+      "sha256": "0d84a0e5a721e418437759a1aeedee847bfb1f6aecb686f48c8f886dfcc67b05",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776901806,
+      "name": "mimit_anagrafica_2019_Q4.tar.gz",
+      "bytes": 115030253,
+      "sha256": "7deeab380d93b718fcee2e8bb225e64f60bec50a2ba5e43af8e080efb722c606",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776889968,
+      "name": "mimit_prezzi_2019_Q1.tar.gz",
+      "bytes": 50348615,
+      "sha256": "6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776895108,
+      "name": "mimit_prezzi_2019_Q2.tar.gz",
+      "bytes": 51856924,
+      "sha256": "601216557802e1c337f8c1b6224da94f3d3b66e3954fc47d4d6cdebcc3f0a5bc",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776900410,
+      "name": "mimit_prezzi_2019_Q3.tar.gz",
+      "bytes": 53340471,
+      "sha256": "f55a528ad9b3b2cb9b6f0dbda14791257b2efaf7d04146ad9fb6fb74680a6e48",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2019",
+      "release_id": 453988064,
+      "asset_id": 776905183,
+      "name": "mimit_prezzi_2019_Q4.tar.gz",
+      "bytes": 64456806,
+      "sha256": "dc698a8598a77034bc7d560e31a4555ccdc4e45c04016dc34a7762c1e300fe53",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776869807,
+      "name": "mimit_anagrafica_2018_Q1.tar.gz",
+      "bytes": 100875491,
+      "sha256": "c2cd01cd978860da92d6022b013a527b968b9a502f8d799f2059867eb712b2f7",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776873825,
+      "name": "mimit_anagrafica_2018_Q2.tar.gz",
+      "bytes": 104659009,
+      "sha256": "6477f3ecf88a56a52f84ad54320722ca0a56cd15134a01207cf71fda64e15e0d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776878362,
+      "name": "mimit_anagrafica_2018_Q3.tar.gz",
+      "bytes": 108014154,
+      "sha256": "fc3d6e9271aca38e843bade43f1cf12af8f63798ad6d52d4a546e024b6315797",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776882609,
+      "name": "mimit_anagrafica_2018_Q4.tar.gz",
+      "bytes": 109810984,
+      "sha256": "50d23a7cec3a1daf5e1321a27686975a546b46dad91c5c76dfad0d77b6ac81a4",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776872449,
+      "name": "mimit_prezzi_2018_Q1.tar.gz",
+      "bytes": 45278284,
+      "sha256": "81a90b0057b9661ce3f331af6e17a7f77acee35a23c70a88ba28a48ee060ed6f",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776876856,
+      "name": "mimit_prezzi_2018_Q2.tar.gz",
+      "bytes": 47086793,
+      "sha256": "a67d9c98a954229db049862a3c885ded238e2e811eda530e81af1de042a7e18b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776881319,
+      "name": "mimit_prezzi_2018_Q3.tar.gz",
+      "bytes": 49017052,
+      "sha256": "516e09a3bdbf51efc78c695b85243a2bb75a820331af9258c85d2f9fca281cd5",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2018",
+      "release_id": 453984151,
+      "asset_id": 776885303,
+      "name": "mimit_prezzi_2018_Q4.tar.gz",
+      "bytes": 50182021,
+      "sha256": "84c1b2d035370d3550b2c4a1d4d621133d95984b0e1f8b431f53edc1a3974417",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776851707,
+      "name": "mimit_anagrafica_2017_Q1.tar.gz",
+      "bytes": 100963819,
+      "sha256": "63b6edd08c7b233cc4254f781b9e42e87b11c89ee6a53dee3a9bbf730e927a42",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776855808,
+      "name": "mimit_anagrafica_2017_Q2.tar.gz",
+      "bytes": 102798081,
+      "sha256": "77fd5429cb36434bedb5b344d469cba652963a82fac9bb7e53b3af5df235015d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776859906,
+      "name": "mimit_anagrafica_2017_Q3.tar.gz",
+      "bytes": 105221008,
+      "sha256": "c5012f873d945f4b73d0d0cd19f4334e6634ce2459489dd1a2a0fbd529b70f30",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776864777,
+      "name": "mimit_anagrafica_2017_Q4.tar.gz",
+      "bytes": 103017181,
+      "sha256": "84d1e403ddf0895b48f477ddf7bffb0352c552ce3d03e1f72c5065cbc3bc91e7",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776854433,
+      "name": "mimit_prezzi_2017_Q1.tar.gz",
+      "bytes": 45239511,
+      "sha256": "52d023cba48b076e41ac62ea8aa7603d3cb9f7632d95d4d3285883050e930e6c",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776858346,
+      "name": "mimit_prezzi_2017_Q2.tar.gz",
+      "bytes": 46091102,
+      "sha256": "6901d3ef44a233f52d5a75877754a60778627ab41049ea877b55d19e6d246dbd",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776863563,
+      "name": "mimit_prezzi_2017_Q3.tar.gz",
+      "bytes": 47240994,
+      "sha256": "ef257fa0bd03b989370efb58455e1822635d2eb72a1a28d2b320207934854f32",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2017",
+      "release_id": 453979195,
+      "asset_id": 776868368,
+      "name": "mimit_prezzi_2017_Q4.tar.gz",
+      "bytes": 46038976,
+      "sha256": "3df68b0bdbf48f92efc09b68ba6f2e0214124cda170624b6fd389c550937ff83",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776835990,
+      "name": "mimit_anagrafica_2016_Q1.tar.gz",
+      "bytes": 98764731,
+      "sha256": "1b85eaa0f0950c990070904b1c3c4ea66a0fa16c33f7908c8461013e38f3b96e",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776839686,
+      "name": "mimit_anagrafica_2016_Q2.tar.gz",
+      "bytes": 99618718,
+      "sha256": "cb3cbff2d4257db6019eb14b79ec5eb54fdea4c3096936bc8572db0e00a2bc34",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776843507,
+      "name": "mimit_anagrafica_2016_Q3.tar.gz",
+      "bytes": 102746808,
+      "sha256": "f7adb78aca8e253fbb9d735e3bcd044dffea61c6a8f043321a16d869bd3ea324",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776847747,
+      "name": "mimit_anagrafica_2016_Q4.tar.gz",
+      "bytes": 102121970,
+      "sha256": "be62ca46f316e9d399418b3470b4fd870a11522c14923b032509d8dfdf7a711e",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776838382,
+      "name": "mimit_prezzi_2016_Q1.tar.gz",
+      "bytes": 44359310,
+      "sha256": "a496f50042765b9978c014e5c82b2496466abf38a4626d77774eca77c9302172",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776842443,
+      "name": "mimit_prezzi_2016_Q2.tar.gz",
+      "bytes": 44674622,
+      "sha256": "01ce3e533fc906abe6be2c66d1d61655be19366f99e2612b63c842ee48d91ced",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776846168,
+      "name": "mimit_prezzi_2016_Q3.tar.gz",
+      "bytes": 46097600,
+      "sha256": "aab1d272980d91f091be2a4609b4a2e5a19f3e633575e4ff8152048023a2f038",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2016",
+      "release_id": 453975014,
+      "asset_id": 776850661,
+      "name": "mimit_prezzi_2016_Q4.tar.gz",
+      "bytes": 45640082,
+      "sha256": "ae4e44e292946488e2c9bca22b44b50a8b1394f95e5d4237fadf892b3db30946",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776820849,
+      "name": "mimit_anagrafica_2015_Q1.tar.gz",
+      "bytes": 89669508,
+      "sha256": "3b4416c974ad57295f25322a1f46c36e1180141152e8e716b4dada7aae6702d3",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776824585,
+      "name": "mimit_anagrafica_2015_Q2.tar.gz",
+      "bytes": 95477570,
+      "sha256": "d2dfd68e17ffe9841afd789636907caf78ed86ed45ddf8931aa978b9951cc4d1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776828668,
+      "name": "mimit_anagrafica_2015_Q3.tar.gz",
+      "bytes": 95558121,
+      "sha256": "324bcad4063a5fcf293a6a416438b3c0ddea7e2294518ac390c303939009214b",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776832459,
+      "name": "mimit_anagrafica_2015_Q4.tar.gz",
+      "bytes": 97496697,
+      "sha256": "e352260479cbb9aa502ea869b9f439b46550a890989168cd5fa3140c984fe4b1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776823273,
+      "name": "mimit_prezzi_2015_Q1.tar.gz",
+      "bytes": 48906855,
+      "sha256": "f747b2a6a1012762cdf15e13330d1e9ecad9469e680e948ddc669fc920c780f1",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776827108,
+      "name": "mimit_prezzi_2015_Q2.tar.gz",
+      "bytes": 44051734,
+      "sha256": "59bcd5ce3f51dd5085b309aeba93225d2bfd785fb632ddbc28a70a74d7b15c33",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776831276,
+      "name": "mimit_prezzi_2015_Q3.tar.gz",
+      "bytes": 42469247,
+      "sha256": "8324cfb3eb6260ee13a33bd0461b164f3c3c96b65ecfcf93c5db0af0bf31811d",
+      "state": "uploaded"
+    },
+    {
+      "tag": "mimit-archivi-2015",
+      "release_id": 453971308,
+      "asset_id": 776834832,
+      "name": "mimit_prezzi_2015_Q4.tar.gz",
+      "bytes": 43555029,
+      "sha256": "1687a33d6f7c06aa2956e3e8277e8280a93606fe77b6ad920e15e202fc2b1e27",
+      "state": "uploaded"
+    }
+  ],
+  "checks": [
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_anagrafica_2015_Q1.tar.gz",
+      "expected_sha256": "3b4416c974ad57295f25322a1f46c36e1180141152e8e716b4dada7aae6702d3",
+      "expected_bytes": 89669508,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776820849,
+        "name": "mimit_anagrafica_2015_Q1.tar.gz",
+        "bytes": 89669508,
+        "sha256": "3b4416c974ad57295f25322a1f46c36e1180141152e8e716b4dada7aae6702d3",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_prezzi_2015_Q1.tar.gz",
+      "expected_sha256": "f747b2a6a1012762cdf15e13330d1e9ecad9469e680e948ddc669fc920c780f1",
+      "expected_bytes": 48906855,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776823273,
+        "name": "mimit_prezzi_2015_Q1.tar.gz",
+        "bytes": 48906855,
+        "sha256": "f747b2a6a1012762cdf15e13330d1e9ecad9469e680e948ddc669fc920c780f1",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_anagrafica_2015_Q2.tar.gz",
+      "expected_sha256": "d2dfd68e17ffe9841afd789636907caf78ed86ed45ddf8931aa978b9951cc4d1",
+      "expected_bytes": 95477570,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776824585,
+        "name": "mimit_anagrafica_2015_Q2.tar.gz",
+        "bytes": 95477570,
+        "sha256": "d2dfd68e17ffe9841afd789636907caf78ed86ed45ddf8931aa978b9951cc4d1",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_prezzi_2015_Q2.tar.gz",
+      "expected_sha256": "59bcd5ce3f51dd5085b309aeba93225d2bfd785fb632ddbc28a70a74d7b15c33",
+      "expected_bytes": 44051734,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776827108,
+        "name": "mimit_prezzi_2015_Q2.tar.gz",
+        "bytes": 44051734,
+        "sha256": "59bcd5ce3f51dd5085b309aeba93225d2bfd785fb632ddbc28a70a74d7b15c33",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_anagrafica_2015_Q3.tar.gz",
+      "expected_sha256": "324bcad4063a5fcf293a6a416438b3c0ddea7e2294518ac390c303939009214b",
+      "expected_bytes": 95558121,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776828668,
+        "name": "mimit_anagrafica_2015_Q3.tar.gz",
+        "bytes": 95558121,
+        "sha256": "324bcad4063a5fcf293a6a416438b3c0ddea7e2294518ac390c303939009214b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_prezzi_2015_Q3.tar.gz",
+      "expected_sha256": "8324cfb3eb6260ee13a33bd0461b164f3c3c96b65ecfcf93c5db0af0bf31811d",
+      "expected_bytes": 42469247,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776831276,
+        "name": "mimit_prezzi_2015_Q3.tar.gz",
+        "bytes": 42469247,
+        "sha256": "8324cfb3eb6260ee13a33bd0461b164f3c3c96b65ecfcf93c5db0af0bf31811d",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_anagrafica_2015_Q4.tar.gz",
+      "expected_sha256": "e352260479cbb9aa502ea869b9f439b46550a890989168cd5fa3140c984fe4b1",
+      "expected_bytes": 97496697,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776832459,
+        "name": "mimit_anagrafica_2015_Q4.tar.gz",
+        "bytes": 97496697,
+        "sha256": "e352260479cbb9aa502ea869b9f439b46550a890989168cd5fa3140c984fe4b1",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2015",
+      "name": "mimit_prezzi_2015_Q4.tar.gz",
+      "expected_sha256": "1687a33d6f7c06aa2956e3e8277e8280a93606fe77b6ad920e15e202fc2b1e27",
+      "expected_bytes": 43555029,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2015",
+        "release_id": 453971308,
+        "asset_id": 776834832,
+        "name": "mimit_prezzi_2015_Q4.tar.gz",
+        "bytes": 43555029,
+        "sha256": "1687a33d6f7c06aa2956e3e8277e8280a93606fe77b6ad920e15e202fc2b1e27",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_anagrafica_2016_Q1.tar.gz",
+      "expected_sha256": "1b85eaa0f0950c990070904b1c3c4ea66a0fa16c33f7908c8461013e38f3b96e",
+      "expected_bytes": 98764731,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776835990,
+        "name": "mimit_anagrafica_2016_Q1.tar.gz",
+        "bytes": 98764731,
+        "sha256": "1b85eaa0f0950c990070904b1c3c4ea66a0fa16c33f7908c8461013e38f3b96e",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_prezzi_2016_Q1.tar.gz",
+      "expected_sha256": "a496f50042765b9978c014e5c82b2496466abf38a4626d77774eca77c9302172",
+      "expected_bytes": 44359310,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776838382,
+        "name": "mimit_prezzi_2016_Q1.tar.gz",
+        "bytes": 44359310,
+        "sha256": "a496f50042765b9978c014e5c82b2496466abf38a4626d77774eca77c9302172",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_anagrafica_2016_Q2.tar.gz",
+      "expected_sha256": "cb3cbff2d4257db6019eb14b79ec5eb54fdea4c3096936bc8572db0e00a2bc34",
+      "expected_bytes": 99618718,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776839686,
+        "name": "mimit_anagrafica_2016_Q2.tar.gz",
+        "bytes": 99618718,
+        "sha256": "cb3cbff2d4257db6019eb14b79ec5eb54fdea4c3096936bc8572db0e00a2bc34",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_prezzi_2016_Q2.tar.gz",
+      "expected_sha256": "01ce3e533fc906abe6be2c66d1d61655be19366f99e2612b63c842ee48d91ced",
+      "expected_bytes": 44674622,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776842443,
+        "name": "mimit_prezzi_2016_Q2.tar.gz",
+        "bytes": 44674622,
+        "sha256": "01ce3e533fc906abe6be2c66d1d61655be19366f99e2612b63c842ee48d91ced",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_anagrafica_2016_Q3.tar.gz",
+      "expected_sha256": "f7adb78aca8e253fbb9d735e3bcd044dffea61c6a8f043321a16d869bd3ea324",
+      "expected_bytes": 102746808,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776843507,
+        "name": "mimit_anagrafica_2016_Q3.tar.gz",
+        "bytes": 102746808,
+        "sha256": "f7adb78aca8e253fbb9d735e3bcd044dffea61c6a8f043321a16d869bd3ea324",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_prezzi_2016_Q3.tar.gz",
+      "expected_sha256": "aab1d272980d91f091be2a4609b4a2e5a19f3e633575e4ff8152048023a2f038",
+      "expected_bytes": 46097600,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776846168,
+        "name": "mimit_prezzi_2016_Q3.tar.gz",
+        "bytes": 46097600,
+        "sha256": "aab1d272980d91f091be2a4609b4a2e5a19f3e633575e4ff8152048023a2f038",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_anagrafica_2016_Q4.tar.gz",
+      "expected_sha256": "be62ca46f316e9d399418b3470b4fd870a11522c14923b032509d8dfdf7a711e",
+      "expected_bytes": 102121970,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776847747,
+        "name": "mimit_anagrafica_2016_Q4.tar.gz",
+        "bytes": 102121970,
+        "sha256": "be62ca46f316e9d399418b3470b4fd870a11522c14923b032509d8dfdf7a711e",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2016",
+      "name": "mimit_prezzi_2016_Q4.tar.gz",
+      "expected_sha256": "ae4e44e292946488e2c9bca22b44b50a8b1394f95e5d4237fadf892b3db30946",
+      "expected_bytes": 45640082,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2016",
+        "release_id": 453975014,
+        "asset_id": 776850661,
+        "name": "mimit_prezzi_2016_Q4.tar.gz",
+        "bytes": 45640082,
+        "sha256": "ae4e44e292946488e2c9bca22b44b50a8b1394f95e5d4237fadf892b3db30946",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_anagrafica_2017_Q1.tar.gz",
+      "expected_sha256": "63b6edd08c7b233cc4254f781b9e42e87b11c89ee6a53dee3a9bbf730e927a42",
+      "expected_bytes": 100963819,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776851707,
+        "name": "mimit_anagrafica_2017_Q1.tar.gz",
+        "bytes": 100963819,
+        "sha256": "63b6edd08c7b233cc4254f781b9e42e87b11c89ee6a53dee3a9bbf730e927a42",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_prezzi_2017_Q1.tar.gz",
+      "expected_sha256": "52d023cba48b076e41ac62ea8aa7603d3cb9f7632d95d4d3285883050e930e6c",
+      "expected_bytes": 45239511,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776854433,
+        "name": "mimit_prezzi_2017_Q1.tar.gz",
+        "bytes": 45239511,
+        "sha256": "52d023cba48b076e41ac62ea8aa7603d3cb9f7632d95d4d3285883050e930e6c",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_anagrafica_2017_Q2.tar.gz",
+      "expected_sha256": "77fd5429cb36434bedb5b344d469cba652963a82fac9bb7e53b3af5df235015d",
+      "expected_bytes": 102798081,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776855808,
+        "name": "mimit_anagrafica_2017_Q2.tar.gz",
+        "bytes": 102798081,
+        "sha256": "77fd5429cb36434bedb5b344d469cba652963a82fac9bb7e53b3af5df235015d",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_prezzi_2017_Q2.tar.gz",
+      "expected_sha256": "6901d3ef44a233f52d5a75877754a60778627ab41049ea877b55d19e6d246dbd",
+      "expected_bytes": 46091102,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776858346,
+        "name": "mimit_prezzi_2017_Q2.tar.gz",
+        "bytes": 46091102,
+        "sha256": "6901d3ef44a233f52d5a75877754a60778627ab41049ea877b55d19e6d246dbd",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_anagrafica_2017_Q3.tar.gz",
+      "expected_sha256": "c5012f873d945f4b73d0d0cd19f4334e6634ce2459489dd1a2a0fbd529b70f30",
+      "expected_bytes": 105221008,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776859906,
+        "name": "mimit_anagrafica_2017_Q3.tar.gz",
+        "bytes": 105221008,
+        "sha256": "c5012f873d945f4b73d0d0cd19f4334e6634ce2459489dd1a2a0fbd529b70f30",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_prezzi_2017_Q3.tar.gz",
+      "expected_sha256": "ef257fa0bd03b989370efb58455e1822635d2eb72a1a28d2b320207934854f32",
+      "expected_bytes": 47240994,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776863563,
+        "name": "mimit_prezzi_2017_Q3.tar.gz",
+        "bytes": 47240994,
+        "sha256": "ef257fa0bd03b989370efb58455e1822635d2eb72a1a28d2b320207934854f32",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_anagrafica_2017_Q4.tar.gz",
+      "expected_sha256": "84d1e403ddf0895b48f477ddf7bffb0352c552ce3d03e1f72c5065cbc3bc91e7",
+      "expected_bytes": 103017181,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776864777,
+        "name": "mimit_anagrafica_2017_Q4.tar.gz",
+        "bytes": 103017181,
+        "sha256": "84d1e403ddf0895b48f477ddf7bffb0352c552ce3d03e1f72c5065cbc3bc91e7",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2017",
+      "name": "mimit_prezzi_2017_Q4.tar.gz",
+      "expected_sha256": "3df68b0bdbf48f92efc09b68ba6f2e0214124cda170624b6fd389c550937ff83",
+      "expected_bytes": 46038976,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2017",
+        "release_id": 453979195,
+        "asset_id": 776868368,
+        "name": "mimit_prezzi_2017_Q4.tar.gz",
+        "bytes": 46038976,
+        "sha256": "3df68b0bdbf48f92efc09b68ba6f2e0214124cda170624b6fd389c550937ff83",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_anagrafica_2018_Q1.tar.gz",
+      "expected_sha256": "c2cd01cd978860da92d6022b013a527b968b9a502f8d799f2059867eb712b2f7",
+      "expected_bytes": 100875491,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776869807,
+        "name": "mimit_anagrafica_2018_Q1.tar.gz",
+        "bytes": 100875491,
+        "sha256": "c2cd01cd978860da92d6022b013a527b968b9a502f8d799f2059867eb712b2f7",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_prezzi_2018_Q1.tar.gz",
+      "expected_sha256": "81a90b0057b9661ce3f331af6e17a7f77acee35a23c70a88ba28a48ee060ed6f",
+      "expected_bytes": 45278284,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776872449,
+        "name": "mimit_prezzi_2018_Q1.tar.gz",
+        "bytes": 45278284,
+        "sha256": "81a90b0057b9661ce3f331af6e17a7f77acee35a23c70a88ba28a48ee060ed6f",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_anagrafica_2018_Q2.tar.gz",
+      "expected_sha256": "6477f3ecf88a56a52f84ad54320722ca0a56cd15134a01207cf71fda64e15e0d",
+      "expected_bytes": 104659009,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776873825,
+        "name": "mimit_anagrafica_2018_Q2.tar.gz",
+        "bytes": 104659009,
+        "sha256": "6477f3ecf88a56a52f84ad54320722ca0a56cd15134a01207cf71fda64e15e0d",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_prezzi_2018_Q2.tar.gz",
+      "expected_sha256": "a67d9c98a954229db049862a3c885ded238e2e811eda530e81af1de042a7e18b",
+      "expected_bytes": 47086793,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776876856,
+        "name": "mimit_prezzi_2018_Q2.tar.gz",
+        "bytes": 47086793,
+        "sha256": "a67d9c98a954229db049862a3c885ded238e2e811eda530e81af1de042a7e18b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_anagrafica_2018_Q3.tar.gz",
+      "expected_sha256": "fc3d6e9271aca38e843bade43f1cf12af8f63798ad6d52d4a546e024b6315797",
+      "expected_bytes": 108014154,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776878362,
+        "name": "mimit_anagrafica_2018_Q3.tar.gz",
+        "bytes": 108014154,
+        "sha256": "fc3d6e9271aca38e843bade43f1cf12af8f63798ad6d52d4a546e024b6315797",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_prezzi_2018_Q3.tar.gz",
+      "expected_sha256": "516e09a3bdbf51efc78c695b85243a2bb75a820331af9258c85d2f9fca281cd5",
+      "expected_bytes": 49017052,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776881319,
+        "name": "mimit_prezzi_2018_Q3.tar.gz",
+        "bytes": 49017052,
+        "sha256": "516e09a3bdbf51efc78c695b85243a2bb75a820331af9258c85d2f9fca281cd5",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_anagrafica_2018_Q4.tar.gz",
+      "expected_sha256": "50d23a7cec3a1daf5e1321a27686975a546b46dad91c5c76dfad0d77b6ac81a4",
+      "expected_bytes": 109810984,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776882609,
+        "name": "mimit_anagrafica_2018_Q4.tar.gz",
+        "bytes": 109810984,
+        "sha256": "50d23a7cec3a1daf5e1321a27686975a546b46dad91c5c76dfad0d77b6ac81a4",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2018",
+      "name": "mimit_prezzi_2018_Q4.tar.gz",
+      "expected_sha256": "84c1b2d035370d3550b2c4a1d4d621133d95984b0e1f8b431f53edc1a3974417",
+      "expected_bytes": 50182021,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2018",
+        "release_id": 453984151,
+        "asset_id": 776885303,
+        "name": "mimit_prezzi_2018_Q4.tar.gz",
+        "bytes": 50182021,
+        "sha256": "84c1b2d035370d3550b2c4a1d4d621133d95984b0e1f8b431f53edc1a3974417",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_anagrafica_2019_Q1.tar.gz",
+      "expected_sha256": "48b50ae74f168d8d3bdb15e981365a70948a06f415c975d70ad45b5cd612ca66",
+      "expected_bytes": 109202772,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776886563,
+        "name": "mimit_anagrafica_2019_Q1.tar.gz",
+        "bytes": 109202772,
+        "sha256": "48b50ae74f168d8d3bdb15e981365a70948a06f415c975d70ad45b5cd612ca66",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_prezzi_2019_Q1.tar.gz",
+      "expected_sha256": "6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55",
+      "expected_bytes": 50348615,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776889968,
+        "name": "mimit_prezzi_2019_Q1.tar.gz",
+        "bytes": 50348615,
+        "sha256": "6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_anagrafica_2019_Q2.tar.gz",
+      "expected_sha256": "11ba97c12ccd3b2048beda060d6a90d0b1df977b6b04f93b47ff47836d03a807",
+      "expected_bytes": 111846070,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776891954,
+        "name": "mimit_anagrafica_2019_Q2.tar.gz",
+        "bytes": 111846070,
+        "sha256": "11ba97c12ccd3b2048beda060d6a90d0b1df977b6b04f93b47ff47836d03a807",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_prezzi_2019_Q2.tar.gz",
+      "expected_sha256": "601216557802e1c337f8c1b6224da94f3d3b66e3954fc47d4d6cdebcc3f0a5bc",
+      "expected_bytes": 51856924,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776895108,
+        "name": "mimit_prezzi_2019_Q2.tar.gz",
+        "bytes": 51856924,
+        "sha256": "601216557802e1c337f8c1b6224da94f3d3b66e3954fc47d4d6cdebcc3f0a5bc",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_anagrafica_2019_Q3.tar.gz",
+      "expected_sha256": "0d84a0e5a721e418437759a1aeedee847bfb1f6aecb686f48c8f886dfcc67b05",
+      "expected_bytes": 114226085,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776896966,
+        "name": "mimit_anagrafica_2019_Q3.tar.gz",
+        "bytes": 114226085,
+        "sha256": "0d84a0e5a721e418437759a1aeedee847bfb1f6aecb686f48c8f886dfcc67b05",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_prezzi_2019_Q3.tar.gz",
+      "expected_sha256": "f55a528ad9b3b2cb9b6f0dbda14791257b2efaf7d04146ad9fb6fb74680a6e48",
+      "expected_bytes": 53340471,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776900410,
+        "name": "mimit_prezzi_2019_Q3.tar.gz",
+        "bytes": 53340471,
+        "sha256": "f55a528ad9b3b2cb9b6f0dbda14791257b2efaf7d04146ad9fb6fb74680a6e48",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_anagrafica_2019_Q4.tar.gz",
+      "expected_sha256": "7deeab380d93b718fcee2e8bb225e64f60bec50a2ba5e43af8e080efb722c606",
+      "expected_bytes": 115030253,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776901806,
+        "name": "mimit_anagrafica_2019_Q4.tar.gz",
+        "bytes": 115030253,
+        "sha256": "7deeab380d93b718fcee2e8bb225e64f60bec50a2ba5e43af8e080efb722c606",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2019",
+      "name": "mimit_prezzi_2019_Q4.tar.gz",
+      "expected_sha256": "dc698a8598a77034bc7d560e31a4555ccdc4e45c04016dc34a7762c1e300fe53",
+      "expected_bytes": 64456806,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2019",
+        "release_id": 453988064,
+        "asset_id": 776905183,
+        "name": "mimit_prezzi_2019_Q4.tar.gz",
+        "bytes": 64456806,
+        "sha256": "dc698a8598a77034bc7d560e31a4555ccdc4e45c04016dc34a7762c1e300fe53",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_anagrafica_2020_Q1.tar.gz",
+      "expected_sha256": "b89723372a081b2fd0dc36b4f4a6d6932fe4ab8ea6a16028eb0555ed06e61eea",
+      "expected_bytes": 114575368,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776907045,
+        "name": "mimit_anagrafica_2020_Q1.tar.gz",
+        "bytes": 114575368,
+        "sha256": "b89723372a081b2fd0dc36b4f4a6d6932fe4ab8ea6a16028eb0555ed06e61eea",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_prezzi_2020_Q1.tar.gz",
+      "expected_sha256": "7cd7b426a33a17138ee5ded989f27fd7952ea9bff230ab2e9d42aa506bef4dfa",
+      "expected_bytes": 64158500,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776910131,
+        "name": "mimit_prezzi_2020_Q1.tar.gz",
+        "bytes": 64158500,
+        "sha256": "7cd7b426a33a17138ee5ded989f27fd7952ea9bff230ab2e9d42aa506bef4dfa",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_anagrafica_2020_Q2.tar.gz",
+      "expected_sha256": "d4e1257db1f90d096b51d787672d27e85eae39bb787dca85ac31ad76caafd9ec",
+      "expected_bytes": 115282005,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776912252,
+        "name": "mimit_anagrafica_2020_Q2.tar.gz",
+        "bytes": 115282005,
+        "sha256": "d4e1257db1f90d096b51d787672d27e85eae39bb787dca85ac31ad76caafd9ec",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_prezzi_2020_Q2.tar.gz",
+      "expected_sha256": "3c9cf70843cfa55a7862f07a6674da404cbdf4730844a3b381178de7a5f255b6",
+      "expected_bytes": 59425726,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776915830,
+        "name": "mimit_prezzi_2020_Q2.tar.gz",
+        "bytes": 59425726,
+        "sha256": "3c9cf70843cfa55a7862f07a6674da404cbdf4730844a3b381178de7a5f255b6",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_anagrafica_2020_Q3.tar.gz",
+      "expected_sha256": "a6a81496c6f31e35b45430f6a5bc920b91c04aa27cd183aa8580cf077fd169e1",
+      "expected_bytes": 117412899,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776917669,
+        "name": "mimit_anagrafica_2020_Q3.tar.gz",
+        "bytes": 117412899,
+        "sha256": "a6a81496c6f31e35b45430f6a5bc920b91c04aa27cd183aa8580cf077fd169e1",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_prezzi_2020_Q3.tar.gz",
+      "expected_sha256": "eed96330558aab3cb914c8aae876c9c1f67b49615d3d2d900075c74328a6b8a9",
+      "expected_bytes": 62549046,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776921583,
+        "name": "mimit_prezzi_2020_Q3.tar.gz",
+        "bytes": 62549046,
+        "sha256": "eed96330558aab3cb914c8aae876c9c1f67b49615d3d2d900075c74328a6b8a9",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_anagrafica_2020_Q4.tar.gz",
+      "expected_sha256": "9a9619ba65b4ab870878f58555b53fb73b4c5d73f383e4d4af1a4a0d325197bf",
+      "expected_bytes": 116995675,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776923479,
+        "name": "mimit_anagrafica_2020_Q4.tar.gz",
+        "bytes": 116995675,
+        "sha256": "9a9619ba65b4ab870878f58555b53fb73b4c5d73f383e4d4af1a4a0d325197bf",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2020",
+      "name": "mimit_prezzi_2020_Q4.tar.gz",
+      "expected_sha256": "b4233235a1561af239fc408e06bd24f67c18e1433e2d821da89d5fc67c6bdf25",
+      "expected_bytes": 67298760,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2020",
+        "release_id": 453992529,
+        "asset_id": 776926790,
+        "name": "mimit_prezzi_2020_Q4.tar.gz",
+        "bytes": 67298760,
+        "sha256": "b4233235a1561af239fc408e06bd24f67c18e1433e2d821da89d5fc67c6bdf25",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_anagrafica_2021_Q1.tar.gz",
+      "expected_sha256": "d11ba792b4a6d472b5a73ceb464270d377caf40f0008eb946ac6c8099faae2ef",
+      "expected_bytes": 111526999,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776929145,
+        "name": "mimit_anagrafica_2021_Q1.tar.gz",
+        "bytes": 111526999,
+        "sha256": "d11ba792b4a6d472b5a73ceb464270d377caf40f0008eb946ac6c8099faae2ef",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_prezzi_2021_Q1.tar.gz",
+      "expected_sha256": "8c9c875996ec58a8d3a0dc71bccb2af84b51e0ef31f85ce2c20d27f0c25ebc49",
+      "expected_bytes": 60250757,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776932361,
+        "name": "mimit_prezzi_2021_Q1.tar.gz",
+        "bytes": 60250757,
+        "sha256": "8c9c875996ec58a8d3a0dc71bccb2af84b51e0ef31f85ce2c20d27f0c25ebc49",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_anagrafica_2021_Q2.tar.gz",
+      "expected_sha256": "7e95d129bebdb86ebcdda8aef697a0bd006174ee02e57be06406c3d6328ef2c8",
+      "expected_bytes": 105310901,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776933983,
+        "name": "mimit_anagrafica_2021_Q2.tar.gz",
+        "bytes": 105310901,
+        "sha256": "7e95d129bebdb86ebcdda8aef697a0bd006174ee02e57be06406c3d6328ef2c8",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_prezzi_2021_Q2.tar.gz",
+      "expected_sha256": "7fa2504d112cee115509346fc1d4a6730f23d1b4564487026bc5a47204b75080",
+      "expected_bytes": 52750401,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776936801,
+        "name": "mimit_prezzi_2021_Q2.tar.gz",
+        "bytes": 52750401,
+        "sha256": "7fa2504d112cee115509346fc1d4a6730f23d1b4564487026bc5a47204b75080",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_anagrafica_2021_Q3.tar.gz",
+      "expected_sha256": "96a0217a982f2660c5aefc9b4d5e56b50f4ec2a388db5238271c24e723b06f75",
+      "expected_bytes": 107660259,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776938015,
+        "name": "mimit_anagrafica_2021_Q3.tar.gz",
+        "bytes": 107660259,
+        "sha256": "96a0217a982f2660c5aefc9b4d5e56b50f4ec2a388db5238271c24e723b06f75",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_prezzi_2021_Q3.tar.gz",
+      "expected_sha256": "04e63aa56e9173b8ae5bb1d017a2c0511bd0e0b1a0717f389749f4a6c06a8ea7",
+      "expected_bytes": 61304172,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776941080,
+        "name": "mimit_prezzi_2021_Q3.tar.gz",
+        "bytes": 61304172,
+        "sha256": "04e63aa56e9173b8ae5bb1d017a2c0511bd0e0b1a0717f389749f4a6c06a8ea7",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_anagrafica_2021_Q4.tar.gz",
+      "expected_sha256": "e2e747b0376dc24d2a6f5aafc2f69e6c81c81492692bb405f679adbce417e564",
+      "expected_bytes": 109015473,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776942771,
+        "name": "mimit_anagrafica_2021_Q4.tar.gz",
+        "bytes": 109015473,
+        "sha256": "e2e747b0376dc24d2a6f5aafc2f69e6c81c81492692bb405f679adbce417e564",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2021",
+      "name": "mimit_prezzi_2021_Q4.tar.gz",
+      "expected_sha256": "72e00befad77b331ac641124aa366c66a03bf61b262d80d91aaf321813946663",
+      "expected_bytes": 61292833,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2021",
+        "release_id": 453997193,
+        "asset_id": 776945753,
+        "name": "mimit_prezzi_2021_Q4.tar.gz",
+        "bytes": 61292833,
+        "sha256": "72e00befad77b331ac641124aa366c66a03bf61b262d80d91aaf321813946663",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_anagrafica_2022_Q1.tar.gz",
+      "expected_sha256": "77675b28e79497549393250412b9aa8bc3d1bfe47ce84c6578c7b456aab49303",
+      "expected_bytes": 104565969,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776954551,
+        "name": "mimit_anagrafica_2022_Q1.tar.gz",
+        "bytes": 104565969,
+        "sha256": "77675b28e79497549393250412b9aa8bc3d1bfe47ce84c6578c7b456aab49303",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_prezzi_2022_Q1.tar.gz",
+      "expected_sha256": "e49017e61a5d99f80c69c6c606c5faf84ea9c9c4ab84518396e3e0b300cfc51d",
+      "expected_bytes": 55982193,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776957822,
+        "name": "mimit_prezzi_2022_Q1.tar.gz",
+        "bytes": 55982193,
+        "sha256": "e49017e61a5d99f80c69c6c606c5faf84ea9c9c4ab84518396e3e0b300cfc51d",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_anagrafica_2022_Q2.tar.gz",
+      "expected_sha256": "f1c7f48c671d4f052a486bec310cd213dbcf347cb62cd4f9805746a7f1142911",
+      "expected_bytes": 104886120,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776959430,
+        "name": "mimit_anagrafica_2022_Q2.tar.gz",
+        "bytes": 104886120,
+        "sha256": "f1c7f48c671d4f052a486bec310cd213dbcf347cb62cd4f9805746a7f1142911",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_prezzi_2022_Q2.tar.gz",
+      "expected_sha256": "1cb810fbd769ce0720273d4c1d9804a04b46c20b5d373c3991d054485eeaa5e3",
+      "expected_bytes": 55492137,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776962307,
+        "name": "mimit_prezzi_2022_Q2.tar.gz",
+        "bytes": 55492137,
+        "sha256": "1cb810fbd769ce0720273d4c1d9804a04b46c20b5d373c3991d054485eeaa5e3",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_anagrafica_2022_Q3.tar.gz",
+      "expected_sha256": "930e7c920792d3c71f1dba11dddf46aaa26bc0657109f5f12ed356ae3b59569f",
+      "expected_bytes": 107719851,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776963793,
+        "name": "mimit_anagrafica_2022_Q3.tar.gz",
+        "bytes": 107719851,
+        "sha256": "930e7c920792d3c71f1dba11dddf46aaa26bc0657109f5f12ed356ae3b59569f",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_prezzi_2022_Q3.tar.gz",
+      "expected_sha256": "34d74762968b39e9ede7f6aef0d7ca64532c91e7abf18fc3ab154a7c8224dbb6",
+      "expected_bytes": 51688374,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776966511,
+        "name": "mimit_prezzi_2022_Q3.tar.gz",
+        "bytes": 51688374,
+        "sha256": "34d74762968b39e9ede7f6aef0d7ca64532c91e7abf18fc3ab154a7c8224dbb6",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_anagrafica_2022_Q4.tar.gz",
+      "expected_sha256": "4a9dcc403b2511315155386a9d2674285d9755e55176228e1a8791021f7e352b",
+      "expected_bytes": 106922984,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776967801,
+        "name": "mimit_anagrafica_2022_Q4.tar.gz",
+        "bytes": 106922984,
+        "sha256": "4a9dcc403b2511315155386a9d2674285d9755e55176228e1a8791021f7e352b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2022",
+      "name": "mimit_prezzi_2022_Q4.tar.gz",
+      "expected_sha256": "d11a11003a3f63ae85f8794672eb12365122f34ed293cd978b7f6347425cb2c1",
+      "expected_bytes": 49698969,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2022",
+        "release_id": 454003528,
+        "asset_id": 776970111,
+        "name": "mimit_prezzi_2022_Q4.tar.gz",
+        "bytes": 49698969,
+        "sha256": "d11a11003a3f63ae85f8794672eb12365122f34ed293cd978b7f6347425cb2c1",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_anagrafica_2023_Q1.tar.gz",
+      "expected_sha256": "b1aae786c3ded855fb217bfe5b75cbe38e2bb641f06bd24773a1ded3863fd3cc",
+      "expected_bytes": 105427087,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776971406,
+        "name": "mimit_anagrafica_2023_Q1.tar.gz",
+        "bytes": 105427087,
+        "sha256": "b1aae786c3ded855fb217bfe5b75cbe38e2bb641f06bd24773a1ded3863fd3cc",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_prezzi_2023_Q1.tar.gz",
+      "expected_sha256": "a8cace7099eb4f2edbe8bf9bc9a1dbc51009a85eeee85bcc2318bb584b3fb75b",
+      "expected_bytes": 48992765,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776974201,
+        "name": "mimit_prezzi_2023_Q1.tar.gz",
+        "bytes": 48992765,
+        "sha256": "a8cace7099eb4f2edbe8bf9bc9a1dbc51009a85eeee85bcc2318bb584b3fb75b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_anagrafica_2023_Q2.tar.gz",
+      "expected_sha256": "560b48a4cfc2c27aa6b54c5c67e96add38ba30bf4195d747422d031a62d97b65",
+      "expected_bytes": 108186044,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776975326,
+        "name": "mimit_anagrafica_2023_Q2.tar.gz",
+        "bytes": 108186044,
+        "sha256": "560b48a4cfc2c27aa6b54c5c67e96add38ba30bf4195d747422d031a62d97b65",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_prezzi_2023_Q2.tar.gz",
+      "expected_sha256": "c8938f2b280c57cc903df34b7b4206329068712889d5e9235785925136093255",
+      "expected_bytes": 49185617,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776978143,
+        "name": "mimit_prezzi_2023_Q2.tar.gz",
+        "bytes": 49185617,
+        "sha256": "c8938f2b280c57cc903df34b7b4206329068712889d5e9235785925136093255",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_anagrafica_2023_Q3.tar.gz",
+      "expected_sha256": "de6893f4a4d85360ccbe55a616214593aa0270fc2adaf8de058e06ac1d2bef23",
+      "expected_bytes": 110452750,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776979309,
+        "name": "mimit_anagrafica_2023_Q3.tar.gz",
+        "bytes": 110452750,
+        "sha256": "de6893f4a4d85360ccbe55a616214593aa0270fc2adaf8de058e06ac1d2bef23",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_prezzi_2023_Q3.tar.gz",
+      "expected_sha256": "b1b719db8d8070a1b98793a6578d8caeb29616c8edddc4a637680828df48d2b0",
+      "expected_bytes": 49440287,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776981778,
+        "name": "mimit_prezzi_2023_Q3.tar.gz",
+        "bytes": 49440287,
+        "sha256": "b1b719db8d8070a1b98793a6578d8caeb29616c8edddc4a637680828df48d2b0",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_anagrafica_2023_Q4.tar.gz",
+      "expected_sha256": "7acf42caf116f52a4be8a050438ceecad45e52ff7028c2bad1519715fd65f9dd",
+      "expected_bytes": 110569782,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776983175,
+        "name": "mimit_anagrafica_2023_Q4.tar.gz",
+        "bytes": 110569782,
+        "sha256": "7acf42caf116f52a4be8a050438ceecad45e52ff7028c2bad1519715fd65f9dd",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2023",
+      "name": "mimit_prezzi_2023_Q4.tar.gz",
+      "expected_sha256": "8010d1274bc2a3ced9f0fb7c0888c23c338e2a680b8fba3aec26524f26a14369",
+      "expected_bytes": 49106774,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2023",
+        "release_id": 454007682,
+        "asset_id": 776986182,
+        "name": "mimit_prezzi_2023_Q4.tar.gz",
+        "bytes": 49106774,
+        "sha256": "8010d1274bc2a3ced9f0fb7c0888c23c338e2a680b8fba3aec26524f26a14369",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_anagrafica_2024_Q1.tar.gz",
+      "expected_sha256": "ec95eadad8b21a53d59ed303fec0fc42168fcb575c7e87cdcd4b2fa93690947b",
+      "expected_bytes": 109859991,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 776988142,
+        "name": "mimit_anagrafica_2024_Q1.tar.gz",
+        "bytes": 109859991,
+        "sha256": "ec95eadad8b21a53d59ed303fec0fc42168fcb575c7e87cdcd4b2fa93690947b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_prezzi_2024_Q1.tar.gz",
+      "expected_sha256": "782715dedc10cbcf675825fc83008ca4abb01d89cafebb906a3fa57546bf7458",
+      "expected_bytes": 48505529,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 776991782,
+        "name": "mimit_prezzi_2024_Q1.tar.gz",
+        "bytes": 48505529,
+        "sha256": "782715dedc10cbcf675825fc83008ca4abb01d89cafebb906a3fa57546bf7458",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_anagrafica_2024_Q2.tar.gz",
+      "expected_sha256": "7ad5adebccbc56aded0c4a574a3fda509deab4dd9bd63b3398249070bc429eff",
+      "expected_bytes": 110730782,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 776993264,
+        "name": "mimit_anagrafica_2024_Q2.tar.gz",
+        "bytes": 110730782,
+        "sha256": "7ad5adebccbc56aded0c4a574a3fda509deab4dd9bd63b3398249070bc429eff",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_prezzi_2024_Q2.tar.gz",
+      "expected_sha256": "09ac534c45a8aefcd11bd86fb606fd6264df21b363eab83b918ed88d7aba11fa",
+      "expected_bytes": 48738828,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 776996236,
+        "name": "mimit_prezzi_2024_Q2.tar.gz",
+        "bytes": 48738828,
+        "sha256": "09ac534c45a8aefcd11bd86fb606fd6264df21b363eab83b918ed88d7aba11fa",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_anagrafica_2024_Q3.tar.gz",
+      "expected_sha256": "ca03abc4ef4704266e9514a9b1861760db5591be24c1519eecf3e8b539052f84",
+      "expected_bytes": 112628699,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 776997472,
+        "name": "mimit_anagrafica_2024_Q3.tar.gz",
+        "bytes": 112628699,
+        "sha256": "ca03abc4ef4704266e9514a9b1861760db5591be24c1519eecf3e8b539052f84",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_prezzi_2024_Q3.tar.gz",
+      "expected_sha256": "6418dc1b89074e1ebbec1b95f02dd78f8fa365e0f45887b2b573ef5617f4a0a6",
+      "expected_bytes": 49312402,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 777000733,
+        "name": "mimit_prezzi_2024_Q3.tar.gz",
+        "bytes": 49312402,
+        "sha256": "6418dc1b89074e1ebbec1b95f02dd78f8fa365e0f45887b2b573ef5617f4a0a6",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_anagrafica_2024_Q4.tar.gz",
+      "expected_sha256": "aa3d225644a0a259ca526fd730bbd8a95f818498bf702c2b0a7b9977c3e697d8",
+      "expected_bytes": 113468754,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 777002388,
+        "name": "mimit_anagrafica_2024_Q4.tar.gz",
+        "bytes": 113468754,
+        "sha256": "aa3d225644a0a259ca526fd730bbd8a95f818498bf702c2b0a7b9977c3e697d8",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2024",
+      "name": "mimit_prezzi_2024_Q4.tar.gz",
+      "expected_sha256": "92874cf53c3cd978f06075546d69fb6418408bc713a8e3f353870816b63fe3ad",
+      "expected_bytes": 48773602,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2024",
+        "release_id": 454011577,
+        "asset_id": 777005695,
+        "name": "mimit_prezzi_2024_Q4.tar.gz",
+        "bytes": 48773602,
+        "sha256": "92874cf53c3cd978f06075546d69fb6418408bc713a8e3f353870816b63fe3ad",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_anagrafica_2025_Q1.tar.gz",
+      "expected_sha256": "53f7ef6976f0d9ef1d2cf0b7de99ece8d695795200c8e56ea5984ea0783ecf08",
+      "expected_bytes": 111623752,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777007170,
+        "name": "mimit_anagrafica_2025_Q1.tar.gz",
+        "bytes": 111623752,
+        "sha256": "53f7ef6976f0d9ef1d2cf0b7de99ece8d695795200c8e56ea5984ea0783ecf08",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_prezzi_2025_Q1.tar.gz",
+      "expected_sha256": "b32a75105f1af6d3f7cb9b4ae76e557cb2cc63a0b319b9ecb803d50d0c5a1663",
+      "expected_bytes": 47296353,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777009814,
+        "name": "mimit_prezzi_2025_Q1.tar.gz",
+        "bytes": 47296353,
+        "sha256": "b32a75105f1af6d3f7cb9b4ae76e557cb2cc63a0b319b9ecb803d50d0c5a1663",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_anagrafica_2025_Q2.tar.gz",
+      "expected_sha256": "525a9f3f2680190e7a6055837f993821bf224ba48ea1335cf9619590451157e3",
+      "expected_bytes": 113447193,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777011237,
+        "name": "mimit_anagrafica_2025_Q2.tar.gz",
+        "bytes": 113447193,
+        "sha256": "525a9f3f2680190e7a6055837f993821bf224ba48ea1335cf9619590451157e3",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_prezzi_2025_Q2.tar.gz",
+      "expected_sha256": "08823f71c51ca912476cf7fdc63300399b619ba5059515e1226fae2051e17695",
+      "expected_bytes": 48157051,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777015140,
+        "name": "mimit_prezzi_2025_Q2.tar.gz",
+        "bytes": 48157051,
+        "sha256": "08823f71c51ca912476cf7fdc63300399b619ba5059515e1226fae2051e17695",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_anagrafica_2025_Q3.tar.gz",
+      "expected_sha256": "cece59637ca0a139d6c4ca8a9baab38cb00f89637bacd77142d51c8f409e758b",
+      "expected_bytes": 115436788,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777016917,
+        "name": "mimit_anagrafica_2025_Q3.tar.gz",
+        "bytes": 115436788,
+        "sha256": "cece59637ca0a139d6c4ca8a9baab38cb00f89637bacd77142d51c8f409e758b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_prezzi_2025_Q3.tar.gz",
+      "expected_sha256": "740fe21c3d272206f6cdb2150c8ac1e62ace4a0d979007a164cb99492d319729",
+      "expected_bytes": 48832350,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777020063,
+        "name": "mimit_prezzi_2025_Q3.tar.gz",
+        "bytes": 48832350,
+        "sha256": "740fe21c3d272206f6cdb2150c8ac1e62ace4a0d979007a164cb99492d319729",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_anagrafica_2025_Q4.tar.gz",
+      "expected_sha256": "46695b11ba84db3e3e4657fa5bc0d1f3bbf698bb2631d97646b0c186cded4544",
+      "expected_bytes": 116096358,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777021581,
+        "name": "mimit_anagrafica_2025_Q4.tar.gz",
+        "bytes": 116096358,
+        "sha256": "46695b11ba84db3e3e4657fa5bc0d1f3bbf698bb2631d97646b0c186cded4544",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2025",
+      "name": "mimit_prezzi_2025_Q4.tar.gz",
+      "expected_sha256": "c0a114996e94b349ac86df22f31b92c9794032ae6e6aac97e7a5eebc76e21f45",
+      "expected_bytes": 48803955,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2025",
+        "release_id": 454015839,
+        "asset_id": 777024961,
+        "name": "mimit_prezzi_2025_Q4.tar.gz",
+        "bytes": 48803955,
+        "sha256": "c0a114996e94b349ac86df22f31b92c9794032ae6e6aac97e7a5eebc76e21f45",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2026",
+      "name": "mimit_anagrafica_2026_Q1.tar.gz",
+      "expected_sha256": "74ce4a7d7e46eddf4d36cb37ce374a2c19c9a47271219e38aee6a0a53001233f",
+      "expected_bytes": 111864236,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2026",
+        "release_id": 454019790,
+        "asset_id": 777026655,
+        "name": "mimit_anagrafica_2026_Q1.tar.gz",
+        "bytes": 111864236,
+        "sha256": "74ce4a7d7e46eddf4d36cb37ce374a2c19c9a47271219e38aee6a0a53001233f",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2026",
+      "name": "mimit_prezzi_2026_Q1.tar.gz",
+      "expected_sha256": "6be3c660290018ad24509a5a913c8c9e17a26f5e3aaf94af26ecbba8866c26b8",
+      "expected_bytes": 48463462,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2026",
+        "release_id": 454019790,
+        "asset_id": 777029523,
+        "name": "mimit_prezzi_2026_Q1.tar.gz",
+        "bytes": 48463462,
+        "sha256": "6be3c660290018ad24509a5a913c8c9e17a26f5e3aaf94af26ecbba8866c26b8",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2026",
+      "name": "mimit_anagrafica_2026_Q2.tar.gz",
+      "expected_sha256": "f2842ee833931ff09039a36e61c62d75409fe98043aec6335fe3b31e22862377",
+      "expected_bytes": 110994430,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2026",
+        "release_id": 454019790,
+        "asset_id": 777030829,
+        "name": "mimit_anagrafica_2026_Q2.tar.gz",
+        "bytes": 110994430,
+        "sha256": "f2842ee833931ff09039a36e61c62d75409fe98043aec6335fe3b31e22862377",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2026",
+      "name": "mimit_prezzi_2026_Q2.tar.gz",
+      "expected_sha256": "0e7dea9a4247a666f584cb5118d81dbd936382dde4a53cfd20f0e9097a8442b4",
+      "expected_bytes": 51132540,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2026",
+        "release_id": 454019790,
+        "asset_id": 777033655,
+        "name": "mimit_prezzi_2026_Q2.tar.gz",
+        "bytes": 51132540,
+        "sha256": "0e7dea9a4247a666f584cb5118d81dbd936382dde4a53cfd20f0e9097a8442b4",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2026",
+      "name": "mimit_anagrafica_2026_Q3.tar.gz",
+      "expected_sha256": "41f4c0d9c3b89cba3c6534f1d688c1bf1db3988425630d92c44b1d0365fe351f",
+      "expected_bytes": 111386435,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2026",
+        "release_id": 454019790,
+        "asset_id": 777034969,
+        "name": "mimit_anagrafica_2026_Q3.tar.gz",
+        "bytes": 111386435,
+        "sha256": "41f4c0d9c3b89cba3c6534f1d688c1bf1db3988425630d92c44b1d0365fe351f",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "manifest_git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a",
+      "tag": "mimit-archivi-2026",
+      "name": "mimit_prezzi_2026_Q3.tar.gz",
+      "expected_sha256": "6ec064ec4fe74f2381345df9762aaa5004422fb9871a30dc95c4d411077967a2",
+      "expected_bytes": 51564119,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "mimit-archivi-2026",
+        "release_id": 454019790,
+        "asset_id": 777038251,
+        "name": "mimit_prezzi_2026_Q3.tar.gz",
+        "bytes": 51564119,
+        "sha256": "6ec064ec4fe74f2381345df9762aaa5004422fb9871a30dc95c4d411077967a2",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/events-and-news/official-press/manifest/github_release_assets.json",
+      "manifest_git_blob": "fe583dda979a2283ec100866dd7fa3dc9bca3360",
+      "tag": "official-press-raw-20261204",
+      "name": "official-press_raw_20261204T144645Z.tar.gz",
+      "expected_sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
+      "expected_bytes": 537,
+      "expected_asset_id": 833831047,
+      "actual": {
+        "tag": "official-press-raw-20261204",
+        "release_id": 469677926,
+        "asset_id": 833831047,
+        "name": "official-press_raw_20261204T144645Z.tar.gz",
+        "bytes": 537,
+        "sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/events-and-news/official-press/manifest/github_release_assets.json",
+      "manifest_git_blob": "fe583dda979a2283ec100866dd7fa3dc9bca3360",
+      "tag": "official-press-raw-20261204",
+      "name": "official-press_raw_20261204T144724Z.tar.gz",
+      "expected_sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
+      "expected_bytes": 16437002,
+      "expected_asset_id": 833831024,
+      "actual": {
+        "tag": "official-press-raw-20261204",
+        "release_id": 469677926,
+        "asset_id": 833831024,
+        "name": "official-press_raw_20261204T144724Z.tar.gz",
+        "bytes": 16437002,
+        "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/events-and-news/official-press/manifest/github_release_assets.json",
+      "manifest_git_blob": "fe583dda979a2283ec100866dd7fa3dc9bca3360",
+      "tag": "official-press-raw-20261204",
+      "name": "official-press_raw_20261204T152704Z.tar.gz",
+      "expected_sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
+      "expected_bytes": 27326734,
+      "expected_asset_id": 833831022,
+      "actual": {
+        "tag": "official-press-raw-20261204",
+        "release_id": 469677926,
+        "asset_id": 833831022,
+        "name": "official-press_raw_20261204T152704Z.tar.gz",
+        "bytes": 27326734,
+        "sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/events-and-news/official-press/manifest/github_release_assets.json",
+      "manifest_git_blob": "fe583dda979a2283ec100866dd7fa3dc9bca3360",
+      "tag": "official-press-raw-20261204",
+      "name": "official-press_raw_20261204T192141Z.tar.gz",
+      "expected_sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
+      "expected_bytes": 25344725,
+      "expected_asset_id": 833831021,
+      "actual": {
+        "tag": "official-press-raw-20261204",
+        "release_id": 469677926,
+        "asset_id": 833831021,
+        "name": "official-press_raw_20261204T192141Z.tar.gz",
+        "bytes": 25344725,
+        "sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "manifest_git_blob": "9d991db31c7956efe486e306241225f2e035054a",
+      "tag": "cat4-mase-r4-primary-20261203",
+      "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+      "expected_sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+      "expected_bytes": 25393732,
+      "expected_asset_id": 831237067,
+      "actual": {
+        "tag": "cat4-mase-r4-primary-20261203",
+        "release_id": 468881661,
+        "asset_id": 831237067,
+        "name": "WDS_MASE_SISEN_ORIGINALS_R4.zip",
+        "bytes": 25393732,
+        "sha256": "592180ed57d29d61080f99513378ebb86c2eba46b6844152db8395520bfb5059",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "manifest_git_blob": "9d991db31c7956efe486e306241225f2e035054a",
+      "tag": "cat4-mase-r4-primary-20261203",
+      "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+      "expected_sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+      "expected_bytes": 132426525,
+      "expected_asset_id": 831237851,
+      "actual": {
+        "tag": "cat4-mase-r4-primary-20261203",
+        "release_id": 468881661,
+        "asset_id": 831237851,
+        "name": "WDS_MASE_PRIMARY_CANDIDATE_R4.zip",
+        "bytes": 132426525,
+        "sha256": "ee0ff0e7a109b1c9b71f9de84146fcc0dd39478a90b85f227ca07b0ee571a996",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "manifest_git_blob": "9d991db31c7956efe486e306241225f2e035054a",
+      "tag": "cat4-mase-r8-delta-20261204",
+      "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+      "expected_sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+      "expected_bytes": 469005,
+      "expected_asset_id": 831824460,
+      "actual": {
+        "tag": "cat4-mase-r8-delta-20261204",
+        "release_id": 469058250,
+        "asset_id": 831824460,
+        "name": "WDS_CAT4_MASE_R7_GAPS_20261204-113740_EVIDENCE.zip",
+        "bytes": 469005,
+        "sha256": "abc0e4b2b5c6f1e7b984385ab1c8d5b0373e899042f99540c4e6ac60efbb7b3d",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/fuel-consumption/processed/r9_sql_evidence/publication.json",
+      "manifest_git_blob": "9d991db31c7956efe486e306241225f2e035054a",
+      "tag": "cat4-mase-r8-delta-20261204",
+      "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+      "expected_sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a",
+      "expected_bytes": 4182744,
+      "expected_asset_id": 831824599,
+      "actual": {
+        "tag": "cat4-mase-r8-delta-20261204",
+        "release_id": 469058250,
+        "asset_id": 831824599,
+        "name": "WDS_MASE_ISTAT_COMPARISON_R9.zip",
+        "bytes": 4182744,
+        "sha256": "2f179b82289006848b0c47812dc52b4c8673d6cbad663695e1386f3c5983994a",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/economic-controls/publication_s03.json",
+      "manifest_git_blob": "b01b0d5a63e3691f3601a5ce643c965b2f98eee0",
+      "tag": "cat4-istat-controls-s03-20261205",
+      "name": "WDS_CAT4_ISTAT_CONTROLS_20261204-210312_EVIDENCE.zip",
+      "expected_sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+      "expected_bytes": 38172796,
+      "expected_asset_id": 837055063,
+      "actual": {
+        "tag": "cat4-istat-controls-s03-20261205",
+        "release_id": 470401749,
+        "asset_id": 837055063,
+        "name": "WDS_CAT4_ISTAT_CONTROLS_20261204-210312_EVIDENCE.zip",
+        "bytes": 38172796,
+        "sha256": "66f1dc57fd9988c90fd2c2f34ff7da42a4429ca245223ae4452f8f90815f0b47",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/economic-controls/publication_s03.json",
+      "manifest_git_blob": "b01b0d5a63e3691f3601a5ce643c965b2f98eee0",
+      "tag": "cat4-istat-controls-s03-20261205",
+      "name": "WDS_CAT4_ISTAT_EMPLOYMENT_R3_20261205-150811_EVIDENCE.zip",
+      "expected_sha256": "8c7dc01c3ab51149c9fcff9ecd614ec3a845cf4eea9d0b4c43d111f60736fb74",
+      "expected_bytes": 1984285,
+      "expected_asset_id": 837057899,
+      "actual": {
+        "tag": "cat4-istat-controls-s03-20261205",
+        "release_id": 470401749,
+        "asset_id": 837057899,
+        "name": "WDS_CAT4_ISTAT_EMPLOYMENT_R3_20261205-150811_EVIDENCE.zip",
+        "bytes": 1984285,
+        "sha256": "8c7dc01c3ab51149c9fcff9ecd614ec3a845cf4eea9d0b4c43d111f60736fb74",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/eurostat_macro_publication.json",
+      "manifest_git_blob": "2803a45152a83cb758291b77d5e2f71bb5a0c5e6",
+      "tag": "cat4-eurostat-macro-s03-20261205",
+      "name": "WDS_CAT4_EUROSTAT_MACRO_20261205-160358_EVIDENCE.zip",
+      "expected_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1",
+      "expected_bytes": 74878857,
+      "expected_asset_id": 837489279,
+      "actual": {
+        "tag": "cat4-eurostat-macro-s03-20261205",
+        "release_id": 470496204,
+        "asset_id": 837489279,
+        "name": "WDS_CAT4_EUROSTAT_MACRO_20261205-160358_EVIDENCE.zip",
+        "bytes": 74878857,
+        "sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/open_publication_20261207.json",
+      "manifest_git_blob": "6a72d814f933720198163ca6a605804a58472cdf",
+      "tag": "cat4-open-statistical-inputs-20261207",
+      "name": "WDS_CAT4_OPEN_RAW.zip",
+      "expected_sha256": "bbd499405c70428811dc1f4ec72836d6c64cc1e721d5f231f59a164f06fbbad0",
+      "expected_bytes": 1049005528,
+      "expected_asset_id": 844630733,
+      "actual": {
+        "tag": "cat4-open-statistical-inputs-20261207",
+        "release_id": 472002637,
+        "asset_id": 844630733,
+        "name": "WDS_CAT4_OPEN_RAW.zip",
+        "bytes": 1049005528,
+        "sha256": "bbd499405c70428811dc1f4ec72836d6c64cc1e721d5f231f59a164f06fbbad0",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/open_publication_20261207.json",
+      "manifest_git_blob": "6a72d814f933720198163ca6a605804a58472cdf",
+      "tag": "cat4-open-statistical-inputs-20261207",
+      "name": "WDS_CAT4_OPEN_STRUCTURED.zip",
+      "expected_sha256": "56501a0bfe98ab01dda8e5d35c509b9369868d0063aae6c82e50a228ee7933c3",
+      "expected_bytes": 128603602,
+      "expected_asset_id": 844683575,
+      "actual": {
+        "tag": "cat4-open-statistical-inputs-20261207",
+        "release_id": 472002637,
+        "asset_id": 844683575,
+        "name": "WDS_CAT4_OPEN_STRUCTURED.zip",
+        "bytes": 128603602,
+        "sha256": "56501a0bfe98ab01dda8e5d35c509b9369868d0063aae6c82e50a228ee7933c3",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/road_publication_20261207.json",
+      "manifest_git_blob": "14498203cce6444d3dfdf96babe98d5552462b5a",
+      "tag": "cat4-selected-road-inputs-20261207",
+      "name": "WDS_CAT4_ROAD_RAW.zip",
+      "expected_sha256": "c26fa743e4bcf1d22b04c8c66c52b2307b7b9113904810541faf8df7e0ec8410",
+      "expected_bytes": 58853838,
+      "expected_asset_id": 844837821,
+      "actual": {
+        "tag": "cat4-selected-road-inputs-20261207",
+        "release_id": 472064725,
+        "asset_id": 844837821,
+        "name": "WDS_CAT4_ROAD_RAW.zip",
+        "bytes": 58853838,
+        "sha256": "c26fa743e4bcf1d22b04c8c66c52b2307b7b9113904810541faf8df7e0ec8410",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/road_publication_20261207.json",
+      "manifest_git_blob": "14498203cce6444d3dfdf96babe98d5552462b5a",
+      "tag": "cat4-selected-road-inputs-20261207",
+      "name": "WDS_CAT4_ROAD_STRUCTURED.zip",
+      "expected_sha256": "1e8c776a2eb9a6ed888ded819cca2af6806f432d861f4457fe250e3326d07621",
+      "expected_bytes": 98765,
+      "expected_asset_id": 844840881,
+      "actual": {
+        "tag": "cat4-selected-road-inputs-20261207",
+        "release_id": 472064725,
+        "asset_id": 844840881,
+        "name": "WDS_CAT4_ROAD_STRUCTURED.zip",
+        "bytes": 98765,
+        "sha256": "1e8c776a2eb9a6ed888ded819cca2af6806f432d861f4457fe250e3326d07621",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/material_final_publication_20261208.json",
+      "manifest_git_blob": "a444f880ba41db1cf4fc6374b4aab33af3d06774",
+      "tag": "cat4-final-material-20261208",
+      "name": "WDS_CAT4_FINAL_MATERIAL_RAW.zip",
+      "expected_sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a",
+      "expected_bytes": 56292237,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "cat4-final-material-20261208",
+        "release_id": 474007615,
+        "asset_id": 851258373,
+        "name": "WDS_CAT4_FINAL_MATERIAL_RAW.zip",
+        "bytes": 56292237,
+        "sha256": "06cc4c78ea26f3a3c834b20e939723a5f9e30c05776f08ba3b6f6c42792d8f8a",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/socioeconomic-demand/material_final_publication_20261208.json",
+      "manifest_git_blob": "a444f880ba41db1cf4fc6374b4aab33af3d06774",
+      "tag": "cat4-final-material-20261208",
+      "name": "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip",
+      "expected_sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f",
+      "expected_bytes": 2711909,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "cat4-final-material-20261208",
+        "release_id": 474007615,
+        "asset_id": 851261653,
+        "name": "WDS_CAT4_FINAL_MATERIAL_STRUCTURED.zip",
+        "bytes": 2711909,
+        "sha256": "6046d11f8a955757fca79e779d54fc3fa05b3e43a1d341ef8481229dadd51d2f",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/gap-audit/mileage_publication_20261208.json",
+      "manifest_git_blob": "00d39b9da59ab5a624e65e145181db4ac4827b2c",
+      "tag": "m2-istat-mileage-20261208",
+      "name": "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+      "expected_sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55",
+      "expected_bytes": 13407882,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "m2-istat-mileage-20261208",
+        "release_id": 474212521,
+        "asset_id": 851900445,
+        "name": "WDS_M2_ISTAT_MILEAGE_RAW.zip",
+        "bytes": 13407882,
+        "sha256": "8f901dabf6cab2359fbe33f232c7bf56289b66910672e752668f1152980e3a55",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/gap-audit/mileage_publication_20261208.json",
+      "manifest_git_blob": "00d39b9da59ab5a624e65e145181db4ac4827b2c",
+      "tag": "m2-istat-mileage-20261208",
+      "name": "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip",
+      "expected_sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013",
+      "expected_bytes": 5817779,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "m2-istat-mileage-20261208",
+        "release_id": 474212521,
+        "asset_id": 851901432,
+        "name": "WDS_M2_ISTAT_MILEAGE_STRUCTURED.zip",
+        "bytes": 5817779,
+        "sha256": "c6ceb119281e85d2cdbfba72522864fd20f7f7f6d66191137ed3bab3beb30013",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/gap-recovery/final_20261202/release_manifest.json",
+      "manifest_git_blob": "7be90df676cd096f09ba8205389b8c4c1ec4cdad",
+      "tag": "electric-mobility-final-three-20261202",
+      "name": "WDS_C3_FINAL_ACQUISITION_20261202-220303.zip",
+      "expected_sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0",
+      "expected_bytes": 20559998,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "electric-mobility-final-three-20261202",
+        "release_id": 467412838,
+        "asset_id": 826165218,
+        "name": "WDS_C3_FINAL_ACQUISITION_20261202-220303.zip",
+        "bytes": 20559998,
+        "sha256": "764c4235446d0f4b37d2848957a0e475df4a1f60d9629dd5a764aa7c8c5253a0",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/gap-recovery/final_20261202/release_manifest.json",
+      "manifest_git_blob": "7be90df676cd096f09ba8205389b8c4c1ec4cdad",
+      "tag": "electric-mobility-final-three-20261202",
+      "name": "WDS_C3_FINAL_NORMALIZED_20261202.zip",
+      "expected_sha256": "4ac584deba6b4deb0d2bd1d4b087b9e13386c6eb92ab1833db5dab5acf3ab438",
+      "expected_bytes": 1836833,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "electric-mobility-final-three-20261202",
+        "release_id": 467412838,
+        "asset_id": 826165215,
+        "name": "WDS_C3_FINAL_NORMALIZED_20261202.zip",
+        "bytes": 1836833,
+        "sha256": "4ac584deba6b4deb0d2bd1d4b087b9e13386c6eb92ab1833db5dab5acf3ab438",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/regional_20261202/release_manifest.json",
+      "manifest_git_blob": "291054ab2aca63af85596dff09767abcc274dbca",
+      "tag": "eurostat-charging-regional-20261202",
+      "name": "WDS_EUROSTAT_CHARGING_POST_S09_20261202-182006.zip",
+      "expected_sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+      "expected_bytes": 1571898,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "eurostat-charging-regional-20261202",
+        "release_id": 466667625,
+        "asset_id": 823352975,
+        "name": "WDS_EUROSTAT_CHARGING_POST_S09_20261202-182006.zip",
+        "bytes": 1571898,
+        "sha256": "0efe53691c5d45652e3c4b3b00eb3b85b081362b6e83275631186f0b03a16964",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/eurostat-charging/gap-recovery/regional_20261202/release_manifest.json",
+      "manifest_git_blob": "291054ab2aca63af85596dff09767abcc274dbca",
+      "tag": "eurostat-charging-regional-20261202",
+      "name": "WDS_EUROSTAT_REGIONAL_NORMALIZED_20261202.zip",
+      "expected_sha256": "6a705f5e93b04a88334dc06e6813f58b68beed30c9cf86aa2896b07ebf3e4669",
+      "expected_bytes": 4771030,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "eurostat-charging-regional-20261202",
+        "release_id": 466667625,
+        "asset_id": 823352976,
+        "name": "WDS_EUROSTAT_REGIONAL_NORMALIZED_20261202.zip",
+        "bytes": 4771030,
+        "sha256": "6a705f5e93b04a88334dc06e6813f58b68beed30c9cf86aa2896b07ebf3e4669",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/final_20261202/release_manifest.json",
+      "manifest_git_blob": "23168be02a447e8526ba814715f0c0886607143d",
+      "tag": "electric-mobility-electricity-post-s09-20261202",
+      "name": "WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+      "expected_sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d",
+      "expected_bytes": 547554,
+      "expected_asset_id": 822174129,
+      "actual": {
+        "tag": "electric-mobility-electricity-post-s09-20261202",
+        "release_id": 466281082,
+        "asset_id": 822174129,
+        "name": "WDS_ELECTRICITY_POST_S09_20261202-122651.zip",
+        "bytes": 547554,
+        "sha256": "13f15cce7628eb8a912730055a0d7bd684fd3a9765501834d06d5b1a78ec063d",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/final_20261202/release_manifest.json",
+      "manifest_git_blob": "23168be02a447e8526ba814715f0c0886607143d",
+      "tag": "electric-mobility-electricity-post-s09-20261202",
+      "name": "WDS_ELECTRICITY_HIST_20261202-124810.zip",
+      "expected_sha256": "344c9be85a70b5cc6dec1990c6894137a7a23fdf7ed54ea19f090338d8578d4b",
+      "expected_bytes": 105688,
+      "expected_asset_id": 822174245,
+      "actual": {
+        "tag": "electric-mobility-electricity-post-s09-20261202",
+        "release_id": 466281082,
+        "asset_id": 822174245,
+        "name": "WDS_ELECTRICITY_HIST_20261202-124810.zip",
+        "bytes": 105688,
+        "sha256": "344c9be85a70b5cc6dec1990c6894137a7a23fdf7ed54ea19f090338d8578d4b",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/electricity-prices/gap-recovery/final_20261202/release_manifest.json",
+      "manifest_git_blob": "23168be02a447e8526ba814715f0c0886607143d",
+      "tag": "electric-mobility-electricity-post-s09-20261202",
+      "name": "WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+      "expected_sha256": "479273fe0ed2a4152559ce95bcb8abf1fd913406ae960ace26b99704345609e8",
+      "expected_bytes": 3979620,
+      "expected_asset_id": 822174343,
+      "actual": {
+        "tag": "electric-mobility-electricity-post-s09-20261202",
+        "release_id": 466281082,
+        "asset_id": 822174343,
+        "name": "WDS_ELECTRICITY_ADDITIVE_NORMALIZED_20261202.zip",
+        "bytes": 3979620,
+        "sha256": "479273fe0ed2a4152559ce95bcb8abf1fd913406ae960ace26b99704345609e8",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/release_manifest.json",
+      "manifest_git_blob": "d129e0f82d659ee2b77864320cbc96827c7d2d9c",
+      "tag": "iea-trends-supplement-20261202",
+      "name": "WDS_IEA_TRENDS_POST_S09_20261202-190016.zip",
+      "expected_sha256": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+      "expected_bytes": 36218496,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "iea-trends-supplement-20261202",
+        "release_id": 466819547,
+        "asset_id": 823857777,
+        "name": "WDS_IEA_TRENDS_POST_S09_20261202-190016.zip",
+        "bytes": 36218496,
+        "sha256": "fd732a4712c0bd2851828a0c0caaaccdef21a0ff0152e277fe64f218d7f1b151",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/release_manifest.json",
+      "manifest_git_blob": "d129e0f82d659ee2b77864320cbc96827c7d2d9c",
+      "tag": "iea-trends-supplement-20261202",
+      "name": "WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip",
+      "expected_sha256": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf",
+      "expected_bytes": 53915016,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "iea-trends-supplement-20261202",
+        "release_id": 466819547,
+        "asset_id": 823857768,
+        "name": "WDS_IEA_TRENDS_RESIDUAL_20261202-191710.zip",
+        "bytes": 53915016,
+        "sha256": "07afca95aa04073cf20644e26b9e6a17b241f140acad65c5186218bc45413eaf",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/global-ev-trends/gap-recovery/supplement_20261202/release_manifest.json",
+      "manifest_git_blob": "d129e0f82d659ee2b77864320cbc96827c7d2d9c",
+      "tag": "iea-trends-supplement-20261202",
+      "name": "WDS_IEA_TRENDS_NORMALIZED_20261202.zip",
+      "expected_sha256": "4137b43edf8eed63a93b271559d990399b046c903618714fb2fdd045d132cf65",
+      "expected_bytes": 818979,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "iea-trends-supplement-20261202",
+        "release_id": 466819547,
+        "asset_id": 823857764,
+        "name": "WDS_IEA_TRENDS_NORMALIZED_20261202.zip",
+        "bytes": 818979,
+        "sha256": "4137b43edf8eed63a93b271559d990399b046c903618714fb2fdd045d132cf65",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/release_manifest.json",
+      "manifest_git_blob": "0eaec18bd9f32b7fb12b0046ab3ba8d55bc4b951",
+      "tag": "iea-affordability-supplement-20261202",
+      "name": "WDS_IEA_AFFORDABILITY_POST_S09_20261202-211353.zip",
+      "expected_sha256": "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2",
+      "expected_bytes": 53688419,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "iea-affordability-supplement-20261202",
+        "release_id": 466855167,
+        "asset_id": 823975700,
+        "name": "WDS_IEA_AFFORDABILITY_POST_S09_20261202-211353.zip",
+        "bytes": 53688419,
+        "sha256": "00f24230742a3d642809137f8993f6a8bd902a350598b03c8f4def7bccdb81c2",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/vehicle-affordability/gap-recovery/supplement_20261202/release_manifest.json",
+      "manifest_git_blob": "0eaec18bd9f32b7fb12b0046ab3ba8d55bc4b951",
+      "tag": "iea-affordability-supplement-20261202",
+      "name": "WDS_IEA_AFFORDABILITY_NORMALIZED_20261202.zip",
+      "expected_sha256": "e2ba7b22d6dd2bd9f215b8ba8be63682b065d349e81e4456e619062a3cea0d28",
+      "expected_bytes": 43349,
+      "expected_asset_id": null,
+      "actual": {
+        "tag": "iea-affordability-supplement-20261202",
+        "release_id": 466855167,
+        "asset_id": 823975699,
+        "name": "WDS_IEA_AFFORDABILITY_NORMALIZED_20261202.zip",
+        "bytes": 43349,
+        "sha256": "e2ba7b22d6dd2bd9f215b8ba8be63682b065d349e81e4456e619062a3cea0d28",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    },
+    {
+      "manifest": "01-data-collection/electric-mobility/italy-registrations/gap-recovery/recovery_20261130/r13/credit_release_manifest.json",
+      "manifest_git_blob": "8f649d3b0aa21841fb930e3d52e7c3b9441496eb",
+      "tag": "electric-mobility-unrae-credit-mobility-20260219",
+      "name": "WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip",
+      "expected_sha256": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8",
+      "expected_bytes": 1651904,
+      "expected_asset_id": 817433862,
+      "actual": {
+        "tag": "electric-mobility-unrae-credit-mobility-20260219",
+        "release_id": 464772349,
+        "asset_id": 817433862,
+        "name": "WDS_UNRAE_CREDIT_MOBILITY_FULL_REVIEW.zip",
+        "bytes": 1651904,
+        "sha256": "944735d0645be224908345097c4990e5ea16457382045c7c3a722ea2422585c8",
+        "state": "uploaded"
+      },
+      "status": "METADATA_MATCH"
+    }
+  ]
+}
