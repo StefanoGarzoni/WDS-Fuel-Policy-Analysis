@@ -18,3 +18,8 @@ Status: IN PROGRESS; certificate review completed, material-gap investigation an
 
 ## Next gates
 One bounded public-source probe (8 requests), no Docker/SQL, no upload of acquired content; local receipts and hashes. Offline runner compilation/self-test only, no claim of network success. Handoff SHA in adjacent JSON. Exact current owner outputs will determine whether additions warrant extraction and incremental SQL. M2 still requires target-key audits (EU Bulletin, Ember, Eurostat charging, non-household electricity, EIA/oil, traffic, MIMIT, etc.) and review of remaining material legal/historical gaps. Do not confuse out-of-scope series with data gaps. M3 harmonization; M4 full raw/structured availability incl. large MIMIT originals/normalized replay and explicit OPEC D19/D24 local-only exception; M5 fixed-PC integrated build/restore. No change to main, existing source assets or S09 certificates.
+
+
+## 2026-12-08 follow-up
+
+[Owner alerts and optimized closure plan](M2_OWNER_ALERTS_REVIEW_20261208.md): branch comparison, MASE alerts already resolved, 8 mileage unit conflicts independently reconciled against primary official report (original replay pending), 2023 official new vintage located, actual owner-probe verification and targeted coverage counts. M2 remains open. M5 means consolidation and handoff, not full database construction.

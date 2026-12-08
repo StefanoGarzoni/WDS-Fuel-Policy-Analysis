@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-08",
+  "reviewed_head": "5299900c14fac539b4ce08ed3c8093f98521a43b",
+  "main": "f98bf8740bd56525da971e10ca22eb18a941c008",
+  "merge_base": "2083a2ab1ef28c2cb18389fa78153bd759888a25",
+  "status": "M2_TARGETED_REVIEW_IN_PROGRESS",
+  "branch_review": {
+    "ahead": 81,
+    "behind": 4,
+    "audit_changed_files": 231,
+    "main_changed_files": 10,
+    "overlap": [
+      "01-data-collection/README.md",
+      "01-data-collection/database/BUILD_RESTORE.md",
+      "01-data-collection/database/ER.md",
+      "01-data-collection/database/README.md",
+      "README.md"
+    ],
+    "shared_numbered_migrations": 77,
+    "cat4_additions": [
+      78,
+      79,
+      80,
+      81
+    ],
+    "mase_current_migration": "078_fuel_demand.sql",
+    "mase_ddl_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7",
+    "disposition": "No rename; reconcile latest main and all overlapping text before final merge; preserve independent physical integration work. Do not execute full database build in this workstream."
+  },
+  "mase": {
+    "status": "ALREADY_CERTIFIED",
+    "certificate_blob": "a7af988f7032ac9668dd9236659db01bfbf57be4",
+    "r8_qa_blob": "5f206a6b0064d79747623c58e22c273a547be65c",
+    "october_2026_preliminary_tonnes": {
+      "petrol_auto_total": 841000,
+      "diesel_motors": 1892000,
+      "lpg_auto": 137000
+    },
+    "channel_checks_each": 20,
+    "exact_each": 0,
+    "rule": "Keep printed total independently of network/extranet parts; no derived replacement.",
+    "unrae_overlap": {
+      "source_review_blob": "a8ca50fc914050910e0b4e2d3be40269b02dbdce",
+      "total": 114,
+      "quantity_matches": 76,
+      "quantity_pairs": 92,
+      "growth_matches": 15,
+      "growth_pairs": 22,
+      "rule": "Diagnostic only; no duplicate Category 4 copy or assumed equivalence."
+    }
+  },
+  "owner_probe": {
+    "archive": "WDS_M2_TARGETED_20261208-184938-057113_EVIDENCE.zip",
+    "bytes": 7378763,
+    "sha256": "d77bce1159c4ba3823725e74f5308c34ad41b65d6eaa8c49362debe93fd40112",
+    "verified_members": 3,
+    "income": {
+      "sha256": "9eecce376bac58cea3591673cdce09bbd5005dd21c4de026cc4a4349e01217e8",
+      "exact_selection": "A/EUR_HAB/BAL/B6N",
+      "provider_updated": "2026-05-20T23:00:00+0200",
+      "it_2024": 22000,
+      "other_country_2024": "missing cells DE/FR/ES",
+      "all_four_2025": "absent time axis",
+      "disposition": "Source-constrained; no duplicate snapshot or further repeat of same exact query. No general claim about other income indicators."
+    },
+    "mit": {
+      "sha256": "acb10d62448f2cac0805400231278b551dc61e26da6721b35f29dfee2da64741",
+      "bytes": 10777714,
+      "pages": 129,
+      "identity": "III trimestre 2021, novembre 2021",
+      "review": "Road section pp.24–46 and national road narrative pp.13,15–16. Page 13 raster inspected. Text scan no table/prospetto heading in pp.13–46; charts contain unlabelled plotted values. September 2021 vs September 2019 narrative: light ANAS -2%, motorway +3%; heavy ANAS +5%, motorway +3%. Not quarter totals. p25 notes partial processing of ANAS sections for graph readability.",
+      "disposition": "Original retained in verified owner evidence. No weekly values inferred from curves, no quarterly observations synthesized, no publication until rights/source inventory disposition. Four explicit narrative percentages may remain contextual; no new canonical rows authorized here."
+    },
+    "other_probes": "Six skipped because access policy could not be verified (MASE/Legifrance robots 403, MEF TLS certificate error); not proof of underlying data absence or blocked content endpoint."
+  },
+  "coverage": {
+    "mimit": {
+      "source_qa_blob": "d65fe8dcb337ad6d5223f9161be5a99de19653c2",
+      "quarter_manifest_qa_blob": "caee6c899ae542f15aa2c88f1d02697738b75591",
+      "quarters_2015q1_to_2026q3": 47,
+      "study_quarters": 28,
+      "calendar_days": 2557,
+      "usable_price_days": 2548,
+      "usable_registry_days": 2554,
+      "price_days_missing": [
+        "2019-10-03",
+        "2019-10-04",
+        "2020-05-07",
+        "2020-12-25",
+        "2021-02-20",
+        "2021-02-21",
+        "2022-03-15",
+        "2022-03-16",
+        "2025-01-11"
+      ],
+      "scope": "Historic source-profile evidence (not final SQL census); 6 metadata-only and 3 missing files. Do not fill or infer station-level daily completeness."
+    },
+    "eu_oil_bulletin": {
+      "qa_blob": "22024f6b37ca3b0c97699a9757621b90d8d644c6",
+      "all_calendar_missing_weeks": 49,
+      "study_mondays": 365,
+      "study_global_missing": [
+        "2019-04-22",
+        "2019-12-23",
+        "2019-12-30",
+        "2020-04-13",
+        "2020-12-28",
+        "2021-01-04",
+        "2021-04-05",
+        "2021-12-27",
+        "2022-04-18"
+      ],
+      "study_observed_global_weeks": 356,
+      "scope": "Calculated from exact frozen missing-week intervals. Country/product/tax cell-level study coverage remains to be computed from structured CSV; full-history missing cell counts do not establish study-specific gaps."
+    },
+    "eurostat_charging": {
+      "csv_blob": "d908d0e632e9e270cc8ff5ea708e48ce8bba83ee",
+      "physical_cells": 4270,
+      "selected_series_all_dimensions": 72,
+      "selected_full_series": 1,
+      "exact_national_point_series": "road_if_rchev/RCHRG_PNT/NR",
+      "study_missing": {
+        "IT": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "DE": [
+          2025
+        ],
+        "FR": [
+          2019,
+          2020
+        ],
+        "ES": [
+          2019
+        ]
+      },
+      "total_missing_country_year": 9,
+      "rule": "Use other certified providers as separate series, not automatic backfill. National power classes IT all ten 2024–2025 only."
+    }
+  },
+  "istat_mileage": {
+    "status": "UNIT_RECONCILED_FROM_PUBLIC_SOURCES_ORIGINAL_REPLAY_PENDING",
+    "edition_2021_url": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2021/",
+    "original_pdf_url": "https://www.istat.it/wp-content/uploads/2025/06/Le-percorrenze-dei-veicoli-stradali-circolanti.pdf",
+    "publication": "2025-06-05",
+    "locator": "PDF page 2, Prospetto 1, total vehicle-km column",
+    "mit_pdf_url": "https://www.mit.gov.it/nfsmitgov/files/media/pubblicazioni/2025-11/REPORT_II%20trimestre%202025.pdf",
+    "mit_locator": "PDF page 151, Tabella 3.1",
+    "correct_unit": "million_vehicle_km",
+    "mit_printed_unit": "thousand_vehicle_km",
+    "values": [
+      {
+        "class_code": "passenger_vehicles_M1_excl_motorhomes",
+        "million_vehicle_km": 340806,
+        "circulating_vehicles_thousands": 33312,
+        "reported_mean_km": 10231
+      },
+      {
+        "class_code": "motorhomes_M1",
+        "million_vehicle_km": 906,
+        "circulating_vehicles_thousands": 261,
+        "reported_mean_km": 3470
+      },
+      {
+        "class_code": "buses_M2_M3",
+        "million_vehicle_km": 2355,
+        "circulating_vehicles_thousands": 82,
+        "reported_mean_km": 28751
+      },
+      {
+        "class_code": "light_commercial_N1",
+        "million_vehicle_km": 44853,
+        "circulating_vehicles_thousands": 3145,
+        "reported_mean_km": 14260
+      },
+      {
+        "class_code": "heavy_commercial_N2_N3",
+        "million_vehicle_km": 20484,
+        "circulating_vehicles_thousands": 645,
+        "reported_mean_km": 31783
+      },
+      {
+        "class_code": "motorcycles_quadricycles_L3_L4_L5_L7",
+        "million_vehicle_km": 10252,
+        "circulating_vehicles_thousands": 4416,
+        "reported_mean_km": 2322
+      },
+      {
+        "class_code": "undefined",
+        "million_vehicle_km": 159,
+        "circulating_vehicles_thousands": 39,
+        "reported_mean_km": 4045
+      },
+      {
+        "class_code": "total",
+        "million_vehicle_km": 419815,
+        "circulating_vehicles_thousands": 41900,
+        "reported_mean_km": 10020
+      }
+    ],
+    "new_edition_url": "https://www.istat.it/comunicato-stampa/le-percorrenze-dei-veicoli-stradali-circolanti-anno-2023/",
+    "new_edition_publication": "2026-09-04",
+    "new_edition_scope": "2023 and revised 2021 using additional information source; official report plus separate statistical annexes for both years.",
+    "rule": "2025-published original 2021, MIT reproduction, 2026-published revised 2021 and 2023 are distinct provenance/vintage; original ISTAT unit preferred, do not overwrite held MIT cell or count same measurement twice. Preserve published total as total, not a component. Estimates for vehicles registered in Italy, kilometres in Italy and abroad; not a road-network traffic level or ACI registered-stock equivalent. Candidate review only, no new certified rows. Actual original bytes and workbook inventory missing. MIT screenshot service failed, but exact PDF text and ISTAT raster crosscheck succeeded."
+  }
+}

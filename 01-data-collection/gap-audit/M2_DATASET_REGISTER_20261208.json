@@ -29,7 +29,8 @@
       "coverage": "2206 rows, 1103 weeks, 2005–2026-11",
       "gap": "32 historical gaps; two study weeks Dec 2019; monthly 162/166 matches",
       "next": "TARGETED_PROBE",
-      "availability": "tracked raw/processed or indexed external assets; full availability audit M4"
+      "availability": "tracked raw/processed or indexed external assets; full availability audit M4",
+      "latest_m2_review_20261208": "2019-12-16 and 2019-12-23 remain missing; repeat probe stopped before request because robots 403. No fabricated replacement. EU weekly dates are a different reference convention."
     },
     {
       "category": "fuel-market",
@@ -40,7 +41,8 @@
       "coverage": "47 quarters 2015–2026Q3; 385935154 records",
       "gap": "196 quarantined, 3 duplicates; 98394059 without validated family/unit; inspect exact study day coverage",
       "next": "M2 key audit; M4 external assets/normalized replay",
-      "availability": "tracked raw/processed or indexed external assets; full availability audit M4"
+      "availability": "tracked raw/processed or indexed external assets; full availability audit M4",
+      "latest_m2_review_20261208": "47/47 original quarters verified from existing QA, 28 study quarters, 2548/2557 usable source-price days in source profile; nine exact unusable dates recorded. No full rescan unless new original evidence."
     },
     {
       "category": "fuel-market",
@@ -62,7 +64,8 @@
       "coverage": "94609790 unique; 47 quarters",
       "gap": "Source day and coordinate limits; same original release assets",
       "next": "M2 key audit; M4 normalized availability",
-      "availability": "tracked raw/processed or indexed external assets; full availability audit M4"
+      "availability": "tracked raw/processed or indexed external assets; full availability audit M4",
+      "latest_m2_review_20261208": "2554/2557 usable registry days in frozen study source profile; 28/28 quarter pairs present. Keep same-day left join and unmatched facts."
     },
     {
       "category": "fuel-market",
@@ -73,7 +76,8 @@
       "coverage": "288711 prices plus FX 2005–2026",
       "gap": "49 missing weeks, 104769 absent price cells, 43 inversions; study country-specific gaps not yet quantified",
       "next": "M2 key audit",
-      "availability": "tracked raw/processed or indexed external assets; full availability audit M4"
+      "availability": "tracked raw/processed or indexed external assets; full availability audit M4",
+      "latest_m2_review_20261208": "49 global missing weeks; 9 study Mondays absent, 356/365 global axis. Exact country/product/tax gaps still need CSV audit."
     },
     {
       "category": "fuel-market",
@@ -304,7 +308,8 @@
       "coverage": "601078 positions",
       "gap": "Nine national country-years missing; experimental NUTS; 2011 stock axis absent",
       "next": "M2 key audit",
-      "availability": "tracked and release-manifest candidates; complete byte-level M4 pending"
+      "availability": "tracked and release-manifest candidates; complete byte-level M4 pending",
+      "latest_m2_review_20261208": "Exact original structured CSV audited: RCHRG_PNT NR national missing IT 2019–23, DE 2025, FR 2019–20, ES 2019. 19/28 numeric; 10 Italian power classes only 2024–25. Other providers not automatic fill."
     },
     {
       "category": "electric-mobility",
@@ -359,7 +364,8 @@
       "coverage": "2002–25 complete core",
       "gap": "July 2023 Tab11 wrong duplicate May; 13 definitive lubricant conflicts, 24 prelim-v-blank, 4 mixed historical; 1996–02 no new links; 138 UNEM held",
       "next": "M2 material exceptions; no repeat bulk",
-      "availability": "shared releases and certificates; prior verified scopes preserved"
+      "availability": "shared releases and certificates; prior verified scopes preserved",
+      "latest_m2_review_20261208": "Owner messages checked: October 2026 core and UNRAE overlap already certified; FC-A27 nonadditive channels recorded. Preserve existing source dispositions, no rerun."
     },
     {
       "category": "socioeconomic-demand",
@@ -381,7 +387,8 @@
       "coverage": "276008",
       "gap": "7 national country-years absent; exact series net disposable income EUR/capita",
       "next": "TARGETED_PROBE",
-      "availability": "shared releases and certificates; prior verified scopes preserved"
+      "availability": "shared releases and certificates; prior verified scopes preserved",
+      "latest_m2_review_20261208": "Exact owner API probe confirms 2024 IT 22000 EUR/inhabitant, missing DE/FR/ES and absent 2025 axis for all four; no repeat of same query."
     },
     {
       "category": "socioeconomic-demand",
@@ -403,7 +410,8 @@
       "coverage": "334844 +1601 documentary positions",
       "gap": "120 IT quarterly, 222 other quarterly, 24 annual missing slots; 9 ANAS+2 CNIT holds, AISCAT third-party; new MIT 2021 Q3 candidate",
       "next": "TARGETED_PROBE; M2 key audit",
-      "availability": "shared releases and certificates; prior verified scopes preserved"
+      "availability": "shared releases and certificates; prior verified scopes preserved",
+      "latest_m2_review_20261208": "MIT Q3 2021 original received, mainly unlabelled graphs in road chapter; no inferred weekly/quarter values. Eight MIT 2021 unit holds corroborated by original ISTAT page 2. Acquire first and revised 2021/2023 ISTAT statistical annexes and review material scope; retain source editions separately."
     },
     {
       "category": "socioeconomic-demand",
@@ -482,5 +490,6 @@
       "next": "NO_REOPEN",
       "availability": "Not applicable"
     }
-  ]
+  ],
+  "latest_review": "M2_OWNER_ALERTS_REVIEW_20261208.json"
 }

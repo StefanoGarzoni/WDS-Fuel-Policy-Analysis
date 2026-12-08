@@ -31,3 +31,8 @@
 Keep native freight and printed road metrics/units/network and benchmark distinct; quarter and YTD not equivalent. 17 summary comparison-key disagreements and six later report differences retained, eight unit-conflict and 16 stock-context cells excluded from candidate view. 120 IT quarterly slots among nonempty freight series, other countries 222 quarterly and 24 annual missing slots; earlier 2020–2021 MIT gaps not claimed filled. 9 ANAS and 2 CNIT rights holds plus 326 derived historic positions and third-party AISCAT annexes excluded from certified publication.
 
 [Certificate](CERTIFICATION.md), [shared evidence](../CAT4_S09_CERTIFICATION_20261208.md). Restrictions on analytical use, not corrections of original values.
+
+
+## M2 unit reconciliation — 2026-12-08
+
+The eight held MIT Table 3.1 mileage values match ISTAT 2021 Prospetto 1; correct scale is million vehicle-km, not the printed MIT thousand. Original MIT records remain held. The ISTAT primary report (published 2025-06-05) and new 2023/updated 2021 release (published 2026-09-04) are candidate primary source vintages. [Review and exact printed candidate values](../../gap-audit/M2_OWNER_ALERTS_REVIEW_20261208.json). Original-byte acquisition and replay pending; no S09 increment, no new DDL, no duplication of ACI stock. MIT Q3 2021 original acquired but plotted weekly curves not reconstructed as data; explicit narrative percentages are contextual only.
