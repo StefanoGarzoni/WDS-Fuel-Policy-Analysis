@@ -2,9 +2,11 @@
 
 **Responsibility update (2026-12-08):** [Phase 1 final delivery contract](PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
 
-This branch organizes datasets by **research domain** and then by **source**. A category README maps all its dataset folders; each dataset README documents official links, fields, local artifacts, transformations and its discrepancy ledger.
+The repository organizes datasets by **research domain** and then by **source**. A category README maps all its dataset folders; each dataset README documents official links, fields, local artifacts, transformations and its discrepancy ledger.
 
-**Integrated database (2026-12-05):** [B03E2 certified checkpoint](database/b03e2_review_20261205.json), 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables and migrations 001–068. [B03F0 capacity trial](database/B03F0_CAPACITY_20261205.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
+**Integrated database (2026-12-05):** [B03E2 certified checkpoint](database/b03e2_review_20261205.json), 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables and migrations 001–068. [B03F0 capacity PASS](database/b03f0_review_20261208.json), [B03F1 first-quarter candidate](database/B03F1_INTEGRATED_LOAD_20261208.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
+
+**Current source handoff:** 42 active scoped S09 certificates, one explicit exclusion (D13), 81 ordered migrations and 95 table definitions. See [global handoff](PHASE1_GLOBAL_HANDOFF_20261208.md) and [machine-readable index](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json). Final main acceptance is pending; the physical database build is independent.
 
 ## Categories and what is beneath each one
 

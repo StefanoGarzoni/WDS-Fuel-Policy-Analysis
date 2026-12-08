@@ -14,13 +14,13 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Integrated build checkpoint (2026-12-05)
 
-**29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity trial](01-data-collection/database/B03F0_CAPACITY_20261205.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
+**29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity PASS](01-data-collection/database/b03f0_review_20261208.json) · [B03F1 first-quarter candidate](01-data-collection/database/B03F1_INTEGRATED_LOAD_20261208.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
 
-## Dataset-level status (2026-11-30)
+## Phase 1 source handoff checkpoint (2026-12-08)
 
-Phase 01 is in progress. **Category 1: 13/13 S09** for documented original-source scopes, including the historical recovery (10,147 additional cells; 14,022 total wholesale/margin cells). [Dataset inventory and certificates](01-data-collection/fuel-market/README.md) · [Recovery evidence](01-data-collection/fuel-market/gap-recovery/README.md).
+**42/42 active datasets have scoped S09 certification; GDELT is excluded (D13).** 13 fuel market, 8 policy, 10 electric mobility, 7 socioeconomic demand and 4 events/news. The final schema inventory has 81 numbered migrations and 95 physical table definitions. S09 does not imply full historical coverage or deployment of the single persistent database.
 
-Category 2 (Fiscal Policies & Incentives) is assigned to the other project contributor; Category 3 ([Electric Mobility](01-data-collection/electric-mobility/README.md)) has completed **10/10 S09 and selected P01–P07 dispositions (integrated database pending)** ([Eurostat household electricity prices](01-data-collection/electric-mobility/electricity-prices/CERTIFICATION.md), [Ember EV registrations and fleet-impact estimates](01-data-collection/electric-mobility/ev-registrations/CERTIFICATION.md), [UNRAE national registration tables](01-data-collection/electric-mobility/italy-registrations/README.md) (65,720 certified structured cells across domestic and European companion tables), [ACI fleet stock](01-data-collection/electric-mobility/aci-fleet/CERTIFICATION.md), [EAFO charging infrastructure](01-data-collection/electric-mobility/charging-infrastructure/CERTIFICATION.md), [Motus-E territorial charging](01-data-collection/electric-mobility/motus-e-charging/CERTIFICATION.md), [Eurostat national charging infrastructure](01-data-collection/electric-mobility/eurostat-charging/CERTIFICATION.md), [IEA Global EV Trends](01-data-collection/electric-mobility/global-ev-trends/CERTIFICATION.md), [MIMIT public charging costs](01-data-collection/electric-mobility/public-charging-costs/CERTIFICATION.md), [IEA Vehicle Affordability](01-data-collection/electric-mobility/vehicle-affordability/CERTIFICATION.md)). At least 23/43 datasets are certified across Phase 01; no completion status is inferred for other categories. S09 means real SQL verification of an immutable source scope, not complete historical coverage or permanent database deployment.
+[Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final main acceptance remains pending.
 
 ## Repository map
 
@@ -56,17 +56,3 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 [Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
 
 **Artifact preservation:** the private GitHub repository is the authoritative project archive. All research inputs, outputs, code and evidence must be retrievable from dataset paths or immutable GitHub Release assets indexed there. Local copies are caches/backups; source rights exceptions must be explicit. [Phase storage contract](01-data-collection/README.md#large-immutable-source-archives).
-
-Motus-E [post-S09 closure](01-data-collection/electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md): 1,849 selected positions; category-wide closure remains open.
-
-MIMIT public charging costs [post-S09 closure](01-data-collection/electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md): 4,188 positions / 15 reports; category integration pending.
-
-Eurostat electricity [post-S09 closure](01-data-collection/electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md): 927,768 source positions, 381,537 numeric; category integration pending.
-
-ACI turnover [post-S09 closure](01-data-collection/electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md): 93,031 typed additions, 25 complete monthly series; integrated build pending.
-
-Eurostat Charging [post-S09 closure](01-data-collection/electric-mobility/eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md): 596,808 regional additions, national scope unchanged; integrated build pending.
-
-Current Category 3 recovery and integration checkpoint: [10/10 post-S09 dispositions](01-data-collection/electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md), 67 numbered migrations. Final B01–B06 pending; no Category 4 work yet.
-
-Category 4 on integration branch: [current checkpoint](01-data-collection/socioeconomic-demand/CAT4_NUMBERED_INTEGRATION_20261207.md). MASE selected S09 preserved; remaining six certification gates open.

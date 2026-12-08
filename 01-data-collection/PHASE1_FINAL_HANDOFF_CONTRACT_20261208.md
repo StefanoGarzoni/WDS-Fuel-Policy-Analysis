@@ -32,3 +32,7 @@ No final merge, data modification, or new SQL execution occurred in this scope c
 ## Current closure checkpoint — 2026-12-08
 
 63 current catalog records after ISTAT mileage companion addition; 95 physical table definitions, 81 numbered migrations unchanged. [Current routing checkpoint](gap-audit/M4_HANDOFF_ROUTING_CHECKPOINT_20261208.md) preserves B01 129 asset byte-readback evidence and verifies unchanged current metadata; no repetition required. [M2 bounded disposition](gap-audit/M2_BOUNDED_DISPOSITIONS_20261208.md) records all 43 datasets and remaining legal original/scope review. OPEC D19 is already owner-approved local-only, not an outstanding approval to upload. MIMIT normalized exports not all remotely stored, reproduction contract still to finalize. No final merge or integrated build.
+
+## Updated premerge checkpoint
+
+The [global handoff](PHASE1_GLOBAL_HANDOFF_20261208.md) supersedes pending route-binding statements above. Static route index 42/42 active; [global manifest](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) and category-specific manifests now published. MIMIT reconstruction and OPEC exception disposition explicit. Cat4 owner remote stage PASS. M3/M4 structural and routing reconciliation is documented; final GitHub acceptance and main publication remain pending. No new integrated SQL executed.

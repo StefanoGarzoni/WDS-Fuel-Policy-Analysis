@@ -8,14 +8,14 @@
 
 This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
 
-**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). [B03F0 capacity trial](b03f0_review_20261208.json) PASS; [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 
 ## Directory map
 
 | Artifact | Purpose |
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
-| [source_catalog.csv](source_catalog.csv) | Registry of 63 catalog records after ISTAT mileage companion addition; source IDs, dataset paths and table destinations. Final physical/logical mapping to be reconciled in M3/M4 |
+| [source_catalog.csv](source_catalog.csv) | Registry of 63 catalog records after ISTAT mileage companion addition; source IDs, dataset paths and table destinations. Physical/logical routes indexed in [global handoff](../gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) |
 | [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |
@@ -383,7 +383,11 @@ Effect on a v1 validator: once the policy-timeline companion is loaded, `validat
 
 ## B03E2 certified / B03F0 staged — 2026-12-05
 
-**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). [B03F0 capacity trial](b03f0_review_20261208.json) PASS; [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
 ACI existing 037/038/062/063 populated; no logical DDL changes. B03F0 measures PAGE compression of existing MIMIT indexes in a temporary database, leaving the persistent instance unchanged.
 
 Current routing: [63 catalog records mapped to the 42 active datasets and one exclusion](audit/DATASET_SOURCE_ROUTING_20261208.json). This is a static routing census, not proof of actual complete loader coverage.
+
+## B03F0 PASS / B03F1 candidate — 2026-12-08
+
+**Capacity checkpoint (2026-12-08):** [B03F0 PASS](b03f0_review_20261208.json), 10,408,803 original rows, six PAGE indexes, measured 7.747 GB to 0.868 GB, no change to B03E2. Estimated 40.43 GB additional full-history indexes/data, 178.41 GB host free after trial; one-quarter extrapolation only. [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged, real SQL pending. Persistent census remains 29/31, 13,748,528 rows; remaining categories and final restore open.

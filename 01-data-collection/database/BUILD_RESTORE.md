@@ -1,6 +1,6 @@
 # Integrated database reconstruction — implementation checkpoint
 
-**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). [B03F0 capacity trial](b03f0_review_20261208.json) PASS; [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 
 ## Required release contract
 
@@ -164,13 +164,18 @@ B02 R2 applied all 67 migrations but metadata reconciliation failed; [R2 review]
 
 ## B03E1 certified / B03E2 staged — 2026-12-05
 
-**Persistent build checkpoint (2026-12-05):** B03E1 PASS, 28/31 frozen primary datasets, 6,262,479 physical rows, 64 tables, migrations 001–068, 40 source IDs and 1,773 snapshots. [Independent evidence review](b03e1_review_20261205.json). [B03E2 ACI streaming candidate](B03E2_INTEGRATED_LOAD_20261205.md) staged; B03F historical MIMIT, residual replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). [B03F0 capacity trial](b03f0_review_20261208.json) PASS; [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 B03E2 reuses pinned stock and turnover exports; batch-level transactions and a verified B03E1 checkpoint enable safe restart. Real SQL and B03F capacity planning pending.
 
 ## B03E2 certified / B03F0 staged — 2026-12-05
 
-**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). B03F historical MIMIT is capacity-gated; [B03F0 trial](B03F0_CAPACITY_20261205.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim.
+**Persistent build checkpoint (2026-12-05):** B03E2 PASS, 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables, migrations 001–068, 44 source IDs and 1,885 snapshots. [Independent evidence review](b03e2_review_20261205.json). [B03F0 capacity trial](b03f0_review_20261208.json) PASS; [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged. Residual raw replay and B04–B06 remain open. Later categories and migrations 069+ are separate from this frozen build. No published final database/restore claim. [Database architecture](README.md) · [ER](ER.md) · [Phase contract](../README.md).
 The earlier B03E1/B03E2 candidate section is historical. Historical MIMIT full load is not authorized by capacity trial; physical host storage, final backup and independent restore must be budgeted separately.
 
 ## Category 4 numbered extension (2026-12-07)
 [Checkpoint](../socioeconomic-demand/CAT4_NUMBERED_INTEGRATION_20261207.md). 078 is unchanged MASE DDL previously numbered 069; 079–081 reproduce tested native/document/oil statements. Frozen 001–068 build and main 069–077 untouched. Full numbered schema execution and Cat4 integration pending; do not extend the earlier persistent instance under this gate.
+
+## B03F0 PASS / B03F1 candidate — 2026-12-08
+
+**Capacity checkpoint (2026-12-08):** [B03F0 PASS](b03f0_review_20261208.json), 10,408,803 original rows, six PAGE indexes, measured 7.747 GB to 0.868 GB, no change to B03E2. Estimated 40.43 GB additional full-history indexes/data, 178.41 GB host free after trial; one-quarter extrapolation only. [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged, real SQL pending. Persistent census remains 29/31, 13,748,528 rows; remaining categories and final restore open.
+First persistent quarter requires pre-write checkpoint, atomic daily pair, exact repeat readback and measured incremental PAGE growth. Do not equate rebuilt pilot indexes with incremental full history capacity. No final release/restore claim.

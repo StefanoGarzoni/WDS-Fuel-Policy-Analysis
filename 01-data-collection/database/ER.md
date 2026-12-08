@@ -970,3 +970,8 @@ ACI tables populated with native rows, matrix rows and typed facts separately. B
 The existing 079 document tables accommodate the new companion source (3 snapshots/48 objects/4753 positions). No new entity or FK. [Source routing](audit/DATASET_SOURCE_ROUTING_20261208.json) and [owner review](../gap-audit/M2_MILEAGE_OWNER_PASS_20261208.md).
 
 Current [domain relationship diagrams](ER_DOMAIN_RELATIONSHIPS_20261208.md) and [shared-table semantic rules](audit/SHARED_TABLE_SEMANTIC_REVIEW_20261208.json) complement the historical ER. No new entities or FK changes.
+
+## Physical capacity checkpoint — 2026-12-08
+
+**Capacity checkpoint (2026-12-08):** [B03F0 PASS](b03f0_review_20261208.json), 10,408,803 original rows, six PAGE indexes, measured 7.747 GB to 0.868 GB, no change to B03E2. Estimated 40.43 GB additional full-history indexes/data, 178.41 GB host free after trial; one-quarter extrapolation only. [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged, real SQL pending. Persistent census remains 29/31, 13,748,528 rows; remaining categories and final restore open.
+007/008/025 logical schema unchanged. PAGE indexes only in temporary test so far; B03F1 applies physical compression to persistent station tables, subject to owner gate.
