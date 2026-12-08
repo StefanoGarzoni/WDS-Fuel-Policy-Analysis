@@ -322,9 +322,9 @@
       "certificate_git_blob": "8d1ece65dbed2fd162432e2855100f3a48ec350c",
       "coverage": "927768; household EUR study 900/900",
       "gap": "DE high band 3 missing 2019S1; 40 early IT null; annex definitions",
-      "next": "M2 nonhousehold; M3",
+      "next": "M2 coverage disposition complete for selected frozen keys; M3 units/bands and tariff semantics; M4 artifact retrieval",
       "availability": "tracked and release-manifest candidates; complete byte-level M4 pending",
-      "latest_m2_review_20261208": "Household EUR modern core 60 series x14 semesters complete; legacy/aggregate coverage distinct. Nonhousehold isolated retry pending."
+      "latest_m2_review_20261208": "Domestic modern 840/840; nonhousehold 1173/1176 across seven modern bands, four countries, three tax configurations; three DE highest-band 2019-S1 missing; TOT_KWH begins 2021-S2, 102 empty represented older classifications; targeted recovery PASS. No new data or SQL."
     },
     {
       "category": "electric-mobility",
@@ -498,5 +498,6 @@
   ],
   "latest_review": "M2_OWNER_ALERTS_REVIEW_20261208.json",
   "latest_mileage_review": "M2_MILEAGE_REVIEW_20261208.md",
-  "latest_owner_review": "M2_MILEAGE_OWNER_PASS_20261208.md"
+  "latest_owner_review": "M2_MILEAGE_OWNER_PASS_20261208.md",
+  "latest_coverage_recovery": "M2_NONHOUSEHOLD_RECOVERY_PASS_20261208.md"
 }

@@ -101,5 +101,42 @@
       "offline_test": "PASS",
       "new_source_refresh": false
     }
+  },
+  "recovery_checkpoint": {
+    "status": "ALL_SIX_FROZEN_COVERAGE_CHECKS_PASS",
+    "previous_exit_code": 2,
+    "recovery_exit_code": 0,
+    "evidence": {
+      "path": "evidence/WDS_M2_NONHOUSEHOLD_RECOVERY_20261208.json",
+      "sha256": "b770081245bca2d3a1afcd5c148d1605557bd7a4c1a8459dc93a0ed8f6f3faa9",
+      "git_blob": "0555bee7361df82806126619b3431bde6d9730f1",
+      "bytes": 83752
+    },
+    "verification": "Reviewer read exact owner JSON, verified SHA256, independently recomputed 198 unique series and missing period counts. Exact byte-preserving Git blob match. No independent rerun of source CSV.",
+    "nonhousehold": {
+      "rows": 287133,
+      "numeric_all": 95895,
+      "represented_series": 198,
+      "distribution": {
+        "0": 102,
+        "9": 12,
+        "13": 3,
+        "14": 81
+      },
+      "modern_bands": 7,
+      "modern_series": 84,
+      "modern_numeric": 1173,
+      "modern_expected": 1176,
+      "missing": "DE 2019-S1, MWH_GE150000, I_TAX/X_TAX/X_VAT",
+      "total_band": {
+        "code": "TOT_KWH",
+        "series": 12,
+        "numeric": 108,
+        "first": "2021-S2"
+      },
+      "empty_series": 102,
+      "all_study_numeric": 1281,
+      "rule": "Keep original exact bands, taxes, geography and periods; no imputation, no sum of bands or inferred aggregate."
+    }
   }
 }

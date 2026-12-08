@@ -26,3 +26,5 @@ Other M2 target-key audits, including nonhousehold energy, Ember, EIA/oil, traff
 
 
 **Follow-up:** [ISTAT mileage original replay and grouped owner gate](M2_MILEAGE_REVIEW_20261208.md). All five originals received, 4,753 positions, 8/8 primary XLSX/PDF rounding reconciliation; owner SQL/publication and frozen coverage results pending. No further original download requested.
+
+All six frozen coverage gates passed after the [targeted nonhousehold recovery](M2_NONHOUSEHOLD_RECOVERY_PASS_20261208.md); no rerun needed.
