@@ -1,7 +1,7 @@
 {
   "status": "MOBILITY_BASE_MANIFEST_REVIEW",
   "reviewed_commit": "5a48e4637b92784a54ae344902ebfb939055b08c",
-  "scope": "Historical baseline archive inventory and current dataset manifests. Git blob+size and remote metadata only; no binary download. Later additive scopes audited separately. Unmapped inventory entries not assumed missing bytes without further checks.",
+  "scope": "Historical baseline archive inventory and current dataset manifests. Git blob+size and remote metadata only; no binary download. Later additive scopes audited separately. Unmapped inventory entries not assumed missing bytes without further checks. Six manifest entries using git_paths rather than git_path resolved via actual Git blob retrieval and SHA-256 recomputation. Original logical paths retained.",
   "rows": [
     {
       "dataset": "ev-registrations",
@@ -404,12 +404,14 @@
       "manifest_blob": "6348872319134cb28081e563d12288ba7c3124e8",
       "path": "01-data-collection/electric-mobility/motus-e-charging/processed/profiles/html/html_profile.json",
       "expected_blob": null,
-      "actual_blob": null,
+      "actual_blob": "e1eef093f87de53b51afe5693cfa5d51a00de461",
       "bytes": null,
-      "actual_bytes": null,
+      "actual_bytes": 1625,
       "sha256": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a",
-      "status": "NOT_AT_PATH",
-      "checks": []
+      "status": "GIT_EXACT_SHA256_MATCH",
+      "checks": [],
+      "actual_path": "01-data-collection/electric-mobility/motus-e-charging/processed/html_profile.json",
+      "actual_sha256": "4d48e17cc7e7da33927aa61c4aefa10ad107203ac7b5bd1fdf9d96fcaf528d7a"
     },
     {
       "dataset": "motus-e-charging",
@@ -432,12 +434,14 @@
       "manifest_blob": "6348872319134cb28081e563d12288ba7c3124e8",
       "path": "01-data-collection/electric-mobility/motus-e-charging/processed/profiles/r2/r2_profile.json",
       "expected_blob": null,
-      "actual_blob": null,
+      "actual_blob": "adeb0beb5131fb3f1b7d7f1db5d25d2264b6e17b",
       "bytes": null,
-      "actual_bytes": null,
+      "actual_bytes": 659,
       "sha256": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e",
-      "status": "NOT_AT_PATH",
-      "checks": []
+      "status": "GIT_EXACT_SHA256_MATCH",
+      "checks": [],
+      "actual_path": "01-data-collection/electric-mobility/motus-e-charging/processed/r2_profile.json",
+      "actual_sha256": "94524e2d59f79abbcc69654378cf5328add9f6b1beda6909da96ccd74942b79e"
     },
     {
       "dataset": "motus-e-charging",
@@ -446,12 +450,14 @@
       "manifest_blob": "6348872319134cb28081e563d12288ba7c3124e8",
       "path": "01-data-collection/electric-mobility/motus-e-charging/processed/profiles/visual/visual_review.json",
       "expected_blob": null,
-      "actual_blob": null,
+      "actual_blob": "ec312f0d682aeeaf5370701d06dc373945bbe7b1",
       "bytes": null,
-      "actual_bytes": null,
+      "actual_bytes": 17661,
       "sha256": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9",
-      "status": "NOT_AT_PATH",
-      "checks": []
+      "status": "GIT_EXACT_SHA256_MATCH",
+      "checks": [],
+      "actual_path": "01-data-collection/electric-mobility/motus-e-charging/processed/visual_review.json",
+      "actual_sha256": "9623d1dc925e2a10438c158f4982e568bba1b38bd04ed60d62366d7bd22867e9"
     },
     {
       "dataset": "motus-e-charging",
@@ -460,12 +466,14 @@
       "manifest_blob": "6348872319134cb28081e563d12288ba7c3124e8",
       "path": "01-data-collection/electric-mobility/motus-e-charging/processed/profiles/wb/workbook_profile.json",
       "expected_blob": null,
-      "actual_blob": null,
+      "actual_blob": "0b012d35581538ca355816df7ee11d04d738c739",
       "bytes": null,
-      "actual_bytes": null,
+      "actual_bytes": 4733,
       "sha256": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f",
-      "status": "NOT_AT_PATH",
-      "checks": []
+      "status": "GIT_EXACT_SHA256_MATCH",
+      "checks": [],
+      "actual_path": "01-data-collection/electric-mobility/motus-e-charging/processed/workbook_profile.json",
+      "actual_sha256": "ed4bf28f2c29853dbcc9d63895936e32efdaaa74bbc6e8079847011d3c968e4f"
     },
     {
       "dataset": "motus-e-charging",
@@ -632,8 +640,10 @@
       "bytes": null,
       "actual_bytes": 14145,
       "sha256": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5",
-      "status": "GIT_PIN_REVIEW",
-      "checks": []
+      "status": "GIT_EXACT_SHA256_MATCH",
+      "checks": [],
+      "actual_path": "01-data-collection/electric-mobility/public-charging-costs/processed/qa_summary.json",
+      "actual_sha256": "09bbec93163f4d225e46f675a6a5de3cbdf842c3a6ec9b5fec41e9b7470ff3d5"
     },
     {
       "dataset": "public-charging-costs",
@@ -646,8 +656,10 @@
       "bytes": null,
       "actual_bytes": 133638,
       "sha256": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68",
-      "status": "GIT_PIN_REVIEW",
-      "checks": []
+      "status": "GIT_EXACT_SHA256_MATCH",
+      "checks": [],
+      "actual_path": "01-data-collection/electric-mobility/public-charging-costs/processed/source_inventory.json",
+      "actual_sha256": "d1ae0ce2d3fe7d9cede39b8472727f954233f6cc55bf0dd55549e786aa312b68"
     },
     {
       "dataset": "public-charging-costs",
@@ -846,5 +858,10 @@
       "checks": []
     }
   ],
-  "missingInventory": []
+  "missingInventory": [],
+  "counts": {
+    "GIT_PATH_BLOB_SIZE_MATCH": 47,
+    "RELEASE_METADATA_MATCH": 5,
+    "GIT_EXACT_SHA256_MATCH": 6
+  }
 }
