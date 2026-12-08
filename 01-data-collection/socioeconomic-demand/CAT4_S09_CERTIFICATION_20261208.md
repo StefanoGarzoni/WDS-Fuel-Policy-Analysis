@@ -1,5 +1,7 @@
 # Category 4 — scoped S09 certification and evidence index (2026-12-08)
 
+**Responsibility update (2026-12-08):** [Phase 1 final delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
+
 **7/7 datasets scoped S09; M1.3 complete for explicitly selected and tested scopes.** Original MASE certificate retained, six scoped certificates issued. This is not a permanent deployment, category-wide B01–B06 closure, blanket source completeness, general as-of analytical panel, or completed Phase 1. HICP original coverage verified in exhaustive isolated canonical batches; full simultaneous scope completion and view census required at M5.
 
 ## Final S08 independent evidence review

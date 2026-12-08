@@ -1,5 +1,7 @@
 # Project Database — ER Diagram & Table Registry
 
+**Responsibility update (2026-12-08):** [Phase 1 final delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
+
 This is the living inventory for SQL Server. **Designed** means a DDL file is versioned in Git; **logical** means fields and keys have been proposed; **candidate** means a destination family is identified. **Deployed** would require a confirmed connection, executed schema and validation; the frozen local persistent build is verified through B03E2, but no final shared-database release is claimed. **Both MASE monthly and weekly datasets were executed and audited on an ephemeral SQL Server 2022 instance** ([combined monthly/weekly SQL run #44904904171](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171)). Canonical tables use schema `wds`, not legacy `dbo`.
 
 ## Database namespace and execution evidence
@@ -956,3 +958,7 @@ ACI tables populated with native rows, matrix rows and typed facts separately. B
 | cat4_native_scopes/originals/batches, cat4_euro_*, cat4_istat_* + native views | [080](schema/080_cat4_native_scopes.sql) | 30/30 native scopes, 47,522,741 numeric positions; 25 complete individual scopes and five exhaustively isolated HICP scopes; final simultaneous persistence pending |
 | cat4_oil_revision_pairs/revisions + separate candidate view | [081](schema/081_cat4_oil_revision_overlay.sql) | 151,522 delta rows and full bounded 32,471,084 refreshed numeric observations; 017/018 unchanged |
 81/81 numbered migrations PASS; seven full canonical scopes cohabitation verified, 18 additional ISTAT individually and 47 HICP isolated batches. [Scoped S09](../socioeconomic-demand/CAT4_S09_CERTIFICATION_20261208.md). Whole-phase persistence and restore pending.
+
+## Current ER verification boundary — 2026-12-08
+
+81 numbered migrations on the audit branch, 77 on parallel main; all 77 shared filenames and blob SHA values identical. 078–081 add 19 physical tables; exact object list and reuse constraints in the [delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md#architecture-checkpoint-not-final-er-approval). Main's independent B03F0 capacity/B03F1 preparation must be preserved at consolidation. Final exhaustive DDL-to-ER and source-to-table reconciliation is pending M3/M4; this is not yet a frozen final ER. Physical database execution remains a separate workstream.

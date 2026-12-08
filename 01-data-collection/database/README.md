@@ -1,5 +1,7 @@
 # Database Architecture & Source Lineage
 
+**Responsibility update (2026-12-08):** [Phase 1 final delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
+
 [Project](../../README.md) → [Phase 01](../README.md) → **Database**
 
 This directory owns the **shared SQL Server data model**. Individual source folders own acquisition, parsing and validation. Multiple datasets may write different observations into the same canonical table: data remains distinguishable by `source_id`, period, geography, grain and original snapshot fingerprint.
@@ -11,7 +13,7 @@ This directory owns the **shared SQL Server data model**. Individual source fold
 | Artifact | Purpose |
 | --- | --- |
 | [ER.md](ER.md) | Overall entity–relationship diagram, table inventory and design/deployment status |
-| [source_catalog.csv](source_catalog.csv) | Registry of 60 source identifiers (43 primary dataset folders and 17 companion source identifiers), dataset paths and table destinations |
+| [source_catalog.csv](source_catalog.csv) | Registry of 62 catalog records at the 2026-12-08 audit-branch checkpoint (including logical consumers/exclusions); source IDs, dataset paths and table destinations. Final physical/logical mapping to be reconciled in M3/M4 |
 | [schema/001_provenance.sql](schema/001_provenance.sql) | SQL Server DDL for `wds.data_sources` and `wds.source_snapshots` |
 | [schema/002_fuel_prices.sql](schema/002_fuel_prices.sql) | Canonical shared national/aggregate fuel price facts |
 | [schema/003_mase_source_seed.sql](schema/003_mase_source_seed.sql) | Idempotent registration of the MASE monthly source and raw snapshot |

@@ -1,4 +1,6 @@
 # M2 detailed review — 2026-12-08
+
+**Responsibility update (2026-12-08):** [Phase 1 final delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
 Status: IN PROGRESS; certificate review completed, material-gap investigation and exact target-key audits pending. No dataset certification changes and no new facts ingested.
 
 ## Census
