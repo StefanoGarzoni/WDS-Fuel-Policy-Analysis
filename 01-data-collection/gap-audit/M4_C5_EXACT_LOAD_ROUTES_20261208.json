@@ -1,0 +1,2448 @@
+{
+  "status": "C5_EXACT_SQL_ROUTE_AND_ARTIFACT_TREE_BINDING_PASS_STATIC",
+  "category_tree": "c6d48ea36445730060e11bc8d1a76c2703f8452f",
+  "counts": {
+    "datasets": 4,
+    "excluded": 1,
+    "baseline_loaders": 4,
+    "generated_baseline_loaders": 3,
+    "additive_loaders": 2,
+    "raw_manifests": 32,
+    "structured_csv_paths": 52
+  },
+  "baseline_order": [
+    "policy-timeline",
+    "eu-sanctions",
+    "official-press",
+    "opec-decisions"
+  ],
+  "additive_order": [
+    "policy-timeline",
+    "eu-sanctions"
+  ],
+  "datasets": [
+    {
+      "d": "policy-timeline",
+      "kind": "TRACKED_SQL",
+      "facts": {
+        "policy_events": 290,
+        "fuel_excise_rates": 421,
+        "source_snapshots": 359
+      },
+      "add": {
+        "policy_events": 94,
+        "fuel_excise_rates": 144,
+        "source_snapshots": 144
+      },
+      "certified": "v1 certified mask (191 events/287 rates) + GR mask (57 events/88 rates); replaced v1 rows remain loaded but not part of certified analytical union; 069/077 and known-at function v1 only.",
+      "certificates": [
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md",
+          "git_blob": "e3fe222538a0e97d6615ca80618578dd8dcb9fa9",
+          "bytes": 14430
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md",
+          "git_blob": "5d9e973ceeb4534444b69524642213ec6f7248fd",
+          "bytes": 8999
+        }
+      ],
+      "baseline_loader": {
+        "path": "01-data-collection/events-and-news/policy-timeline/load_policy_timeline_sqlserver.sql",
+        "git_blob": "312633beac7bbfdd5612b6a35a8b2fa446047486",
+        "bytes": 463143,
+        "expected_sha256": "c8dfc7ac35a3e83dce57a6dd41029fc430d98b91d5d12c727ffc100c3517e21f",
+        "role": "TRACKED_SQL"
+      },
+      "additive_loader": {
+        "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/load_post_s09_sqlserver.sql",
+        "git_blob": "623aeefddedec66d9c3042ec7ccb01ce0244d27f",
+        "bytes": 162229,
+        "expected_sha256": "f70b0416d75f368f7eaef90ce29230ba81fb6af9a1072c4895659ed9260c4dff"
+      },
+      "validators": [
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/validate_post_s09.sql",
+          "git_blob": "971a170a8aa439c2475b2d172dbdfbf84ba2c622",
+          "bytes": 9872
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/validate_policy_timeline_s07.sql",
+          "git_blob": "06e18641105a396d130185638ea347c853d97b0e",
+          "bytes": 3793
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/validate_policy_timeline_s08.sql",
+          "git_blob": "64671135d0cdba03dd4dc77eff1a0076bb4b0436",
+          "bytes": 6637
+        }
+      ],
+      "raw_manifests": [
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T120637Z.csv",
+          "git_blob": "69917f3e65d6215216a3803bef1c82fb39cbf641",
+          "bytes": 83361,
+          "expected_sha256": "523cd263da0d7ef990b3e9de66556db02796941686e233f2998a2cc3de7bd25b"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T153323Z.csv",
+          "git_blob": "a20faed193079c73756f9f0cd515872c39253adc",
+          "bytes": 88758,
+          "expected_sha256": "fdcbe8d8a1c8dcd2efe6a0c23f42c3b87bbc70507ac69851fe00c9085d01bb23"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T153855Z.csv",
+          "git_blob": "1411defbccc4c97532c8779f9773c027bf8e9962",
+          "bytes": 13641,
+          "expected_sha256": "95bc60bf325ae990243e9f93ae07fba32f2d209969a3c93d6bf88615e1c1b036"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T154148Z.csv",
+          "git_blob": "0bc64a91167ac65b91c73cde115109cc7003b320",
+          "bytes": 2366,
+          "expected_sha256": "a3bbb6554e793d31fc5b1dd55198425e1563b2febf893a85b9cafca5513d7f16"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261203T221645Z.csv",
+          "git_blob": "f738557c7f04f2ca9c9958b7b76f6064fb5fcd9f",
+          "bytes": 61089,
+          "expected_sha256": "c73f508506696fcb54df092b54da1aa7e709b415a78ee9c7ccab5a4b57679635"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261203T222504Z.csv",
+          "git_blob": "926840caa29bd14fbdb5e7cc630fbbb02189a61a",
+          "bytes": 253955,
+          "expected_sha256": "7b8739637b4adcf8eb284d5d78a5785f0b6e7f1664bae6bf0afff524012cea71"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261203T232247Z.csv",
+          "git_blob": "3403ed2df21ab4d4fa7ed44d0f793b3bbde0ef12",
+          "bytes": 682371,
+          "expected_sha256": "8fa4ffa9351bab07ecfc94f8128c75925ef80e10ec6490cfc8f518ab76420f75"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T084536Z.csv",
+          "git_blob": "274088c4da4949179108b9fc41c65f369ca627ab",
+          "bytes": 127784,
+          "expected_sha256": "bca94c196f12b7fdac923b484ad5be137a2f596031af859e310a994e5a908f42"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T085545Z.csv",
+          "git_blob": "e181b229da9f434e9c79043ad40e3a4861c60831",
+          "bytes": 6876,
+          "expected_sha256": "ef3d4ee69c3c56bc018e41de159027c57cba4bc730b7d508a22788e79f656781"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T101201Z.csv",
+          "git_blob": "4bc5ea3b9428d7ca4da16ecea6280c40c3b1e7c2",
+          "bytes": 5684,
+          "expected_sha256": "cb5da31c5dfc04a714c1612906d32b0763dc4a8f4a44150a53960177fd8a3ea2"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T101618Z.csv",
+          "git_blob": "266e033836202e81685669f373ab62c56fd44173",
+          "bytes": 3169,
+          "expected_sha256": "14c9cbd7fdcc05422f3a297fc437a82d122ab2c61de3adf895fc5b1d21a309c5"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T111220Z.csv",
+          "git_blob": "c860b3328805b9f28ab4429f9568c66a3376ff32",
+          "bytes": 128551,
+          "expected_sha256": "525aaf9fa7a020ce8e0fa79f8d464d11527019712c7eb05675022c80c30799b1"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T112556Z.csv",
+          "git_blob": "e16df3520181cffe002cc6a4ba570b462594b3bc",
+          "bytes": 1991,
+          "expected_sha256": "1d1f4752b6e167ad048ed079d2561c31985a5b9016e0ae7271c31b0adc9fe136"
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/fuel_excise_rates.csv",
+          "git_blob": "21a87f10f1fa593d405e72aa68dd9f68ef421f66",
+          "bytes": 154320,
+          "expected_sha256": "481b3ac82d7120ac72c8af7dc85f07b14d60c8996f734830ecf31f7e4f24d1f0",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/policy_events.csv",
+          "git_blob": "844eca0ed6fcda76de284f311d1bb5c1aa4fcc57",
+          "bytes": 173866,
+          "expected_sha256": "4201a9e5ea52defd7e076c911506fa564d3df6edb794a4bf97d788a62f13eae3",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s04_article_profile.csv",
+          "git_blob": "0e92ac686423899f6962a282800887c22058ea2f",
+          "bytes": 430487,
+          "expected_sha256": "1d7dc4a303462fe795c5759acc3f4eee7e22dd3e50428a21fb8acf1432ae0a73",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s04_search_hits.csv",
+          "git_blob": "93b11cb8cbb903cf3380b53eecaba52624cdff7e",
+          "bytes": 305904,
+          "expected_sha256": "009da1c65a0e4aa1f00ceb732dec89e508164cc2706932333dfcf11beeec6cbc",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s05_act_checks.csv",
+          "git_blob": "7f3e95db6cfb42e06b166109b4a6c7129cfef9bc",
+          "bytes": 30890,
+          "expected_sha256": "0668af093955d2097d25d3d8e405e471c4d87829afc1859c236da9a9b92a6300",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s05_candidate_acts.csv",
+          "git_blob": "f069a391bffe8e60315498afbfdb740ed3c4da06",
+          "bytes": 48875,
+          "expected_sha256": "4e8fc21f283e2e558e06ffbaa253e3e44fb3682d3b5033d7905d31c385d38f7f",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s06_article_screen.csv",
+          "git_blob": "48d3bd216fa16599b49b487948995e3d6bf887e9",
+          "bytes": 241818,
+          "expected_sha256": "7abe366df593c6d7b70c2e23a77c930ed6f29fee46898bdc1db80407dd4e1c1b",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s08_mase_excise_gap_review.csv",
+          "git_blob": "6b0f7f4533ea558ef8d5e2d13c352111f13d8ae1",
+          "bytes": 13634,
+          "expected_sha256": "bfefb2e0958d95ec773056ad232a1cd4599520d66ed0095a00c0caf97913dfef",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s09_certified_rows.csv",
+          "git_blob": "39090b8d669389a64150ce96585ad740a9f29a22",
+          "bytes": 37263,
+          "expected_sha256": "2e1f92e535dd688f6248c43f37995a18345f32435e5dbfe7db8923bf35df9827",
+          "role": "CERTIFIED_SELECTION"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/policy_events.csv",
+          "git_blob": "844eca0ed6fcda76de284f311d1bb5c1aa4fcc57",
+          "bytes": 173866,
+          "certified_sha256": "4201a9e5ea52defd7e076c911506fa564d3df6edb794a4bf97d788a62f13eae3",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/fuel_excise_rates.csv",
+          "git_blob": "21a87f10f1fa593d405e72aa68dd9f68ef421f66",
+          "bytes": 154320,
+          "certified_sha256": "481b3ac82d7120ac72c8af7dc85f07b14d60c8996f734830ecf31f7e4f24d1f0",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s09_certified_rows.csv",
+          "git_blob": "39090b8d669389a64150ce96585ad740a9f29a22",
+          "bytes": 37263,
+          "certified_sha256": "2e1f92e535dd688f6248c43f37995a18345f32435e5dbfe7db8923bf35df9827",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s06_article_screen.csv",
+          "git_blob": "48d3bd216fa16599b49b487948995e3d6bf887e9",
+          "bytes": 241818,
+          "certified_sha256": "7abe366df593c6d7b70c2e23a77c930ed6f29fee46898bdc1db80407dd4e1c1b",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s05_act_checks.csv",
+          "git_blob": "7f3e95db6cfb42e06b166109b4a6c7129cfef9bc",
+          "bytes": 30890,
+          "certified_sha256": "0668af093955d2097d25d3d8e405e471c4d87829afc1859c236da9a9b92a6300",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s05_candidate_acts.csv",
+          "git_blob": "f069a391bffe8e60315498afbfdb740ed3c4da06",
+          "bytes": 48875,
+          "certified_sha256": "4e8fc21f283e2e558e06ffbaa253e3e44fb3682d3b5033d7905d31c385d38f7f",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s04_article_profile.csv",
+          "git_blob": "0e92ac686423899f6962a282800887c22058ea2f",
+          "bytes": 430487,
+          "certified_sha256": "1d7dc4a303462fe795c5759acc3f4eee7e22dd3e50428a21fb8acf1432ae0a73",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s04_search_hits.csv",
+          "git_blob": "93b11cb8cbb903cf3380b53eecaba52624cdff7e",
+          "bytes": 305904,
+          "certified_sha256": "009da1c65a0e4aa1f00ceb732dec89e508164cc2706932333dfcf11beeec6cbc",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/s08_mase_excise_gap_review.csv",
+          "git_blob": "6b0f7f4533ea558ef8d5e2d13c352111f13d8ae1",
+          "bytes": 13634,
+          "certified_sha256": "bfefb2e0958d95ec773056ad232a1cd4599520d66ed0095a00c0caf97913dfef",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/S07_SQL_RUN.log",
+          "git_blob": "9e64e8feb05a5bde2054c4d10ee9a86afaf75b69",
+          "bytes": 5693,
+          "certified_sha256": "58f18fd7e086495010a06e5b3400c1601908cc64a08830c707d8c3642b0f7746",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/processed/S08_SQL_RUN.log",
+          "git_blob": "ce83dffe5b9f87785c5ae37f31fb798ca21d7266",
+          "bytes": 11743,
+          "certified_sha256": "43b2009e66b26ac344f8445c8994ab2bfb7053c0ccbb1083c2c1819ff2ae7327",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/acquire_policy_timeline.py",
+          "git_blob": "2dae21e7c6f39ae7e280fc266f34385610a6dbf4",
+          "bytes": 21538,
+          "certified_sha256": "9f619346057b28bd8eb379988eab9d5c4982d0ad3b431cb792a4f143e96315d1",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/profile_policy_timeline.py",
+          "git_blob": "d5e2a08a3976492b9cb3539305efd864f701591e",
+          "bytes": 4730,
+          "certified_sha256": "a1a2f7aacaaa011e0066a0a03f4bfbe4e2036c4662821209ad692d2f479d9cbc",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/validate_policy_timeline.py",
+          "git_blob": "2205204cc1a39622d836e938aef01aa0baf48a4f",
+          "bytes": 6511,
+          "certified_sha256": "0d0d40445f3d432af563e726baf3178cb20b13a5e734c19120d7b3eb675e6488",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/normalize_policy_timeline.py",
+          "git_blob": "41350f9621515ddf23fb7dbc12b7597e88e32f36",
+          "bytes": 7262,
+          "certified_sha256": "65c23e352686a58a669b799dff76afa8c321f1d288b2bdf9bf3e05bf60fa3d18",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/review_mase_excise_gaps.py",
+          "git_blob": "8c4a55c51aba285a16e69bb2da76579dc4a972ce",
+          "bytes": 15574,
+          "certified_sha256": "d40fb7f20cf5d976fc2b4e8bdb66e0e3f66723f56562e6387750ee4d112f689c",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/certify_policy_timeline.py",
+          "git_blob": "e65e8f98c5fe3bd3febdfbeb675bbd938d1d0491",
+          "bytes": 3081,
+          "certified_sha256": "6e0363f101ba25409c121cf0a5a73adbad3a2228e95228198502d15a40fed78b",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/build_loader_policy_timeline.py",
+          "git_blob": "1fe9e71211184e8bf80b7f2dc8a4ce05dd2ef2b7",
+          "bytes": 6851,
+          "certified_sha256": "cc741cf5551b2d041d78e92d10cac865c5cb13e863b3013d2afe15aa43b75b89",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/build_mase_monthly_s08_loader.py",
+          "git_blob": "8a17ec86a6a72f542ec5ef3d5614c4e1de76d887",
+          "bytes": 5128,
+          "certified_sha256": "8e21554e0779607238c57ad54fced638a6bbfbf7843cc5692576dccb25b3d922",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/load_policy_timeline_sqlserver.sql",
+          "git_blob": "312633beac7bbfdd5612b6a35a8b2fa446047486",
+          "bytes": 463143,
+          "certified_sha256": "c8dfc7ac35a3e83dce57a6dd41029fc430d98b91d5d12c727ffc100c3517e21f",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/mase_monthly_s08_loader.sql",
+          "git_blob": "ab3af38ca89d02558a2a7afd84332f69c06565da",
+          "bytes": 165690,
+          "certified_sha256": "e7ec6eedf099396fa3d798e4d535dbd672349a1fefc12d34ae2cd62a2fca0b6a",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/validate_policy_timeline_s07.sql",
+          "git_blob": "06e18641105a396d130185638ea347c853d97b0e",
+          "bytes": 3793,
+          "certified_sha256": "6fb3bbe37c09f0e380646fbddd0ae3e5a0cba6f4d5d348b2d1f6c02dfa9f1a7c",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/validate_policy_timeline_s08.sql",
+          "git_blob": "64671135d0cdba03dd4dc77eff1a0076bb4b0436",
+          "bytes": 6637,
+          "certified_sha256": "3f5615a00b9190c84f9ae3231080e592645174fbe4db98295ff784dd3d274a0b",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/run_sql_validation.sh",
+          "git_blob": "d2c70dec1d177838c4f211d086fedd7b58b3b5ad",
+          "bytes": 16127,
+          "certified_sha256": "13020f0ba573527c368b5f7c45bd32cc8581da320336b0e02579402888495962",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261203T221645Z.csv",
+          "git_blob": "f738557c7f04f2ca9c9958b7b76f6064fb5fcd9f",
+          "bytes": 61089,
+          "certified_sha256": "c73f508506696fcb54df092b54da1aa7e709b415a78ee9c7ccab5a4b57679635",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261203T222504Z.csv",
+          "git_blob": "926840caa29bd14fbdb5e7cc630fbbb02189a61a",
+          "bytes": 253955,
+          "certified_sha256": "7b8739637b4adcf8eb284d5d78a5785f0b6e7f1664bae6bf0afff524012cea71",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261203T232247Z.csv",
+          "git_blob": "3403ed2df21ab4d4fa7ed44d0f793b3bbde0ef12",
+          "bytes": 682371,
+          "certified_sha256": "8fa4ffa9351bab07ecfc94f8128c75925ef80e10ec6490cfc8f518ab76420f75",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T084536Z.csv",
+          "git_blob": "274088c4da4949179108b9fc41c65f369ca627ab",
+          "bytes": 127784,
+          "certified_sha256": "bca94c196f12b7fdac923b484ad5be137a2f596031af859e310a994e5a908f42",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T085545Z.csv",
+          "git_blob": "e181b229da9f434e9c79043ad40e3a4861c60831",
+          "bytes": 6876,
+          "certified_sha256": "ef3d4ee69c3c56bc018e41de159027c57cba4bc730b7d508a22788e79f656781",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T101201Z.csv",
+          "git_blob": "4bc5ea3b9428d7ca4da16ecea6280c40c3b1e7c2",
+          "bytes": 5684,
+          "certified_sha256": "cb5da31c5dfc04a714c1612906d32b0763dc4a8f4a44150a53960177fd8a3ea2",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T101618Z.csv",
+          "git_blob": "266e033836202e81685669f373ab62c56fd44173",
+          "bytes": 3169,
+          "certified_sha256": "14c9cbd7fdcc05422f3a297fc437a82d122ab2c61de3adf895fc5b1d21a309c5",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T111220Z.csv",
+          "git_blob": "c860b3328805b9f28ab4429f9568c66a3376ff32",
+          "bytes": 128551,
+          "certified_sha256": "525aaf9fa7a020ce8e0fa79f8d464d11527019712c7eb05675022c80c30799b1",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/raw/SNAPSHOT_MANIFEST_20261204T112556Z.csv",
+          "git_blob": "e16df3520181cffe002cc6a4ba570b462594b3bc",
+          "bytes": 1991,
+          "certified_sha256": "1d1f4752b6e167ad048ed079d2561c31985a5b9016e0ae7271c31b0adc9fe136",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_policy_events.csv",
+          "git_blob": "7440a1dbdc1eceb936855962d440e3886e14675e",
+          "bytes": 47761,
+          "certified_sha256": "bbb188b9592cbd70bd527fc9e475184d1afcb1a00307820f03c0247c3d17cead",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_fuel_excise_rates.csv",
+          "git_blob": "32e13c2bca0ef4c571e710154d145ae10ee0bf97",
+          "bytes": 55508,
+          "certified_sha256": "7c388c1ba4a1a0088d47681a514be2622144e004b782ceca790453ad2d2de394",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_s09_certified_rows.csv",
+          "git_blob": "6bf40255ecf908fd9162bfd584b1c64658830623",
+          "bytes": 13046,
+          "certified_sha256": "a9d33e083668ff57084f7b58b0a18f100f72d86b4b429092777ef43a62aca837",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_article_screen.csv",
+          "git_blob": "27edc6b8e9595132cb8ae6e0d334f14f5a21b231",
+          "bytes": 25710,
+          "certified_sha256": "b22abc61f49593d686d0120f6c75889a7cb371a3002cc749a285f1eca3971488",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_event_url_fix.csv",
+          "git_blob": "c2a49db5c766dcacb2f77bf208632fede69dbea0",
+          "bytes": 23903,
+          "certified_sha256": "5ccf790dbd612c994198c30901b1ba18ddecc1bb412182e45be93d69f4485f79",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_lead_act_checks.csv",
+          "git_blob": "18e45b7f1e40f6926ea5e2aa7ab5cbd549874731",
+          "bytes": 316,
+          "certified_sha256": "245c054f9955220fc912c438ab850b0c4c5f9b7120289fce0b51eeea2b7a062b",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/gr_allegato_I_versions.csv",
+          "git_blob": "34f38422e85bc9eb15a00b602c1abaaf5a558280",
+          "bytes": 2114,
+          "certified_sha256": "b50d316e19fd15a29fc8b0fdb95a1f116def065ea3b393fdfbb70973323cce09",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/load_post_s09_sqlserver.sql",
+          "git_blob": "623aeefddedec66d9c3042ec7ccb01ce0244d27f",
+          "bytes": 162229,
+          "certified_sha256": "f70b0416d75f368f7eaef90ce29230ba81fb6af9a1072c4895659ed9260c4dff",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/validate_post_s09.sql",
+          "git_blob": "971a170a8aa439c2475b2d172dbdfbf84ba2c622",
+          "bytes": 9872,
+          "certified_sha256": "d68725625cf81212dc5952c8635e464b4e3f9f6316569c818a335af93cc1f97f",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/build_post_s09.py",
+          "git_blob": "7e955a8e8e8dad4dcc8de3a5a3764b0ce9cefb6f",
+          "bytes": 17466,
+          "certified_sha256": "e3be6c2395c28a7af32d04072603549f28ade63ba772f484e2fe9c0a48b1b85e",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/build_loader_post_s09.py",
+          "git_blob": "00a18d3b0eef0778e8ffca833202ae9e53881637",
+          "bytes": 8093,
+          "certified_sha256": "c716e64dd3c7b000e59f387d8923b44bceacf070d88e1bd47766d2ac230bf803",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/acquire_post_s09.py",
+          "git_blob": "3b2e1b4c87bcee9e7f23a8143ba0bf109d42fcf2",
+          "bytes": 14137,
+          "certified_sha256": "f7a7cf0dc89014bfd45a11ee5e1bce52bcf41424930f9173b9f295289f070469",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/post_s09_audit.json",
+          "git_blob": "bc274ba045da8420f4ef7e7dc512e88bec437d96",
+          "bytes": 10813,
+          "certified_sha256": "ac8cfe2aa7cb258d54df910a85558f9167ddca1070dab1fb8ea9779436597137",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/post_s09_targets.json",
+          "git_blob": "bbd759a512bdf551258b731f54153c9d761fbbfd",
+          "bytes": 6716,
+          "certified_sha256": "86273de17a236ad5162fe0404366c9c5c5cf20a7ed20d2ef1a725e660f185ce6",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T120637Z.csv",
+          "git_blob": "69917f3e65d6215216a3803bef1c82fb39cbf641",
+          "bytes": 83361,
+          "certified_sha256": "523cd263da0d7ef990b3e9de66556db02796941686e233f2998a2cc3de7bd25b",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T153323Z.csv",
+          "git_blob": "a20faed193079c73756f9f0cd515872c39253adc",
+          "bytes": 88758,
+          "certified_sha256": "fdcbe8d8a1c8dcd2efe6a0c23f42c3b87bbc70507ac69851fe00c9085d01bb23",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T153855Z.csv",
+          "git_blob": "1411defbccc4c97532c8779f9773c027bf8e9962",
+          "bytes": 13641,
+          "certified_sha256": "95bc60bf325ae990243e9f93ae07fba32f2d209969a3c93d6bf88615e1c1b036",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T154148Z.csv",
+          "git_blob": "0bc64a91167ac65b91c73cde115109cc7003b320",
+          "bytes": 2366,
+          "certified_sha256": "a3bbb6554e793d31fc5b1dd55198425e1563b2febf893a85b9cafca5513d7f16",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/gap-recovery/P06_SQL_RUN.log",
+          "git_blob": "935385b76d72fafeca85a1aeb46037bf1bcd494d",
+          "bytes": 12405,
+          "certified_sha256": "a7daf1072bf3d75bea33f57f81c8161c6c8f540b9e910d22d089a6bf96d5c904",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/run_p06_sql.sh",
+          "git_blob": "e8fedb418f59592bd8f006f4773d885661f34645",
+          "bytes": 22735,
+          "certified_sha256": "60ce1a16150a48ac5117f81530c71ddb32c9608cb5ad21ab248129b5ad2e090e",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/p06_compare.py",
+          "git_blob": "ad195b494ff8858b1cdfcfaed4358f7e7ad488f4",
+          "bytes": 9509,
+          "certified_sha256": "21a6d938d5fc24e4138e91423de3eb707faf6123a7f63ac984b1313fc2bf198b",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/certify_post_s09.py",
+          "git_blob": "b1feb15a6456539cceda0ef0d05bf443a515899c",
+          "bytes": 6165,
+          "certified_sha256": "6d5410a78ce4b9a7a579de9f8c4580bef14d8256cf30ee484578a23b7b03a6d7",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/policy-timeline/CERTIFICATION.md",
+          "git_blob": "e3fe222538a0e97d6615ca80618578dd8dcb9fa9",
+          "bytes": 14430,
+          "certified_sha256": "855b1d718ec481c6a85a23ebdeb5c2a643d3ac3507cefac21a5ab5dcad417b66",
+          "certificate": "01-data-collection/events-and-news/policy-timeline/gap-recovery/CERTIFICATION_POST_S09.md"
+        }
+      ]
+    },
+    {
+      "d": "eu-sanctions",
+      "kind": "GENERATED_SQL_FROM_TRACKED_RAW_AND_EXPORTS",
+      "facts": {
+        "policy_events": 307,
+        "sanction_energy_provisions": 466,
+        "sanction_act_regimes": 310,
+        "source_snapshots": 307
+      },
+      "add": {
+        "sanction_energy_provisions_by_reference": 7
+      },
+      "certified": "307 events, 466 explicit provisions, 310 regimes; by-reference 7 rows separate 076. G6 CIF MED join descriptive; do not load as facts.",
+      "certificates": [
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md",
+          "git_blob": "a385f94c0fbc059945f61e86b020e2fcf111c934",
+          "bytes": 12820
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md",
+          "git_blob": "9471d930a2744b623ed860f69ce6eea980cfbf59",
+          "bytes": 7061
+        }
+      ],
+      "baseline_loader": {
+        "path": "01-data-collection/events-and-news/eu-sanctions/load_eu_sanctions_sqlserver.sql",
+        "expected_sha256": "525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54",
+        "role": "GENERATED_SQL_FROM_TRACKED_RAW_AND_EXPORTS",
+        "generator": {
+          "path": "01-data-collection/events-and-news/eu-sanctions/build_loader_eu_sanctions.py",
+          "git_blob": "62173726a9096f3130e6942b6723f582642434a0",
+          "bytes": 8228
+        },
+        "command": "python -I -B build_loader_eu_sanctions.py",
+        "cwd": "01-data-collection/events-and-news/eu-sanctions"
+      },
+      "additive_loader": {
+        "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/load_post_s09_sqlserver.sql",
+        "git_blob": "fd464ef30ffb30c6f30569acd6a1e4b7f8d58065",
+        "bytes": 11281,
+        "expected_sha256": "1408fadcb279cb492b309fd4f74d7098d5c97d6a3f15f8faf1939d2320ef816b"
+      },
+      "validators": [
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/validate_post_s09.sql",
+          "git_blob": "5d58442db02bfeb5b2b1a2ca27812e921f148557",
+          "bytes": 6041
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/validate_eu_sanctions_s07.sql",
+          "git_blob": "4ae80c34018ece54c04ea33ccb3c717e3adc5518",
+          "bytes": 5622
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/validate_eu_sanctions_s08.sql",
+          "git_blob": "44bc8da06d740ecafa4bfe234d9af525f7e18c21",
+          "bytes": 7038
+        }
+      ],
+      "raw_manifests": [
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T120509Z.csv",
+          "git_blob": "9207c8092bb7bbf718588657d8c498c250ac5095",
+          "bytes": 6955,
+          "expected_sha256": "5a3b4ecb4d817bfb0c5cca057b980229e018ee798f45156c2d92fac14ff891ba"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261203T221412Z.csv",
+          "git_blob": "2352fd6e98ab451f27f7cd02f7a708a95642e55e",
+          "bytes": 68436,
+          "expected_sha256": "9077a466182e4d7b75f5644e276027272e82487544775f3a70b8db6ea6803d97"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261203T222226Z.csv",
+          "git_blob": "b33c0ea0c96562985e82af57873aa1aa99f8e3cc",
+          "bytes": 6137,
+          "expected_sha256": "39a96bdda9b46bce65d5379a611040284f3db1168e82f6c46fba981adf8b672a"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T100843Z.csv",
+          "git_blob": "f22636757e2284ce4e24fe2ab2c41672c98fc86b",
+          "bytes": 15262,
+          "expected_sha256": "1d6f1e29acbc38c7f0cea6151789a8073200749da295891d7f92e03172420a6b"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T101728Z.csv",
+          "git_blob": "c3cce9dfe9cfc492687bfd427309bb40723dd5ff",
+          "bytes": 4152,
+          "expected_sha256": "240c0c5c2c5a069393f822febf14feec6c355b77b362046e9666608e226cac6e"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T101831Z.csv",
+          "git_blob": "8e59c3ea06cb6afb4059c160177f1cc3309c05b0",
+          "bytes": 548,
+          "expected_sha256": "97cda435bf9fcfd1e0261b19864423a100869e29686efcc174f61b4d99ae39a6"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102107Z.csv",
+          "git_blob": "19a966c6882fedf4a62290147ff10321e0d69711",
+          "bytes": 1717,
+          "expected_sha256": "8a582a21c7f1c44e5a314b8d02fd646874b785d77d4d9c52f4c01ab945acb3fa"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102130Z.csv",
+          "git_blob": "4024f1b63cc7e9baee3301869027686f833e7197",
+          "bytes": 700,
+          "expected_sha256": "b386be6b611c3dc92bc90b6a2e7580b50a46223954ea29f7e0a5826fb0cb018d"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102154Z.csv",
+          "git_blob": "8a93191ed11a20bf739aa2ad7f5c8a5373c7186d",
+          "bytes": 3402,
+          "expected_sha256": "51e23fa45a9c59979736a9ea12e028e8cf85819c74a2b473fb5c25eab291d8dd"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102224Z.csv",
+          "git_blob": "4d6ae41295bb9c9aae48884a0435e80c51fd8a21",
+          "bytes": 36316,
+          "expected_sha256": "cd0baa64c0527ac01e16b9ee0720c4780207b2e8fba8d518b61ef4e1666892f8"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102428Z.csv",
+          "git_blob": "8336145d8b2c67b2c83019619b6542965b1ed9a2",
+          "bytes": 120986,
+          "expected_sha256": "757d42fe0279a28f70042d8d26edc010f55f6593ac8eca436e5bc696ccb143a2"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102941Z.csv",
+          "git_blob": "48c70cf37c268a2f8562d9e30376a4401bfd8ce2",
+          "bytes": 143908,
+          "expected_sha256": "9e89a5a4cdabbbf6c507f331a13d15dc50633a8cf1e9417184a9f152566617ea"
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/policy_events.csv",
+          "git_blob": "4a35079c5862aa90f4676c8f70b78e80130113c0",
+          "bytes": 164892,
+          "expected_sha256": "14f7b919145c7b59d2e6ff8220ce9ffae3e0a9ccd58a5e6abc8b391e16e1a9c4",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s03_related_acts_review.csv",
+          "git_blob": "2586e3db0a80927b49a3e53dcaccc0f616356bfd",
+          "bytes": 73230,
+          "expected_sha256": "a0561f887c18d87f67d17e9cdc5de4d217d28205d56d44983b0a029a2390b51b",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s04_act_profile.csv",
+          "git_blob": "8c7deefe51ecdb0488338d9e63fba23b454b6916",
+          "bytes": 122835,
+          "expected_sha256": "6d4c8eec57d68a2f8f94d82d703a46694f9ebfe0fc276914e6930329c3633d0c",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s04_metadata_only_corrigenda.csv",
+          "git_blob": "0e12b2ec8ab293f4ce0f46b3eb653fd02bdb1b41",
+          "bytes": 41731,
+          "expected_sha256": "43fc0a4f272dd3b90845529ab8a9acb92ee1f3159f0465a731530618115e91c1",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s05_act_checks.csv",
+          "git_blob": "20153337ab2f278dda32426a4d7db4dd040e2400",
+          "bytes": 60868,
+          "expected_sha256": "d89725afbcdceca00e6cf115c4bb6a96974d920edff0121dbc1521da585947c7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s05_consolidation_crosscheck.csv",
+          "git_blob": "d98b5eeff6b60f17038f373661de2831a98004b2",
+          "bytes": 31164,
+          "expected_sha256": "8dc9686b930c7802bb8bb4c35a7a8353e9300d2fc799b010339f21a7bedd149b",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s06_date_extraction_log.csv",
+          "git_blob": "95eda4459ff8eb975079f123ab36c39658d9a1c8",
+          "bytes": 67325,
+          "expected_sha256": "db3ef720e164b36d23464a4cc5408e95f667f6328395711173d591dcf4ead455",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s06_date_review.csv",
+          "git_blob": "b11677717d5cf02978503ef2c92f3e53721af844",
+          "bytes": 173372,
+          "expected_sha256": "5661963bfc3c44ff1919b916fa3ffc591d6cdeb0c8ede81bc42adcdce292c97a",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s06_review_acts.csv",
+          "git_blob": "428654197251e56ffd467969048fa9dc337e522f",
+          "bytes": 5513,
+          "expected_sha256": "e9ecc77b7159edc33dd3c37786e9eff0d577374a5ea8be168f2ee5b1369213db",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s08_open_case_review.csv",
+          "git_blob": "8030243f1f0e64885d77ba31e61e4df548d4343a",
+          "bytes": 22292,
+          "expected_sha256": "c3dec6fd51fd53eca44730b44d928e93fc1de68a8077ce7e3d0e42fcb23e8480",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/sanction_act_regimes.csv",
+          "git_blob": "44fb92471fab56aa1f2d4651a543e6cf322e9748",
+          "bytes": 38804,
+          "expected_sha256": "e262bef06c2d67d503bba06f973657193363681d37f4dcb3c8a7932938bc9d40",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/sanction_energy_provisions.csv",
+          "git_blob": "c552691b35ec8641372d3c110cfd3cd50f1b889b",
+          "bytes": 9437563,
+          "expected_sha256": "864c650b8235a6d8f3d4d57e173b5835bdf5b98993e2122415c5c37148dc6cd8",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/policy_events.csv",
+          "git_blob": "4a35079c5862aa90f4676c8f70b78e80130113c0",
+          "bytes": 164892,
+          "certified_sha256": "14f7b919145c7b59d2e6ff8220ce9ffae3e0a9ccd58a5e6abc8b391e16e1a9c4",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/sanction_energy_provisions.csv",
+          "git_blob": "c552691b35ec8641372d3c110cfd3cd50f1b889b",
+          "bytes": 9437563,
+          "certified_sha256": "864c650b8235a6d8f3d4d57e173b5835bdf5b98993e2122415c5c37148dc6cd8",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/sanction_act_regimes.csv",
+          "git_blob": "44fb92471fab56aa1f2d4651a543e6cf322e9748",
+          "bytes": 38804,
+          "certified_sha256": "e262bef06c2d67d503bba06f973657193363681d37f4dcb3c8a7932938bc9d40",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s06_date_extraction_log.csv",
+          "git_blob": "95eda4459ff8eb975079f123ab36c39658d9a1c8",
+          "bytes": 67325,
+          "certified_sha256": "db3ef720e164b36d23464a4cc5408e95f667f6328395711173d591dcf4ead455",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s06_date_review.csv",
+          "git_blob": "b11677717d5cf02978503ef2c92f3e53721af844",
+          "bytes": 173372,
+          "certified_sha256": "5661963bfc3c44ff1919b916fa3ffc591d6cdeb0c8ede81bc42adcdce292c97a",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s06_review_acts.csv",
+          "git_blob": "428654197251e56ffd467969048fa9dc337e522f",
+          "bytes": 5513,
+          "certified_sha256": "e9ecc77b7159edc33dd3c37786e9eff0d577374a5ea8be168f2ee5b1369213db",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s08_open_case_review.csv",
+          "git_blob": "8030243f1f0e64885d77ba31e61e4df548d4343a",
+          "bytes": 22292,
+          "certified_sha256": "c3dec6fd51fd53eca44730b44d928e93fc1de68a8077ce7e3d0e42fcb23e8480",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s05_act_checks.csv",
+          "git_blob": "20153337ab2f278dda32426a4d7db4dd040e2400",
+          "bytes": 60868,
+          "certified_sha256": "d89725afbcdceca00e6cf115c4bb6a96974d920edff0121dbc1521da585947c7",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s05_consolidation_crosscheck.csv",
+          "git_blob": "d98b5eeff6b60f17038f373661de2831a98004b2",
+          "bytes": 31164,
+          "certified_sha256": "8dc9686b930c7802bb8bb4c35a7a8353e9300d2fc799b010339f21a7bedd149b",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s04_act_profile.csv",
+          "git_blob": "8c7deefe51ecdb0488338d9e63fba23b454b6916",
+          "bytes": 122835,
+          "certified_sha256": "6d4c8eec57d68a2f8f94d82d703a46694f9ebfe0fc276914e6930329c3633d0c",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s04_metadata_only_corrigenda.csv",
+          "git_blob": "0e12b2ec8ab293f4ce0f46b3eb653fd02bdb1b41",
+          "bytes": 41731,
+          "certified_sha256": "43fc0a4f272dd3b90845529ab8a9acb92ee1f3159f0465a731530618115e91c1",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/s03_related_acts_review.csv",
+          "git_blob": "2586e3db0a80927b49a3e53dcaccc0f616356bfd",
+          "bytes": 73230,
+          "certified_sha256": "a0561f887c18d87f67d17e9cdc5de4d217d28205d56d44983b0a029a2390b51b",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/S07_SQL_RUN.log",
+          "git_blob": "880de49c6ba2b4c01b98e0324a3a2202e1a68650",
+          "bytes": 6085,
+          "certified_sha256": "817343cb2e4ce73c5d6c9231f7559d994d3e741a774b91f041d054824d5fdc92",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/processed/S08_SQL_RUN.log",
+          "git_blob": "d319dac7901bec8e68cf3a18f0068ddb68b5e783",
+          "bytes": 7548,
+          "certified_sha256": "a36efe8401c7b8f0cbca1ea37f211325407b31cd694ccf6864661ef7c483a883",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/corrections.json",
+          "git_blob": "fae7e34c2236193ad939312e6c8764adb575b722",
+          "bytes": 1298,
+          "certified_sha256": "9155383acb8c355237a8d78a4f602bc56189429498b7a519f11d0ce93e88222b",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/acquire_eu_sanctions.py",
+          "git_blob": "cf12beed7b94dfe1bdc0a948d4337386e8491707",
+          "bytes": 18970,
+          "certified_sha256": "c40baa20b0ade625ad8407088d4bfebd30f39fbb110c351f9b4381b0f90c21c4",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/profile_eu_sanctions.py",
+          "git_blob": "cab95e93c59084cc92967eae83005e6ebef68948",
+          "bytes": 8982,
+          "certified_sha256": "cda802ed826fd591f1816133621869b74dad7d9b83384e291f6e22f2c85547a1",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/validate_eu_sanctions.py",
+          "git_blob": "9d9608fabbaf67168651b291488e561ed2c5221b",
+          "bytes": 12789,
+          "certified_sha256": "ea50e73fcecf861ff73b08eba6afe0433f7f3b22c78dadd364c88a7b9f09d036",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/normalize_eu_sanctions.py",
+          "git_blob": "03c2c3f3d83dc0b67888c4b9f289c681aa09117c",
+          "bytes": 18026,
+          "certified_sha256": "78f5197e82be17e1cf46056ae58ccf1514565941e314b78add2f60144133edcf",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/review_s08_open_cases.py",
+          "git_blob": "d699b098f1b028219e24a80cd1c4490d4575b4bc",
+          "bytes": 5004,
+          "certified_sha256": "48a084c8fb893562c112c7ae4b044d137ea12a59d778255ac4eaa003d1334a9c",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/build_loader_eu_sanctions.py",
+          "git_blob": "62173726a9096f3130e6942b6723f582642434a0",
+          "bytes": 8228,
+          "certified_sha256": "415821791f1fc4293a3544595622211475df7e4e1763e9ea70a7f531857c05e1",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/build_partner_s08_loader.py",
+          "git_blob": "d487459e2da377405f4c6250bb816b2fb20ff5dc",
+          "bytes": 8028,
+          "certified_sha256": "a10e216b6cfac62014b6f73ed921af93774c7e44515ad69653cbe8158dec1302",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/validate_eu_sanctions_s07.sql",
+          "git_blob": "4ae80c34018ece54c04ea33ccb3c717e3adc5518",
+          "bytes": 5622,
+          "certified_sha256": "0f8bcb2fd0cb4e41b1631a79ecb2e7da43bd3d949062170d0a6b5ebdffcc4639",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/validate_eu_sanctions_s08.sql",
+          "git_blob": "44bc8da06d740ecafa4bfe234d9af525f7e18c21",
+          "bytes": 7038,
+          "certified_sha256": "43944ca585438c04d994df7cc8a59eaf220015b8835536d7bf9294f919271bcc",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/run_sql_validation.sh",
+          "git_blob": "e0876a17ac28a427922da7daa7cb991d6e0ab508",
+          "bytes": 20319,
+          "certified_sha256": "886b88b989a6443319a274491ac3a0db36fd24a1ef58261891e9ce4b5e4f8095",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261203T221412Z.csv",
+          "git_blob": "2352fd6e98ab451f27f7cd02f7a708a95642e55e",
+          "bytes": 68436,
+          "certified_sha256": "9077a466182e4d7b75f5644e276027272e82487544775f3a70b8db6ea6803d97",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261203T222226Z.csv",
+          "git_blob": "b33c0ea0c96562985e82af57873aa1aa99f8e3cc",
+          "bytes": 6137,
+          "certified_sha256": "39a96bdda9b46bce65d5379a611040284f3db1168e82f6c46fba981adf8b672a",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T100843Z.csv",
+          "git_blob": "f22636757e2284ce4e24fe2ab2c41672c98fc86b",
+          "bytes": 15262,
+          "certified_sha256": "1d6f1e29acbc38c7f0cea6151789a8073200749da295891d7f92e03172420a6b",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T101728Z.csv",
+          "git_blob": "c3cce9dfe9cfc492687bfd427309bb40723dd5ff",
+          "bytes": 4152,
+          "certified_sha256": "240c0c5c2c5a069393f822febf14feec6c355b77b362046e9666608e226cac6e",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T101831Z.csv",
+          "git_blob": "8e59c3ea06cb6afb4059c160177f1cc3309c05b0",
+          "bytes": 548,
+          "certified_sha256": "97cda435bf9fcfd1e0261b19864423a100869e29686efcc174f61b4d99ae39a6",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102107Z.csv",
+          "git_blob": "19a966c6882fedf4a62290147ff10321e0d69711",
+          "bytes": 1717,
+          "certified_sha256": "8a582a21c7f1c44e5a314b8d02fd646874b785d77d4d9c52f4c01ab945acb3fa",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102130Z.csv",
+          "git_blob": "4024f1b63cc7e9baee3301869027686f833e7197",
+          "bytes": 700,
+          "certified_sha256": "b386be6b611c3dc92bc90b6a2e7580b50a46223954ea29f7e0a5826fb0cb018d",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102154Z.csv",
+          "git_blob": "8a93191ed11a20bf739aa2ad7f5c8a5373c7186d",
+          "bytes": 3402,
+          "certified_sha256": "51e23fa45a9c59979736a9ea12e028e8cf85819c74a2b473fb5c25eab291d8dd",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102224Z.csv",
+          "git_blob": "4d6ae41295bb9c9aae48884a0435e80c51fd8a21",
+          "bytes": 36316,
+          "certified_sha256": "cd0baa64c0527ac01e16b9ee0720c4780207b2e8fba8d518b61ef4e1666892f8",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102428Z.csv",
+          "git_blob": "8336145d8b2c67b2c83019619b6542965b1ed9a2",
+          "bytes": 120986,
+          "certified_sha256": "757d42fe0279a28f70042d8d26edc010f55f6593ac8eca436e5bc696ccb143a2",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/raw/SNAPSHOT_MANIFEST_20261204T102941Z.csv",
+          "git_blob": "48c70cf37c268a2f8562d9e30376a4401bfd8ce2",
+          "bytes": 143908,
+          "certified_sha256": "9e89a5a4cdabbbf6c507f331a13d15dc50633a8cf1e9417184a9f152566617ea",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/gr_sanction_energy_provisions.csv",
+          "git_blob": "1bd4365696e627c2cac89a1efdaa4363f2111c90",
+          "bytes": 5127,
+          "certified_sha256": "74dd9a9cd9b0491e9f72985c75bab3372f2839d0febc9f8ffd2fa90ae40081a4",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/eus_g6_refined_join.csv",
+          "git_blob": "872990bc6f2c83aa2dd7403f8fca7b12b1291bf8",
+          "bytes": 193265,
+          "certified_sha256": "55417abce5c373bc83a36bcac281d05a413fee475ac228318e290a05835573b3",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/load_post_s09_sqlserver.sql",
+          "git_blob": "fd464ef30ffb30c6f30569acd6a1e4b7f8d58065",
+          "bytes": 11281,
+          "certified_sha256": "1408fadcb279cb492b309fd4f74d7098d5c97d6a3f15f8faf1939d2320ef816b",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/validate_post_s09.sql",
+          "git_blob": "5d58442db02bfeb5b2b1a2ca27812e921f148557",
+          "bytes": 6041,
+          "certified_sha256": "80cbab9d343075b56b8f10bf9d78633a4f3a4f92ea5f714a46822644a2f53f48",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/build_post_s09.py",
+          "git_blob": "0847e4c6fb72640ab7254d48e5cbee062d251c68",
+          "bytes": 6096,
+          "certified_sha256": "a504d62396166ad8bcae32bba045e524b04497ceee255454173c7cf3247dbd2c",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/build_loader_post_s09.py",
+          "git_blob": "9b2b34dbe380f87a7d0dbe3c54ca4b60a8be47f2",
+          "bytes": 6277,
+          "certified_sha256": "1e92b3bc3983901b343510d3fa6271fb1db1f5ebf7f4eb2eeca87aaa77a582c3",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/eus_g6_refined_join.py",
+          "git_blob": "3fba489eee2705be22ae58a975d4c01599cad321",
+          "bytes": 4548,
+          "certified_sha256": "e503a570a822cd1f7f3ffbefada0dd92a30aafad0e3346ef0f193779320bba69",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/acquire_post_s09.py",
+          "git_blob": "ffe076ab8f7ea9610bad271bb9a39158cf5dc748",
+          "bytes": 3402,
+          "certified_sha256": "1de1c24795f8643eed5c22da348404d5890c08b6de4e5ae19c097ed2ff68f5f7",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/post_s09_audit.json",
+          "git_blob": "09dad1f71580796191d74740ffcb92d6ff620cd7",
+          "bytes": 11067,
+          "certified_sha256": "e79036005eb800136df1e79fa686b7982e19e0a227ab85665bebd9d12b1853f0",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/post_s09_targets.json",
+          "git_blob": "f04ad309de722a7c63456f2fcb610f2977eb1e99",
+          "bytes": 3365,
+          "certified_sha256": "cceeb58c357ddc25a3174f167587eb33f35ec38989f89adc24444fd0d0b5fba0",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T120509Z.csv",
+          "git_blob": "9207c8092bb7bbf718588657d8c498c250ac5095",
+          "bytes": 6955,
+          "certified_sha256": "5a3b4ecb4d817bfb0c5cca057b980229e018ee798f45156c2d92fac14ff891ba",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/P06_SQL_RUN.log",
+          "git_blob": "d41e3a047a917c78c87c7d3f9fa7f2d7319539d2",
+          "bytes": 11073,
+          "certified_sha256": "63c79f11cea6d00e113672fb40d2142757e4b4cd70bf45b5286e5d00fa29bc78",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/run_p06_sql.sh",
+          "git_blob": "e8fedb418f59592bd8f006f4773d885661f34645",
+          "bytes": 22735,
+          "certified_sha256": "60ce1a16150a48ac5117f81530c71ddb32c9608cb5ad21ab248129b5ad2e090e",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/p06_compare.py",
+          "git_blob": "ad195b494ff8858b1cdfcfaed4358f7e7ad488f4",
+          "bytes": 9509,
+          "certified_sha256": "21a6d938d5fc24e4138e91423de3eb707faf6123a7f63ac984b1313fc2bf198b",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/certify_post_s09.py",
+          "git_blob": "b1feb15a6456539cceda0ef0d05bf443a515899c",
+          "bytes": 6165,
+          "certified_sha256": "6d5410a78ce4b9a7a579de9f8c4580bef14d8256cf30ee484578a23b7b03a6d7",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/eu-sanctions/CERTIFICATION.md",
+          "git_blob": "a385f94c0fbc059945f61e86b020e2fcf111c934",
+          "bytes": 12820,
+          "certified_sha256": "0f0e20699fbaba7ef2c77c6a13cd68da6fd5c10b68b2d31c08e43fbacf798c6f",
+          "certificate": "01-data-collection/events-and-news/eu-sanctions/gap-recovery/CERTIFICATION_POST_S09.md"
+        }
+      ]
+    },
+    {
+      "d": "official-press",
+      "kind": "GENERATED_SQL_FROM_TRACKED_MANIFESTS_AND_EXPORTS",
+      "facts": {
+        "news_events": 1799,
+        "news_event_act_links": 7,
+        "news_event_relevance": 3598,
+        "source_snapshots": 1889,
+        "news_snapshot_lineage": 1889
+      },
+      "add": null,
+      "certified": "v1 mask: 1769 events, 3 links and 1769 adopted v2 relevance rows; both relevance rule versions stored; new nonrelevant post-S09 candidate not loaded. Policy links require existing policy events.",
+      "certificates": [
+        {
+          "path": "01-data-collection/events-and-news/official-press/CERTIFICATION.md",
+          "git_blob": "77757b2c73c3b84df294daacded004d966cdc39f",
+          "bytes": 27552
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md",
+          "git_blob": "4a6787b023243c0fa7bbc37fed7aeb729ee42c6b",
+          "bytes": 4820
+        }
+      ],
+      "baseline_loader": {
+        "path": "01-data-collection/events-and-news/official-press/load_official_press_sqlserver.sql",
+        "expected_sha256": "18dfc6998d440898ee7606f2cb0408d3e39fe36312df8908f91ffaf2ae6f7e96",
+        "role": "GENERATED_SQL_FROM_TRACKED_MANIFESTS_AND_EXPORTS",
+        "generator": {
+          "path": "01-data-collection/events-and-news/official-press/build_loader_official_press.py",
+          "git_blob": "cc5be65e4282b1d85a4dc1ea270e5b9cde6a1bf0",
+          "bytes": 9353
+        },
+        "command": "python -I -B build_loader_official_press.py",
+        "cwd": "01-data-collection/events-and-news/official-press"
+      },
+      "additive_loader": null,
+      "validators": [
+        {
+          "path": "01-data-collection/events-and-news/official-press/validate_official_press_s07.sql",
+          "git_blob": "1cd59d7743e5a7f3e4557cba1ba490135d759292",
+          "bytes": 8384
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/validate_official_press_s08.sql",
+          "git_blob": "330b1b9aa3cf7096b3e430ab0f5e7a998726ccf6",
+          "bytes": 16276
+        }
+      ],
+      "raw_manifests": [
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T120526Z.csv",
+          "git_blob": "16be823a1fd6b6e1aee885abded09cb8a13d8f30",
+          "bytes": 1342,
+          "expected_sha256": "867e712460c91871f9fd6b92b80946aa9e71572e2fc322c522913225ea0de8b5"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/raw/SNAPSHOT_MANIFEST_20261204T144645Z.csv",
+          "git_blob": "ae4da77525c2404502cf3e42bd6c7a8a27af0e9e",
+          "bytes": 399,
+          "expected_sha256": "2b3c26fd020bc771f9f4eb7a578e47bb53a34fd91f97020871721967e5bffba2"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/raw/SNAPSHOT_MANIFEST_20261204T152704Z.csv",
+          "git_blob": "7310d1570268bc8a7c24725e6cc187bb9e3b89b5",
+          "bytes": 406385,
+          "expected_sha256": "488994b52ba62ac0b3da2d874969b5dd7edc0054ad06f9fce7204b48adfef3c6"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/raw/SNAPSHOT_MANIFEST_20261204T192141Z.csv",
+          "git_blob": "712f0bf4456fbcceb88007171c1e243b62a3e9be",
+          "bytes": 388064,
+          "expected_sha256": "a9e6adbf82b601f98eb316929219d1af63df003282dbe3f9caad77ddd82c2be7"
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/news_event_act_links.csv",
+          "git_blob": "85cb83742fe42f795b09b934a99047a10d25f977",
+          "bytes": 5467,
+          "expected_sha256": "68b2d9cf6366908f45b032eaf18aa3789e2a4b094a1154bb90cfcfa86ca50ab7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/news_event_relevance.csv",
+          "git_blob": "59e6d040f660871f72f239e5cc76634aa88285a0",
+          "bytes": 1460916,
+          "expected_sha256": "31d2b886d81c473e1212ced93f91b52942ed8fe2492bc39fd384b4fd88e69a0c",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/news_events.csv",
+          "git_blob": "f1943d457351b0f4fd958adad6afaf534fee8bda",
+          "bytes": 8440725,
+          "expected_sha256": "bc554fed7150b6fc135a9a26230e26dcb4582ddbf7a27008b781a976068ff10a",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_act_citations.csv",
+          "git_blob": "e36d717517204216aeab3c076ea1769a2f6b83ae",
+          "bytes": 92072,
+          "expected_sha256": "6e6561c2bed5929c0e793ff7f1a5441f91fb88a88a44d27fdffda3bae5da3cb5",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_date_mismatches.csv",
+          "git_blob": "45c9c03905021025b4913eb1cc9ad1ca7568ab7f",
+          "bytes": 174,
+          "expected_sha256": "ad7bf8779be191d26452a6cb29bb53e7a2d93ad8993420b6aa178f73c3e79f8b",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_items.csv",
+          "git_blob": "a0d7ee78caaa98f7916a3b1d084b64f7194f666d",
+          "bytes": 2159361,
+          "expected_sha256": "ef86611839784b30d9eab1471ab948e64fd692fa8e9dc4bc3166199fd30d26dd",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_relevance.csv",
+          "git_blob": "c20ddae28a9a3b3894fb4ebdcb4575c1b7bfea00",
+          "bytes": 500263,
+          "expected_sha256": "12aa2fb48596c0c1a8d6dba9520959c3502d2b9cc58f802e58e294cda7c0ec0f",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_relevance_review_sample.csv",
+          "git_blob": "3a5e517ab1b926154e16a2898b5f4dca24750c40",
+          "bytes": 6491,
+          "expected_sha256": "c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_act_links.csv",
+          "git_blob": "58d42b80dd5e0d27a091aad1568a3890474a687c",
+          "bytes": 95419,
+          "expected_sha256": "03107fe66a99e0a9de8fb7d7213d8bb22e0b4cba444d09f678565910785d66d6",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_event_dates.csv",
+          "git_blob": "8d8196d3c319dc019a76e5e64a13306f03569526",
+          "bytes": 466126,
+          "expected_sha256": "bab790de7942a08af9a1065a5bc6b35f908e8ff6d00daad2da43ddceae7b18fe",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_relevance_review_sample.csv",
+          "git_blob": "51a29643d975f8b34a6e13cfa350b44995031612",
+          "bytes": 6967,
+          "expected_sha256": "b420477e2768b44c737ae13044ecb4a57a1ea650aca9ba4b02ce916069f60df4",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_relevance_transitions.csv",
+          "git_blob": "065c814bf938a5d2986b84a9432b3b221443ac69",
+          "bytes": 199,
+          "expected_sha256": "08448cddbe815fdb70e2af0bb09f2e481bdae7a5760f37bdb08c66cb5d14f3a7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_relevance_v2.csv",
+          "git_blob": "76e49b9d8757237b3aea6e971803d0e47b2024c8",
+          "bytes": 554104,
+          "expected_sha256": "082c146f806be43c01ded82ef05b59a01220ed4e3b92ce18b7d7e3b58ead8ee4",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s09_certified_rows.csv",
+          "git_blob": "ce9dfdf06a6ac584b85c5acaeb45cfaf3053446e",
+          "bytes": 1331671,
+          "expected_sha256": "88fb9bd5de479542e7755cfcc3d3d80b08d6479c69dbc68cbe5c603d7a5105f9",
+          "role": "CERTIFIED_SELECTION"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/source_snapshots.csv",
+          "git_blob": "639280599820feffcc0d741f6acc1b0374a2505f",
+          "bytes": 1115851,
+          "expected_sha256": "3e417feb4468b4e908480169801f26e64706ff475c5294967b1c45665fc70034",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/news_events.csv",
+          "git_blob": "f1943d457351b0f4fd958adad6afaf534fee8bda",
+          "bytes": 8440725,
+          "certified_sha256": "bc554fed7150b6fc135a9a26230e26dcb4582ddbf7a27008b781a976068ff10a",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/news_event_act_links.csv",
+          "git_blob": "85cb83742fe42f795b09b934a99047a10d25f977",
+          "bytes": 5467,
+          "certified_sha256": "68b2d9cf6366908f45b032eaf18aa3789e2a4b094a1154bb90cfcfa86ca50ab7",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/news_event_relevance.csv",
+          "git_blob": "59e6d040f660871f72f239e5cc76634aa88285a0",
+          "bytes": 1460916,
+          "certified_sha256": "31d2b886d81c473e1212ced93f91b52942ed8fe2492bc39fd384b4fd88e69a0c",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/source_snapshots.csv",
+          "git_blob": "639280599820feffcc0d741f6acc1b0374a2505f",
+          "bytes": 1115851,
+          "certified_sha256": "3e417feb4468b4e908480169801f26e64706ff475c5294967b1c45665fc70034",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s09_certified_rows.csv",
+          "git_blob": "ce9dfdf06a6ac584b85c5acaeb45cfaf3053446e",
+          "bytes": 1331671,
+          "certified_sha256": "88fb9bd5de479542e7755cfcc3d3d80b08d6479c69dbc68cbe5c603d7a5105f9",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s06_quality_report.json",
+          "git_blob": "78bf7780d1fffbe5c577b009efa64614b8ed9f8c",
+          "bytes": 6234,
+          "certified_sha256": "8cce95ad4d8474b65c61836962ad1eae63d8aa82ec15fa3c9e300c5655ffe36f",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_quality_report.json",
+          "git_blob": "424d7115bc018a35ca9d88934ed5106359e47f41",
+          "bytes": 12278,
+          "certified_sha256": "0606bd9617a2a81261da3198203ceed45173043afbebb733d89a2da699cdc4fc",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_act_links.csv",
+          "git_blob": "58d42b80dd5e0d27a091aad1568a3890474a687c",
+          "bytes": 95419,
+          "certified_sha256": "03107fe66a99e0a9de8fb7d7213d8bb22e0b4cba444d09f678565910785d66d6",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_event_dates.csv",
+          "git_blob": "8d8196d3c319dc019a76e5e64a13306f03569526",
+          "bytes": 466126,
+          "certified_sha256": "bab790de7942a08af9a1065a5bc6b35f908e8ff6d00daad2da43ddceae7b18fe",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_relevance_v2.csv",
+          "git_blob": "76e49b9d8757237b3aea6e971803d0e47b2024c8",
+          "bytes": 554104,
+          "certified_sha256": "082c146f806be43c01ded82ef05b59a01220ed4e3b92ce18b7d7e3b58ead8ee4",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_relevance_transitions.csv",
+          "git_blob": "065c814bf938a5d2986b84a9432b3b221443ac69",
+          "bytes": 199,
+          "certified_sha256": "08448cddbe815fdb70e2af0bb09f2e481bdae7a5760f37bdb08c66cb5d14f3a7",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s05_relevance_review_sample.csv",
+          "git_blob": "51a29643d975f8b34a6e13cfa350b44995031612",
+          "bytes": 6967,
+          "certified_sha256": "b420477e2768b44c737ae13044ecb4a57a1ea650aca9ba4b02ce916069f60df4",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_items.csv",
+          "git_blob": "a0d7ee78caaa98f7916a3b1d084b64f7194f666d",
+          "bytes": 2159361,
+          "certified_sha256": "ef86611839784b30d9eab1471ab948e64fd692fa8e9dc4bc3166199fd30d26dd",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_act_citations.csv",
+          "git_blob": "e36d717517204216aeab3c076ea1769a2f6b83ae",
+          "bytes": 92072,
+          "certified_sha256": "6e6561c2bed5929c0e793ff7f1a5441f91fb88a88a44d27fdffda3bae5da3cb5",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_relevance.csv",
+          "git_blob": "c20ddae28a9a3b3894fb4ebdcb4575c1b7bfea00",
+          "bytes": 500263,
+          "certified_sha256": "12aa2fb48596c0c1a8d6dba9520959c3502d2b9cc58f802e58e294cda7c0ec0f",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_relevance_review_sample.csv",
+          "git_blob": "3a5e517ab1b926154e16a2898b5f4dca24750c40",
+          "bytes": 6491,
+          "certified_sha256": "c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_date_mismatches.csv",
+          "git_blob": "45c9c03905021025b4913eb1cc9ad1ca7568ab7f",
+          "bytes": 174,
+          "certified_sha256": "ad7bf8779be191d26452a6cb29bb53e7a2d93ad8993420b6aa178f73c3e79f8b",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/s04_profile.json",
+          "git_blob": "d9c58c5fd94d66b1cc2f2a4193a22fbc3496a8de",
+          "bytes": 7610,
+          "certified_sha256": "b16415b62edfc116efc028b691b3697f657cc885fde89f17569f509b4af3d5c2",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/S07_SQL_RUN.log",
+          "git_blob": "221ef18c04465ab2ef29298e1f5682e3a5b1c5e2",
+          "bytes": 11265,
+          "certified_sha256": "1610cbadb260208e4b657f124547a97d8718a7d440d8fa702b625bc98026020b",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/processed/S08_SQL_RUN.log",
+          "git_blob": "2b8c348223fa602338ddb75bd3e3953ac03fb7ec",
+          "bytes": 17550,
+          "certified_sha256": "6e72845ad3986a64f7798df1b12148773e784da45ca963f7365968824697e61d",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/relevance_rules_v1.json",
+          "git_blob": "b4cdbe03fc57c6979d764c9482f6075a18df9f07",
+          "bytes": 1668,
+          "certified_sha256": "2d0bb7a940d9cf97355045ccf173de7ef3244531de611f985b8afe7f4ab3b42b",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/relevance_rules_v2.json",
+          "git_blob": "9ca6e0f4242aba88233bf531aa1fec93d517665e",
+          "bytes": 2982,
+          "certified_sha256": "193f58eb2f5ddd0cce051098fb9988ae5a4001b800c3ce185efb739a393e5e81",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/corrections.json",
+          "git_blob": "55994372f06a3057df7171d198cb5aae46f3771f",
+          "bytes": 696,
+          "certified_sha256": "e947c280b7b6efb6c7291bad2b5277e0df1bbf8523f2e8f04fe58af072440877",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/acquire_official_press.py",
+          "git_blob": "c704748852d046c97c28d5b304724ddb4451cd3e",
+          "bytes": 15263,
+          "certified_sha256": "9f6475dcf542dc0947f05f856190cd8740ff3f75839fcb2b60cc2d054bc03dd8",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/profile_official_press.py",
+          "git_blob": "23461027a6ba93026caa384551d6ee70497c8516",
+          "bytes": 27384,
+          "certified_sha256": "5cae5b09ab171076c710b532c7a47878daff781364adba3a8c452ad08095dde5",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/validate_official_press.py",
+          "git_blob": "1fc6ee9f2f8884bf95210ba54d5fb1fe133efc1e",
+          "bytes": 33458,
+          "certified_sha256": "c3f78d0e562a400cdfa38c6502f581e31aede2e71c8e7245e5d34d3e0c3d9682",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/normalize_official_press.py",
+          "git_blob": "a98f3a3da4b5755f3e5c5c82d94ee134218ed266",
+          "bytes": 22147,
+          "certified_sha256": "408e6536e5d3c25a7719173fb23036f6312a6de8fc58fd261322d41f6012c575",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/package_release_assets.py",
+          "git_blob": "1f6c398fda2ce74fa3c952792a414b7080dc708a",
+          "bytes": 3171,
+          "certified_sha256": "644437f5ebf85928005cf13850081f7aa1e82c309d6b627323db597a309ebebe",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/build_loader_official_press.py",
+          "git_blob": "cc5be65e4282b1d85a4dc1ea270e5b9cde6a1bf0",
+          "bytes": 9353,
+          "certified_sha256": "e973947217877652348a9a3919b5a1b150579eeccf9696460893b51d8ce10d15",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/certify_official_press.py",
+          "git_blob": "5025a31a0878bebdab8c5a98bf0d1c4576a83722",
+          "bytes": 9053,
+          "certified_sha256": "2cced2436d39d9f775b242f6a6b5613af370660734edd79e278bc3e89e8cf18b",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/validate_official_press_s07.sql",
+          "git_blob": "1cd59d7743e5a7f3e4557cba1ba490135d759292",
+          "bytes": 8384,
+          "certified_sha256": "3ae77fcc13ca8e42e0b76f0b928080b6d6126ab0d0982e00d48b007c60c31acf",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/validate_official_press_s08.sql",
+          "git_blob": "330b1b9aa3cf7096b3e430ab0f5e7a998726ccf6",
+          "bytes": 16276,
+          "certified_sha256": "8527b2404a239f37103c310f91430cca7297e4cd01705897fa301cefb7614004",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/run_sql_validation.sh",
+          "git_blob": "0eaf130ee9e78bc55a5b3e697917557af3cf592a",
+          "bytes": 28402,
+          "certified_sha256": "e8a09ab47cbc95605fc1d6a7c9e988d7220d269f3d8e340b90854729d1ffaecc",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/manifest/github_release_assets.json",
+          "git_blob": "fe583dda979a2283ec100866dd7fa3dc9bca3360",
+          "bytes": 2872,
+          "certified_sha256": "969d8bdd138947747e813223d58ec2cce7428247520a3d6e2b1d11d2240e2790",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/raw/SNAPSHOT_MANIFEST_20261204T144645Z.csv",
+          "git_blob": "ae4da77525c2404502cf3e42bd6c7a8a27af0e9e",
+          "bytes": 399,
+          "certified_sha256": "2b3c26fd020bc771f9f4eb7a578e47bb53a34fd91f97020871721967e5bffba2",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/raw/SNAPSHOT_MANIFEST_20261204T152704Z.csv",
+          "git_blob": "7310d1570268bc8a7c24725e6cc187bb9e3b89b5",
+          "bytes": 406385,
+          "certified_sha256": "488994b52ba62ac0b3da2d874969b5dd7edc0054ad06f9fce7204b48adfef3c6",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/raw/SNAPSHOT_MANIFEST_20261204T192141Z.csv",
+          "git_blob": "712f0bf4456fbcceb88007171c1e243b62a3e9be",
+          "bytes": 388064,
+          "certified_sha256": "a9e6adbf82b601f98eb316929219d1af63df003282dbe3f9caad77ddd82c2be7",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S01_DECISIONS_OFFICIAL_PRESS_GDELT_20261204.md",
+          "git_blob": "e1aa8531d45079db563bfe5fdff82cca567b7f98",
+          "bytes": 3249,
+          "certified_sha256": "75f2398015e2a6c161e8333a3665c29addfd800ce5fb4b400fcd967ac673bb05",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S03_OFFICIAL_PRESS_STORAGE_DECISION_20261204.md",
+          "git_blob": "01bb7dbea9c7fa4892161b811e8b01f674933c3c",
+          "bytes": 1769,
+          "certified_sha256": "16bf4dd997b25a45fde746d6569b9e730fdd0026d17bc36536eea515025a7bd3",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S05_OFFICIAL_PRESS_DECISIONS_20261204.md",
+          "git_blob": "be4734d866f09c0636a1df5a4e97f6d40759c7b2",
+          "bytes": 1650,
+          "certified_sha256": "06085a6c132af0027447886fbcc88e486f22c6698ba439fffcb401fb2ac4cfcf",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S06_OFFICIAL_PRESS_DECISIONS_20261204.md",
+          "git_blob": "0c9d95ce39c9ba15c7aeedda24bfad81c7a7546f",
+          "bytes": 1541,
+          "certified_sha256": "d8c19ed671b7f562fb77640bb12195230793cdc89341b885691d1f3f8ab3a26b",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S08_OFFICIAL_PRESS_DECISIONS_20261204.md",
+          "git_blob": "00135100dbc070389c443dcc6b7925296998d432",
+          "bytes": 1110,
+          "certified_sha256": "b77c836bff77aa39c223188606246f0d941a1a48ada5422be057a8143b6045a3",
+          "certificate": "01-data-collection/events-and-news/official-press/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/gr_news_events.csv",
+          "git_blob": "b13b74fd6950c50f16c4b9ed3681eec21cf22eb1",
+          "bytes": 3688,
+          "certified_sha256": "1c3fce97f4c4f13ca9627d2d5ac88188d25181262ce52fce5776ebcab47ef494",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/gr_news_event_relevance.csv",
+          "git_blob": "1badd69bb13630a40465176626259658aa3bbf07",
+          "bytes": 625,
+          "certified_sha256": "020f1158f6b3ff65513b995b3dd4c897837d473ce9bec78f00792ac199eceb82",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/gr_source_snapshots.csv",
+          "git_blob": "203f13abd6b0be9c719aeeedb6102d7fdd5d09b0",
+          "bytes": 1011,
+          "certified_sha256": "6aabd4063fafe85cfd5e25bf6a1c19a2faa41194a90151d60f3e81ef1f64676b",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/gr_act_link_rematch.csv",
+          "git_blob": "62ad28d598ae33612b93406f25c058f579fd8355",
+          "bytes": 71673,
+          "certified_sha256": "d7fde68eca09d6b7096959470f1e2f95fea519c2b0b6aa2571844c2749f24671",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/github_release_assets.json",
+          "git_blob": "54c4f2242cebcfa634abea94095a84a1d4d221de",
+          "bytes": 510,
+          "certified_sha256": "e689bf64484e0706a46a9a8dba0254873d130ca886bd16fd8b64093c5500262e",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/build_post_s09.py",
+          "git_blob": "f9b00b5f5c2f8aca5d0231eed877b7ef498044ed",
+          "bytes": 8761,
+          "certified_sha256": "48000f10a74729c54c35f5185d9d2b39d525b2df7b617dfba32cbe187881dc9b",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/acquire_post_s09.py",
+          "git_blob": "83052d065a7792327c0aa3a12ecfc2292cf3d9d3",
+          "bytes": 4116,
+          "certified_sha256": "7019eb600700926fa9a606ed32473eb0cf8adf500065e8843967185a48fe9ef4",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/package_post_s09.py",
+          "git_blob": "c044a3bb6d20491f58abe2624601fd89080cb5e4",
+          "bytes": 1199,
+          "certified_sha256": "0aa1f6d40893c75deb2a7212002dc6e6ef32ef50494736581e2799a296ada4ef",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/post_s09_audit.json",
+          "git_blob": "c59af261db2d067a26ffa89efa52667b6fef990e",
+          "bytes": 12724,
+          "certified_sha256": "d182ef9124e9d33b7ee2efd015754363035d2054f6a9548b6f58fc31108dd334",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/post_s09_targets.json",
+          "git_blob": "ce09414e66aa2000a77a82ac9c164e2d0b2acdc8",
+          "bytes": 3526,
+          "certified_sha256": "b422d942de36ededd4e96d7686ea5b203455c2bc5854b176deb5cbd2ce931ae3",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/raw/SNAPSHOT_MANIFEST_20261205T120526Z.csv",
+          "git_blob": "16be823a1fd6b6e1aee885abded09cb8a13d8f30",
+          "bytes": 1342,
+          "certified_sha256": "867e712460c91871f9fd6b92b80946aa9e71572e2fc322c522913225ea0de8b5",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/gap-recovery/P06_SQL_RUN.log",
+          "git_blob": "75a4ef74f31e0ffcbea67c7c290dc464536c0f25",
+          "bytes": 17777,
+          "certified_sha256": "b85d5fedb0af1083c026ce436d3fa26ed9e889c87848c0bbc4397353c1ba1b4b",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/official-press/CERTIFICATION.md",
+          "git_blob": "77757b2c73c3b84df294daacded004d966cdc39f",
+          "bytes": 27552,
+          "certified_sha256": "564d0c958904b98955248461cf9d7732d68b3ff9d53c62e7c1f9446f1d69f46c",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/certify_post_s09.py",
+          "git_blob": "b1feb15a6456539cceda0ef0d05bf443a515899c",
+          "bytes": 6165,
+          "certified_sha256": "6d5410a78ce4b9a7a579de9f8c4580bef14d8256cf30ee484578a23b7b03a6d7",
+          "certificate": "01-data-collection/events-and-news/official-press/gap-recovery/CERTIFICATION_POST_S09.md"
+        }
+      ]
+    },
+    {
+      "d": "opec-decisions",
+      "kind": "GENERATED_SQL_FROM_TRACKED_MANIFESTS_AND_EXPORTS",
+      "facts": {
+        "market_events": 240,
+        "market_event_decisions": 142,
+        "market_event_quantities": 2250,
+        "source_snapshots": 296,
+        "market_event_snapshot_lineage": 296
+      },
+      "add": null,
+      "certified": "v1 mask: 240 events, 142 decisions (139 first publications), 2175 certifiable cells; 074/075 versions not additive. D19/D24 original bytes owner-local only; no upload or source download; no post-S09 additions.",
+      "certificates": [
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md",
+          "git_blob": "6d9af04e7aa24d9a019d02474228f49f93613e80",
+          "bytes": 28084
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md",
+          "git_blob": "b722d2d0c863b2a69e9b986b57c51c39f7b26937",
+          "bytes": 4344
+        }
+      ],
+      "baseline_loader": {
+        "path": "01-data-collection/events-and-news/opec-decisions/load_opec_decisions_sqlserver.sql",
+        "expected_sha256": "4dbecfb6e67150f3485e8230e10e970428f21269d66a1aadfa322e10acda2dc3",
+        "role": "GENERATED_SQL_FROM_TRACKED_MANIFESTS_AND_EXPORTS",
+        "generator": {
+          "path": "01-data-collection/events-and-news/opec-decisions/build_loader_opec_decisions.py",
+          "git_blob": "83fab5ee96995dd17aca26bd3a50ec7209432743",
+          "bytes": 14987
+        },
+        "command": "python -I -B build_loader_opec_decisions.py build",
+        "cwd": "01-data-collection/events-and-news/opec-decisions"
+      },
+      "additive_loader": null,
+      "validators": [
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/validate_opec_decisions_s07.sql",
+          "git_blob": "0570ddc9a5c91b97de00125ce91386e54e8a4b56",
+          "bytes": 9617
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/validate_opec_decisions_s08.sql",
+          "git_blob": "55f2c7d90340aadf7e45f5379faa263d2f50b57f",
+          "bytes": 30363
+        }
+      ],
+      "raw_manifests": [
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/raw/SNAPSHOT_MANIFEST_20261204T230000Z.csv",
+          "git_blob": "01aeec4eb8c6041e2301292c004e601860f4827e",
+          "bytes": 174951,
+          "expected_sha256": "f63458760ad6334b9315bc1f4893d10a41cbb2959c144a219aa585c3c0a0d62c"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/raw/SNAPSHOT_MANIFEST_20261205T090000Z.csv",
+          "git_blob": "f45b1ac074f4838d6d46a7140d6e4b778ac8c9dd",
+          "bytes": 1361616,
+          "expected_sha256": "3e7e048a50de812e03f10bfee077a439f46a51d613ea6ecaffbc6f96aa528895"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/raw/SNAPSHOT_MANIFEST_20261205T100043Z.csv",
+          "git_blob": "b1ac571f06ce21fed1db4a7a4776cf1c9a3bded9",
+          "bytes": 28708,
+          "expected_sha256": "51536a08e64897d06d45bbd47ab2f049f2d995d3e567c8a7f2480baf8fcb6e8e"
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_image_transcription_sample.csv",
+          "git_blob": "d9559053b0de40ac0a6cc7c4f9f0c8283edd2656",
+          "bytes": 104009,
+          "expected_sha256": "b03ea9f712d13c897a13ebc63e20231747ef5eb7bb66fabb0920f96d62b86fed",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_listing_items.csv",
+          "git_blob": "371008561539814f37f29e4be947a5da6a0b88d0",
+          "bytes": 163393,
+          "expected_sha256": "78253f6ce1559889356df080f4939d8e9bcfe9f5b353901ef2500b43ba1295a7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_releases.csv",
+          "git_blob": "bd9db3e78a64f4b525187f539ff0dd4c5784023a",
+          "bytes": 121531,
+          "expected_sha256": "deef2a2773a254cb570c98d835095ef7bfbc31df6ee7451c1fc834df94cf924a",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_sequence_gaps.csv",
+          "git_blob": "8b8b0c3d6fefc24c711258428cf505cc1ed414d9",
+          "bytes": 653,
+          "expected_sha256": "abd6e3a954cf5f0012a9f09d98709a86fbf04ca78ef3d01666a5fe7101d5a64f",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_table_cells.csv",
+          "git_blob": "4715b207bd9837fe62dedff7caf765e72ddf400b",
+          "bytes": 646473,
+          "expected_sha256": "baa89fba54791ab653e1c62e46d7b0ae66610e55c7f4ceb6c075c824fa0d61b7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_tables.csv",
+          "git_blob": "0b068f94a102d887c8e11a34be2250dc0e2a22cc",
+          "bytes": 22520,
+          "expected_sha256": "4e5f5f65603eca57ac8b1b06401bee9a324dcbdfcadb952ac354643068d26cc5",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_date_checks.csv",
+          "git_blob": "55f65146bd396cea1ed4d8fa2ae3ce5ffcb467cd",
+          "bytes": 16344,
+          "expected_sha256": "110e00fd1838a00dfd840b9479ab418ddf56b173c1b6d186bd2a8da84ce2b8d6",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_sequence_gap_review.csv",
+          "git_blob": "9814fcd29b8c0226fbd78d93ed3f9e2017f6eaec",
+          "bytes": 3128,
+          "expected_sha256": "d241d6cc842aa5be530fbb611f4d7a0eedf983c8a478410d7143a1a79ed5d320",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_table_checks.csv",
+          "git_blob": "ae3b40eac13c4f56331351069235a45e86f7d2b8",
+          "bytes": 14441,
+          "expected_sha256": "b9baf073f7690eeaaf4835387aca09011f762b84c47747ac61ba62b06bd5aa78",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_table_rows.csv",
+          "git_blob": "018474c89bc0c514c01dd2af8b5d5ff27efced0e",
+          "bytes": 79573,
+          "expected_sha256": "571c2198262dedda56e0d272999530067767298421cfe7334e69233899a9102d",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_decision_review_sample.csv",
+          "git_blob": "893e82fc92f41021826d9fcc79a56edac57491d8",
+          "bytes": 6752,
+          "expected_sha256": "70a924cf2c87e5ee3f692805166856f09ec293c2498f3fc3be257808ccad708e",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_decision_review_sample_v2.csv",
+          "git_blob": "b4fd12a36878a7f77a08c8d125ff6f44cf2a91f9",
+          "bytes": 8993,
+          "expected_sha256": "23d35ad1d5674262f04adfe5693962e5d90c6a292e127496c5d21d0b661c45e7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_market_event_decisions.csv",
+          "git_blob": "b83925d2c96c5efc5cac88432464e36887e607cf",
+          "bytes": 60560,
+          "expected_sha256": "fe8f5a9b993f939780be496934e1c010701e1753fbe13247ff7375efcff28712",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_market_event_quantities.csv",
+          "git_blob": "e23db4441a7e198065c20763454d6bfa75930e75",
+          "bytes": 839804,
+          "expected_sha256": "6167ff9c15df5c0ed7645460ad96c4390f198e74801e275657389ed66768112a",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_market_events.csv",
+          "git_blob": "766db0de5d2a8827f53954f5aae398cd04e13563",
+          "bytes": 115783,
+          "expected_sha256": "0ccb42b46a771f92e6221775f9792e20b7f366499120ba694b59639716bd137b",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s09_certified_rows.csv",
+          "git_blob": "017ef2712bf9cfb106dd7372760a5fbacf9ba723",
+          "bytes": 388454,
+          "expected_sha256": "e4a127be54d1b56e277ab54a496afad3ef81888bee90a71c49ce3bf86af0b024",
+          "role": "CERTIFIED_SELECTION"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/raw/SNAPSHOT_MANIFEST_20261204T230000Z.csv",
+          "git_blob": "01aeec4eb8c6041e2301292c004e601860f4827e",
+          "bytes": 174951,
+          "certified_sha256": "f63458760ad6334b9315bc1f4893d10a41cbb2959c144a219aa585c3c0a0d62c",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/raw/SNAPSHOT_MANIFEST_20261205T090000Z.csv",
+          "git_blob": "f45b1ac074f4838d6d46a7140d6e4b778ac8c9dd",
+          "bytes": 1361616,
+          "certified_sha256": "3e7e048a50de812e03f10bfee077a439f46a51d613ea6ecaffbc6f96aa528895",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/raw/SNAPSHOT_MANIFEST_20261205T100043Z.csv",
+          "git_blob": "b1ac571f06ce21fed1db4a7a4776cf1c9a3bded9",
+          "bytes": 28708,
+          "certified_sha256": "51536a08e64897d06d45bbd47ab2f049f2d995d3e567c8a7f2480baf8fcb6e8e",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/DOWNLOAD_LIST_20261204.csv",
+          "git_blob": "e830bb816a1d215b6066eff884db156b8f0bd3ed",
+          "bytes": 43134,
+          "certified_sha256": "d71954d272eb57681b2ed028b2389b502af1f44af418f284d05f0fa64f450514",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/DOWNLOAD_LIST_20261205_COMPLEMENT.csv",
+          "git_blob": "2319c19f387121bb59d535abc78db10660c01d57",
+          "bytes": 855,
+          "certified_sha256": "58637bb394911484a39e2c4f47281b6ad95b02732d3a2f31cb65fc4578839a52",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/IMAGE_TRANSCRIPTIONS_20261205.csv",
+          "git_blob": "86c2e93ff4c7df513b69fab08207e97a84282f48",
+          "bytes": 490920,
+          "certified_sha256": "2dc5ec6f11288fbdf5b0e9afd7d963eb12e78df4d337f02ed77672cf3f3a9300",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/normalization_rules_v1.json",
+          "git_blob": "1d19aff2b9092cc150b9ebd6d6defc104c24095a",
+          "bytes": 9311,
+          "certified_sha256": "d5bfe66ef3695e6895cb188c5220350fb18ce644072e1ab0b3e18983c602ef2f",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/normalization_rules_v2.json",
+          "git_blob": "3b3fcdc4ba7e6037e2ac611c803eb7ccde08d37b",
+          "bytes": 9059,
+          "certified_sha256": "aa7636babad6e4b68aa15ccbe8fad3dc1a8a3efde76bfc1401b8530873d2dad9",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/corrections.json",
+          "git_blob": "a88dd1ef55bd9f1d5db2a5069e701582bbc461c4",
+          "bytes": 678,
+          "certified_sha256": "a247ac67e54011dfc8bd7ba4f3fbf6df5342a1dfead19401121aa011d7516a17",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/make_download_page.py",
+          "git_blob": "3ab8053bbe3c2d9c0b1e2457d9f6bb3cb8b4abbc",
+          "bytes": 2609,
+          "certified_sha256": "7c175a8b71fb3410536890c45320102fe93d1f7eb7b5e95c5ceac00d0061fa09",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/check_saved_files.py",
+          "git_blob": "0f2410a10649a9c9c0b3015c012c240cc7ea4353",
+          "bytes": 4679,
+          "certified_sha256": "7b36d70a171293731286df143352237b8fafc06605f811f04adb838ad417161c",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/register_opec_snapshot.py",
+          "git_blob": "541e6e7241d97b775231d6510bd5ee43ffbd9411",
+          "bytes": 6112,
+          "certified_sha256": "2d461cc8535a65b188496f2790192020ad28fcd8d23e6f877e688b2b6eda56e1",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/parse_opec_decisions.py",
+          "git_blob": "e309478536fb92a4a4f90f166178fe0b3196b03e",
+          "bytes": 33851,
+          "certified_sha256": "9fd5fccb793033b80ce7f530fe5bfb4fae083fcc7d1edeac89369a2c87fe4f56",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/validate_opec_decisions.py",
+          "git_blob": "bde0da7702f8c9d4bb719f5e92978c9c1106c1a1",
+          "bytes": 20366,
+          "certified_sha256": "d2f490c8ca690b006d3facf8d8a371748e3db375cf5a04b202225a5af8d75f1e",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/normalize_opec_decisions.py",
+          "git_blob": "269fd9bcd300471bcd4d1dab1b2275aa693a46db",
+          "bytes": 55637,
+          "certified_sha256": "bf8cd4225dbf71e6b90e6555d35e38a53d9fc3407a49cc5c93df7163ea375a9e",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/build_loader_opec_decisions.py",
+          "git_blob": "83fab5ee96995dd17aca26bd3a50ec7209432743",
+          "bytes": 14987,
+          "certified_sha256": "7e104f5cb9cb23819d73fd7145e2c09a120da2dd8ef93a521b5fc13d69a2a09b",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/s08_opec_decisions.py",
+          "git_blob": "14b7d1ee50b0f0e8a5dc2fc328110f6e5f5fa089",
+          "bytes": 15864,
+          "certified_sha256": "8c9cdb818036603400a867ed5c40077c17b6ac699b3665e33d6c79725b2d2486",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/certify_opec_decisions.py",
+          "git_blob": "fb549f1c4353aed720d62a305585b3420dd828d9",
+          "bytes": 12774,
+          "certified_sha256": "d98dc3ade048928c7270bd4a1bc63a4975b11c15e55b6a2d4c9b3aa52f5481ca",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/run_sql_validation.sh",
+          "git_blob": "e51b85fb6ec3d02c0cdcdd37b947643c28f93c29",
+          "bytes": 18416,
+          "certified_sha256": "382cb0fe0be43f740342230ba70a75263e2ad81a2f0abda24acc929b6cadd92d",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/validate_opec_decisions_s07.sql",
+          "git_blob": "0570ddc9a5c91b97de00125ce91386e54e8a4b56",
+          "bytes": 9617,
+          "certified_sha256": "df21dce6ddbb9f2ed2f47604a2fe5a59beef3f025fba5e160d2e6a641154cbdf",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/validate_opec_decisions_s08.sql",
+          "git_blob": "55f2c7d90340aadf7e45f5379faa263d2f50b57f",
+          "bytes": 30363,
+          "certified_sha256": "3247472f5581656515c11427a4c4c753bc6710f1c0b9b4f9b44d8aae7ea0aa3f",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S01_OPEC_DECISIONS_D2_20261204.md",
+          "git_blob": "65061efed1f361e16e716ee0cefe59d33628c341",
+          "bytes": 1390,
+          "certified_sha256": "2daef9504d969fe8f63f27d16330a541529057e68c7bf45cbdde6df61fb64c3e",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S01_OPEC_DECISIONS_O1_O7_20261204.md",
+          "git_blob": "61bc29f5f1024b5d3f305f8e508f80fa4e56bc78",
+          "bytes": 1892,
+          "certified_sha256": "cf60d0a03a5728862b369be9628ef4aa4f647eea97876bd35e6ffe3c00340b5d",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S02_OPEC_TERMS_DECISION_20261204.md",
+          "git_blob": "5430034eb8745567e3f2c0a7e407cce9a177ba98",
+          "bytes": 3342,
+          "certified_sha256": "cc8ca2d829a2601d2c5e34fdbe3ec99fc9f7e09749a91632e214811c6d21ca44",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S05_OPEC_DECISIONS_20261205.md",
+          "git_blob": "12bf8b8d49590b53e72ff2a150ecfd7d9f979bb9",
+          "bytes": 2195,
+          "certified_sha256": "6e86f4fbd080db7186a73fc160f526b4bfb75aa62a11162e19e1e2f013b53280",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S06_OPEC_DECISIONS_20261205.md",
+          "git_blob": "e4a5d4a4914f2f92659d824d8beae5cc94bfc2cf",
+          "bytes": 1555,
+          "certified_sha256": "654fb8429ef1f2fb1d4d81899997eb128603c88e48bc41b94432490b99d9b604",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/S08_OPEC_DECISIONS_20261205.md",
+          "git_blob": "505b7a9cf9b693269266d7d2ad82abcb0c5080ea",
+          "bytes": 1234,
+          "certified_sha256": "d0308c352ef0c6070043519133c592e4fa5142e8761bf807d0ec3e381da0729c",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/S07_SQL_RUN.log",
+          "git_blob": "156147e0901399a06184827e1e80465b2284176d",
+          "bytes": 5735,
+          "certified_sha256": "1cbc4507b20fe95005308c7d32b97045d2c4033db987d444b514193808f47067",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/S08_SQL_RUN.log",
+          "git_blob": "9d3085760e283448765223df449247f0ac8ca3bc",
+          "bytes": 12243,
+          "certified_sha256": "b37843c855bde788ed0cfcd9557b18c519e01d1238f8f17a628012b14eba2c72",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_image_transcription_sample.csv",
+          "git_blob": "d9559053b0de40ac0a6cc7c4f9f0c8283edd2656",
+          "bytes": 104009,
+          "certified_sha256": "b03ea9f712d13c897a13ebc63e20231747ef5eb7bb66fabb0920f96d62b86fed",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_listing_items.csv",
+          "git_blob": "371008561539814f37f29e4be947a5da6a0b88d0",
+          "bytes": 163393,
+          "certified_sha256": "78253f6ce1559889356df080f4939d8e9bcfe9f5b353901ef2500b43ba1295a7",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_profile.json",
+          "git_blob": "107da87dacbcd47444fba7f1a888be4b9de8dafd",
+          "bytes": 2062,
+          "certified_sha256": "fda0d50f3ed7749955debb3c9168cc8f0fda196f43f9761ac5c09ec1687a5cf7",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_releases.csv",
+          "git_blob": "bd9db3e78a64f4b525187f539ff0dd4c5784023a",
+          "bytes": 121531,
+          "certified_sha256": "deef2a2773a254cb570c98d835095ef7bfbc31df6ee7451c1fc834df94cf924a",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_sequence_gaps.csv",
+          "git_blob": "8b8b0c3d6fefc24c711258428cf505cc1ed414d9",
+          "bytes": 653,
+          "certified_sha256": "abd6e3a954cf5f0012a9f09d98709a86fbf04ca78ef3d01666a5fe7101d5a64f",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_table_cells.csv",
+          "git_blob": "4715b207bd9837fe62dedff7caf765e72ddf400b",
+          "bytes": 646473,
+          "certified_sha256": "baa89fba54791ab653e1c62e46d7b0ae66610e55c7f4ceb6c075c824fa0d61b7",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s04_tables.csv",
+          "git_blob": "0b068f94a102d887c8e11a34be2250dc0e2a22cc",
+          "bytes": 22520,
+          "certified_sha256": "4e5f5f65603eca57ac8b1b06401bee9a324dcbdfcadb952ac354643068d26cc5",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_date_checks.csv",
+          "git_blob": "55f65146bd396cea1ed4d8fa2ae3ce5ffcb467cd",
+          "bytes": 16344,
+          "certified_sha256": "110e00fd1838a00dfd840b9479ab418ddf56b173c1b6d186bd2a8da84ce2b8d6",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_quality_report.json",
+          "git_blob": "db321c2ff8d7f339c2fbfa1b65162e1ce406a554",
+          "bytes": 6901,
+          "certified_sha256": "d922e34a89d9eeb5df9664319f0a0679254a4ff75a16eb5dcaee26f9f4e0beb3",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_sequence_gap_review.csv",
+          "git_blob": "9814fcd29b8c0226fbd78d93ed3f9e2017f6eaec",
+          "bytes": 3128,
+          "certified_sha256": "d241d6cc842aa5be530fbb611f4d7a0eedf983c8a478410d7143a1a79ed5d320",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_table_checks.csv",
+          "git_blob": "ae3b40eac13c4f56331351069235a45e86f7d2b8",
+          "bytes": 14441,
+          "certified_sha256": "b9baf073f7690eeaaf4835387aca09011f762b84c47747ac61ba62b06bd5aa78",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s05_table_rows.csv",
+          "git_blob": "018474c89bc0c514c01dd2af8b5d5ff27efced0e",
+          "bytes": 79573,
+          "certified_sha256": "571c2198262dedda56e0d272999530067767298421cfe7334e69233899a9102d",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_decision_review_sample.csv",
+          "git_blob": "893e82fc92f41021826d9fcc79a56edac57491d8",
+          "bytes": 6752,
+          "certified_sha256": "70a924cf2c87e5ee3f692805166856f09ec293c2498f3fc3be257808ccad708e",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_decision_review_sample_v2.csv",
+          "git_blob": "b4fd12a36878a7f77a08c8d125ff6f44cf2a91f9",
+          "bytes": 8993,
+          "certified_sha256": "23d35ad1d5674262f04adfe5693962e5d90c6a292e127496c5d21d0b661c45e7",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_market_event_decisions.csv",
+          "git_blob": "b83925d2c96c5efc5cac88432464e36887e607cf",
+          "bytes": 60560,
+          "certified_sha256": "fe8f5a9b993f939780be496934e1c010701e1753fbe13247ff7375efcff28712",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_market_event_quantities.csv",
+          "git_blob": "e23db4441a7e198065c20763454d6bfa75930e75",
+          "bytes": 839804,
+          "certified_sha256": "6167ff9c15df5c0ed7645460ad96c4390f198e74801e275657389ed66768112a",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_market_events.csv",
+          "git_blob": "766db0de5d2a8827f53954f5aae398cd04e13563",
+          "bytes": 115783,
+          "certified_sha256": "0ccb42b46a771f92e6221775f9792e20b7f366499120ba694b59639716bd137b",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s06_quality_report.json",
+          "git_blob": "8590700a5288472b3252b21a966ca196f4a0fec9",
+          "bytes": 15731,
+          "certified_sha256": "772322c82bddf14150f3d2ab5dfa667b937b54ee235e482ec676266c8cba653e",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/processed/s09_certified_rows.csv",
+          "git_blob": "017ef2712bf9cfb106dd7372760a5fbacf9ba723",
+          "bytes": 388454,
+          "certified_sha256": "e4a127be54d1b56e277ab54a496afad3ef81888bee90a71c49ce3bf86af0b024",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/od_g4_title_screen.csv",
+          "git_blob": "110972e3d8b29ea6f4664a3c667bd6171e916c61",
+          "bytes": 93181,
+          "certified_sha256": "c2611376d602607dc89f2d689239efdd5f5453eff3456232907d344f2ebb78dd",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/od_g4_title_screen.py",
+          "git_blob": "e5ee86c440c31cf127e0212c53e7a12d516d90d2",
+          "bytes": 4603,
+          "certified_sha256": "bf741fa13ec22e791deb904c03950cd85101869af937faed42ae1c787af489ed",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/OWNER_SEARCH_TASKS_20261205.csv",
+          "git_blob": "5b6a82a1412ec3d44e90f587af40249e61c86139",
+          "bytes": 7607,
+          "certified_sha256": "cccee964158f8ae43bcee7d0a22d80f99852ed86c012da527d3cf168da49fec9",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/make_post_s09_download_list.py",
+          "git_blob": "ac87c4960c295dcab389764bfb931c1907cb1c75",
+          "bytes": 3768,
+          "certified_sha256": "980510aff6b7bbaea8cd149abea112518691a0742221cfa0dee338f36a88e0ce",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/DOWNLOAD_LIST_20261205_POST_S09.csv",
+          "git_blob": "bb1b06681a9be84a82c1cef39f3a4777d54566e6",
+          "bytes": 4645,
+          "certified_sha256": "f03b1e3822ebdec76b63fd1d86e3d7f7a5da59becf4cf83517efedf7b6feae3c",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/post_s09_audit.json",
+          "git_blob": "fe2a3df08489d47e591795637453bbd8fd65c327",
+          "bytes": 14360,
+          "certified_sha256": "7a5e760447a335c25123f26e64f646a706619639bf5d1bc71574209dc2a4be8a",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/post_s09_targets.json",
+          "git_blob": "f608f41da7eaee1a2ab1d286b0f365e90a59776c",
+          "bytes": 5973,
+          "certified_sha256": "0a61a7fdc0a6c09bbef82dbe5737f6970d3b329b48166f90d20aec9aec5d7b45",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/gap-recovery/P06_SQL_RUN.log",
+          "git_blob": "a23731ce6536eaa93510057cb9e8e8b0880e4680",
+          "bytes": 12475,
+          "certified_sha256": "b53ccc3d57ea2ad4f04af29fecd7456aada7d22b634a8c9b5f3194f5ceac2566",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/opec-decisions/CERTIFICATION.md",
+          "git_blob": "6d9af04e7aa24d9a019d02474228f49f93613e80",
+          "bytes": 28084,
+          "certified_sha256": "7acc262f0878fa2ba0f35d7c69a55609bf9f38f6d686e1ec1caedebda15fc4bc",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        },
+        {
+          "path": "01-data-collection/events-and-news/gap-recovery/certify_post_s09.py",
+          "git_blob": "b1feb15a6456539cceda0ef0d05bf443a515899c",
+          "bytes": 6165,
+          "certified_sha256": "6d5410a78ce4b9a7a579de9f8c4580bef14d8256cf30ee484578a23b7b03a6d7",
+          "certificate": "01-data-collection/events-and-news/opec-decisions/gap-recovery/CERTIFICATION_POST_S09.md"
+        }
+      ]
+    }
+  ],
+  "official_press_original_release_manifest": {
+    "path": "01-data-collection/events-and-news/official-press/manifest/github_release_assets.json",
+    "git_blob": "fe583dda979a2283ec100866dd7fa3dc9bca3360",
+    "bytes": 2872,
+    "manifest": {
+      "release_tag": "official-press-raw-20261204",
+      "decision": "D14",
+      "assets": [
+        {
+          "asset_name": "official-press_raw_20261204T144645Z.tar.gz",
+          "release_tag": "official-press-raw-20261204",
+          "source_folder": "raw/20261204T144645Z",
+          "files": 1,
+          "bytes": 537,
+          "sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
+          "asset_id": 833831047,
+          "status": "uploaded_verified (GitHub digest = local SHA-256)",
+          "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T144645Z.tar.gz",
+          "uploaded_at_utc": "2026-12-04T20:27:17Z"
+        },
+        {
+          "asset_name": "official-press_raw_20261204T144724Z.tar.gz",
+          "release_tag": "official-press-raw-20261204",
+          "source_folder": "raw/20261204T144724Z",
+          "files": 593,
+          "bytes": 16437002,
+          "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
+          "asset_id": 833831024,
+          "status": "uploaded_verified (GitHub digest = local SHA-256)",
+          "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T144724Z.tar.gz",
+          "uploaded_at_utc": "2026-12-04T20:27:17Z"
+        },
+        {
+          "asset_name": "official-press_raw_20261204T152704Z.tar.gz",
+          "release_tag": "official-press-raw-20261204",
+          "source_folder": "raw/20261204T152704Z",
+          "files": 979,
+          "bytes": 27326734,
+          "sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
+          "asset_id": 833831022,
+          "status": "uploaded_verified (GitHub digest = local SHA-256)",
+          "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T152704Z.tar.gz",
+          "uploaded_at_utc": "2026-12-04T20:27:17Z"
+        },
+        {
+          "asset_name": "official-press_raw_20261204T192141Z.tar.gz",
+          "release_tag": "official-press-raw-20261204",
+          "source_folder": "raw/20261204T192141Z",
+          "files": 913,
+          "bytes": 25344725,
+          "sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
+          "asset_id": 833831021,
+          "status": "uploaded_verified (GitHub digest = local SHA-256)",
+          "download_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/download/official-press-raw-20261204/official-press_raw_20261204T192141Z.tar.gz",
+          "uploaded_at_utc": "2026-12-04T20:27:17Z"
+        }
+      ],
+      "release_url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/official-press-raw-20261204",
+      "retrieval": "gh release download official-press-raw-20261204 -p '<asset_name>', then check SHA-256 against this file; members match raw/SNAPSHOT_MANIFEST_*.csv"
+    }
+  },
+  "excluded": {
+    "dataset": "gdelt",
+    "reason": "D13 excluded; do not load as certified dataset."
+  },
+  "limits": [
+    "Source-tree and historical certificate binding, no independent current raw or generated SQL byte execution. Generated loaders intentionally git-ignored; output hashes must match prior S09 before SQL.",
+    "EU sanctions generator verifies original raw bytes by SHA-256; official press generator verifies normalized CSVs and committed manifest rows, not original release bytes; OPEC generator verifies S06 CSVs and manifest rows without owner-local originals.",
+    "Do not execute partner_s08_loader.sql, mase_monthly_s08_loader.sql or eia_production_s08_loader.sql again when canonical C1 facts are loaded; they are proof harness partner representations, not extra feeds. Verify C2 baseline and source-scoped joins; no scratch DDL or destructive validation runners on persistent DB.",
+    "Existing source-specific raw-rights limits remain; full integrated database and source raw replay are separate gates."
+  ]
+}
