@@ -1,0 +1,576 @@
+{
+  "status": "STATIC_DDL_PART_NOT_FINAL_SCHEMA",
+  "reviewed_commit": "6169c9d170bd4250408c7b8af2b6c8d7d94645b5",
+  "first": 17,
+  "last": 32,
+  "migrations": [
+    {
+      "migration": "017_eurostat_oil_supply.sql",
+      "git_blob": "0b364de24c46b6855ba9682cbaa0f172f7624325",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_supply_nonzero",
+          "line": 10,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "dataset_code VARCHAR(16) NOT NULL",
+            "original_series_key VARCHAR(140) NOT NULL",
+            "period_start DATE NOT NULL",
+            "geo_code VARCHAR(16) NOT NULL",
+            "product_code VARCHAR(24) NOT NULL",
+            "unit_code VARCHAR(16) NOT NULL",
+            "stock_flow_code VARCHAR(40) NOT NULL",
+            "partner_code VARCHAR(24) NOT NULL",
+            "quantity_thousand_tonnes DECIMAL(30,6) NOT NULL",
+            "original_numeric_text VARCHAR(40) NOT NULL",
+            "original_flag VARCHAR(8) NOT NULL",
+            "original_tsv_row INT NOT NULL",
+            "CONSTRAINT PK_wds_oil_supply_nonzero PRIMARY KEY (dataset_code,original_series_key,period_start)",
+            "CONSTRAINT FK_wds_oil_supply_nonzero_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_oil_supply_nonzero_dataset CHECK (source_id='FUEL_MARKET__OIL_IMPORTS_STOCKS' AND dataset_code IN ('nrg_stk_oilm','nrg_ti_oilm') AND unit_code='THS_T' AND ((dataset_code='nrg_stk_oilm' AND partner_code='') OR (dataset_code='nrg_ti_oilm' AND stock_flow_code='')))",
+            "CONSTRAINT CK_wds_oil_supply_nonzero_orig CHECK (quantity_thousand_tonnes<>0 AND original_tsv_row>=2 AND original_flag IN ('','p'))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_oil_supply_nonzero_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_supply_zero_runs",
+          "line": 47,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "dataset_code VARCHAR(16) NOT NULL",
+            "original_series_key VARCHAR(140) NOT NULL",
+            "first_period DATE NOT NULL",
+            "last_period DATE NOT NULL",
+            "number_of_months INT NOT NULL",
+            "geo_code VARCHAR(16) NOT NULL",
+            "product_code VARCHAR(24) NOT NULL",
+            "unit_code VARCHAR(16) NOT NULL",
+            "stock_flow_code VARCHAR(40) NOT NULL",
+            "partner_code VARCHAR(24) NOT NULL",
+            "original_numeric_text VARCHAR(40) NOT NULL",
+            "original_flag VARCHAR(8) NOT NULL",
+            "original_tsv_row INT NOT NULL",
+            "CONSTRAINT PK_wds_oil_supply_zero_runs PRIMARY KEY (dataset_code,original_series_key,first_period)",
+            "CONSTRAINT FK_wds_oil_supply_zero_runs_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_oil_supply_zero_runs_dataset CHECK (source_id='FUEL_MARKET__OIL_IMPORTS_STOCKS' AND dataset_code IN ('nrg_stk_oilm','nrg_ti_oilm') AND unit_code='THS_T' AND ((dataset_code='nrg_stk_oilm' AND partner_code='') OR (dataset_code='nrg_ti_oilm' AND stock_flow_code='')))",
+            "CONSTRAINT CK_wds_oil_supply_zero_runs_time CHECK (number_of_months>0 AND number_of_months<=300 AND original_tsv_row>=2 AND original_flag IN ('','p') AND DATEDIFF(MONTH,first_period,last_period)+1=number_of_months)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_oil_supply_zero_runs_snapshot FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_supply_month_calendar",
+          "line": 86,
+          "dynamic": false,
+          "initial_clauses": [
+            "dataset_code VARCHAR(16) NOT NULL",
+            "period_start DATE NOT NULL",
+            "CONSTRAINT PK_wds_oil_supply_months PRIMARY KEY(dataset_code,period_start)",
+            "CONSTRAINT CK_wds_oil_supply_month_codes CHECK (dataset_code IN ('nrg_stk_oilm','nrg_ti_oilm'))"
+          ],
+          "references": []
+        }
+      ]
+    },
+    {
+      "migration": "018_eurostat_oil_supply_view.sql",
+      "git_blob": "5fd75593be453b12e168fbb59a586507b95cf727",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_oil_supply_all_observed",
+          "line": 5,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "019_mimit_current_daily_join_view.sql",
+      "git_blob": "9221af61e04757409e994031e0bd72bd046015fe",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_current_daily_price_registry",
+          "line": 5,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "020_eia_opec_crude_production.sql",
+      "git_blob": "2d1dc36e4366ff6fc52e063a48c25560bae5fed6",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_production_series",
+          "line": 11,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "original_series_id VARCHAR(90) NOT NULL",
+            "frequency CHAR(1) NOT NULL",
+            "geo_code VARCHAR(16) NOT NULL",
+            "original_geography_expression NVARCHAR(4000) NOT NULL",
+            "original_series_name NVARCHAR(300) NOT NULL",
+            "original_unit VARCHAR(70) NOT NULL",
+            "source_series_start VARCHAR(6) NOT NULL",
+            "source_series_end VARCHAR(6) NOT NULL",
+            "source_last_updated VARCHAR(45) NOT NULL",
+            "original_jsonl_line INT NOT NULL",
+            "CONSTRAINT PK_oil_production_series PRIMARY KEY(source_id,original_series_id)",
+            "CONSTRAINT FK_oil_production_series_snapshots FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_oil_production_series_f CHECK( source_id='FUEL_MARKET__OPEC_PRODUCTION' AND frequency IN ('A','M') AND original_unit='thousand barrels per day' AND original_jsonl_line>0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_oil_production_series_snapshots FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.oil_production",
+          "line": 37,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "original_series_id VARCHAR(90) NOT NULL",
+            "frequency CHAR(1) NOT NULL",
+            "geo_code VARCHAR(16) NOT NULL",
+            "period_start DATE NOT NULL",
+            "original_source_period VARCHAR(6) NOT NULL",
+            "original_value_text VARCHAR(90) NOT NULL",
+            "source_is_numeric BIT NOT NULL",
+            "quantity_thousand_bpd_derived DECIMAL(38,18) NULL",
+            "numeric_derivation_rounded BIT NOT NULL",
+            "original_jsonl_line INT NOT NULL",
+            "original_series_cell_index INT NOT NULL",
+            "CONSTRAINT PK_oil_production PRIMARY KEY(source_id,original_series_id,period_start)",
+            "CONSTRAINT FK_oil_production_series FOREIGN KEY(source_id,original_series_id) REFERENCES wds.oil_production_series(source_id,original_series_id)",
+            "CONSTRAINT FK_oil_production_snapshots FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_oil_production_unit_and_null CHECK ( source_id='FUEL_MARKET__OPEC_PRODUCTION' AND frequency IN ('A','M') AND original_jsonl_line>0 AND original_series_cell_index>0 AND ((source_is_numeric=1 AND quantity_thousand_bpd_derived IS NOT NULL) OR (source_is_numeric=0 AND quantity_thousand_bpd_derived IS NULL AND original_value_text='--')) )"
+          ],
+          "references": [
+            {
+              "target": "wds.oil_production_series",
+              "target_columns": "source_id,original_series_id",
+              "clause": "CONSTRAINT FK_oil_production_series FOREIGN KEY(source_id,original_series_id) REFERENCES wds.oil_production_series(source_id,original_series_id)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_oil_production_snapshots FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "021_eia_opec_crude_production_view.sql",
+      "git_blob": "d73358049c5f189495b7542ded79ab510eacf758",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eia_opec_world_production",
+          "line": 4,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "022_undata_refinery_capacity.sql",
+      "git_blob": "d1dd957d817832db4bf2088a463de75da3d2e7bc",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.refinery_capacity",
+          "line": 10,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "original_member_sha256 CHAR(64) NOT NULL",
+            "original_csv_member NVARCHAR(150) NOT NULL",
+            "original_csv_row INT NOT NULL",
+            "country_or_area_original NVARCHAR(250) NOT NULL",
+            "original_transaction NVARCHAR(110) NOT NULL",
+            "[year] SMALLINT NOT NULL",
+            "unit_original NVARCHAR(90) NOT NULL",
+            "quantity_original_text NVARCHAR(100) NOT NULL",
+            "capacity_thousand_metric_tonnes_derived DECIMAL(38,12) NOT NULL",
+            "derived_decimal_rounded BIT NOT NULL",
+            "quantity_footnote_1 NVARCHAR(120) NOT NULL",
+            "quantity_footnote_2 NVARCHAR(120) NOT NULL",
+            "estimated_source_flag BIT NOT NULL",
+            "CONSTRAINT PK_wds_refinery_capacity PRIMARY KEY (source_id,country_or_area_original,[year])",
+            "CONSTRAINT FK_wds_refinery_capacity_snapshots FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_refinery_source_guard CHECK( source_id='FUEL_MARKET__REFINERY_CAPACITY' AND original_transaction='Crude petroleum - refinery capacity' AND unit_original='Metric tons, thousand' AND [year] BETWEEN 1990 AND 2024 AND original_csv_row>=2 AND derived_decimal_rounded IN (0,1) AND estimated_source_flag IN (0,1) )",
+            "CONSTRAINT CK_wds_refinery_estimate_flags CHECK ( (estimated_source_flag=1 AND (quantity_footnote_1='1' OR quantity_footnote_2='1')) OR (estimated_source_flag=0 AND quantity_footnote_1<>'1' AND quantity_footnote_2<>'1') )"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_refinery_capacity_snapshots FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "023_undata_refinery_capacity_view.sql",
+      "git_blob": "e00dbda1ceaf52a948d1204b586f3d5bfc3e6488",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_refinery_capacity_observed",
+          "line": 3,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "024_mimit_registry_original_manager_unbounded.sql",
+      "git_blob": "331a35deabb41d063d90a071374226ff5208264d",
+      "events": [
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_registry_snapshots",
+          "line": 12,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_registry_snapshots ALTER COLUMN source_manager NVARCHAR(MAX) NULL"
+        }
+      ]
+    },
+    {
+      "migration": "025_mimit_price_original_fuel_binary_key.sql",
+      "git_blob": "c5d17f191a2a5ca4bd6e2308c4764d061c820b63",
+      "events": [
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 12,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_fuel_prices ADD source_fuel_label_sha256 AS ISNULL(CONVERT(BINARY(32),HASHBYTES('SHA2_256',CONVERT(VARBINARY(200),source_fuel_label))), CONVERT(BINARY(32),0x00)) PERSISTED"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 23,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_fuel_prices DROP CONSTRAINT PK_wds_station_fuel_prices"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.station_fuel_prices",
+          "line": 32,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.station_fuel_prices ADD CONSTRAINT PK_wds_station_fuel_prices_source_binary PRIMARY KEY (source_id,snapshot_date,station_id,source_fuel_label_sha256,is_self)"
+        }
+      ]
+    },
+    {
+      "migration": "026_reported_fuel_market_observations.sql",
+      "git_blob": "7257bcc9b8b3be4078945dab7c437a110b87a62e",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.reported_fuel_market_observations",
+          "line": 6,
+          "dynamic": false,
+          "initial_clauses": [
+            "observation_id CHAR(64) NOT NULL PRIMARY KEY",
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "dataset VARCHAR(12) NOT NULL",
+            "series VARCHAR(64) NOT NULL",
+            "product VARCHAR(16) NOT NULL",
+            "market NVARCHAR(64) NOT NULL",
+            "service VARCHAR(24) NOT NULL",
+            "frequency VARCHAR(12) NOT NULL",
+            "period_start DATE NOT NULL",
+            "period_end DATE NOT NULL",
+            "unit VARCHAR(24) NOT NULL",
+            "value DECIMAL(19,6) NOT NULL",
+            "original_text NVARCHAR(40) NOT NULL",
+            "original_label NVARCHAR(200) NOT NULL",
+            "source_path NVARCHAR(500) NOT NULL",
+            "source_url NVARCHAR(1000) NOT NULL",
+            "report_label NVARCHAR(200) NOT NULL",
+            "pdf_page INT NOT NULL",
+            "locator VARCHAR(100) NOT NULL",
+            "CONSTRAINT FK_wds_reported_fuel_source FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_reported_fuel_measure CHECK ( (source_id='FUEL_MARKET__REFINED_WHOLESALE' AND dataset='wholesale' AND value>0) OR (source_id='FUEL_MARKET__RETAIL_MARGINS' AND dataset='margin'))",
+            "CONSTRAINT CK_wds_reported_fuel_unit CHECK (unit IN ('EUR/L','USD/t','USD/bbl'))",
+            "CONSTRAINT CK_wds_reported_fuel_product CHECK (product IN ('petrol','diesel'))",
+            "CONSTRAINT CK_wds_reported_fuel_frequency CHECK (frequency IN ('M','Y','PARTIAL_Y'))",
+            "CONSTRAINT CK_wds_reported_fuel_dates CHECK (period_start<=period_end)",
+            "CONSTRAINT CK_wds_reported_fuel_page CHECK (pdf_page>0)",
+            "CONSTRAINT CK_wds_reported_fuel_id CHECK (LEN(observation_id)=64 AND observation_id COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%')"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_reported_fuel_source FOREIGN KEY (source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "027_reported_fuel_market_views.sql",
+      "git_blob": "0b6bca89d403bd0671240b77b6dc11c4abbfc34d",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_reported_fuel_market_series",
+          "line": 2,
+          "dynamic": true
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_report_components",
+          "line": 10,
+          "dynamic": true
+        }
+      ]
+    },
+    {
+      "migration": "028_reported_fuel_market_recovery.sql",
+      "git_blob": "c26b58d7f81b30b0e8177719b8c4314618729d26",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.reported_fuel_market_recovery_observations",
+          "line": 5,
+          "dynamic": false,
+          "initial_clauses": [
+            "observation_id CHAR(64) NOT NULL PRIMARY KEY",
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "source_archive_sha256 CHAR(64) NOT NULL",
+            "dataset VARCHAR(12) NOT NULL",
+            "series VARCHAR(80) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "product VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "market NVARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "service VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "network NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "measure_basis NVARCHAR(200) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "delivery_basis NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "frequency VARCHAR(12) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period_start DATE NOT NULL",
+            "period_end DATE NOT NULL",
+            "unit VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,6) NOT NULL",
+            "original_unit VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_text NVARCHAR(40) NOT NULL",
+            "original_label NVARCHAR(200) NOT NULL",
+            "source_path NVARCHAR(500) NOT NULL",
+            "source_url NVARCHAR(2000) NOT NULL",
+            "report_label NVARCHAR(200) NOT NULL",
+            "publication_vintage NVARCHAR(200) NOT NULL",
+            "pdf_page INT NOT NULL",
+            "locator NVARCHAR(150) NOT NULL",
+            "CONSTRAINT FK_wds_recovery_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT UQ_wds_recovery_cell UNIQUE(source_snapshot_sha256,pdf_page,locator)",
+            "CONSTRAINT CK_wds_recovery_source CHECK ((source_id='FUEL_MARKET__REFINED_WHOLESALE' AND dataset='wholesale' AND value>0) OR (source_id='FUEL_MARKET__RETAIL_MARGINS' AND dataset='margin' AND value>=0))",
+            "CONSTRAINT CK_wds_recovery_product CHECK(product IN ('petrol','diesel','gasoil'))",
+            "CONSTRAINT CK_wds_recovery_unit CHECK(unit IN ('EUR/L','USD/t','USD/bbl') AND (original_unit COLLATE Latin1_General_100_BIN2=unit COLLATE Latin1_General_100_BIN2 OR (original_unit='EUR/klt' AND unit='EUR/L')))",
+            "CONSTRAINT CK_wds_recovery_frequency CHECK(frequency IN ('M','Y','Q','PARTIAL_Y'))",
+            "CONSTRAINT CK_wds_recovery_period CHECK(period_start<=period_end AND pdf_page>0)",
+            "CONSTRAINT CK_wds_recovery_hashes CHECK(LEN(observation_id)=64 AND observation_id COLLATE Latin1_General_100_BIN2 NOT LIKE '%[^0-9a-f]%' AND LEN(source_archive_sha256)=64 AND source_archive_sha256 COLLATE Latin1_General_100_BIN2 NOT LIKE '%[^0-9a-f]%')"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_recovery_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "029_reported_fuel_market_recovery_views.sql",
+      "git_blob": "e10e6cafcb50d02de90f28a0a84acd0ff5d446c0",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_market_all_reported",
+          "line": 2,
+          "dynamic": true
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_market_all_series",
+          "line": 15,
+          "dynamic": true
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_recovery_report_components",
+          "line": 21,
+          "dynamic": true
+        }
+      ]
+    },
+    {
+      "migration": "030_electricity_prices.sql",
+      "git_blob": "f1c9c0d8c249abaad066e0871ed479e55f0b90b0",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_prices",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "frequency VARCHAR(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "siec VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "consumption VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "tax VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "currency VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period CHAR(7) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period_start DATE NOT NULL",
+            "original_cell VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "flag VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,4) NULL",
+            "source_row INT NOT NULL",
+            "source_column INT NOT NULL",
+            "CONSTRAINT PK_wds_electricity_prices PRIMARY KEY(source_id,source_snapshot_sha256,frequency,siec,consumption,unit,tax,currency,geo,period)",
+            "CONSTRAINT UQ_wds_electricity_prices_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)",
+            "CONSTRAINT FK_wds_electricity_prices_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_electricity_prices_period CHECK(frequency='S' AND period=CONCAT(YEAR(period_start),'-S',CASE WHEN MONTH(period_start)=1 THEN '1' ELSE '2' END) AND MONTH(period_start) IN (1,7) AND DAY(period_start)=1)",
+            "CONSTRAINT CK_wds_electricity_prices_missing CHECK((value IS NULL AND LEFT(original_cell,1)=':') OR (value IS NOT NULL AND LEFT(original_cell,1)<>':'))",
+            "CONSTRAINT CK_wds_electricity_prices_location CHECK(source_row>=2 AND source_column>=2)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_electricity_prices_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "031_electricity_prices_view.sql",
+      "git_blob": "dd0bc178730e9826a729cf1a80ec615c73474eb0",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_household_electricity_eur_kwh",
+          "line": 1,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "032_ev_registrations.sql",
+      "git_blob": "b3a0cba47a1a90cf921cecd02381150b60797f71",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.ev_registrations",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "source_row INT NOT NULL",
+            "area NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "iso3 VARCHAR(3) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "area_type VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_date DATE NOT NULL",
+            "frequency VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "drivetrain NVARCHAR(80) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "is_aggregate BIT NOT NULL",
+            "registrations BIGINT NULL",
+            "yoy_change BIGINT NULL",
+            "yoy_pct DECIMAL(19,2) NULL",
+            "share_pct DECIMAL(19,2) NULL",
+            "ytd_registrations BIGINT NULL",
+            "ytd_share_pct DECIMAL(19,2) NULL",
+            "rolling3_registrations BIGINT NULL",
+            "rolling3_share_pct DECIMAL(19,2) NULL",
+            "rolling12_registrations BIGINT NULL",
+            "rolling12_share_pct DECIMAL(19,2) NULL",
+            "continent NVARCHAR(50) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "ember_region NVARCHAR(80) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "eu_member BIT NULL",
+            "oecd_member BIT NULL",
+            "g20_member BIT NULL",
+            "g7_member BIT NULL",
+            "asean_member BIT NULL",
+            "period_start DATE NOT NULL",
+            "CONSTRAINT PK_wds_ev_registrations PRIMARY KEY(source_id,source_snapshot_sha256,area,area_type,frequency,source_date,drivetrain)",
+            "CONSTRAINT UQ_wds_ev_registrations_row UNIQUE(source_id,source_snapshot_sha256,source_row)",
+            "CONSTRAINT FK_wds_ev_registrations_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_ev_registrations_row CHECK(source_row>=2)",
+            "CONSTRAINT CK_wds_ev_registrations_period CHECK(DAY(source_date)=1 AND ((frequency='Monthly' AND period_start=source_date) OR (frequency='Quarterly' AND MONTH(source_date) IN (3,6,9,12) AND period_start=DATEADD(month,-2,source_date) AND registrations IS NULL AND yoy_change IS NULL AND yoy_pct IS NULL AND share_pct IS NULL) OR (frequency='Annual' AND MONTH(source_date)=1 AND period_start=source_date)))",
+            "CONSTRAINT CK_wds_ev_registrations_counts CHECK(registrations>=0 AND ytd_registrations>=0 AND rolling3_registrations>=0 AND rolling12_registrations>=0)",
+            "CONSTRAINT CK_wds_ev_registrations_shares CHECK(share_pct BETWEEN 0 AND 100 AND ytd_share_pct BETWEEN 0 AND 100 AND rolling3_share_pct BETWEEN 0 AND 100 AND rolling12_share_pct BETWEEN 0 AND 100)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_ev_registrations_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

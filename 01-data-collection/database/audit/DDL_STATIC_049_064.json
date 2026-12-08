@@ -1,0 +1,973 @@
+{
+  "status": "STATIC_DDL_PART_NOT_FINAL_SCHEMA",
+  "reviewed_commit": "6169c9d170bd4250408c7b8af2b6c8d7d94645b5",
+  "first": 49,
+  "last": 64,
+  "migrations": [
+    {
+      "migration": "049_policy_events.sql",
+      "git_blob": "7c164b1e08b2f99d9df9518fac6cbf61c6c4baf1",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.policy_events",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "program_code varchar(128) NULL",
+            "event_type varchar(64) NOT NULL",
+            "event_title nvarchar(1024) NOT NULL",
+            "event_url nvarchar(1024) NOT NULL",
+            "document_date date NULL",
+            "announced_date date NULL",
+            "enacted_date date NULL",
+            "effective_date date NULL",
+            "gazette_publication_date date NULL",
+            "site_publication_date date NULL",
+            "mimit_list_date date NULL",
+            "public_known_date date NULL",
+            "public_date_basis varchar(32) NULL",
+            "date_evidence_sha256 char(64) NULL",
+            "effective_evidence_sha256 char(64) NULL",
+            "CONSTRAINT PK_policy_events PRIMARY KEY(source_id,source_snapshot_sha256,event_code)",
+            "CONSTRAINT FK_policy_events_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_policy_events_effective CHECK(effective_date IS NULL OR effective_evidence_sha256 IS NOT NULL)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_policy_events_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "050_incentive_grant_terms.sql",
+      "git_blob": "c9d598115d9953e282e416df0b468a61d796b7ee",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_grant_terms",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "term_id varchar(16) NOT NULL",
+            "program_code varchar(128) NOT NULL",
+            "measure_code varchar(128) NOT NULL",
+            "article_ref nvarchar(64) NOT NULL",
+            "vehicle_category nvarchar(64) NOT NULL",
+            "vehicle_condition nvarchar(256) NOT NULL",
+            "beneficiary nvarchar(256) NOT NULL",
+            "scrappage_condition nvarchar(128) NOT NULL",
+            "component varchar(32) NOT NULL",
+            "amount_eur decimal(18,2) NULL",
+            "percent_value decimal(9,4) NULL",
+            "cap_eur decimal(18,2) NULL",
+            "price_cap_eur decimal(18,2) NULL",
+            "valid_from date NULL",
+            "valid_to date NULL",
+            "superseded_on date NULL",
+            "quality_flag varchar(64) NULL",
+            "CONSTRAINT PK_incentive_grant_terms PRIMARY KEY(source_id,source_snapshot_sha256,term_id)",
+            "CONSTRAINT FK_grant_terms_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)",
+            "CONSTRAINT CK_grant_terms_measure CHECK((amount_eur IS NULL AND percent_value IS NOT NULL) OR (amount_eur IS NOT NULL AND percent_value IS NULL))",
+            "CONSTRAINT CK_grant_terms_nonneg CHECK(ISNULL(amount_eur,0)>=0 AND ISNULL(percent_value,0)>=0 AND ISNULL(cap_eur,0)>=0 AND ISNULL(price_cap_eur,0)>=0)",
+            "CONSTRAINT CK_grant_terms_validity CHECK(valid_from IS NULL OR valid_to IS NULL OR valid_from<=valid_to)"
+          ],
+          "references": [
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id,source_snapshot_sha256,event_code",
+              "clause": "CONSTRAINT FK_grant_terms_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_funding",
+          "line": 31,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "funding_id varchar(16) NOT NULL",
+            "program_code varchar(128) NOT NULL",
+            "measure_code varchar(128) NOT NULL",
+            "article_ref nvarchar(64) NOT NULL",
+            "measure_item nvarchar(128) NOT NULL",
+            "fiscal_year smallint NOT NULL",
+            "funding_kind varchar(64) NOT NULL",
+            "amount_eur decimal(18,2) NULL",
+            "share_percent decimal(9,4) NULL",
+            "base_amount_eur decimal(18,2) NULL",
+            "CONSTRAINT PK_incentive_funding PRIMARY KEY(source_id,source_snapshot_sha256,funding_id)",
+            "CONSTRAINT FK_funding_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)",
+            "CONSTRAINT CK_funding_value CHECK(amount_eur IS NOT NULL OR share_percent IS NOT NULL)"
+          ],
+          "references": [
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id,source_snapshot_sha256,event_code",
+              "clause": "CONSTRAINT FK_funding_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "051_incentive_views.sql",
+      "git_blob": "c99145ad3dd250d78ec7f7e24d96a57966116366",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_incentive_terms",
+          "line": 4,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.incentive_terms_known_at",
+          "line": 12,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "052_incentive_utilization.sql",
+      "git_blob": "09fe4b204b937e5e5f9fa0f43ce701d4e0ba51cf",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_utilization",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "observation_id varchar(16) NOT NULL",
+            "program_code varchar(128) NOT NULL",
+            "funding_year smallint NULL",
+            "report_scope varchar(16) NOT NULL",
+            "geography_level varchar(16) NOT NULL",
+            "geography_name nvarchar(64) NOT NULL",
+            "dimension varchar(32) NOT NULL",
+            "entity_label nvarchar(64) NOT NULL",
+            "booking_status varchar(16) NOT NULL",
+            "measure_code varchar(32) NOT NULL",
+            "value_count int NOT NULL",
+            "unit varchar(16) NOT NULL",
+            "published_share_pct decimal(5,1) NULL",
+            "report_as_of datetime2(0) NULL",
+            "report_as_of_basis varchar(32) NOT NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "extraction_method varchar(64) NOT NULL",
+            "quality_flag varchar(64) NULL",
+            "CONSTRAINT PK_incentive_utilization PRIMARY KEY(source_id,source_snapshot_sha256,observation_id)",
+            "CONSTRAINT UQ_incentive_utilization_natural UNIQUE(source_id,source_snapshot_sha256,program_code,report_scope, geography_level,geography_name,dimension,entity_label,booking_status,measure_code)",
+            "CONSTRAINT FK_incentive_utilization_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_incentive_utilization_value CHECK(value_count>=0)",
+            "CONSTRAINT CK_incentive_utilization_status CHECK(booking_status IN('all','active','completed'))",
+            "CONSTRAINT CK_incentive_utilization_geo CHECK(geography_level IN('country','region'))",
+            "CONSTRAINT CK_incentive_utilization_asof CHECK((report_as_of IS NULL AND report_as_of_basis='NOT_SHOWN') OR (report_as_of IS NOT NULL AND report_as_of_basis IN('SHOWN_ON_CAPTURE','TIED_BY_TOTALS')))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_incentive_utilization_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.incentive_utilization_known_at",
+          "line": 38,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "053_vehicle_regulation_obligations.sql",
+      "git_blob": "1b7a5cd2c5806fa34aa80b3e9a446b93fb25da47",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.vehicle_regulation_obligations",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "obligation_id varchar(32) NOT NULL",
+            "act_code varchar(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "event_snapshot_sha256 char(64) NOT NULL",
+            "jurisdiction char(2) NOT NULL",
+            "territory nvarchar(256) NOT NULL",
+            "provision varchar(64) NOT NULL",
+            "obligation_type varchar(48) NOT NULL",
+            "scope_code varchar(64) NOT NULL",
+            "vehicle_scope nvarchar(512) NOT NULL",
+            "emission_class nvarchar(64) NULL",
+            "period_code varchar(8) NOT NULL",
+            "application_date date NULL",
+            "application_end_date date NULL",
+            "min_share_pct decimal(5,2) NULL",
+            "act_repeal_date date NULL",
+            "repeal_evidence_sha256 char(64) NULL",
+            "wording_valid_from date NULL",
+            "wording_valid_to date NULL",
+            "public_known_date date NOT NULL",
+            "quote_original nvarchar(max) NOT NULL",
+            "condition_note nvarchar(1024) NULL",
+            "quality_flag varchar(128) NOT NULL",
+            "CONSTRAINT PK_vehicle_regulation_obligations PRIMARY KEY (source_id, source_snapshot_sha256, obligation_id)",
+            "CONSTRAINT UQ_vehicle_regulation_obligations_natural UNIQUE (source_id, act_code, provision, obligation_type, scope_code, emission_class, period_code, event_code)",
+            "CONSTRAINT FK_vro_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT FK_vro_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_vro_jurisdiction CHECK (jurisdiction IN ('EU','IT'))",
+            "CONSTRAINT CK_vro_share CHECK (min_share_pct IS NULL OR (min_share_pct > 0 AND min_share_pct <= 100))",
+            "CONSTRAINT CK_vro_period CHECK (application_end_date IS NULL OR application_date IS NULL OR application_end_date >= application_date)",
+            "CONSTRAINT CK_vro_wording CHECK (wording_valid_to IS NULL OR wording_valid_to >= wording_valid_from)",
+            "CONSTRAINT CK_vro_repeal CHECK (act_repeal_date IS NULL OR repeal_evidence_sha256 IS NOT NULL)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_vro_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            },
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_vro_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.vehicle_regulation_obligations_known_at",
+          "line": 47,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "054_access_restrictions.sql",
+      "git_blob": "8f50efc574d64cb090a78ce8761dc05d3e14992a",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.access_restrictions",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "restriction_id varchar(16) NOT NULL",
+            "jurisdiction_code varchar(16) NOT NULL",
+            "authority nvarchar(128) NOT NULL",
+            "scheme_type varchar(48) NOT NULL",
+            "act_code varchar(32) NOT NULL",
+            "act_section varchar(32) NOT NULL",
+            "record_type varchar(48) NOT NULL",
+            "vehicle_category varchar(48) NOT NULL",
+            "fuel varchar(16) NOT NULL",
+            "euro_class tinyint NOT NULL",
+            "euro_label_original nvarchar(64) NOT NULL",
+            "area_code varchar(64) NOT NULL",
+            "area_text_original nvarchar(512) NULL",
+            "zone_definition_act nvarchar(64) NULL",
+            "days_code varchar(48) NULL",
+            "all_day bit NULL",
+            "time_from time(0) NULL",
+            "time_to time(0) NULL",
+            "season_from_mmdd char(5) NULL",
+            "season_to_mmdd char(5) NULL",
+            "announced_date date NULL",
+            "enacted_date date NOT NULL",
+            "effective_date date NULL",
+            "effective_basis varchar(48) NOT NULL",
+            "replaced_by_act varchar(32) NULL",
+            "replacement_effective_date date NULL",
+            "evidence_page int NOT NULL",
+            "supporting_snapshot_sha256 char(64) NULL",
+            "quality_flag varchar(64) NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "CONSTRAINT PK_access_restrictions PRIMARY KEY(source_id,source_snapshot_sha256,restriction_id)",
+            "CONSTRAINT UQ_access_restrictions_natural UNIQUE(source_id,source_snapshot_sha256,jurisdiction_code,act_code, record_type,vehicle_category,fuel,euro_class,area_code)",
+            "CONSTRAINT FK_access_restrictions_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT FK_access_restrictions_supporting FOREIGN KEY(source_id,supporting_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_access_restrictions_euro CHECK(euro_class<=7)",
+            "CONSTRAINT CK_access_restrictions_record CHECK(record_type IN ('ANNEX_RULE','ANNEX_SCHEDULED_RULE','SCHEDULE_RESTATED_BY_LATER_ACT','POSTPONEMENT'))",
+            "CONSTRAINT CK_access_restrictions_effective CHECK( (effective_date IS NULL AND effective_basis='BURL_PUBLICATION_DATE_NOT_ACQUIRED') OR (effective_date IS NOT NULL AND effective_basis IN('STATED_ANNEX_START','STATED_RULE_CALENDAR','STATED_POSTPONED_DATE')))",
+            "CONSTRAINT CK_access_restrictions_hours CHECK( (all_day IS NULL AND time_from IS NULL AND time_to IS NULL) OR (all_day=1 AND time_from IS NULL AND time_to IS NULL) OR (all_day=0 AND time_from<time_to))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_access_restrictions_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_access_restrictions_supporting FOREIGN KEY(source_id,supporting_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.access_restriction_conditions",
+          "line": 57,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "jurisdiction_code varchar(16) NOT NULL",
+            "act_code varchar(32) NOT NULL",
+            "section_letter char(1) NOT NULL",
+            "condition_type varchar(32) NOT NULL",
+            "text_original nvarchar(max) NOT NULL",
+            "enacted_date date NOT NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "CONSTRAINT PK_access_restriction_conditions PRIMARY KEY(source_id,source_snapshot_sha256,act_code,condition_type)",
+            "CONSTRAINT FK_access_restriction_conditions_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_access_restriction_conditions_type CHECK(condition_type IN ('APPLICATION_AREA','ALTERNATIVE_MOVE_IN','EXCLUSION','DEROGATION','SUSPENSION','ENFORCEMENT'))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_access_restriction_conditions_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.access_restriction_zone_municipalities",
+          "line": 76,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "jurisdiction_code varchar(16) NOT NULL",
+            "zone_code varchar(16) NOT NULL",
+            "list_position int NOT NULL",
+            "municipality_name_original nvarchar(256) NOT NULL",
+            "province_code char(2) NOT NULL",
+            "list_vintage_original nvarchar(32) NOT NULL",
+            "zonation_act_stated nvarchar(32) NOT NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "CONSTRAINT PK_access_restriction_zone_municipalities PRIMARY KEY(source_id,source_snapshot_sha256,zone_code,list_position)",
+            "CONSTRAINT UQ_access_restriction_zone_name UNIQUE(source_id,source_snapshot_sha256,zone_code,province_code,municipality_name_original)",
+            "CONSTRAINT FK_access_restriction_zone_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_access_restriction_zone_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.access_restrictions_known_at",
+          "line": 94,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_access_restriction_euro5_schedule",
+          "line": 98,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "055_charging_obligations.sql",
+      "git_blob": "b77e7e85426e4be47899a5890ae774793ee3e5ec",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.charging_obligations",
+          "line": 7,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "obligation_id varchar(32) NOT NULL",
+            "act_code varchar(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "event_snapshot_sha256 char(64) NOT NULL",
+            "jurisdiction char(2) NOT NULL",
+            "territory nvarchar(256) NOT NULL",
+            "provision varchar(64) NOT NULL",
+            "obligation_type varchar(48) NOT NULL",
+            "addressee varchar(32) NOT NULL",
+            "scope_code varchar(64) NOT NULL",
+            "road_scope nvarchar(512) NOT NULL",
+            "metric_code varchar(48) NOT NULL",
+            "comparator varchar(8) NULL",
+            "target_value decimal(18,4) NULL",
+            "target_unit nvarchar(128) NULL",
+            "target_text nvarchar(128) NULL",
+            "period_code varchar(16) NOT NULL",
+            "deadline_date date NULL",
+            "deadline_text nvarchar(256) NULL",
+            "application_date date NULL",
+            "wording_valid_from date NULL",
+            "wording_valid_to date NULL",
+            "public_known_date date NOT NULL",
+            "quote_original nvarchar(max) NOT NULL",
+            "condition_note nvarchar(2048) NULL",
+            "quality_flag varchar(160) NOT NULL",
+            "CONSTRAINT PK_charging_obligations PRIMARY KEY (source_id, source_snapshot_sha256, obligation_id)",
+            "CONSTRAINT UQ_charging_obligations_natural UNIQUE (source_id, act_code, provision, obligation_type, scope_code, metric_code, period_code, event_code)",
+            "CONSTRAINT FK_co_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT FK_co_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_co_jurisdiction CHECK (jurisdiction IN ('EU','IT'))",
+            "CONSTRAINT CK_co_comparator CHECK (comparator IS NULL OR comparator IN ('MIN','MAX','EXACT'))",
+            "CONSTRAINT CK_co_target CHECK ((metric_code = 'NONE' AND target_value IS NULL AND comparator IS NULL) OR (metric_code <> 'NONE' AND target_value IS NOT NULL AND target_unit IS NOT NULL AND comparator IS NOT NULL))",
+            "CONSTRAINT CK_co_value CHECK (target_value IS NULL OR target_value > 0)",
+            "CONSTRAINT CK_co_wording CHECK (wording_valid_to IS NULL OR wording_valid_from IS NULL OR wording_valid_to >= wording_valid_from)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_co_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            },
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_co_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.charging_obligations_known_at",
+          "line": 55,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "056_electricity_complementary.sql",
+      "git_blob": "3ed9ee68475e462ce0bc8d27f13297802fe57920",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_nonhousehold_prices",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "frequency VARCHAR(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "siec VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "consumption VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "tax VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "currency VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period VARCHAR(7) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_cell VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "flag VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,4) NULL",
+            "source_row INT NOT NULL",
+            "source_column INT NOT NULL",
+            "CONSTRAINT PK_elec_nonhouse PRIMARY KEY(source_id,source_snapshot_sha256,frequency,siec,consumption,unit,tax,currency,geo,period)",
+            "CONSTRAINT UQ_elec_nonhouse_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)",
+            "CONSTRAINT FK_elec_nonhouse_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_elec_nonhouse_period CHECK(frequency='S' AND LEN(period)=7 AND period LIKE '[12][0-9][0-9][0-9]-S[12]')",
+            "CONSTRAINT CK_elec_nonhouse_cell CHECK(((value IS NULL AND LEFT(original_cell,1)=':') OR (value IS NOT NULL AND LEFT(original_cell,1)<>':')) AND source_row>=2 AND source_column>=2)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_elec_nonhouse_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_price_components",
+          "line": 23,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "frequency VARCHAR(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "consumption VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "component VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "currency VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period VARCHAR(7) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_cell VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "flag VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,4) NULL",
+            "source_row INT NOT NULL",
+            "source_column INT NOT NULL",
+            "CONSTRAINT PK_elec_components PRIMARY KEY(source_id,source_snapshot_sha256,frequency,consumption,component,currency,geo,period)",
+            "CONSTRAINT UQ_elec_components_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)",
+            "CONSTRAINT FK_elec_components_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_elec_components_period CHECK(frequency='A' AND LEN(period)=4 AND period LIKE '[12][0-9][0-9][0-9]')",
+            "CONSTRAINT CK_elec_components_cell CHECK(((value IS NULL AND LEFT(original_cell,1)=':') OR (value IS NOT NULL AND LEFT(original_cell,1)<>':')) AND source_row>=2 AND source_column>=2)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_elec_components_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.electricity_historical_annex",
+          "line": 41,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "frequency VARCHAR(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "product VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "consom VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "tax VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "currency VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period VARCHAR(7) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_cell VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "flag VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,4) NULL",
+            "source_row INT NOT NULL",
+            "source_column INT NOT NULL",
+            "CONSTRAINT PK_elec_annex PRIMARY KEY(source_id,source_snapshot_sha256,frequency,product,consom,unit,tax,currency,geo,period)",
+            "CONSTRAINT UQ_elec_annex_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)",
+            "CONSTRAINT FK_elec_annex_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_elec_annex_period CHECK(frequency='S' AND LEN(period)=7 AND period LIKE '[12][0-9][0-9][0-9]-S[12]' AND period<='2007-S2')",
+            "CONSTRAINT CK_elec_annex_cell CHECK(((value IS NULL AND LEFT(original_cell,1)=':') OR (value IS NOT NULL AND LEFT(original_cell,1)<>':')) AND source_row>=2 AND source_column>=2)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_elec_annex_snap FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "057_electricity_complementary_views.sql",
+      "git_blob": "583cff4dbe2aaf2aa4c661bdc0fd59b9e395cafc",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_nonhousehold_electricity_eur_kwh",
+          "line": 1,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_electricity_components_eur",
+          "line": 7,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "058_policy_benefits.sql",
+      "git_blob": "09ad8c5868d86523957a168d74baf4791bbd4b4e",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.policy_benefits",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "benefit_code varchar(64) NOT NULL",
+            "country_code char(2) NOT NULL",
+            "jurisdiction_level varchar(16) NOT NULL",
+            "jurisdiction_code varchar(16) NOT NULL",
+            "authority nvarchar(64) NOT NULL",
+            "act_code varchar(32) NOT NULL",
+            "provision nvarchar(64) NOT NULL",
+            "text_version_label nvarchar(64) NOT NULL",
+            "benefit_type varchar(48) NOT NULL",
+            "powertrain varchar(24) NOT NULL",
+            "vehicle_scope_original nvarchar(256) NOT NULL",
+            "benefit_value_original nvarchar(256) NOT NULL",
+            "payable_share decimal(5,4) NULL",
+            "max_reduction_pct decimal(5,2) NULL",
+            "duration_original nvarchar(256) NULL",
+            "duration_years tinyint NULL",
+            "duration_start_basis varchar(32) NULL",
+            "eligibility_from date NULL",
+            "eligibility_to date NULL",
+            "benefit_end_cap date NULL",
+            "valid_from date NULL",
+            "valid_to date NULL",
+            "validity_basis varchar(40) NOT NULL",
+            "text_status varchar(32) NOT NULL",
+            "text_original nvarchar(max) NOT NULL",
+            "quality_flag varchar(128) NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "CONSTRAINT PK_policy_benefits PRIMARY KEY(source_id,source_snapshot_sha256,benefit_code)",
+            "CONSTRAINT UQ_policy_benefits_natural UNIQUE(source_id,jurisdiction_code,act_code,provision,text_version_label,powertrain)",
+            "CONSTRAINT FK_policy_benefits_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_policy_benefits_level CHECK(jurisdiction_level IN('NATIONAL','FEDERAL','REGIONAL','MUNICIPAL'))",
+            "CONSTRAINT CK_policy_benefits_type CHECK(benefit_type IN('OWNERSHIP_TAX_EXEMPTION','OWNERSHIP_TAX_REDUCTION', 'MUNICIPAL_OPTIONAL_TAX_REDUCTION_CAP'))",
+            "CONSTRAINT CK_policy_benefits_share CHECK(payable_share IS NULL OR payable_share BETWEEN 0 AND 1)",
+            "CONSTRAINT CK_policy_benefits_pct CHECK(max_reduction_pct IS NULL OR max_reduction_pct BETWEEN 0 AND 100)",
+            "CONSTRAINT CK_policy_benefits_value CHECK(payable_share IS NOT NULL OR max_reduction_pct IS NOT NULL)",
+            "CONSTRAINT CK_policy_benefits_interval CHECK(valid_to IS NULL OR (valid_from IS NOT NULL AND valid_to>=valid_from))",
+            "CONSTRAINT CK_policy_benefits_window CHECK(eligibility_to IS NULL OR eligibility_from IS NULL OR eligibility_to>=eligibility_from)",
+            "CONSTRAINT CK_policy_benefits_basis CHECK( (validity_basis='CONSOLIDATED_CURRENT_AT_RETRIEVAL' AND valid_from IS NULL AND valid_to IS NULL) OR (validity_basis IN('NORMATTIVA_VERSION_INTERVAL','STATED_EFFECTIVE_DATE','BOE_FECHA_VIGENCIA') AND valid_from IS NOT NULL))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_policy_benefits_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.policy_benefits_in_force_on",
+          "line": 52,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.policy_benefits_known_at",
+          "line": 56,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "059_incentive_application_windows.sql",
+      "git_blob": "372d9604478cb78db851e4ef05955973a1a55b09",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_application_windows",
+          "line": 5,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "window_id varchar(16) NOT NULL",
+            "program_code varchar(128) NOT NULL",
+            "measure_code varchar(128) NOT NULL",
+            "window_label nvarchar(256) NOT NULL",
+            "installation_from date NULL",
+            "installation_to date NULL",
+            "opens_at_local datetime2(0) NULL",
+            "closes_at_local datetime2(0) NULL",
+            "closed_early_at_local datetime2(0) NULL",
+            "window_rule nvarchar(512) NULL",
+            "quality_flag varchar(64) NULL",
+            "CONSTRAINT PK_incentive_application_windows PRIMARY KEY(source_id,source_snapshot_sha256,window_id)",
+            "CONSTRAINT FK_application_windows_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)",
+            "CONSTRAINT CK_application_windows_order CHECK(opens_at_local IS NULL OR closes_at_local IS NULL OR opens_at_local<closes_at_local)",
+            "CONSTRAINT CK_application_windows_early CHECK(closed_early_at_local IS NULL OR (closed_early_at_local>=opens_at_local AND closed_early_at_local<=closes_at_local))",
+            "CONSTRAINT CK_application_windows_install CHECK(installation_from IS NULL OR installation_to IS NULL OR installation_from<=installation_to)",
+            "CONSTRAINT CK_application_windows_defined CHECK((opens_at_local IS NOT NULL AND closes_at_local IS NOT NULL) OR window_rule IS NOT NULL)"
+          ],
+          "references": [
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id,source_snapshot_sha256,event_code",
+              "clause": "CONSTRAINT FK_application_windows_event FOREIGN KEY(source_id,source_snapshot_sha256,measure_code) REFERENCES wds.policy_events(source_id,source_snapshot_sha256,event_code)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "060_policy_benefits_validity_basis.sql",
+      "git_blob": "f696dd086c39b0d878fd1b68cdec6f688fa3569e",
+      "events": [
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.policy_benefits",
+          "line": 7,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.policy_benefits DROP CONSTRAINT CK_policy_benefits_basis"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.policy_benefits",
+          "line": 8,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.policy_benefits WITH CHECK ADD CONSTRAINT CK_policy_benefits_basis CHECK( (validity_basis='CONSOLIDATED_CURRENT_AT_RETRIEVAL' AND valid_from IS NULL AND valid_to IS NULL) OR (validity_basis IN('NORMATTIVA_VERSION_INTERVAL','STATED_EFFECTIVE_DATE','BOE_FECHA_VIGENCIA', 'ARIANNA_VERSION_INTERVAL','STATED_ENTRY_INTO_FORCE_RULE') AND valid_from IS NOT NULL))"
+        }
+      ]
+    },
+    {
+      "migration": "061_fleet_co2_targets.sql",
+      "git_blob": "a40a699258b695e73e44ad0a324ff02da00f6d54",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fleet_co2_targets",
+          "line": 11,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "target_id varchar(32) NOT NULL",
+            "act_code varchar(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "event_snapshot_sha256 char(64) NOT NULL",
+            "provision varchar(64) NOT NULL",
+            "vehicle_category varchar(8) NOT NULL",
+            "metric_code varchar(48) NOT NULL",
+            "target_value decimal(18,4) NOT NULL",
+            "target_unit nvarchar(128) NOT NULL",
+            "target_text nvarchar(128) NOT NULL",
+            "period_code varchar(16) NOT NULL",
+            "applies_from_year smallint NULL",
+            "applies_to_year smallint NULL",
+            "wording_valid_from date NOT NULL",
+            "wording_valid_to date NULL",
+            "wording_ended_known_date date NULL",
+            "public_known_date date NOT NULL",
+            "quote_original nvarchar(max) NOT NULL",
+            "condition_note nvarchar(2048) NULL",
+            "quality_flag varchar(160) NOT NULL",
+            "CONSTRAINT PK_fleet_co2_targets PRIMARY KEY (source_id, source_snapshot_sha256, target_id)",
+            "CONSTRAINT UQ_fleet_co2_targets_natural UNIQUE (source_id, act_code, provision, vehicle_category, metric_code, period_code, event_code)",
+            "CONSTRAINT FK_fct_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT FK_fct_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_fct_category CHECK (vehicle_category IN ('M1','N1'))",
+            "CONSTRAINT CK_fct_value CHECK (target_value > 0)",
+            "CONSTRAINT CK_fct_years CHECK (applies_to_year IS NULL OR (applies_from_year IS NOT NULL AND applies_to_year >= applies_from_year))",
+            "CONSTRAINT CK_fct_period CHECK ((period_code = 'NONE' AND applies_from_year IS NULL) OR period_code = 'Y' + CAST(applies_from_year AS varchar(4)))",
+            "CONSTRAINT CK_fct_wording CHECK (wording_valid_to IS NULL OR wording_valid_to >= wording_valid_from)",
+            "CONSTRAINT CK_fct_ended CHECK ((wording_valid_to IS NULL AND wording_ended_known_date IS NULL) OR (wording_valid_to IS NOT NULL AND wording_ended_known_date > public_known_date))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_fct_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            },
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_fct_event FOREIGN KEY (source_id, event_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.fleet_co2_targets_known_at",
+          "line": 54,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "062_aci_turnover.sql",
+      "git_blob": "0557b743bb06f0b5eb5f386803dda8dc174f6366",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_turnover_source_rows",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "member_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "member_path nvarchar(500) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "sheet nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_no int NOT NULL",
+            "edition_year int NOT NULL",
+            "family varchar(40) NOT NULL",
+            "cells_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "payload_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_aci_turnover_rows PRIMARY KEY(source_id,source_snapshot_sha256,member_sha256,sheet,row_no)",
+            "CONSTRAINT FK_aci_turnover_rows_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_aci_turnover_row CHECK(row_no>0 AND edition_year BETWEEN 1900 AND 2200 AND ISJSON(cells_json)=1)",
+            "CONSTRAINT CK_aci_turnover_payload CHECK(payload_sha256=LOWER(CONVERT(char(64),HASHBYTES('SHA2_256',CONVERT(varbinary(max),cells_json)),2)))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_aci_turnover_rows_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_turnover_observations",
+          "line": 17,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "member_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "member_path nvarchar(500) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "sheet nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_no int NOT NULL",
+            "column_no int NOT NULL",
+            "fact_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "edition_year int NOT NULL",
+            "period_year int NOT NULL",
+            "period_month int NOT NULL",
+            "metric varchar(40) NOT NULL",
+            "vehicle_category nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geography_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "cause nvarchar(256) COLLATE Latin1_General_100_BIN2 NULL",
+            "cohort_label nvarchar(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "fuel_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NULL",
+            "engine_band nvarchar(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "family varchar(40) NOT NULL",
+            "original_value nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value bigint NOT NULL",
+            "quality_flag nvarchar(256) COLLATE Latin1_General_100_BIN2 NULL",
+            "CONSTRAINT PK_aci_turnover_fact PRIMARY KEY(source_id,fact_id)",
+            "CONSTRAINT UQ_aci_turnover_coordinate UNIQUE(source_id,source_snapshot_sha256,member_sha256,sheet,row_no,column_no)",
+            "CONSTRAINT FK_aci_turnover_fact_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_aci_turnover_fact CHECK(row_no>0 AND column_no>0 AND period_year BETWEEN 1900 AND 2200 AND edition_year BETWEEN period_year AND 2200 AND period_month BETWEEN 0 AND 12 AND value>=0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_aci_turnover_fact_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "063_aci_turnover_views.sql",
+      "git_blob": "2d0e1d4a21008115fb847b1a0542521dc374a748",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_autotrend_national",
+          "line": 2,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_turnover_counts",
+          "line": 6,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "064_eurostat_regional_transport.sql",
+      "git_blob": "2aa1e31999dd915f23f7fee2a97318acfaad4c41",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eurostat_regional_transport",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "dataset_code varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "flat_index int NOT NULL",
+            "frequency varchar(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "observation_year int NOT NULL",
+            "unit varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "access_code varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "power_code varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "vehicle_code varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_value varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_flag varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "cell_state varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value decimal(38,12) NULL",
+            "CONSTRAINT PK_eurostat_regional_transport PRIMARY KEY(source_id,source_snapshot_sha256,dataset_code,flat_index)",
+            "CONSTRAINT UQ_eurostat_regional_native UNIQUE(source_id,source_snapshot_sha256,dataset_code,frequency,geo,observation_year,unit,access_code,power_code,vehicle_code)",
+            "CONSTRAINT FK_eurostat_regional_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_eurostat_regional_axes CHECK(flat_index>=0 AND frequency='A' AND observation_year BETWEEN 1970 AND 9999 AND geo<>'' AND ( (dataset_code='road_if_rchtot' AND unit='NR' AND access_code<>'' AND power_code='' AND vehicle_code='') OR (dataset_code='road_if_rchcat' AND unit='NR' AND access_code<>'' AND power_code<>'' AND vehicle_code='') OR (dataset_code='road_if_rchden' AND unit='P_KM2' AND access_code<>'' AND power_code='' AND vehicle_code='') OR (dataset_code='tran_r_vehst' AND unit IN ('NR','P_THAB') AND access_code='' AND power_code='' AND vehicle_code<>'') OR (dataset_code='tran_r_elvehst' AND unit IN ('NR','PC') AND access_code='' AND power_code='' AND vehicle_code<>'')))",
+            "CONSTRAINT CK_eurostat_regional_value CHECK((cell_state='numeric' AND value IS NOT NULL AND DATALENGTH(original_value)>0 AND TRY_CONVERT(decimal(38,12),original_value) IS NOT NULL AND TRY_CONVERT(decimal(38,12),original_value)=value) OR (cell_state='absent' AND value IS NULL AND DATALENGTH(original_value)=0 AND DATALENGTH(source_flag)=0) OR (cell_state='flagged_missing' AND value IS NULL AND DATALENGTH(original_value)=0 AND DATALENGTH(source_flag)>0))",
+            "CONSTRAINT CK_eurostat_regional_sign CHECK(value IS NULL OR value>=0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_eurostat_regional_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eurostat_regional_charging",
+          "line": 34,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eurostat_regional_vehicle_stock",
+          "line": 37,
+          "dynamic": false
+        }
+      ]
+    }
+  ]
+}

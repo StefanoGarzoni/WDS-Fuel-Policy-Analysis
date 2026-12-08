@@ -1,0 +1,970 @@
+{
+  "status": "STATIC_DDL_PART_NOT_FINAL_SCHEMA",
+  "reviewed_commit": "6169c9d170bd4250408c7b8af2b6c8d7d94645b5",
+  "first": 33,
+  "last": 48,
+  "migrations": [
+    {
+      "migration": "033_ev_fleet_impact.sql",
+      "git_blob": "9614490da15d0650e30a0b58cc9b0be93741aca1",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.ev_fleet_impact",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "source_row INT NOT NULL",
+            "area NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "iso3 VARCHAR(3) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "area_type VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "latest_date DATE NOT NULL",
+            "fleet_vehicles BIGINT NOT NULL",
+            "electricity_gwh_year DECIMAL(19,2) NOT NULL",
+            "oil_kboe_year DECIMAL(19,2) NOT NULL",
+            "oil_value_musd_year DECIMAL(19,2) NOT NULL",
+            "brent_usd_bbl DECIMAL(19,2) NOT NULL",
+            "CONSTRAINT PK_wds_ev_fleet_impact PRIMARY KEY(source_id,source_snapshot_sha256,area,area_type,latest_date)",
+            "CONSTRAINT UQ_wds_ev_fleet_impact_row UNIQUE(source_id,source_snapshot_sha256,source_row)",
+            "CONSTRAINT FK_wds_ev_fleet_impact_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_ev_fleet_impact_values CHECK(source_row>=2 AND DAY(latest_date)=1 AND fleet_vehicles>=0 AND electricity_gwh_year>=0 AND oil_kboe_year>=0 AND oil_value_musd_year>=0 AND brent_usd_bbl>=0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_ev_fleet_impact_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "034_ev_registrations_view.sql",
+      "git_blob": "f8fbf4e5b462a426c513ef2ccf8e5a5dda76f411",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_ember_monthly_ev_share",
+          "line": 1,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "035_unrae_registration_observations.sql",
+      "git_blob": "b70b20b25924f6cdcbb5e0b22cb0a4d7495480d4",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_report_snapshots",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "snapshot_sha256 CHAR(64) NOT NULL",
+            "archive_sha256 CHAR(64) NOT NULL",
+            "archive_name NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "member_path NVARCHAR(160) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "url NVARCHAR(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "published_date DATE NULL",
+            "retrieved_at VARCHAR(40) COLLATE Latin1_General_100_BIN2 NULL",
+            "publication_date_status VARCHAR(40) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_wds_unrae_report_snapshots PRIMARY KEY(source_id,snapshot_sha256)",
+            "CONSTRAINT FK_wds_unrae_report_snapshots FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_unrae_publication_date CHECK((publication_date_status='official_article_unique' AND published_date IS NOT NULL) OR (publication_date_status IN ('not_verified','conflicting_article_dates') AND published_date IS NULL))",
+            "CONSTRAINT CK_wds_unrae_archive_sha CHECK(LEN(archive_sha256)=64 AND archive_sha256 COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%')"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_unrae_report_snapshots FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_registration_observations",
+          "line": 19,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "cell_id CHAR(64) NOT NULL",
+            "family VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "page INT NOT NULL",
+            "table_key VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_no INT NOT NULL",
+            "column_no INT NOT NULL",
+            "geo CHAR(2) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "market_scope VARCHAR(40) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_heading NVARCHAR(255) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "label NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "role VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "parent_label NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NULL",
+            "metric VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period_start DATE NOT NULL",
+            "period_end DATE NOT NULL",
+            "report_month DATE NULL",
+            "report_year INT NOT NULL",
+            "comparison_year INT NULL",
+            "original_token NVARCHAR(64) COLLATE Latin1_General_100_BIN2 NULL",
+            "cell_state VARCHAR(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,4) NULL",
+            "bbox VARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "quality_flag VARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "CONSTRAINT PK_wds_unrae_registration_observations PRIMARY KEY(source_id,cell_id)",
+            "CONSTRAINT UQ_wds_unrae_physical_cell UNIQUE(source_id,source_snapshot_sha256,page,table_key,row_no,column_no)",
+            "CONSTRAINT FK_wds_unrae_observation_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_unrae_cell CHECK(page>=1 AND row_no>=1 AND column_no>=1 AND geo='IT' AND period_start<=period_end)",
+            "CONSTRAINT CK_wds_unrae_cell_state CHECK((cell_state='numeric' AND value IS NOT NULL AND original_token IS NOT NULL AND bbox IS NOT NULL) OR (cell_state='blank' AND value IS NULL AND original_token IS NULL AND bbox IS NULL) OR (cell_state IN ('dash','source_error') AND value IS NULL AND original_token IS NOT NULL AND bbox IS NOT NULL))",
+            "CONSTRAINT CK_wds_unrae_count CHECK(metric NOT LIKE '%[_]count' OR value IS NULL OR (value>=0 AND value=FLOOR(value)))",
+            "CONSTRAINT CK_wds_unrae_report_month CHECK((family IN ('indexed','legacy') AND report_month IS NOT NULL AND DAY(report_month)=1 AND YEAR(report_month)=report_year) OR (family IN ('annual','historical') AND report_month IS NULL))"
+          ],
+          "references": [
+            {
+              "target": "wds.unrae_report_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_unrae_observation_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "036_unrae_registration_views.sql",
+      "git_blob": "748d347f1a0307dd8c28d1983dbde28e173f68d9",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_unrae_monthly_ev_counts",
+          "line": 3,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "037_aci_vehicle_fleet.sql",
+      "git_blob": "4669848436baf0cd639b709cc78681bb3e187dd0",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_snapshot_metadata",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "snapshot_sha256 char(64) NOT NULL",
+            "archive_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "archive_name nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "raw_file_path nvarchar(500) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "url nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "retrieved_utc varchar(40) COLLATE Latin1_General_100_BIN2 NULL",
+            "CONSTRAINT PK_aci_snapshot_metadata PRIMARY KEY(source_id,snapshot_sha256)",
+            "CONSTRAINT FK_aci_snapshot_metadata FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_aci_snapshot_metadata FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_source_sheets",
+          "line": 15,
+          "dynamic": false,
+          "initial_clauses": [
+            "sheet_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL PRIMARY KEY",
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "member_path nvarchar(500) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "member_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "sheet_name nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "family varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "edition_or_stock_year int NOT NULL",
+            "format varchar(8) NOT NULL",
+            "row_count bigint NOT NULL",
+            "cell_count bigint NOT NULL",
+            "row_hash_chain char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT FK_aci_sheet_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_aci_sheet_counts CHECK(row_count>=0 AND cell_count>=row_count)",
+            "CONSTRAINT CK_aci_sheet_format CHECK(format IN ('xls','xlsx','ods'))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_aci_sheet_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_source_rows",
+          "line": 33,
+          "dynamic": false,
+          "initial_clauses": [
+            "sheet_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_no int NOT NULL",
+            "cells_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "payload_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_aci_source_rows PRIMARY KEY(sheet_id,row_no)",
+            "CONSTRAINT FK_aci_row_sheet FOREIGN KEY(sheet_id) REFERENCES wds.aci_source_sheets(sheet_id)",
+            "CONSTRAINT CK_aci_row CHECK(row_no>0 AND ISJSON(cells_json)=1)",
+            "CONSTRAINT CK_aci_payload CHECK(payload_sha256=LOWER(CONVERT(char(64),HASHBYTES('SHA2_256',CONVERT(varbinary(max),cells_json)),2)))"
+          ],
+          "references": [
+            {
+              "target": "wds.aci_source_sheets",
+              "target_columns": "sheet_id",
+              "clause": "CONSTRAINT FK_aci_row_sheet FOREIGN KEY(sheet_id) REFERENCES wds.aci_source_sheets(sheet_id)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.aci_stock_matrix_rows",
+          "line": 44,
+          "dynamic": false,
+          "initial_clauses": [
+            "sheet_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_no int NOT NULL",
+            "header_row int NOT NULL",
+            "matrix_family varchar(40) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "raw_context_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "measures_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "measure_count int NOT NULL",
+            "numeric_count int NOT NULL",
+            "residual bigint NULL",
+            "partial_check bit NOT NULL",
+            "row_sha256 char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_aci_stock_matrix PRIMARY KEY(sheet_id,row_no)",
+            "CONSTRAINT FK_aci_matrix_row FOREIGN KEY(sheet_id,row_no) REFERENCES wds.aci_source_rows(sheet_id,row_no)",
+            "CONSTRAINT CK_aci_matrix CHECK(header_row>0 AND header_row<row_no AND ISJSON(raw_context_json)=1 AND ISJSON(measures_json)=1 AND measure_count>0 AND numeric_count BETWEEN 0 AND measure_count)"
+          ],
+          "references": [
+            {
+              "target": "wds.aci_source_rows",
+              "target_columns": "sheet_id,row_no",
+              "clause": "CONSTRAINT FK_aci_matrix_row FOREIGN KEY(sheet_id,row_no) REFERENCES wds.aci_source_rows(sheet_id,row_no)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.vehicle_fleet",
+          "line": 61,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "fact_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_sheet_id char(64) COLLATE Latin1_General_100_BIN2 NULL",
+            "source_row_no int NOT NULL",
+            "source_column_no int NOT NULL",
+            "period_start_year int NOT NULL",
+            "period_end_year int NOT NULL",
+            "geography_level varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geography_code nvarchar(100) COLLATE Latin1_General_100_BIN2 NULL",
+            "geography_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "vehicle_category nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "fuel_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NULL",
+            "stock_basis varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "metric varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "cell_state varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_value nvarchar(256) COLLATE Latin1_General_100_BIN2 NULL",
+            "value bigint NULL",
+            "quality_flag varchar(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "source_locator nvarchar(500) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_vehicle_fleet PRIMARY KEY(source_id,fact_id)",
+            "CONSTRAINT FK_vehicle_fleet_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT FK_vehicle_fleet_row FOREIGN KEY(source_sheet_id,source_row_no) REFERENCES wds.aci_source_rows(sheet_id,row_no)",
+            "CONSTRAINT CK_vehicle_fleet_period CHECK(period_start_year BETWEEN 1800 AND 2200 AND period_end_year BETWEEN period_start_year AND 2200 AND source_row_no>0 AND source_column_no>0)",
+            "CONSTRAINT CK_vehicle_fleet_state CHECK((cell_state='numeric' AND value>=0 AND value IS NOT NULL) OR (cell_state='negative_count' AND value<0 AND value IS NOT NULL AND quality_flag IS NOT NULL) OR (cell_state IN ('blank','dash','whitespace') AND value IS NULL))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_vehicle_fleet_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            },
+            {
+              "target": "wds.aci_source_rows",
+              "target_columns": "sheet_id,row_no",
+              "clause": "CONSTRAINT FK_vehicle_fleet_row FOREIGN KEY(source_sheet_id,source_row_no) REFERENCES wds.aci_source_rows(sheet_id,row_no)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "038_aci_vehicle_fleet_views.sql",
+      "git_blob": "3226d7fa85896292a360d85585dc4604c875452d",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_source_cells",
+          "line": 2,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_fleet_matrix_cells",
+          "line": 8,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_aci_national_passenger_stock",
+          "line": 15,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "039_charging_infrastructure.sql",
+      "git_blob": "2d7d02d9bd70e6f55b3c4b9f6c73c2ae724315e1",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.charging_source_documents",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "document_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "snapshot_sha256 char(64) NOT NULL",
+            "archive_sha256 char(64) NOT NULL",
+            "archive_name nvarchar(128) NOT NULL",
+            "object_path nvarchar(500) NOT NULL",
+            "source_url nvarchar(2000) NOT NULL",
+            "page_key nvarchar(128) NOT NULL",
+            "page_sha256 varchar(64) NOT NULL",
+            "page_url nvarchar(2000) NOT NULL",
+            "retrieved_utc varchar(40) NOT NULL",
+            "family nvarchar(128) NOT NULL",
+            "file_geography nvarchar(128) NOT NULL",
+            "header_present bit NOT NULL",
+            "data_rows int NOT NULL",
+            "[columns] int NOT NULL",
+            "CONSTRAINT PK_charging_document PRIMARY KEY(source_id,document_id)",
+            "CONSTRAINT UQ_charging_doc_snapshot UNIQUE(source_id,document_id,snapshot_sha256)",
+            "CONSTRAINT FK_charging_document_snapshot FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_charging_document_shape CHECK(data_rows>=0 AND [columns]>0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_charging_document_snapshot FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.charging_infrastructure",
+          "line": 27,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "document_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "row_no int NOT NULL",
+            "column_no int NOT NULL",
+            "geography nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_row_label nvarchar(256) NOT NULL",
+            "period_label nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "frequency varchar(64) NOT NULL",
+            "metric varchar(96) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit varchar(64) NOT NULL",
+            "regime nvarchar(128) NOT NULL",
+            "original_header nvarchar(256) NOT NULL",
+            "series_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_value nvarchar(256) NOT NULL",
+            "cell_state varchar(32) NOT NULL",
+            "value decimal(20,4) NULL",
+            "quality_flag varchar(256) NOT NULL",
+            "CONSTRAINT PK_charging_infrastructure PRIMARY KEY(source_id,document_id,row_no,column_no)",
+            "CONSTRAINT FK_charging_infrastructure_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)",
+            "CONSTRAINT CK_charging_infrastructure_cell CHECK(row_no>0 AND column_no>0 AND ((cell_state='numeric' AND value IS NOT NULL) OR (cell_state='blank' AND value IS NULL AND DATALENGTH(original_value)=0)))",
+            "CONSTRAINT CK_charging_infrastructure_sign CHECK(value IS NULL OR value>=0 OR metric LIKE '%growth%')"
+          ],
+          "references": [
+            {
+              "target": "wds.charging_source_documents",
+              "target_columns": "source_id,document_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_charging_infrastructure_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 53,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "document_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "row_no int NOT NULL",
+            "column_no int NOT NULL",
+            "geography nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_row_label nvarchar(256) NOT NULL",
+            "period_label nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "frequency varchar(64) NOT NULL",
+            "metric varchar(96) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit varchar(64) NOT NULL",
+            "regime nvarchar(128) NOT NULL",
+            "original_header nvarchar(256) NOT NULL",
+            "series_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_value nvarchar(256) NOT NULL",
+            "cell_state varchar(32) NOT NULL",
+            "value decimal(20,4) NULL",
+            "quality_flag varchar(256) NOT NULL",
+            "CONSTRAINT PK_eafo_companion PRIMARY KEY(source_id,document_id,row_no,column_no)",
+            "CONSTRAINT FK_eafo_companion_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)",
+            "CONSTRAINT CK_eafo_companion_cell CHECK(row_no>0 AND column_no>0 AND ((cell_state='numeric' AND value IS NOT NULL AND value>=0) OR (cell_state='blank' AND value IS NULL AND DATALENGTH(original_value)=0)))"
+          ],
+          "references": [
+            {
+              "target": "wds.charging_source_documents",
+              "target_columns": "source_id,document_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_eafo_companion_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "040_charging_infrastructure_views.sql",
+      "git_blob": "24bcb444987360fbe650d1663be447705d4e886e",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eafo_quarterly_public_points",
+          "line": 2,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "041_motus_workbook_native.sql",
+      "git_blob": "d02256bb57c43026022c85c7817880dbbdfe01df",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.motus_workbook_cells",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "document_id char(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "row_no int NOT NULL",
+            "column_no int NOT NULL",
+            "cell_json nvarchar(max) NOT NULL",
+            "exact_numeric_value decimal(38,20) NULL",
+            "CONSTRAINT PK_motus_workbook_cell PRIMARY KEY(source_id,document_id,row_no,column_no)",
+            "CONSTRAINT FK_motus_workbook_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)",
+            "CONSTRAINT CK_motus_workbook_cell CHECK(row_no>0 AND column_no>0 AND ISJSON(cell_json)=1)"
+          ],
+          "references": [
+            {
+              "target": "wds.charging_source_documents",
+              "target_columns": "source_id,document_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_motus_workbook_document FOREIGN KEY(source_id,document_id,source_snapshot_sha256) REFERENCES wds.charging_source_documents(source_id,document_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_motus_charging_observations_exact",
+          "line": 16,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "042_eurostat_charging.sql",
+      "git_blob": "832372d31ae420b9c78fac8fb1747ff4e3a5f648",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.eurostat_charging_observations",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "dataset_code varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "flat_index int NOT NULL",
+            "frequency varchar(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "dimension_code varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "member_code varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "observation_year int NOT NULL",
+            "unit varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_value varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_flag varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "cell_state varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value decimal(38,12) NULL",
+            "CONSTRAINT PK_eurostat_charging PRIMARY KEY(source_id,source_snapshot_sha256,dataset_code,frequency,dimension_code,member_code,geo,observation_year,unit)",
+            "CONSTRAINT UQ_eurostat_charging_position UNIQUE(source_id,source_snapshot_sha256,dataset_code,flat_index)",
+            "CONSTRAINT FK_eurostat_charging_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_eurostat_charging_axis CHECK(flat_index>=0 AND frequency='A' AND observation_year BETWEEN 1970 AND 9999 AND ((dataset_code='road_if_rchev' AND dimension_code='tra_infr' AND unit IN ('NR','KW')) OR (dataset_code='road_if_rchevpow' AND dimension_code='power' AND unit='NR')))",
+            "CONSTRAINT CK_eurostat_charging_value CHECK((cell_state='numeric' AND value IS NOT NULL AND DATALENGTH(original_value)>0 AND TRY_CONVERT(decimal(38,12),original_value) IS NOT NULL AND TRY_CONVERT(decimal(38,12),original_value)=value) OR (cell_state='absent' AND value IS NULL AND DATALENGTH(original_value)=0 AND DATALENGTH(source_flag)=0) OR (cell_state='flagged_missing' AND value IS NULL AND DATALENGTH(original_value)=0 AND DATALENGTH(source_flag)>0))",
+            "CONSTRAINT CK_eurostat_charging_sign CHECK(value IS NULL OR value>=0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_eurostat_charging_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_eurostat_charging_annual_points",
+          "line": 27,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "043_iea_ev_observations.sql",
+      "git_blob": "0227e61eda0d3f8cad9ab767830bcaf0b8588d90",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_ev_observations",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "locator varchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "[format] varchar(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "edition int NOT NULL",
+            "section nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_page int NULL",
+            "source_row int NOT NULL",
+            "source_column int NOT NULL",
+            "region nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "category nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "parameter nvarchar(96) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "mode nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "powertrain nvarchar(96) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "[year] int NOT NULL",
+            "unit nvarchar(96) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "aggregate_group nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_value nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "[value] decimal(38,23) NULL",
+            "bbox_json nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_ev_observations PRIMARY KEY(source_id,source_snapshot_sha256,locator)",
+            "CONSTRAINT FK_iea_ev_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_iea_ev_native CHECK(source_row>0 AND source_column>0 AND (([format]='PDF' AND source_page>0 AND ISJSON(bbox_json)=1 AND edition IN (2016,2020) AND category='Historical') OR ([format] IN ('CSV','XLSX') AND source_page IS NULL AND bbox_json='' AND edition=2026)))",
+            "CONSTRAINT CK_iea_ev_period CHECK([year]>=2005 AND ((category='Historical' AND [year]<=2025) OR (category IN ('Projection-STEPS','Projection-CPS') AND edition=2026 AND [year]=2035)))",
+            "CONSTRAINT CK_iea_ev_value CHECK(([value] IS NOT NULL AND [value]>=0 AND DATALENGTH(original_value)>0) OR ([value] IS NULL AND DATALENGTH(original_value)=0 AND [format]='PDF'))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_ev_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_2026_canonical",
+          "line": 32,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_historical",
+          "line": 41,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_projections",
+          "line": 44,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_legacy",
+          "line": 47,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "044_mimit_charging.sql",
+      "git_blob": "7ac6c5aa17e5b0fe641db533b5a513af54ee520d",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.mimit_charging_reports",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "report_month char(6) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "acquisition_kind varchar(48) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "archive_sha256 char(64) NOT NULL",
+            "original_url nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "retrieval_url nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "capture_timestamp varchar(14) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "pdf_creation_date nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "pages int NOT NULL",
+            "CONSTRAINT PK_mimit_reports PRIMARY KEY(source_id,source_snapshot_sha256)",
+            "CONSTRAINT FK_mimit_reports_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_mimit_report_month CHECK(TRY_CONVERT(date,report_month+'01',112) IS NOT NULL AND pages>0)",
+            "CONSTRAINT CK_mimit_report_acquisition CHECK((acquisition_kind='official_live' AND capture_timestamp='') OR (acquisition_kind='archived_capture_identity_unverified' AND LEN(capture_timestamp)=14))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_mimit_reports_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.mimit_charging_observations",
+          "line": 21,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "locator varchar(160) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "report_month char(6) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "observation_month char(6) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "page_no int NOT NULL",
+            "metric varchar(40) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "charging_class varchar(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "operator_group varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "tariff_basis varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit varchar(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "method varchar(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_token nvarchar(96) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value decimal(19,6) NOT NULL",
+            "uncertainty decimal(19,6) NOT NULL",
+            "quality_flag varchar(48) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_coordinates nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_mimit_observations PRIMARY KEY(source_id,source_snapshot_sha256,locator)",
+            "CONSTRAINT FK_mimit_observations_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.mimit_charging_reports(source_id,source_snapshot_sha256)",
+            "CONSTRAINT CK_mimit_value CHECK(value>=0 AND uncertainty>=0)",
+            "CONSTRAINT CK_mimit_month CHECK(TRY_CONVERT(date,report_month+'01',112) IS NOT NULL AND TRY_CONVERT(date,observation_month+'01',112) IS NOT NULL AND observation_month<=report_month AND page_no>0)",
+            "CONSTRAINT CK_mimit_method CHECK((method IN ('printed_text','printed_image_label') AND uncertainty=0 AND original_token<>'') OR (method IN ('vector_estimate','raster_estimate') AND uncertainty>0 AND original_token=''))",
+            "CONSTRAINT CK_mimit_coordinates CHECK(ISJSON(source_coordinates)=1)"
+          ],
+          "references": [
+            {
+              "target": "wds.mimit_charging_reports",
+              "target_columns": "source_id,source_snapshot_sha256",
+              "clause": "CONSTRAINT FK_mimit_observations_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.mimit_charging_reports(source_id,source_snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_exact_prices",
+          "line": 47,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_estimates",
+          "line": 51,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_headlines",
+          "line": 55,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_mimit_charging_survey",
+          "line": 57,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "045_iea_affordability.sql",
+      "git_blob": "f18edc82b0792e4e483865eefcb8e8850066a3f0",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_2026_canonical",
+          "line": 2,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_legacy",
+          "line": 11,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_chart_documents",
+          "line": 16,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "chart_id nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "title nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_url nvarchar(1000) NOT NULL",
+            "unit_label nvarchar(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "credit nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "credit_url nvarchar(1000) NOT NULL",
+            "attributes_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "native_csv nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "native_options nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_chart_documents PRIMARY KEY(source_id,source_snapshot_sha256)",
+            "CONSTRAINT FK_iea_chart_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_iea_chart_attributes CHECK(ISJSON(attributes_json)=1)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_chart_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_chart_observations",
+          "line": 33,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "representation varchar(8) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_row int NOT NULL",
+            "source_column int NOT NULL",
+            "component varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "series_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "axis_index int NOT NULL",
+            "axis_title nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "panel_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "period_label nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "time_status varchar(16) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "state varchar(20) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_token nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "[value] decimal(38,23) NULL",
+            "point_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_chart_observations PRIMARY KEY(source_id,source_snapshot_sha256,representation,source_row,source_column,component)",
+            "CONSTRAINT FK_iea_chart_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_chart_documents(source_id,source_snapshot_sha256)",
+            "CONSTRAINT CK_iea_chart_coordinate CHECK(source_row>0 AND source_column>0 AND axis_index>=0 AND ((representation='CSV' AND component='value' AND point_json='') OR (representation='OPTIONS' AND component IN ('y','low','q1','median','q3','high') AND ISJSON(point_json)=1)))",
+            "CONSTRAINT CK_iea_chart_state CHECK((state='numeric' AND [value] IS NOT NULL AND DATALENGTH(original_token)>0) OR (state IN ('blank','explicit_null','ragged_absent','text') AND [value] IS NULL))",
+            "CONSTRAINT CK_iea_chart_time CHECK(time_status IN ('unspecified','historical','announced','available'))"
+          ],
+          "references": [
+            {
+              "target": "wds.iea_chart_documents",
+              "target_columns": "source_id,source_snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_chart_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_chart_documents(source_id,source_snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_annual",
+          "line": 60,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_price_means",
+          "line": 68,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_chart_numeric_positions",
+          "line": 72,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "046_eafo_companion_precision.sql",
+      "git_blob": "6b3f73ba736086cca307def66194592004a553a8",
+      "events": [
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 9,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations DROP CONSTRAINT CK_eafo_companion_cell"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 10,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations ALTER COLUMN value decimal(38,20) NULL"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 11,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations WITH CHECK ADD CONSTRAINT CK_eafo_companion_cell CHECK(row_no>0 AND column_no>0 AND ((cell_state='numeric' AND value IS NOT NULL AND value>=0) OR (cell_state='blank' AND value IS NULL AND DATALENGTH(original_value)=0)))"
+        },
+        {
+          "action": "ALTER",
+          "type": "TABLE",
+          "name": "wds.eafo_companion_observations",
+          "line": 16,
+          "dynamic": false,
+          "statement_preview": "ALTER TABLE wds.eafo_companion_observations WITH CHECK ADD CONSTRAINT CK_eafo_companion_share_fraction CHECK(metric<>'companion_fleet_share_fraction' OR value IS NULL OR value<=1)"
+        }
+      ]
+    },
+    {
+      "migration": "047_unrae_european_market_observations.sql",
+      "git_blob": "0acd6d04b0f9a4607cc1e51cccf820112e36f76d",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_european_market_observations",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "source_snapshot_sha256 CHAR(64) NOT NULL",
+            "cell_id CHAR(64) NOT NULL",
+            "page INT NOT NULL",
+            "table_key VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_no INT NOT NULL",
+            "column_no INT NOT NULL",
+            "area_kind VARCHAR(32) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo CHAR(2) COLLATE Latin1_General_100_BIN2 NULL",
+            "area_label NVARCHAR(100) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "label_basis VARCHAR(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_heading NVARCHAR(255) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_provider NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "report_year INT NOT NULL",
+            "observation_year INT NOT NULL",
+            "comparison_year INT NULL",
+            "metric VARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_token NVARCHAR(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value DECIMAL(19,4) NOT NULL",
+            "bbox VARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "quality_flag VARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_wds_unrae_european_market PRIMARY KEY(source_id,cell_id)",
+            "CONSTRAINT UQ_wds_unrae_european_physical UNIQUE(source_id,source_snapshot_sha256,page,table_key,row_no,column_no)",
+            "CONSTRAINT FK_wds_unrae_european_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_unrae_european_source CHECK(source_id='ELECTRIC_MOBILITY__ITALY_REGISTRATIONS')",
+            "CONSTRAINT CK_wds_unrae_european_cell CHECK(page>=1 AND row_no>=1 AND column_no>=1 AND ISJSON(bbox)=1)",
+            "CONSTRAINT CK_wds_unrae_european_area CHECK((area_kind='country' AND geo IS NOT NULL AND geo IN ('IT','DE','FR','ES','GB') AND area_label<>'5 MMs ex IT') OR (area_kind='four_major_markets_ex_it' AND geo IS NULL AND area_label='5 MMs ex IT' AND table_key='five_market_electrified_share'))",
+            "CONSTRAINT CK_wds_unrae_european_basis CHECK((table_key='five_market_co2_map' AND label_basis='flag_visual') OR (table_key<>'five_market_co2_map' AND label_basis='native_label'))",
+            "CONSTRAINT CK_wds_unrae_european_year CHECK(observation_year>=1970 AND observation_year<=report_year AND ((metric='new_car_co2_yoy_pct' AND comparison_year IS NOT NULL AND comparison_year=observation_year-1) OR (metric<>'new_car_co2_yoy_pct' AND comparison_year IS NULL)))",
+            "CONSTRAINT CK_wds_unrae_european_metric CHECK((table_key='five_market_electrified_share' AND metric IN ('new_car_bev_share_pct','new_car_phev_share_pct','new_car_hev_share_pct')) OR (table_key='five_market_company_2012' AND metric IN ('market_total_count','private_share_pct','company_share_pct')) OR (table_key='five_market_company' AND metric IN ('market_total_million','private_share_pct','company_share_pct')) OR (table_key='five_market_co2_map' AND metric IN ('new_car_co2_unspecified_g_km','new_car_co2_yoy_pct')))",
+            "CONSTRAINT CK_wds_unrae_european_value CHECK((metric LIKE '%[_]share[_]pct' AND value BETWEEN 0 AND 100) OR (metric='market_total_count' AND value>=0 AND value=FLOOR(value)) OR (metric IN ('market_total_million','new_car_co2_unspecified_g_km') AND value>=0) OR (metric='new_car_co2_yoy_pct' AND value>=-100))"
+          ],
+          "references": [
+            {
+              "target": "wds.unrae_report_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_unrae_european_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "048_incentive_programs.sql",
+      "git_blob": "45d7e11747e143d33230a7bd76896405eb9a9d79",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_programs",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "program_code varchar(128) NOT NULL",
+            "program_name nvarchar(512) NOT NULL",
+            "program_url nvarchar(1024) NOT NULL",
+            "CONSTRAINT PK_incentive_programs PRIMARY KEY(source_id,source_snapshot_sha256,program_code)",
+            "CONSTRAINT FK_incentive_programs_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_incentive_programs_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

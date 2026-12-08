@@ -1,0 +1,1643 @@
+{
+  "status": "STATIC_DDL_PART_NOT_FINAL_SCHEMA",
+  "reviewed_commit": "6169c9d170bd4250408c7b8af2b6c8d7d94645b5",
+  "first": 65,
+  "last": 81,
+  "migrations": [
+    {
+      "migration": "065_iea_trend_supplement.sql",
+      "git_blob": "cc23260e8340307d8e004dae4c6359dc9e0cd04a",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_trend_supplement_documents",
+          "line": 4,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "document_kind varchar(16) NOT NULL",
+            "title nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_url nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "scope varchar(32) NOT NULL",
+            "edition int NULL",
+            "metadata_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_trend_supp_doc PRIMARY KEY(source_id,source_snapshot_sha256)",
+            "CONSTRAINT FK_iea_trend_supp_doc_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_iea_trend_supp_doc_source CHECK(source_id='ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS')",
+            "CONSTRAINT CK_iea_trend_supp_doc_kind CHECK((document_kind='chart' AND edition IS NULL AND scope IN ('trend_native_chart','cross_category_reference')) OR (document_kind='workbook' AND edition=2025 AND scope='trend') OR (document_kind='pdf' AND edition IN (2013,2017,2018,2019,2025,2026) AND scope IN ('trend','model_assumption','trend_periodic')))",
+            "CONSTRAINT CK_iea_trend_supp_doc_json CHECK(ISJSON(metadata_json)=1)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_trend_supp_doc_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_trend_supplement_cells",
+          "line": 21,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "locator varchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "representation varchar(20) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "edition int NULL",
+            "observation_year int NULL",
+            "region nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "category nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "parameter nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "mode nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "powertrain nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "series_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_token nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "cell_state varchar(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "[value] decimal(38,23) NULL",
+            "context_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_trend_supp_cell PRIMARY KEY(source_id,source_snapshot_sha256,locator)",
+            "CONSTRAINT FK_iea_trend_supp_cell_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_trend_supplement_documents(source_id,source_snapshot_sha256)",
+            "CONSTRAINT CK_iea_trend_supp_cell_json CHECK(ISJSON(context_json)=1)",
+            "CONSTRAINT CK_iea_trend_supp_cell_state CHECK((cell_state='numeric' AND [value] IS NOT NULL AND DATALENGTH(original_token)>0) OR (cell_state IN ('blank','explicit_missing','ragged_absent','text') AND [value] IS NULL))",
+            "CONSTRAINT CK_iea_trend_supp_cell_period CHECK( (representation IN ('chart_csv','chart_options') AND edition IS NULL AND observation_year IS NULL AND category='' AND parameter='' AND region='' AND unit='' AND mode='' AND powertrain='') OR (representation='workbook' AND edition IS NOT NULL AND edition=2025 AND observation_year IS NOT NULL AND ((category='Historical' AND observation_year BETWEEN 2010 AND 2024) OR (category='Projection-STEPS' AND observation_year IN (2020,2021,2022,2023,2024,2030)))) OR (representation='pdf_annex' AND edition IS NOT NULL AND edition IN (2017,2018,2019) AND observation_year IS NOT NULL AND observation_year>=2005 AND observation_year<edition AND category='Historical') OR (representation='pdf_printed' AND edition IS NOT NULL AND edition=2013 AND observation_year IS NOT NULL AND observation_year IN (2011,2012) AND category='Historical') OR (representation='pdf_assumption' AND category='Model assumption' AND edition IS NOT NULL AND ((edition=2026 AND observation_year IS NULL) OR (edition=2025 AND observation_year IS NOT NULL AND observation_year IN (2024,2030)))) OR (representation='pdf_periodic' AND edition IS NOT NULL AND edition=2026 AND observation_year IS NOT NULL AND observation_year=2026 AND category IN ('Historical subannual','Estimate')))",
+            "CONSTRAINT CK_iea_trend_supp_cell_sign CHECK(representation IN ('chart_csv','chart_options','pdf_periodic') OR [value]>=0 OR [value] IS NULL)"
+          ],
+          "references": [
+            {
+              "target": "wds.iea_trend_supplement_documents",
+              "target_columns": "source_id,source_snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_trend_supp_cell_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_trend_supplement_documents(source_id,source_snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_2025_vintage",
+          "line": 55,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_legacy_supplement",
+          "line": 62,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_model_assumptions",
+          "line": 65,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_ev_periodic_supplement",
+          "line": 68,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_trend_chart_native_positions",
+          "line": 73,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "066_iea_affordability_supplement.sql",
+      "git_blob": "a70cc474ad66ef334d48458f05be4f6e6d044686",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_affordability_supplement_documents",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "document_kind varchar(16) NOT NULL",
+            "title nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_url nvarchar(1000) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "scope varchar(32) NOT NULL",
+            "edition int NULL",
+            "metadata_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_aff_supp_doc PRIMARY KEY(source_id,source_snapshot_sha256)",
+            "CONSTRAINT FK_iea_aff_supp_doc_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_iea_aff_supp_doc_source CHECK(source_id='ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY')",
+            "CONSTRAINT CK_iea_aff_supp_doc_kind CHECK((document_kind='chart' AND edition IS NULL AND scope='affordability_native_chart') OR (document_kind='pdf' AND edition IS NOT NULL AND edition IN (2021,2022,2025,2026) AND scope='selected_printed_claims') OR (document_kind='corrigendum' AND edition IS NOT NULL AND edition=2026 AND scope='revision_evidence'))",
+            "CONSTRAINT CK_iea_aff_supp_doc_json CHECK(ISJSON(metadata_json)=1)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_aff_supp_doc_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.iea_affordability_supplement_cells",
+          "line": 20,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "locator varchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "representation varchar(20) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "edition int NULL",
+            "observation_year int NULL",
+            "region nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "category nvarchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "parameter nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "mode nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "powertrain nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "series_label nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_token nvarchar(512) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "cell_state varchar(24) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "[value] decimal(38,23) NULL",
+            "context_json nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_iea_aff_supp_cell PRIMARY KEY(source_id,source_snapshot_sha256,locator)",
+            "CONSTRAINT FK_iea_aff_supp_cell_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_affordability_supplement_documents(source_id,source_snapshot_sha256)",
+            "CONSTRAINT CK_iea_aff_supp_cell_json CHECK(ISJSON(context_json)=1)",
+            "CONSTRAINT CK_iea_aff_supp_cell_state CHECK((cell_state='numeric' AND [value] IS NOT NULL AND DATALENGTH(original_token)>0) OR (cell_state IN ('blank','explicit_missing','ragged_absent','text') AND [value] IS NULL))",
+            "CONSTRAINT CK_iea_aff_supp_cell_domain CHECK((representation IN ('chart_csv','chart_options') AND edition IS NULL AND observation_year IS NULL AND region='' AND category='' AND parameter='' AND mode='' AND powertrain='' AND unit='') OR (representation='pdf_claim' AND edition IS NOT NULL AND observation_year IS NOT NULL AND ((edition=2021 AND observation_year=2020 AND category='reported') OR (edition=2022 AND observation_year=2021 AND category='reported') OR (edition=2025 AND observation_year=2024 AND category='reported') OR (edition=2026 AND ((observation_year=2025 AND category='reported') OR (observation_year=2026 AND category='modelled')))) AND region<>'' AND parameter<>'' AND unit<>'') OR (representation='corrigendum_value' AND edition IS NOT NULL AND edition=2026 AND observation_year IS NOT NULL AND observation_year=2025 AND category IN ('original','corrected') AND region IN ('China','United States','European Union') AND parameter IN ('annual_gasoline_operating_cost','annual_ev_operating_cost_difference') AND unit='USD/year'))",
+            "CONSTRAINT CK_iea_aff_supp_cell_signed CHECK(representation IN ('chart_csv','chart_options') OR (cell_state='numeric' AND [value] IS NOT NULL AND ([value]>=0 OR parameter IN ('price_change_yoy','annual_ev_operating_cost_difference'))))"
+          ],
+          "references": [
+            {
+              "target": "wds.iea_affordability_supplement_documents",
+              "target_columns": "source_id,source_snapshot_sha256",
+              "clause": "CONSTRAINT FK_iea_aff_supp_cell_document FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.iea_affordability_supplement_documents(source_id,source_snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_supplement_native_chart_positions",
+          "line": 47,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_printed_claims",
+          "line": 51,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_corrigendum_values",
+          "line": 54,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_tco_country",
+          "line": 58,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_iea_affordability_trend_chart_references",
+          "line": 70,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "067_unrae_november_native_tokens.sql",
+      "git_blob": "3f6ecbdd9c9f7c5e67782781ae2ef8d3eef9c498",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.unrae_november_native_tokens",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "page int NOT NULL",
+            "line_no int NOT NULL",
+            "token_no int NOT NULL",
+            "family varchar(64) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "original_token nvarchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "row_text nvarchar(max) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "bbox varchar(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "CONSTRAINT PK_unrae_november_native_tokens PRIMARY KEY(source_id,source_snapshot_sha256,page,line_no,token_no)",
+            "CONSTRAINT FK_unrae_november_native_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_unrae_november_native_source CHECK(source_id='ELECTRIC_MOBILITY__ITALY_REGISTRATIONS')",
+            "CONSTRAINT CK_unrae_november_native_coordinates CHECK(page>0 AND line_no>0 AND token_no>0 AND ISJSON(bbox)=1)",
+            "CONSTRAINT CK_unrae_november_native_content CHECK(DATALENGTH(original_token)>0 AND DATALENGTH(row_text)>0 AND family LIKE 'november[_]table[_]tokens[_]%')"
+          ],
+          "references": [
+            {
+              "target": "wds.unrae_report_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_unrae_november_native_report FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.unrae_report_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "migration": "068_incentive_utilization_reported.sql",
+      "git_blob": "e15048d3bb31e78f6bb48e2649d027115be833db",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.incentive_utilization_reported",
+          "line": 6,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "observation_id varchar(16) NOT NULL",
+            "program_code varchar(128) NOT NULL",
+            "funding_year smallint NULL",
+            "scope varchar(32) NOT NULL",
+            "segment nvarchar(128) NOT NULL",
+            "measure_code varchar(64) NOT NULL",
+            "value decimal(19,4) NOT NULL",
+            "unit varchar(16) NOT NULL",
+            "value_qualifier varchar(16) NOT NULL",
+            "reference_date date NULL",
+            "reference_date_basis varchar(48) NOT NULL",
+            "published_date date NOT NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "source_text nvarchar(800) NOT NULL",
+            "extraction_method varchar(64) NOT NULL",
+            "quality_flag varchar(64) NULL",
+            "CONSTRAINT PK_incentive_utilization_reported PRIMARY KEY(source_id,source_snapshot_sha256,observation_id)",
+            "CONSTRAINT UQ_incentive_utilization_reported_natural UNIQUE(source_id,source_snapshot_sha256,program_code,scope,segment,measure_code)",
+            "CONSTRAINT FK_incentive_utilization_reported_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_incentive_utilization_reported_value CHECK(value>=0)",
+            "CONSTRAINT CK_incentive_utilization_reported_unit CHECK(unit IN('bookings','EUR','EUR million','percent','fraction'))",
+            "CONSTRAINT CK_incentive_utilization_reported_qualifier CHECK(value_qualifier IN('EXACT','QUASI','OLTRE','CIRCA'))",
+            "CONSTRAINT CK_incentive_utilization_reported_refdate CHECK((reference_date IS NULL AND reference_date_basis='NOT_STATED') OR (reference_date IS NOT NULL AND reference_date_basis IN('STATED','STATED_DAY_MONTH_YEAR_FROM_PAGE_DATE')))"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_incentive_utilization_reported_snapshot FOREIGN KEY(source_id,source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.incentive_utilization_reported_known_at",
+          "line": 38,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "069_fuel_excise_rates.sql",
+      "git_blob": "895d7a0b4e76ddd47dd6e06ee4764af939233d61",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_excise_rates",
+          "line": 7,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "rate_index smallint NOT NULL",
+            "rate_value_as_printed nvarchar(64) NOT NULL",
+            "rate_unit_as_printed nvarchar(64) NOT NULL",
+            "context_as_printed nvarchar(1024) NOT NULL",
+            "CONSTRAINT PK_fuel_excise_rates PRIMARY KEY (source_id, source_snapshot_sha256, event_code, rate_index)",
+            "CONSTRAINT FK_fuel_excise_rates_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT FK_fuel_excise_rates_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_fuel_excise_rates_index CHECK (rate_index > 0)",
+            "CONSTRAINT CK_fuel_excise_rates_text CHECK (LEN(rate_value_as_printed) > 0 AND LEN(rate_unit_as_printed) > 0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_fuel_excise_rates_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            },
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_fuel_excise_rates_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.policy_timeline_events_known_at",
+          "line": 27,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.fuel_excise_rates_known_at",
+          "line": 37,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_policy_timeline_monthly_excise",
+          "line": 50,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "070_sanction_energy_provisions.sql",
+      "git_blob": "3b780c96714ae412a7c84fa11d10cf6d27d77b83",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.sanction_energy_provisions",
+          "line": 6,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "provision_ref varchar(64) NOT NULL",
+            "measure_type varchar(128) NOT NULL",
+            "product_terms nvarchar(512) NOT NULL",
+            "cn_codes nvarchar(1024) NULL",
+            "dated_phrases nvarchar(4000) NULL",
+            "application_date date NULL",
+            "application_date_phrase nvarchar(512) NULL",
+            "transition_end_date date NULL",
+            "transition_end_date_phrase nvarchar(512) NULL",
+            "quoted_text nvarchar(max) NOT NULL",
+            "CONSTRAINT PK_sanction_energy_provisions PRIMARY KEY (source_id, source_snapshot_sha256, event_code, provision_ref)",
+            "CONSTRAINT FK_sanction_energy_provisions_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT FK_sanction_energy_provisions_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_sanction_energy_provisions_application CHECK ((application_date IS NULL AND application_date_phrase IS NULL) OR (application_date IS NOT NULL AND application_date_phrase IS NOT NULL))",
+            "CONSTRAINT CK_sanction_energy_provisions_transition CHECK ((transition_end_date IS NULL AND transition_end_date_phrase IS NULL) OR (transition_end_date IS NOT NULL AND transition_end_date_phrase IS NOT NULL))",
+            "CONSTRAINT CK_sanction_energy_provisions_text CHECK (LEN(quoted_text) > 0 AND LEN(product_terms) > 0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_sanction_energy_provisions_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            },
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_sanction_energy_provisions_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.sanction_act_regimes",
+          "line": 35,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "regime varchar(16) NOT NULL",
+            "is_principal bit NOT NULL",
+            "basis varchar(32) NOT NULL",
+            "CONSTRAINT PK_sanction_act_regimes PRIMARY KEY (source_id, source_snapshot_sha256, event_code, regime)",
+            "CONSTRAINT FK_sanction_act_regimes_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_sanction_act_regimes_basis CHECK ((is_principal = 1 AND basis = 'principal') OR (is_principal = 0 AND basis = 'base_act_relation_list'))",
+            "CONSTRAINT CK_sanction_act_regimes_regime CHECK (LEN(regime) > 0)"
+          ],
+          "references": [
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_sanction_act_regimes_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_events_known_at",
+          "line": 58,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_energy_provisions_known_at",
+          "line": 71,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_act_regimes_known_at",
+          "line": 81,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_sanction_events_brent",
+          "line": 92,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_sanction_monthly_mase",
+          "line": 108,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "071_news_events.sql",
+      "git_blob": "92b1598474fe5d814ec14ffbdd636644e1cc096b",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_events",
+          "line": 11,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "publisher nvarchar(128) NOT NULL",
+            "publisher_country char(2) NOT NULL",
+            "item_url nvarchar(400) NOT NULL",
+            "source_item_id int NOT NULL",
+            "title nvarchar(1024) NOT NULL",
+            "body_text nvarchar(max) NOT NULL",
+            "body_utf8_valid bit NOT NULL",
+            "section nvarchar(128) NOT NULL",
+            "tags nvarchar(512) NULL",
+            "attachment_urls nvarchar(max) NULL",
+            "published_text nvarchar(64) NOT NULL",
+            "published_date date NOT NULL",
+            "published_at_source varchar(32) NOT NULL",
+            "published_at_precision varchar(8) NOT NULL",
+            "available_from_date date NOT NULL",
+            "modified_text nvarchar(64) NULL",
+            "modified_at_source varchar(32) NULL",
+            "listing_date date NOT NULL",
+            "listing_snapshot_sha256 char(64) NOT NULL",
+            "event_date date NULL",
+            "event_date_status varchar(32) NOT NULL",
+            "event_date_quoted nvarchar(256) NULL",
+            "event_date_rule_version varchar(32) NOT NULL",
+            "snapshot_file nvarchar(500) NOT NULL",
+            "CONSTRAINT PK_news_events PRIMARY KEY NONCLUSTERED (source_id, source_snapshot_sha256, item_url)",
+            "CONSTRAINT UQ_news_events_natural UNIQUE NONCLUSTERED (source_id, publisher, item_url, published_date)",
+            "CONSTRAINT FK_news_events_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT FK_news_events_listing_snapshot FOREIGN KEY (source_id, listing_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT CK_news_events_precision CHECK (published_at_precision = 'day')",
+            "CONSTRAINT CK_news_events_available CHECK (available_from_date = DATEADD(day, 1, published_date))",
+            "CONSTRAINT CK_news_events_event_date CHECK ((event_date IS NULL AND event_date_status <> 'extracted') OR (event_date IS NOT NULL AND event_date_status = 'extracted' AND event_date_quoted IS NOT NULL AND event_date <= published_date))",
+            "CONSTRAINT CK_news_events_modified CHECK ((modified_text IS NULL AND modified_at_source IS NULL) OR (modified_text IS NOT NULL AND modified_at_source IS NOT NULL))",
+            "CONSTRAINT CK_news_events_text CHECK (LEN(item_url) > 0 AND LEN(title) > 0 AND LEN(body_text) > 0 AND LEN(publisher) > 0)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_news_events_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_news_events_listing_snapshot FOREIGN KEY (source_id, listing_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_event_act_links",
+          "line": 56,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "item_url nvarchar(400) NOT NULL",
+            "citation_where varchar(16) NOT NULL",
+            "citation_kind varchar(16) NOT NULL",
+            "quoted_text nvarchar(512) NOT NULL",
+            "act_key varchar(64) NOT NULL",
+            "match_basis varchar(64) NOT NULL",
+            "linked_source_id varchar(64) NOT NULL",
+            "linked_source_snapshot_sha256 char(64) NOT NULL",
+            "linked_event_code varchar(128) NOT NULL",
+            "linked_event_title nvarchar(1024) NOT NULL",
+            "link_status varchar(16) NOT NULL",
+            "evidence_basis varchar(64) NOT NULL",
+            "evidence nvarchar(max) NOT NULL",
+            "CONSTRAINT PK_news_event_act_links PRIMARY KEY NONCLUSTERED (source_id, source_snapshot_sha256, item_url, act_key, linked_source_id, linked_event_code)",
+            "CONSTRAINT FK_news_event_act_links_item FOREIGN KEY (source_id, source_snapshot_sha256, item_url) REFERENCES wds.news_events(source_id, source_snapshot_sha256, item_url)",
+            "CONSTRAINT FK_news_event_act_links_act FOREIGN KEY (linked_source_id, linked_source_snapshot_sha256, linked_event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_news_event_act_links_status CHECK (link_status = 'confirmed')",
+            "CONSTRAINT CK_news_event_act_links_text CHECK (LEN(quoted_text) > 0 AND LEN(evidence) > 0 AND linked_source_id <> source_id)"
+          ],
+          "references": [
+            {
+              "target": "wds.news_events",
+              "target_columns": "source_id, source_snapshot_sha256, item_url",
+              "clause": "CONSTRAINT FK_news_event_act_links_item FOREIGN KEY (source_id, source_snapshot_sha256, item_url) REFERENCES wds.news_events(source_id, source_snapshot_sha256, item_url)"
+            },
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_news_event_act_links_act FOREIGN KEY (linked_source_id, linked_source_snapshot_sha256, linked_event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_event_relevance",
+          "line": 84,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "item_url nvarchar(400) NOT NULL",
+            "rule_version varchar(32) NOT NULL",
+            "rule_file_sha256 char(64) NOT NULL",
+            "is_adopted_rule bit NOT NULL",
+            "relevance_class varchar(16) NOT NULL",
+            "fuel_terms nvarchar(512) NULL",
+            "ignored_fuel_terms nvarchar(512) NULL",
+            "energy_terms nvarchar(512) NULL",
+            "energy_terms_body_only nvarchar(512) NULL",
+            "matched_in varchar(32) NULL",
+            "exclusion_reason nvarchar(256) NULL",
+            "owner_review varchar(32) NOT NULL",
+            "CONSTRAINT PK_news_event_relevance PRIMARY KEY NONCLUSTERED (source_id, source_snapshot_sha256, item_url, rule_version)",
+            "CONSTRAINT FK_news_event_relevance_item FOREIGN KEY (source_id, source_snapshot_sha256, item_url) REFERENCES wds.news_events(source_id, source_snapshot_sha256, item_url)",
+            "CONSTRAINT CK_news_event_relevance_class CHECK (relevance_class IN ('fuel', 'energy', 'not_relevant'))",
+            "CONSTRAINT CK_news_event_relevance_exclusion CHECK ((relevance_class = 'not_relevant' AND exclusion_reason IS NOT NULL) OR (relevance_class <> 'not_relevant' AND exclusion_reason IS NULL))",
+            "CONSTRAINT CK_news_event_relevance_rule_sha CHECK (rule_file_sha256 COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%')"
+          ],
+          "references": [
+            {
+              "target": "wds.news_events",
+              "target_columns": "source_id, source_snapshot_sha256, item_url",
+              "clause": "CONSTRAINT FK_news_event_relevance_item FOREIGN KEY (source_id, source_snapshot_sha256, item_url) REFERENCES wds.news_events(source_id, source_snapshot_sha256, item_url)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.news_snapshot_lineage",
+          "line": 115,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "snapshot_sha256 char(64) NOT NULL",
+            "url nvarchar(1024) NOT NULL",
+            "kind varchar(16) NOT NULL",
+            "bytes bigint NOT NULL",
+            "snapshot_manifest nvarchar(256) NOT NULL",
+            "release_tag nvarchar(128) NOT NULL",
+            "release_asset_name nvarchar(256) NOT NULL",
+            "release_asset_id bigint NOT NULL",
+            "release_asset_sha256 char(64) NOT NULL",
+            "CONSTRAINT PK_news_snapshot_lineage PRIMARY KEY (source_id, snapshot_sha256)",
+            "CONSTRAINT FK_news_snapshot_lineage_snapshot FOREIGN KEY (source_id, snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT CK_news_snapshot_lineage_kind CHECK (kind IN ('item', 'listing'))",
+            "CONSTRAINT CK_news_snapshot_lineage_values CHECK (bytes > 0 AND release_asset_id > 0 AND release_asset_sha256 COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%')"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_news_snapshot_lineage_snapshot FOREIGN KEY (source_id, snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.news_events_known_at",
+          "line": 137,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.news_event_relevance_known_at",
+          "line": 146,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.news_event_act_links_known_at",
+          "line": 157,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "072_official_press_monthly_view.sql",
+      "git_blob": "150a27f6e988a90ee1e913d882d95ad6c9aec0aa",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_official_press_monthly_mase",
+          "line": 9,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "073_market_events.sql",
+      "git_blob": "192a719ffa76a3a6896905d2893c021a883d322a",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_events",
+          "line": 12,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "release_key varchar(64) NOT NULL",
+            "url nvarchar(400) NOT NULL",
+            "series varchar(32) NOT NULL",
+            "headline nvarchar(512) NOT NULL",
+            "meeting_body varchar(16) NOT NULL",
+            "meeting_number int NULL",
+            "extraordinary bit NOT NULL",
+            "published_date date NOT NULL",
+            "available_from_date date NOT NULL",
+            "event_date date NULL",
+            "event_date_phrase nvarchar(128) NULL",
+            "event_date_rule varchar(32) NOT NULL",
+            "place nvarchar(128) NOT NULL",
+            "retrieved_at_utc datetime2(0) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "snapshot_file nvarchar(500) NOT NULL",
+            "attribution nvarchar(128) NOT NULL",
+            "CONSTRAINT PK_market_events PRIMARY KEY (source_id, release_key)",
+            "CONSTRAINT UQ_market_events_page UNIQUE (source_id, source_snapshot_sha256)",
+            "CONSTRAINT FK_market_events_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT CK_market_events_available CHECK (available_from_date = DATEADD(day, 1, published_date))",
+            "CONSTRAINT CK_market_events_event_date CHECK ((event_date IS NULL AND event_date_phrase IS NULL) OR (event_date IS NOT NULL AND event_date_phrase IS NOT NULL AND event_date <= published_date))",
+            "CONSTRAINT CK_market_events_rule CHECK (event_date_rule = 'event_date_rule_v1')",
+            "CONSTRAINT CK_market_events_body CHECK (meeting_body IN ('conference', 'onomm', 'jmmc', 'other'))",
+            "CONSTRAINT CK_market_events_text CHECK (LEN(release_key) > 0 AND LEN(url) > 0 AND LEN(headline) > 0 AND attribution = N'Source: OPEC. ' + NCHAR(169) + N' OPEC (Organization of the Petroleum Exporting Countries)')"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_market_events_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_event_decisions",
+          "line": 47,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "release_key varchar(64) NOT NULL",
+            "decision_index int NOT NULL",
+            "decision_type varchar(16) NOT NULL",
+            "statement_text nvarchar(240) NOT NULL",
+            "quantity_text nvarchar(64) NULL",
+            "unit_text nvarchar(64) NULL",
+            "quantity_value decimal(19,4) NULL",
+            "effective_from_phrase nvarchar(128) NULL",
+            "effective_from varchar(10) NULL",
+            "published_date date NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "extraction_rule varchar(32) NOT NULL",
+            "owner_review varchar(32) NOT NULL",
+            "certifiable bit NOT NULL",
+            "attribution nvarchar(128) NOT NULL",
+            "CONSTRAINT PK_market_event_decisions PRIMARY KEY (source_id, release_key, decision_index)",
+            "CONSTRAINT FK_market_event_decisions_event FOREIGN KEY (source_id, release_key) REFERENCES wds.market_events(source_id, release_key)",
+            "CONSTRAINT FK_market_event_decisions_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT CK_market_event_decisions_type CHECK (decision_type IN ('increase', 'decrease', 'level', 'maintain', 'extension', 'compensation', 'reaffirmation', 'adjustment', 'other'))",
+            "CONSTRAINT CK_market_event_decisions_index CHECK (decision_index >= 1)",
+            "CONSTRAINT CK_market_event_decisions_quantity CHECK ((quantity_text IS NULL AND unit_text IS NULL AND quantity_value IS NULL) OR (quantity_text IS NOT NULL AND unit_text IS NOT NULL AND quantity_value IS NOT NULL))",
+            "CONSTRAINT CK_market_event_decisions_effective CHECK (effective_from IS NULL OR (effective_from_phrase IS NOT NULL AND (effective_from LIKE '[12][0-9][0-9][0-9]-[01][0-9]' OR effective_from LIKE '[12][0-9][0-9][0-9]-[01][0-9]-[0-3][0-9]') AND TRY_CONVERT(date, IIF(LEN(effective_from) = 7, effective_from + '-01', effective_from), 23) IS NOT NULL))",
+            "CONSTRAINT CK_market_event_decisions_review CHECK (owner_review IN ('not_reviewed', 'sample_checked_ok', 'accepted_by_sample', 'checked_not_ok') AND certifiable = IIF(owner_review IN ('sample_checked_ok', 'accepted_by_sample'), 1, 0))",
+            "CONSTRAINT CK_market_event_decisions_text CHECK (LEN(statement_text) > 0 AND extraction_rule = 'normalization_rules_v2' AND attribution = N'Source: OPEC. ' + NCHAR(169) + N' OPEC (Organization of the Petroleum Exporting Countries)')"
+          ],
+          "references": [
+            {
+              "target": "wds.market_events",
+              "target_columns": "source_id, release_key",
+              "clause": "CONSTRAINT FK_market_event_decisions_event FOREIGN KEY (source_id, release_key) REFERENCES wds.market_events(source_id, release_key)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_market_event_decisions_snapshot FOREIGN KEY (source_id, source_snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_event_quantities",
+          "line": 87,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "release_key varchar(64) NOT NULL",
+            "table_ref nvarchar(128) NOT NULL",
+            "row int NOT NULL",
+            "col int NOT NULL",
+            "page int NULL",
+            "table_role varchar(40) NOT NULL",
+            "row_label nvarchar(128) NOT NULL",
+            "entity_type varchar(16) NOT NULL",
+            "country_code char(3) NULL",
+            "group_code varchar(16) NULL",
+            "column_label nvarchar(256) NOT NULL",
+            "measure varchar(32) NOT NULL",
+            "period_label nvarchar(128) NULL",
+            "period_start char(7) NULL",
+            "period_end char(7) NULL",
+            "effective_from varchar(10) NULL",
+            "period_rule varchar(32) NULL",
+            "value_text nvarchar(64) NOT NULL",
+            "value_numeric decimal(19,4) NULL",
+            "unit nvarchar(16) NOT NULL",
+            "unit_source varchar(8) NOT NULL",
+            "reading varchar(32) NOT NULL",
+            "file_sha256 char(64) NOT NULL",
+            "flag nvarchar(128) NULL",
+            "note nvarchar(256) NULL",
+            "certifiable bit NOT NULL",
+            "attribution nvarchar(128) NOT NULL",
+            "CONSTRAINT PK_market_event_quantities PRIMARY KEY (source_id, release_key, table_ref, row, col)",
+            "CONSTRAINT FK_market_event_quantities_event FOREIGN KEY (source_id, release_key) REFERENCES wds.market_events(source_id, release_key)",
+            "CONSTRAINT FK_market_event_quantities_file FOREIGN KEY (source_id, file_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT CK_market_event_quantities_cell CHECK (row >= 0 AND col >= 0 AND (page IS NULL OR page >= 1))",
+            "CONSTRAINT CK_market_event_quantities_entity CHECK ((entity_type = 'country' AND country_code IS NOT NULL AND group_code IS NULL) OR (entity_type = 'group' AND country_code IS NULL AND group_code IS NOT NULL))",
+            "CONSTRAINT CK_market_event_quantities_measure CHECK (measure IN ('required_production', 'reference_production', 'adjustment', 'production_level', 'voluntary_adjustment', 'compensation', 'quota', 'increase', 'decrease', 'other'))",
+            "CONSTRAINT CK_market_event_quantities_period CHECK ((period_start IS NULL OR (period_start LIKE '[12][0-9][0-9][0-9]-[01][0-9]' AND TRY_CONVERT(date, period_start + '-01', 23) IS NOT NULL)) AND (period_end IS NULL OR (period_end LIKE '[12][0-9][0-9][0-9]-[01][0-9]' AND TRY_CONVERT(date, period_end + '-01', 23) IS NOT NULL)) AND (period_start IS NULL OR period_end IS NULL OR period_start <= period_end) AND (effective_from IS NULL OR ((effective_from LIKE '[12][0-9][0-9][0-9]-[01][0-9]' OR effective_from LIKE '[12][0-9][0-9][0-9]-[01][0-9]-[0-3][0-9]') AND TRY_CONVERT(date, IIF(LEN(effective_from) = 7, effective_from + '-01', effective_from), 23) IS NOT NULL)) AND ((period_label IS NULL AND period_rule IS NULL AND period_start IS NULL AND period_end IS NULL AND effective_from IS NULL) OR (period_label IS NOT NULL AND period_rule IS NOT NULL)))",
+            "CONSTRAINT CK_market_event_quantities_unit CHECK (unit_source IN ('printed', 'inferred') AND (unit_source = 'printed' OR unit = N'tb/d'))",
+            "CONSTRAINT CK_market_event_quantities_reading CHECK (reading IN ('html_cells', 'pdf_words', 'pdf_words_paired_by_order', 'transcribed_from_image'))",
+            "CONSTRAINT CK_market_event_quantities_certifiable CHECK ((flag IS NULL AND certifiable = 1) OR (flag IS NOT NULL AND certifiable = 0))",
+            "CONSTRAINT CK_market_event_quantities_text CHECK (LEN(value_text) > 0 AND attribution = N'Source: OPEC. ' + NCHAR(169) + N' OPEC (Organization of the Petroleum Exporting Countries)')"
+          ],
+          "references": [
+            {
+              "target": "wds.market_events",
+              "target_columns": "source_id, release_key",
+              "clause": "CONSTRAINT FK_market_event_quantities_event FOREIGN KEY (source_id, release_key) REFERENCES wds.market_events(source_id, release_key)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_market_event_quantities_file FOREIGN KEY (source_id, file_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.market_event_snapshot_lineage",
+          "line": 146,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "snapshot_sha256 char(64) NOT NULL",
+            "url nvarchar(1024) NULL",
+            "kind varchar(16) NOT NULL",
+            "linked_from nvarchar(500) NULL",
+            "bytes bigint NOT NULL",
+            "saved_by nvarchar(128) NOT NULL",
+            "saving_method varchar(64) NOT NULL",
+            "snapshot_manifest nvarchar(256) NOT NULL",
+            "storage varchar(32) NOT NULL",
+            "CONSTRAINT PK_market_event_snapshot_lineage PRIMARY KEY (source_id, snapshot_sha256)",
+            "CONSTRAINT FK_market_event_snapshot_lineage_snapshot FOREIGN KEY (source_id, snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)",
+            "CONSTRAINT CK_market_event_snapshot_lineage_kind CHECK (kind IN ('release_page', 'attachment', 'page_asset') AND (kind = 'page_asset' OR url IS NOT NULL) AND (kind = 'release_page' OR linked_from IS NOT NULL))",
+            "CONSTRAINT CK_market_event_snapshot_lineage_values CHECK (bytes > 0 AND storage = 'owner_local_only (D19)' AND snapshot_manifest LIKE N'SNAPSHOT[_]MANIFEST[_]%.csv')"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id, snapshot_sha256",
+              "clause": "CONSTRAINT FK_market_event_snapshot_lineage_snapshot FOREIGN KEY (source_id, snapshot_sha256) REFERENCES wds.source_snapshots(source_id, snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.market_events_known_at",
+          "line": 169,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.market_event_decisions_known_at",
+          "line": 177,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.market_event_quantities_known_at",
+          "line": 186,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "074_opec_decisions_analysis_views.sql",
+      "git_blob": "3acf05180807c26f57d04d7bc6a7ff468f521694",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.opec_decisions_first_publication_known_at",
+          "line": 13,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_decisions_first_publication",
+          "line": 42,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_decisions_monthly",
+          "line": 52,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_production_country_month",
+          "line": 108,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_vs_eia_country_month",
+          "line": 134,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "075_opec_target_views_v2.sql",
+      "git_blob": "d726690e8e422ea3db6a5f673debaa3b8cbf1168",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_production_country_month_v2",
+          "line": 15,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_opec_target_vs_eia_country_month_v2",
+          "line": 41,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "076_sanction_provisions_by_reference.sql",
+      "git_blob": "3daa97ffab41c27fd1e9136d813d6fb580db01a8",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.sanction_energy_provisions_by_reference",
+          "line": 8,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id varchar(64) NOT NULL",
+            "source_snapshot_sha256 char(64) NOT NULL",
+            "event_code varchar(128) NOT NULL",
+            "provision_ref varchar(64) NOT NULL",
+            "measure_type varchar(128) NOT NULL",
+            "product_terms nvarchar(512) NOT NULL",
+            "cn_codes nvarchar(1024) NULL",
+            "dated_phrases nvarchar(4000) NULL",
+            "application_date date NULL",
+            "application_date_phrase nvarchar(512) NULL",
+            "transition_end_date date NULL",
+            "transition_end_date_phrase nvarchar(512) NULL",
+            "quoted_text nvarchar(max) NOT NULL",
+            "product_terms_basis nvarchar(1024) NOT NULL",
+            "CONSTRAINT PK_sanction_energy_provisions_by_reference PRIMARY KEY (source_id, source_snapshot_sha256, event_code, provision_ref)",
+            "CONSTRAINT FK_sanction_energy_provisions_by_reference_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)",
+            "CONSTRAINT CK_sanction_energy_provisions_by_reference_application CHECK ((application_date IS NULL AND application_date_phrase IS NULL) OR (application_date IS NOT NULL AND application_date_phrase IS NOT NULL))",
+            "CONSTRAINT CK_sanction_energy_provisions_by_reference_transition CHECK ((transition_end_date IS NULL AND transition_end_date_phrase IS NULL) OR (transition_end_date IS NOT NULL AND transition_end_date_phrase IS NOT NULL))",
+            "CONSTRAINT CK_sanction_energy_provisions_by_reference_text CHECK (LEN(quoted_text) > 0 AND LEN(product_terms) > 0)",
+            "CONSTRAINT CK_sanction_energy_provisions_by_reference_basis CHECK (product_terms_basis LIKE N'by[_]reference[_]v1: ''%'' -> %')"
+          ],
+          "references": [
+            {
+              "target": "wds.policy_events",
+              "target_columns": "source_id, source_snapshot_sha256, event_code",
+              "clause": "CONSTRAINT FK_sanction_energy_provisions_by_reference_event FOREIGN KEY (source_id, source_snapshot_sha256, event_code) REFERENCES wds.policy_events(source_id, source_snapshot_sha256, event_code)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "FUNCTION",
+          "name": "wds.sanction_energy_provisions_by_reference_known_at",
+          "line": 35,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "077_policy_timeline_monthly_view_act_key.sql",
+      "git_blob": "f7b3eb97a2ccb9af5a1b00e0e7a33ddeeadceaef",
+      "events": [
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_policy_timeline_monthly_excise",
+          "line": 8,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "078_fuel_demand.sql",
+      "git_blob": "2b175b3a12018bf3ed20592a594262e327a6dde7",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand",
+          "line": 8,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "observation_key CHAR(64) NOT NULL",
+            "fact_value_id CHAR(64) NOT NULL",
+            "family VARCHAR(48) NOT NULL",
+            "reference_start DATE NOT NULL",
+            "reference_end DATE NOT NULL",
+            "grain VARCHAR(16) NOT NULL",
+            "geo_level VARCHAR(24) NOT NULL",
+            "geo_code NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "geo_name NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "product_code NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "product_label NVARCHAR(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "channel NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "source_unit VARCHAR(20) NOT NULL",
+            "cell_state VARCHAR(16) NOT NULL",
+            "[value] VARCHAR(80) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "value_scale SMALLINT NULL",
+            "CONSTRAINT PK_wds_fuel_demand PRIMARY KEY(source_id,fact_value_id)",
+            "CONSTRAINT UQ_wds_fuel_demand_scope_value UNIQUE(source_id,observation_key,fact_value_id)",
+            "CONSTRAINT FK_wds_fuel_demand_source FOREIGN KEY(source_id) REFERENCES wds.data_sources(source_id)",
+            "CONSTRAINT CK_wds_fuel_demand_sha CHECK(observation_key COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%' AND fact_value_id COLLATE Latin1_General_BIN2 NOT LIKE '%[^0-9a-f]%' AND LEN(observation_key)=64 AND LEN(fact_value_id)=64)",
+            "CONSTRAINT CK_wds_fuel_demand_period CHECK(reference_start<=reference_end AND grain IN ('month','ytd','quarter','annual','interval'))",
+            "CONSTRAINT CK_wds_fuel_demand_unit CHECK(source_unit IN ('T','THS_T','KTOE','MTOE','UNSPECIFIED'))",
+            "CONSTRAINT CK_wds_fuel_demand_state CHECK( (cell_state='numeric' AND LEN([value])>0 AND value_scale IS NOT NULL AND value_scale BETWEEN 0 AND 38 AND [value] NOT LIKE '%[^0-9.-]%' AND value_scale=CASE WHEN CHARINDEX('.',[value])>0 THEN LEN([value])-CHARINDEX('.',[value]) ELSE 0 END AND TRY_CONVERT(decimal(38,18),[value]) IS NOT NULL) OR (cell_state IN ('blank','non_numeric') AND [value]='' AND value_scale IS NULL))"
+          ],
+          "references": [
+            {
+              "target": "wds.data_sources",
+              "target_columns": "source_id",
+              "clause": "CONSTRAINT FK_wds_fuel_demand_source FOREIGN KEY(source_id) REFERENCES wds.data_sources(source_id)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand_evidence",
+          "line": 43,
+          "dynamic": false,
+          "initial_clauses": [
+            "evidence_id BIGINT IDENTITY(1,1) NOT NULL PRIMARY KEY",
+            "source_id VARCHAR(64) NOT NULL",
+            "fact_value_id CHAR(64) NOT NULL",
+            "snapshot_sha256 CHAR(64) NOT NULL",
+            "locator_kind VARCHAR(16) NOT NULL",
+            "sheet_index INT NULL",
+            "sheet_name NVARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "row_no INT NULL",
+            "column_no INT NULL",
+            "page INT NULL",
+            "bbox VARCHAR(128) COLLATE Latin1_General_100_BIN2 NULL",
+            "revision VARCHAR(24) NOT NULL",
+            "evidence_role VARCHAR(48) NOT NULL",
+            "original_token NVARCHAR(256) COLLATE Latin1_General_100_BIN2 NOT NULL",
+            "unit_basis VARCHAR(48) NOT NULL",
+            "quality_flag VARCHAR(128) NOT NULL",
+            "CONSTRAINT FK_wds_fuel_demand_evidence_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id)",
+            "CONSTRAINT FK_wds_fuel_demand_evidence_snapshot FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CONSTRAINT CK_wds_fuel_demand_evidence_locator CHECK( (locator_kind IN ('spreadsheet','html') AND sheet_index IS NOT NULL AND sheet_index>=1 AND sheet_name IS NOT NULL AND row_no IS NOT NULL AND row_no>=1 AND column_no IS NOT NULL AND column_no>=1 AND page IS NULL AND bbox IS NULL) OR (locator_kind='pdf' AND sheet_index IS NULL AND sheet_name IS NULL AND row_no IS NULL AND column_no IS NULL AND page IS NOT NULL AND page>=1 AND bbox IS NOT NULL AND LEN(bbox)>0))",
+            "CONSTRAINT CK_wds_fuel_demand_evidence_revision CHECK(revision IN ('definitive','preliminary','unspecified'))"
+          ],
+          "references": [
+            {
+              "target": "wds.fuel_demand",
+              "target_columns": "source_id,fact_value_id",
+              "clause": "CONSTRAINT FK_wds_fuel_demand_evidence_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "CONSTRAINT FK_wds_fuel_demand_evidence_snapshot FOREIGN KEY(source_id,snapshot_sha256) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand_decisions",
+          "line": 76,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "observation_key CHAR(64) NOT NULL",
+            "selected_fact_id CHAR(64) NULL",
+            "decision VARCHAR(80) NOT NULL",
+            "CONSTRAINT PK_wds_fuel_demand_decisions PRIMARY KEY(source_id,observation_key)",
+            "CONSTRAINT FK_wds_fuel_demand_decisions_source FOREIGN KEY(source_id) REFERENCES wds.data_sources(source_id)",
+            "CONSTRAINT FK_wds_fuel_demand_decisions_selected FOREIGN KEY(source_id,observation_key,selected_fact_id) REFERENCES wds.fuel_demand(source_id,observation_key,fact_value_id)",
+            "CONSTRAINT CK_wds_fuel_demand_decisions_status CHECK( (decision='prefer_explicit_definitive_within_native_scope' AND selected_fact_id IS NOT NULL) OR (decision IN ('unresolved_same_definitive_status_no_winner','mixed_preliminary_numeric_definitive_blank','legacy_mixed_state_preserve_both') AND selected_fact_id IS NULL))"
+          ],
+          "references": [
+            {
+              "target": "wds.data_sources",
+              "target_columns": "source_id",
+              "clause": "CONSTRAINT FK_wds_fuel_demand_decisions_source FOREIGN KEY(source_id) REFERENCES wds.data_sources(source_id)"
+            },
+            {
+              "target": "wds.fuel_demand",
+              "target_columns": "source_id,observation_key,fact_value_id",
+              "clause": "CONSTRAINT FK_wds_fuel_demand_decisions_selected FOREIGN KEY(source_id,observation_key,selected_fact_id) REFERENCES wds.fuel_demand(source_id,observation_key,fact_value_id)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.fuel_demand_core_map",
+          "line": 93,
+          "dynamic": false,
+          "initial_clauses": [
+            "source_id VARCHAR(64) NOT NULL",
+            "[month] DATE NOT NULL",
+            "product VARCHAR(48) NOT NULL",
+            "family VARCHAR(48) NOT NULL",
+            "fact_value_id CHAR(64) NOT NULL",
+            "unit VARCHAR(20) NOT NULL",
+            "conversion_multiplier INT NOT NULL",
+            "series_role VARCHAR(48) NOT NULL",
+            "CONSTRAINT PK_wds_fuel_demand_core_map PRIMARY KEY(source_id,[month],product,family)",
+            "CONSTRAINT UQ_wds_fuel_demand_core_map_fact UNIQUE(source_id,fact_value_id)",
+            "CONSTRAINT FK_wds_fuel_demand_core_map_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id)",
+            "CONSTRAINT CK_wds_fuel_demand_core_map CHECK(DAY([month])=1 AND ( (family='annual_consumption' AND product IN ('petrol_auto_total','diesel_motors','lpg_autotrazione') AND unit='THS_T' AND conversion_multiplier=1000 AND series_role='definitive_annual_workbook') OR (family='bulletin_tab9' AND product IN ('petrol_unleaded','diesel_motors','lpg_autotrazione') AND unit='T' AND conversion_multiplier=1 AND series_role='tab9_internal_market_reported') OR (family='preliminary_consumption' AND product IN ('petrol_auto_total','diesel_motors','lpg_autotrazione') AND unit='THS_T' AND conversion_multiplier=1000 AND series_role='preliminary_monthly_workbook')))"
+          ],
+          "references": [
+            {
+              "target": "wds.fuel_demand",
+              "target_columns": "source_id,fact_value_id",
+              "clause": "CONSTRAINT FK_wds_fuel_demand_core_map_fact FOREIGN KEY(source_id,fact_value_id) REFERENCES wds.fuel_demand(source_id,fact_value_id)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_demand_native_resolved",
+          "line": 112,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_fuel_demand_core_monthly",
+          "line": 127,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "079_cat4_document_native.sql",
+      "git_blob": "049cace58e62bd6cb37e20b8184f024788b63c56",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_document_objects",
+          "line": 1,
+          "dynamic": false,
+          "initial_clauses": [
+            "object_key CHAR(64) PRIMARY KEY",
+            "source_id VARCHAR(64) NOT NULL",
+            "parent_sha CHAR(64) NOT NULL",
+            "object_sha CHAR(64) NOT NULL",
+            "member NVARCHAR(500) NOT NULL",
+            "FOREIGN KEY(source_id,parent_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "FOREIGN KEY(source_id,parent_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_document_cells",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "cell_key CHAR(64) PRIMARY KEY",
+            "object_key CHAR(64) NOT NULL REFERENCES wds.cat4_document_objects(object_key)",
+            "scope VARCHAR(64) NOT NULL",
+            "ref_year INT NOT NULL CHECK(ref_year BETWEEN 1900 AND 2100)",
+            "ref_month INT NOT NULL CHECK(ref_month BETWEEN 0 AND 12)",
+            "measure NVARCHAR(64) NOT NULL",
+            "state VARCHAR(32) NOT NULL CHECK(state IN ('numeric','missing','outside_published_scope','published_nonnumeric'))",
+            "raw_value NVARCHAR(128) NOT NULL",
+            "unit NVARCHAR(128) NOT NULL",
+            "projected DECIMAL(38,12) NULL",
+            "locator NVARCHAR(512) NOT NULL",
+            "payload NVARCHAR(4000) NOT NULL CHECK(ISJSON(payload)=1)",
+            "payload_sha CHAR(64) NOT NULL",
+            "analytical_role VARCHAR(64) NOT NULL CHECK(analytical_role IN ('source_native_not_harmonized','native_candidate','reported_estimate','context_only_no_stock_duplication','unit_conflict_hold'))",
+            "CHECK(state='numeric' OR projected IS NULL)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_document_objects",
+              "target_columns": "object_key",
+              "clause": "object_key CHAR(64) NOT NULL REFERENCES wds.cat4_document_objects(object_key)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "VIEW",
+          "name": "wds.v_cat4_document_numeric_candidates",
+          "line": 5,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "080_cat4_native_scopes.sql",
+      "git_blob": "fe040f6913d4153bcce92de06b23d09891ba592f",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "SCHEMA",
+          "name": "cat4_stage",
+          "line": 1,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_native_scopes",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT IDENTITY(1,1) PRIMARY KEY",
+            "scope_key CHAR(64) NOT NULL UNIQUE",
+            "source_id VARCHAR(64) NOT NULL REFERENCES wds.data_sources(source_id)",
+            "provider VARCHAR(16) NOT NULL CHECK(provider IN ('Eurostat','ISTAT'))",
+            "scope_code VARCHAR(64) NOT NULL",
+            "export_sha CHAR(64) NOT NULL",
+            "mode VARCHAR(16) NOT NULL CHECK(mode IN ('FULL','SAMPLE'))",
+            "header NVARCHAR(MAX) NOT NULL CHECK(ISJSON(header)=1)",
+            "expected_batches INT NOT NULL CHECK(expected_batches>0)",
+            "expected_series BIGINT NOT NULL CHECK(expected_series>0)",
+            "expected_numeric BIGINT NOT NULL CHECK(expected_numeric>=0)",
+            "expected_missing BIGINT NOT NULL CHECK(expected_missing>=0)",
+            "complete BIT NOT NULL DEFAULT 0",
+            "UNIQUE(scope_id,source_id)",
+            "UNIQUE(source_id,provider,scope_code,export_sha,mode)"
+          ],
+          "references": [
+            {
+              "target": "wds.data_sources",
+              "target_columns": "source_id",
+              "clause": "source_id VARCHAR(64) NOT NULL REFERENCES wds.data_sources(source_id)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_native_originals",
+          "line": 5,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "source_id VARCHAR(64) NOT NULL",
+            "original_sha CHAR(64) NOT NULL",
+            "role VARCHAR(16) NOT NULL CHECK(role IN ('DATA','METADATA'))",
+            "PRIMARY KEY(scope_id,original_sha,role)",
+            "FOREIGN KEY(scope_id,source_id) REFERENCES wds.cat4_native_scopes(scope_id,source_id)",
+            "FOREIGN KEY(source_id,original_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_native_scopes",
+              "target_columns": "scope_id,source_id",
+              "clause": "FOREIGN KEY(scope_id,source_id) REFERENCES wds.cat4_native_scopes(scope_id,source_id)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "FOREIGN KEY(source_id,original_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_native_batches",
+          "line": 7,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL REFERENCES wds.cat4_native_scopes(scope_id)",
+            "batch_no INT NOT NULL CHECK(batch_no>0)",
+            "first_series INT NOT NULL",
+            "last_series INT NOT NULL",
+            "series_count BIGINT NOT NULL",
+            "numeric_count BIGINT NOT NULL CHECK(numeric_count>=0)",
+            "missing_count BIGINT NOT NULL CHECK(missing_count>=0)",
+            "fingerprint CHAR(64) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no)",
+            "CHECK(first_series>0 AND last_series>=first_series AND series_count=last_series-first_series+1)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_native_scopes",
+              "target_columns": "scope_id",
+              "clause": "scope_id INT NOT NULL REFERENCES wds.cat4_native_scopes(scope_id)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_axis",
+          "line": 9,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "pos INT NOT NULL CHECK(pos>0)",
+            "raw_period VARBINARY(128) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no,pos)",
+            "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_native_batches",
+              "target_columns": "scope_id,batch_no",
+              "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_series",
+          "line": 11,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "row_id INT NOT NULL CHECK(row_id>=2)",
+            "native_key VARBINARY(512) NOT NULL",
+            "geo VARCHAR(32) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no,row_id)",
+            "UNIQUE(scope_id,row_id)",
+            "UNIQUE(scope_id,native_key)",
+            "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_native_batches",
+              "target_columns": "scope_id,batch_no",
+              "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_numeric",
+          "line": 13,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "row_id INT NOT NULL",
+            "pos INT NOT NULL",
+            "raw_token VARBINARY(128) NOT NULL",
+            "projected DECIMAL(38,12) NULL",
+            "PRIMARY KEY(scope_id,batch_no,row_id,pos)",
+            "FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id)",
+            "FOREIGN KEY(scope_id,batch_no,pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_euro_series",
+              "target_columns": "scope_id,batch_no,row_id",
+              "clause": "FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id)"
+            },
+            {
+              "target": "wds.cat4_euro_axis",
+              "target_columns": "scope_id,batch_no,pos",
+              "clause": "FOREIGN KEY(scope_id,batch_no,pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_euro_missing",
+          "line": 15,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "row_id INT NOT NULL",
+            "first_pos INT NOT NULL",
+            "last_pos INT NOT NULL",
+            "raw_token VARBINARY(128) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no,row_id,first_pos)",
+            "FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id)",
+            "FOREIGN KEY(scope_id,batch_no,first_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)",
+            "FOREIGN KEY(scope_id,batch_no,last_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)",
+            "CHECK(first_pos<=last_pos)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_euro_series",
+              "target_columns": "scope_id,batch_no,row_id",
+              "clause": "FOREIGN KEY(scope_id,batch_no,row_id) REFERENCES wds.cat4_euro_series(scope_id,batch_no,row_id)"
+            },
+            {
+              "target": "wds.cat4_euro_axis",
+              "target_columns": "scope_id,batch_no,pos",
+              "clause": "FOREIGN KEY(scope_id,batch_no,first_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+            },
+            {
+              "target": "wds.cat4_euro_axis",
+              "target_columns": "scope_id,batch_no,pos",
+              "clause": "FOREIGN KEY(scope_id,batch_no,last_pos) REFERENCES wds.cat4_euro_axis(scope_id,batch_no,pos)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_response",
+          "line": 17,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "response_sha CHAR(64) NOT NULL",
+            "payload NVARCHAR(2048) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no,response_sha)",
+            "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_native_batches",
+              "target_columns": "scope_id,batch_no",
+              "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_series",
+          "line": 19,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "sid INT NOT NULL CHECK(sid>0)",
+            "dimension_key NVARCHAR(2048) NOT NULL",
+            "dimension_sha CHAR(64) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no,sid)",
+            "UNIQUE(scope_id,sid)",
+            "UNIQUE(scope_id,dimension_sha)",
+            "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_native_batches",
+              "target_columns": "scope_id,batch_no",
+              "clause": "FOREIGN KEY(scope_id,batch_no) REFERENCES wds.cat4_native_batches(scope_id,batch_no)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_obs",
+          "line": 21,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "sid INT NOT NULL",
+            "period VARCHAR(16) NOT NULL",
+            "raw_value NVARCHAR(128) NULL",
+            "series_attrs NVARCHAR(2048) NOT NULL",
+            "obs_attrs NVARCHAR(2048) NOT NULL",
+            "present INT NOT NULL CHECK(present IN (0,1))",
+            "projected DECIMAL(38,12) NULL",
+            "PRIMARY KEY(scope_id,batch_no,sid,period)",
+            "FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_istat_series",
+              "target_columns": "scope_id,batch_no,sid",
+              "clause": "FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_istat_binding",
+          "line": 23,
+          "dynamic": false,
+          "initial_clauses": [
+            "scope_id INT NOT NULL",
+            "batch_no INT NOT NULL",
+            "response_sha CHAR(64) NOT NULL",
+            "ordinal INT NOT NULL",
+            "sid INT NOT NULL",
+            "periods NVARCHAR(MAX) NOT NULL",
+            "PRIMARY KEY(scope_id,batch_no,response_sha,ordinal)",
+            "FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid)",
+            "FOREIGN KEY(scope_id,batch_no,response_sha) REFERENCES wds.cat4_istat_response(scope_id,batch_no,response_sha)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_istat_series",
+              "target_columns": "scope_id,batch_no,sid",
+              "clause": "FOREIGN KEY(scope_id,batch_no,sid) REFERENCES wds.cat4_istat_series(scope_id,batch_no,sid)"
+            },
+            {
+              "target": "wds.cat4_istat_response",
+              "target_columns": "scope_id,batch_no,response_sha",
+              "clause": "FOREIGN KEY(scope_id,batch_no,response_sha) REFERENCES wds.cat4_istat_response(scope_id,batch_no,response_sha)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "VIEW",
+          "name": "wds.v_cat4_euro_numeric_native",
+          "line": 25,
+          "dynamic": false
+        },
+        {
+          "action": "CREATE",
+          "type": "VIEW",
+          "name": "wds.v_cat4_istat_numeric_native",
+          "line": 27,
+          "dynamic": false
+        }
+      ]
+    },
+    {
+      "migration": "081_cat4_oil_revision_overlay.sql",
+      "git_blob": "fae7f2c574f89515c47c94d685747b5b055bbe3f",
+      "events": [
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_oil_revision_pairs",
+          "line": 1,
+          "dynamic": false,
+          "initial_clauses": [
+            "pair_key CHAR(64) PRIMARY KEY",
+            "source_id VARCHAR(64) NOT NULL CHECK(source_id='FUEL_MARKET__OIL_IMPORTS_STOCKS')",
+            "dataset_code VARCHAR(16) NOT NULL CHECK(dataset_code IN ('nrg_stk_oilm','nrg_ti_oilm'))",
+            "old_sha CHAR(64) NOT NULL",
+            "new_sha CHAR(64) NOT NULL",
+            "expected_rows INT NOT NULL",
+            "additions INT NOT NULL",
+            "revisions INT NOT NULL",
+            "status VARCHAR(16) NOT NULL CHECK(status='CANDIDATE')",
+            "UNIQUE(source_id,dataset_code,old_sha,new_sha)",
+            "FOREIGN KEY(source_id,old_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "FOREIGN KEY(source_id,new_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)",
+            "CHECK(old_sha<>new_sha AND additions>=0 AND revisions>=0 AND expected_rows=additions+revisions)"
+          ],
+          "references": [
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "FOREIGN KEY(source_id,old_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            },
+            {
+              "target": "wds.source_snapshots",
+              "target_columns": "source_id,snapshot_sha256",
+              "clause": "FOREIGN KEY(source_id,new_sha) REFERENCES wds.source_snapshots(source_id,snapshot_sha256)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE",
+          "type": "TABLE",
+          "name": "wds.cat4_oil_revisions",
+          "line": 3,
+          "dynamic": false,
+          "initial_clauses": [
+            "revision_key CHAR(64) PRIMARY KEY",
+            "pair_key CHAR(64) NOT NULL REFERENCES wds.cat4_oil_revision_pairs(pair_key)",
+            "original_series_key VARCHAR(140) COLLATE Latin1_General_BIN2 NOT NULL",
+            "period_start DATE NOT NULL",
+            "change_kind VARCHAR(32) NOT NULL CHECK(change_kind IN ('missing_to_numeric','numeric_value_change'))",
+            "raw_token NVARCHAR(128) NOT NULL",
+            "quantity_thousand_tonnes DECIMAL(30,6) NOT NULL",
+            "payload NVARCHAR(4000) NOT NULL",
+            "payload_sha CHAR(64) NOT NULL",
+            "UNIQUE(pair_key,original_series_key,period_start)",
+            "CHECK(DAY(period_start)=1)"
+          ],
+          "references": [
+            {
+              "target": "wds.cat4_oil_revision_pairs",
+              "target_columns": "pair_key",
+              "clause": "pair_key CHAR(64) NOT NULL REFERENCES wds.cat4_oil_revision_pairs(pair_key)"
+            }
+          ]
+        },
+        {
+          "action": "CREATE OR ALTER",
+          "type": "VIEW",
+          "name": "wds.v_cat4_oil_supply_candidate",
+          "line": 7,
+          "dynamic": false
+        }
+      ]
+    }
+  ]
+}
