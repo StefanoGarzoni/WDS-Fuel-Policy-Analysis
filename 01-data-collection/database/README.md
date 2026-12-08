@@ -1,5 +1,7 @@
 # Database Architecture & Source Lineage
 
+**Current static DDL inventory:** [ER current index](ER_CURRENT_INDEX_20261208.md) · [table dictionary](audit/SQL_TABLE_DICTIONARY_20261208.json) · [DDL/source catalog audit](audit/DDL_STATIC_CENSUS_20261208.json). 81 migrations, 95 declared tables; static definitions, not an integrated deployment census.
+
 **Responsibility update (2026-12-08):** [Phase 1 final delivery contract](../PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
 
 [Project](../../README.md) → [Phase 01](../README.md) → **Database**
