@@ -4,7 +4,7 @@
 
 | Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| — | — | — | — | — | — | Initial placeholder superseded by evidence/dispositions below |
 
 ## Resolution protocol
 1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
@@ -30,3 +30,10 @@
 - TS-A07: selected historical workbook count scale reconciled to thousands of nights using original PDF page 1 anchors; derived count conversion retains original numeric token. 68 absent positions, 2025 comparable scope distinct. 90 national historical table comparisons exact. [Review](../S05_HISTORICAL_TOURISM_UNRAE_20261206.md).
 
 - TS-A08: [historical supplement](../S06_CLOSURE_REVIEW_20261206.md): 38,204 additional reported positions; 288 national cross-table comparisons and 12,328 numeric accommodation sums exact, eight nonnumeric cases retained. March 2009 layout handled explicitly; geography includes totals, not only provinces. Occupancy scope unresolved; keep separate until verified. Supplement SQL and overall audit pending.
+
+
+## S09 disposition — 2026-12-08
+
+12 exact national provider mappings only (1008 equal study values); 585 different and 912 missing-either pairs outside study retained, no provider sum. 2025 scope break, historical 1939–1955 blanks, platform nights distinct from total nights; pre-study detailed sheets deferred not assumed duplicate. No imputation.
+
+[Certificate](CERTIFICATION.md), [shared evidence](../CAT4_S09_CERTIFICATION_20261208.md). Restrictions on analytical use, not corrections of original values.

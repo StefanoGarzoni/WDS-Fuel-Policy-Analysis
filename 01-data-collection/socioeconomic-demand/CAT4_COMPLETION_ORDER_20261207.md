@@ -1,5 +1,7 @@
 # Category 4 — active completion order (2026-12-07)
 
+**Latest checkpoint (2026-12-08):** [7/7 scoped S09](CAT4_S09_CERTIFICATION_20261208.md). M1.3 closed for selected scopes; global [M2 audit started](../gap-audit/M2_BASELINE_20261208.md). The earlier statements below document historical preparation. Integrated B01–B06, complete HICP cohabitation, remaining gaps, and oil activation governance remain open.
+
 Owner clarification: this workstream remains on the laptop until Category 4 is finished, then global Phase 1 audits in order, then total database. Do not involve the fixed PC or require an intermediate transfer package. The previously staged prepare_cat4_fixed_pc_inputs.py is optional deferred packaging, NOT an active gate or S09 prerequisite. Do not execute it now. Keep the existing local originals, caches, transfer and historical addendum intact.
 
 ## Active work

@@ -4,7 +4,7 @@
 
 | Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| — | — | — | — | — | — | Initial placeholder superseded by evidence/dispositions below |
 
 ## Resolution protocol
 1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
@@ -39,3 +39,10 @@
 - EC-A14: selected SDMX native representation PASS; exact employment-window overlap removed from values only, physical references retained. Quarterly GDP common scope remains separately represented until analytical equivalence selection. [Evidence](../S05_ISTAT_NATIVE_20261206.md).
 
 - EC-A15: [historical supplement](../S06_CLOSURE_REVIEW_20261206.md): 4,306 additional expenditure, production and value-added positions. Preserve valuation and classification; no parent/child aggregation or vintage splice. 18 earlier historical numeric tokens exceed exact DECIMAL(38,12) projection, raw values retained; NULL projection is not a missing source observation. Supplement SQL and overall audit pending.
+
+
+## S09 disposition — 2026-12-08
+
+GDP common 12,969 equal numeric, 354 metadata differences; no automatic merge. Industrial index bases, SEC95/SEC2010, adjustment and native attributes distinct. Preserve pre-1980 hours placeholders and 217 published nonnumeric final macro cells. 207 absent selected quarterly series-period slots; material coverage review M2.
+
+[Certificate](CERTIFICATION.md), [shared evidence](../CAT4_S09_CERTIFICATION_20261208.md). Restrictions on analytical use, not corrections of original values.

@@ -81,3 +81,6 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 ## Integration
 
 Motor-fuel deliveries/consumption as intermediate variable from EV adoption. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+
+
+**2026-12-08:** original [S09](CERTIFICATION.md) preserved; numbered migration 078 verified as part of 81-migration gate. [Shared Cat4 scope certification](../CAT4_S09_CERTIFICATION_20261208.md) and global M2 audit; no new additive MASE facts.

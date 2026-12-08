@@ -1,5 +1,7 @@
 # Category 4 shared native model — candidate contract (2026-12-06)
 
+**Latest checkpoint (2026-12-08):** [7/7 scoped S09](CAT4_S09_CERTIFICATION_20261208.md). M1.3 closed for selected scopes; global [M2 audit started](../gap-audit/M2_BASELINE_20261208.md). The earlier statements below document historical preparation. Integrated B01–B06, complete HICP cohabitation, remaining gaps, and oil activation governance remain open.
+
 **Design only, not canonical DDL.** Existing 001 provenance remains authoritative. No new S09. Physical storage choices and exact keys must be validated against normalized actual inputs, not inferred from counts.
 
 ## Native grain and lineage

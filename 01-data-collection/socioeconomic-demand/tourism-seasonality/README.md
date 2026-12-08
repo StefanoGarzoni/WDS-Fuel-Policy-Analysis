@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly/annual
 - **Role in the study:** Traffic/holiday/tourism seasonality as fuel-demand proxy.
 
-**Current stage:** S05 partial — native ISTAT/Eurostat normalized; [bounded provider comparison](../S05_TOURISM_PROVIDER_20261206.md) PASS, 1,008/1,008 study values equal. Historical semantic selection, rights/publication and SQL pending.
+**Current stage:** S09 · Analysis Ready for the explicitly selected and tested scope — [certificate](CERTIFICATION.md). Earlier checkpoints below are historical. Scoped SQL and analytical proof; final integrated database remains M5.
 
 ## What this directory contains
 
@@ -34,11 +34,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.tourism_activity` — **candidate**, finalized after S04 profiling |
-| Natural record key | source, territory, month and tourism metric |
+| SQL destination | `wds.cat4_euro_*`, `wds.cat4_istat_*`, native numeric views and `wds.cat4_document_objects/cells` |
+| Natural record key | Provider, flow, export SHA, all native dimensions/period, or document object/sheet/row/column |
 | Proposed fields | region, month, visitors/overnights and related seasonal indicator. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+| Database state | Verified scoped SQL; no permanent integrated deployment ([certificate](CERTIFICATION.md)) |
 
 Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
 
@@ -71,3 +71,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 
 
 [Final incremental SQL and publication PASS; S08 gate](../CAT4_FINAL_INCREMENTAL_PASS_20261208.md): 2702 selected additions (83851 cumulative document positions), 13 new raw originals and three structured exports verified. M1.2 closed for selected scope; M1.3 bounded analytical gate staged; no S09 increment or full-category simultaneous persistence.
+
+
+**2026-12-08 latest checkpoint:** [S09 certificate](CERTIFICATION.md) supersedes previous pending stage labels; [global gap audit](../../gap-audit/M2_BASELINE_20261208.md) started. Full DB validation and any selected future recovery remain separate.

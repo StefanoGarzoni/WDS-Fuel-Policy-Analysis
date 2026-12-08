@@ -4,7 +4,7 @@
 
 | Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| — | — | — | — | — | — | Initial placeholder superseded by evidence/dispositions below |
 
 ## Resolution protocol
 1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
@@ -24,3 +24,10 @@
 - OC-A04 actual comparison resolved; local sparse normalization and readback PASS. OC-A05: all changes July–October 2026, no study-window changes. 151,522 delta only, selected-vintage/provenance distinction; full real SQL overlay validation still pending. [Review](../S05_OWNER_REVIEW_20261206.md).
 
 [Full bounded effective oil owner gate](../CAT4_OIL_EFFECTIVE_GATE_20261207.md): pinned original 017/018 base, separate complete-pair candidate view, full per-series old/new SHA/count comparison staged (57,676,050 raw positions, 32,471,084 refreshed numeric facts). Core local fixture PASS; actual owner SQL pending. No automatic activation or S09 increment.
+
+
+## S09 disposition — 2026-12-08
+
+Reuse frozen source under Category 1 identity; 151,522 sparse revisions separately tested (150,829 new numeric, 693 changed), no 2019–2025 revision. Candidate overlay not activated, no second physical fact source; full base+overlay persistence M5. Preserve source-specific stock/import measures, product/partner groups, true zeros and missing flags.
+
+[Certificate](CERTIFICATION.md), [shared evidence](../CAT4_S09_CERTIFICATION_20261208.md). Restrictions on analytical use, not corrections of original values.

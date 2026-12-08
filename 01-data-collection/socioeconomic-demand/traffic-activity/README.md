@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly indicators if available
 - **Role in the study:** Road and freight activity, particularly relevant for diesel consumption.
 
-**Current stage:** S05 partial — both Eurostat matrices normalized; [MIT selected road summary](../S05_MIT_ROAD_SUMMARY_20261206.md) 260 cells verified. Broader document extraction, ANAS rights, publication and SQL pending.
+**Current stage:** S09 · Analysis Ready for the explicitly selected and tested scope — [certificate](CERTIFICATION.md). Earlier checkpoints below are historical. Scoped SQL and analytical proof; final integrated database remains M5.
 
 ## What this directory contains
 
@@ -34,11 +34,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.transport_activity` — **candidate**, finalized after S04 profiling |
-| Natural record key | source, road area, reporting period, vehicle class and traffic metric |
+| SQL destination | `wds.cat4_euro_*`, `wds.v_cat4_euro_numeric_native`, `wds.cat4_document_objects/cells` |
+| Natural record key | Native flow/export/dimension tuple/period or report object/page/table/physical locator; network/unit/vehicle class/benchmark/edition |
 | Proposed fields | road/network, vehicle class, period, traffic intensity and/or freight flows. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
-| Database state | **No verified deployment**; see [ER inventory](../../database/ER.md) |
+| Database state | Verified scoped SQL; no permanent integrated deployment ([certificate](CERTIFICATION.md)) |
 
 Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
 
@@ -67,3 +67,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 
 
 [Final incremental SQL and publication PASS; S08 gate](../CAT4_FINAL_INCREMENTAL_PASS_20261208.md): 2702 selected additions (83851 cumulative document positions), 13 new raw originals and three structured exports verified. M1.2 closed for selected scope; M1.3 bounded analytical gate staged; no S09 increment or full-category simultaneous persistence.
+
+
+**2026-12-08 latest checkpoint:** [S09 certificate](CERTIFICATION.md) supersedes previous pending stage labels; [global gap audit](../../gap-audit/M2_BASELINE_20261208.md) started. Full DB validation and any selected future recovery remain separate.

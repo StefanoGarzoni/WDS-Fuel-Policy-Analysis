@@ -4,7 +4,7 @@
 
 | Issue ID | Source observation / period | Field | Original | Verified replacement | Evidence URL | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | No findings entered; dataset acquisition/QA pending |
+| — | — | — | — | — | — | Initial placeholder superseded by evidence/dispositions below |
 
 ## Resolution protocol
 1. Record discrepancies from source reconciliation, duplicate keys, unit/period mismatch, source revisions or invalid values.
@@ -24,3 +24,10 @@
 - TA-A05: [road supplement](../S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): 573 equal cross-edition CNIT keys, 645 distinct keys; preserve original publications without summing. Five reported total/component differences of one unit of printed scale retained; eight MIT table 3.1 unit-conflict positions excluded from analytical use; 16 stock/share context positions not imported as duplicate ACI facts. Local selected normalization PASS; canonical SQL and overall audit pending.
 
 [Road rights disposition R2](../CAT4_ROAD_RIGHTS_R2_20261207.md): two CNIT historical PDFs and 326 pre-2009 positions held; seven PDFs and 1131 road supplement positions staged for publication and canonical SQL (81149 document positions total). Original statistical evidence archive verified on Git. Owner R2 pending; no S09 increment.
+
+
+## S09 disposition — 2026-12-08
+
+Keep native freight and printed road metrics/units/network and benchmark distinct; quarter and YTD not equivalent. 17 summary comparison-key disagreements and six later report differences retained, eight unit-conflict and 16 stock-context cells excluded from candidate view. 120 IT quarterly slots among nonempty freight series, other countries 222 quarterly and 24 annual missing slots; earlier 2020–2021 MIT gaps not claimed filled. 9 ANAS and 2 CNIT rights holds plus 326 derived historic positions and third-party AISCAT annexes excluded from certified publication.
+
+[Certificate](CERTIFICATION.md), [shared evidence](../CAT4_S09_CERTIFICATION_20261208.md). Restrictions on analytical use, not corrections of original values.

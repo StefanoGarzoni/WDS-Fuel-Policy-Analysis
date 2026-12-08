@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-08",
+  "status": "CAT4_7_OF_7_SCOPED_S09",
+  "evidence": {
+    "name": "WDS_CAT4_S08_20261208-173321-957085_EVIDENCE.zip",
+    "sha256": "9d80b69be359cec7a6f63df28dc2dd38091710ced6302e9885717b993e3a0680",
+    "git_blob": "8842e3f814155745ede0ecb89c58c17ea6c9eb29",
+    "bytes": 3629,
+    "gates": 5,
+    "control_rows": 18789,
+    "italy_rows": 6042,
+    "period_pairs": 12084,
+    "monthly_value_pairs": 1848,
+    "missing_slots_nonempty_series": 580
+  },
+  "datasets": [
+    {
+      "slug": "fuel-consumption",
+      "status": "S09_EXISTING_SCOPE_PRESERVED"
+    },
+    {
+      "slug": "economic-controls",
+      "status": "S09_SELECTED_SCOPE",
+      "native_numeric": 4285171,
+      "native_missing": 54682,
+      "native_scopes": 18,
+      "document_positions": 42717,
+      "scope_limit": "207 missing period slots among 108 nonempty selected GDP series, not necessarily missing national GDP totals. Historical nonselected cells and source limits remain explicit."
+    },
+    {
+      "slug": "regional-income",
+      "status": "S09_SELECTED_SCOPE",
+      "native_numeric": 276008,
+      "native_missing": 33292,
+      "native_scopes": 1,
+      "document_positions": 0,
+      "scope_limit": "2025 absent for IT/DE/FR/ES and 2024 absent for DE/FR/ES in selected national indicator. 2000–2024 overall source coverage, not all series; check official availability in M2."
+    },
+    {
+      "slug": "inflation-hicp",
+      "status": "S09_SELECTED_SCOPE",
+      "native_numeric": 40810752,
+      "native_missing": 25432592,
+      "native_scopes": 5,
+      "document_positions": 0,
+      "scope_limit": "No gaps in selected all-items series. Native missing positions remain exact. Complete full-scope HICP persistence/public view census required in M5; transport sub-index concordance and choice of deflator remain downstream."
+    },
+    {
+      "slug": "traffic-activity",
+      "status": "S09_SELECTED_SCOPE",
+      "native_numeric": 334844,
+      "native_missing": 290548,
+      "native_scopes": 2,
+      "document_positions": 1601,
+      "scope_limit": "120 absent quarterly slots among 69 nonempty IT freight series; earlier 2020–2021 MIT coverage not claimed complete. Nine ANAS/two CNIT rights holds, 326 derived historic road positions and third-party AISCAT annexes excluded from certified publication. No inferred graph heights."
+    },
+    {
+      "slug": "tourism-seasonality",
+      "status": "S09_SELECTED_SCOPE",
+      "native_numeric": 1815966,
+      "native_missing": 1549267,
+      "native_scopes": 4,
+      "document_positions": 39533,
+      "scope_limit": "1939–1955 historical editorial blanks, provider variation outside mapped scope; 419 detailed pre-study sheets deferred, not claimed extracted or redundant. Material residual historical coverage subject to M2."
+    },
+    {
+      "slug": "oil-stock-import-controls",
+      "status": "S09_SELECTED_SCOPE",
+      "native_numeric": 0,
+      "native_missing": 0,
+      "native_scopes": 0,
+      "document_positions": 0,
+      "scope_limit": "Provider begins 2008 (imports) and 2013 (stocks); preserve missing vs true zeros. Full simultaneous baseline+overlay and activation governance M5; do not insert logical consumer as another physical source ID."
+    }
+  ],
+  "total": {
+    "native_numeric": 47522741,
+    "native_missing": 27360381,
+    "document_positions": 83851,
+    "native_scopes": 30,
+    "hicp_batches": 47
+  },
+  "phase_catalog": {
+    "s09": 42,
+    "closed_excluded": 1,
+    "total": 43
+  },
+  "pending": [
+    "M2 residual material source gap search",
+    "M3 global consistency",
+    "M4 global documentation and remote replay audit",
+    "M5 complete integrated database, HICP complete scope visibility, backup and independent restore",
+    "M6 phase closure"
+  ],
+  "full_simultaneous_persistence": false,
+  "oil_overlay_activated": false,
+  "main_changed": false
+}
