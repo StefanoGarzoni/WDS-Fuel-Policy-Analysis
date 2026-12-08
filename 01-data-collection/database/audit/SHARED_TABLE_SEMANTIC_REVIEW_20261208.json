@@ -1,0 +1,1898 @@
+{
+  "status": "SHARED_TABLE_IDENTITY_STATIC_REVIEW_COMPLETE_LOADER_AND_INDEX_GATES_PENDING",
+  "reviewed_commit": "58eb29cf37cc867511adaf3b22fbb65606e6094c",
+  "table_dictionary_blob": "df0d5621ed3c7f8001da46d9248ad38d8c01b8d9",
+  "routing_blob": "621d7c2b5494a72b379b4e1996e0b29c863f447c",
+  "counts": {
+    "shared_tables": 37,
+    "source_in_pk": 25,
+    "scope_identity": 8,
+    "surrogate_contract": 4,
+    "domain_tables": 95,
+    "fk_clauses": 113
+  },
+  "tables": [
+    {
+      "name": "wds.fuel_prices",
+      "primary_key": [
+        "source_id",
+        "country_code",
+        "period_start",
+        "frequency",
+        "fuel_type",
+        "fuel_grade",
+        "service_mode"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "mase-monthly-prices",
+          "category": "fuel-market",
+          "source_id": "MASE_MONTHLY_FUEL_PRICES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "mase-weekly-prices",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__MASE_WEEKLY_PRICES",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Retain source and frequency: weekly and monthly are different observations. Never add or count monthly as another weekly value."
+    },
+    {
+      "name": "wds.station_fuel_prices",
+      "primary_key": [
+        "source_id",
+        "snapshot_date",
+        "station_id",
+        "source_fuel_label_sha256",
+        "is_self"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "mimit-station-prices",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__MIMIT_STATION_PRICES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "mimit-daily-prices",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__MIMIT_DAILY_PRICES",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Historical and current source identities separate. Original label hash, self-service flag, station/date must survive. NULL family/unit means unmapped, not a standardized fuel."
+    },
+    {
+      "name": "wds.station_registry_snapshots",
+      "primary_key": [
+        "source_id",
+        "snapshot_date",
+        "station_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "station_id"
+          ],
+          "parent": "wds.stations",
+          "parent_columns": [
+            "station_id"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "mimit-daily-prices",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__MIMIT_DAILY_PRICES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "mimit-station-registry",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__MIMIT_STATION_REGISTRY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Historical and current source IDs separate. Use same-day source-specific station linkage; preserve unmatched prices."
+    },
+    {
+      "name": "wds.reported_fuel_market_observations",
+      "primary_key": [
+        "observation_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "refined-wholesale",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__REFINED_WHOLESALE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "retail-margins",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__RETAIL_MARGINS",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SURROGATE_OR_PHYSICAL_LOCATOR_CONTRACT",
+      "rule": "Preserve source identity and original observation hash; prices/margins and reporting methods are not interchangeable. Verify loader hash contract before dispatch."
+    },
+    {
+      "name": "wds.reported_fuel_market_recovery_observations",
+      "primary_key": [
+        "observation_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_wds_recovery_cell UNIQUE(source_snapshot_sha256,pdf_page,locator)"
+      ],
+      "sources": [
+        {
+          "dataset": "refined-wholesale",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__REFINED_WHOLESALE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "retail-margins",
+          "category": "fuel-market",
+          "source_id": "FUEL_MARKET__RETAIL_MARGINS",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SURROGATE_OR_PHYSICAL_LOCATOR_CONTRACT",
+      "rule": "Unique physical PDF cell on snapshot/page/locator. Do not copy same physical cell across source IDs; verify original hash and source role, then project analytical distinctions."
+    },
+    {
+      "name": "wds.incentive_programs",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "program_code"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "ev-incentives",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "ev-incentives",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Program versions keyed by source/snapshot/code. Shared legal acts may be represented in multiple source scopes; never aggregate program counts across providers without identity resolution."
+    },
+    {
+      "name": "wds.incentive_grant_terms",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "term_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "measure_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "ev-incentives",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Terms conditional on program/version and eligibility; overlapping provisions not automatically cumulative."
+    },
+    {
+      "name": "wds.policy_events",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "ev-incentives",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_INCENTIVES_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "environmental-regulations",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "environmental-regulations",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "ev-tax-benefits",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "ev-tax-benefits",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "eu-co2-standards",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "eu-co2-standards",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "afir-charging-mandates",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "afir-charging-mandates",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "policy-timeline",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "policy-timeline",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "eu-sanctions",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__EU_SANCTIONS",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Eight datasets share physical table; source/snapshot/event code identifies a representation, not a globally unique law. Use act identity and legal/time semantics for deduplication; retain source-level original representations."
+    },
+    {
+      "name": "wds.vehicle_regulation_obligations",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "obligation_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "event_snapshot_sha256",
+            "event_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_vehicle_regulation_obligations_natural UNIQUE (source_id, act_code, provision, obligation_type, scope_code, emission_class, period_code, event_code)"
+      ],
+      "sources": [
+        {
+          "dataset": "environmental-regulations",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "environmental-regulations",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Obligations by legal scope and version, no inference outside effective date/geography."
+    },
+    {
+      "name": "wds.access_restrictions",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "restriction_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "supporting_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_access_restrictions_natural UNIQUE(source_id,source_snapshot_sha256,jurisdiction_code,act_code, record_type,vehicle_category,fuel,euro_class,area_code)"
+      ],
+      "sources": [
+        {
+          "dataset": "local-emission-zones",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "local-emission-zones",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__LOCAL_EMISSION_ZONES_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Regional rules and companion acts; no inferred municipal restriction or unknown historical in-force date."
+    },
+    {
+      "name": "wds.policy_benefits",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "benefit_code"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_policy_benefits_natural UNIQUE(source_id,jurisdiction_code,act_code,provision,text_version_label,powertrain)"
+      ],
+      "sources": [
+        {
+          "dataset": "ev-tax-benefits",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "ev-tax-benefits",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Recurring ownership tax, registration tax, parking and eligibility are distinct; legal applicability and known-at clocks are not interchangeable."
+    },
+    {
+      "name": "wds.fleet_co2_targets",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "target_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "event_snapshot_sha256",
+            "event_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_fleet_co2_targets_natural UNIQUE (source_id, act_code, provision, vehicle_category, metric_code, period_code, event_code)"
+      ],
+      "sources": [
+        {
+          "dataset": "eu-co2-standards",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "eu-co2-standards",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Target rules by class, manufacturer scope, metric and effective period; no aggregation of overlapping amendments."
+    },
+    {
+      "name": "wds.charging_obligations",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "obligation_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "event_snapshot_sha256",
+            "event_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_charging_obligations_natural UNIQUE (source_id, act_code, provision, obligation_type, scope_code, metric_code, period_code, event_code)"
+      ],
+      "sources": [
+        {
+          "dataset": "afir-charging-mandates",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "afir-charging-mandates",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Infrastructure obligation not measured actual charging stock; versioned by source."
+    },
+    {
+      "name": "wds.incentive_application_windows",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "window_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "measure_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Application window and program duration distinct; never infer actual payout."
+    },
+    {
+      "name": "wds.incentive_funding",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "funding_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "measure_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "charging-grants",
+          "category": "policies-and-incentives",
+          "source_id": "POLICIES_AND_INCENTIVES__CHARGING_GRANTS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Budget allocation, commitment, bookings and disbursements distinct; not additive by default."
+    },
+    {
+      "name": "wds.vehicle_fleet",
+      "primary_key": [
+        "source_id",
+        "fact_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_sheet_id",
+            "source_row_no"
+          ],
+          "parent": "wds.aci_source_rows",
+          "parent_columns": [
+            "sheet_id",
+            "row_no"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "aci-fleet",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ACI_FLEET",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "aci-fleet",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ACI_FLEET_ISTAT_COMPARISON",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "PRA registered stock versus ISTAT circulating estimates/comparison. Preserve source-specific fact IDs and reference date."
+    },
+    {
+      "name": "wds.aci_turnover_observations",
+      "primary_key": [
+        "source_id",
+        "fact_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_aci_turnover_coordinate UNIQUE(source_id,source_snapshot_sha256,member_sha256,sheet,row_no,column_no)"
+      ],
+      "sources": [
+        {
+          "dataset": "aci-fleet",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "aci-fleet",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Stock, registrations, transfers and deregistrations not additive; Auto-Trend and annual data can overlap. Keep vintages and grains."
+    },
+    {
+      "name": "wds.aci_turnover_source_rows",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "member_sha256",
+        "sheet",
+        "row_no"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "aci-fleet",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "aci-fleet",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ACI_TURNOVER_AUTOTREND",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Original physical workbook row identity; not an extra analytical turnover observation."
+    },
+    {
+      "name": "wds.charging_infrastructure",
+      "primary_key": [
+        "source_id",
+        "document_id",
+        "row_no",
+        "column_no"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "document_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.charging_source_documents",
+          "parent_columns": [
+            "source_id",
+            "document_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "charging-infrastructure",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "motus-e-charging",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__MOTUS_E_CHARGING",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "EAFO/Motus-E provider-specific definitions, public point versus site/connectors, geographic scope and vintage; retain provider series, no sum across providers."
+    },
+    {
+      "name": "wds.charging_source_documents",
+      "primary_key": [
+        "source_id",
+        "document_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_charging_doc_snapshot UNIQUE(source_id,document_id,snapshot_sha256)"
+      ],
+      "sources": [
+        {
+          "dataset": "charging-infrastructure",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__CHARGING_INFRASTRUCTURE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "motus-e-charging",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__MOTUS_E_CHARGING",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Document provenance, not additional charge-point counts."
+    },
+    {
+      "name": "wds.electricity_price_components",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "frequency",
+        "consumption",
+        "component",
+        "currency",
+        "geo",
+        "period"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_elec_components_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)"
+      ],
+      "sources": [
+        {
+          "dataset": "electricity-prices",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ELEC_204_C",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "electricity-prices",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205_C",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Annual price components and modern semester retail tariffs distinct. Maintain band, component, currency, geography and period."
+    },
+    {
+      "name": "wds.electricity_historical_annex",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "frequency",
+        "product",
+        "consom",
+        "unit",
+        "tax",
+        "currency",
+        "geo",
+        "period"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_elec_annex_cell UNIQUE(source_id,source_snapshot_sha256,source_row,source_column)"
+      ],
+      "sources": [
+        {
+          "dataset": "electricity-prices",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ELEC_204_H",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "electricity-prices",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__ELEC_205_H",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Historical classifications not spliced to modern bands without explicit semantic mapping."
+    },
+    {
+      "name": "wds.iea_ev_observations",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "locator"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "global-ev-trends",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__GLOBAL_EV_TRENDS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "vehicle-affordability",
+          "category": "electric-mobility",
+          "source_id": "ELECTRIC_MOBILITY__VEHICLE_AFFORDABILITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Preserve native locator, source and vintage; shared original workbook reused, not duplicated. Historical versus projection, MSRP versus actual transaction price."
+    },
+    {
+      "name": "wds.fuel_demand",
+      "primary_key": [
+        "source_id",
+        "fact_value_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id"
+          ],
+          "parent": "wds.data_sources",
+          "parent_columns": [
+            "source_id"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_wds_fuel_demand_scope_value UNIQUE(source_id,observation_key,fact_value_id)"
+      ],
+      "sources": [
+        {
+          "dataset": "fuel-consumption",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "fuel-consumption",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_ENV",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "fuel-consumption",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_HISTORY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "MASE totals and channels, ISTAT companion series separate. No sum of channel parts to replace published total; use original units and vintage."
+    },
+    {
+      "name": "wds.fuel_demand_evidence",
+      "primary_key": [
+        "evidence_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "fact_value_id"
+          ],
+          "parent": "wds.fuel_demand",
+          "parent_columns": [
+            "source_id",
+            "fact_value_id"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "fuel-consumption",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "fuel-consumption",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_ENV",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "fuel-consumption",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION_ISTAT_HISTORY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SURROGATE_OR_PHYSICAL_LOCATOR_CONTRACT",
+      "rule": "Evidence row points to fact and original snapshot, not an additional amount. Surrogate identity alone is not repeat-load deduplication; use certified loader resolution contract."
+    },
+    {
+      "name": "wds.cat4_document_cells",
+      "primary_key": [
+        "cell_key"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "object_key"
+          ],
+          "parent": "wds.cat4_document_objects",
+          "parent_columns": [
+            "object_key"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "economic-controls",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "traffic-activity",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "traffic-activity",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY_ISTAT_MILEAGE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SURROGATE_OR_PHYSICAL_LOCATOR_CONTRACT",
+      "rule": "Cell key via original object/coordinate semantic contract; join parent object to source snapshot. Keep context, missing/non-numeric, held and analytic states distinct. ISTAT 2021 original/revised and 2023 mileage editions separate."
+    },
+    {
+      "name": "wds.cat4_istat_binding",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "response_sha",
+        "ordinal"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "sid"
+          ],
+          "parent": "wds.cat4_istat_series",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "sid"
+          ]
+        },
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "response_sha"
+          ],
+          "parent": "wds.cat4_istat_response",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "response_sha"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "economic-controls",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Scope/batch/response binding records lineage, not extra observations."
+    },
+    {
+      "name": "wds.cat4_istat_obs",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "sid",
+        "period"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "sid"
+          ],
+          "parent": "wds.cat4_istat_series",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "sid"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "economic-controls",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Scope/batch/series/period. Preserve exact token; use complete FULL scope only for analytical native view."
+    },
+    {
+      "name": "wds.cat4_istat_response",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "response_sha"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no"
+          ],
+          "parent": "wds.cat4_native_batches",
+          "parent_columns": [
+            "scope_id",
+            "batch_no"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "economic-controls",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Response original membership, not another fact table."
+    },
+    {
+      "name": "wds.cat4_istat_series",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "sid"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no"
+          ],
+          "parent": "wds.cat4_native_batches",
+          "parent_columns": [
+            "scope_id",
+            "batch_no"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "UNIQUE(scope_id,sid)",
+        "UNIQUE(scope_id,dimension_sha)"
+      ],
+      "sources": [
+        {
+          "dataset": "economic-controls",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__ECONOMIC_CONTROLS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Native series identity; preserve dimension ordering and scope/vintage."
+    },
+    {
+      "name": "wds.cat4_euro_axis",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "pos"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no"
+          ],
+          "parent": "wds.cat4_native_batches",
+          "parent_columns": [
+            "scope_id",
+            "batch_no"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "regional-income",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "inflation-hicp",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "traffic-activity",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Native time positions bound to scope/batch; not facts."
+    },
+    {
+      "name": "wds.cat4_euro_missing",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "row_id",
+        "first_pos"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "row_id"
+          ],
+          "parent": "wds.cat4_euro_series",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "row_id"
+          ]
+        },
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "first_pos"
+          ],
+          "parent": "wds.cat4_euro_axis",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "pos"
+          ]
+        },
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "last_pos"
+          ],
+          "parent": "wds.cat4_euro_axis",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "pos"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "regional-income",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "inflation-hicp",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "traffic-activity",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Missing runs are not numeric zero; preserve original tokens and lengths."
+    },
+    {
+      "name": "wds.cat4_euro_numeric",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "row_id",
+        "pos"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "row_id"
+          ],
+          "parent": "wds.cat4_euro_series",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "row_id"
+          ]
+        },
+        {
+          "columns": [
+            "scope_id",
+            "batch_no",
+            "pos"
+          ],
+          "parent": "wds.cat4_euro_axis",
+          "parent_columns": [
+            "scope_id",
+            "batch_no",
+            "pos"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "regional-income",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "inflation-hicp",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "traffic-activity",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Scope/batch/row/axis identity; do not load sample/partial and full as equivalent. HICP vintages and definitions distinct."
+    },
+    {
+      "name": "wds.cat4_euro_series",
+      "primary_key": [
+        "scope_id",
+        "batch_no",
+        "row_id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "scope_id",
+            "batch_no"
+          ],
+          "parent": "wds.cat4_native_batches",
+          "parent_columns": [
+            "scope_id",
+            "batch_no"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "UNIQUE(scope_id,row_id)",
+        "UNIQUE(scope_id,native_key)"
+      ],
+      "sources": [
+        {
+          "dataset": "regional-income",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__REGIONAL_INCOME",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "inflation-hicp",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__INFLATION_HICP",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "traffic-activity",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TRAFFIC_ACTIVITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "tourism-seasonality",
+          "category": "socioeconomic-demand",
+          "source_id": "SOCIOECONOMIC_DEMAND__TOURISM_SEASONALITY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_VIA_SCOPE",
+      "rule": "Original full dimension series identity; no automatic geographic aggregation."
+    },
+    {
+      "name": "wds.fuel_excise_rates",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "event_code",
+        "rate_index"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ],
+          "parent": "wds.policy_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "event_code"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "policy-timeline",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "policy-timeline",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Legal rates per effective date, unit, fuel and jurisdiction; don't add versions."
+    },
+    {
+      "name": "wds.news_event_relevance",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url",
+        "rule_version"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "item_url"
+          ],
+          "parent": "wds.news_events",
+          "parent_columns": [
+            "source_id",
+            "source_snapshot_sha256",
+            "item_url"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [],
+      "sources": [
+        {
+          "dataset": "official-press",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "official-press",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Classifier/rule version is evidence; not additional news items."
+    },
+    {
+      "name": "wds.news_events",
+      "primary_key": [
+        "source_id",
+        "source_snapshot_sha256",
+        "item_url"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "source_id",
+            "source_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        },
+        {
+          "columns": [
+            "source_id",
+            "listing_snapshot_sha256"
+          ],
+          "parent": "wds.source_snapshots",
+          "parent_columns": [
+            "source_id",
+            "snapshot_sha256"
+          ]
+        }
+      ],
+      "declared_unique_clauses": [
+        "CONSTRAINT UQ_news_events_natural UNIQUE NONCLUSTERED (source_id, publisher, item_url, published_date)"
+      ],
+      "sources": [
+        {
+          "dataset": "official-press",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS",
+          "role": "PHYSICAL_CATALOG_ID"
+        },
+        {
+          "dataset": "official-press",
+          "category": "events-and-news",
+          "source_id": "EVENTS_AND_NEWS__OFFICIAL_PRESS_GAP_RECOVERY",
+          "role": "PHYSICAL_CATALOG_ID"
+        }
+      ],
+      "identity_review": "SOURCE_IN_PRIMARY_KEY",
+      "rule": "Source snapshot and item URL; updates and first-publication versions distinguished; GDELT excluded D13."
+    }
+  ],
+  "domain_assignment": {
+    "wds.data_sources": "shared",
+    "wds.source_snapshots": "shared",
+    "wds.fuel_prices": "fuel-market",
+    "wds.station_fuel_prices": "fuel-market",
+    "wds.station_registry_snapshots": "fuel-market",
+    "wds.stations": "fuel-market",
+    "wds.exchange_rates": "fuel-market",
+    "wds.oil_market_prices": "fuel-market",
+    "wds.eu_oil_bulletin_fx_references": "fuel-market",
+    "wds.eu_oil_bulletin_prices": "fuel-market",
+    "wds.oil_supply_month_calendar": "fuel-market",
+    "wds.oil_supply_nonzero": "fuel-market",
+    "wds.oil_supply_zero_runs": "fuel-market",
+    "wds.oil_production": "fuel-market",
+    "wds.oil_production_series": "fuel-market",
+    "wds.refinery_capacity": "fuel-market",
+    "wds.reported_fuel_market_observations": "fuel-market",
+    "wds.reported_fuel_market_recovery_observations": "fuel-market",
+    "wds.electricity_prices": "electric-mobility",
+    "wds.ev_registrations": "electric-mobility",
+    "wds.ev_fleet_impact": "electric-mobility",
+    "wds.unrae_registration_observations": "electric-mobility",
+    "wds.unrae_report_snapshots": "electric-mobility",
+    "wds.aci_snapshot_metadata": "electric-mobility",
+    "wds.aci_source_rows": "electric-mobility",
+    "wds.aci_source_sheets": "electric-mobility",
+    "wds.aci_stock_matrix_rows": "electric-mobility",
+    "wds.vehicle_fleet": "electric-mobility",
+    "wds.charging_infrastructure": "electric-mobility",
+    "wds.charging_source_documents": "electric-mobility",
+    "wds.eafo_companion_observations": "electric-mobility",
+    "wds.motus_workbook_cells": "electric-mobility",
+    "wds.eurostat_charging_observations": "electric-mobility",
+    "wds.iea_ev_observations": "electric-mobility",
+    "wds.mimit_charging_observations": "electric-mobility",
+    "wds.mimit_charging_reports": "electric-mobility",
+    "wds.iea_chart_documents": "electric-mobility",
+    "wds.iea_chart_observations": "electric-mobility",
+    "wds.unrae_european_market_observations": "electric-mobility",
+    "wds.incentive_programs": "policies-and-incentives",
+    "wds.policy_events": "shared",
+    "wds.incentive_funding": "policies-and-incentives",
+    "wds.incentive_grant_terms": "policies-and-incentives",
+    "wds.incentive_utilization": "policies-and-incentives",
+    "wds.vehicle_regulation_obligations": "policies-and-incentives",
+    "wds.access_restriction_conditions": "policies-and-incentives",
+    "wds.access_restriction_zone_municipalities": "policies-and-incentives",
+    "wds.access_restrictions": "policies-and-incentives",
+    "wds.charging_obligations": "policies-and-incentives",
+    "wds.electricity_historical_annex": "electric-mobility",
+    "wds.electricity_nonhousehold_prices": "electric-mobility",
+    "wds.electricity_price_components": "electric-mobility",
+    "wds.policy_benefits": "policies-and-incentives",
+    "wds.incentive_application_windows": "policies-and-incentives",
+    "wds.fleet_co2_targets": "policies-and-incentives",
+    "wds.aci_turnover_observations": "electric-mobility",
+    "wds.aci_turnover_source_rows": "electric-mobility",
+    "wds.eurostat_regional_transport": "electric-mobility",
+    "wds.iea_trend_supplement_cells": "electric-mobility",
+    "wds.iea_trend_supplement_documents": "electric-mobility",
+    "wds.iea_affordability_supplement_cells": "electric-mobility",
+    "wds.iea_affordability_supplement_documents": "electric-mobility",
+    "wds.unrae_november_native_tokens": "electric-mobility",
+    "wds.incentive_utilization_reported": "policies-and-incentives",
+    "wds.fuel_excise_rates": "events-and-news",
+    "wds.sanction_act_regimes": "events-and-news",
+    "wds.sanction_energy_provisions": "events-and-news",
+    "wds.news_event_act_links": "events-and-news",
+    "wds.news_event_relevance": "events-and-news",
+    "wds.news_events": "events-and-news",
+    "wds.news_snapshot_lineage": "events-and-news",
+    "wds.market_event_decisions": "events-and-news",
+    "wds.market_event_quantities": "events-and-news",
+    "wds.market_event_snapshot_lineage": "events-and-news",
+    "wds.market_events": "events-and-news",
+    "wds.sanction_energy_provisions_by_reference": "events-and-news",
+    "wds.fuel_demand": "socioeconomic-demand",
+    "wds.fuel_demand_core_map": "socioeconomic-demand",
+    "wds.fuel_demand_decisions": "socioeconomic-demand",
+    "wds.fuel_demand_evidence": "socioeconomic-demand",
+    "wds.cat4_document_cells": "socioeconomic-demand",
+    "wds.cat4_document_objects": "socioeconomic-demand",
+    "wds.cat4_euro_axis": "socioeconomic-demand",
+    "wds.cat4_euro_missing": "socioeconomic-demand",
+    "wds.cat4_euro_numeric": "socioeconomic-demand",
+    "wds.cat4_euro_series": "socioeconomic-demand",
+    "wds.cat4_istat_binding": "socioeconomic-demand",
+    "wds.cat4_istat_obs": "socioeconomic-demand",
+    "wds.cat4_istat_response": "socioeconomic-demand",
+    "wds.cat4_istat_series": "socioeconomic-demand",
+    "wds.cat4_native_batches": "socioeconomic-demand",
+    "wds.cat4_native_originals": "socioeconomic-demand",
+    "wds.cat4_native_scopes": "socioeconomic-demand",
+    "wds.cat4_oil_revision_pairs": "fuel-market",
+    "wds.cat4_oil_revisions": "fuel-market"
+  },
+  "limitations": "Static key and relationship audit only. Shared routing includes logical reuse and wildcard families; actual loaders must verify source eligibility. Do not assume surrogate identity is deduplication. No new SQL execution or full unique-index audit."
+}

@@ -968,3 +968,5 @@ ACI tables populated with native rows, matrix rows and typed facts separately. B
 ## 2026-12-08 additive ISTAT mileage
 
 The existing 079 document tables accommodate the new companion source (3 snapshots/48 objects/4753 positions). No new entity or FK. [Source routing](audit/DATASET_SOURCE_ROUTING_20261208.json) and [owner review](../gap-audit/M2_MILEAGE_OWNER_PASS_20261208.md).
+
+Current [domain relationship diagrams](ER_DOMAIN_RELATIONSHIPS_20261208.md) and [shared-table semantic rules](audit/SHARED_TABLE_SEMANTIC_REVIEW_20261208.json) complement the historical ER. No new entities or FK changes.

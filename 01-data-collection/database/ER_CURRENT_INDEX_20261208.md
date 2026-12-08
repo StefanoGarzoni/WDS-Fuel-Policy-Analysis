@@ -257,3 +257,7 @@ Review source-to-table loader coverage and the exact 42 active dataset mappings,
 ## Current mileage companion (owner PASS)
 
 The companion source is now registered and SQL-tested under existing document objects/cells. 63 catalog records; table/DDL counts unchanged. [Current routing](audit/DATASET_SOURCE_ROUTING_20261208.json). Earlier pending checkpoint superseded; original census JSON is historical (62 records).
+
+## Current domain relationship and shared-key review
+
+[Source-aware diagrams](ER_DOMAIN_RELATIONSHIPS_20261208.md) cover all 95 table definitions and 113 FK clauses. [Shared table review](audit/SHARED_TABLE_SEMANTIC_REVIEW_20261208.json) enumerates keys, exact sources and nonadditivity rules. Actual loader dispatch and index/cardinality review remain pending.
