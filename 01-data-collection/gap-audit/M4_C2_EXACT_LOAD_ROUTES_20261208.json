@@ -1,0 +1,2492 @@
+{
+  "status": "C2_EXACT_SQL_ROUTE_AND_ARTIFACT_TREE_BINDING_PASS_STATIC",
+  "category_tree": "a5dd4f20259e100a3c4cdd903d7c96b3fe174906",
+  "source_order_evidence": {
+    "path": "01-data-collection/events-and-news/gap-recovery/run_p06_sql.sh",
+    "git_blob": "e8fedb418f59592bd8f006f4773d885661f34645"
+  },
+  "counts": {
+    "datasets": 8,
+    "loaders": 16,
+    "validators": 19,
+    "raw_manifests": 36,
+    "structured_csv_paths": 63,
+    "certificate_fingerprint_references": 194
+  },
+  "ordered_loaders": [
+    {
+      "path": "01-data-collection/policies-and-incentives/ev-incentives/load_ev_incentives_sqlserver.sql",
+      "git_blob": "db8918ccc399676a71e89b62e0dd4df533782b3f",
+      "bytes": 125027
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/load_ecobonus_bookings_sqlserver.sql",
+      "git_blob": "e14ae3bec94a3b1b68570ee1c35e4def3195eeff",
+      "bytes": 34710
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/environmental-regulations/load_environmental_regulations_sqlserver.sql",
+      "git_blob": "00437675e97b5dfd987da6b88144af477fc9eef7",
+      "bytes": 667900
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/local-emission-zones/load_local_emission_zones_sqlserver.sql",
+      "git_blob": "257944f97579f096036fd4214119b49e33dd9726",
+      "bytes": 226457
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/load_ev_tax_benefits_sqlserver.sql",
+      "git_blob": "50464f6ffc98f4285d2698bcddfce56af40c3b0b",
+      "bytes": 52591
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/eu-co2-standards/load_eu_co2_standards_sqlserver.sql",
+      "git_blob": "e48d73f42963529bcd6063c1948faadcc86a7e04",
+      "bytes": 284110
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/load_afir_charging_mandates_sqlserver.sql",
+      "git_blob": "f8b9b294069949e0fdc89671eb93666cd109567f",
+      "bytes": 706234
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/charging-grants/load_charging_grants_sqlserver.sql",
+      "git_blob": "af0ccd123b0d1ece5f32d4261bb32f12e932c999",
+      "bytes": 106237
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "8f80a36bdfc6d36c4145a311917f9c33ccf31d25",
+      "bytes": 26859
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "a7a8560a1f995739992b8868dda1f051634f1db6",
+      "bytes": 21422
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "23cdd9f934d60051f538ec3bc850a89eab9c5ede",
+      "bytes": 336245
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "53607d8bcfe42974d463bfce1a78d4476e6e0028",
+      "bytes": 34169
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "8c82ff23ec5050e0c0f91121358e0b7344fba35f",
+      "bytes": 13517
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "77ec6872f0599977e5018c81178aebef008b997e",
+      "bytes": 247572
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "60c4b835a7ae6c5623cc597bbf4fb3963cd64545",
+      "bytes": 39091
+    },
+    {
+      "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/load_gap_recovery_sqlserver.sql",
+      "git_blob": "81412c86ff48c2bfb520757fc709d88f4ce8450b",
+      "bytes": 30801
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "ev-incentives",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md",
+          "git_blob": "2ee35f1014264563b48e54523ee47c89752845dc",
+          "bytes": 7387
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "95033ea264963d1cbf5d93e982c72a123f1e7a96",
+          "bytes": 8293
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/load_ev_incentives_sqlserver.sql",
+          "git_blob": "db8918ccc399676a71e89b62e0dd4df533782b3f",
+          "bytes": 125027,
+          "expected_sha256": "418951adafed63e4e2af1cbcda81d907f78c359addb5c2ae38c6892bfab3ccbc",
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "8f80a36bdfc6d36c4145a311917f9c33ccf31d25",
+          "bytes": 26859,
+          "expected_sha256": "30559b905d2534d88a95c2469d959dafd88ee3ecde6d5ec0898308cb4400650c",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/validate_ev_incentives_s08.sql",
+          "git_blob": "b7ede52d7e9adef4a65b394575440d16ba785cd6",
+          "bytes": 3722
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/validate_ev_incentives_s08_source_filtered.sql",
+          "git_blob": "9c8611b1fadb55c6cbf447c144e80e24ff6e4e23",
+          "bytes": 3981
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "32544688da039f74d362f3dc9213d4d0fc91960a",
+          "bytes": 4482
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST.csv",
+          "git_blob": "e7465e66be4ea63e32bcd7b02e0133bb5a04c120",
+          "bytes": 252
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T145812Z.csv",
+          "git_blob": "794de31955f7107c7d73b186edf8add28951db43",
+          "bytes": 27096
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T151023Z.csv",
+          "git_blob": "45ec362a748f13611a8627dddc3678bf538a7613",
+          "bytes": 1168
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T152746Z.csv",
+          "git_blob": "88755f2497502487949a0d09a12303a8867d3f43",
+          "bytes": 9095
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T153545Z.csv",
+          "git_blob": "620d66c38301dd1e90652c3d8d1e3a571e7cbf6e",
+          "bytes": 2550
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv",
+          "git_blob": "d572a83d4c9828b94bfb6dd7c2dc9b5bf5e31bd7",
+          "bytes": 4014
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv",
+          "git_blob": "e9e645244f13d79a2b713890bc7ce329471a09da",
+          "bytes": 14069
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_amendment_scan.csv",
+          "git_blob": "be18a98705c5dfbcee0a2445ea95c7b5b28dc0f2",
+          "bytes": 6237,
+          "expected_sha256": "28c8b640b5164bbf418c5ca302d17896a56f86a5a2361aa0c248ae10754db6b8",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "57fb136749a494bba78d8e8c8528ed3d3b3e54e9",
+          "bytes": 4788,
+          "expected_sha256": "dfae827948a1c062b82965241dbfdbe7717b1d8e47d0bc2778e51625fe2c86e3",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_events.csv",
+          "git_blob": "957b7843b8aa71989a769dd7cdc83c778752f58b",
+          "bytes": 2435,
+          "expected_sha256": "bde8fdffbfa08f797407e9f8a164d61ffa8b501f75dca0bdc3013e1a1acc8839",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_funding.csv",
+          "git_blob": "bda16bd7481ade8d031a401e4de5a35f95e302fe",
+          "bytes": 2358,
+          "expected_sha256": "1d96f48f19dd5b911e24832d18488ce1843abf66f0fb4f874afee42afa34bcae",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_grant_terms.csv",
+          "git_blob": "03e456fd955ffb300d3588e1db0d3ed1477271f0",
+          "bytes": 7924,
+          "expected_sha256": "b58e91acbaab52f9a670dd387354e3b062a06542ab6ceee92b618bb1efa72e04",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_program.csv",
+          "git_blob": "2b6cd1d4c4664586fb788e7bf5d0168dfc0f972c",
+          "bytes": 369,
+          "expected_sha256": "b08d5c48acddc58493854cc71cdafd5a9bd2ae9a955aef477689cfd7035f7425",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_recertified_rows.csv",
+          "git_blob": "3d7cb5a843f1d7e3b1aae8cf611aa6be9a2971fc",
+          "bytes": 1314,
+          "expected_sha256": "8fa235c0b183c2dfa69f10c0a3dd872591bac6917b3449bff3f0ceb6438e61dd",
+          "role": "CERTIFIED_SELECTION"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_certified_rows.csv",
+          "git_blob": "01229a1f5c9c6b5dbf5e30867318e20fef376cff",
+          "bytes": 3572,
+          "expected_sha256": "ed28e9f1ed32891f551f03dbc9ae44c13f5b2a06db15f0e108d815f62dbfc9bd",
+          "role": "CERTIFIED_SELECTION"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_funding.csv",
+          "git_blob": "c61ec2dd9b1a62371c9c4eb2eea8cb86cb39d541",
+          "bytes": 21236,
+          "expected_sha256": "2adce9beae7d8ccb61149190f8333c17ba3978ddff7288a5611a53b7b3c75f98",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_grant_terms.csv",
+          "git_blob": "c9b4be2935e84a2a56a61888a957e013a1290602",
+          "bytes": 49524,
+          "expected_sha256": "816e9a59f070a34d78e1db753739d0a9a4a36a1bd8d0edd498e457484802e9fe",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_normative_events.csv",
+          "git_blob": "6d3bba699fa1fc9d1bb0ea32aba5e00a3bb46fb5",
+          "bytes": 13116,
+          "expected_sha256": "44d1453bf4eafe6f8f5698d45c3598dca32c7fa2664eb424582f6b94562b6f0d",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_program_snapshot.csv",
+          "git_blob": "6734eda36b5a7b369c7b6268266bae9180574b54",
+          "bytes": 268,
+          "expected_sha256": "3e4aca770b19f2ebf9cf44d1bedf2e36906f7d72b0be1a424b77262d9ab2e294",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_program_snapshot.csv",
+          "git_blob": "6734eda36b5a7b369c7b6268266bae9180574b54",
+          "bytes": 268,
+          "certified_sha256": "3e4aca770b19f2ebf9cf44d1bedf2e36906f7d72b0be1a424b77262d9ab2e294",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_normative_events.csv",
+          "git_blob": "6d3bba699fa1fc9d1bb0ea32aba5e00a3bb46fb5",
+          "bytes": 13116,
+          "certified_sha256": "44d1453bf4eafe6f8f5698d45c3598dca32c7fa2664eb424582f6b94562b6f0d",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_grant_terms.csv",
+          "git_blob": "c9b4be2935e84a2a56a61888a957e013a1290602",
+          "bytes": 49524,
+          "certified_sha256": "816e9a59f070a34d78e1db753739d0a9a4a36a1bd8d0edd498e457484802e9fe",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_funding.csv",
+          "git_blob": "c61ec2dd9b1a62371c9c4eb2eea8cb86cb39d541",
+          "bytes": 21236,
+          "certified_sha256": "2adce9beae7d8ccb61149190f8333c17ba3978ddff7288a5611a53b7b3c75f98",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/processed/ev_incentives_certified_rows.csv",
+          "git_blob": "01229a1f5c9c6b5dbf5e30867318e20fef376cff",
+          "bytes": 3572,
+          "certified_sha256": "ed28e9f1ed32891f551f03dbc9ae44c13f5b2a06db15f0e108d815f62dbfc9bd",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/load_ev_incentives_sqlserver.sql",
+          "git_blob": "db8918ccc399676a71e89b62e0dd4df533782b3f",
+          "bytes": 125027,
+          "certified_sha256": "418951adafed63e4e2af1cbcda81d907f78c359addb5c2ae38c6892bfab3ccbc",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/validate_ev_incentives_s08.sql",
+          "git_blob": "b7ede52d7e9adef4a65b394575440d16ba785cd6",
+          "bytes": 3722,
+          "certified_sha256": "64e4062766f22c1167e9e4c44258b470d2dedafef49fc99b42d194ee5eb8fa9b",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/normalize_ev_incentives.py",
+          "git_blob": "752bdad12514ec04f9a7317fe920d020753368b9",
+          "bytes": 27621,
+          "certified_sha256": "23c8103d35d66d4eff95bfd5ac1009e300b7cf28475b7798d49c2b902039596c",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/amendments_ev_incentives.py",
+          "git_blob": "425a3e7c57d4338072394a0e0cb777056a0f4aa1",
+          "bytes": 12908,
+          "certified_sha256": "76daf0fef17a2128b906bae9db7bc6d104844d3d94a31afcb81d57ccf1433d91",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/test_ev_incentives.py",
+          "git_blob": "7faa01532e8480cf4203137d62c9022a90039b7b",
+          "bytes": 14676,
+          "certified_sha256": "f07fa4a805c7fce06a096c6bd0b2a7f75c69c013c7958f907875c3100bea5f08",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST.csv",
+          "git_blob": "e7465e66be4ea63e32bcd7b02e0133bb5a04c120",
+          "bytes": 252,
+          "certified_sha256": "c2b3430f6248513da803d1008228acdf399fe26f8427396fce9207d3b3ccbebc",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T145812Z.csv",
+          "git_blob": "794de31955f7107c7d73b186edf8add28951db43",
+          "bytes": 27096,
+          "certified_sha256": "8b3f79a4b27a3649e4e851967e84da798c7bc9212e303553e1537d7c5f9ba45a",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T151023Z.csv",
+          "git_blob": "45ec362a748f13611a8627dddc3678bf538a7613",
+          "bytes": 1168,
+          "certified_sha256": "e01d635d4eff1f3948d454f97e207b2fa811adb320d7b33f6266e432aecb5430",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T152746Z.csv",
+          "git_blob": "88755f2497502487949a0d09a12303a8867d3f43",
+          "bytes": 9095,
+          "certified_sha256": "b9345ac01dbbc44626559fbb6ce3397576f3225718a51157f03f7b9143b06fc0",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T153545Z.csv",
+          "git_blob": "620d66c38301dd1e90652c3d8d1e3a571e7cbf6e",
+          "bytes": 2550,
+          "certified_sha256": "7679b22ecc7e94f368312882ddf24a95d8222220f90346087b7e7e3fc38fc1f6",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "908146ba8b01007e7b90dcbc15dcb6c05f33012e",
+          "bytes": 5705,
+          "certified_sha256": "c9ed4784769990fc3a73e50a0437045b33f98070d4ce9d3a03769594a51ec8e8",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/build_gap_recovery.py",
+          "git_blob": "cc6be2a2b648cf8c6f36eafb4140e54dda901a80",
+          "bytes": 18018,
+          "certified_sha256": "9eff9b98151eac5fa1de8eaf5d9a307d1fc75dea0fbc9b4b8266dd2d7897eec1",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/test_gap_recovery.py",
+          "git_blob": "5e541f80ab2dc79c5ee3fbadb6da37ea6917c04b",
+          "bytes": 15305,
+          "certified_sha256": "607d4a594fc7106cd331fb7dd4bb1c3b173171b9d5fd6b6d776291ae35a2504f",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "8f80a36bdfc6d36c4145a311917f9c33ccf31d25",
+          "bytes": 26859,
+          "certified_sha256": "30559b905d2534d88a95c2469d959dafd88ee3ecde6d5ec0898308cb4400650c",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "32544688da039f74d362f3dc9213d4d0fc91960a",
+          "bytes": 4482,
+          "certified_sha256": "ea2b6f811ea490cf295522d8ef2f138921a9ce25954592771ccd67e6157f65c0",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/validate_ev_incentives_s08_source_filtered.sql",
+          "git_blob": "9c8611b1fadb55c6cbf447c144e80e24ff6e4e23",
+          "bytes": 3981,
+          "certified_sha256": "5f2fc6dbc36257d8529c277a1a9164f2ca791d3e15675dd6995d259e0376de67",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "0414d1c87cf7603141dd1e3a71069912ea37247e",
+          "bytes": 3523,
+          "certified_sha256": "e05be6b1e5662408c86c905547f8d13ea9aa13cea6e0458fc8c3d91f2957be5b",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/corrections.json",
+          "git_blob": "50436ed85fc56c20d1f6bc7ec7730d408f1579c1",
+          "bytes": 9344,
+          "certified_sha256": "a72073a904e29e1d0a9d3aa8061ae9b1be17a152923e1e7d0d7cb58718f0a250",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_program.csv",
+          "git_blob": "2b6cd1d4c4664586fb788e7bf5d0168dfc0f972c",
+          "bytes": 369,
+          "certified_sha256": "b08d5c48acddc58493854cc71cdafd5a9bd2ae9a955aef477689cfd7035f7425",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_events.csv",
+          "git_blob": "957b7843b8aa71989a769dd7cdc83c778752f58b",
+          "bytes": 2435,
+          "certified_sha256": "bde8fdffbfa08f797407e9f8a164d61ffa8b501f75dca0bdc3013e1a1acc8839",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_grant_terms.csv",
+          "git_blob": "03e456fd955ffb300d3588e1db0d3ed1477271f0",
+          "bytes": 7924,
+          "certified_sha256": "b58e91acbaab52f9a670dd387354e3b062a06542ab6ceee92b618bb1efa72e04",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_funding.csv",
+          "git_blob": "bda16bd7481ade8d031a401e4de5a35f95e302fe",
+          "bytes": 2358,
+          "certified_sha256": "1d96f48f19dd5b911e24832d18488ce1843abf66f0fb4f874afee42afa34bcae",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "57fb136749a494bba78d8e8c8528ed3d3b3e54e9",
+          "bytes": 4788,
+          "certified_sha256": "dfae827948a1c062b82965241dbfdbe7717b1d8e47d0bc2778e51625fe2c86e3",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_recertified_rows.csv",
+          "git_blob": "3d7cb5a843f1d7e3b1aae8cf611aa6be9a2971fc",
+          "bytes": 1314,
+          "certified_sha256": "8fa235c0b183c2dfa69f10c0a3dd872591bac6917b3449bff3f0ceb6438e61dd",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/gr_amendment_scan.csv",
+          "git_blob": "be18a98705c5dfbcee0a2445ea95c7b5b28dc0f2",
+          "bytes": 6237,
+          "certified_sha256": "28c8b640b5164bbf418c5ca302d17896a56f86a5a2361aa0c248ae10754db6b8",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/S05_GAP_RECOVERY_QA_REPORT.json",
+          "git_blob": "d45cf0444bea3ffef8820721d4b3572e1fb5398c",
+          "bytes": 56,
+          "certified_sha256": "4e68595260ce75f956b2a47e13ae7123d19d6c495807f7302a04ba6c2accfad5",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/processed/S07_S08_GAP_RECOVERY_SQL_RUN.log",
+          "git_blob": "2cf81b573888317a3bdec4ef7b880077aa7bdeeb",
+          "bytes": 5055,
+          "certified_sha256": "1485d44658a0fbcbcd6c84d65202b0947d1bba2ebe1b669668a3ae8f36047cc1",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv",
+          "git_blob": "d572a83d4c9828b94bfb6dd7c2dc9b5bf5e31bd7",
+          "bytes": 4014,
+          "certified_sha256": "a71830b23213467159cd2e20e56f3c3a23daafb88341706198013ca8c464f6e4",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-incentives/raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv",
+          "git_blob": "e9e645244f13d79a2b713890bc7ce329471a09da",
+          "bytes": 14069,
+          "certified_sha256": "10fb114accc1956e1d8a9e0b999b3ba0e964f91eab617714a9443ed8bbc21090",
+          "certificate": "01-data-collection/policies-and-incentives/ev-incentives/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "ecobonus-bookings",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md",
+          "git_blob": "24ff49a8b2e88eb38a6f9ed3ab60a54d81822086",
+          "bytes": 4558
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "5e162a031a0871ee105f023096ad640f18346187",
+          "bytes": 8037
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/load_ecobonus_bookings_sqlserver.sql",
+          "git_blob": "e14ae3bec94a3b1b68570ee1c35e4def3195eeff",
+          "bytes": 34710,
+          "expected_sha256": "eea45700e138396a1c4422d1e034c8595e7bab301db08c7a785f2a47af4bbe1a",
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "a7a8560a1f995739992b8868dda1f051634f1db6",
+          "bytes": 21422,
+          "expected_sha256": "84baedca11098e2e7355f3642b035cc1eb875b4485a2a6b3095a4d5e6e857c45",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/validate_ecobonus_bookings_s08.sql",
+          "git_blob": "b8ce66607af2592c13c9b6498492e05341705a13",
+          "bytes": 3368
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/validate_gap_recovery_s08.sql",
+          "git_blob": "1404b054aee266db0b79456ff7336fa66cf4e52f",
+          "bytes": 4609
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/raw/SNAPSHOT_MANIFEST.csv",
+          "git_blob": "6000cdad17ee6d2a4867085b2159a4e0b58ccf5f",
+          "bytes": 1091
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv",
+          "git_blob": "bf9437dd7dfedfb403a3d2098cee6fc59e0bb399",
+          "bytes": 2400
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/processed/gr_utilization_reported.csv",
+          "git_blob": "3e81ddc3aadeea80837f8128821f8412d61b1a14",
+          "bytes": 15641,
+          "expected_sha256": "45b36648420770f08d0a812d5c1de2d506103b8bb498f4f729197cea78c23115",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/processed/ecobonus_bookings_observations.csv",
+          "git_blob": "1ee0b7e56cc8a8262470d16b80d82d021c18e1c3",
+          "bytes": 24833,
+          "expected_sha256": "b89ff82bc9e186d0cd2f683197b3e52de978332b57d3259c78100ed2d5134f3f",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/processed/ecobonus_bookings_observations.csv",
+          "git_blob": "1ee0b7e56cc8a8262470d16b80d82d021c18e1c3",
+          "bytes": 24833,
+          "certified_sha256": "b89ff82bc9e186d0cd2f683197b3e52de978332b57d3259c78100ed2d5134f3f",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/raw/SNAPSHOT_MANIFEST.csv",
+          "git_blob": "6000cdad17ee6d2a4867085b2159a4e0b58ccf5f",
+          "bytes": 1091,
+          "certified_sha256": "08b39be09b3738fd348f67ee575037fe74c73c6550bd925fdb99defacf03e57f",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/normalize_ecobonus_bookings.py",
+          "git_blob": "a19ca6156434eeff9935f29eb7a39eb5473b74ee",
+          "bytes": 6611,
+          "certified_sha256": "75c71eba44281a0b611ae79f578585fc11b7a1d5c3c11b6d6413e94952e24f0a",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/test_ecobonus_bookings.py",
+          "git_blob": "0b196194a30eb26cbdae3b4a3c525da01653edc8",
+          "bytes": 4232,
+          "certified_sha256": "00e64df9c6e4718623f9c6915970d2d8036166b6c26776deaa436d7c6dafc013",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/load_ecobonus_bookings_sqlserver.sql",
+          "git_blob": "e14ae3bec94a3b1b68570ee1c35e4def3195eeff",
+          "bytes": 34710,
+          "certified_sha256": "eea45700e138396a1c4422d1e034c8595e7bab301db08c7a785f2a47af4bbe1a",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/validate_ecobonus_bookings_s08.sql",
+          "git_blob": "b8ce66607af2592c13c9b6498492e05341705a13",
+          "bytes": 3368,
+          "certified_sha256": "152d1712cf21b79d4a36e41cbd3013d01cb5841e1711f6a2e1f2235f1a28d11c",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/run_sql_validation.sh",
+          "git_blob": "f005ba431015f122ec2d226345bbfee4177482c1",
+          "bytes": 2280,
+          "certified_sha256": "e4d29daf46930f412879a9722e6a7eaf999280eab02625b4244c5a5b80b4d32d",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv",
+          "git_blob": "bf9437dd7dfedfb403a3d2098cee6fc59e0bb399",
+          "bytes": 2400,
+          "certified_sha256": "f7e1e4ca5328dd9375180da71423b67bbe93c18319c1be10fb19c96d2e00e9b1",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/processed/gr_utilization_reported.csv",
+          "git_blob": "3e81ddc3aadeea80837f8128821f8412d61b1a14",
+          "bytes": 15641,
+          "certified_sha256": "45b36648420770f08d0a812d5c1de2d506103b8bb498f4f729197cea78c23115",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "4658a99a2d7e21bb0e9a198943af04c5c13656bc",
+          "bytes": 2817,
+          "certified_sha256": "786839b8fa5e4a7a9fe0fe9ea9e209b184aa9c3730abb6832d2067be11582dc0",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/build_gap_recovery.py",
+          "git_blob": "114b2b84c182e10e676633ee8d06941b1c6c376c",
+          "bytes": 13549,
+          "certified_sha256": "ce63bfccecd459050f71688dd72dbc264a69505cc19cafb8bb1ef93f55023fd5",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/test_gap_recovery.py",
+          "git_blob": "41a1490424255afade8df0d564219088155116d3",
+          "bytes": 9922,
+          "certified_sha256": "476be450ccad1099e0827c89a9bd450194441c9822540e4ffe0962b767a22718",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "a7a8560a1f995739992b8868dda1f051634f1db6",
+          "bytes": 21422,
+          "certified_sha256": "84baedca11098e2e7355f3642b035cc1eb875b4485a2a6b3095a4d5e6e857c45",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/validate_gap_recovery_s08.sql",
+          "git_blob": "1404b054aee266db0b79456ff7336fa66cf4e52f",
+          "bytes": 4609,
+          "certified_sha256": "aa8ba8b81c2da313f09ceb85a3843d44467b29c8a985a1574df9cdc3ebbd9332",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "54818c664856e3935b76afe5332f705b23a27af2",
+          "bytes": 3318,
+          "certified_sha256": "84c955586c5123e0c1ff534e1a14aa074b7baa9fcad0026c6003acec2d84fc2c",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/processed/GR_S07_S08_SQL_RUN.log",
+          "git_blob": "c6152a4e3af76e953d14e1ab41a25ee5f3410d97",
+          "bytes": 3118,
+          "certified_sha256": "8f3c9fe30221568939143a9b17095c7ce867d59a7e8992555bf312947a1c5d5a",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/processed/GR_S07_S08_SQL_RUN_r2.log",
+          "git_blob": "ae12291e78440e891efc15b020efbdf7d32f1828",
+          "bytes": 3118,
+          "certified_sha256": "3d945beb3234cbde385fec8ff91954e6bfde89ac66c1aca7dba93a4bf7f23d4a",
+          "certificate": "01-data-collection/policies-and-incentives/ecobonus-bookings/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "environmental-regulations",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md",
+          "git_blob": "e86ff43256ea2cf9548405afc1911817bfbdea23",
+          "bytes": 7512
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "2c26492ed763d831aef1c579b3f6ba43fe287271",
+          "bytes": 8135
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/load_environmental_regulations_sqlserver.sql",
+          "git_blob": "00437675e97b5dfd987da6b88144af477fc9eef7",
+          "bytes": 667900,
+          "expected_sha256": "c8045dac3d2a3f682a93e4568e8ca8696eb725547aac5c3a5d54bfa931740ccd",
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "23cdd9f934d60051f538ec3bc850a89eab9c5ede",
+          "bytes": 336245,
+          "expected_sha256": "801cbbd2ef690ecdbc500d5c33c1771e5d4768a4d2dc1917977dd240848f6e23",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/validate_environmental_regulations_s08.sql",
+          "git_blob": "803d333c6f1d73a16f1a46a7aff19df93a37e10a",
+          "bytes": 5186
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/validate_environmental_regulations_s08_source_filtered.sql",
+          "git_blob": "4be37317af845f43e14e57ccf350ef81594c7805",
+          "bytes": 5495
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "49101653d30b560af5df409f403bec8dec3d421d",
+          "bytes": 4739
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261201T171649Z.csv",
+          "git_blob": "1171ea0eca92145d7b29f0b0d5817409e671d7c5",
+          "bytes": 27678
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261201T171929Z.csv",
+          "git_blob": "4cb1f70da08acdc108ecbda37fb848364f3a5a42",
+          "bytes": 533
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261203T161352Z.csv",
+          "git_blob": "1497db84adb8ecb6620ac2e88296ad224d00cc37",
+          "bytes": 12114
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_amendment_scan.csv",
+          "git_blob": "3d457ab7c59a2c864328ecb538b76fc85d92fdde",
+          "bytes": 12480,
+          "expected_sha256": "b477ffd798c785ed829ca1ec16210ccfb4b0fc93c5bb510dd9423a95b60f9784",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_authenticity_checks.csv",
+          "git_blob": "93e723716885487f15eb795db86c857e716f5f1b",
+          "bytes": 2306,
+          "expected_sha256": "e54a5d508e05b385f93007b61a2bb032bdfec5d1038c268a81440263b0136369",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_events.csv",
+          "git_blob": "20a5b1a33582082bdb63f314f708ccde4ebd4bdd",
+          "bytes": 6377,
+          "expected_sha256": "cef11eca58ac34ae53e01a2946eef7da840754fbe2a2e7dee3ea406884aa11ab",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_obligations.csv",
+          "git_blob": "2ca1cd55385cb2625022c3c4c50003784ab0ca74",
+          "bytes": 42817,
+          "expected_sha256": "e2704ee5e863454a6d3f64b255bedf988a3bbb55691eba24f49299aa665f56ca",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_snapshots.csv",
+          "git_blob": "4e7b2fa75a689426e6e5312de40ef996f351afd3",
+          "bytes": 3254,
+          "expected_sha256": "045c88597bb56d76098db0909de7efe933da3cfc074cf863cffed5d5b5108933",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/act_inventory.csv",
+          "git_blob": "e46d787a0b7e36c935b394719f8a166c1a27daaa",
+          "bytes": 12411,
+          "expected_sha256": "0f5885c35ca16f168940125013e08af0c01ecbc9640c63e580ea84d0d6052e61",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/environmental_regulation_certified_rows.csv",
+          "git_blob": "25188cacc642611617bc4d22f80ae18ccbf455f7",
+          "bytes": 4973,
+          "expected_sha256": "83a1e92f5784c4c375aef6856ede6d9b997f3d8f215880fffa37aea942587b80",
+          "role": "CERTIFIED_SELECTION"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/environmental_regulation_events.csv",
+          "git_blob": "d76ba720af27673576534891a15e8b865f7b7285",
+          "bytes": 17784,
+          "expected_sha256": "f616cad753de383a0d04bbaa6088e8f99415031aa48929120f495c75cd3f2026",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/environmental_regulation_obligations.csv",
+          "git_blob": "528053d70dd28fc0870bbf897ba12879b9484a3a",
+          "bytes": 73284,
+          "expected_sha256": "8943968eb083e30d2f649389485a2ba272e7027cc68ed4208a5a2669cb8567c1",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/environmental_regulation_events.csv",
+          "git_blob": "d76ba720af27673576534891a15e8b865f7b7285",
+          "bytes": 17784,
+          "certified_sha256": "f616cad753de383a0d04bbaa6088e8f99415031aa48929120f495c75cd3f2026",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/environmental_regulation_obligations.csv",
+          "git_blob": "528053d70dd28fc0870bbf897ba12879b9484a3a",
+          "bytes": 73284,
+          "certified_sha256": "8943968eb083e30d2f649389485a2ba272e7027cc68ed4208a5a2669cb8567c1",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/act_inventory.csv",
+          "git_blob": "e46d787a0b7e36c935b394719f8a166c1a27daaa",
+          "bytes": 12411,
+          "certified_sha256": "0f5885c35ca16f168940125013e08af0c01ecbc9640c63e580ea84d0d6052e61",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/environmental_regulation_certified_rows.csv",
+          "git_blob": "25188cacc642611617bc4d22f80ae18ccbf455f7",
+          "bytes": 4973,
+          "certified_sha256": "83a1e92f5784c4c375aef6856ede6d9b997f3d8f215880fffa37aea942587b80",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/corrections.json",
+          "git_blob": "0601ed5e1f5f7049a2024187ce844c1d545c5cb1",
+          "bytes": 24,
+          "certified_sha256": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/acquire_environmental_regulations.py",
+          "git_blob": "14630ef5f64a4a3719313c089a560486afd6a39d",
+          "bytes": 9068,
+          "certified_sha256": "e94654207795d31165c823244bebc7a03ba3609e71fac6f73f6cbc5ffd2b183f",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/normalize_environmental_regulations.py",
+          "git_blob": "d31ccf1461a06d3489666416ade55349edf229e8",
+          "bytes": 35976,
+          "certified_sha256": "d2007acebe6fb05c2bae1ac30ae7df572ee2efa2336a88c8bb2c3f834b1cbc72",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/test_environmental_regulations.py",
+          "git_blob": "64092d076a9104c7483c14b173c4bcfc38298663",
+          "bytes": 13976,
+          "certified_sha256": "ce67f53992890a1d086fc7b4d210f0bcaf99d165d209a10a433efada74cc951c",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/load_environmental_regulations_sqlserver.sql",
+          "git_blob": "00437675e97b5dfd987da6b88144af477fc9eef7",
+          "bytes": 667900,
+          "certified_sha256": "c8045dac3d2a3f682a93e4568e8ca8696eb725547aac5c3a5d54bfa931740ccd",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/validate_environmental_regulations_s08.sql",
+          "git_blob": "803d333c6f1d73a16f1a46a7aff19df93a37e10a",
+          "bytes": 5186,
+          "certified_sha256": "59b1b18fafd7313e81aebdebb583c84b6829a028e6f97b7a49889ef34482c114",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/run_sql_validation.sh",
+          "git_blob": "72df82dfeeedf4ddd329be62b429c8fc9e025653",
+          "bytes": 2820,
+          "certified_sha256": "9f1c1fa01e9de1e4f5ed860ce87d60ec93b753f060173c8a5ba24f10c38cdca6",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/processed/S07_S08_SQL_RUN.log",
+          "git_blob": "e8913905993762beab058cad535120ef61895f8f",
+          "bytes": 2467,
+          "certified_sha256": "a823be38db23d35b9038a8e5936cf5c572af9a88653493fa17f3337c70b387b2",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261201T171649Z.csv",
+          "git_blob": "1171ea0eca92145d7b29f0b0d5817409e671d7c5",
+          "bytes": 27678,
+          "certified_sha256": "87ae8bcf55a0e6ade501736e9ccab30d9a13e1710dda5a2cb3d4a6e554c28a1f",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261201T171929Z.csv",
+          "git_blob": "4cb1f70da08acdc108ecbda37fb848364f3a5a42",
+          "bytes": 533,
+          "certified_sha256": "949743b813b72850df333c0a1fec09eb800c9d32ee2ed87e0f284ae27e4a6ded",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/build_p01_baseline.py",
+          "git_blob": "01bda3c2471fe3f7b15fc0b41ab7ecb03a2f229e",
+          "bytes": 15238,
+          "certified_sha256": "cd87feba9f045d16cb8e0f3405ffc762acba8de1cd112543cc4e490712d60587",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/P01_BASELINE_20261203.json",
+          "git_blob": "f43df170b45691fd0e4dac6e92eff50ead12339a",
+          "bytes": 61952,
+          "certified_sha256": "27e0e6e9d671be26efe92e8f86781ea48e28fa704297d8de9d322a94c5811f80",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "3def6df2560949f4fee80a73a417a81d412bccee",
+          "bytes": 7100,
+          "certified_sha256": "48c4ad2fa561c1c767ab4c9d04471292b13a496a7ae43ba9556844c7b0431a16",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/build_gap_recovery.py",
+          "git_blob": "fb067206338feba0732b05e9ac0f69601ccacbb8",
+          "bytes": 27319,
+          "certified_sha256": "2873881933533c6b7bf626137cc1d33288bdbe9c864db4b824840542558463a9",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/test_gap_recovery.py",
+          "git_blob": "0a6a6138a5d4795cc54786fd3a41a4e776bdb365",
+          "bytes": 10568,
+          "certified_sha256": "9a5da8e3cb512893d27ba35112fe7e2bf6a53fb3683858f5827e7fb4d6aa8288",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "23cdd9f934d60051f538ec3bc850a89eab9c5ede",
+          "bytes": 336245,
+          "certified_sha256": "801cbbd2ef690ecdbc500d5c33c1771e5d4768a4d2dc1917977dd240848f6e23",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "49101653d30b560af5df409f403bec8dec3d421d",
+          "bytes": 4739,
+          "certified_sha256": "699c2f9921ee760c8bb813da59f40a59f923f6dc251ecf1fdf1547505208804d",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/validate_environmental_regulations_s08_source_filtered.sql",
+          "git_blob": "4be37317af845f43e14e57ccf350ef81594c7805",
+          "bytes": 5495,
+          "certified_sha256": "bca04c51f62e55c4d0031fe853c2b9cfdfcbfd2fcd2af519e78d467896818e90",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "4a9c93189fb214e40a062023191889e3f3784aba",
+          "bytes": 4261,
+          "certified_sha256": "0222b83642e2d7dab9d60ca610bd9eaea3ff96801aad64ba82572c5264937f32",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_events.csv",
+          "git_blob": "20a5b1a33582082bdb63f314f708ccde4ebd4bdd",
+          "bytes": 6377,
+          "certified_sha256": "cef11eca58ac34ae53e01a2946eef7da840754fbe2a2e7dee3ea406884aa11ab",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_obligations.csv",
+          "git_blob": "2ca1cd55385cb2625022c3c4c50003784ab0ca74",
+          "bytes": 42817,
+          "certified_sha256": "e2704ee5e863454a6d3f64b255bedf988a3bbb55691eba24f49299aa665f56ca",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_snapshots.csv",
+          "git_blob": "4e7b2fa75a689426e6e5312de40ef996f351afd3",
+          "bytes": 3254,
+          "certified_sha256": "045c88597bb56d76098db0909de7efe933da3cfc074cf863cffed5d5b5108933",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_amendment_scan.csv",
+          "git_blob": "3d457ab7c59a2c864328ecb538b76fc85d92fdde",
+          "bytes": 12480,
+          "certified_sha256": "b477ffd798c785ed829ca1ec16210ccfb4b0fc93c5bb510dd9423a95b60f9784",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/gr_authenticity_checks.csv",
+          "git_blob": "93e723716885487f15eb795db86c857e716f5f1b",
+          "bytes": 2306,
+          "certified_sha256": "e54a5d508e05b385f93007b61a2bb032bdfec5d1038c268a81440263b0136369",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/S05_GAP_RECOVERY_QA_REPORT.json",
+          "git_blob": "9c40f6c55c698d65b10b358d6c25d0a212426065",
+          "bytes": 1200,
+          "certified_sha256": "6cf58b337530ba3da765c66ebe05c235473c80f9b0883c4eb75fbf09b52d4e28",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/processed/P06_SQL_RUN.log",
+          "git_blob": "17bd8ee5ac7c1f2be492b892ab33d1e321f99cd7",
+          "bytes": 6099,
+          "certified_sha256": "69353cbb9463d5f3c6e4233993c3ef05c6612db06c6d6b717a8f66075843320f",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/SNAPSHOT_MANIFEST_20261203T161352Z.csv",
+          "git_blob": "1497db84adb8ecb6620ac2e88296ad224d00cc37",
+          "bytes": 12114,
+          "certified_sha256": "0cf5784a56fb01c41cd0838bad19a413f6e5f9d351a5a07bfb53dd7af0f94527",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/environmental-regulations/raw/ACQUISITION_ATTEMPTS_20261203T161352Z.csv",
+          "git_blob": "248ee27a33b0c37e1df868136a7ee5fd25baabce",
+          "bytes": 10572,
+          "certified_sha256": "bf22f8b31aa454aa44f84a89eab66e84459a59432fe45dd602ad8f8a3fc64e95",
+          "certificate": "01-data-collection/policies-and-incentives/environmental-regulations/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "local-emission-zones",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md",
+          "git_blob": "ab9e040e383c320ce6b3bcc576ad485545ae9746",
+          "bytes": 7620
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "1aca163bf160ca3b56940a21d419be457c3aed9a",
+          "bytes": 7590
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/load_local_emission_zones_sqlserver.sql",
+          "git_blob": "257944f97579f096036fd4214119b49e33dd9726",
+          "bytes": 226457,
+          "expected_sha256": "308b35ac08ed65669351b0236a012f6800f8611aacce7b825043b8b02d86bf77",
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "53607d8bcfe42974d463bfce1a78d4476e6e0028",
+          "bytes": 34169,
+          "expected_sha256": "edf7c35e9b9ac448130327642a7e75349abb919870e1f5c1f4219269232cb9ef",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/validate_local_emission_zones_s08.sql",
+          "git_blob": "bcbefe91284a6f98e80da294a9c61e26c32b4b5c",
+          "bytes": 5952
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "c4cf2b06b6c1886e5d15711d9ea681047558eaea",
+          "bytes": 6607
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/raw/SNAPSHOT_MANIFEST_20261203T161508Z.csv",
+          "git_blob": "b0abe145c70be864c54a47ac99b497f732e56c62",
+          "bytes": 2625
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/raw/SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+          "git_blob": "633d09f4119296314b32fc56d99fb4ca897fa10d",
+          "bytes": 31954
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/raw/SNAPSHOT_MANIFEST_20261201T171201Z.csv",
+          "git_blob": "021262bd6da6641aaa67041b1f3f93a1e37bccc2",
+          "bytes": 415
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/processed/gr_access_restriction_conditions.csv",
+          "git_blob": "8ee0e7ff92f3dbe17a3a16dc865e723872f19cb6",
+          "bytes": 10709,
+          "expected_sha256": "2f9a8a12e13aaaf4fddd86eb68bfe22637b6475b070c2564143975871419b790",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/processed/gr_access_restrictions.csv",
+          "git_blob": "914cdde36a36ed3dfca4821838ebd8cdeec94a35",
+          "bytes": 13945,
+          "expected_sha256": "133182b27f1911c50a67d753866fd39a36638c70d6dc5d0495a5a6ea61ed220f",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/access_restriction_conditions.csv",
+          "git_blob": "42d8022fc9dfe30c39484c3b0b95162eaf237415",
+          "bytes": 39381,
+          "expected_sha256": "582a765e5a509b39faf432fe8a9a5c84085a000a9ff39932f12311fe3dff10ae",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/access_restriction_zone_municipalities.csv",
+          "git_blob": "116b73b225327a7174d839010c08cff0becd0c7e",
+          "bytes": 108955,
+          "expected_sha256": "74d498e0e40cbe0b818bc698ad45e8b2d179b7470baeadd0132b9359fa57085f",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/access_restrictions.csv",
+          "git_blob": "b585af2594e55be939e348975c73dfa78c276eea",
+          "bytes": 39977,
+          "expected_sha256": "158e44c5c3ba27899782acd93d305d9f613f7c2bd2a096bfd90dc8d1b49d1cda",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/access_restrictions.csv",
+          "git_blob": "b585af2594e55be939e348975c73dfa78c276eea",
+          "bytes": 39977,
+          "certified_sha256": "158e44c5c3ba27899782acd93d305d9f613f7c2bd2a096bfd90dc8d1b49d1cda",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/access_restriction_conditions.csv",
+          "git_blob": "42d8022fc9dfe30c39484c3b0b95162eaf237415",
+          "bytes": 39381,
+          "certified_sha256": "582a765e5a509b39faf432fe8a9a5c84085a000a9ff39932f12311fe3dff10ae",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/access_restriction_zone_municipalities.csv",
+          "git_blob": "116b73b225327a7174d839010c08cff0becd0c7e",
+          "bytes": 108955,
+          "certified_sha256": "74d498e0e40cbe0b818bc698ad45e8b2d179b7470baeadd0132b9359fa57085f",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/corrections.json",
+          "git_blob": "aa201b5f050f30d4a517b107c18d80e3de382922",
+          "bytes": 88,
+          "certified_sha256": "81dfee7a6c4377cc134b83d004d70499d244c65093e58f05f1c0814eb4f9a03f",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/acquire_local_emission_zones.py",
+          "git_blob": "ecc5684895ae47024ba3feeb1c3b407e7736e5f5",
+          "bytes": 4867,
+          "certified_sha256": "dc9ccf1dc5f9cf7c3979ed818b0652fcd1559f68bf5240cf92e354072f8cee43",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/normalize_local_emission_zones.py",
+          "git_blob": "988eb0215e0f1f101687f806a9506631168efcb6",
+          "bytes": 22142,
+          "certified_sha256": "5e5a7534e8fa55a090f1cd2d0eb37dee9c7a2bbbe07626aea9ea78c59947264b",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/test_local_emission_zones.py",
+          "git_blob": "0a0f276dc0cf5e4a1e26fb576cdc75f4b4ef74d0",
+          "bytes": 7777,
+          "certified_sha256": "1d5a65ecb30925fa5a8c95aeb9c6eadbc4d3118d8ab9fe92b817aba3a7cfc3df",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/load_local_emission_zones_sqlserver.sql",
+          "git_blob": "257944f97579f096036fd4214119b49e33dd9726",
+          "bytes": 226457,
+          "certified_sha256": "308b35ac08ed65669351b0236a012f6800f8611aacce7b825043b8b02d86bf77",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/validate_local_emission_zones_s08.sql",
+          "git_blob": "bcbefe91284a6f98e80da294a9c61e26c32b4b5c",
+          "bytes": 5952,
+          "certified_sha256": "7288490b39405cf07993cd504971fceb15886f5ad6be1cab1c9a4f6d636024f1",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/run_sql_validation.sh",
+          "git_blob": "f1e4c583640a536015896cd1153f56ba4d771e95",
+          "bytes": 3358,
+          "certified_sha256": "6995fd5b8bab5af9260897d8f09b174171817885a29aff586dac41f6249f2fae",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/processed/S07_S08_SQL_RUN.log",
+          "git_blob": "c8a9486138b21522796f2384603e2addac537794",
+          "bytes": 3409,
+          "certified_sha256": "dab0049b2e43819df709048fa9e6d5b229f9c75a73fb0a138fbb9b16b6a0fd5b",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/raw/SNAPSHOT_MANIFEST_20261201T170940Z.csv",
+          "git_blob": "633d09f4119296314b32fc56d99fb4ca897fa10d",
+          "bytes": 31954,
+          "certified_sha256": "bcd3485ba224b28ee3cbe9cbc6a8d38c254838f7c07b79be59b00d72090614b2",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/raw/SNAPSHOT_MANIFEST_20261201T171201Z.csv",
+          "git_blob": "021262bd6da6641aaa67041b1f3f93a1e37bccc2",
+          "bytes": 415,
+          "certified_sha256": "466ece7c4321d6078490b3d981e061eaf5500ba53c451f2f2a129dfb97a7100f",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/raw/SNAPSHOT_MANIFEST_20261203T161508Z.csv",
+          "git_blob": "b0abe145c70be864c54a47ac99b497f732e56c62",
+          "bytes": 2625,
+          "certified_sha256": "6c9a861538d2f2def6e8dc54bb5f433906ad532ff0f196f481ce0b71cdad6684",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/processed/gr_access_restrictions.csv",
+          "git_blob": "914cdde36a36ed3dfca4821838ebd8cdeec94a35",
+          "bytes": 13945,
+          "certified_sha256": "133182b27f1911c50a67d753866fd39a36638c70d6dc5d0495a5a6ea61ed220f",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/processed/gr_access_restriction_conditions.csv",
+          "git_blob": "8ee0e7ff92f3dbe17a3a16dc865e723872f19cb6",
+          "bytes": 10709,
+          "certified_sha256": "2f9a8a12e13aaaf4fddd86eb68bfe22637b6475b070c2564143975871419b790",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/processed/GR_S05_QA_REPORT.json",
+          "git_blob": "84c7d6cf0c73df39c81e1a1a12fddba45c5961cc",
+          "bytes": 354,
+          "certified_sha256": "e091d665e6f4b3cd3dd65cfcdd36d6793c4974d7422f13eb4b268ef5765cc3c0",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/processed/P06_SQL_RUN.log",
+          "git_blob": "2ec4de8d78b8b4ea402bdbbb556e2d5dabfcab88",
+          "bytes": 5753,
+          "certified_sha256": "fcfb50b3633a61ae5df04399db2835fb052f25cac66ce770f578f2157d8d8259",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/P01_BASELINE_20261203_r2.json",
+          "git_blob": "e4cccecfef71aa676bac4c1f1a401f2618ccec81",
+          "bytes": 56210,
+          "certified_sha256": "9d8042f0e6a358454d06ab4114aa14b1bd0b4e9bbd54ef6ccd3c6c6dec46444f",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/build_p01_baseline.py",
+          "git_blob": "0eb1679e672cbef3e7b0a407c72f2703d87808a9",
+          "bytes": 14321,
+          "certified_sha256": "9a68ce8e070bf54b3356efcbb34f7205150c1fb153aa2e686058b230bc11eece",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "beb7c4eff1564fef36d3781a4bab629aa527b52e",
+          "bytes": 4435,
+          "certified_sha256": "81ec711b504be4b57e580a6ea572f55f51e814945b1268e87cc5fc05ab0b56be",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/build_gap_recovery.py",
+          "git_blob": "aec32d31a7d13378c6257cc5b7b1711757eeb71f",
+          "bytes": 8256,
+          "certified_sha256": "f269ba0396ee6f940496af43f30ba9b4a13ad264907228da1a2b198cc14a08e6",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/test_gap_recovery.py",
+          "git_blob": "39bd7be1c9357b48c6be3ab19ede4241bd9bea4c",
+          "bytes": 8493,
+          "certified_sha256": "2526e9bd1233ae79de5fb80797b6278f4a74c3ec01fbb0ef391da770653bd611",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "53607d8bcfe42974d463bfce1a78d4476e6e0028",
+          "bytes": 34169,
+          "certified_sha256": "edf7c35e9b9ac448130327642a7e75349abb919870e1f5c1f4219269232cb9ef",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "c4cf2b06b6c1886e5d15711d9ea681047558eaea",
+          "bytes": 6607,
+          "certified_sha256": "580c6f6759b760f6efb3f9dd1826a6b91129ddd8382fcd0b87264de4717d0f50",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "6741c957c294c1899905d0002bba0cf417fa708f",
+          "bytes": 3324,
+          "certified_sha256": "4d85d9ba5fa1abd25d5395d92cf7f32ab10cfc0ec08db6fcc1846af3f53d1e93",
+          "certificate": "01-data-collection/policies-and-incentives/local-emission-zones/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "ev-tax-benefits",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/CERTIFICATION.md",
+          "git_blob": "54059448917553908d2c6fc438930277c54c0227",
+          "bytes": 6906
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "3c4d9b38fe0524c2b040c14fbb19e50ffd621eb8",
+          "bytes": 7685
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/load_ev_tax_benefits_sqlserver.sql",
+          "git_blob": "50464f6ffc98f4285d2698bcddfce56af40c3b0b",
+          "bytes": 52591,
+          "expected_sha256": null,
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "8c82ff23ec5050e0c0f91121358e0b7344fba35f",
+          "bytes": 13517,
+          "expected_sha256": "1fde4efee059b5014c21a1c33307af934177167565c161fd8c9f806df0f4c1d7",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/validate_ev_tax_benefits_s08.sql",
+          "git_blob": "d4419016db1bb6b5e8789fbee365b8ab89635174",
+          "bytes": 6550
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "686535d45f461d1537b5ceb4bddfa6f18fa01d96",
+          "bytes": 5455
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/raw/SNAPSHOT_MANIFEST_20261203T161641Z.csv",
+          "git_blob": "da284401ffa7b916d1a054e8b7e5dca208e99d44",
+          "bytes": 4675
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/raw/SNAPSHOT_MANIFEST_20261202T142812Z.csv",
+          "git_blob": "dfffb5f83ab01e1780921ad4f5c30b6423a46493",
+          "bytes": 12880
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/raw/SNAPSHOT_MANIFEST_20261202T151342Z.csv",
+          "git_blob": "41f36d4e57ef7d71d178dca41b519c8aec90588b",
+          "bytes": 12032
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "ce5215dc1a53460f6162f719b91b7ed7712e568f",
+          "bytes": 3288,
+          "expected_sha256": "14217508159820d3098894b4c069fb5b605d723e1f887ba75a07d1bc391cc0a3",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_policy_benefits.csv",
+          "git_blob": "a79c0f612ddea8ee9af4676eb01cae3536dfa7b9",
+          "bytes": 3467,
+          "expected_sha256": "e47a9a4a0a917207b47ca69c0bb6d867baab2d575a73ca6246f20b23afc10f45",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_policy_events.csv",
+          "git_blob": "841836476dc297d6bcd0a574b4c316bcf991db2b",
+          "bytes": 1267,
+          "expected_sha256": "1b190d5bc42d4303031509d9a06ab0bc8488c1f8f0dc51f9288a31b436862b8a",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/processed/policy_benefits.csv",
+          "git_blob": "eb269f0dcfd5e0b0d59a85c2bb19868e6233a798",
+          "bytes": 27176,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/processed/policy_events.csv",
+          "git_blob": "3e6a60f81f2e5bfae7343c7c014676d701990465",
+          "bytes": 5919,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "7f507bf5eccbb77f2fc14d61af284e1bb8feb033",
+          "bytes": 5303,
+          "certified_sha256": "69ecc1e5403d4f65a7499e49d4678f781f51b7439536898e9dab1dedd3620054",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/build_p01_baseline.py",
+          "git_blob": "465a284dc8abe9b2b67c807e419cbed58ecd6b7d",
+          "bytes": 14062,
+          "certified_sha256": "61b17d40eb053e3a9fbdae3d14cda8cb94467fc0adabcd3be6f013f6ca970431",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/build_gap_recovery.py",
+          "git_blob": "a3e1caebd1723f2a257868c594b83c4ee4cb0a38",
+          "bytes": 12787,
+          "certified_sha256": "61efdede44849ee5c0eb09ef70273ee2ed6c122f83d7b1d44563bfcbdf6ebe8c",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/test_gap_recovery.py",
+          "git_blob": "ed5b1cfde679897b3266cf0f35fd1d73c363a46b",
+          "bytes": 7989,
+          "certified_sha256": "71704236a908b4d38add185e00db20b24ce7f3a5c998e81e68b691f922c64525",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "8c82ff23ec5050e0c0f91121358e0b7344fba35f",
+          "bytes": 13517,
+          "certified_sha256": "1fde4efee059b5014c21a1c33307af934177167565c161fd8c9f806df0f4c1d7",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "686535d45f461d1537b5ceb4bddfa6f18fa01d96",
+          "bytes": 5455,
+          "certified_sha256": "6810d314a90536686df9c28e0197925b26dfd4c24c6adcdb0813b2a33f1868c0",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "aa3eced0bd5562f89595cb137376ce14580b249a",
+          "bytes": 3520,
+          "certified_sha256": "9977d93bccd896ab73b731c526ccd821b13378a0fa644ded1458a738f2b17b8c",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/corrections.json",
+          "git_blob": "27f2635eb6166020c6dd0b5388bfae77e61e1bfb",
+          "bytes": 6195,
+          "certified_sha256": "8b5c5e7d92846a6bde88238ab09c89e21d6286d20c19eb4c0b75df816ed8b8e8",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_policy_benefits.csv",
+          "git_blob": "a79c0f612ddea8ee9af4676eb01cae3536dfa7b9",
+          "bytes": 3467,
+          "certified_sha256": "e47a9a4a0a917207b47ca69c0bb6d867baab2d575a73ca6246f20b23afc10f45",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_policy_events.csv",
+          "git_blob": "841836476dc297d6bcd0a574b4c316bcf991db2b",
+          "bytes": 1267,
+          "certified_sha256": "1b190d5bc42d4303031509d9a06ab0bc8488c1f8f0dc51f9288a31b436862b8a",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "ce5215dc1a53460f6162f719b91b7ed7712e568f",
+          "bytes": 3288,
+          "certified_sha256": "14217508159820d3098894b4c069fb5b605d723e1f887ba75a07d1bc391cc0a3",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/S05_GAP_RECOVERY_QA_REPORT.json",
+          "git_blob": "a072f16a04e1660fdd41c285afe2b6cdc253088e",
+          "bytes": 808,
+          "certified_sha256": "8da75889274ce1179698e58ac201e38e6a141e77d41ce8d31f2ace4c98824653",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/processed/P06_SQL_RUN.log",
+          "git_blob": "1ee0c7199ee9711007f60d1a28264d791f764be2",
+          "bytes": 4485,
+          "certified_sha256": "c8531d213826aca71a47d1192a67a63b2dcb497138e5994185d0f6b4513c0ecc",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/raw/SNAPSHOT_MANIFEST_20261203T161641Z.csv",
+          "git_blob": "da284401ffa7b916d1a054e8b7e5dca208e99d44",
+          "bytes": 4675,
+          "certified_sha256": "804a0c44cd4135b2501f311def2c7bed992c3d9cfe5fa244f491abef7467482c",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/P01_BASELINE_20261203.json",
+          "git_blob": "377568653289eedc4e1eab2f9aea7bfbdd38c6e3",
+          "bytes": 57421,
+          "certified_sha256": "2afbd42521d6b555caeab14a756458faab4d8b6619fbc83e7cec5809073f71db",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/P01_BASELINE_20261203_r2.json",
+          "git_blob": "bbc110782f73c9b836faebe234e55327645e517a",
+          "bytes": 59797,
+          "certified_sha256": "60ebff0157ca04019309deee6b7be4fb42cbd961dc67607d97ffe6d138b3a2ee",
+          "certificate": "01-data-collection/policies-and-incentives/ev-tax-benefits/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "eu-co2-standards",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/CERTIFICATION.md",
+          "git_blob": "1be44543169570582f58572a1231c7c40ff22d1a",
+          "bytes": 5189
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "e96316f8dab5376a5ebbf607ee013f950d9cbcb8",
+          "bytes": 7535
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/load_eu_co2_standards_sqlserver.sql",
+          "git_blob": "e48d73f42963529bcd6063c1948faadcc86a7e04",
+          "bytes": 284110,
+          "expected_sha256": null,
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "77ec6872f0599977e5018c81178aebef008b997e",
+          "bytes": 247572,
+          "expected_sha256": "87ea5c8b6c54af5b78524085f1628c474876a71600f94fc039c7379634ae1754",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/validate_eu_co2_standards_s08.sql",
+          "git_blob": "2d277f5fdc5a0aa43707718cbf46ec2d0148043c",
+          "bytes": 8209
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "ed9c530ad401cdea9ac3882da7a4ae659ffd3686",
+          "bytes": 7258
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161509Z.csv",
+          "git_blob": "73831dc30d6c6bc03eadf5c94731796d4bbf7205",
+          "bytes": 8487
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161615Z.csv",
+          "git_blob": "f35133e4724534520985d628273e4151670ef2c4",
+          "bytes": 1374
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161630Z.csv",
+          "git_blob": "b18582302a3b5e33d96716cf080d01697f44e378",
+          "bytes": 1821
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/raw/SNAPSHOT_MANIFEST_EU_20261202T150718Z.csv",
+          "git_blob": "107198224f88debd1622b0eb637df9997a22e39b",
+          "bytes": 7075
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/raw/SNAPSHOT_MANIFEST_EU_20261202T151407Z.csv",
+          "git_blob": "70fc494e06628e809cabe47d0730f0a8ec2bfeab",
+          "bytes": 1382
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/raw/SNAPSHOT_MANIFEST_EU_20261202T151445Z.csv",
+          "git_blob": "067367a1a1612384c9dfbd827fcf60a426371126",
+          "bytes": 371
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "3562acd281060d8e737efc57984af88e6ebf4457",
+          "bytes": 2800,
+          "expected_sha256": "b372edd1ae87f083eaf583ddc97fb7fa1f385c8b1898588d7ee9d9b3f14f81da",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_events.csv",
+          "git_blob": "aa04bc48aeb3fa9abfdfac1c241f3f38b76878c9",
+          "bytes": 6364,
+          "expected_sha256": "4627df6fa16896ebdc4f47c7055bed27ab56a6135244221b0ad47479f557d61c",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_fleet_targets.csv",
+          "git_blob": "40ae0c08e9f7cd34edaf1ee04eee6eec7b515210",
+          "bytes": 30576,
+          "expected_sha256": "6ed6ae15edbcad337e1d04a5c637367bf5e9b8a58c530fb8b7f9aa697dbaccac",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_manifests.csv",
+          "git_blob": "355a7c254dfd586712d0ec3d19db0616b140f3a2",
+          "bytes": 358,
+          "expected_sha256": "82de652ee791b666881e394f50c326d03ee5cc40ba5e75b92c7978c1e1cd0aec",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/processed/act_inventory.csv",
+          "git_blob": "3e1e23cd6afe43f76a14db329d6f3aba2dede8b4",
+          "bytes": 9563,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/processed/eu_co2_events.csv",
+          "git_blob": "3a4f60418c4f2900e065d15ca9cf6646acf8710a",
+          "bytes": 15630,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/processed/eu_co2_fleet_targets.csv",
+          "git_blob": "dc34d4562e540293665ee297ee14a3ac7b69fb70",
+          "bytes": 21200,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/build_p01_baseline.py",
+          "git_blob": "9d8b890307f79b84fa461541daad0d921b4df60e",
+          "bytes": 11219,
+          "certified_sha256": "7cf70304868684d29de2507f219e983f0aaee43cecac5203e7f9e59262e2f059",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/P01_BASELINE_20261203.json",
+          "git_blob": "1ac71f53256ec5791ab2a6456a8972f197a0624f",
+          "bytes": 16939,
+          "certified_sha256": "b509d97ad1e823d0f8a136849a839c60285153c7832503881d39f4f48c76e062",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/P02_SEARCH_LOG.txt",
+          "git_blob": "c385e6eea775e212fe0f2c6981f852cad361af66",
+          "bytes": 6732,
+          "certified_sha256": "75b2e957034c9aee863e6137692ed5ff651d2830329726cd5e43fb44f6deebfe",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "4c36a9f40d7caccc5675a18cd95c444894f7c7e4",
+          "bytes": 9730,
+          "certified_sha256": "373afe4c5b491dab716417fd687a2d67c53680a2148fffb9887e2d117fe90a57",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/build_gap_recovery.py",
+          "git_blob": "07acac7068ec8badb5e59cee249b9339c28e3a67",
+          "bytes": 19289,
+          "certified_sha256": "582ba53142ae53d1e7dca29816f0680a20107f77fbefe5abd45219294c5ff6a9",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/test_gap_recovery.py",
+          "git_blob": "20b0e2f3af546809a1acf51bdefcd5f869355d46",
+          "bytes": 8583,
+          "certified_sha256": "2bed20081d0701bebaec5626874b3c210d80a77b714ff2ce586d305ba81037f7",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "77ec6872f0599977e5018c81178aebef008b997e",
+          "bytes": 247572,
+          "certified_sha256": "87ea5c8b6c54af5b78524085f1628c474876a71600f94fc039c7379634ae1754",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "ed9c530ad401cdea9ac3882da7a4ae659ffd3686",
+          "bytes": 7258,
+          "certified_sha256": "c41f09884499104f7ab2dc3e32e33f05a8dc754ef83e446ce2170b1ba956774c",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "3519d80dc46759bdb99c475d13ea2fa6dc1a010b",
+          "bytes": 5183,
+          "certified_sha256": "ba1a5520d96caacd8a4f53cd09ad127859afb0b78d50fc5bf401fd58df2342ed",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/corrections.json",
+          "git_blob": "00cda7372d3722691e189b8f2abc2460d73ab516",
+          "bytes": 2517,
+          "certified_sha256": "caa422ee0cb013b26115d0c96c1d80acb44038eaa0d2793b72c5c98f1d6d7b6b",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_events.csv",
+          "git_blob": "aa04bc48aeb3fa9abfdfac1c241f3f38b76878c9",
+          "bytes": 6364,
+          "certified_sha256": "4627df6fa16896ebdc4f47c7055bed27ab56a6135244221b0ad47479f557d61c",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_fleet_targets.csv",
+          "git_blob": "40ae0c08e9f7cd34edaf1ee04eee6eec7b515210",
+          "bytes": 30576,
+          "certified_sha256": "6ed6ae15edbcad337e1d04a5c637367bf5e9b8a58c530fb8b7f9aa697dbaccac",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "3562acd281060d8e737efc57984af88e6ebf4457",
+          "bytes": 2800,
+          "certified_sha256": "b372edd1ae87f083eaf583ddc97fb7fa1f385c8b1898588d7ee9d9b3f14f81da",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/gr_manifests.csv",
+          "git_blob": "355a7c254dfd586712d0ec3d19db0616b140f3a2",
+          "bytes": 358,
+          "certified_sha256": "82de652ee791b666881e394f50c326d03ee5cc40ba5e75b92c7978c1e1cd0aec",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/S05_GAP_RECOVERY_QA_REPORT.json",
+          "git_blob": "05dc5d774770873a766d507211482b40c2122757",
+          "bytes": 720,
+          "certified_sha256": "740a531d03d5b2aa4d94f9d6435c1c4285de06cf972b8d2b6bac54dd04bea031",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/processed/P06_SQL_RUN.log",
+          "git_blob": "ebb2fcfbc35e4915b40f45c77ebd3b0f88a0db19",
+          "bytes": 8317,
+          "certified_sha256": "60c38bc71cf4781c586d63c5d92f09ab07df977a43dc57382cdd1c3fe20f86c3",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161509Z.csv",
+          "git_blob": "73831dc30d6c6bc03eadf5c94731796d4bbf7205",
+          "bytes": 8487,
+          "certified_sha256": "a47e92c43e101606d772732bdf17fe58c65e8079396cc71892db1fdc0c05c4c2",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161615Z.csv",
+          "git_blob": "f35133e4724534520985d628273e4151670ef2c4",
+          "bytes": 1374,
+          "certified_sha256": "55146ea6616594086f1801b47c2ef604d7fbb983b36aa4b4e2fb6dbc72ba8b0a",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161630Z.csv",
+          "git_blob": "b18582302a3b5e33d96716cf080d01697f44e378",
+          "bytes": 1821,
+          "certified_sha256": "b2824628a2822aeecc97595cc66c988805cc4e697ebad29b14c2134a66d9f00b",
+          "certificate": "01-data-collection/policies-and-incentives/eu-co2-standards/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "afir-charging-mandates",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md",
+          "git_blob": "795729e01abb858158c59b9b6ef93d3acbe2a3db",
+          "bytes": 7866
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "e4309224e7016639f748ed4f32bd52e7dcceddcc",
+          "bytes": 10125
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/load_afir_charging_mandates_sqlserver.sql",
+          "git_blob": "f8b9b294069949e0fdc89671eb93666cd109567f",
+          "bytes": 706234,
+          "expected_sha256": "c6886df1397bbe3a2c7f6346b5b4d3006345d6e360ec46defbe687384220441c",
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "60c4b835a7ae6c5623cc597bbf4fb3963cd64545",
+          "bytes": 39091,
+          "expected_sha256": "14a23f8dd4aa9cf8bd9b1e05418f075f222953d80fc4339b1e99237ea2e7d44f",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/validate_afir_charging_mandates_s08.sql",
+          "git_blob": "3bf099c6bf60364441838a557b4e2477f329b3e9",
+          "bytes": 8250
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/validate_afir_charging_mandates_s08_source_filtered.sql",
+          "git_blob": "c767354d63287be46d30189c6387f584e87fe309",
+          "bytes": 8497
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "3bdec2c036133b4ef1d882211a23cbe77feaf355",
+          "bytes": 6452
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161704Z.csv",
+          "git_blob": "91708fa89be4e2aefb92dfa78b61b4340e608013",
+          "bytes": 79112
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T162332Z.csv",
+          "git_blob": "95e6c97be835a4e6b10439a9c4a723a5e2027825",
+          "bytes": 787
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T162355Z.csv",
+          "git_blob": "0633713b962d13bc5e552bc490e6e16710722e7e",
+          "bytes": 1573
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_EU_20261201T224430Z.csv",
+          "git_blob": "d96c33f728ce30013f10f12ea1ed6cab5fe54a35",
+          "bytes": 6497
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_EU_20261201T225100Z.csv",
+          "git_blob": "fe4da3ae89494027a50a510b6013bfd09f9c2e28",
+          "bytes": 366
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_IT_20261201T224350Z.csv",
+          "git_blob": "f39ec9c4079ed93b5e7bcca1d202dfb3c9562492",
+          "bytes": 33073
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/raw/SNAPSHOT_MANIFEST_IT_20261201T224622Z.csv",
+          "git_blob": "e39e901babe868a7919a83c0c6cc0d6d51736647",
+          "bytes": 17638
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "03ebaa94b7d40def23b344cecf3bd264e4da9955",
+          "bytes": 806,
+          "expected_sha256": "69309a82fba53b94ed4681b54d46cdc2ff0d4c4d0ea3caa2b4793689a79692b0",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_events.csv",
+          "git_blob": "cc8a8935dcb5e8f0ac63b2cf68f8c0403364b6fa",
+          "bytes": 929,
+          "expected_sha256": "124719d76c7b9d7cf1b06596b62de9eac173cda90e29e65c20443e835781eff7",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_obligations.csv",
+          "git_blob": "25f50237b03d70ac345e0907abc81d442de68115",
+          "bytes": 5297,
+          "expected_sha256": "a92521c07e54230ff4b1f06b405af18f03df1dd50322c453a255ff2d12f99877",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_screening.csv",
+          "git_blob": "b1cc72c6f734f9154004c8fe16c3c2dd007589cc",
+          "bytes": 7166,
+          "expected_sha256": "72da594f2b52f1c6fa1d77c66d8e51bf9c005cd4eeffd92a7aecaa3a395786d8",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_snapshots.csv",
+          "git_blob": "c47c75aa8644a23ef2d708718f1256e5522bd26c",
+          "bytes": 327,
+          "expected_sha256": "514392110948083aff7b434a80617ca1ab80c26a9f746125ecc41c85d45fe008",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_update_check.csv",
+          "git_blob": "49e61ea9b3f7159795a98de4027fe7f73ce363f8",
+          "bytes": 17087,
+          "expected_sha256": "27d8953c5bc06a820e231379f935a2d5222a50ee31004c0a9f8c890f6be626cb",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/act_inventory.csv",
+          "git_blob": "5172f00a5093b267c9afd953b496c797876bac70",
+          "bytes": 8078,
+          "expected_sha256": "a5fcd89b4a0a60c27819b17991118ea0bbc929ab81e7d00db0ffffe74ff098fc",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/afir_certified_rows.csv",
+          "git_blob": "45616b6b01ee1271ff7d5a5ffc5ab3a3b310e35d",
+          "bytes": 6431,
+          "expected_sha256": "f6c7f1c1b94ac50c8b2e995f1715d4aca804e555280d322ec1a153705f24d405",
+          "role": "CERTIFIED_SELECTION"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/afir_events.csv",
+          "git_blob": "9f16f758e2a5679e72fb3314be479a83a951b88e",
+          "bytes": 10305,
+          "expected_sha256": "56b72306d6c7b2e6713517884211c9eea905ae5fd87de8b99565b6e423f143e0",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/afir_obligations.csv",
+          "git_blob": "4f3a029d5dcb97bdf858111bf5f0d79fffb2ccd3",
+          "bytes": 77550,
+          "expected_sha256": "852393cb5a2b28e65183f4cd459666b23246657ef8f82e13d4dc207e17f71667",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/afir_events.csv",
+          "git_blob": "9f16f758e2a5679e72fb3314be479a83a951b88e",
+          "bytes": 10305,
+          "certified_sha256": "56b72306d6c7b2e6713517884211c9eea905ae5fd87de8b99565b6e423f143e0",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/afir_obligations.csv",
+          "git_blob": "4f3a029d5dcb97bdf858111bf5f0d79fffb2ccd3",
+          "bytes": 77550,
+          "certified_sha256": "852393cb5a2b28e65183f4cd459666b23246657ef8f82e13d4dc207e17f71667",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/act_inventory.csv",
+          "git_blob": "5172f00a5093b267c9afd953b496c797876bac70",
+          "bytes": 8078,
+          "certified_sha256": "a5fcd89b4a0a60c27819b17991118ea0bbc929ab81e7d00db0ffffe74ff098fc",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/afir_certified_rows.csv",
+          "git_blob": "45616b6b01ee1271ff7d5a5ffc5ab3a3b310e35d",
+          "bytes": 6431,
+          "certified_sha256": "f6c7f1c1b94ac50c8b2e995f1715d4aca804e555280d322ec1a153705f24d405",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/corrections.json",
+          "git_blob": "0601ed5e1f5f7049a2024187ce844c1d545c5cb1",
+          "bytes": 24,
+          "certified_sha256": "91cbec004ce1f24e5651face3bf5fe15e48d715098aeefbb0d22191b145bb800",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/acquire_afir_charging_mandates.py",
+          "git_blob": "49781696faaf94af2415a429af14142df73f2184",
+          "bytes": 13633,
+          "certified_sha256": "c7591387c237912ecda23dd5c403a0f433dc2e2e49f74e85d332f324b854e72b",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/normalize_afir_charging_mandates.py",
+          "git_blob": "bc1047e2d8247d2f9628b69beec5de482b0e100d",
+          "bytes": 47796,
+          "certified_sha256": "f615a554cf1d45646892f2922dc341c6d747ff777a4d7707eccef779358bd0ea",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/test_afir_charging_mandates.py",
+          "git_blob": "0e866977ace2e01f689861ae8b7cda319a9ddf71",
+          "bytes": 14749,
+          "certified_sha256": "6baa3a52e26570ec00f3bf1c72c7b1a95444d79ee07e511998129383d4b1b2ef",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/load_afir_charging_mandates_sqlserver.sql",
+          "git_blob": "f8b9b294069949e0fdc89671eb93666cd109567f",
+          "bytes": 706234,
+          "certified_sha256": "c6886df1397bbe3a2c7f6346b5b4d3006345d6e360ec46defbe687384220441c",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/validate_afir_charging_mandates_s08.sql",
+          "git_blob": "3bf099c6bf60364441838a557b4e2477f329b3e9",
+          "bytes": 8250,
+          "certified_sha256": "256994e80a767e0896a1a9827d76bb1b0ee57bf7b6e755a8c89618c9fa476d8d",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/run_sql_validation.sh",
+          "git_blob": "2e00232febf86d488650c602a6e2f36b0fe3e075",
+          "bytes": 4329,
+          "certified_sha256": "230a16824d3fac3f0900444db2676d25d828754488c5c57aaa829965763ec249",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/processed/S07_S08_SQL_RUN.log",
+          "git_blob": "120c0bbc9ca4277a1e3e60e90b59e063f1592ee7",
+          "bytes": 5358,
+          "certified_sha256": "1ea7e00256412f10cb9791777622969cae5b785e863bea95e502556a70cc587a",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/CERTIFICATION.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/build_p01_baseline.py",
+          "git_blob": "3747da43066ba76611a04650fefed6ff8e4c193e",
+          "bytes": 18252,
+          "certified_sha256": "4fa82fde69f1b5d5498238275bcbfcde6575551a443e2fa12fa7914d27861225",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/P01_BASELINE_20261203.json",
+          "git_blob": "0a70fd609e15ec20366686e3883519b8ad484f39",
+          "bytes": 33436,
+          "certified_sha256": "efd6a2f08b56c2712839cd1ae388ad7f9252d9f44913af4cbfd55e41b51aee73",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/P01_BASELINE_20261203_r2.json",
+          "git_blob": "430f0726b475e003302a529d704c84f0360e5648",
+          "bytes": 33367,
+          "certified_sha256": "46db5c88730eb0606c176fe60e18c7dc20190c2cb20a06ba183355f6b4dc89bf",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/acquire_gap_recovery.py",
+          "git_blob": "36e3e3e50e46cef9f88cdfd7c392eb317a73e691",
+          "bytes": 11015,
+          "certified_sha256": "76c65636c7712dabab8af5818ea891fcc11b88265d3290848c8dba06b362c1e3",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/build_gap_recovery.py",
+          "git_blob": "9136d29995fc304016d1f4721ad0e5f7b3ff30af",
+          "bytes": 24380,
+          "certified_sha256": "12bb86a3bf655303150e4f6def3d7256fee024bcc45698bdb696719141765555",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/test_gap_recovery.py",
+          "git_blob": "acbfbb05b9ec4a5d42ce237132799ddbc965211d",
+          "bytes": 8321,
+          "certified_sha256": "f08e855b16e05f8faf6029e118c2d02eab1fe2e0d1b0faa8304650cefe62e79d",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/corrections.json",
+          "git_blob": "4e984366604d77f2287b40f4bbffe76b9c994958",
+          "bytes": 708,
+          "certified_sha256": "7524c38dd3ba8d49d21e480925fd04100fcd6331a2f8d5d5e2b149775886fa80",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "60c4b835a7ae6c5623cc597bbf4fb3963cd64545",
+          "bytes": 39091,
+          "certified_sha256": "14a23f8dd4aa9cf8bd9b1e05418f075f222953d80fc4339b1e99237ea2e7d44f",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "3bdec2c036133b4ef1d882211a23cbe77feaf355",
+          "bytes": 6452,
+          "certified_sha256": "fbb1ee3396a163e1a40409179f94fb1f3b69db1dedaf036cd88431a30f243731",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/validate_afir_charging_mandates_s08_source_filtered.sql",
+          "git_blob": "c767354d63287be46d30189c6387f584e87fe309",
+          "bytes": 8497,
+          "certified_sha256": "cdd8787660eb1ae7f7ab7161a51c2924413c2dfd67f4634096da8bb5b5b1e397",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "a0dbd89ae853dc38af8426e32987b92b60af4c6c",
+          "bytes": 4364,
+          "certified_sha256": "e981724050416fad95140944047603b4775d2c1a20e29f15f15873b5cb820dfd",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_events.csv",
+          "git_blob": "cc8a8935dcb5e8f0ac63b2cf68f8c0403364b6fa",
+          "bytes": 929,
+          "certified_sha256": "124719d76c7b9d7cf1b06596b62de9eac173cda90e29e65c20443e835781eff7",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_obligations.csv",
+          "git_blob": "25f50237b03d70ac345e0907abc81d442de68115",
+          "bytes": 5297,
+          "certified_sha256": "a92521c07e54230ff4b1f06b405af18f03df1dd50322c453a255ff2d12f99877",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_snapshots.csv",
+          "git_blob": "c47c75aa8644a23ef2d708718f1256e5522bd26c",
+          "bytes": 327,
+          "certified_sha256": "514392110948083aff7b434a80617ca1ab80c26a9f746125ecc41c85d45fe008",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_screening.csv",
+          "git_blob": "b1cc72c6f734f9154004c8fe16c3c2dd007589cc",
+          "bytes": 7166,
+          "certified_sha256": "72da594f2b52f1c6fa1d77c66d8e51bf9c005cd4eeffd92a7aecaa3a395786d8",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_update_check.csv",
+          "git_blob": "49e61ea9b3f7159795a98de4027fe7f73ce363f8",
+          "bytes": 17087,
+          "certified_sha256": "27d8953c5bc06a820e231379f935a2d5222a50ee31004c0a9f8c890f6be626cb",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "03ebaa94b7d40def23b344cecf3bd264e4da9955",
+          "bytes": 806,
+          "certified_sha256": "69309a82fba53b94ed4681b54d46cdc2ff0d4c4d0ea3caa2b4793689a79692b0",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/S05_GAP_RECOVERY_QA_REPORT.json",
+          "git_blob": "7f648075119643b073b32779cdd7a4b0eb4b31d7",
+          "bytes": 565,
+          "certified_sha256": "8d74df18798ded374ef63228ee8dbb0afd01da48ee702f1ef41247821f46b55e",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/processed/P06_SQL_RUN.log",
+          "git_blob": "c6a63cfb5de3ca113439f8fc43ab3619ea50e609",
+          "bytes": 7688,
+          "certified_sha256": "e3ad97af703506cb4b31693f8a16f535baf1b81306bb96ee64551ab808aa65fe",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T161704Z.csv",
+          "git_blob": "91708fa89be4e2aefb92dfa78b61b4340e608013",
+          "bytes": 79112,
+          "certified_sha256": "6a7b567681a8d676ef02104b6845d82d71de1b333e078b8305d2b1a486dbd893",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T162332Z.csv",
+          "git_blob": "95e6c97be835a4e6b10439a9c4a723a5e2027825",
+          "bytes": 787,
+          "certified_sha256": "9f0fecc213b4ae7c82fe81f1164d35b70aa69094061c7efe5c8eca9fde3d0d63",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/raw/SNAPSHOT_MANIFEST_GR_20261203T162355Z.csv",
+          "git_blob": "0633713b962d13bc5e552bc490e6e16710722e7e",
+          "bytes": 1573,
+          "certified_sha256": "f502a3a206e4ab3cc66b7b278a0d93401ee92f368caf16b78adfd3b2aa292ae0",
+          "certificate": "01-data-collection/policies-and-incentives/afir-charging-mandates/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    },
+    {
+      "dataset": "charging-grants",
+      "certificates": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/CERTIFICATION.md",
+          "git_blob": "0394173c7edbbaab7f9ec5623528ef2d8ba1b6ee",
+          "bytes": 6380
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md",
+          "git_blob": "c2ec15316044442be8d64959b20f25f454688c5b",
+          "bytes": 7370
+        }
+      ],
+      "sql": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/load_charging_grants_sqlserver.sql",
+          "git_blob": "af0ccd123b0d1ece5f32d4261bb32f12e932c999",
+          "bytes": 106237,
+          "expected_sha256": null,
+          "role": "BASE_SQL"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "81412c86ff48c2bfb520757fc709d88f4ce8450b",
+          "bytes": 30801,
+          "expected_sha256": "c7cdc5ef1e2dbaa291052cd039bb66ed8f111ace3ff6e1b36fbd385d0468e35b",
+          "role": "ADDITIVE_SQL"
+        }
+      ],
+      "validators": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/validate_charging_grants_s08.sql",
+          "git_blob": "f7b474bfa42a7ab6592ee181268baa5f7c72c7cb",
+          "bytes": 3698
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "622666c9547b4f52ee0311ce834b3fb2072c819e",
+          "bytes": 4087
+        }
+      ],
+      "raw_manifest_paths": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T142548Z.csv",
+          "git_blob": "cdcae62e3a8608ac567d2c1f68049ac1bfe5e29f",
+          "bytes": 41206
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T143111Z.csv",
+          "git_blob": "a02b53d8f64917cad392c4509ad1c917ea2110ca",
+          "bytes": 1634
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T143240Z.csv",
+          "git_blob": "25bdff95f7bb354b34152caa4c0abf6ab0ce067e",
+          "bytes": 303
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261202T151359Z.csv",
+          "git_blob": "a94f45cd1265cc2f79f260a5362a5f06925dd3f4",
+          "bytes": 3596
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261203T155143Z.csv",
+          "git_blob": "d95aa6b671f1e4ae65ac44a505f8db5ee228b2fd",
+          "bytes": 2313
+        }
+      ],
+      "structured_csv_inventory": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "9fb3013083f1c93a14dfdead1614c465f4fb2473",
+          "bytes": 6101,
+          "expected_sha256": "433ffec40ae9a760f086ca47f729ff07168af9d5112b384489f96751813b3b5c",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_events.csv",
+          "git_blob": "56f198bbfe71ae03d8ebf78fb55e6cb691b1cc84",
+          "bytes": 1366,
+          "expected_sha256": "ac22b08c36ecab886a234043e9c03ef93d9f9bb0d4d80a9d40fe1f656d90cd30",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_funding.csv",
+          "git_blob": "4a8bf69f920e38a6d474bc0f278974331d07fa59",
+          "bytes": 12518,
+          "expected_sha256": "7e621b1affbf1acd5e43d5cb53cb90cd453c69f3f70a2c382f0f255b6d905eba",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_programs.csv",
+          "git_blob": "14da1e49ef55d6a59e867e8ab6ee82fbcfa545dc",
+          "bytes": 410,
+          "expected_sha256": "2c45beafa82d47011ebfcd998f88a8775222c238d43d643b1990e126653413aa",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_snapshots.csv",
+          "git_blob": "4c2da386a90752b680f326e5d856ac922aa88e6a",
+          "bytes": 533,
+          "expected_sha256": "6d9a4e392e19ce619c74d5b45308927e6497608ed1dfaa176f6ad57d1498b03a",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_terms.csv",
+          "git_blob": "71f9fb6d33b9d5d698a842d780d1f41dfc79b95c",
+          "bytes": 694,
+          "expected_sha256": "035a9380f14904de53dd4b6764cbabebf4672494e439f96923963c061c2fb5e1",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_windows.csv",
+          "git_blob": "975543eed5a06dd268be414520ee0934b7256889",
+          "bytes": 513,
+          "expected_sha256": "c809773cae0b01da1b211f9e8964ed2fc1538ca9ab285ae428ef2a0c8ba2cd2c",
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/processed/charging_grants_events.csv",
+          "git_blob": "218609df9ad79b49a5189e5353ec9f4dfae39ef7",
+          "bytes": 27587,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/processed/charging_grants_funding.csv",
+          "git_blob": "f5911e9a766fe4896c9af7171beb35a1091941f9",
+          "bytes": 10717,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/processed/charging_grants_programs.csv",
+          "git_blob": "72084d61aae399f12b584d495307d6751037acad",
+          "bytes": 1204,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/processed/charging_grants_snapshots.csv",
+          "git_blob": "649f3615ad7496869c5658d60b5aa60729655702",
+          "bytes": 15493,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/processed/charging_grants_terms.csv",
+          "git_blob": "0cf4e097e8dd832aeb4c205cc025347f2c1c9114",
+          "bytes": 6670,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/processed/charging_grants_windows.csv",
+          "git_blob": "cc4c9a1de1c4b4b669c27545a581a8f10ae2da08",
+          "bytes": 4763,
+          "expected_sha256": null,
+          "role": "STRUCTURED_OR_QA_NOT_AN_EXTRA_SQL_LOAD"
+        }
+      ],
+      "certificate_fingerprint_references": [
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/build_gap_recovery.py",
+          "git_blob": "eb43b7fbee71df80be7550aec0d2054b12dcdaf0",
+          "bytes": 17626,
+          "certified_sha256": "57341c75ad367f8a114a5a3faab41249627827f0bbdbc8df8bf42df5344b3b70",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/test_gap_recovery.py",
+          "git_blob": "6cd20ff277ff0371b47bce7cc180a375c6d9928a",
+          "bytes": 6626,
+          "certified_sha256": "08dc3bf688f6260cb14647bf6b594869515ce03562fbcd104ecc0fca9ac549d3",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/load_gap_recovery_sqlserver.sql",
+          "git_blob": "81412c86ff48c2bfb520757fc709d88f4ce8450b",
+          "bytes": 30801,
+          "certified_sha256": "c7cdc5ef1e2dbaa291052cd039bb66ed8f111ace3ff6e1b36fbd385d0468e35b",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/validate_gap_recovery.sql",
+          "git_blob": "622666c9547b4f52ee0311ce834b3fb2072c819e",
+          "bytes": 4087,
+          "certified_sha256": "f9f724a28c9a4fad6c5bb81c3c1b4860e738fca440e441474a30c9e1d76cfad6",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/run_sql_validation_gap_recovery.sh",
+          "git_blob": "48a04fe6f02eeac12e5be5900d81f5a960db719a",
+          "bytes": 3552,
+          "certified_sha256": "d379f94a10348dfef5e16e1f6341f1c2b575eeb590d16dce1562dd5d8f085625",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/corrections.json",
+          "git_blob": "5858f102e784f179bc2467c27df53ee70df562e6",
+          "bytes": 18106,
+          "certified_sha256": "bb94bebb5281d133d60c907a2adb9018bdd45cfb31a7fb2ad3548aca7ce4a27c",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_programs.csv",
+          "git_blob": "14da1e49ef55d6a59e867e8ab6ee82fbcfa545dc",
+          "bytes": 410,
+          "certified_sha256": "2c45beafa82d47011ebfcd998f88a8775222c238d43d643b1990e126653413aa",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_events.csv",
+          "git_blob": "56f198bbfe71ae03d8ebf78fb55e6cb691b1cc84",
+          "bytes": 1366,
+          "certified_sha256": "ac22b08c36ecab886a234043e9c03ef93d9f9bb0d4d80a9d40fe1f656d90cd30",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_terms.csv",
+          "git_blob": "71f9fb6d33b9d5d698a842d780d1f41dfc79b95c",
+          "bytes": 694,
+          "certified_sha256": "035a9380f14904de53dd4b6764cbabebf4672494e439f96923963c061c2fb5e1",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_windows.csv",
+          "git_blob": "975543eed5a06dd268be414520ee0934b7256889",
+          "bytes": 513,
+          "certified_sha256": "c809773cae0b01da1b211f9e8964ed2fc1538ca9ab285ae428ef2a0c8ba2cd2c",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_funding.csv",
+          "git_blob": "4a8bf69f920e38a6d474bc0f278974331d07fa59",
+          "bytes": 12518,
+          "certified_sha256": "7e621b1affbf1acd5e43d5cb53cb90cd453c69f3f70a2c382f0f255b6d905eba",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_snapshots.csv",
+          "git_blob": "4c2da386a90752b680f326e5d856ac922aa88e6a",
+          "bytes": 533,
+          "certified_sha256": "6d9a4e392e19ce619c74d5b45308927e6497608ed1dfaa176f6ad57d1498b03a",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/gr_date_resolutions.csv",
+          "git_blob": "9fb3013083f1c93a14dfdead1614c465f4fb2473",
+          "bytes": 6101,
+          "certified_sha256": "433ffec40ae9a760f086ca47f729ff07168af9d5112b384489f96751813b3b5c",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/S05_GAP_RECOVERY_QA_REPORT.json",
+          "git_blob": "437be43f3d0281094fa788081986b19a78397ab2",
+          "bytes": 1928,
+          "certified_sha256": "64964b6a4f806e1eda84ff49db57f14aea369a69e9204c06c06afcd325775ed5",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/processed/P06_SQL_RUN.log",
+          "git_blob": "583130bda97c133f5ab873781100c7f28da1e7b4",
+          "bytes": 3864,
+          "certified_sha256": "4f5d783311682840a1e4e7e9fcf577ec84a77f049ff4c4f1c4198e095651ebfb",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        },
+        {
+          "path": "01-data-collection/policies-and-incentives/charging-grants/raw/SNAPSHOT_MANIFEST_20261203T155143Z.csv",
+          "git_blob": "d95aa6b671f1e4ae65ac44a505f8db5ee228b2fd",
+          "bytes": 2313,
+          "certified_sha256": "4cebb68ead93b38a2eadb4b75cf64151b071c278fca9213d8713ff6f81460dba",
+          "certificate": "01-data-collection/policies-and-incentives/charging-grants/gap-recovery/CERTIFICATION_GAP_RECOVERY.md"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Tree/blob binding of all listed artifacts, not independent full raw rehash or new SQL execution. SHA-256 values copied from certificate only where explicitly present; verify bytes before execution.",
+    "Execute embedded baseline and additive SQL after canonical migrations; do not run disposable harnesses, apply duplicate DDL, or additionally import the structured CSV representations.",
+    "Some base checks intentionally require source-filtered variants after additive load. Respect certified-row masks, known-at semantics, unapplied date corrections, repeated legal text and nonadditive funding/obligations. Review documented expected failures by exact check ID; never waive entire validator suites.",
+    "Source-specific data source registration and per-source exact counts must survive combined load; full SQL Server 2022 validation of final merged scope remains receiving-team responsibility."
+  ]
+}
