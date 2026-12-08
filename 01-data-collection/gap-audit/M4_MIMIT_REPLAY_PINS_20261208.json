@@ -1,0 +1,1803 @@
+{
+  "status": "MIMIT_94_RAW_AND_NORMALIZED_EXPECTED_PIN_RECONCILIATION_PASS",
+  "reviewed_commit": "c5c1a023298f63d2a371471816fdb1bc86eb66c6",
+  "pins": [
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-prices/manifest/github_release_assets.json",
+      "git_blob": "b76afe3acb8b4644377d6b0ec5f3dc18fb97424a"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-prices/processed/2015_2026_all_fuel_original_price_s06_qa.json",
+      "git_blob": "caee6c899ae542f15aa2c88f1d02697738b75591"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-prices/processed/2015_2026_historical_price_s09_evidence.json",
+      "git_blob": "977177ae073d41b17d8847d6b7ef5e2778ebb703"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-registry/processed/2015_2026_historical_registry_s09_evidence.json",
+      "git_blob": "530ebe19f7fd7e80e95a0ead1ebde0c07478b813"
+    },
+    {
+      "path": "01-data-collection/gap-audit/M4_HANDOFF_ROUTING_INDEX_20261208.json",
+      "git_blob": "3b2505836626e1fc6534d225a74d3e6f90b16c12"
+    },
+    {
+      "path": "01-data-collection/gap-audit/M4_RELEASE_METADATA_20261208.json",
+      "git_blob": "d0c5782381f21a21ee0502a74aa1c98139b0b2c3"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-prices/normalize_full_original_price_quarter.py",
+      "git_blob": "4e3025328095e111890dfe2bf9c14d6b749f125f"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-registry/normalize_registry_quarter.py",
+      "git_blob": "d35a85c02a4951e10d45e7e07a9eb23fde995bc1"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-prices/s05_audit_original_prices.py",
+      "git_blob": "c6ad166914c8840940be2e640ca4afec2bae6210"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-registry/profile_joint_2019q1.py",
+      "git_blob": "a7cc2ce3451d9a145bc5f0c16b770d3a2c8636ce"
+    },
+    {
+      "path": "01-data-collection/fuel-market/mimit-station-registry/s05_validate_recovery.py",
+      "git_blob": "670e7dc5fd02fa7095ddfbe2c8740967e2309ae8"
+    }
+  ],
+  "totals": {
+    "quarters": 47,
+    "raw_assets": 94,
+    "raw_bytes": 7455296144,
+    "price_canonical_rows": 385935154,
+    "registry_canonical_rows": 94609790,
+    "price_quarantine": 196,
+    "price_duplicates": 3,
+    "registry_duplicates": 855,
+    "registry_reconstructed": 30008
+  },
+  "quarters": [
+    {
+      "quarter": "2015Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2015_Q1.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776823273,
+          "bytes": 48906855,
+          "sha256": "f747b2a6a1012762cdf15e13330d1e9ecad9469e680e948ddc669fc920c780f1",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "9dcdad0fa94c880eb9f80ae6f3ea246a20f7a848d80dbcad5b231ac223a270ae",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7136798,
+        "canonical_rows": 7136798,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 88
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2015_Q1.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776820849,
+          "bytes": 89669508,
+          "sha256": "3b4416c974ad57295f25322a1f46c36e1180141152e8e716b4dada7aae6702d3",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "714ead1d29eff3fbe676cbeae4211e89ccd71c89ad155ebc784fa885cbf1f56c",
+        "original_rows": 1720783,
+        "canonical_rows": 1720343,
+        "reconstructed": 88,
+        "duplicates": 440,
+        "quarantine": 0,
+        "source_qa_sha256": "7cdfd291809656e5c2f466736d9d6735ce5128c860633605c0f1b30fda60afcb"
+      }
+    },
+    {
+      "quarter": "2015Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2015_Q2.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776827108,
+          "bytes": 44051734,
+          "sha256": "59bcd5ce3f51dd5085b309aeba93225d2bfd785fb632ddbc28a70a74d7b15c33",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "71a2d579a2361ce47b994c01fe4e4019b50992c6f3b59dbedee644512a4c0c6e",
+        "exception_ledger_sha256": "2d3f370d7c39e30fa1b1889368368367ff352b54ca78f27ae16aa0ec23166920",
+        "original_rows": 7072689,
+        "canonical_rows": 7072688,
+        "quarantine": 0,
+        "duplicates": 1,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2015_Q2.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776824585,
+          "bytes": 95477570,
+          "sha256": "d2dfd68e17ffe9841afd789636907caf78ed86ed45ddf8931aa978b9951cc4d1",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "9f1fe878a379d32eb350d9f6e47c8aa4885195ca2f8362406ca34afdd30532c8",
+        "original_rows": 1767751,
+        "canonical_rows": 1767336,
+        "reconstructed": 8,
+        "duplicates": 415,
+        "quarantine": 0,
+        "source_qa_sha256": "776f1c4e7fa86fc1e28dbb051c11d1a13fa4e210750d3d6cb3d8919d9e51b60c"
+      }
+    },
+    {
+      "quarter": "2015Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2015_Q3.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776831276,
+          "bytes": 42469247,
+          "sha256": "8324cfb3eb6260ee13a33bd0461b164f3c3c96b65ecfcf93c5db0af0bf31811d",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "3345a7bc676145b9c26b37ff10a43e564ae28a1f56b8c6c712a5df859ac4a963",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 6958643,
+        "canonical_rows": 6958643,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2015_Q3.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776828668,
+          "bytes": 95558121,
+          "sha256": "324bcad4063a5fcf293a6a416438b3c0ddea7e2294518ac390c303939009214b",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "e9b9dc9845e317e8e9f60a1a8dffa5a016f87ebf5e58a853619f55bee13fbde5",
+        "original_rows": 1738445,
+        "canonical_rows": 1738445,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2015Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2015_Q4.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776834832,
+          "bytes": 43555029,
+          "sha256": "1687a33d6f7c06aa2956e3e8277e8280a93606fe77b6ad920e15e202fc2b1e27",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "89909b898c18014cf6ecd8a740d0cb7614bb8cddf76db9f3b3205def64b1bb32",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7123101,
+        "canonical_rows": 7123101,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2015_Q4.tar.gz",
+          "tag": "mimit-archivi-2015",
+          "asset_id": 776832459,
+          "bytes": 97496697,
+          "sha256": "e352260479cbb9aa502ea869b9f439b46550a890989168cd5fa3140c984fe4b1",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "bc20479df79c58a90749d035e386dffd95bb748b97c3d18b936923b86f2f5d0b",
+        "original_rows": 1775805,
+        "canonical_rows": 1775805,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2016Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2016_Q1.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776838382,
+          "bytes": 44359310,
+          "sha256": "a496f50042765b9978c014e5c82b2496466abf38a4626d77774eca77c9302172",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "9d4a29733ac22b92e7cf75fc6dd7b6a2053435a3efd495ba92e8a35ebe7065a5",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7235404,
+        "canonical_rows": 7235404,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2016_Q1.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776835990,
+          "bytes": 98764731,
+          "sha256": "1b85eaa0f0950c990070904b1c3c4ea66a0fa16c33f7908c8461013e38f3b96e",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "958c61827048a12ae4009e4c682ed6cfd8e9ca6f57adbd7c4fc609d723fb020c",
+        "original_rows": 1800680,
+        "canonical_rows": 1800680,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2016Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2016_Q2.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776842443,
+          "bytes": 44674622,
+          "sha256": "01ce3e533fc906abe6be2c66d1d61655be19366f99e2612b63c842ee48d91ced",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "5fa2aeb498fc1ebb29848ecba0a41c2ee4c2e8e195a1258f667722ba11ed13de",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7315485,
+        "canonical_rows": 7315485,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2016_Q2.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776839686,
+          "bytes": 99618718,
+          "sha256": "cb3cbff2d4257db6019eb14b79ec5eb54fdea4c3096936bc8572db0e00a2bc34",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "08c3847c4b33865da8452e97e857a1cae4efbe5b12e8e01f7fc5106b6765d6c2",
+        "original_rows": 1818558,
+        "canonical_rows": 1818558,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2016Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2016_Q3.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776846168,
+          "bytes": 46097600,
+          "sha256": "aab1d272980d91f091be2a4609b4a2e5a19f3e633575e4ff8152048023a2f038",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "f63e443bbf39cb3b8838a735cd463121e41e057ada213ba439e287a9fab4983f",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7565019,
+        "canonical_rows": 7565019,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2016_Q3.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776843507,
+          "bytes": 102746808,
+          "sha256": "f7adb78aca8e253fbb9d735e3bcd044dffea61c6a8f043321a16d869bd3ea324",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "4562d97b881726826d1a0f325de8f27a4d4402b6f06d5163b7ba494d75c44107",
+        "original_rows": 1876653,
+        "canonical_rows": 1876653,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2016Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2016_Q4.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776850661,
+          "bytes": 45640082,
+          "sha256": "ae4e44e292946488e2c9bca22b44b50a8b1394f95e5d4237fadf892b3db30946",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "171feee382e413a68f87fae188d4aecdf80cf925ac4e9b5b3904dfbb22850bef",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7529218,
+        "canonical_rows": 7529218,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2016_Q4.tar.gz",
+          "tag": "mimit-archivi-2016",
+          "asset_id": 776847747,
+          "bytes": 102121970,
+          "sha256": "be62ca46f316e9d399418b3470b4fd870a11522c14923b032509d8dfdf7a711e",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "8dcbe464955deea9e0bb5096ecfce7755832d2976239fc54baf2377569c32bbc",
+        "original_rows": 1863246,
+        "canonical_rows": 1863246,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2017Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2017_Q1.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776854433,
+          "bytes": 45239511,
+          "sha256": "52d023cba48b076e41ac62ea8aa7603d3cb9f7632d95d4d3285883050e930e6c",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "68f2cdfbda1a1afcf3fc15280da1d4fb1005fd07bfd3aff6af8429c6002a9188",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7479407,
+        "canonical_rows": 7479407,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2017_Q1.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776851707,
+          "bytes": 100963819,
+          "sha256": "63b6edd08c7b233cc4254f781b9e42e87b11c89ee6a53dee3a9bbf730e927a42",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "d013091d3d67f2dd29ea4e7cb8d39886bbe3c4256bf47841133935856bdde3ec",
+        "original_rows": 1843560,
+        "canonical_rows": 1843560,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2017Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2017_Q2.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776858346,
+          "bytes": 46091102,
+          "sha256": "6901d3ef44a233f52d5a75877754a60778627ab41049ea877b55d19e6d246dbd",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "0fcf8e9c2b3098fb5bfe5b8233e67498f898ca83ee18c1ff47e0c42ea0458394",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7651494,
+        "canonical_rows": 7651494,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2017_Q2.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776855808,
+          "bytes": 102798081,
+          "sha256": "77fd5429cb36434bedb5b344d469cba652963a82fac9bb7e53b3af5df235015d",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "1e2f29a79abdbee10a624f58f4eb8369d4a8f6fe620ddaf73df807c82341e2b4",
+        "original_rows": 1878213,
+        "canonical_rows": 1878213,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2017Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2017_Q3.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776863563,
+          "bytes": 47240994,
+          "sha256": "ef257fa0bd03b989370efb58455e1822635d2eb72a1a28d2b320207934854f32",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "737a2ced6051976649a7d9675b9cfc630daf4788020bcc48debb4cc8c8e32b57",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7858658,
+        "canonical_rows": 7858658,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2017_Q3.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776859906,
+          "bytes": 105221008,
+          "sha256": "c5012f873d945f4b73d0d0cd19f4334e6634ce2459489dd1a2a0fbd529b70f30",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "875253aaa4f37980315ce2326798b30f07b50f082391d61e63d6591b1639f311",
+        "original_rows": 1924429,
+        "canonical_rows": 1924429,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2017Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2017_Q4.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776868368,
+          "bytes": 46038976,
+          "sha256": "3df68b0bdbf48f92efc09b68ba6f2e0214124cda170624b6fd389c550937ff83",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "630b904100daf8724c4c2206298c5ffa1197d44848fbbb74e55fb7c2f04aedc3",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7726455,
+        "canonical_rows": 7726455,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2017_Q4.tar.gz",
+          "tag": "mimit-archivi-2017",
+          "asset_id": 776864777,
+          "bytes": 103017181,
+          "sha256": "84d1e403ddf0895b48f477ddf7bffb0352c552ce3d03e1f72c5065cbc3bc91e7",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "dfaa267192c943e7618a43f62a3fb7ab974b5fc2a591afd4abf558e7f8c6744c",
+        "original_rows": 1883210,
+        "canonical_rows": 1883210,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2018Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2018_Q1.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776872449,
+          "bytes": 45278284,
+          "sha256": "81a90b0057b9661ce3f331af6e17a7f77acee35a23c70a88ba28a48ee060ed6f",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "061aaa7e2cf162e69f773f764582b6ed7a7dcd95b83d897e01a2588c699417cb",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7597240,
+        "canonical_rows": 7597240,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 89
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2018_Q1.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776869807,
+          "bytes": 100875491,
+          "sha256": "c2cd01cd978860da92d6022b013a527b968b9a502f8d799f2059867eb712b2f7",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "74c399cef2daaa575a775879b091d2442e4b930b79057577fd1e4576d0c51b41",
+        "original_rows": 1844713,
+        "canonical_rows": 1844713,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2018Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2018_Q2.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776876856,
+          "bytes": 47086793,
+          "sha256": "a67d9c98a954229db049862a3c885ded238e2e811eda530e81af1de042a7e18b",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "c9404b5376b370b1718938d4c21e595a363d7f5a670f9c5b1d645fc82b49a97e",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 7914701,
+        "canonical_rows": 7914701,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2018_Q2.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776873825,
+          "bytes": 104659009,
+          "sha256": "6477f3ecf88a56a52f84ad54320722ca0a56cd15134a01207cf71fda64e15e0d",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "fd1ec1eb53a5515d2eac2db9ba3f6d40f7157d0b65f11c1b80c8a41a066a98ad",
+        "original_rows": 1916411,
+        "canonical_rows": 1916411,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2018Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2018_Q3.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776881319,
+          "bytes": 49017052,
+          "sha256": "516e09a3bdbf51efc78c695b85243a2bb75a820331af9258c85d2f9fca281cd5",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "5a7eb6ca99352bc3944b3e5d11d2496541346a46f234482b07ae4bcd7faed2cf",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8207592,
+        "canonical_rows": 8207592,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2018_Q3.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776878362,
+          "bytes": 108014154,
+          "sha256": "fc3d6e9271aca38e843bade43f1cf12af8f63798ad6d52d4a546e024b6315797",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "5eb5b7e06bfea13b77d972dd8651a523f1fefc3a168f092b527477f71ec84f6b",
+        "original_rows": 1981726,
+        "canonical_rows": 1981726,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2018Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2018_Q4.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776885303,
+          "bytes": 50182021,
+          "sha256": "84c1b2d035370d3550b2c4a1d4d621133d95984b0e1f8b431f53edc1a3974417",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "0000d763458c20b3e10ca1295731ce6c2d3d283bd8303e67c78c0ca3fa0fd81c",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8385577,
+        "canonical_rows": 8385577,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2018_Q4.tar.gz",
+          "tag": "mimit-archivi-2018",
+          "asset_id": 776882609,
+          "bytes": 109810984,
+          "sha256": "50d23a7cec3a1daf5e1321a27686975a546b46dad91c5c76dfad0d77b6ac81a4",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "be5e01cae41b736b77e21db1a7e319891f499d77623179b9b2bf3c3ed6b6a8ea",
+        "original_rows": 2017548,
+        "canonical_rows": 2017548,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2019Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2019_Q1.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776889968,
+          "bytes": 50348615,
+          "sha256": "6bbf61c1945ffa35c963cf2bd69cdabf8546926ceca7eb301221bcd529209f55",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "2b33b3950f7653250859a3ccdf8e0f22e44392915725a8ee18fdaada6b5c0260",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8398152,
+        "canonical_rows": 8398152,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2019_Q1.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776886563,
+          "bytes": 109202772,
+          "sha256": "48b50ae74f168d8d3bdb15e981365a70948a06f415c975d70ad45b5cd612ca66",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "7ebedf512ac29f549c80cf99a8230e983c61fb32b1d5256c9e7db2af849d30ee",
+        "original_rows": 2010651,
+        "canonical_rows": 2010651,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2019Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2019_Q2.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776895108,
+          "bytes": 51856924,
+          "sha256": "601216557802e1c337f8c1b6224da94f3d3b66e3954fc47d4d6cdebcc3f0a5bc",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "0489d26d1a5fdaadade48e0dcff79060a1392b92e17d22aa58085c92578379a8",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8669653,
+        "canonical_rows": 8669653,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2019_Q2.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776891954,
+          "bytes": 111846070,
+          "sha256": "11ba97c12ccd3b2048beda060d6a90d0b1df977b6b04f93b47ff47836d03a807",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "2286df0859889bb7f1362afcff4cc6df32cbe5504b595c059436fdcf3d85904b",
+        "original_rows": 2064863,
+        "canonical_rows": 2064863,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2019Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2019_Q3.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776900410,
+          "bytes": 53340471,
+          "sha256": "f55a528ad9b3b2cb9b6f0dbda14791257b2efaf7d04146ad9fb6fb74680a6e48",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "d0d257b82fe63bdd7b4de12c643c0a133573a50e9e6c459af94451700973e96a",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8904385,
+        "canonical_rows": 8904385,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2019_Q3.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776896966,
+          "bytes": 114226085,
+          "sha256": "0d84a0e5a721e418437759a1aeedee847bfb1f6aecb686f48c8f886dfcc67b05",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "18627106def9da10dcd6807e70600d680ea915304cd82b968aa48012e3628f59",
+        "original_rows": 2113670,
+        "canonical_rows": 2113670,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2019Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2019_Q4.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776905183,
+          "bytes": 64456806,
+          "sha256": "dc698a8598a77034bc7d560e31a4555ccdc4e45c04016dc34a7762c1e300fe53",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "884702e8c4ffd1980870410d3d04b2a4ab922566e9d07e15c6a9b34360c4dd74",
+        "exception_ledger_sha256": "8cc9104bb0c285cb4fdf4a8a65028fb14344f53379e2299f45c5a14bb815ad3b",
+        "original_rows": 8815187,
+        "canonical_rows": 8815185,
+        "quarantine": 0,
+        "duplicates": 2,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2019_Q4.tar.gz",
+          "tag": "mimit-archivi-2019",
+          "asset_id": 776901806,
+          "bytes": 115030253,
+          "sha256": "7deeab380d93b718fcee2e8bb225e64f60bec50a2ba5e43af8e080efb722c606",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "2d6939392274324c3940bb1af84a895a8e2ea63c1a1344d6840ea2a85890f287",
+        "original_rows": 2127005,
+        "canonical_rows": 2127005,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2020Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2020_Q1.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776910131,
+          "bytes": 64158500,
+          "sha256": "7cd7b426a33a17138ee5ded989f27fd7952ea9bff230ab2e9d42aa506bef4dfa",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "89b6e19375b69d46433659cc09c99b770b57fef1582b1f4613b569dc5f94a7da",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8995024,
+        "canonical_rows": 8995024,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2020_Q1.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776907045,
+          "bytes": 114575368,
+          "sha256": "b89723372a081b2fd0dc36b4f4a6d6932fe4ab8ea6a16028eb0555ed06e61eea",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "937f7499e55dee565724f44b2222359368eace89f2acee7c5b5c64b4151daacb",
+        "original_rows": 2120002,
+        "canonical_rows": 2120002,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2020Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2020_Q2.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776915830,
+          "bytes": 59425726,
+          "sha256": "3c9cf70843cfa55a7862f07a6674da404cbdf4730844a3b381178de7a5f255b6",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "0429e3473d525b111c13e4c9a731bf8769528eba74f6becebeb92323126ae20e",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8932854,
+        "canonical_rows": 8932854,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2020_Q2.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776912252,
+          "bytes": 115282005,
+          "sha256": "d4e1257db1f90d096b51d787672d27e85eae39bb787dca85ac31ad76caafd9ec",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "2ef1f5fb9af06c1ae8b3e4647386bd02d5846ae0f4b584ef56dee2ff312e9b76",
+        "original_rows": 2135971,
+        "canonical_rows": 2135971,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2020Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2020_Q3.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776921583,
+          "bytes": 62549046,
+          "sha256": "eed96330558aab3cb914c8aae876c9c1f67b49615d3d2d900075c74328a6b8a9",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "bfb24aa2b976ac1efebf44ede7acb4b46d83431c06eb5e763c084cc5dccf55b0",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 9127158,
+        "canonical_rows": 9127158,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2020_Q3.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776917669,
+          "bytes": 117412899,
+          "sha256": "a6a81496c6f31e35b45430f6a5bc920b91c04aa27cd183aa8580cf077fd169e1",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "899c5c4eb4c1d6d831c135c782f51a8d815807cdcfac7c244a42770c7181b2fb",
+        "original_rows": 2178823,
+        "canonical_rows": 2178823,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2020Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2020_Q4.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776926790,
+          "bytes": 67298760,
+          "sha256": "b4233235a1561af239fc408e06bd24f67c18e1433e2d821da89d5fc67c6bdf25",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "1ef5a6ecb7f59f851a6ea56e4e45aaee61e3cd46d23ae6ba9166302afb48d3ad",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 9120825,
+        "canonical_rows": 9120825,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2020_Q4.tar.gz",
+          "tag": "mimit-archivi-2020",
+          "asset_id": 776923479,
+          "bytes": 116995675,
+          "sha256": "9a9619ba65b4ab870878f58555b53fb73b4c5d73f383e4d4af1a4a0d325197bf",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "87c056067e618676552d6f2fc779e62d1cc74807f62eea691d1514c93d40e209",
+        "original_rows": 2173728,
+        "canonical_rows": 2173728,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2021Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2021_Q1.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776932361,
+          "bytes": 60250757,
+          "sha256": "8c9c875996ec58a8d3a0dc71bccb2af84b51e0ef31f85ce2c20d27f0c25ebc49",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "d6335a587da6fc442b40d340d0b373debffa9ad6c01a2d56dd5806d5ea5dc7f0",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8496848,
+        "canonical_rows": 8496848,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 88
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2021_Q1.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776929145,
+          "bytes": 111526999,
+          "sha256": "d11ba792b4a6d472b5a73ceb464270d377caf40f0008eb946ac6c8099faae2ef",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "9efddeead335c2844370d885fbfd3563a3e87d2eb19fe5d5bd78b49850952189",
+        "original_rows": 2069385,
+        "canonical_rows": 2069385,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2021Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2021_Q2.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776936801,
+          "bytes": 52750401,
+          "sha256": "7fa2504d112cee115509346fc1d4a6730f23d1b4564487026bc5a47204b75080",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "7e01b92036df54d6405b47f2da5b7c7b74663e832df88d17bf25984e9ca4ceda",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8189891,
+        "canonical_rows": 8189891,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2021_Q2.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776933983,
+          "bytes": 105310901,
+          "sha256": "7e95d129bebdb86ebcdda8aef697a0bd006174ee02e57be06406c3d6328ef2c8",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "81ea496f64246f08bb5ac70becc6da8e34c01d5aeab1e26081f22c2b82d0a61b",
+        "original_rows": 1945647,
+        "canonical_rows": 1945647,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2021Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2021_Q3.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776941080,
+          "bytes": 61304172,
+          "sha256": "04e63aa56e9173b8ae5bb1d017a2c0511bd0e0b1a0717f389749f4a6c06a8ea7",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "c65b5dbc288130fc303796193dd653a5f28936eb0ee7841e5345f178f2876a10",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8403711,
+        "canonical_rows": 8403711,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2021_Q3.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776938015,
+          "bytes": 107660259,
+          "sha256": "96a0217a982f2660c5aefc9b4d5e56b50f4ec2a388db5238271c24e723b06f75",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "af4135a8485fdaa8dcb897d899bc165593d2b5302a6e6c82bef53426e892ed13",
+        "original_rows": 1990261,
+        "canonical_rows": 1990261,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2021Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2021_Q4.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776945753,
+          "bytes": 61292833,
+          "sha256": "72e00befad77b331ac641124aa366c66a03bf61b262d80d91aaf321813946663",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "5eae3a8a9137e8b49a46ecc2b1cb6d37956ab24f922a1e041b0d539e941b5d96",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8540083,
+        "canonical_rows": 8540083,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2021_Q4.tar.gz",
+          "tag": "mimit-archivi-2021",
+          "asset_id": 776942771,
+          "bytes": 109015473,
+          "sha256": "e2e747b0376dc24d2a6f5aafc2f69e6c81c81492692bb405f679adbce417e564",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "8f891a1348a11b4c38dcc6ddf42e59e280bba382bbff0d52d5d2664125055e08",
+        "original_rows": 2017153,
+        "canonical_rows": 2017153,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2022Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2022_Q1.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776957822,
+          "bytes": 55982193,
+          "sha256": "e49017e61a5d99f80c69c6c606c5faf84ea9c9c4ab84518396e3e0b300cfc51d",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "da10df72c0c913be97d349453d23e6f76aa7aa03df6024b6133052a90abf76de",
+        "exception_ledger_sha256": "c07450b774170d7097c55f9527a8a087305ded5804e800f632ab50d0c2a182b5",
+        "original_rows": 8241566,
+        "canonical_rows": 8241558,
+        "quarantine": 8,
+        "duplicates": 0,
+        "days": 88
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2022_Q1.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776954551,
+          "bytes": 104565969,
+          "sha256": "77675b28e79497549393250412b9aa8bc3d1bfe47ce84c6578c7b456aab49303",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "98de918eada6313c27868ac98a69ee88e2d4d38e2a210bde2c4d8bbc8a176ce6",
+        "original_rows": 1939089,
+        "canonical_rows": 1939089,
+        "reconstructed": 724,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "38dafeff31d49083e671281d7de50d07e375313c7d139911e8eb76f8fd395b5b"
+      }
+    },
+    {
+      "quarter": "2022Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2022_Q2.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776962307,
+          "bytes": 55492137,
+          "sha256": "1cb810fbd769ce0720273d4c1d9804a04b46c20b5d373c3991d054485eeaa5e3",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "d13747d8b507ccd9dfff7551a244d2e6ef5a98a17a3b3562be2a91771853ca54",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8456552,
+        "canonical_rows": 8456552,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2022_Q2.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776959430,
+          "bytes": 104886120,
+          "sha256": "f1c7f48c671d4f052a486bec310cd213dbcf347cb62cd4f9805746a7f1142911",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "1a3d7adfc80b22db08bb0a9becd8af0d63f0a8937b444278476472daea3928a1",
+        "original_rows": 1972808,
+        "canonical_rows": 1972808,
+        "reconstructed": 2527,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "7223f6928792d6014a1043aa77dea55c8ad24a7700e66bc35f64cdc2190353d7"
+      }
+    },
+    {
+      "quarter": "2022Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2022_Q3.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776966511,
+          "bytes": 51688374,
+          "sha256": "34d74762968b39e9ede7f6aef0d7ca64532c91e7abf18fc3ab154a7c8224dbb6",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "5986cc29decf4d38d8bd9339f250e1e3786b4859184984fabcc4b837ed11fbef",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8529588,
+        "canonical_rows": 8529588,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2022_Q3.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776963793,
+          "bytes": 107719851,
+          "sha256": "930e7c920792d3c71f1dba11dddf46aaa26bc0657109f5f12ed356ae3b59569f",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "e1c67fe8d2eea687d8561d8017ddeb9a1c3bd15ae674606784997fa8d03005e4",
+        "original_rows": 2013716,
+        "canonical_rows": 2013716,
+        "reconstructed": 239,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "ac1b74b14456742c376c6ea9a8e490272d088be8ce9787d234443f0a83b607c6"
+      }
+    },
+    {
+      "quarter": "2022Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2022_Q4.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776970111,
+          "bytes": 49698969,
+          "sha256": "d11a11003a3f63ae85f8794672eb12365122f34ed293cd978b7f6347425cb2c1",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "8e79441f8c1c0d569e33a9428467c5c10c0349e99f4548c0dcd06aa4149987d6",
+        "exception_ledger_sha256": "9673104a783f2f4591148a959a282a1c439c8e96e818bf9d2051acc4c6c9deb0",
+        "original_rows": 8442399,
+        "canonical_rows": 8442217,
+        "quarantine": 182,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2022_Q4.tar.gz",
+          "tag": "mimit-archivi-2022",
+          "asset_id": 776967801,
+          "bytes": 106922984,
+          "sha256": "4a9dcc403b2511315155386a9d2674285d9755e55176228e1a8791021f7e352b",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "f2948abab21b05a4b2328b8057afa828a08197382cd5f1ae5151d19370a31947",
+        "original_rows": 2031268,
+        "canonical_rows": 2031268,
+        "reconstructed": 577,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "4b83fded21556b4e8fdff227bb9aed361b40bb8a1f531e14b19e95381fbf0a24"
+      }
+    },
+    {
+      "quarter": "2023Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2023_Q1.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776974201,
+          "bytes": 48992765,
+          "sha256": "a8cace7099eb4f2edbe8bf9bc9a1dbc51009a85eeee85bcc2318bb584b3fb75b",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "30d471b76f28377398c13ae8085602afd5bc2980f1829f422967354605ed3c0a",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8347280,
+        "canonical_rows": 8347280,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2023_Q1.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776971406,
+          "bytes": 105427087,
+          "sha256": "b1aae786c3ded855fb217bfe5b75cbe38e2bb641f06bd24773a1ded3863fd3cc",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "f06be7cda273f593d84ca60f29d4b6b270949e83dedec4252cd3c096ceaefaae",
+        "original_rows": 2013651,
+        "canonical_rows": 2013651,
+        "reconstructed": 1182,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "50a1524b6d3150598a2c720c82aa9c433fe8bf793a01493bbc251d14c8fb99fd"
+      }
+    },
+    {
+      "quarter": "2023Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2023_Q2.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776978143,
+          "bytes": 49185617,
+          "sha256": "c8938f2b280c57cc903df34b7b4206329068712889d5e9235785925136093255",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "9af0cb2154c8b089030d7e61a29e1373186fafa2096d740dc1dce7759bde80b8",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8454407,
+        "canonical_rows": 8454407,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2023_Q2.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776975326,
+          "bytes": 108186044,
+          "sha256": "560b48a4cfc2c27aa6b54c5c67e96add38ba30bf4195d747422d031a62d97b65",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "3180f13d6bc786afd5bd41ac0f558703e12e1d8dc0e826aefd981650b29b7695",
+        "original_rows": 2036995,
+        "canonical_rows": 2036995,
+        "reconstructed": 1619,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "2121210fe931260b1652888b99690355f4c4209dd5933b89b4cc2592af1f288c"
+      }
+    },
+    {
+      "quarter": "2023Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2023_Q3.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776981778,
+          "bytes": 49440287,
+          "sha256": "b1b719db8d8070a1b98793a6578d8caeb29616c8edddc4a637680828df48d2b0",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "04590138f5057ca4a943640589fbe8ce4233c807b538c9c84850d4ae374ac1e6",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8577624,
+        "canonical_rows": 8577624,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2023_Q3.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776979309,
+          "bytes": 110452750,
+          "sha256": "de6893f4a4d85360ccbe55a616214593aa0270fc2adaf8de058e06ac1d2bef23",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "40897a6238324dfcd0bc4f64c175b8b8453a8b08323fde03271f30c935cf04d2",
+        "original_rows": 2079462,
+        "canonical_rows": 2079462,
+        "reconstructed": 1850,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "9a144c223b0c59ffd6562109dc0b187c44b632c8ca05619b068da3289f9aa723"
+      }
+    },
+    {
+      "quarter": "2023Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2023_Q4.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776986182,
+          "bytes": 49106774,
+          "sha256": "8010d1274bc2a3ced9f0fb7c0888c23c338e2a680b8fba3aec26524f26a14369",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "4004860eabf650f99eaa1ba4ba13581714636ce1304802cfc9e3b5760ed92f81",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8568232,
+        "canonical_rows": 8568232,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2023_Q4.tar.gz",
+          "tag": "mimit-archivi-2023",
+          "asset_id": 776983175,
+          "bytes": 110569782,
+          "sha256": "7acf42caf116f52a4be8a050438ceecad45e52ff7028c2bad1519715fd65f9dd",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "1c1a47636971ec0e21ca63c3e8553fe8397411ec0a402aa41143cb201cd2b3fe",
+        "original_rows": 2084626,
+        "canonical_rows": 2084626,
+        "reconstructed": 2018,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "dcb128240d05b703ce8c391e7067306b294717391093ec7d3c9e4e963f3059f0"
+      }
+    },
+    {
+      "quarter": "2024Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2024_Q1.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 776991782,
+          "bytes": 48505529,
+          "sha256": "782715dedc10cbcf675825fc83008ca4abb01d89cafebb906a3fa57546bf7458",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "3771b53e5ac924ce71a74910cae11bb650184dbfa5fb0443bd4186fd2a9c30c9",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8458496,
+        "canonical_rows": 8458496,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2024_Q1.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 776988142,
+          "bytes": 109859991,
+          "sha256": "ec95eadad8b21a53d59ed303fec0fc42168fcb575c7e87cdcd4b2fa93690947b",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "d3a5e0e7a8dad7a613edbacfe2e269b2f6b4434de351d950b8720ef05c1b8109",
+        "original_rows": 2077678,
+        "canonical_rows": 2077678,
+        "reconstructed": 1057,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "d629b7684f08ba25f57d2ec62e47b249b17ba32c87d10134def519a7ad257b92"
+      }
+    },
+    {
+      "quarter": "2024Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2024_Q2.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 776996236,
+          "bytes": 48738828,
+          "sha256": "09ac534c45a8aefcd11bd86fb606fd6264df21b363eab83b918ed88d7aba11fa",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "7fe990efd5e2f8b8c01ff746c0878d999a63074272d64ce8ad86d931c3163357",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8468610,
+        "canonical_rows": 8468610,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2024_Q2.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 776993264,
+          "bytes": 110730782,
+          "sha256": "7ad5adebccbc56aded0c4a574a3fda509deab4dd9bd63b3398249070bc429eff",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "f1b8e55fb4c602d3ed96f394d4667a9cd7714a6bf92712f3f64faac6e2711fbd",
+        "original_rows": 2106580,
+        "canonical_rows": 2106580,
+        "reconstructed": 91,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "cad9531b7d6ad36e3b85bea9d83289feeca674b9e520a6a484a35c75206aad5c"
+      }
+    },
+    {
+      "quarter": "2024Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2024_Q3.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 777000733,
+          "bytes": 49312402,
+          "sha256": "6418dc1b89074e1ebbec1b95f02dd78f8fa365e0f45887b2b573ef5617f4a0a6",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "a71845a2c6f3dd741664be7dccb1b4ff5394cef982d1e82a375995b95fd43df8",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8554030,
+        "canonical_rows": 8554030,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2024_Q3.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 776997472,
+          "bytes": 112628699,
+          "sha256": "ca03abc4ef4704266e9514a9b1861760db5591be24c1519eecf3e8b539052f84",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "bf2b1624c440863232bbb77254bbef2732343228e79ffb03574ebf7f1257ed03",
+        "original_rows": 2150318,
+        "canonical_rows": 2150318,
+        "reconstructed": 130,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "933e5ec239d7e34497834f9a5fdbd8892c9a43d5353faeddc9548ab2f0a32717"
+      }
+    },
+    {
+      "quarter": "2024Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2024_Q4.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 777005695,
+          "bytes": 48773602,
+          "sha256": "92874cf53c3cd978f06075546d69fb6418408bc713a8e3f353870816b63fe3ad",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "1704393dfaca25f07797203b0094f9d37415fe5f92d52a50162134bcd85fed23",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8499731,
+        "canonical_rows": 8499731,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2024_Q4.tar.gz",
+          "tag": "mimit-archivi-2024",
+          "asset_id": 777002388,
+          "bytes": 113468754,
+          "sha256": "aa3d225644a0a259ca526fd730bbd8a95f818498bf702c2b0a7b9977c3e697d8",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "8ee0b8c4d94423a5263f12fb8d1b29e5128bddc50b5f692e69fd34b32d1d5de1",
+        "original_rows": 2172231,
+        "canonical_rows": 2172231,
+        "reconstructed": 184,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "cdcde088e8032df9f931ba365cb3c78a359c109da366e6084b719a7543a12d83"
+      }
+    },
+    {
+      "quarter": "2025Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2025_Q1.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777009814,
+          "bytes": 47296353,
+          "sha256": "b32a75105f1af6d3f7cb9b4ae76e557cb2cc63a0b319b9ecb803d50d0c5a1663",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "19fcdfcd0a1e1ab3cf4fc78f422f082253931c63692f0c99e7b859be6fe7b466",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8225071,
+        "canonical_rows": 8225071,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 89
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2025_Q1.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777007170,
+          "bytes": 111623752,
+          "sha256": "53f7ef6976f0d9ef1d2cf0b7de99ece8d695795200c8e56ea5984ea0783ecf08",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "a73c40038806eb59a6c97b8dc0fc0df07cfcb2faf6e725830326993c4c87ce09",
+        "original_rows": 2145144,
+        "canonical_rows": 2145144,
+        "reconstructed": 180,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "7031563135e83f4a48766f2a1cc61b85ec86ee279d87ca71db7113b6290fad09"
+      }
+    },
+    {
+      "quarter": "2025Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2025_Q2.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777015140,
+          "bytes": 48157051,
+          "sha256": "08823f71c51ca912476cf7fdc63300399b619ba5059515e1226fae2051e17695",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "8cd8a93fab5f48ebd3038a0d232f3091eb36f508c15fc7f983dbfbbad1cacc03",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8407627,
+        "canonical_rows": 8407627,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2025_Q2.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777011237,
+          "bytes": 113447193,
+          "sha256": "525a9f3f2680190e7a6055837f993821bf224ba48ea1335cf9619590451157e3",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "8a75f89bbaf8bf7f1703ae3778609d15792a70cbefb6f684d7758cb7963fcd9b",
+        "original_rows": 2185614,
+        "canonical_rows": 2185614,
+        "reconstructed": 182,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "ea35d3c8a32902fd2700565a8b39fc47416413a3b0ec315a9478e82a478480f3"
+      }
+    },
+    {
+      "quarter": "2025Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2025_Q3.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777020063,
+          "bytes": 48832350,
+          "sha256": "740fe21c3d272206f6cdb2150c8ac1e62ace4a0d979007a164cb99492d319729",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "16fe6abd44c51728b837055ecbd55b3457b5ddabf1ca5fbc9849c3e87e64723d",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8519305,
+        "canonical_rows": 8519305,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2025_Q3.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777016917,
+          "bytes": 115436788,
+          "sha256": "cece59637ca0a139d6c4ca8a9baab38cb00f89637bacd77142d51c8f409e758b",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "b573445f1b827b16e25283432e20744fed19acaf4f63e2b11cf06df65df62ecf",
+        "original_rows": 2231273,
+        "canonical_rows": 2231273,
+        "reconstructed": 184,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "36a2ce338847dc1090127f0348294c53f83171f2b2a8a26cddb7576d35d62cdd"
+      }
+    },
+    {
+      "quarter": "2025Q4",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2025_Q4.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777024961,
+          "bytes": 48803955,
+          "sha256": "c0a114996e94b349ac86df22f31b92c9794032ae6e6aac97e7a5eebc76e21f45",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "84485aaa6e7083477043d8fdaba9137c970106c7cd88cbde9e1a353569f0fe78",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8549398,
+        "canonical_rows": 8549398,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 92
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2025_Q4.tar.gz",
+          "tag": "mimit-archivi-2025",
+          "asset_id": 777021581,
+          "bytes": 116096358,
+          "sha256": "46695b11ba84db3e3e4657fa5bc0d1f3bbf698bb2631d97646b0c186cded4544",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "968cca3cdd183f4db23bed18cab9651ab79bf201907d1c39985678647e5637c2",
+        "original_rows": 2253549,
+        "canonical_rows": 2253549,
+        "reconstructed": 184,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "93a448303e065876b1515bdd3902f1592ccbede28be4d909df7d72d907d4c305"
+      }
+    },
+    {
+      "quarter": "2026Q1",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2026_Q1.tar.gz",
+          "tag": "mimit-archivi-2026",
+          "asset_id": 777029523,
+          "bytes": 48463462,
+          "sha256": "6be3c660290018ad24509a5a913c8c9e17a26f5e3aaf94af26ecbba8866c26b8",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "051f354a3cda7384b1b878737a468e9618b839bff36b4b2ffdf04d06bb8dea59",
+        "exception_ledger_sha256": "3d22e376a7870a99f67676dcb5361e396b13bcec73051a0b6221bdf728db0af2",
+        "original_rows": 8336063,
+        "canonical_rows": 8336057,
+        "quarantine": 6,
+        "duplicates": 0,
+        "days": 90
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2026_Q1.tar.gz",
+          "tag": "mimit-archivi-2026",
+          "asset_id": 777026655,
+          "bytes": 111864236,
+          "sha256": "74ce4a7d7e46eddf4d36cb37ce374a2c19c9a47271219e38aee6a0a53001233f",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "1d05d4beda99a023aab8c2b529237216897f4ffb679c5f5aff1602d41a3332ba",
+        "original_rows": 2174349,
+        "canonical_rows": 2174349,
+        "reconstructed": 0,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518"
+      }
+    },
+    {
+      "quarter": "2026Q2",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2026_Q2.tar.gz",
+          "tag": "mimit-archivi-2026",
+          "asset_id": 777033655,
+          "bytes": 51132540,
+          "sha256": "0e7dea9a4247a666f584cb5118d81dbd936382dde4a53cfd20f0e9097a8442b4",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "14ab2ceb1c32175e5dc99d3fbc38af0bb3e1e357bc9e013edff6b88db1ee2b63",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8469976,
+        "canonical_rows": 8469976,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2026_Q2.tar.gz",
+          "tag": "mimit-archivi-2026",
+          "asset_id": 777030829,
+          "bytes": 110994430,
+          "sha256": "f2842ee833931ff09039a36e61c62d75409fe98043aec6335fe3b31e22862377",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "defedbdf71c646eaf8c83365009edd71a09f595ed1782fa7213f4ae1031f8578",
+        "original_rows": 2164641,
+        "canonical_rows": 2164641,
+        "reconstructed": 7043,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "9ada2249b1099d82b500f8010050b650ddb7e2789c8c385049cfe057610443e9"
+      }
+    },
+    {
+      "quarter": "2026Q3",
+      "prices": {
+        "raw": {
+          "name": "mimit_prezzi_2026_Q3.tar.gz",
+          "tag": "mimit-archivi-2026",
+          "asset_id": 777038251,
+          "bytes": 51564119,
+          "sha256": "6ec064ec4fe74f2381345df9762aaa5004422fb9871a30dc95c4d411077967a2",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "160c8a7840ac868f6e7d1cfed602f852fb75232ad4beb01ecd3c21b4ccda997f",
+        "exception_ledger_sha256": "471bca732c742e1b5e345b262c55c05c700029e1bd52440c7c5a9aefc5d3d518",
+        "original_rows": 8478146,
+        "canonical_rows": 8478146,
+        "quarantine": 0,
+        "duplicates": 0,
+        "days": 91
+      },
+      "registry": {
+        "raw": {
+          "name": "mimit_anagrafica_2026_Q3.tar.gz",
+          "tag": "mimit-archivi-2026",
+          "asset_id": 777034969,
+          "bytes": 111386435,
+          "sha256": "41f4c0d9c3b89cba3c6534f1d688c1bf1db3988425630d92c44b1d0365fe351f",
+          "prior_byte_readback": "B01 2026-12-03"
+        },
+        "normalized_sha256": "56c6931c06d95c15415d87a92ad0f43e7565e3cbf01e593461e88a3d9e98386e",
+        "original_rows": 2178763,
+        "canonical_rows": 2178763,
+        "reconstructed": 9941,
+        "duplicates": 0,
+        "quarantine": 0,
+        "source_qa_sha256": "8e951b112c430a25b8e77d42847f99457e883444e1b8fd09945440fd0d3c5d96"
+      }
+    }
+  ],
+  "limits": "Prior B01 actual byte readback; no new archive download or renormalization. All expected normalized gzip pins come from source-specific S09. Bulk derived CSVs are reconstructed, not all remotely stored. Registry anomaly-ledger hash not supplied by S09 aggregate; QA pin is historical evidence, not substitute for ledger hash. Integrated SQL and capacity gates remain separate."
+}
