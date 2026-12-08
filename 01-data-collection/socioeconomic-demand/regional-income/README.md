@@ -49,3 +49,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 
 
 **2026-12-07 latest checkpoint:** Full canonical SQL PASS on 12,372 native series and 276,008 numeric values; geography/vintage rules and S08/S09 remain. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).
+
+
+[Final incremental SQL and publication PASS; S08 gate](../CAT4_FINAL_INCREMENTAL_PASS_20261208.md): 2702 selected additions (83851 cumulative document positions), 13 new raw originals and three structured exports verified. M1.2 closed for selected scope; M1.3 bounded analytical gate staged; no S09 increment or full-category simultaneous persistence.

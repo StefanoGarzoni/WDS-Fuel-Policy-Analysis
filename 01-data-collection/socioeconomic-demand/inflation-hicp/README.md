@@ -52,3 +52,6 @@ Eurostat native matrix representation and full exact roundtrip PASS, two byte-id
 
 
 [Remaining canonical native R2 PASS](../CAT4_REMAINING_BOUNDED_PASS_20261207.md): 23/23 scopes, 65/65 batches, 45,095,923 numeric positions, SQL-extracted GDP/HICP comparison independently recomputed. M1.1 closed, no simultaneous HICP/whole-category persistence or new S09. [M1.2 material review](../CAT4_MATERIAL_REVIEW_20261207.md) staged; no repeated full SQL gate.
+
+
+[Final incremental SQL and publication PASS; S08 gate](../CAT4_FINAL_INCREMENTAL_PASS_20261208.md): 2702 selected additions (83851 cumulative document positions), 13 new raw originals and three structured exports verified. M1.2 closed for selected scope; M1.3 bounded analytical gate staged; no S09 increment or full-category simultaneous persistence.
