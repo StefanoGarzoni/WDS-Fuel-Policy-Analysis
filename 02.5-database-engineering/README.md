@@ -1,6 +1,6 @@
 # Phase 2.5 — Database Engineering & Optimization
 
-**Status: design initiated 2026-12-09; implementation and benchmarks pending.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase delivers two independently reproducible SQL Server database profiles from the same frozen inputs. It does not collect new sources or produce Phase 3 scientific findings.
+**Status: design initiated 2026-12-09; OPT02/03 candidate artifacts implemented; owner benchmark and integrated build pending.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase delivers two independently reproducible SQL Server database profiles from the same frozen inputs. It does not collect new sources or produce Phase 3 scientific findings.
 
 ## Motivation
 
@@ -43,3 +43,5 @@ These are the interface contract, **not executable commands yet**. Default mode 
 ## Storage and provenance
 
 All 42 active datasets remain accounted for; 43 catalog entries include GDELT excluded under D13. Preserve original bytes, hashes, scopes, source vintages, QA and code in Phase 1 and private Releases, with documented rights exceptions. Analytical aggregation is a change in persisted grain, not source deletion or blanket claim that all raw records remain queryable. Full and Analytical builds must be independently certified and restored before delivery. No live database has been modified by this design commit.
+
+See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent SQL changes have been applied.

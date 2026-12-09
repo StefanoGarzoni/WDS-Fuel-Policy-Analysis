@@ -1,6 +1,6 @@
 # Implementation roadmap
 
-**All OPT gates pending as of design commit.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
+**OPT01 documentation delivered; OPT02/03 candidate schema and quarter pilot committed. OPT04 owner execution pending.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
 
 | Gate | Deliverable / acceptance |
 | --- | --- |
@@ -15,3 +15,5 @@
 | OPT09 | Independent clean-clone download and actual restore for each profile; verify schema, census, lineage, profile, query access and docs; close only validated deliverables |
 
 Full implementation can reuse existing DB02 and B03 checkpoint path. Preserve live run/cache/volume; no destructive migration or reset. Analytical can be delivered first; Full may remain implementation-ready but not certified until actual build and independent restore pass. Distinguish design, implementation, run and release status.
+ 
+The first owner gate is [2019Q1 pilot](analytical/PILOT_2019Q1.md). Final territory/brand mappings, cross-quarter weekly merge, SQL load and independent restore remain open.
