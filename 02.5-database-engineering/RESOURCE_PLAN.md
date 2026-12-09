@@ -38,3 +38,5 @@ Run identical 2019 Q1 original assets on each PC (then representative larger qua
 ## Current decision (2026-12-09)
 
 Fixed PC only; two-PC and rental scenarios are historical alternatives. HICP packed storage may significantly reduce C4 physical insert load, but no new total-time forecast is justified until MIMIT and HICP benchmarks. Use pre-history checkpoint as independent Analytical base and preserve DB02 stopped candidate.
+
+The fixed-PC pilot uses 8 DuckDB threads and a 12 GiB DuckDB memory limit as a starting setting, not a process-wide hard cap. Review host free RAM and scratch peaks before full build. Do not schedule simultaneous heavy SQL/normalization jobs until capacity measured.

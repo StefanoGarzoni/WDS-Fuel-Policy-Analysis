@@ -18,7 +18,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Global database implementation (2026-12-09)
 
-[DB01 static reconciliation PASS](01-data-collection/database/db01_static_reconciliation_20261209.json): 1,392/1,392 final path/blob references and 81/81 migrations. [DB02 cumulative loader and delivery plan](01-data-collection/database/GLOBAL_DB_IMPLEMENTATION_20261209.md) supersedes manual B03F1; single run for all 47 MIMIT quarter pairs, live preflight and actual SQL pending. B03E2 is the last certified persistent census. No final release claim.
+[DB01 static reconciliation PASS](01-data-collection/database/db01_static_reconciliation_20261209.json): 1,392/1,392 final path/blob references and 81/81 migrations. [DB02 cumulative loader and delivery plan](01-data-collection/database/GLOBAL_DB_IMPLEMENTATION_20261209.md) supersedes manual B03F1; single run for all 47 MIMIT quarter pairs, live preflight PASS and 11/47 historical quarters completed (101,558,899 historical rows). DB02 voluntarily stopped during 2017Q3; partial history retained and not globally certified. B03E2 remains the certified pre-history baseline. No final release claim.
 
 ## Phase 1 source handoff complete (2026-12-09)
 
@@ -28,7 +28,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Phase 2.5 — Database Engineering & Optimization (2026-12-09)
 
-Design initiated: [two database profiles](02.5-database-engineering/README.md), Analytical (default) and Full (optional). The source scope, certificates and prior build evidence remain intact. No completed optimized build or restore is claimed. [Literature replication matrix](02-literature-review/SYNTHESIS.md#handoff-to-phase-03) identifies analyses needing station-level history.
+Implementation candidates committed; fixed PC only: [two database profiles](02.5-database-engineering/README.md), Analytical (default) and Full (optional). The source scope, certificates and prior build evidence remain intact. No completed optimized build or restore is claimed. [Literature replication matrix](02-literature-review/SYNTHESIS.md#handoff-to-phase-03) identifies analyses needing station-level history.
 
 ## Repository map
 

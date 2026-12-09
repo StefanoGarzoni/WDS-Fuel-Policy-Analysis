@@ -10,8 +10,8 @@ The 47 MIMIT quarter pairs contain 385,935,154 certified price facts and 94,609,
 
 | Profile | Purpose | MIMIT storage | Other certified data |
 | --- | --- | --- | --- |
-| [Analytical](analytical/README.md) (default) | Phase 3–6 aggregate research and ordinary use | Province-day without brand, province-week with brand, province-month without brand; QA and lineage; current daily feed retained | Same certified scope, including full HICP and ACI |
-| [Full](full/README.md) | Station-level studies, granular replication and unrestricted historical queries | All certified historical price and registry facts plus the Analytical outputs | Same certified scope |
+| [Analytical](analytical/README.md) (default) | Phase 3–6 aggregate research and ordinary use | Province-day without brand, province-week with brand, province-month without brand; QA and lineage; current daily feed retained | Same certified scope; lossless packed HICP, full ACI |
+| [Full](full/README.md) | Station-level studies, granular replication and unrestricted historical queries | All certified historical price and registry facts plus the Analytical outputs | Same certified scope; original 080 HICP, full ACI |
 
 The Full profile is a semantic superset of Analytical. Both are independently usable and have separate database identities, manifests, build/restore evidence and backups. No silent empty-table interpretation in Analytical: a profile capability manifest and documentation identify unavailable historical-grain queries; compatibility views must reject or clearly expose unavailable scope, not suggest historical completeness.
 
