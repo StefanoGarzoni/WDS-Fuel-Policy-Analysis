@@ -1,0 +1,41 @@
+name: Global DB02 offline contract validation
+
+on:
+  push:
+    paths:
+      - '.github/workflows/db02-offline-validation.yml'
+      - '01-data-collection/database/db02_mimit_cumulative.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /01-data-collection/database/db02_mimit_cumulative.py
+          sparse-checkout-cone-mode: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile and exercise deterministic safety fixtures
+        run: |
+          python -m py_compile 01-data-collection/database/db02_mimit_cumulative.py
+          python -B 01-data-collection/database/db02_mimit_cumulative.py --self-test
+      - name: Verify the exact frozen source handoff using Git objects
+        run: |
+          git fetch --depth=1 --filter=blob:none origin e85cda202976db76ccf9fabd025a7d8edf4eac9d
+          python -B 01-data-collection/database/db02_mimit_cumulative.py --repo "$GITHUB_WORKSPACE" --out "$RUNNER_TEMP/wds-db02-plan"
+      - name: Preserve plan-only evidence
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: db02-static-plan
+          path: ${{ runner.temp }}/wds-db02-plan/WDS_DB02_EVIDENCE.zip
+          retention-days: 30

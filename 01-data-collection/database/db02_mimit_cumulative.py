@@ -54,10 +54,10 @@ def helper(repo,ref,name,pin):
     m=types.ModuleType(name[:-3]);exec(compile(raw,name,'exec'),m.__dict__);return m
 def git_tree(repo,ref):
     result={}
-    for entry in git(repo,'ls-tree','-r','-z','-l',ref).split(b'\0'):
+    for entry in git(repo,'ls-tree','-r','-z',ref).split(b'\0'):
         if not entry:continue
-        meta,path=entry.split(b'\t',1);mode,kind,oid,size=meta.decode().split()
-        if kind=='blob':result[path.decode()]={'oid':oid,'bytes':int(size)}
+        meta,path=entry.split(b'\t',1);mode,kind,oid=meta.decode().split()
+        if kind=='blob':result[path.decode()]=oid
     return result
 def refs(obj):
     if isinstance(obj,dict):
@@ -87,12 +87,15 @@ def validate_handoff(repo):
     tree=git_tree(repo,REF);docs={n:json.loads(pinned_bytes(repo,REF,GAP+n,p)) for n,p in ROUTES.items()}
     checks=[pair for d in docs.values() for pair in refs(d)]
     req(len(checks)==1392 and len({p for p,h in checks})==1025,'handoff reference census')
-    req(all(tree.get(p,{}).get('oid')==h for p,h in checks),'handoff path/blob mismatch')
+    req(all(tree.get(p)==h for p,h in checks),'handoff path/blob mismatch')
     m=docs[next(iter(ROUTES))];mig=m['ordered_migrations']
     numbered=sorted(p for p in tree if re.fullmatch(DB+r'schema/\d{3}_.+\.sql',p))
     req(len(mig)==len(numbered)==81,'81 migrations')
     for i,(p,r) in enumerate(zip(numbered,mig),1):
-        req(p==r['path'] and int(Path(p).name[:3])==i and tree[p]=={'oid':r['git_blob'],'bytes':r['bytes']},'migration '+p)
+        req(p==r['path'] and int(Path(p).name[:3])==i and tree[p]==r['git_blob'],'migration '+p)
+    # Only the small migration blobs need byte-size reads; no full-tree blob hydration.
+    for r in mig:
+        req(int(git(repo,'cat-file','-s',r['git_blob']).decode().strip())==r['bytes'],'migration object size '+r['path'])
     frozen=json.loads(git(repo,'cat-file','blob',REF+':'+DB+'build_scope_20261203.json'))['canonical_migrations']
     req(len(frozen)==67 and all((x['path'],x['blob'],x['bytes'])==(y['path'],y['git_blob'],y['bytes']) for x,y in zip(frozen,mig)) and mig[67]['git_blob']=='e15048d3bb31e78f6bb48e2649d027115be833db','B03E2 migration prefix changed')
     req(m['status']=='GLOBAL_SOURCE_HANDOFF_ACCEPTANCE_PASS' and sum(x['status']=='S09_ACTIVE' for x in m['datasets'])==42 and len(m['assets'])==151 and m['counts']['tables']==95,'final scope')
