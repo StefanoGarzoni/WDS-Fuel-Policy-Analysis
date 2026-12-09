@@ -300,8 +300,9 @@ def load_quarter(q,folder,p,a,f1,c,con,st,cache,out,roots,wanted,station_set,roo
     for name in ('price_qa.json','registry_qa.json','price_exceptions.jsonl.gz','registry_exceptions.jsonl.gz'):
         shutil.copy2(folder/name,small/name);artifacts[name]={'bytes':(small/name).stat().st_size,'sha256':sha(small/name)}
     r={'status':'PASS','quarter':qid,'source_commit':REF,'instance_token':st['token'],'pins':q,'first_exact':first,'second_exact':second,'second_inserted':0,'inserted_this_run':added,'days':days,'station_ids':sorted(ids),'unmatched':sum(v['prices']-v['matched'] for v in days.values()),'source_evidence':artifacts,'seconds':round(time.monotonic()-started,2),'load_verify_seconds':round(time.monotonic()-load_start,2)}
-    put(receipt,r)
     verify_receipt(c,q,r,st)
+    check_receipt_files(receipt,r)
+    put(receipt,r)
     shutil.rmtree(folder)
     return r
 def check_receipt_files(receipt,r):
@@ -313,11 +314,15 @@ def check_receipt_files(receipt,r):
 def projection(p,c,baseline,totals,cap,f0):
     fp=p.footprint(c);out={}
     for t in (PT,RT):
-        done=totals[t];delta=max(0,fp[t]['reserved_bytes']-baseline['footprint'][t]['reserved_bytes'])
+        # On resume, SQL may already contain later completed or partial quarters.
+        # Use the actual index census, not the prefix of receipts seen this run.
+        done=fp[t]['rows']-baseline['footprint'][t]['rows']
+        req(totals[t]<=done<=FULL[t],'projection historical row census')
+        delta=max(0,fp[t]['reserved_bytes']-baseline['footprint'][t]['reserved_bytes'])
         pilot=f0['projection.json']['tables'][t]['page_bytes_per_row']
         measured=delta/max(1,done)
         rate=max(pilot,measured)
-        out[t]={'loaded_rows':done,'remaining_rows':FULL[t]-done,'measured_increment_bytes':delta,'measured_bytes_per_row':measured,'pilot_bytes_per_row':pilot,'estimated_remaining_bytes':round(rate*(FULL[t]-done))}
+        out[t]={'loaded_rows':done,'receipts_verified_rows':totals[t],'remaining_rows':FULL[t]-done,'measured_increment_bytes':delta,'measured_bytes_per_row':measured,'pilot_bytes_per_row':pilot,'estimated_remaining_bytes':round(rate*(FULL[t]-done))}
     remaining=sum(v['estimated_remaining_bytes'] for v in out.values())
     minimum=round(1.3*remaining)+FLOOR
     available=min(cap['backing_free'],cap['docker_virtual_free'])
@@ -344,6 +349,15 @@ def self_test():
     except ValueError:pass
     else:raise AssertionError('quarter boundary accepted')
     req(sum(FULL.values())==480544944,'scope arithmetic')
+    # A resumed prefix must use the live census rather than only receipts seen so far.
+    class FixtureFootprint:
+        @staticmethod
+        def footprint(c):return {t:{'rows':110,'reserved_bytes':1200} for t in (PT,RT)}
+    baseline={'footprint':{t:{'rows':10,'reserved_bytes':200} for t in (PT,RT)}}
+    cap={'backing_free':10**15,'docker_virtual_free':10**15}
+    pilot={'projection.json':{'tables':{t:{'page_bytes_per_row':9} for t in (PT,RT)}}}
+    est=projection(FixtureFootprint,None,baseline,{PT:20,RT:30},cap,pilot)
+    req(all(v['loaded_rows']==100 and v['measured_bytes_per_row']==10 for v in est['tables'].values()),'resume projection fixture')
     print('DB02_SELF_TEST_PASS',flush=True)
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -400,6 +414,10 @@ def main():
                 for t,n in old['counts'].items():
                     if t not in (PT,RT,'stations','data_sources','source_snapshots'):req(counts[t]==n,'untouched table changed '+t)
                 req(counts['data_sources']==old['counts']['data_sources']+len(sources) and counts['source_snapshots']==old['counts']['source_snapshots']+len(snaps),'prior provenance census')
+            for t,sid,other in ((PT,PRICE,REG),(RT,REG,PRICE)):
+                req(c.execute('SELECT COUNT_BIG(*) FROM wds.['+t+'] WHERE source_id=?',other).fetchone()[0]==0,'crossed historical source '+t)
+                req(c.execute("SELECT COUNT_BIG(*) FROM wds.["+t+"] WHERE source_id=? AND (snapshot_date<'20150101' OR snapshot_date>='20261001')",sid).fetchone()[0]==0,'historical date outside scope')
+                req(old['counts'][t]<=counts[t]<=old['counts'][t]+FULL[t],'historical total beyond certified scope')
             fp=prior_check(f1,e2,d,c,old,marker)
             cap=capacity(a,q.cache,q.out,st,40*GIB)
             put(q.out/'preflight.json',{'counts':counts,'schema_equal':True,'prior_fingerprints':fp,'instance':st,'capacity':cap,'docker_storage':diskinfo,'python':sys.version,'zlib':zlib.ZLIB_RUNTIME_VERSION,'source_pins':proof})
