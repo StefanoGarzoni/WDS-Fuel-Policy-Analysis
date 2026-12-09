@@ -43,6 +43,7 @@ Database-profile requirements below are design-stage assessments for [Phase 2.5]
 | ST016 | Prices, Brent, FX; consumption acquired (scoped S09; target series coverage to verify) | NIC availability not checked. | Analytical — monthly aggregate VAR; exact input/coverage checks still required. |
 | ST030 | Registrations, EAFO, electricity prices, Ecobonus | Company-car tax rules by country are not in Phase 01. | Analytical — country panel; missing tax-rule controls unchanged. |
 | ST040 | Protocol only | Different target market; reuse the walk-forward evaluation design. | Analytical — forecasting protocol only; different market. |
+| ST038 | Oil Bulletin country price series, Brent | Descriptive co-movement/factor-model extension is feasible; bespoke neural-network replication limited by the reported method and lack of benchmark accuracy. | Analytical — national/weekly co-movement and forecasting comparison; no station-level facts required. |
 | ST007, ST044, ST011, ST047, ST048, ST050 | Partial | Microdata, NO2, sub-national incentives and commuting variables are not in Phase 01; use as benchmarks only. | Analytical — benchmarks and feasible aggregate extensions; full alone does not provide missing household, NO2, incentive or commuting microdata. |
 
 **Evidence gaps and review limitations:**
