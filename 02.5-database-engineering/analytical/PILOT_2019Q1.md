@@ -13,3 +13,5 @@ python -B 02.5-database-engineering/analytical/aggregate_mimit.py --repo . --cac
 ```
 
 Owner execution must return OPT_MIMIT_SELF_TEST_PASS and OPT_MIMIT_QUARTER_PILOT_PASS. Pilot summary reports timing and group counts, exact input totals, matched/unmatched, raw and eligible integer moments, artifact hashes and limits. On failure keep partial evidence and cache. No claim of successful execution merely from commit. Full SQL candidate migration and final mapping/merge/load tests are separate next gates.
+
+**Current execution decision:** run on fixed PC only, reuse pinned B03F0 normalized CSV gzip pair if available (or B01 original archive cache). DB02 voluntary stop confirmed; preserve all volume/cache/checkpoint data. No laptop benchmark required.

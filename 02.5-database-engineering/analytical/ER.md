@@ -26,3 +26,7 @@ erDiagram
 | aggregation_quality | run, input/scope, reconciliation metric and reason |
 
 Keys include source/mapping version identity as needed to prevent combining incompatible vintages. Non-MIMIT tables remain at certified grains; actual physical schema and profile capability manifest must explicitly identify unavailable historical station views. See [field contract](AGGREGATION_METHODOLOGY.md). Territory/brand dimensions reuse existing validated identities where possible.
+
+## HICP physical representation (083 candidate)
+
+Analytical uses `hicp_packed_scope` 1:N `hicp_packed_original`, `hicp_packed_axis`, `hicp_packed_series`. Series are lossless compressed JSON runs with original flags and exact decimal projection strings. The filtered `fn_hicp_packed_positions` expands by scope and geography. Original Phase 1 080 remains Full's canonical representation; do not activate unpopulated FULL scopes. Final ER and actual SQL equivalence pending.

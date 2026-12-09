@@ -17,3 +17,5 @@
 Full implementation can reuse existing DB02 and B03 checkpoint path. Preserve live run/cache/volume; no destructive migration or reset. Analytical can be delivered first; Full may remain implementation-ready but not certified until actual build and independent restore pass. Distinguish design, implementation, run and release status.
  
 The first owner gate is [2019Q1 pilot](analytical/PILOT_2019Q1.md). Final territory/brand mappings, cross-quarter weekly merge, SQL load and independent restore remain open.
+
+Revised OPT03/04: fixed PC only, run MIMIT pilot first and five-flow HICP lossless packer next. OPT06 must test 083 SQL bulk loading and filtered expansion before activation; Full uses 080. [Decision and review](OPTIMIZATION_REVIEW_20261209.md).

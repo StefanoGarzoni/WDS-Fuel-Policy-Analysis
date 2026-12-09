@@ -45,3 +45,5 @@ These are the interface contract, **not executable commands yet**. Default mode 
 All 42 active datasets remain accounted for; 43 catalog entries include GDELT excluded under D13. Preserve original bytes, hashes, scopes, source vintages, QA and code in Phase 1 and private Releases, with documented rights exceptions. Analytical aggregation is a change in persisted grain, not source deletion or blanket claim that all raw records remain queryable. Full and Analytical builds must be independently certified and restored before delivery. No live database has been modified by this design commit.
 
 See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent SQL changes have been applied.
+
+**2026-12-09 revised execution decision:** fixed PC only; [scope optimization review](OPTIMIZATION_REVIEW_20261209.md) specifies lossless packed HICP in Analytical. Full keeps 080 original grain. All other non-MIMIT scopes retained. No server/laptop required. Earlier two-PC scenarios are historical alternatives, not active plans.

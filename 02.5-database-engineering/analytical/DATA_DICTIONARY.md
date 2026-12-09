@@ -16,3 +16,7 @@
 | aggregation_run / input / quality | Build version, frozen sources, verified quarter receipts and reconciliation metrics |
 
 Mean EUR per unit = eligible_sum_milli / (1000 * eligible_count). Population SD in EUR per unit = sqrt(max(0, eligible_square_sum/eligible_count - (eligible_sum_milli/eligible_count)^2))/1000 using sufficient decimal precision. Unknown unit groups are not comparable to classified EUR/L or EUR/KG groups. Exact quantiles and counts cannot be combined from summaries by averaging. Expected available days and historical code mappings are finalization responsibilities.
+
+## HICP packed series
+
+One source-native series per row, original row ordinal and native dimension key, geography, numeric and missing position counts, exact compressed runs `[length, raw_token, projected_text_or_null]`, payload hash; time-axis native strings and source snapshot bindings separate. The original matrix fingerprint and every source position must reconstruct exactly before activation. SQL 083 candidate not applied.

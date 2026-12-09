@@ -1,0 +1,72 @@
+[
+  {
+    "code": "prc_hicp_manr",
+    "series": 17731,
+    "axis_columns": 348,
+    "counts": {
+      "missing": 2659348,
+      "numeric": 3511040
+    },
+    "matrix_sha256": "c4849ad2056c88f269d7a2a968ecbf51d49e20ab72e2ba00528bb40407fd0c64",
+    "output_sha256": "d7c01072d3b228b2396d9c0543dce1098c0b6fc07702be8197dd78e6fd29b3a2",
+    "data_sha256": "a4f410418b5a8479098d4c13fd00147a85bd7148a32d79f45e08ad320e93c054",
+    "metadata_sha256": "4db73b4df63c0c8273de6f0a020bc98c2405a2d1e99ceec1cef02317664b3c76",
+    "metadata_archive_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1"
+  },
+  {
+    "code": "prc_hicp_midx",
+    "series": 29425,
+    "axis_columns": 360,
+    "counts": {
+      "missing": 2893942,
+      "numeric": 7699058
+    },
+    "matrix_sha256": "80e60591fc89f16d95d764581459a12b8131a84223c722acc2f151e0fe9f6dd8",
+    "output_sha256": "04f2d8be2f6b403667c4ba7bcffd3e7728b2150e7cb1ec0f085fb2593a1e0d9d",
+    "data_sha256": "70e3424930418a1ae01b8a3101a549fdafc48fb5e84f25619ec1b95c5c466148",
+    "metadata_sha256": "65d88b104d6c1d70f7479e874eb165d78b7f85f5679597915c5f4a43cb6c7b43",
+    "metadata_archive_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1"
+  },
+  {
+    "code": "prc_hicp_minr",
+    "series": 100220,
+    "axis_columns": 371,
+    "counts": {
+      "missing": 14603358,
+      "numeric": 22578262
+    },
+    "matrix_sha256": "b6258e574d929c786220c2fa4de6833eab25349a7eaaba6f804b97ce0f8506f8",
+    "output_sha256": "48ae5ce448d21f3d398b779de7ff6881126f7be378fdf0b9dbe486f9f353cfa0",
+    "data_sha256": "790ca8ce05013b1ac6889e17c3b4a45034201e5c54e7bfaa4a3362c187b2baff",
+    "metadata_sha256": "56a4c38a6ad015cd64f96a1a60c049707ee1aa2490453450e45df21898652790",
+    "metadata_archive_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1"
+  },
+  {
+    "code": "prc_hicp_mmor",
+    "series": 17732,
+    "axis_columns": 359,
+    "counts": {
+      "missing": 2659319,
+      "numeric": 3706469
+    },
+    "matrix_sha256": "a3b85788d3329e07899430f0cb904453981f723c4850501340a011fcbbf2dcbe",
+    "output_sha256": "76e8b4a732590323d18b177b1a63c7161a8f1d83cf810e102a1bac7b042779a9",
+    "data_sha256": "ff2318e891f9834c5275d5e9e13bc4a5ee07aed6aabbb37f7eded8ec3a92453f",
+    "metadata_sha256": "8e1dd450eb1b84b74e80e773d85e870467218e9f16b6b91ff35bc090d8ed097e",
+    "metadata_archive_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1"
+  },
+  {
+    "code": "prc_hicp_mv12r",
+    "series": 17604,
+    "axis_columns": 337,
+    "counts": {
+      "missing": 2616625,
+      "numeric": 3315923
+    },
+    "matrix_sha256": "9fef90dc23db20fef8652bedb0a14f911d74e64d68c76ca3e4f648764e184d09",
+    "output_sha256": "4c2d868879f83b55d443ad41ca11e36af3286c1b6c30e5ecb604db9f35dfb7d6",
+    "data_sha256": "ee6844626a32cb20a78f5824b5fe9ebe8fd75ac78d920e15de8c71eab54f0eb5",
+    "metadata_sha256": "663a15abe66bde2421956d6bb3d846a0816d6987daa670de52c0c7a928a43167",
+    "metadata_archive_sha256": "55843ef4d00d3be7fcb720bb1310bcef2b7675441900a55ba037956da0a74ff1"
+  }
+]

@@ -34,3 +34,7 @@ Previous planning rental estimate ~1.86 EUR/h excl. VAT (not a current quotation
 ## Benchmark protocol
 
 Run identical 2019 Q1 original assets on each PC (then representative larger quarter and boundary week). Report wall time, process CPU, peak RSS, physical disk/spool/log peaks, read/join/aggregate/load/QA times, artifact compressed bytes, counts and exact reconciliation. Measure upload/download separately. Compare against B03F0/DB02 under declared settings; benchmark aggregate queries against Full equivalents. Recompute estimates before committing to full rebuild or server rental.
+
+## Current decision (2026-12-09)
+
+Fixed PC only; two-PC and rental scenarios are historical alternatives. HICP packed storage may significantly reduce C4 physical insert load, but no new total-time forecast is justified until MIMIT and HICP benchmarks. Use pre-history checkpoint as independent Analytical base and preserve DB02 stopped candidate.
