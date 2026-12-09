@@ -93,7 +93,7 @@ def projection(n):
         w,wide=STRINGS[n];return "CONVERT("+("NVARCHAR" if wide else "VARCHAR")+"("+str(w)+"),CONVERT(VARBINARY(MAX),"+ident(n)+",1)) AS "+ident(n)
     return ident(n)
 def comparison(n):
-    return "CONVERT(VARBINARY(MAX),"+ident(n)+")" if n in STRINGS else ident(n)
+    return "CONVERT(VARBINARY(MAX),"+ident(n)+") AS "+ident(n) if n in STRINGS else ident(n)
 def count(c,sql,*params):return int(c.execute(sql,*params).fetchone()[0])
 def file_path(root,rel):
     req(isinstance(rel,str) and not Path(rel).is_absolute(),"Unsafe manifest path")
@@ -183,6 +183,7 @@ def load_partition(c,conn,a,cid,duck,grain,r,path,out,run,container_file):
     if receipt is not None:req(tuple(receipt)==(r["path"],n,total["observation_count"]),"SQL receipt mismatch")
     # ASCII pipe format with hex-encoded labels: no delimiter, NULL/empty, codepage or trailing-space ambiguity.
     # This file name is unique to this owner run, never overlaps the historical build.
+    a.cmd("docker","exec",cid,"test","!","-e",container_file)
     a.cmd("docker","cp",str(local),cid+":"+container_file)
     a.cmd("docker","exec","-u","0",cid,"chmod","0644",container_file)
     req(a.cmd("docker","exec",cid,"sha256sum",container_file).decode().split()[0]==sha(local),"SQL stage transfer hash")
@@ -226,6 +227,7 @@ def self_test():
     req(field("province_source","")=="0x" and field("fuel_label","é|\\n")=="0x"+("é|\\n".encode("utf-16le").hex()),"hex encoding")
     req(field("median_milli",Decimal("1234.25"))=="1234.25" and field("median_milli",None)=="","decimal")
     req(sum(v[1] for v in GRAINS.values())==19592220,"expected groups")
+    req(comparison("province_source").endswith(" AS [province_source]"),"Derived-table comparison alias")
     print("OPT06A_SELF_TEST_PASS",flush=True)
 
 def main():
@@ -280,6 +282,10 @@ def main():
             writer.commit()
         else:req(tuple(existing)==("analytical",version,index_sha),"Aggregation run identity")
         req(count(w,"SELECT COUNT_BIG(*) FROM wds.aggregation_input WHERE aggregation_run_id=?",run)==47,"SQL input count")
+        actual_inputs={str(v[0]):tuple(v[1:]) for v in w.execute("SELECT quarter,price_original_sha256,registry_original_sha256,price_normalized_sha256,registry_normalized_sha256,receipt_sha256,price_rows,registry_rows FROM wds.aggregation_input WHERE aggregation_run_id=?",run)}
+        wanted_inputs={k:(q["prices"]["raw"]["sha256"],q["registry"]["raw"]["sha256"],q["prices"]["normalized_sha256"],q["registry"]["normalized_sha256"],receipts[k],q["prices"]["canonical_rows"],q["registry"]["canonical_rows"]) for k,q in qs.items()}
+        req(actual_inputs==wanted_inputs,"SQL input lineage readback")
+        req({v[0]:int(v[1]) for v in w.execute("SELECT metric,metric_value FROM wds.aggregation_quality WHERE aggregation_run_id=? AND scope_key='GLOBAL'",run)}==TOTALS,"SQL QA lineage readback")
         writer.commit()
         duck=duckdb.connect();duck.execute("SET threads=4");duck.execute("SET memory_limit='4GiB'")
         completed=0;loaded=0;resumed=0;seen=set()
