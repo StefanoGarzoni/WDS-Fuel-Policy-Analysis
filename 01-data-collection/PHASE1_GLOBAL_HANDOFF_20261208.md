@@ -1,6 +1,6 @@
-# Phase 1 — consolidated source handoff (premerge)
+# Phase 1 — consolidated source handoff (accepted 2026-12-09)
 
-**Scope:** 42 active scoped S09 datasets, one explicit D13 exclusion; five categories. This is the source collection/integration workstream, not the physical database deployment. Final main acceptance is pending.
+**Scope:** 42 active scoped S09 datasets, one explicit D13 exclusion; five categories. This is the source collection/integration workstream, not the physical database deployment. Final source handoff acceptance PASS; [closure record](PHASE1_CLOSURE_20261209.md).
 
 ## Entry points
 
@@ -25,16 +25,16 @@ Every loader must be called on the single target with source-scoped exact typed 
 ## Receiving-team open gates and explicit limitations
 
 - B03F full historical MIMIT load, all later-category integration and full native HICP persistence, effective oil overlay policy, final cross-source regression, B04–B06 backup/restore and capacity. [Build/restore contract](database/BUILD_RESTORE.md). Final single-file build orchestrator and GUI/Python query instructions belong to this separate workstream.
-- 4 official press archives: prior local member/package verification, upload SHA and live metadata match; no fresh binary retrieval in this audit. The 144724Z archive is superseded OP-002, preserved only. Post-S09 item declined under D24 and not certified/loaded.
+- 4 official press archives: fresh owner retrieval and archive SHA/size/member checks PASS on 2026-12-09, including three exact certified source manifests; [review](gap-audit/evidence/PHASE1_FINAL_C5_REVIEW_20261209.json). The 144724Z archive is superseded OP-002, preserved only. Post-S09 item declined under D24 and not certified/loaded.
 - OPEC original 5970 files are owner-local only (D19). No upload or attempt to circumvent source rights. Structured certified SQL is reproducible from tracked files; original re-extraction requires authorized owner copies.
 - MIMIT normalized bulk files not all stored remotely: the exact deterministic reconstruction route and expected hashes are published. Cat4 stage verified inputs and canonical files, not complete raw-native re-normalization or renewed MASE assembly. Historical certificates and SQL proof scope retained without repetition.
 
 ## Final acceptance
 
-Premerge static review has matched 1390 path/blob references across the selected manifests and classified all 151 release assets. Main reconciliation must preserve independent B03F0 and B03F1 work. Final acceptance must record actual post-reconciliation tree checks and any remaining targeted retrieval evidence. No final physical database or final main release is asserted by this document.
+Premerge static review has matched 1390 path/blob references across the selected manifests and classified all 151 release assets. Main reconciliation preserved independent B03F0 and B03F1 work. The targeted C5 retrieval and generated loader gate passed on 2026-12-09. See the closure record for publication scope. No final physical database is asserted.
 
 ### Premerge reconciliation result
 
-[Recorded evidence](gap-audit/evidence/PHASE1_PREMERGE_RECONCILIATION_20261208.json): merged latest main into work branch at 4b86f241c6f904b00679746e96e239388ab9008b. All four independent main commits preserved; 77 shared migration bytes unchanged, all 81 numbered migrations contiguous, no files deleted, all 1390 selected path/blob checks matched. Main remains unchanged until acceptance.
+[Recorded evidence](gap-audit/evidence/PHASE1_PREMERGE_RECONCILIATION_20261208.json): merged latest main into work branch at 4b86f241c6f904b00679746e96e239388ab9008b. All four independent main commits preserved; 77 shared migration bytes unchanged, all 81 numbered migrations contiguous, no files deleted, all 1390 selected path/blob checks matched. This is the historical reconciliation checkpoint, before final acceptance.
 
-[Targeted final C5 check](gap-audit/verify_final_c5_retrieval.py) (Python 3.11+, Git, authenticated gh) downloads only the four original press archives (69,108,998 bytes) and verifies sizes, hashes, member counts and the three certified source manifests; superseded OP-002 is archive-only. Stages only three C5 source folders from a pinned Git commit and compares the deterministic generated SQL hashes with certified values. No Docker, SQL, database mutation, Cat4 replay or repeated B01 downloads. Exact code compiled, positive/negative fixture and mock Git/gh end-to-end pass; actual owner remote check is still required. Run with `python -B verify_final_c5_retrieval.py --repo <repo> --ref <pinned-commit> --out <new-folder-outside-repo>` and return final_c5_report.json. This is the remaining targeted retrieval evidence, not a new scientific gate.
+[Targeted final C5 check](gap-audit/verify_final_c5_retrieval.py) (Python 3.11+, Git, authenticated gh) downloads only the four original press archives (69,108,998 bytes) and verifies sizes, hashes, member counts and the three certified source manifests; superseded OP-002 is archive-only. Stages only three C5 source folders from a pinned Git commit and compares the deterministic generated SQL hashes with certified values. No Docker, SQL, database mutation, Cat4 replay or repeated B01 downloads. Exact code compiled, positive/negative fixture and mock Git/gh end-to-end pass; actual owner remote check passed on 2026-12-09. Run with `python -B verify_final_c5_retrieval.py --repo <repo> --ref <pinned-commit> --out <new-folder-outside-repo>` and return final_c5_report.json. The owner report and exact pin reconciliation are retained in [the final review](gap-audit/evidence/PHASE1_FINAL_C5_REVIEW_20261209.json); no repeat required.

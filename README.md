@@ -16,11 +16,11 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 **29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity PASS](01-data-collection/database/b03f0_review_20261208.json) · [B03F1 first-quarter candidate](01-data-collection/database/B03F1_INTEGRATED_LOAD_20261208.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
 
-## Phase 1 source handoff checkpoint (2026-12-08)
+## Phase 1 source handoff complete (2026-12-09)
 
 **42/42 active datasets have scoped S09 certification; GDELT is excluded (D13).** 13 fuel market, 8 policy, 10 electric mobility, 7 socioeconomic demand and 4 events/news. The final schema inventory has 81 numbered migrations and 95 physical table definitions. S09 does not imply full historical coverage or deployment of the single persistent database.
 
-[Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final main acceptance remains pending.
+[Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final source handoff acceptance PASS; see [closure record](01-data-collection/PHASE1_CLOSURE_20261209.md). The single physical database is a separate workstream and remains incomplete.
 
 ## Repository map
 

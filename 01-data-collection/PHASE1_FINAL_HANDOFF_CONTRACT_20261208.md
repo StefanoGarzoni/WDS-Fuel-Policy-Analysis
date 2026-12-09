@@ -36,3 +36,7 @@ No final merge, data modification, or new SQL execution occurred in this scope c
 ## Updated premerge checkpoint
 
 The [global handoff](PHASE1_GLOBAL_HANDOFF_20261208.md) supersedes pending route-binding statements above. Static route index 42/42 active; [global manifest](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) and category-specific manifests now published. MIMIT reconstruction and OPEC exception disposition explicit. Cat4 owner remote stage PASS. M3/M4 structural and routing reconciliation is documented; final GitHub acceptance and main publication remain pending. No new integrated SQL executed.
+
+## Final acceptance — 2026-12-09
+
+[Closure record](PHASE1_CLOSURE_20261209.md) supersedes the earlier pending acceptance checkpoints. All 42 active source routes, 81 numbered migrations and explicit exceptions are handed off; Cat4 and final C5 remote verification passed. Full physical DB build, capacity, validation, backup and restore remain the separate receiving workstream. No new SQL execution in this final gate.

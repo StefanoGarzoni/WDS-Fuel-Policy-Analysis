@@ -1,5 +1,5 @@
 {
-  "status": "GLOBAL_STATIC_HANDOFF_INDEX_PASS_PREMERGE",
+  "status": "GLOBAL_SOURCE_HANDOFF_ACCEPTANCE_PASS",
   "scope": "Source-specific certificates and reproducible load route index, not execution of whole database.",
   "counts": {
     "datasets": 43,
@@ -120,6 +120,14 @@
       "path": "01-data-collection/database/B03D_INTEGRATED_LOAD_20261203.md",
       "git_blob": "d5eb791e2df16c4e5e72d52b131e0cbd88c0b64f",
       "bytes": 7328
+    },
+    {
+      "path": "01-data-collection/gap-audit/evidence/PHASE1_FINAL_C5_REVIEW_20261209.json",
+      "git_blob": "4086e957ff7adbe85b30a2e1ab2bb21cce14e574"
+    },
+    {
+      "path": "01-data-collection/gap-audit/evidence/WDS_PHASE1_FINAL_C5_REPORT_20261209-091231.json",
+      "git_blob": "1587e1f23c6686685b480bc7a9d7347c4d2ff32b"
     }
   ],
   "ordered_migrations": [
@@ -2265,7 +2273,7 @@
       "sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
       "state": "uploaded",
       "role": "C5_RAW_SOURCE_ARCHIVE",
-      "proof": "Upload digest equals local SHA-256; metadata match; no new byte replay"
+      "proof": "Owner fresh archive SHA-256, size and member verification PASS 2026-12-09; exact source member manifest match"
     },
     {
       "tag": "official-press-raw-20261204",
@@ -2276,7 +2284,7 @@
       "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
       "state": "uploaded",
       "role": "C5_SUPERSEDED_OP002_ARCHIVE_NOT_CERTIFIED_INPUT",
-      "proof": "Upload digest equals local SHA-256; metadata match; no new byte replay"
+      "proof": "Owner fresh archive SHA-256, size and member verification PASS 2026-12-09; superseded OP-002, no certified member manifest applicable"
     },
     {
       "tag": "official-press-raw-20261204",
@@ -2287,7 +2295,7 @@
       "sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
       "state": "uploaded",
       "role": "C5_RAW_SOURCE_ARCHIVE",
-      "proof": "Upload digest equals local SHA-256; metadata match; no new byte replay"
+      "proof": "Owner fresh archive SHA-256, size and member verification PASS 2026-12-09; exact source member manifest match"
     },
     {
       "tag": "official-press-raw-20261204",
@@ -2298,7 +2306,7 @@
       "sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
       "state": "uploaded",
       "role": "C5_RAW_SOURCE_ARCHIVE",
-      "proof": "Upload digest equals local SHA-256; metadata match; no new byte replay"
+      "proof": "Owner fresh archive SHA-256, size and member verification PASS 2026-12-09; exact source member manifest match"
     },
     {
       "tag": "cat4-mase-r8-delta-20261204",
@@ -3779,8 +3787,8 @@
     "Full receiving-team DB build, capacity, backup/restore and all-scope HICP/oil effective vintage validation remain open.",
     "OPEC raw originals D19 owner local only; deterministic frozen structured SQL generation does not require originals.",
     "MIMIT normalized files reproducible from pinned raw, not all stored; Cat4 stage does not repeat full raw-native or MASE assembly.",
-    "Official press 4 archives have upload digest and metadata evidence, no fresh byte readback in this audit.",
     "Git blob pins identify exact bytes; SHA256 where certified recorded in linked manifests. Not a new SQL or data certification.",
-    "Official press 144724Z is a retained superseded OP-002 archive, not certified source input; no manifest expected for its 593 members."
+    "Official press 144724Z is a retained superseded OP-002 archive, not certified source input; no manifest expected for its 593 members.",
+    "C5 fresh archive retrieval and three generated SQL hashes PASS; no new SQL execution or OPEC original retrieval."
   ]
 }

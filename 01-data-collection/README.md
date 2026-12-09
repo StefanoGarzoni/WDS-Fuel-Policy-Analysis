@@ -6,7 +6,7 @@ The repository organizes datasets by **research domain** and then by **source**.
 
 **Integrated database (2026-12-05):** [B03E2 certified checkpoint](database/b03e2_review_20261205.json), 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables and migrations 001–068. [B03F0 capacity PASS](database/b03f0_review_20261208.json), [B03F1 first-quarter candidate](database/B03F1_INTEGRATED_LOAD_20261208.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
 
-**Current source handoff:** 42 active scoped S09 certificates, one explicit exclusion (D13), 81 ordered migrations and 95 table definitions. See [global handoff](PHASE1_GLOBAL_HANDOFF_20261208.md) and [machine-readable index](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json). Final main acceptance is pending; the physical database build is independent.
+**Current source handoff:** 42 active scoped S09 certificates, one explicit exclusion (D13), 81 ordered migrations and 95 table definitions. See [global handoff](PHASE1_GLOBAL_HANDOFF_20261208.md) and [machine-readable index](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json). Final source handoff acceptance PASS (2026-12-09); [closure record](PHASE1_CLOSURE_20261209.md). The physical database build is independent and remains open.
 
 ## Categories and what is beneath each one
 
@@ -162,4 +162,4 @@ ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly s
 **Category 4 checkpoint (2026-12-07):** [selected publication and numbered integration](socioeconomic-demand/CAT4_NUMBERED_INTEGRATION_20261207.md), [oil full bounded SQL PASS](socioeconomic-demand/CAT4_OIL_EFFECTIVE_PASS_20261207.md). 83 originals and 36 exports published plus MASE assets. 1/7 S09; 078–081 staged; no global database certification. Data publication mandatory before any category closure; previously recorded rights exceptions remain subject to explicit global audit.
 
 
-**2026-12-08 latest status:** 42 scoped S09 datasets + 1 deliberately closed (GDELT D13), across 43 dataset folders. [Cat4 7/7 scope certificates](socioeconomic-demand/CAT4_S09_CERTIFICATION_20261208.md); [global M2 audit started](gap-audit/M2_BASELINE_20261208.md). Full integrated category/phase build and restore pending; prior integrated census remains historical.
+**2026-12-08 latest status:** 42 scoped S09 datasets + 1 deliberately closed (GDELT D13), across 43 dataset folders. [Cat4 7/7 scope certificates](socioeconomic-demand/CAT4_S09_CERTIFICATION_20261208.md); [historical M2 audit baseline](gap-audit/M2_BASELINE_20261208.md). Full integrated category/phase build and restore pending; prior integrated census remains historical.
