@@ -135,7 +135,8 @@ def backing_disks(explicit):
     # Multiple physical drives: guard every candidate instead of guessing.
     roots=sorted({p.parent for p in selected},key=str)
     return roots,{'method':'Docker Desktop settings and bounded VHDX discovery','paths':[str(p) for p in sorted(selected,key=str)],'bytes':[p.stat().st_size for p in sorted(selected,key=str)]}
-def capacity(a,cache,out,st,roots,minimum=FLOOR,docker=True):
+def capacity(a,cache,out,st,*,roots,minimum=FLOOR,docker=True):
+    req(isinstance(roots,(list,tuple)) and bool(roots) and all(isinstance(p,Path) for p in roots),'physical backing path list required')
     paths=[cache,out,*roots];free={str(p):shutil.disk_usage(p).free for p in paths}
     virtual=None
     if docker:
@@ -241,7 +242,7 @@ def verify_receipt(c,q,r,st):
 def load_quarter(q,folder,p,a,f1,c,con,st,cache,out,roots,wanted,station_set,root,pilot,receipt):
     started=time.monotonic();qid=q['quarter']
     print('DB02_PREPARE',qid,flush=True)
-    cap=capacity(a,cache,out,st,40*GIB)
+    cap=capacity(a,cache,out,st,roots=roots,minimum=40*GIB)
     prepared=prepare(q,folder,root,p,a,cache,pilot)
     import normalize_full_original_price_quarter as pn
     import verify_original_price_sql_quarter_daily_bounded as pv
@@ -255,7 +256,7 @@ def load_quarter(q,folder,p,a,f1,c,con,st,cache,out,roots,wanted,station_set,roo
     rp,rc,ids=rv.spool(*prepared['registry'],spool/'r')
     plan=day_plan(pc,rc,q)
     req(len(rc)==prepared['registry'][1]['usable_source_days'],'registry usable day census')
-    capacity(a,cache,out,st,35*GIB)
+    capacity(a,cache,out,st,roots=roots,minimum=35*GIB)
     pdays=day_counts(c,PT,PRICE,q,'prices');rdays=day_counts(c,RT,REG,q,'registry')
     req(set(pdays)|set(rdays)<=set(plan),'unexpected live original day')
     for day in plan:require_complete_or_empty((pdays.get(day,0),rdays.get(day,0)),plan[day],day)
@@ -267,7 +268,7 @@ def load_quarter(q,folder,p,a,f1,c,con,st,cache,out,roots,wanted,station_set,roo
     first={PT:0,RT:0};second={PT:0,RT:0};added={PT:0,RT:0};days={}
     load_start=time.monotonic()
     for i,(day,(np,nr)) in enumerate(plan.items(),1):
-        capacity(a,cache,out,st,FLOOR,docker=False)
+        capacity(a,cache,out,st,roots=roots,minimum=FLOOR,docker=False)
         rrows=rv.expected_for_day(rp[day]) if day in rp else []
         prows=pv.load_day(pp[day]) if day in pp else {}
         req(len(rrows)==nr and len(prows)==np,'spool daily census')
@@ -291,7 +292,7 @@ def load_quarter(q,folder,p,a,f1,c,con,st,cache,out,roots,wanted,station_set,roo
         days[day]={'prices':np,'registry':nr,'matched':matched,'inserted_this_run':not existing}
         if i%5==0 or i==len(plan):
             c.execute('CHECKPOINT')
-            cap=capacity(a,cache,out,st)
+            cap=capacity(a,cache,out,st,roots=roots)
             print('DB02_LOAD',qid,i,len(plan),first,added,'rows_per_second_including_verification',round(sum(first.values())/max(1,time.monotonic()-load_start)),flush=True)
             put(out/'progress.json',{'quarter':qid,'day':day,'verified_twice':dict(second),'inserted_this_run':dict(added),'capacity':cap})
     req(first==second=={PT:q['prices']['canonical_rows'],RT:q['registry']['canonical_rows']},'exact quarter verification')
@@ -361,6 +362,26 @@ def self_test():
     pilot={'projection.json':{'tables':{t:{'page_bytes_per_row':9} for t in (PT,RT)}}}
     est=projection(FixtureFootprint,None,baseline,{PT:20,RT:30},cap,pilot)
     req(all(v['loaded_rows']==100 and v['measured_bytes_per_row']==10 for v in est['tables'].values()),'resume projection fixture')
+    # Exercise the actual capacity signature, real physical path list, mocked Docker df.
+    import tempfile, ast, inspect
+    with tempfile.TemporaryDirectory() as td:
+        root=Path(td)
+        class FixtureDocker:
+            @staticmethod
+            def cmd(*args):
+                return b'Filesystem 1024-blocks Used Available Capacity Mounted on\nfixture 100 1 99 1% /var/opt/mssql\n'
+        cap=capacity(FixtureDocker,root,root,{'container_id':'fixture'},roots=[root],minimum=0)
+        req(cap['docker_virtual_free']==99*1024 and cap['backing_free']>=0,'capacity real-path fixture')
+        try:capacity(FixtureDocker,root,root,{'container_id':'fixture'},roots=1,minimum=0)
+        except ValueError:pass
+        else:raise AssertionError('invalid physical roots accepted')
+        try:capacity(FixtureDocker,root,root,{'container_id':'fixture'},roots=[root],minimum=100*1024)
+        except ValueError:pass
+        else:raise AssertionError('virtual capacity floor ignored')
+    # Inspect every real capacity call in the runner, not only isolated happy-path fixtures.
+    tree=ast.parse(Path(__file__).read_text(encoding='utf8'))
+    calls=[x for x in ast.walk(tree) if isinstance(x,ast.Call) and isinstance(x.func,ast.Name) and x.func.id=='capacity']
+    req(len(calls)>=11 and all(len(x.args)==4 and any(k.arg=='roots' for k in x.keywords) for x in calls),'all capacity call sites keyword-bound')
     print('DB02_SELF_TEST_PASS',flush=True)
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
@@ -422,7 +443,7 @@ def main():
                 req(c.execute("SELECT COUNT_BIG(*) FROM wds.["+t+"] WHERE source_id=? AND (snapshot_date<'20150101' OR snapshot_date>='20261001')",sid).fetchone()[0]==0,'historical date outside scope')
                 req(old['counts'][t]<=counts[t]<=old['counts'][t]+FULL[t],'historical total beyond certified scope')
             fp=prior_check(f1,e2,d,c,old,marker)
-            cap=capacity(a,q.cache,q.out,st,40*GIB)
+            cap=capacity(a,q.cache,q.out,st,roots=roots,minimum=40*GIB)
             put(q.out/'preflight.json',{'counts':counts,'schema_equal':True,'prior_fingerprints':fp,'instance':st,'capacity':cap,'docker_storage':diskinfo,'python':sys.version,'zlib':zlib.ZLIB_RUNTIME_VERSION,'source_pins':proof})
             status['live_preflight']='PASS';print('DB01_LIVE_PASS',sum(counts.values()),len(counts),flush=True)
             if marker is None:
@@ -438,7 +459,7 @@ def main():
             req(all(x['compression']=='PAGE' for t in (PT,RT) for x in p.footprint(c)[t]['indexes']) and f1.prior_fingerprints(c)==fp and d.schema_snapshot(a,c)==schema,'compression/schema prior regression')
             if 'compressed_baseline' not in marker:
                 req(counts[PT]==old['counts'][PT] and counts[RT]==old['counts'][RT],'missing compressed pre-history baseline')
-                marker['compressed_baseline']={'footprint':p.footprint(c),'database_files':f1.file_sizes(c),'capacity':capacity(a,q.cache,q.out,st)}
+                marker['compressed_baseline']={'footprint':p.footprint(c),'database_files':f1.file_sizes(c),'capacity':capacity(a,q.cache,q.out,st,roots=roots)}
                 put(mark,marker)
             base=marker['compressed_baseline'];put(q.out/'compressed_baseline.json',base);status['compression']='PASS'
             sys.path.insert(0,str(root/p.R));sys.path.insert(0,str(root/p.P))
@@ -458,7 +479,7 @@ def main():
                 completed[qid]=r
                 for t in totals:totals[t]+=r['first_exact'][t]
                 allids.update(r['station_ids'])
-                cap=capacity(a,q.cache,q.out,st)
+                cap=capacity(a,q.cache,q.out,st,roots=roots)
                 est=projection(p,c,base,totals,cap,f0)
                 put(q.out/'aggregate.json',{'quarters':list(completed),'counts':totals,'projection':est,'database_files':f1.file_sizes(c),'elapsed_quarter_seconds':{k:v['seconds'] for k,v in completed.items()}})
                 print('DB02_QUARTER_PASS',i,47,qid,totals,'projected_remaining_GiB',round(est['remaining_estimated_bytes']/GIB,2),'physical_free_GiB',round(cap['backing_free']/GIB,2),flush=True)
@@ -473,7 +494,7 @@ def main():
             req(all(x['compression']=='PAGE' for t in (PT,RT) for x in p.footprint(c)[t]['indexes']),'final PAGE metadata')
             req(sum(r['first_exact'][PT] for r in completed.values())==FULL[PT] and sum(r['second_exact'][RT] for r in completed.values())==FULL[RT],'exact receipt totals')
             # No claim of whole-phase B04: historical facts verified per day; integrated final checks remain separate.
-            put(q.out/'final_census.json',{'counts':final,'expected':expected,'schema_after':schema,'prior_counts':old['counts'],'prior_fingerprints':fp,'instance':st,'historical_rows':totals,'quarters':47,'new_stations':len(allids-initial),'historical_snapshots':94,'unmatched_price_rows':sum(r['unmatched'] for r in completed.values()),'database_files':f1.file_sizes(c),'capacity':capacity(a,q.cache,q.out,st),'footprint':p.footprint(c),'second_inserted':0,'scope':'B03F historical MIMIT complete; C4/C5 and B04-B06 open'})
+            put(q.out/'final_census.json',{'counts':final,'expected':expected,'schema_after':schema,'prior_counts':old['counts'],'prior_fingerprints':fp,'instance':st,'historical_rows':totals,'quarters':47,'new_stations':len(allids-initial),'historical_snapshots':94,'unmatched_price_rows':sum(r['unmatched'] for r in completed.values()),'database_files':f1.file_sizes(c),'capacity':capacity(a,q.cache,q.out,st,roots=roots),'footprint':p.footprint(c),'second_inserted':0,'scope':'B03F historical MIMIT complete; C4/C5 and B04-B06 open'})
             status['history_integration']='PASS';print('DB02_MIMIT_ALL_47_PASS',totals,sum(final.values()),flush=True)
     except (Exception,KeyboardInterrupt) as exc:
         import traceback
