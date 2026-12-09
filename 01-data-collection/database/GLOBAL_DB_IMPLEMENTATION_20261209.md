@@ -26,3 +26,9 @@ DB06/DB07: one Python entry at repository root; manual prerequisite guide, no au
 ## Current runner pin
 
 Runner commit `ab4fddea24b6ed652b59be043d12ee88ff83f8ec`, blob `346903b1072c23790a29afa64a426825bc42b94b`. Static review additionally matched all 94 original archive records to the source manifest, distinct SHA/asset IDs and 4,277 certified price days. Resume projection uses actual index row census (including prior committed/partial quarters), not the prefix of receipts seen in the current run. Dedicated sparse-checkout offline CI configured; no successful CI run observed at publication. Owner command compiles exact bytes and runs self-test before applying; actual SQL not yet executed.
+
+## DB02 first owner run — 2026-12-09
+
+Owner evidence SHA-256 `7538647c4b9c1ea7034bdebc10944736d956b4c7d75de48d4ecea0bbcee65403`; ZIP CRC PASS, three JSON members independently reviewed. Runner compile/self-test and actual local DB01 static verification PASS (1392 references, 81 migrations). SQL identity/schema/census and prior fingerprint checks reached the capacity call before failure; no completed live preflight receipt, checkpoint, compression or historical writes. Error: main line 425, `capacity(a,q.cache,q.out,st,40*GIB)` bound integer to roots. Previous eight capacity call sites corrected to require keyword-only roots, with actual path and mocked df fixture plus AST validation of every call site. Isolated corrected capacity function fixtures passed (valid roots, invalid roots, insufficient virtual free, host-only); full revised runner self-test and SQL pending owner run. No reset or data deletion. Retain old evidence.
+
+**Current corrected runner** commit `523d64c9d45f9ab64f92a4477da09c9aba681821`, blob `a3eb077ee7f27990405ea5b97ae0f2226cf86905`. Supersedes earlier runner pin; same data contract and resume state.
