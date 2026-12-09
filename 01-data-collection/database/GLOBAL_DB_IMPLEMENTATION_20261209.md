@@ -22,3 +22,7 @@ DB03: apply exact 069–081 extension on checkpointed target, integrate C5 (trac
 DB04: 95 physical definitions vs live schema, exact source census, prior-scope regression, trusted constraints, DBCC CHECKDB, joins by temporal grain/unit/geography and availability, raw replay residual dispositions, performance.
 DB05: native compressed backup, split verified parts below GitHub per-asset limit, private release, manifest and clean retrieval. Plan restore storage separately.
 DB06/DB07: one Python entry at repository root; manual prerequisite guide, no automatic prerequisite install. Default verified backup restore; rebuild from pinned authorized inputs, verify mode; local credentials and read-only analyst access. Separate SETUP_DATABASE.md, SQL_GUI_GUIDE.md, PYTHON_DB_GUIDE.md. Independent clean checkout actual restore and read-only SQL/Python smoke tests before final PASS. No GUI development. No original OPEC upload against D19.
+
+## Current runner pin
+
+Runner commit `ab4fddea24b6ed652b59be043d12ee88ff83f8ec`, blob `346903b1072c23790a29afa64a426825bc42b94b`. Static review additionally matched all 94 original archive records to the source manifest, distinct SHA/asset IDs and 4,277 certified price days. Resume projection uses actual index row census (including prior committed/partial quarters), not the prefix of receipts seen in the current run. Dedicated sparse-checkout offline CI configured; no successful CI run observed at publication. Owner command compiles exact bytes and runs self-test before applying; actual SQL not yet executed.

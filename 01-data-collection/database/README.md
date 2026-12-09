@@ -391,3 +391,7 @@ Current routing: [63 catalog records mapped to the 42 active datasets and one ex
 ## B03F0 PASS / B03F1 candidate — 2026-12-08
 
 **Capacity checkpoint (2026-12-08):** [B03F0 PASS](b03f0_review_20261208.json), 10,408,803 original rows, six PAGE indexes, measured 7.747 GB to 0.868 GB, no change to B03E2. Estimated 40.43 GB additional full-history indexes/data, 178.41 GB host free after trial; one-quarter extrapolation only. [B03F1 first persistent quarter](B03F1_INTEGRATED_LOAD_20261208.md) staged, real SQL pending. Persistent census remains 29/31, 13,748,528 rows; remaining categories and final restore open.
+
+## DB01 / DB02 receiving workstream — 2026-12-09
+
+[Static final reconciliation PASS](db01_static_reconciliation_20261209.json): 1,392/1,392 path/blob references, 1,025 distinct paths, 81 migrations with prior 001–068 identical; all 94 MIMIT original manifest bindings match. [Global implementation and execution contract](GLOBAL_DB_IMPLEMENTATION_20261209.md). The [cumulative loader](db02_mimit_cumulative.py) replaces manual B03F1 execution; first 2019Q1 capacity gate then all remaining 46 pairs automatically, with restart-safe daily transactions and durable quarter evidence. Real DB01 live check, compile/self-test, incremental PAGE and SQL proof pending; no new persistent data claim. C4/C5 and final B04–B06 open.

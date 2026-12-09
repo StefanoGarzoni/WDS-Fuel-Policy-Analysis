@@ -16,6 +16,10 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 **29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity PASS](01-data-collection/database/b03f0_review_20261208.json) · [B03F1 first-quarter candidate](01-data-collection/database/B03F1_INTEGRATED_LOAD_20261208.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
 
+## Global database implementation (2026-12-09)
+
+[DB01 static reconciliation PASS](01-data-collection/database/db01_static_reconciliation_20261209.json): 1,392/1,392 final path/blob references and 81/81 migrations. [DB02 cumulative loader and delivery plan](01-data-collection/database/GLOBAL_DB_IMPLEMENTATION_20261209.md) supersedes manual B03F1; single run for all 47 MIMIT quarter pairs, live preflight and actual SQL pending. B03E2 is the last certified persistent census. No final release claim.
+
 ## Phase 1 source handoff complete (2026-12-09)
 
 **42/42 active datasets have scoped S09 certification; GDELT is excluded (D13).** 13 fuel market, 8 policy, 10 electric mobility, 7 socioeconomic demand and 4 events/news. The final schema inventory has 81 numbered migrations and 95 physical table definitions. S09 does not imply full historical coverage or deployment of the single persistent database.

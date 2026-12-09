@@ -20,7 +20,11 @@
     "raw_assets": 94,
     "raw_bytes": 7455296144,
     "prices": 385935154,
-    "registry": 94609790
+    "registry": 94609790,
+    "original_manifest_bindings": 94,
+    "distinct_raw_sha256": 94,
+    "certified_price_days": 4277,
+    "source_manifest_mismatches": []
   },
   "manifest_blobs": {
     "global": "f78b6b303c07bccf396e42f0ac4efadbc359254a",
@@ -33,5 +37,6 @@
   "limits": [
     "Actual remote Git tree/blob metadata reconciliation, not local cache verification or SQL.",
     "B03E2 live census and content pins required before mutation. No source/migration edits."
-  ]
+  ],
+  "runtime_status": "Owner DB01 live preflight and DB02 SQL pending"
 }
