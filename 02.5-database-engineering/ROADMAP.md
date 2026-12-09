@@ -19,3 +19,5 @@ Full implementation can reuse existing DB02 and B03 checkpoint path. Preserve li
 The first owner gate is [2019Q1 pilot](analytical/PILOT_2019Q1.md). Final territory/brand mappings, cross-quarter weekly merge, SQL load and independent restore remain open.
 
 Revised OPT03/04: fixed PC only, run MIMIT pilot first and five-flow HICP lossless packer next. OPT06 must test 083 SQL bulk loading and filtered expansion before activation; Full uses 080. [Decision and review](OPTIMIZATION_REVIEW_20261209.md).
+
+2026-12-09 owner terminal OPT04: MIMIT and five HICP flows PASS, evidence ZIP reported but not supplied for independent byte review. OPT05 global runner candidate committed; owner fixture and cumulative execution pending. The prior 2019Q1 pilot is reused only after exact artifact, source and boundary readback. All 47 source-label partitions and global weekly reconciliation required before SQL; province/brand/fuel mapping inventory remains a downstream gate.

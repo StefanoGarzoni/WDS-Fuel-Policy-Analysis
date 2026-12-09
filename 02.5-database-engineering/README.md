@@ -47,3 +47,5 @@ All 42 active datasets remain accounted for; 43 catalog entries include GDELT ex
 See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent SQL changes have been applied.
 
 **2026-12-09 revised execution decision:** fixed PC only; [scope optimization review](OPTIMIZATION_REVIEW_20261209.md) specifies lossless packed HICP in Analytical. Full keeps 080 original grain. All other non-MIMIT scopes retained. No server/laptop required. Earlier two-PC scenarios are historical alternatives, not active plans.
+
+**OPT04 owner terminal PASS (2026-12-09):** 2019Q1 MIMIT 389,743 aggregate groups across three preview grains and all five HICP packed flows PASS. OPT05 global candidate available; evidence ZIP not yet independently reviewed. See resource plan for measured times and limitations.

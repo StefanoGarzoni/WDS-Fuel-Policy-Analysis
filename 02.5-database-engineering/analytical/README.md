@@ -9,3 +9,5 @@ Planned Python `build_database.py` and `aggregate_mimit.py`, schema migrations, 
 Estimated local wall time 12–24 h on fixed PC or 8–18 h with both machines, conditional on measured normalization, C4/C5, transfer, validation and restore. Prefer existing PCs, independent jobs via private release packages and measured capacity; rental only if benchmark shows clear need.
 
 Fixed PC only. [HICP packing pilot](pack_hicp.py) and [083 SQL candidate](schema/083_hicp_packed_candidate.sql) are implemented but not yet runtime-certified. No SQL changes applied.
+
+[OPT05 global MIMIT runner](aggregate_mimit_global.py): fixed-PC-only resumable 47-quarter processing, exact weekly boundary recomputation, mapping inventories; owner run pending. OPT04 owner terminal reports both MIMIT and HICP pilot PASS; independent ZIP verification pending. No final SQL integration yet.
