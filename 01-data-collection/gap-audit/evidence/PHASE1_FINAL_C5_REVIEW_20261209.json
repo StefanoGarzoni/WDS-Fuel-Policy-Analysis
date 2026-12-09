@@ -1,0 +1,20 @@
+{
+  "status": "FINAL_C5_OWNER_REPORT_RECONCILIATION_PASS",
+  "date": "2026-12-09",
+  "tested_commit": "ea5d1d8ad4f9e0729dc587c009a385e6eabf86c0",
+  "report_path": "01-data-collection/gap-audit/evidence/WDS_PHASE1_FINAL_C5_REPORT_20261209-091231.json",
+  "report_git_blob": "1587e1f23c6686685b480bc7a9d7347c4d2ff32b",
+  "uploaded_report_sha256": "86760f07fbd2054362245911e8140d8d9a06e87fe56a60457e1e16b45c0b129d",
+  "uploaded_report_bytes": 2094,
+  "archives": 4,
+  "archive_bytes": 69108998,
+  "members": 2486,
+  "manifest_bound_members": 1893,
+  "superseded_members": 593,
+  "generated_sql": 3,
+  "all_archive_ids_sizes_counts_and_hashes_match": true,
+  "all_generator_hashes_match": true,
+  "owner_terminal_runner_integrity": "PASS",
+  "owner_terminal_self_test": "PASS",
+  "limits": "No SQL execution; no OPEC original retrieval; no Cat4 or B01 replay."
+}

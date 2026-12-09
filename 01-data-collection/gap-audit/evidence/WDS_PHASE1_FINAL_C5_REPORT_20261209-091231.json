@@ -1,0 +1,63 @@
+{
+  "status": "FINAL_C5_RETRIEVAL_AND_GENERATORS_PASS",
+  "archives": [
+    {
+      "name": "official-press_raw_20261204T144645Z.tar.gz",
+      "asset_id": 833831047,
+      "bytes": 537,
+      "sha256": "fdf40d1b01d91ce49429ecc62fdfdfc7a33882760489fe4d0ce2b445922b8f28",
+      "members": 1,
+      "role": "CERTIFIED_ORIGINALS",
+      "member_manifest": "EXACT_MATCH"
+    },
+    {
+      "name": "official-press_raw_20261204T144724Z.tar.gz",
+      "asset_id": 833831024,
+      "bytes": 16437002,
+      "sha256": "d3afc23eb4e386d462fb3f5b54e094130a74da6a5a8b6bb42f9e14a443e97698",
+      "members": 593,
+      "role": "SUPERSEDED_OP002_ARCHIVE_ONLY",
+      "member_manifest": "NOT_APPLICABLE_SUPERSEDED"
+    },
+    {
+      "name": "official-press_raw_20261204T152704Z.tar.gz",
+      "asset_id": 833831022,
+      "bytes": 27326734,
+      "sha256": "a41484d6500abe6b2032db647fc4792ec352fb40fc3162bd649cec3b0d0df3f8",
+      "members": 979,
+      "role": "CERTIFIED_ORIGINALS",
+      "member_manifest": "EXACT_MATCH"
+    },
+    {
+      "name": "official-press_raw_20261204T192141Z.tar.gz",
+      "asset_id": 833831021,
+      "bytes": 25344725,
+      "sha256": "431f5323d53b80aa3fa2b8424c9224a4cf75ae9fecbec2713fdc8a426985c116",
+      "members": 913,
+      "role": "CERTIFIED_ORIGINALS",
+      "member_manifest": "EXACT_MATCH"
+    }
+  ],
+  "generated_sql": [
+    {
+      "dataset": "eu-sanctions",
+      "bytes": 9786700,
+      "sha256": "525e59a33454595498b5768d884752cfff8ec7fc9a1192df1fa2dd61b5bdad54",
+      "status": "PASS"
+    },
+    {
+      "dataset": "official-press",
+      "bytes": 11876472,
+      "sha256": "18dfc6998d440898ee7606f2cb0408d3e39fe36312df8908f91ffaf2ae6f7e96",
+      "status": "PASS"
+    },
+    {
+      "dataset": "opec-decisions",
+      "bytes": 1501204,
+      "sha256": "4dbecfb6e67150f3485e8230e10e970428f21269d66a1aadfa322e10acda2dc3",
+      "status": "PASS"
+    }
+  ],
+  "limits": "No SQL execution; no OPEC original retrieval; no Cat4 or B01 replay.",
+  "commit": "ea5d1d8ad4f9e0729dc587c009a385e6eabf86c0"
+}
