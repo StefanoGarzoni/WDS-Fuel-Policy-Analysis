@@ -26,12 +26,17 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 [Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final source handoff acceptance PASS; see [closure record](01-data-collection/PHASE1_CLOSURE_20261209.md). The single physical database is a separate workstream and remains incomplete.
 
+## Phase 2.5 — Database Engineering & Optimization (2026-12-09)
+
+Design initiated: [two database profiles](02.5-database-engineering/README.md), Analytical (default) and Full (optional). The source scope, certificates and prior build evidence remain intact. No completed optimized build or restore is claimed. [Literature replication matrix](02-literature-review/SYNTHESIS.md#handoff-to-phase-03) identifies analyses needing station-level history.
+
 ## Repository map
 
 | Phase / directory | What you find inside | Why it exists |
 | --- | --- | --- |
 | **[01 · Data Collection & Integration](01-data-collection/README.md)** | Five dataset categories → source folders → raw/processed data, ingestion code and discrepancy records | Builds comparable, provenance-backed facts |
 | **[02 · Literature Review & Related Work](02-literature-review/README.md)** | Relevant studies, data, methods, published findings and links to our research | Establishes the state of the art |
+| **[02.5 · Database Engineering & Optimization](02.5-database-engineering/README.md)** | Analytical and full SQL database profiles, aggregation contracts, ER, build/restore, performance evidence | Delivers reproducible databases suited to different research grains |
 | **[03 · Statistical & AI-Assisted Analysis](03-statistical-ai-analysis/README.md)** | EDA, statistical inference, policy-event studies, figures, ML and benchmarking | Produces the project's original analytical results |
 | **[04 · Time-Series Forecasting](04-time-series-forecasting/README.md)** | Historical backtests, temporal features and petrol/diesel forecasting models | Evaluates out-of-sample prediction |
 | **[05 · Agentic Analytics Platform](05-agentic-dashboard/README.md)** | Analytics dashboard, ingestion agent and analytical research agent | Makes evidence queryable and extensible |
@@ -41,7 +46,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 ## How to navigate
 
 ```text
-README.md                         ← project goals and six phases
+README.md                         ← project goals and phases, including Phase 2.5
 └── 01-data-collection/README.md ← dataset-category map and collection workflow
     └── <category>/README.md     ← datasets in the category, with links and purpose
         └── <dataset>/README.md  ← individual source, columns, files and processing
@@ -55,7 +60,7 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 
 ## End-to-end data flow
 
-**Research question → required variables → source discovery → raw snapshots → validation and verified corrections → atomic SQL tables → integrated views → related work → original statistical and AI-assisted analysis → forecasting → scientific report.**
+**Research question → required variables → source discovery → raw snapshots → validation and verified corrections → certified source facts → related work → Phase 2.5 database profiles and integrated views → original statistical and AI-assisted analysis → forecasting → scientific report.**
 
 [Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
 

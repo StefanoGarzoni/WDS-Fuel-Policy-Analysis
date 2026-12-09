@@ -1,0 +1,45 @@
+# Phase 2.5 — Database Engineering & Optimization
+
+**Status: design initiated 2026-12-09; implementation and benchmarks pending.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase delivers two independently reproducible SQL Server database profiles from the same frozen inputs. It does not collect new sources or produce Phase 3 scientific findings.
+
+## Motivation
+
+The 47 MIMIT quarter pairs contain 385,935,154 certified price facts and 94,609,790 station-day registry facts. The 2019 Q1 pilot demonstrated PAGE compression, but the cumulative SQL load is costly (normalization, index maintenance, exact readbacks and logging). Most cross-source research needs territorial/temporal aggregates rather than individual station histories. Preserve the information in immutable archives while reducing the default database's physical footprint.
+
+## Two modes
+
+| Profile | Purpose | MIMIT storage | Other certified data |
+| --- | --- | --- | --- |
+| [Analytical](analytical/README.md) (default) | Phase 3–6 aggregate research and ordinary use | Province-day without brand, province-week with brand, province-month without brand; QA and lineage; current daily feed retained | Same certified scope, including full HICP and ACI |
+| [Full](full/README.md) | Station-level studies, granular replication and unrestricted historical queries | All certified historical price and registry facts plus the Analytical outputs | Same certified scope |
+
+The Full profile is a semantic superset of Analytical. Both are independently usable and have separate database identities, manifests, build/restore evidence and backups. No silent empty-table interpretation in Analytical: a profile capability manifest and documentation identify unavailable historical-grain queries; compatibility views must reject or clearly expose unavailable scope, not suggest historical completeness.
+
+## Shared documents
+
+- [Architecture and decisions](ARCHITECTURE.md)
+- [Resource planning and benchmarks](RESOURCE_PLAN.md)
+- [Implementation roadmap and acceptance gates](ROADMAP.md)
+- [Installation and usage contract](SETUP_DATABASE.md)
+- [Analytical methodology](analytical/AGGREGATION_METHODOLOGY.md)
+- [Analytical ER](analytical/ER.md) / [Full ER](full/ER.md)
+- [Literature replication matrix](../02-literature-review/SYNTHESIS.md#handoff-to-phase-03)
+
+## Planned entry point
+
+From repository root after following manual prerequisites:
+
+```bash
+python setup_database.py
+python setup_database.py --mode analytical --rebuild
+python setup_database.py --mode full
+python setup_database.py --mode full --rebuild
+python setup_database.py --mode analytical --verify
+python setup_database.py --mode full --verify
+```
+
+These are the interface contract, **not executable commands yet**. Default mode is Analytical; default operation is verified backup download and restore. Rebuild uses certified source inputs (D19 structured route for OPEC rights exception), verify is read-only. No automatic system dependency installation. A single entry point delegates to separate profile-specific Python modules.
+
+## Storage and provenance
+
+All 42 active datasets remain accounted for; 43 catalog entries include GDELT excluded under D13. Preserve original bytes, hashes, scopes, source vintages, QA and code in Phase 1 and private Releases, with documented rights exceptions. Analytical aggregation is a change in persisted grain, not source deletion or blanket claim that all raw records remain queryable. Full and Analytical builds must be independently certified and restored before delivery. No live database has been modified by this design commit.

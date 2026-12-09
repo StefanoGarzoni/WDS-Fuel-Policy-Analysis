@@ -1,0 +1,36 @@
+# Resource and time planning
+
+**All estimates are provisional, not validated full-build benchmarks.** Wall-clock compute time excludes human scientific interpretation. Initial assumptions: fixed PC i9-10850K (10C/20T), 32 GB RAM, Windows/Docker Desktop/SQL Server 2022 Developer, laptop reported comparable but sustained performance, free disk and network not yet measured. Machines are in different locations.
+
+## Measured baseline
+
+- B03E2: 13,748,528 rows; SQL data allocation about 8.6 GB (decimal) before historical MIMIT.
+- [B03F0 pilot](../01-data-collection/database/b03f0_review_20261208.json): 10,408,803 historical rows; PAGE allocation 0.868 GB, uncompressed 7.747 GB; projected complete MIMIT history PAGE allocation 40.43 GB and compressed history backup 22.67 GB. Projection does not include other sources, work files or restore headroom.
+- Reported DB02 observed pace about 7,576 rows/s for one completed quarter; not a whole-pipeline or isolated price-only benchmark.
+- Category 4: 47,522,741 numeric and 27,360,381 missing native positions; still required in both profiles. Missing positions need not be physically one row per cell; use certified native encoding.
+
+## Planning scenarios
+
+| Mode / hardware | Build + validation + backup/restore, indicative | Notes |
+| --- | --- | --- |
+| Full, fixed PC | 34–50 h | Existing cumulative strategy; additional Analytical summaries may add time |
+| Full, two PCs | 21–33 h | Conditional on efficient independent preparation and final load; SQL master may remain bottleneck |
+| Analytical, fixed PC | 12–24 h | Original scan/join/aggregation plus non-MIMIT integration; benchmark pending |
+| Analytical, two PCs | 8–18 h | Independent quarter packages; transfer and merge included as planning allowance, not guaranteed |
+| Full, rented dedicated server | 4–8 h load target, plus setup/validation/backup/restore | Only after optimized bulk-load benchmark; 3–4 h total not promised |
+| Analytical, rented dedicated server | Measure after pilot | No initial rental planned |
+
+Recommended planning free disk (not measured requirements): Full at least 150 GB, preferably 250 GB or more; Analytical at least 100 GB, preferably 150 GB or more. Check actual physical host disk, Docker VHDX, SQL data/log, temp, cache, backups and independent restore simultaneously before execution. Use a fail-closed capacity gate based on measured pilot peaks. Do not rely on Docker virtual free space. Retain reserve, not just expected final size.
+
+| Hardware | Recommended use |
+| --- | --- |
+| Existing fixed PC | 10C/20T, 32 GB RAM, local NVMe/SSD; master DB and final validation |
+| Comparable laptop | Independent partitions; adapt parallelism to measured cooling, memory, disk and WAN |
+| Recommended single Full-build workstation | 24–32+ physical cores, 128 GB RAM, 1–2 TB fast NVMe |
+| Optional rented bare metal | 32–64 physical cores, 128–256+ GB RAM, at least 1 TB NVMe, Linux; verify SQL Server Developer nonproduction terms, hourly availability and actual price before order |
+
+Previous planning rental estimate ~1.86 EUR/h excl. VAT (not a current quotation); 24 h at that assumed rate ~44.64 EUR excl. VAT. Existing PC energy illustration at 150–250 W average and 0.30 EUR/kWh: Full 34–50 h ~1.53–3.75 EUR; Analytical 12–24 h ~0.54–1.80 EUR. Not measured electricity or incremental costs; two-PC consumption depends on total machine-hours, not just elapsed wall time. No rental authorization or purchase implied.
+
+## Benchmark protocol
+
+Run identical 2019 Q1 original assets on each PC (then representative larger quarter and boundary week). Report wall time, process CPU, peak RSS, physical disk/spool/log peaks, read/join/aggregate/load/QA times, artifact compressed bytes, counts and exact reconciliation. Measure upload/download separately. Compare against B03F0/DB02 under declared settings; benchmark aggregate queries against Full equivalents. Recompute estimates before committing to full rebuild or server rental.

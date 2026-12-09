@@ -1,0 +1,17 @@
+# Implementation roadmap
+
+**All OPT gates pending as of design commit.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
+
+| Gate | Deliverable / acceptance |
+| --- | --- |
+| OPT01 | Freeze dual-profile contract, current source pins, document rationale, literature matrix and recovery strategy |
+| OPT02 | New ER/data dictionary, actual numbered SQL migrations, analytical grain/keys/units, profile capability registry, exact QA/lineage contracts |
+| OPT03 | Implement shared asset retrieval and resumable quarter engine, profile-specific Python runners, deterministic Parquet packaging, bulk SQL integration, fixtures |
+| OPT04 | Actual 2019 Q1 benchmark on fixed PC and laptop; raw-to-aggregate count/sum/distribution reconciliation, ISO boundary and missingness cases; choose worker settings |
+| OPT05 | Run disjoint quarter jobs; combine and certify all 47 pairs, cross-quarter weeks and all analytical grain outputs; no double counting |
+| OPT06 | Integrate remaining C4/C5 using exact existing load routes; validate all 42 active datasets, both profiles' declared capabilities and full non-MIMIT scope |
+| OPT07 | Exact aggregate equivalence against full/scoped references, regression joins, schema, constraints, query benchmarks, repeat-zero and failure/restart tests |
+| OPT08 | Root Python entry point, pinned dependencies, manual setup, GUI/Python guides, profile backup manifests, publish verified chunks only |
+| OPT09 | Independent clean-clone download and actual restore for each profile; verify schema, census, lineage, profile, query access and docs; close only validated deliverables |
+
+Full implementation can reuse existing DB02 and B03 checkpoint path. Preserve live run/cache/volume; no destructive migration or reset. Analytical can be delivered first; Full may remain implementation-ready but not certified until actual build and independent restore pass. Distinguish design, implementation, run and release status.

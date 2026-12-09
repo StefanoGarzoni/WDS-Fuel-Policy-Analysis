@@ -25,7 +25,7 @@ Keep association, identified policy effects and prediction distinct. Use chronol
 
 ## Connection to the rest of the repository
 
-Inputs: validated facts and analytical views from [Phase 01](../01-data-collection/README.md), and published findings/methods/hypotheses from [Phase 02](../02-literature-review/README.md).
+Inputs: certified sources from [Phase 01](../01-data-collection/README.md), the [Phase 2.5 Analytical database](../02.5-database-engineering/analytical/README.md) by default (Full profile or certified targeted extracts when station-level detail is required), and published findings/methods/hypotheses from [Phase 02](../02-literature-review/README.md). Consult the [replication matrix](../02-literature-review/SYNTHESIS.md#handoff-to-phase-03) before choosing a profile; preserve actual study designs and identify unavailable external variables.
 
 Outputs: original results, reproducible notebooks/scripts, figures, statistical summaries, hypothesis-to-evidence map and benchmark comparisons for Phases 04–06.
 
