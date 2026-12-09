@@ -49,3 +49,5 @@ See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent
 **2026-12-09 revised execution decision:** fixed PC only; [scope optimization review](OPTIMIZATION_REVIEW_20261209.md) specifies lossless packed HICP in Analytical. Full keeps 080 original grain. All other non-MIMIT scopes retained. No server/laptop required. Earlier two-PC scenarios are historical alternatives, not active plans.
 
 **OPT04 owner terminal PASS (2026-12-09):** 2019Q1 MIMIT 389,743 aggregate groups across three preview grains and all five HICP packed flows PASS. OPT05 global candidate available; evidence ZIP not yet independently reviewed. See resource plan for measured times and limitations.
+
+**OPT05 owner terminal PASS:** 47/47 historical quarters, 19,592,220 source-label aggregate rows. OPT06A coordinated restore and MIMIT SQL bulk load candidate implemented; owner SQL runtime pending. Analytical remains unpublished until remaining C4/C5 and final acceptance.

@@ -1,0 +1,21 @@
+{
+  "status": "OWNER_TERMINAL_PASS_ZIP_PENDING_INDEPENDENT_REVIEW",
+  "source_commit": "e85cda202976db76ccf9fabd025a7d8edf4eac9d",
+  "runner_commit": "48953661c1fbca99d9826002e48c9a2d80fa7f0c",
+  "reported_zip_sha256": "b7b8acb588454595e5b8a2c7152f9cd9fe741c4b4ca0ddf7533fefbd8f46955c",
+  "quarters": 47,
+  "prices": 385935154,
+  "registry": 94609790,
+  "groups": {
+    "daily": 12750038,
+    "weekly": 6418780,
+    "monthly": 423402
+  },
+  "observations": {
+    "eligible": 385738637,
+    "anomalies": 196517,
+    "matched": 385070142,
+    "unmatched": 865012
+  },
+  "sql_loaded": false
+}
