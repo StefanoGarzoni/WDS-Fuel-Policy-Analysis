@@ -21,3 +21,14 @@ The first owner gate is [2019Q1 pilot](analytical/PILOT_2019Q1.md). Final territ
 Revised OPT03/04: fixed PC only, run MIMIT pilot first and five-flow HICP lossless packer next. OPT06 must test 083 SQL bulk loading and filtered expansion before activation; Full uses 080. [Decision and review](OPTIMIZATION_REVIEW_20261209.md).
 
 2026-12-09 owner terminal OPT04: MIMIT and five HICP flows PASS, evidence ZIP reported but not supplied for independent byte review. OPT05 global runner candidate committed; owner fixture and cumulative execution pending. The prior 2019Q1 pilot is reused only after exact artifact, source and boundary readback. All 47 source-label partitions and global weekly reconciliation required before SQL; province/brand/fuel mapping inventory remains a downstream gate.
+
+## Deferred repository maintenance — Actions artifact cleanup (TODO)
+
+**Deferred by owner on 2026-12-09.** Start only after the fixed-PC analytical build has completed and the global analytical database is ready, validated and usable. Not a blocker for OPT05–OPT09 or Phase 3 readiness; do not interrupt the current local run. Owner confirmed Actions disabled and zero-dollar budget configured.
+
+Read-only audit on 2026-12-09: 933 unexpired Actions artifacts, 7,020,154,404 bytes total; 51 MIMIT registry S06 artifacts account for 6,994,700,212 bytes (99.64%). Of these, 47 from certified run 45156535165 account for 6,474,202,072 bytes; four earlier artifacts account for 520,498,140 bytes. Remaining 882 artifacts (25,454,192 bytes) should be retained for now. All 47 registry originals were matched to Release asset metadata (ID, name, size, SHA-256) against frozen M4 pins; original source bytes were not redownloaded in this audit. Certified normalizers and normalized SHA pins are retained in Git. S06 workflow artifact contents include normalized CSV, QA JSON and anomaly ledger.
+
+- [ ] Refresh artifact inventory and dependency audit after database readiness; confirm which historical QA and anomaly ledgers must be archived, including differences in earlier runs.
+- [ ] Preserve and independently verify required evidence and its provenance before deleting any redundant artifact; never delete Release assets or source certificates. Preserve the small remaining artifacts unless separately reviewed.
+- [ ] Prepare a pinned, dry-run-first, explicitly authorized local gh/PowerShell cleanup procedure with exact artifact IDs and hash receipts; connector has no Actions artifact DELETE operation. No deletion performed during audit.
+- [ ] Verify remaining inventory and billing/storage after authorized cleanup; distinguish current physical bytes from accumulated monthly usage.
