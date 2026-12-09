@@ -51,3 +51,5 @@ See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent
 **OPT04 owner terminal PASS (2026-12-09):** 2019Q1 MIMIT 389,743 aggregate groups across three preview grains and all five HICP packed flows PASS. OPT05 global candidate available; evidence ZIP not yet independently reviewed. See resource plan for measured times and limitations.
 
 **OPT05 owner terminal PASS:** 47/47 historical quarters, 19,592,220 source-label aggregate rows. OPT06A coordinated restore and MIMIT SQL bulk load candidate implemented; owner SQL runtime pending. Analytical remains unpublished until remaining C4/C5 and final acceptance.
+
+**OPT06A owner terminal PASS:** analytical SQL database restored and 182/182 MIMIT partitions loaded; 19,592,220 aggregate groups. OPT06B coordinated loader candidate published; no final certification yet.
