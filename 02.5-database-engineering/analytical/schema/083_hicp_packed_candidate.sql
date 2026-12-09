@@ -61,8 +61,10 @@ RETURNS TABLE AS RETURN
             SELECT x.run_length,x.raw_token,x.projected_text,
                 SUM(CONVERT(BIGINT,x.run_length)) OVER (ORDER BY CONVERT(INT,j.[key]) ROWS UNBOUNDED PRECEDING) AS end_pos
             FROM OPENJSON(CONVERT(NVARCHAR(MAX),DECOMPRESS(s.runs_payload))) j
-            CROSS APPLY OPENJSON(j.value) WITH (
-                run_length INT '$[0]',raw_token NVARCHAR(128) '$[1]',projected_text NVARCHAR(128) '$[2]'
+            CROSS APPLY (
+                SELECT CONVERT(INT,JSON_VALUE(j.value,'$[0]')) AS run_length,
+                       CONVERT(NVARCHAR(128),JSON_VALUE(j.value,'$[1]')) AS raw_token,
+                       CONVERT(NVARCHAR(128),JSON_VALUE(j.value,'$[2]')) AS projected_text
             ) x
         ) z
     ) r

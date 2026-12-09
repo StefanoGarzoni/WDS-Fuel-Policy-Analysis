@@ -19,7 +19,7 @@ EVIDENCE="c7fe702d65339b39b253fab2062183840ef6881f44a2d41e3b6102ba7a67d0dc"
 STAGER="723fec0dc1c77005c1c1892c4e490ba38803b5d5"
 STAGE_MANIFEST="448d19bfcbc5acde8775b4ef822dac802a5ca10c"
 PACK="8dc37ad4afb182188d832ee27afccb11729e65d1"
-HDDL="c095d9de7aab8e2802962d9d2f2698c3fc9c7b56"
+HDDL_PATH=Path(__file__).with_name("083_hicp_packed_candidate.sql")
 MGEN="5db029ec9fc7af973ee4c1f22c469f6a0f329887"
 MLOAD="aa3b9dbde8d4f0f5cc1ed13f492a7d4008e3b8f8"
 C5PIN="eefad69a450f8e0db4f48dacab84a7b6e1eb12dd"
@@ -106,16 +106,30 @@ def stage_c4(x,work):
     for n,v in r["canonical_files"].items():
         f=root/"canonical"/n;req(f.stat().st_size==v["bytes"] and sha(f)==v["sha256"],"Canonical stage pin")
     return root,r
+def outer_transaction(c):
+    count(c,"SELECT COUNT_BIG(*) FROM wds.opt06b_receipt")
+    n=count(c,"SELECT @@TRANCOUNT")
+    if n==0:c.execute("BEGIN TRANSACTION")
+    req(count(c,"SELECT @@TRANCOUNT")==1,"Outer transaction boundary")
 def migration(conn,x,j,work):
     results={}
     for m in j["ordered_migrations"][68:]:
         p=m["path"];b=raw(x.repo,REF,p,m["git_blob"]);req(len(b)==m["bytes"],"Migration size")
         key="migration_"+Path(p).name
         def apply(c,b=b):
-            run_sql(c,b.decode("utf-8-sig"));return {"path":p,"git_blob":m["git_blob"]}
+            outer_transaction(c)
+            run_sql(c,b.decode("utf-8-sig"))
+            req(count(c,"SELECT @@TRANCOUNT")==1,"Migration transaction boundary")
+            return {"path":p,"git_blob":m["git_blob"]}
         results[key]=step(conn,key,hashlib.sha256(b).hexdigest(),apply)
-    b=raw(x.repo,CODE_REF,AN+"schema/083_hicp_packed_candidate.sql",HDDL)
-    results["083"]=step(conn,"migration_083_packed",hashlib.sha256(b).hexdigest(),lambda c:(run_sql(c,b.decode("utf-8-sig")) and {} ) or {"git_blob":HDDL})
+    b=HDDL_PATH.read_bytes()
+    req(blob(b)==x.hddl_blob,"Packed DDL pin")
+    def packed(c):
+        outer_transaction(c)
+        run_sql(c,b.decode("utf-8-sig"))
+        req(count(c,"SELECT @@TRANCOUNT")==1,"Packed DDL transaction boundary")
+        return {"git_blob":x.hddl_blob}
+    results["083"]=step(conn,"migration_083_packed",hashlib.sha256(b).hexdigest(),packed)
     return results
 
 def packed_rows(path,pack):
@@ -166,13 +180,14 @@ def hicp_scope(conn,inp,source,path,report,native,pack):
         req(tuple(got[1:9])==fields and got[9],"HICP existing scope conflict");sid=got[0];inserted=0
     req(sorted(tuple(v) for v in cur.execute("SELECT original_sha256,role FROM wds.hicp_packed_original WHERE scope_id=?",sid))==sorted(tuple(v) for v in inp["refs"]),"HICP original refs")
     hicp_readback(cur,sid,h,rows,pin,pack)
-    cur.execute("UPDATE wds.hicp_packed_scope SET complete=1 WHERE scope_id=?",sid);conn.commit()
-    # Read back after commit and exercise SQL expansion for an actual series.
-    hicp_readback(cur,sid,h,rows,pin,pack)
+    cur.execute("UPDATE wds.hicp_packed_scope SET complete=1 WHERE scope_id=?",sid)
+    # Check actual expansion before committing visibility.
     sample=next((v for v in rows if v[2]=="IT"),rows[0]);runs=json.loads(gzip.decompress(sample[5]).decode("utf-16le"))
     wanted=[(i+1,h["axis_native"][i],token,None if proj is None else Decimal(proj)) for i,(token,proj) in enumerate([(t,p) for k,t,p in runs for _ in range(k)])]
     actual=[tuple(v) for v in cur.execute("SELECT pos,raw_period,raw_token,projected FROM wds.fn_hicp_packed_positions(?,?) WHERE row_id=? ORDER BY pos",inp["code"],sample[2],sample[0])]
     req(actual==wanted,"HICP actual filtered SQL expansion")
+    conn.commit()
+    hicp_readback(cur,sid,h,rows,pin,pack)
     conn.commit()
     return {"series":len(rows),"numeric":report["numeric"],"missing":report["missing"],"inserted":inserted,"matrix_sha256":pin,"sql_double_readback":True,"sql_expansion_pass":True}
 
@@ -189,6 +204,16 @@ def native_scope(conn,inp,source,work,native,guard):
 def native_verify(c,r):
     got=c.execute("SELECT complete,expected_series,expected_numeric,expected_missing,expected_batches FROM wds.cat4_native_scopes WHERE scope_key=?",r["scope_key"]).fetchone()
     req(got is not None and tuple(got)==(True,r["series"],r["numeric"],r["missing"],r["batches"]),"Native resume metadata")
+    sid=c.execute("SELECT scope_id FROM wds.cat4_native_scopes WHERE scope_key=?",r["scope_key"]).fetchone()[0]
+    if r["provider"]=="Eurostat":
+        series=count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_euro_series WHERE scope_id=?",sid)
+        numeric=count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_euro_numeric WHERE scope_id=?",sid)
+        missing=count(c,"SELECT COALESCE(SUM(CONVERT(BIGINT,last_pos)-first_pos+1),0) FROM wds.cat4_euro_missing WHERE scope_id=?",sid)
+    else:
+        series=count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_istat_series WHERE scope_id=?",sid)
+        numeric=count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_istat_obs WHERE scope_id=? AND raw_value IS NOT NULL AND DATALENGTH(raw_value)>0",sid)
+        missing=count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_istat_obs WHERE scope_id=? AND (raw_value IS NULL OR DATALENGTH(raw_value)=0)",sid)
+    req((series,numeric,missing)==(r["series"],r["numeric"],r["missing"]),"Native physical scope census")
 
 def docs_oil(conn,x,root,guard,catalog,g,road):
     d=root/"canonical";ds=read(d/"document_snapshots.json");os_=read(d/"document_objects.json")
@@ -276,8 +301,9 @@ def c5_load(conn,work,m,ds,loaders):
         def run(c):
             # Certified loaders do their own BEGIN/COMMIT and full comparison.
             # Outer transaction binds SQL receipt and checks to the loader.
-            c.execute("BEGIN TRANSACTION")
+            outer_transaction(c)
             s=path.read_text(encoding="utf-8-sig");run_sql(c,s);check(c);run_sql(c,s);check(c)
+            req(count(c,"SELECT @@TRANCOUNT")==1,"C5 loader transaction boundary")
             vv=[r for r in v["validators"] if ("gap-recovery/" in r["path"])==add]
             checks={}
             for r in vv:
@@ -295,9 +321,11 @@ def selftest():
 def main():
     ap=argparse.ArgumentParser()
     for n in ("repo","cache","build","out","previous","hicp","b02","b03e2"):ap.add_argument("--"+n,type=Path)
+    ap.add_argument("--hddl-blob")
     ap.add_argument("--self-test",action="store_true");x=ap.parse_args();selftest()
     if x.self_test:return
     req(all(getattr(x,k) for k in ("repo","cache","build","out","previous","hicp","b02","b03e2")),"Paths required")
+    req(x.hddl_blob and re.fullmatch("[0-9a-f]{40}",x.hddl_blob) and blob(HDDL_PATH.read_bytes())==x.hddl_blob,"DDL integrity")
     for k in ("repo","cache","build","out","previous","hicp","b02","b03e2"):setattr(x,k,getattr(x,k).resolve())
     req(x.build.is_dir() and x.cache.is_dir() and not x.out.exists() and not x.build.is_relative_to(x.repo),"Existing build paths")
     x.out.mkdir(parents=True);lock=x.cache/"b03_lock";locked=False;conn=None;status="PARTIAL";t0=time.perf_counter();report={}
@@ -353,6 +381,8 @@ def main():
                 nresults[code]=step(conn,"native_"+code,inp["pin"],lambda c:native_scope(conn,inp,sources[inp["source"]],x.build,native,guard),native_verify)
             print("OPT06B_STAT_SCOPE_PASS",len(hresults)+len(nresults),30,code,flush=True)
         req(len(hresults)==5 and len(nresults)==25 and sum(r["numeric"] for r in list(hresults.values())+list(nresults.values()))==47522741 and sum(r["missing"] for r in list(hresults.values())+list(nresults.values()))==27360381,"Global native position census")
+        for rr in nresults.values():native_verify(conn.cursor(),rr)
+        conn.commit()
         report["hicp"]=hresults;report["native"]=nresults;put(x.out/"statistical_review.json",{"hicp":hresults,"native":nresults})
         docpin=hashlib.sha256(json.dumps(sr["canonical_files"],sort_keys=True).encode()).hexdigest()
         report["docs_oil"]=step(conn,"C4_documents_oil",docpin,lambda c:docs_oil(conn,x,root,guard,catalog,g,road),lambda c,r:req(count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_document_cells")==88604 and count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_oil_revisions")==151522,"Doc/oil resume"))
