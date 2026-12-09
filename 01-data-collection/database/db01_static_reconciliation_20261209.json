@@ -1,0 +1,37 @@
+{
+  "status": "PASS_STATIC",
+  "source_commit": "e85cda202976db76ccf9fabd025a7d8edf4eac9d",
+  "tree": "fc9acc02d8ced3db998987c49f14cf0f3796dee3",
+  "tree_truncated": false,
+  "git_files": 7027,
+  "path_blob_refs": 1392,
+  "distinct_paths": 1025,
+  "mismatches": [],
+  "ordered_migrations": 81,
+  "prior_migrations_identical": 68,
+  "active_datasets": 42,
+  "excluded": 1,
+  "physical_table_definitions": 95,
+  "assets": 151,
+  "required_input_assets": 137,
+  "required_input_bytes": 10596797527,
+  "mimit": {
+    "quarters": 47,
+    "raw_assets": 94,
+    "raw_bytes": 7455296144,
+    "prices": 385935154,
+    "registry": 94609790
+  },
+  "manifest_blobs": {
+    "global": "f78b6b303c07bccf396e42f0ac4efadbc359254a",
+    "c1_c3": "2d0b381b2c911bda4b0662dc647f527b687515f3",
+    "c2": "098228173d4d0f93471c20c6665d92e65904cd8f",
+    "c5": "eefad69a450f8e0db4f48dacab84a7b6e1eb12dd",
+    "cat4": "448d19bfcbc5acde8775b4ef822dac802a5ca10c",
+    "mimit": "943a967cd96633b6758314723d1f932447ed92c2"
+  },
+  "limits": [
+    "Actual remote Git tree/blob metadata reconciliation, not local cache verification or SQL.",
+    "B03E2 live census and content pins required before mutation. No source/migration edits."
+  ]
+}
