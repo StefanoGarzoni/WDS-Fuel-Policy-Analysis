@@ -1,0 +1,17 @@
+{
+  "status": "R2_OWNER_TERMINAL_PASS_C4_C5_PREPARATION_BLOCKED",
+  "evidence_sha256_reported": "1b3c0cf83d75f3a9564ff17af148bbb14e6ef91d20a530a750d1e63e3e3cc0e6",
+  "independent_zip_review": false,
+  "documents": 88604,
+  "oil_revisions": 151522,
+  "mase": {
+    "facts": 983925,
+    "evidence": 1074148,
+    "snapshots": 724,
+    "decisions": 1023,
+    "core_map": 1353
+  },
+  "c5_sql_started": false,
+  "blocker": "EU sanctions original XHTML absent from generated loader staging",
+  "r3": "C5-only continuation, 307 exact EU originals, 6 loader SHA pins, C4 live receipt checks"
+}
