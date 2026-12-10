@@ -7,6 +7,7 @@ import argparse,csv,gzip,hashlib,importlib.util,io,json,os,re,subprocess,sys,tem
 from pathlib import Path
 from decimal import Decimal
 import load_mimit_analytical as a
+import sql_json_batch as jb
 
 REF=a.REF
 ROOT="01-data-collection/"
@@ -16,6 +17,8 @@ C5=ROOT+"events-and-news/"
 AN="02.5-database-engineering/analytical/"
 CODE_REF="246fc8ebfe18e045bf47ac93fcdb8afead11e172"
 EVIDENCE="c7fe702d65339b39b253fab2062183840ef6881f44a2d41e3b6102ba7a67d0dc"
+R1_EVIDENCE="3bc7b2ae083de10d97ff1eb9a82feffe67be3e665911c08860323664a28d391f"
+R1_STAGE="dc649a10e0629d70c52189636f0663c14d8798c5817e1b7a4c6c3fd527387224"
 STAGER="723fec0dc1c77005c1c1892c4e490ba38803b5d5"
 STAGE_MANIFEST="448d19bfcbc5acde8775b4ef822dac802a5ca10c"
 PACK="8dc37ad4afb182188d832ee27afccb11729e65d1"
@@ -94,17 +97,25 @@ def step(conn,key,pin,fn,verify=None):
         print("OPT06B_STEP_PASS",key,flush=True);return report
     except BaseException:conn.rollback();raise
 def source_count(c,table,sid):return count(c,"SELECT COUNT_BIG(*) FROM wds."+a.ident(table)+" WHERE source_id=?",sid)
-def stage_c4(x,work):
+def stage_c4(x,work,accepted_stage):
     st=materialize(x.repo,REF,GAP+"stage_cat4_remote.py",work,STAGER)
     mf=materialize(x.repo,REF,GAP+"CAT4_REMOTE_STAGE_MANIFEST_20261208.json",work,STAGE_MANIFEST)
     m=read(mf);root=x.build/"cat4-stage"
-    cmd=[sys.executable,"-B",str(st),"--repo",str(x.repo),"--out",str(root)]
-    for tag in sorted({v["tag"] for v in m["assets"]}):
-        cmd+=["--asset-cache",str(x.cache/"releases"/tag)]
-    subprocess.run(cmd,check=True)
-    r=read(root/"stage_report.json");req(r["status"]=="CAT4_REMOTE_STAGE_PASS_NO_SQL" and len(r["native"])==30 and r["documents"]["total"]==88604 and r["oil"]["revisions"]==151522,"C4 staged scope")
+    # R1 completed the entire remote stage. Bind local results to the independently
+    # reviewed R1 ZIP instead of rebuilding/downloading unchanged data.
+    stage_report=root/"stage_report.json"
+    req(sha(stage_report)==R1_STAGE and read(stage_report)==accepted_stage,"R1 stage receipt changed")
+    for v in m["assets"]:
+        f=root/"assets"/v["name"]
+        req(f.stat().st_size==v["bytes"] and sha(f)==v["sha256"],"Staged asset pin "+v["name"])
+    for n,pin in m["helpers"].items():
+        req(blob((root/"helpers"/n).read_bytes())==pin,"Staged helper pin "+n)
+    for v in m["proofs"]:
+        req(sha(root/"proofs"/v["name"])==v["sha256"],"Staged proof pin")
+    r=read(stage_report);req(r["status"]=="CAT4_REMOTE_STAGE_PASS_NO_SQL" and len(r["native"])==30 and r["documents"]["total"]==88604 and r["oil"]["revisions"]==151522,"C4 staged scope")
     for n,v in r["canonical_files"].items():
         f=root/"canonical"/n;req(f.stat().st_size==v["bytes"] and sha(f)==v["sha256"],"Canonical stage pin")
+    print("OPT06B_R1_STAGE_REUSE_PASS",len(m["assets"]),flush=True)
     return root,r
 def outer_transaction(c):
     count(c,"SELECT COUNT_BIG(*) FROM wds.opt06b_receipt")
@@ -215,7 +226,25 @@ def native_verify(c,r):
         missing=count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_istat_obs WHERE scope_id=? AND (raw_value IS NULL OR DATALENGTH(raw_value)=0)",sid)
     req((series,numeric,missing)==(r["series"],r["numeric"],r["missing"]),"Native physical scope census")
 
+def install_document_adapter(g):
+    # Reuse the certified scoped merge and exact comparisons unchanged.
+    # Only the parameter transport is replaced, for direct and staged tables.
+    def safe_put(cur,table,rows,keycols,dec_cols=(),date_cols=(),guard=lambda:None):
+        n=count(cur,"SELECT COUNT_BIG(*) FROM "+table)
+        if n:
+            req(n==len(rows),"Document replay census "+table)
+            g.compare_rows(cur,table,rows,keycols,dec_cols,date_cols)
+            return 0
+        if not rows:return 0
+        cur.execute("SELECT TOP (0) * FROM "+table)
+        columns=[v[0] for v in cur.description]
+        jb.insert(cur,table,columns,rows,guard)
+        g.compare_rows(cur,table,rows,keycols,dec_cols,date_cols)
+        return len(rows)
+    g.put=safe_put
+
 def docs_oil(conn,x,root,guard,catalog,g,road):
+    install_document_adapter(g)
     d=root/"canonical";ds=read(d/"document_snapshots.json");os_=read(d/"document_objects.json")
     docs=[json.loads(l) for l in (d/"document_cells.jsonl").read_text(encoding="utf-8").splitlines()]
     oils=read(d/"oil_snapshots.json");pairs=read(d/"oil_pairs.json");revs=[json.loads(l) for l in (d/"oil_revisions.jsonl").read_text(encoding="utf-8").splitlines()]
@@ -224,9 +253,12 @@ def docs_oil(conn,x,root,guard,catalog,g,road):
     specs=[("wds.data_sources",sources,"source_id",()),("wds.source_snapshots",ds,"source_id,snapshot_sha256",()),("wds.source_snapshots",oils,"source_id,snapshot_sha256",()),("wds.cat4_document_objects",os_,"object_key",()),("wds.cat4_document_cells",docs,"cell_key",(9,))]
     def one():
         cur=conn.cursor();results=[]
-        for t,r,k,dc in specs:results.append((t,road.scoped_put(cur,t,r,k,dc,guard)))
+        for t,r,k,dc in specs:
+            n=road.scoped_put(cur,t,r,k,dc,guard);results.append((t,n))
+            print("OPT06B_DOC_LOAD",t,n,flush=True)
         for t,r,k,dc,dates in [("wds.cat4_oil_revision_pairs",pairs,"pair_key",(),()),("wds.cat4_oil_revisions",revs,"revision_key",(6,),(3,))]:
-            results.append((t,g.put(cur,t,r,k,dc,dates,guard)))
+            n=g.put(cur,t,r,k,dc,dates,guard);results.append((t,n))
+            print("OPT06B_OIL_LOAD",t,n,flush=True)
         conn.commit();return results
     first=one();second=one();req(not any(n for _,n in second),"Doc/oil repeat")
     cur=conn.cursor()
@@ -258,11 +290,32 @@ def mase_prepare(x,root,work):
     for n,r in assembly["outputs"].items():req(sha(combined/n)==r["sha256"],"MASE assembled pin")
     return loader,combined,istat
 
-def mase_load(conn,loader,combined,istat):
+def mase_stage_json(conn,loader,folder,istat,assembly,guard):
+    import uuid
+    cur=conn.cursor();stages={};expected={};token=uuid.uuid4().hex[:12]
+    req(set(assembly["outputs"])==set(loader.R7R8_COUNTS),"MASE assembly report scope")
+    for n,total in loader.R7R8_COUNTS.items():
+        req(assembly["outputs"][n]["rows"]==total and sha(folder/n)==assembly["outputs"][n]["sha256"],"MASE assembly SHA "+n)
+    for i,(n,(table,fs,_,total)) in enumerate(loader.TABLES.items()):
+        fields=fs.split();t="#WDS_mase_stage_"+token+"_"+str(i);stages[n]=t
+        cur.execute("SELECT TOP (0) "+loader.q(fields)+" INTO "+t+" FROM wds."+table)
+        hashes=[]
+        def typed_rows():
+            for r in loader.input_rows(folder,istat,n):
+                loader.verify_row(n,r);row=loader.typed(fields,r);hashes.append(loader.rowhash(row))
+                if len(hashes)%100000==0:print("OPT06B_MASE_STAGE_PROGRESS",n,len(hashes),flush=True)
+                yield row
+        jb.insert(cur,t,fields,typed_rows(),guard)
+        expected[n]=loader.fingerprint(hashes)
+        req(expected[n]["rows"]==total and count(cur,"SELECT COUNT_BIG(*) FROM "+t)==total,"MASE stage census "+n)
+        conn.commit();print("OPT06B_MASE_STAGED",n,total,flush=True)
+    return stages,expected
+
+def mase_load(conn,loader,combined,istat,guard):
     # Reuse the certified callable building blocks. The old run() assumes
     # a fresh DB; this version also accepts a previously committed exact load.
     cur=conn.cursor();cur.execute("SET XACT_ABORT ON; SET NOCOUNT ON; SET ANSI_NULLS ON; SET ANSI_PADDING ON; SET ANSI_WARNINGS ON; SET ARITHABORT ON; SET CONCAT_NULL_YIELDS_NULL ON; SET QUOTED_IDENTIFIER ON; SET NUMERIC_ROUNDABORT OFF;")
-    stages,expected=loader.stage_inputs(conn,combined,loader.verify_istat(istat),read(combined/"assembly_qa.json"))
+    stages,expected=mase_stage_json(conn,loader,combined,loader.verify_istat(istat),read(combined/"assembly_qa.json"),guard)
     first=loader.load_once(conn,stages,expected);second=loader.load_once(conn,stages,expected)
     req(not any(second["inserted"].values()),"MASE replay nonzero")
     checks=loader.validate_views(conn,stages);rollback=loader.rollback_probe(conn,stages,expected)
@@ -313,6 +366,7 @@ def c5_load(conn,work,m,ds,loaders):
     return result
 
 def selftest():
+    jb.selftest()
     req(len(batches("SELECT 1\nGO\nSELECT 2\n"))==2,"GO fixture")
     req(sum(COUNTS.values())==19592220,"MIMIT count")
     q='[["x",1]]'.encode("utf-16le");req(gzip.decompress(gzip.compress(q,mtime=0))==q,"SQL gzip payload fixture")
@@ -320,13 +374,13 @@ def selftest():
 
 def main():
     ap=argparse.ArgumentParser()
-    for n in ("repo","cache","build","out","previous","hicp","b02","b03e2"):ap.add_argument("--"+n,type=Path)
+    for n in ("repo","cache","build","out","previous","hicp","b02","b03e2","resume-evidence"):ap.add_argument("--"+n,type=Path)
     ap.add_argument("--hddl-blob")
     ap.add_argument("--self-test",action="store_true");x=ap.parse_args();selftest()
     if x.self_test:return
-    req(all(getattr(x,k) for k in ("repo","cache","build","out","previous","hicp","b02","b03e2")),"Paths required")
+    req(all(getattr(x,k) for k in ("repo","cache","build","out","previous","hicp","b02","b03e2","resume_evidence")),"Paths required")
     req(x.hddl_blob and re.fullmatch("[0-9a-f]{40}",x.hddl_blob) and blob(HDDL_PATH.read_bytes())==x.hddl_blob,"DDL integrity")
-    for k in ("repo","cache","build","out","previous","hicp","b02","b03e2"):setattr(x,k,getattr(x,k).resolve())
+    for k in ("repo","cache","build","out","previous","hicp","b02","b03e2","resume_evidence"):setattr(x,k,getattr(x,k).resolve())
     req(x.build.is_dir() and x.cache.is_dir() and not x.out.exists() and not x.build.is_relative_to(x.repo),"Existing build paths")
     x.out.mkdir(parents=True);lock=x.cache/"b03_lock";locked=False;conn=None;status="PARTIAL";t0=time.perf_counter();report={}
     try:
@@ -336,6 +390,13 @@ def main():
         with a.checked_zip(x.previous,EVIDENCE) as z:
             prev=json.loads(z.read("final_census.json"));summary=json.loads(z.read("summary.json"))
             req(summary["status"]=="PASS_MIMIT_SQL_NOT_GLOBAL_DB" and prev["mimit_groups"]==COUNTS and prev["partitions"]==182 and prev["global_totals"]==a.TOTALS,"OPT06A evidence")
+        with a.checked_zip(x.resume_evidence,R1_EVIDENCE) as z:
+            r1=json.loads(z.read("summary.json"))
+            err=json.loads(z.read("error.json"))
+            accepted_stage=json.loads(z.read("cat4_stage_review.json"))
+            accepted_stat=json.loads(z.read("statistical_review.json"))
+            req(r1["status"]=="PARTIAL" and "right truncation" in err["error"] and len(accepted_stat["hicp"])==5 and len(accepted_stat["native"])==25,"R1 recovery evidence")
+            req(hashlib.sha256(z.read("prior_WDS_OPT06A_EVIDENCE.zip")).hexdigest()==EVIDENCE,"R1 nested prior")
         identity=read(x.build/"identity.json");req(identity["database"]==prev["database"]=="WDS_analytical_"+a.CHECKPOINT_SHA[:12] and identity["global_zip_sha256"]==a.GLOBAL_SHA,"Analytical identity")
         f1=a.helper(x.repo,a.F1REF,"build_integrated_f1.py",a.F1BLOB);p=f1.pinned(x.repo,f1.PREF,"b03f_capacity_pilot.py",f1.PBLOB)
         aa=p.helper(x.repo,p.AREF,"build_integrated_a.py",p.ABLOB);dd=p.helper(x.repo,p.DREF,"build_integrated_d.py",p.DBLOB)
@@ -354,10 +415,11 @@ def main():
             req(dd.schema_snapshot(aa,c)==read(x.build/"schema_after_082.json"),"Baseline 082 schema")
             c.execute("CREATE TABLE wds.opt06b_receipt(step_key VARCHAR(160) PRIMARY KEY,input_sha256 CHAR(64) NOT NULL,report_json NVARCHAR(MAX) NOT NULL CHECK(ISJSON(report_json)=1))")
         conn.commit();print("OPT06B_PRIOR_PASS",flush=True)
+        jb.sql_fixture(conn)
         j=json.loads(raw(x.repo,REF,a.INDEX,a.INDEX_BLOB))
         work=x.build/"opt06b-code";work.mkdir(exist_ok=True)
         # Reuse exact private asset staging (also on reruns).
-        root,sr=stage_c4(x,work);put(x.out/"cat4_stage_review.json",sr)
+        root,sr=stage_c4(x,work,accepted_stage);put(x.out/"cat4_stage_review.json",sr)
         sys.path.insert(0,str(root/"helpers"))
         import run_cat4_canonical_native_gate as native
         import run_cat4_road_canonical_gate_r2 as road
@@ -372,6 +434,11 @@ def main():
         hresults={};nresults={}
         for inp in inputs:
             code=inp["code"]
+            category="hicp" if code in reports else "native"
+            key=("HICP_" if code in reports else "native_")+code
+            prior_receipt=receipt(conn.cursor(),key)
+            req(prior_receipt is not None and prior_receipt[1]==accepted_stat[category][code],"R1 statistical receipt "+code)
+            conn.commit()
             if code in reports:
                 r=reports[code];path=x.hicp/(code+".packed.jsonl.gz")
                 req(sha(path)==r["packed_sha256"] and r["export_sha256"]==inp["pin"],"Packed asset pin")
@@ -383,12 +450,13 @@ def main():
         req(len(hresults)==5 and len(nresults)==25 and sum(r["numeric"] for r in list(hresults.values())+list(nresults.values()))==47522741 and sum(r["missing"] for r in list(hresults.values())+list(nresults.values()))==27360381,"Global native position census")
         for rr in nresults.values():native_verify(conn.cursor(),rr)
         conn.commit()
+        req(hresults==accepted_stat["hicp"] and nresults==accepted_stat["native"],"R1 accepted statistical parity")
         report["hicp"]=hresults;report["native"]=nresults;put(x.out/"statistical_review.json",{"hicp":hresults,"native":nresults})
         docpin=hashlib.sha256(json.dumps(sr["canonical_files"],sort_keys=True).encode()).hexdigest()
         report["docs_oil"]=step(conn,"C4_documents_oil",docpin,lambda c:docs_oil(conn,x,root,guard,catalog,g,road),lambda c,r:req(count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_document_cells")==88604 and count(c,"SELECT COUNT_BIG(*) FROM wds.cat4_oil_revisions")==151522,"Doc/oil resume"))
         guard()
         loader,combined,istat=mase_prepare(x,root,work)
-        report["mase"]=step(conn,"C4_MASE",sha(combined/"assembly_qa.json"),lambda c:mase_load(conn,loader,combined,istat),lambda c,r:req(loader.readback(c)==r["expected"],"MASE resume fingerprint"))
+        report["mase"]=step(conn,"C4_MASE",sha(combined/"assembly_qa.json"),lambda c:mase_load(conn,loader,combined,istat,guard),lambda c,r:req(loader.readback(c)==r["expected"],"MASE resume fingerprint"))
         m,ds,loaders=c5_prepare(x,work)
         report["c5"]=c5_load(conn,work,m,ds,loaders)
         c=conn.cursor();check_mimit(c)
@@ -411,6 +479,7 @@ def main():
         dest=x.out/"WDS_OPT06B_EVIDENCE.zip"
         with zipfile.ZipFile(dest,"x",zipfile.ZIP_DEFLATED) as z:
             for f in sorted(x.out.glob("*.json")):z.write(f,f.name)
+            if x.resume_evidence.is_file() and sha(x.resume_evidence)==R1_EVIDENCE:z.write(x.resume_evidence,"prior_WDS_OPT06B_R1_EVIDENCE.zip")
             if x.previous.is_file() and sha(x.previous)==EVIDENCE:z.write(x.previous,"prior_WDS_OPT06A_EVIDENCE.zip")
         print("OPT06B_EVIDENCE",dest,sha(dest),flush=True)
     if status!="PASS_C4_C5_SQL_CANDIDATE_NOT_FINAL":sys.exit(2)

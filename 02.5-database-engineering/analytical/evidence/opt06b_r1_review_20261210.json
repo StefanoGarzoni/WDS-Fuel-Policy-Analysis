@@ -1,0 +1,26 @@
+{
+  "status": "R1_PARTIAL_REVIEWED",
+  "evidence_sha256": "3bc7b2ae083de10d97ff1eb9a82feffe67be3e665911c08860323664a28d391f",
+  "evidence_zip_crc": "PASS",
+  "nested_opt06a_sha256": "c7fe702d65339b39b253fab2062183840ef6881f44a2d41e3b6102ba7a67d0dc",
+  "nested_global_sha256": "b7b8acb588454595e5b8a2c7152f9cd9fe741c4b4ca0ddf7533fefbd8f46955c",
+  "nested_crc": "PASS",
+  "seconds": 1952.472,
+  "migrations": 14,
+  "assets": 12,
+  "hicp_scopes": 5,
+  "hicp_series": 182712,
+  "hicp_numeric": 40810752,
+  "hicp_missing": 25432592,
+  "other_native_scopes": 25,
+  "other_native_numeric": 6711989,
+  "other_native_missing": 1927789,
+  "blocked_step": "C4_documents_oil",
+  "error": "pyodbc ProgrammingError HY000 String data, right truncation: length 1422 buffer 510",
+  "remaining": [
+    "documents/oil",
+    "MASE",
+    "C5"
+  ],
+  "stage_report_sha256": "dc649a10e0629d70c52189636f0663c14d8798c5817e1b7a4c6c3fd527387224"
+}
