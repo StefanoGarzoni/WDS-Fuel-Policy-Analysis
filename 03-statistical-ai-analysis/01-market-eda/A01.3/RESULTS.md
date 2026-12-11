@@ -7,4 +7,4 @@
 
 Evidence: [QA](outputs/qa.json) · [run manifest](outputs/run_manifest.json) · [figures](figures/) · [aggregate outputs](outputs/).
 
-Artifact publication from the fixed PC is required; links resolve after the checked archive import.
+Exact owner artifact publication completed in commit 415d320.

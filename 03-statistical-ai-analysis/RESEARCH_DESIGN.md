@@ -36,3 +36,5 @@
 **Limits:** station-level designs (ST023/ST005/ST043), foreign station controls and proprietary quotes are not available in Analytical. No exact replication claim. No GDELT. Same-period explanation is not a forecast. See per-analysis methods for exclusions and actual sample.
 
 **Ownership:** A01–A03 and A06.3–4 Stefano; A04–A05 and A06.1–2 colleague; A00 in separate common folders; A07 joint. All methods are planned, subject to actual coverage and diagnostics.
+
+**2026 scope clarification (2026-12-11):** [EXTENSION_2026.md](EXTENSION_2026.md). 2019–2025 remains reference; 2026 mandatory where certified comparable observations exist, with matched YTD and extended model windows. No partial annual comparison.

@@ -1,6 +1,6 @@
 # Results — Phase 3
 
-A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifact publication from the fixed PC pending. Only evidence-backed results enter this register. [D] descriptive; [A] associative; [C] causal with explicit identification; [P] predictive.
+A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifacts published on the market branch (415d320). Only evidence-backed results enter this register. [D] descriptive; [A] associative; [C] causal with explicit identification; [P] predictive.
 
 | ID | Owner | Status | Finding / meaning | Evidence |
 |---|---|---|---|---|
@@ -10,9 +10,9 @@ A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifact publi
 | A01.3 | Stefano | REVIEWED | [D] 2025 equal-month served premium 14.07 petrol and 14.05 diesel cent/L; Pompe Bianche peer gap -1.28/-1.43 cent/L self-service | [Results](01-market-eda/A01.3/RESULTS.md) |
 | A01.4 | Stefano | REVIEWED | [D] 2025 petrol IT–ES gross gap +23.78 cent/L, net gap -6.14, tax component gap +29.92 | [Results](01-market-eda/A01.4/RESULTS.md) |
 | A01.5 | Stefano | REVIEWED | [D] Tax share petrol 64.31% (2019), 47.95% (2022), 59.51% (2025); diesel 59.76%, 41.77%, 55.96% | [Results](01-market-eda/A01.5/RESULTS.md) |
-| A02.1 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.1/RESULTS.md) |
-| A02.2 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.2/RESULTS.md) |
-| A02.3 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.3/RESULTS.md) |
+| A02.1 | Stefano | REVIEWED (baseline) | [A] IT monthly contemporaneous Brent-EUR correlation: petrol 0.6113, diesel 0.5804; weekly petrol lag 0 r=0.4402, diesel lag 1 r=0.4181. | [Results](02-price-determinants/A02.1/RESULTS.md) |
+| A02.2 | Stefano | REVIEWED (baseline) | [A] IT monthly finite cumulative Brent-EUR slope (0–3): petrol 0.5118 [0.2731,0.7506], diesel 0.5226 [0.2451,0.8001]; historical 0.6802/0.6701. | [Results](02-price-determinants/A02.2/RESULTS.md) |
+| A02.3 | Stefano | REVIEWED (baseline) | [A] All eight IT core equality contrasts at impact and final horizon fail to reject at 5%; monthly cumulative p=0.4903 petrol/0.8660 diesel; weekly 0.2296/0.4232. | [Results](02-price-determinants/A02.3/RESULTS.md) |
 | A02.4 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.4/RESULTS.md) |
 | A03.1 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.1/RESULTS.md) |
 | A03.2 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.2/RESULTS.md) |
@@ -35,3 +35,5 @@ A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifact publi
 
 ## Synthesis
 Pending measured results and merge. Literature results are not our own findings.
+
+2026 extension: planned in separate per-analysis `extensions/2026/` folders; core evidence immutable. [Scope](EXTENSION_2026.md).

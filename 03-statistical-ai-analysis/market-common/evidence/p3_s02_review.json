@@ -1,0 +1,22 @@
+{
+  "status": "REVIEWED_ASSOCIATIVE_BASELINE",
+  "archive_sha256": "9f32c839b89d534ae3db3f9f62e4447683ca0a8764b5d8c1482653e607337390",
+  "code_commit": "415d3205224d5ab7119020e147c8f63013cff052",
+  "zip_crc_pass": true,
+  "files": 56,
+  "manifest_artifacts": 52,
+  "manifest_hashes_match": true,
+  "figures_png": 12,
+  "figures_svg": 12,
+  "chart_csv": 12,
+  "panel_rows": 9804,
+  "correlations": 516,
+  "models": 60,
+  "symmetry_tests": 40,
+  "elapsed_seconds": 5.463,
+  "parquet_independent_decode": false,
+  "weekly_residual_autocorrelation": true,
+  "long_run_elasticity_estimated": false,
+  "causal_effect_estimated": false,
+  "artifact_publication_pending": true
+}
