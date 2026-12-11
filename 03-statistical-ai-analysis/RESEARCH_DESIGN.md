@@ -38,3 +38,5 @@
 **Ownership:** A01–A03 and A06.3–4 Stefano; A04–A05 and A06.1–2 colleague; A00 in separate common folders; A07 joint. All methods are planned, subject to actual coverage and diagnostics.
 
 **2026 scope clarification (2026-12-11):** [EXTENSION_2026.md](EXTENSION_2026.md). 2019–2025 remains reference; 2026 mandatory where certified comparable observations exist, with matched YTD and extended model windows. No partial annual comparison.
+
+P3-S02B operational method: matched 2026 YTD coverage and calendar-aware dynamic robustness are implemented in [EXTENSION_2026.md](EXTENSION_2026.md). Results pending runtime and scientific acceptance.

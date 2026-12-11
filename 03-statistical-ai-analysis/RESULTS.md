@@ -37,3 +37,5 @@ A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifacts publ
 Pending measured results and merge. Literature results are not our own findings.
 
 2026 extension: planned in separate per-analysis `extensions/2026/` folders; core evidence immutable. [Scope](EXTENSION_2026.md).
+
+P3-S02B: A00/A01.1–5/A02.1–3 extension and robustness **IMPLEMENTED**, no new measured findings yet. Preserve core rows above; update this register after reviewing the new evidence. A02 baseline artifact publication is still pending the fixed-PC import.

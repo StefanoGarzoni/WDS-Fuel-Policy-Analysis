@@ -8,3 +8,5 @@
 - **Deliverables:** CSV/Parquet, reproducible code, QA, manifest, figures and their source CSV.
 
 Record deviations in local RESULTS or run manifest; update method before accepting results.
+
+2026 extension: Matched-period regional/native-province changes; keep unmatched keys. See separate extension folder; no full-year or automatic causal/long-run claim.

@@ -12,3 +12,5 @@ Record deviations in local RESULTS or run manifest; update method before accepti
 ## Implemented baseline P3-S02
 
 Split EUR Brent log changes into positive and signed-negative components, fit common distributed-lag OLS HAC. Test equality of impact and cumulative slopes by linear contrasts, report estimate/CI/p-value. Negative slope uses negative shock, not absolute decrease. Finite response, not NARDL long-run elasticity. Historical sensitivity and cross-country comparators; conditional association.
+
+2026 extension: Same-sample asymmetric DL/ADL(1), signed negative shocks and equality contrasts. See separate extension folder; no full-year or automatic causal/long-run claim.

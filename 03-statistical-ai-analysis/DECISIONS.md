@@ -18,3 +18,6 @@
 | P3-D14 | Archive import verifies all file hashes and never overwrites different artifacts | Exact owner outputs preserved; no duplicated ZIP in Git. |
 | P3-D15 | A02 baseline reviewed; residual dependence and finite slope limits retained | Dynamic robustness required before stronger inference. |
 | P3-D16 | Include 2026 as explicit source-specific extension, matched YTD comparisons | Preserve core figures and avoid partial-year bias; no new DB build. |
+| P3-D17 | 2026 extension uses matched common months/weeks, pooled brand ranking and exact moment reconciliation | Compare like periods; report unmatched keys and source-specific coverage. |
+| P3-D18 | Calendar-slot HAC plus ADL(1) on same complete cases; exploratory stationarity/cointegration diagnostics | Address baseline weekly residual dependence and gaps; conditional slopes are not causal or long-run elasticities. |
+| P3-D19 | Separate immutable extension manifests under each analysis; use permanent reader without SA | No overwritten core evidence, no DB writes, no redundant imports. |
