@@ -21,3 +21,5 @@ P3-S03: `python run_policy_events.py --s01 <accepted S01 ZIP> --s02b <accepted R
 P3-S03 reviewed; import with `archive_s03.py --archive <S03 ZIP>`. No SQL required for ML on accepted panels.
 
 P3-S04 uses accepted S02B and S03 archives, requires `requirements-ml.txt` only, no SQL. `python run_price_ml.py --s02b <ZIP> --s03 <ZIP> --out <new external directory>`. Models selected via expanding yearly validation, test isolated; exact grouped Shapley, ablation, circular shifts. Runtime pending.
+
+P3-S04 runtime/review PASS; import exact 64 artifacts with `archive_s04.py --archive <S04 ZIP>`. A03 artifacts published in 360ff9f. All 13 priority analysis baselines reviewed; remaining original P1 and identification/robustness extensions not claimed complete.
