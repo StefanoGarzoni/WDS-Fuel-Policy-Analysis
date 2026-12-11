@@ -3,3 +3,5 @@
 **IMPLEMENTED; runtime pending.** Jan–Sep matched prices; monthly trend and daily volatility with continuous calendar.
 
 [Global scope](../../../../EXTENSION_2026.md). Run shared `market-common/run_extension_2026.py`; exact inputs and outputs recorded in manifests. Existing baseline unchanged.
+
+R3 recovery: Preserve Jan–Sep observed-month comparison and separately estimate 271 common month-days. Runtime pending; original results preserved.

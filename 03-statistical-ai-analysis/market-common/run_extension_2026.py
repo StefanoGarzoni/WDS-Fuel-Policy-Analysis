@@ -67,32 +67,94 @@ def read_only(work):
 def ytd(d):
     return d.loc[d.period_start.dt.year.isin([2025,2026]) & (d.period_start.dt.month<=9)].copy()
 
-def extract_new(conn,p,data):
-    where="period_start >= '20260101' AND period_start < '20261001'"
-    d=m.extract(conn,p,"mimit_daily_2026",m.moments_sql("daily",KEY,where),KEY)
-    keys=KEY+["province_state","province_source"]
-    v=m.extract(conn,p,"mimit_province_monthly_2026",m.moments_sql("monthly",keys,where),keys)
-    req((d[MOM].sum()==v[MOM].sum()).all(),"2026 daily/monthly moment reconciliation")
-    req(set(d.period_start.dt.date)==set(pd.date_range("2026-01-01","2026-09-30").date),"2026 national date calendar")
-    req(len(d)==273*4 and len(m.grouped(v,KEY))==36,"2026 fuel/service coverage")
+RECOVERY_PIN="e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5"
+RECOVERY_COMMIT="a1a257724eaa40aa500e3f2f0266498dca97136d"
+
+def recover_extract(path,p,data):
+    req(m.sha(path)==RECOVERY_PIN,"R2 archive SHA mismatch")
+    prefix="market-common/extensions/2026/"
+    names=["mimit_daily_2026","mimit_province_monthly_2026"]
+    expected={"summary.json","error.json"}|{prefix+k for name in names for k in ["outputs/"+name+".parquet","outputs/"+name+"_qa.json","queries/"+name+".sql"]}
+    with zipfile.ZipFile(path) as z:
+        req(set(z.namelist())==expected and len(z.namelist())==len(expected) and z.testzip() is None,"R2 inventory/CRC")
+        summary=json.loads(z.read("summary.json"));error=json.loads(z.read("error.json"))
+        req(summary["commit"]==RECOVERY_COMMIT and summary["backup_sha256"]==m.BACKUP and summary["s01_archive_sha256"]==s01.PIN and summary["s02_archive_sha256"]==s02.PIN and summary["status"]=="PARTIAL" and error["detail"]=="2026 national date calendar","R2 identity")
+        inputs=p/"inputs";inputs.mkdir(exist_ok=True)
+        for k in ["summary.json","error.json"]:(inputs/("r2_"+k)).write_bytes(z.read(k))
+        frames=[]
+        for name,grain,keys,count in [(names[0],"daily",KEY,1088),(names[1],"monthly",KEY+["province_state","province_source"],3888)]:
+            query=z.read(prefix+"queries/"+name+".sql")
+            want=m.moments_sql(grain,keys,"period_start >= '20260101' AND period_start < '20261001'")
+            req(query.decode().strip()==want.strip(),"R2 SQL differs "+name)
+            raw=z.read(prefix+"outputs/"+name+".parquet");qa=z.read(prefix+"outputs/"+name+"_qa.json")
+            d=pd.read_parquet(io.BytesIO(raw));q=json.loads(qa)
+            req(len(d)==count==q["rows"] and q["keys"]==keys and not d.duplicated(keys).any(),"Recovered keys/count "+name)
+            req(d[KEY+MOM].notna().all().all() and (d[MOM]>=0).all().all(),"Recovered null/negative moment "+name)
+            req((d.observation_count==d.eligible_count+d.anomaly_count).all(),"Recovered count identity")
+            req(((d.period_start>="2026-01-01")&(d.period_start<END)).all(),"Recovered date bounds")
+            (inputs/(name+".parquet")).write_bytes(raw)
+            (p/"outputs"/(name+".parquet")).write_bytes(raw)
+            (p/"outputs"/(name+"_qa.json")).write_bytes(qa)
+            (p/"queries"/(name+".sql")).write_bytes(query)
+            frames.append(d)
+    print("P3_S02B_R2_EXTRACT_REUSE_PASS",1088,3888,flush=True)
+    return tuple(frames)
+
+def coverage(daily):
+    q=ytd(daily);days={}
+    expected_modes={("petrol",0),("petrol",1),("diesel",0),("diesel",1)}
+    req(not q.duplicated(KEY).any(),"Duplicate national daily key")
+    rows=[]
+    for year in (2025,2026):
+        part=q.loc[q.period_start.dt.year==year]
+        expected=pd.date_range(str(year)+"-01-01",str(year)+"-09-30")
+        observed=set()
+        for day,g in part.groupby("period_start"):
+            req(set(zip(g.fuel_family,g.is_self.astype(int)))==expected_modes,"Incomplete fuel/service day "+str(day))
+            req((g.eligible_count>0).all(),"Empty eligible day "+str(day))
+            observed.add(day)
+        missing=sorted(set(expected)-observed)
+        req(missing==[pd.Timestamp("2025-01-11" if year==2025 else "2026-09-05")],"Unexpected daily coverage "+str(missing))
+        days[year]=observed
+        for day in expected:rows.append({"year":year,"period_start":day,"observed":day in observed,"month_day":day.strftime("%m-%d"),"iso_week":int(day.isocalendar().week)})
+    common=set.intersection(*[{x.strftime("%m-%d") for x in days[y]} for y in (2025,2026)])
+    weeks={}
+    for year in (2025,2026):
+        weeks[year]={int(day.isocalendar().week):day for day in sorted(days[year]) if day.weekday()==0 and 2<=day.isocalendar().week<=39 and all(day+pd.Timedelta(days=i) in days[year] for i in range(7))}
+    common_weeks=sorted(set(weeks[2025])&set(weeks[2026]))
+    req(len(common)==271 and len(common_weeks)==36 and set(range(2,40))-set(common_weeks)=={2,36},"Matched coverage")
+    return pd.DataFrame(rows),common,common_weeks,weeks
+
+def extract_new(conn,p,data,recovery):
+    d,v=recover_extract(recovery,p,data)
+    # Reconcile all eight additive moments at month/fuel/service, not only grand total.
+    dd=d.copy();dd["period_start"]=dd.period_start.dt.to_period("M").dt.to_timestamp()
+    left=m.grouped(dd,KEY).sort_values(KEY).reset_index(drop=True)
+    right=m.grouped(v,KEY).sort_values(KEY).reset_index(drop=True)
+    pd.testing.assert_frame_equal(left,right,check_dtype=False,check_exact=True)
+    req(len(right)==36 and right.period_start.nunique()==9,"2026 monthly coverage")
+    cal,common,common_weeks,weeks=coverage(pd.concat([fromzip(data,"mimit_national_daily"),d],ignore_index=True))
+    m.save(p,"daily_calendar_coverage",cal)
+    print("P3_S02B_CALENDAR_PASS",len(common),len(common_weeks),flush=True)
     v["region_code"]=[m.REGION.get(x,"UNRESOLVED") if st=="MATCHED" else "UNRESOLVED" for st,x in zip(v.province_state,v.province_source)]
     v["region_name"]=v.region_code.map(m.RNAME).fillna("UNRESOLVED")
     v.to_parquet(p/"outputs"/"mimit_province_monthly_2026.parquet",index=False)
     n=m.derive(m.grouped(v,KEY));r=m.derive(m.grouped(v,KEY+["region_code","region_name"]))
     req((n[MOM].sum()==r[MOM].sum()).all(),"Region conservation")
     n.to_parquet(p/"outputs"/"mimit_national_monthly_2026.parquet",index=False);r.to_parquet(p/"outputs"/"mimit_regional_monthly_2026.parquet",index=False)
-    # Same 38 complete ISO weeks in each year: weeks 2–39, both wholly within Jan–Sep.
+    # Match only complete observed ISO weeks in both years.
     sql=data["market-common/queries/brand_peer_annual.sql"].decode()
     old="period_start >= '20190107' AND period_start < '20251229'"
     req(sql.count(old)==1,"Brand SQL template")
-    sql=sql.replace(old,"((period_start >= '20250106' AND period_start < '20250929') OR (period_start >= '20260105' AND period_start < '20260928'))")
+    mondays=[weeks[y][w].strftime("%Y%m%d") for y in (2025,2026) for w in common_weeks]
+    sql=sql.replace(old,"period_start IN ("+",".join("'"+d+"'" for d in mondays)+")")
     b=m.extract(conn,p,"brand_peer_ytd",sql,["year","fuel_family","is_self","brand_source"])
     req(set(b.year)=={2025,2026},"Brand comparison years")
     # Keep one provenance record matching the accepted source run.
     ar=m.extract(conn,p,"aggregation_run",data["market-common/queries/aggregation_run.sql"].decode(),["aggregation_run_id"])
     old_ar=fromzip(data,"aggregation_run")
     req(ar.equals(old_ar),"Aggregation lineage changed")
-    qa={"comparable_observations":int(d.observation_count.sum()),"eligible":int(d.eligible_count.sum()),"unresolved_geography":int(v.loc[v.region_code=="UNRESOLVED","observation_count"].sum()),"daily_rows":len(d),"province_monthly_rows":len(v),"national_monthly_rows":len(n),"regional_monthly_rows":len(r),"brand_rows":len(b),"brand_iso_weeks":[2,39],"moments_exact":True,"window":["2026-01-01",END]}
+    qa={"comparable_observations":int(d.observation_count.sum()),"eligible":int(d.eligible_count.sum()),"unresolved_geography":int(v.loc[v.region_code=="UNRESOLVED","observation_count"].sum()),"daily_rows":len(d),"province_monthly_rows":len(v),"national_monthly_rows":len(n),"regional_monthly_rows":len(r),"brand_rows":len(b),"brand_iso_weeks":common_weeks,"brand_excluded_iso_weeks":[2,36],"missing_dates":{"2025":["2025-01-11"],"2026":["2026-09-05"]},"common_month_days":len(common),"recovered_archive_sha256":RECOVERY_PIN,"moments_exact_by_month_fuel_mode":True,"window":["2026-01-01",END]}
     return d,v,n,r,b,qa
 
 def combine(data,name,new):
@@ -119,6 +181,11 @@ def a011(p,daily,monthly):
     m.save(p,"national_ytd",y);x=paired(y,["fuel_family","is_self","service"],"mean_eur_l");x["delta_cent_l"]=x.delta*100;x["delta_pct"]=100*x.delta/x.mean_eur_l_2025
     m.save(p,"national_ytd_comparison",x)
     plots_ytd(p,y,["fuel_family","service"],"mean_eur_l","A01_1_2026_ytd","Jan–Sep observation-weighted prices","EUR/L")
+    cal,common,_,_=coverage(daily)
+    matched=ytd(daily);matched=matched.loc[matched.period_start.dt.strftime("%m-%d").isin(common)]
+    z=m.service(agg(matched,["fuel_family","is_self"]));m.save(p,"national_common_days",z)
+    zz=paired(z,["fuel_family","is_self","service"],"mean_eur_l");zz["delta_cent_l"]=zz.delta*100;zz["delta_pct"]=100*zz.delta/zz.mean_eur_l_2025;m.save(p,"national_common_days_comparison",zz)
+    plots_ytd(p,z,["fuel_family","service"],"mean_eur_l","A01_1_2026_common_days","271 common month-days, observation-weighted","EUR/L")
     v=m.service(monthly.loc[monthly.period_start>="2025-01-01"]);v["series"]=m.series(v,["fuel_family","service"])
     m.plot(p,"A01_1_2026_monthly",v,"period_start","mean_eur_l","series","Monthly MIMIT 2025–Sep 2026","EUR/L")
     v=m.selfonly(m.derive(daily));pieces=[]
@@ -126,7 +193,7 @@ def a011(p,daily,monthly):
         q=g.set_index("period_start").reindex(pd.date_range("2019-01-01","2026-09-30"));q["fuel_family"]=fuel;q["change_cent_l"]=q.mean_eur_l.diff()*100;q["volatility_30d_cent_l"]=q.change_cent_l.rolling(30,min_periods=20).std();pieces.append(q.rename_axis("period_start").reset_index())
     vol=pd.concat(pieces);vol=vol.loc[vol.period_start>="2025-01-01"];m.save(p,"daily_volatility",vol)
     m.plot(p,"A01_1_2026_volatility",vol,"period_start","volatility_30d_cent_l","fuel_family","30-day daily-change volatility","cent/L SD")
-    return {"ytd_rows":len(y),"comparison_rows":len(x),"volatility_rows":len(vol),"period":"Jan–Sep both years"}
+    return {"ytd_rows":len(y),"comparison_rows":len(x),"volatility_rows":len(vol),"period":"Jan–Sep observed months; separate 271 common month-days sensitivity"}
 
 def a012(p,prov,reg):
     a=agg(m.selfonly(ytd(reg)),["region_code","region_name","fuel_family","is_self"]);m.save(p,"regional_ytd",a)
@@ -146,8 +213,8 @@ def a013(p,monthly,brand):
     m.save(p,"brand_peer_ytd",brand)
     b=paired(brand,["fuel_family","is_self","brand_source"],"peer_gap_cent_l");m.save(p,"brand_peer_ytd_comparison",b)
     for fuel,g in b.loc[(b.is_self==1)&(b.coverage=="both")].groupby("fuel_family"):
-        m.plot(p,"A01_3_2026_brand_"+fuel,g,"brand_source","delta",None,"Peer-gap change, weeks 2–39 — "+fuel,"cent/L","bar")
-    return {"brand_rows":len(brand),"matched_brand_keys":int((b.coverage=="both").sum()),"iso_weeks":[2,39],"ranking":"top 12 on pooled screened YTD cells, not sales shares"}
+        m.plot(p,"A01_3_2026_brand_"+fuel,g,"brand_source","delta",None,"Peer-gap change, 36 common complete ISO weeks — "+fuel,"cent/L","bar")
+    return {"brand_rows":len(brand),"matched_brand_keys":int((b.coverage=="both").sum()),"iso_weeks":sorted(set(range(2,40))-{2,36}),"ranking":"top 12 on pooled screened YTD cells, not sales shares"}
 
 def a014(p,eu):
     q=eu.loc[eu.period_start.dt.year.isin([2025,2026]) & (eu.period_start<"2026-11-17")].copy()
@@ -294,15 +361,17 @@ def selftest():
     req(not np.allclose(gap,cov),"Calendar gap fixture")
     a=pd.DataFrame({"year":[2025,2026],"fuel":["diesel","diesel"],"price":[1.5,1.6]})
     req(abs(paired(a,["fuel"],"price").delta.iloc[0]-.1)<1e-12,"YTD comparison fixture")
-    print("P3_S02B_SELF_TEST_PASS",flush=True)
+    fixture=pd.DataFrame([{"period_start":d,"fuel_family":f,"is_self":s,"eligible_count":1} for year,missing in [(2025,"2025-01-11"),(2026,"2026-09-05")] for d in pd.date_range(str(year)+"-01-01",str(year)+"-09-30") if d!=pd.Timestamp(missing) for f in ["petrol","diesel"] for s in [0,1]])
+    _,c,w,_=coverage(fixture);req(len(c)==271 and len(w)==36,"Calendar fixture")
+    print("P3_S02B_R3_SELF_TEST_PASS",flush=True)
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument("--s01",type=Path);ap.add_argument("--s02",type=Path);ap.add_argument("--restore-work",type=Path);ap.add_argument("--out",type=Path);ap.add_argument("--self-test",action="store_true");x=ap.parse_args();selftest()
+    ap=argparse.ArgumentParser();ap.add_argument("--s01",type=Path);ap.add_argument("--s02",type=Path);ap.add_argument("--restore-work",type=Path);ap.add_argument("--recovery",type=Path);ap.add_argument("--out",type=Path);ap.add_argument("--self-test",action="store_true");x=ap.parse_args();selftest()
     if x.self_test:return
-    req(all([x.s01,x.s02,x.restore_work,x.out]),"Required paths")
+    req(all([x.s01,x.s02,x.restore_work,x.recovery,x.out]),"Required paths")
     out=x.out.resolve();req(not out.exists() and not out.is_relative_to(m.ROOT),"New external output");out.mkdir(parents=True)
     import importlib.metadata as md
-    meta={"commit":subprocess.check_output(["git","-C",str(m.ROOT),"rev-parse","HEAD"],text=True).strip(),"backup_sha256":m.BACKUP,"s01_archive_sha256":s01.PIN,"s02_archive_sha256":s02.PIN,"packages":{k:md.version(k) for k in ["pandas","numpy","pyarrow","matplotlib","statsmodels","scipy","pyodbc"]},"scientific_review_pending":True}
+    meta={"commit":subprocess.check_output(["git","-C",str(m.ROOT),"rev-parse","HEAD"],text=True).strip(),"backup_sha256":m.BACKUP,"s01_archive_sha256":s01.PIN,"s02_archive_sha256":s02.PIN,"recovery_archive_sha256":RECOVERY_PIN,"packages":{k:md.version(k) for k in ["pandas","numpy","pyarrow","matplotlib","statsmodels","scipy","pyodbc"]},"scientific_review_pending":True}
     status={};start=time.perf_counter();conn=None
     def run(id,fn,*args):
         p=folder(out,id)
@@ -314,7 +383,7 @@ def main():
     try:
         data=s01.verify(x.s01);s02.verify(x.s02)
         p=folder(out,"A00");conn=read_only(x.restore_work)
-        try:d,v,n,r,b,qa=extract_new(conn,p,data)
+        try:d,v,n,r,b,qa=extract_new(conn,p,data,x.recovery)
         finally:conn.close();conn=None
         e.manifest(p,"A00",qa,meta,"RUN_PASS");status["A00"]="RUN_PASS";print("P3_S02B_2026_MIMIT_PASS",qa,flush=True)
         daily=combine(data,"mimit_national_daily",d);prov=combine(data,"mimit_province_monthly",v);monthly=combine(data,"mimit_national_monthly",n);regional=combine(data,"mimit_regional_monthly",r)

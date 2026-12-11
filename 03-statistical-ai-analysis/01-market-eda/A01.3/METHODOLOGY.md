@@ -10,3 +10,5 @@
 Record deviations in local RESULTS or run manifest; update method before accepting results.
 
 2026 extension: Equal-month service premium and ISO weeks 2–39 native brand peer gaps, pooled top 12. See separate extension folder; no full-year or automatic causal/long-run claim.
+
+P3-S02B R3: Monthly served premium uses observed months; brands now use 36 common complete ISO weeks, excluding 2 and 36 from original planned window.

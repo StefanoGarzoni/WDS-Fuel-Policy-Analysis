@@ -11,3 +11,5 @@ P3-S01 R2 completed in 85.955 s: A00 + five A01 runs PASS, 26 PNG/SVG/CSV triple
 P3-S02B: run `python run_extension_2026.py --s01 <accepted ZIP> --s02 <accepted ZIP> --restore-work <fixed PC restore> --out <new external folder>`. Uses existing analysis environment and permanent reader only. No package installation or core reruns; output separate. `archive_s02.py` imports reviewed baseline artifacts first.
 
 P3-S02B R1 stopped before extraction on SQL authentication 28000/18456; baseline A02 artifacts already published. R2 allows up to three interactive login attempts; rerun extension only. If all fail, inspect login state separately; do not reset existing credentials automatically.
+
+P3-S02B R3: pass `--recovery <R2 evidence ZIP>` in addition to original arguments. Reuses pinned daily/monthly extracts; only brand and lineage queries remain. R2 missing-calendar evidence documented, no re-extraction or credential reset.

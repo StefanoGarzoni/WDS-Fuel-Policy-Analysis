@@ -40,3 +40,5 @@
 **2026 scope clarification (2026-12-11):** [EXTENSION_2026.md](EXTENSION_2026.md). 2019–2025 remains reference; 2026 mandatory where certified comparable observations exist, with matched YTD and extended model windows. No partial annual comparison.
 
 P3-S02B operational method: matched 2026 YTD coverage and calendar-aware dynamic robustness are implemented in [EXTENSION_2026.md](EXTENSION_2026.md). Results pending runtime and scientific acceptance.
+
+2026 coverage refinement: matched national month-day sensitivity (271 days), observed-month territorial/service estimates and 36 common complete brand ISO weeks. See extension scope and decisions P3-D22–24.

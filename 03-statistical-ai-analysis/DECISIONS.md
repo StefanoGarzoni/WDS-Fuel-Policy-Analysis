@@ -23,3 +23,6 @@
 | P3-D19 | Separate immutable extension manifests under each analysis; use permanent reader without SA | No overwritten core evidence, no DB writes, no redundant imports. |
 | P3-D20 | Retain separate Brent USD/FX and Brent EUR robust specifications | Extend all baseline determinant specifications, not just crude in euros; synthetic HAC and week checks pass. |
 | P3-D21 | Retry existing reader credentials at most three times on 28000/18456 | Preserve least privilege; no reset or SA access. R1 stopped before extraction, baseline artifact push passed. |
+| P3-D22 | R2 reader PASS; MIMIT lacks 11 Jan 2025 and 5 Sep 2026 in comparable national extracts | Preserve observed-month estimates and explicit 271 common month-day sensitivity; no imputation. |
+| P3-D23 | Brand comparison restricts to 36 common complete ISO weeks (2–39 excluding 2 and 36) | Avoid incomplete-week comparisons; keep pooled top-12 rule. |
+| P3-D24 | Reuse pinned R2 extracts; validate exact 8 moments by month/fuel/mode and live lineage | No repeated daily/monthly SQL scans; retain original inputs, QA and query bytes. |

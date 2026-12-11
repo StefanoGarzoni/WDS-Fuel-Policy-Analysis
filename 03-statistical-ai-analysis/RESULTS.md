@@ -39,3 +39,5 @@ Pending measured results and merge. Literature results are not our own findings.
 2026 extension: planned in separate per-analysis `extensions/2026/` folders; core evidence immutable. [Scope](EXTENSION_2026.md).
 
 P3-S02B: A00/A01.1–5/A02.1–3 extension and robustness **IMPLEMENTED**, no new measured findings yet. Preserve core rows above; update this register after reviewing the new evidence. A02 baseline artifact publication completed in c573f27; P3-S02B first runtime stopped before extraction (SQL authentication 28000/18456). No extension findings yet.
+
+P3-S02B R2: reader PASS, 1,088 national daily and 3,888 native province-month rows extracted. Calendar guard stopped before analysis; 2026-09-05 absent, 2025-01-11 also absent in baseline. R3 recovery implemented; no accepted extension estimates yet.
