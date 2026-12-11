@@ -26,3 +26,5 @@ Owner terminal 2026-12-11: `MARKET_ARTIFACT_HANDOFF_PASS`, exit 0; all six `ARCH
 
 ## Authorized follow-up
 The original 15-analysis handoff remains closed and verified. P3-S06 A08.1–4 are new, separate extensions authorized after closure; runtime pending. See [advanced discovery](08-advanced-discovery/README.md). Colleague branch unchanged; Phase 4 forecasting may proceed on reviewed inputs before A07 merge, as a distinct stage.
+
+S06 follow-up reviewed: 4/4 activities, 85 archive files, 80 verified manifest artifacts, 17 figure triples, 24 econometric specifications, 100 paired model scores. Original 610 files preserved. Exact S06 publication pending; joint synthesis still open. No further market analysis required before separate Phase 4 baseline.

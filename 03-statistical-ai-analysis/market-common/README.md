@@ -33,3 +33,5 @@ Final mechanical gate: `verify_market_handoff.py --downloads <Downloads> --ref o
 Market final mechanical gate PASS at 2e21704 (owner exit 0, remote head confirmed). All six archives published and verified. See `evidence/market_handoff_receipt.json`; no further market execution required for scoped handoff.
 
 P3-S06: fetch colleague branch objects (no checkout/merge), then `python run_advanced_discovery.py --s01 <accepted ZIP> --s03 <accepted ZIP> --restore-work <certified restore> --out <new external directory>`. Existing environment only. Three offline analyses and one targeted SQL read. Runtime pending.
+
+S06 review PASS. `archive_s06.py --archive <S06 evidence ZIP>` publishes exact 85 files; original six archives untouched. Phase 4 protocol separate from S06.

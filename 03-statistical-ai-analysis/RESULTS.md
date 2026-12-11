@@ -88,3 +88,12 @@ P3-S05 runtime/review PASS for A02.4, A03.4 and A03.1–3 extensions. Independen
 - A08.2: Cross-domain lag discovery — IMPLEMENTED, no measured results yet.
 - A08.3: Oil supply sensitivity — IMPLEMENTED, no measured results yet.
 - A08.4: Synthetic fiscal benchmarks — IMPLEMENTED, no measured results yet.
+
+## S06 reviewed advanced discovery
+
+- [A08.1](08-advanced-discovery/A08.1/RESULTS.md): [D] Two exploratory regimes; March–October 2026 assigned to C0, January–February C1. Core counts C0=23/C1=49, extension 8/2. PCA explains 68.59% in two components; silhouette .339; COVID-exclusion ARI .869, block-balancing ARI 1.
+- [A08.2](08-advanced-discovery/A08.2/RESULTS.md): [P] Zero of 20 link/model combinations meet the predeclared stable-positive gate. Ridge BEV share change→petrol demand change: validation mean gain +1.88%, 2025 +5.47%, 2026 −22.73%.
+- [A08.3](08-advanced-discovery/A08.3/RESULTS.md): [A] Original Eurostat direct Russian crude import share peaks at 30.87% Nov 2022; reported zero Dec 2022–Aug 2026. Emergency-stock lag coefficient negative for both fuels in core and extended models.
+- [A08.4](08-advanced-discovery/A08.4/RESULTS.md): [D] All-donor benchmark gross post gap 2022 petrol −21.21/diesel −25.14 cent/L; 2026 −9.33/−5.95. 2026 donor-set diesel range −29.56 to +.85.
+
+Four additional reviewed analyses, 17 figure triples, 24 econometric specifications and 100 paired ML scores. All 85 archive files/80 manifest artifacts verified, publication pending. 19 market analyses, 142 figure triples, 222 econometric specifications (not independent experiments). No new causal/operational forecast claim.
