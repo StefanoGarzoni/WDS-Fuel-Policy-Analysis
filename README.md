@@ -70,3 +70,6 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 
 
 **2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](02.5-database-engineering/analytical/OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.
+
+
+**2026-12-11 OPT07B runtime PASS:** 42 dataset routes, exact live inventories, 564 national / 11,796 regional monthly groups, 287,541,095 comparable MIMIT observations, 336 unique smoke-panel rows over 84 months. Independent ZIP SHA/CRC and eight additive-statistic CSV reconciliation PASS. Core semantic gate accepted within documented limits; OPT08A backup candidate implemented, runtime pending. See [backup gate](02.5-database-engineering/analytical/OPT08A_BACKUP.md). Final release and independent restore remain open; Full not certified.

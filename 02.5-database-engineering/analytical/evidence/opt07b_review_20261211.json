@@ -1,0 +1,42 @@
+{
+  "status": "PASS_SEMANTIC_CORE_CANDIDATE_NOT_DELIVERED",
+  "date": "2026-12-11",
+  "sha256": "1646f86dbe1b171e64b5185641c1a57ddd3e6d6adbe3cd949f58767ac3607126",
+  "bytes": 430181,
+  "crc_pass": true,
+  "seconds": 11.373,
+  "physical_tables": 107,
+  "physical_rows": 43069215,
+  "dataset_routes": {
+    "physical": 39,
+    "aggregated_history": 2,
+    "shared_oil": 1
+  },
+  "national_groups": 564,
+  "regional_groups": 11796,
+  "comparable_observations": 287541095,
+  "unclassified_observations": 98394059,
+  "crosswalk_keys": 1333,
+  "unresolved_geography_observations": 881953,
+  "independent_csv_exact_moment_reconciliation": true,
+  "panel_rows": 336,
+  "panel_months": 84,
+  "panel_unique_keys": true,
+  "press_nonnull": 148,
+  "other_panel_metrics_nonnull": 336,
+  "forecast_ready": false,
+  "full_certified": false,
+  "source_zip_archived": false,
+  "files_sha256": {
+    "dataset_coverage.json": "08f03c2a16fee04b092fafbc047f55c5d2e20698bf9dff594c477671751ea0df",
+    "integration_review.json": "5a6c47af281015e34a352095230b4f893dedd62bcb134f22dd53c516197b9064",
+    "integration_smoke_panel.csv": "94b70a1b5fc9429d7aadaf20f7e13f1f917802eb9e0044530f77bbf5eba5c7b7",
+    "monthly_reconciliation.json": "54f439edb75ce69a94ab85f64500b37a595b4896dd96bcdefd4897e8fd980a7b",
+    "national_monthly.csv": "ed858b0ee25e56e0ece2d2320d664ba17d28806364e433f17f4835ae7df1b3ef",
+    "province_region_crosswalk.csv": "b2b6d4daf1e3077c9dbb6f16bb7659e91313b334b5c088021b512a559b0ac9d6",
+    "regional_mapping_review.json": "d3ce7013d94aca4760b100db54cae57d47b79e9f296bdc5c1466e8b2055d64fe",
+    "regional_monthly.csv": "ffb7381ac4cd55f932ac37d5e495f792e1fe30610b8fbb1453908a26b750fa01",
+    "sql_readiness.json": "5fa66c631092fede6fdfe8e20131d83cb57d40a9f80463e25078a6e2db8dac26",
+    "summary.json": "aa99ba10cb38bf624d512e84feb8725fe3d147c6a86db1c85456579a51aa10a2"
+  }
+}
