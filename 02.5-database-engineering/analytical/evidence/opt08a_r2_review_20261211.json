@@ -1,0 +1,21 @@
+{
+  "status": "PASS_BACKUP_PACKAGE_NOT_RESTORE_CERTIFIED",
+  "evidence_sha256": "a42a6f1e19212262d7831bd7969cbc609346c56eb4f5f85ed6e11d86d592eb65",
+  "evidence_bytes": 3731,
+  "crc_pass": true,
+  "manifest_sha256": "46d3019ab7a13b2d881f87e82980047d86bfa2dac5bc04fd2d11c61ecc396c51",
+  "manifest_bytes": 3257,
+  "manifest_copies_exact": true,
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "backup_bytes": 5335990272,
+  "parts": 10,
+  "allocated_bytes": 20216545280,
+  "physical_tables": 107,
+  "physical_rows": 43069215,
+  "seconds": 138.315,
+  "local_backup_bytes_independently_read": false,
+  "runner_verifyonly_pass": true,
+  "runner_pre_post_reconciliation_pass": true,
+  "release_uploaded": false,
+  "independent_restore_pass": false
+}

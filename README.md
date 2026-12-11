@@ -73,3 +73,6 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 
 
 **2026-12-11 OPT07B runtime PASS:** 42 dataset routes, exact live inventories, 564 national / 11,796 regional monthly groups, 287,541,095 comparable MIMIT observations, 336 unique smoke-panel rows over 84 months. Independent ZIP SHA/CRC and eight additive-statistic CSV reconciliation PASS. Core semantic gate accepted within documented limits; OPT08A backup candidate implemented, runtime pending. See [backup gate](02.5-database-engineering/analytical/OPT08A_BACKUP.md). Final release and independent restore remain open; Full not certified.
+
+
+**2026-12-11 OPT08A R2 PASS:** verified evidence and manifest; 5,335,990,272-byte backup, ten chunks, 138.315 seconds, 107 tables / 43,069,215 rows. Root setup and private prerelease upload/independent restore candidates implemented, runtime pending. See [delivery gate](02.5-database-engineering/analytical/OPT08B_DELIVERY.md). Full/rebuild remain uncertified; final release not yet promoted.
