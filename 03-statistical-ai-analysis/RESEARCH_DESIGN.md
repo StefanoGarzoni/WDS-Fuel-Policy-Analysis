@@ -42,3 +42,5 @@
 P3-S02B operational method: matched 2026 YTD coverage and calendar-aware dynamic robustness are implemented in [EXTENSION_2026.md](EXTENSION_2026.md). Results pending runtime and scientific acceptance.
 
 2026 coverage refinement: matched national month-day sensitivity (271 days), observed-month territorial/service estimates and 36 common complete brand ISO weeks. See extension scope and decisions P3-D22–24.
+
+P3-S03 baseline implementation uses certified Italian effective dates, literature-sourced comparison boundaries, descriptive daily/weekly contrasts and monthly sanctions/OPEC associations. See A03.1–3 individual methodology files. Stronger causal identification and daily OPEC event windows require additional evidence; results pending.

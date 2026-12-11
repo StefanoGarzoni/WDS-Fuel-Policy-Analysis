@@ -8,3 +8,7 @@
 - **Deliverables:** CSV/Parquet, reproducible code, QA, manifest, figures and their source CSV.
 
 Record deviations in local RESULTS or run manifest; update method before accepting results.
+
+## Implemented P3-S03 baseline
+
+Monthly MASE pre-tax price and Brent EUR log changes, 2019–Oct 2026. Sanctions: adjacent cumulative certified energy-act count differences at month start (previous month), same-month count from next observation only; no imputed missing months. OPEC: first-publication increase/decrease counts, same/prior month. OLS with one target lag, current Brent change for fuel targets, calendar-slot HAC(3); rank/sample gate, common Brent model deduplicated. Same-month explanatory only; no causal claim, no event-level nonoverlap or effect asserted. Base view excludes some by-reference provisions; daily OPEC release windows need targeted certified event extract later.

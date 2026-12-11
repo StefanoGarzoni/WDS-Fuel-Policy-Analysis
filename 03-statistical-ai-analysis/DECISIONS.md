@@ -27,3 +27,6 @@
 | P3-D23 | Brand comparison restricts to 36 common complete ISO weeks (2–39 excluding 2 and 36) | Avoid incomplete-week comparisons; keep pooled top-12 rule. |
 | P3-D24 | Reuse pinned R2 extracts; validate exact 8 moments by month/fuel/mode and live lineage | No repeated daily/monthly SQL scans; retain original inputs, QA and query bytes. |
 | P3-D25 | Accept R3 extension descriptive and associative findings | Matched calendar sensitivity supports price result; ADL improves lag-one residual diagnostic; nominal asymmetry exploratory, no causal or long-run claim. |
+| P3-D26 | Use certified Italian cut dates and explicitly sourced Phase 2 reference amounts; separate daily raw response from identification | No causal claim from pre/post, no exact legal-rate reconstruction. |
+| P3-D27 | Compare published gross/net weekly prices with strict post Monday, overlap flags and pretrend slopes | Controls not certified untreated; no mechanical Spanish subsidy adjustment, no synthetic claim. |
+| P3-D28 | Sanctions/OPEC baseline monthly first-publication features, same/prior month, calendar HAC | Respect knowledge timing; no causal or daily event-level claim. |
