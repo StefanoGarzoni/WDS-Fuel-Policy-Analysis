@@ -1,0 +1,279 @@
+{
+  "commit": "a5a6918151eb90ebc8f8f8d1f036449c0164d933",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s02b_archive_sha256": "8e7cd86c9247f655c7751ca009e968721010b3ea1d58d852910c1c7607e70d0a",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A03.2",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A03_2_DE_2022_cut_diesel.png",
+      "bytes": 170546,
+      "sha256": "7acf7056584a7b1a1b172b445a791c75d717e6f34fdfa5a54bc6c7c026dd242c"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_cut_diesel.svg",
+      "bytes": 34585,
+      "sha256": "facff829eb405e74e11a37f3e04b183eb35a994cb3e12f9773328ff8dbb0de39"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_cut_euro95.png",
+      "bytes": 150216,
+      "sha256": "9e6398c2e94ea95a8b1f4eb953af4b2c8c630bcbc88abf52c303a3db147a0c59"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_cut_euro95.svg",
+      "bytes": 34637,
+      "sha256": "a5fe2e36a52d3e5d07d28eb849fc21c5e18da6534a72b99b4465c580069af780"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_end_diesel.png",
+      "bytes": 152945,
+      "sha256": "8802e27b29932c4a03ae9b4f899c16c63a3562a3c5d3e8ae6e5b417b1f41627f"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_end_diesel.svg",
+      "bytes": 33285,
+      "sha256": "2d119dd84c087296864e8a9424df8d7e32a5552784aa849dcf3afd744cc6c748"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_end_euro95.png",
+      "bytes": 135693,
+      "sha256": "710e716b4e8b55956367aa4f5bbf06217cc6dcaacd4e0776b54991106c28f4df"
+    },
+    {
+      "path": "figures/A03_2_DE_2022_end_euro95.svg",
+      "bytes": 35899,
+      "sha256": "5d129eb79e337c89ec98e0f1a63e786763f27cb73d26fbdbc053c3b41880a0ff"
+    },
+    {
+      "path": "figures/A03_2_ES_2022_subsidy_diesel.png",
+      "bytes": 148897,
+      "sha256": "03d619f6ec6f32d0cd58aa29f14ebeffa33b6f7e317907e251b6327beccc3957"
+    },
+    {
+      "path": "figures/A03_2_ES_2022_subsidy_diesel.svg",
+      "bytes": 34617,
+      "sha256": "d891dfa6fb8e444f6d13bcf421b0a7bfac94e841218a84d013ec2b103c6bfacc"
+    },
+    {
+      "path": "figures/A03_2_ES_2022_subsidy_euro95.png",
+      "bytes": 133871,
+      "sha256": "cc99520b543d552eadc6c2f1b3a82f77e2cad2935fc68399d468f5c4bcf7e046"
+    },
+    {
+      "path": "figures/A03_2_ES_2022_subsidy_euro95.svg",
+      "bytes": 35025,
+      "sha256": "ef5163bd0107135d041ea02f0489d34bd8d02230a8dcab40dd1aa4010f03ba52"
+    },
+    {
+      "path": "figures/A03_2_ES_2023_end_diesel.png",
+      "bytes": 163093,
+      "sha256": "152e1afdd862e367602521bfd4efb344c029eade7c9b9aabb6837d6297e41527"
+    },
+    {
+      "path": "figures/A03_2_ES_2023_end_diesel.svg",
+      "bytes": 36067,
+      "sha256": "4bb5c7c235ad0484def5c1060aee831d3cbe31c4d7845d273ad50b34e33ebe36"
+    },
+    {
+      "path": "figures/A03_2_ES_2023_end_euro95.png",
+      "bytes": 157061,
+      "sha256": "0ad01d8235836783dc7cf503e2ce3f36a6ddb0c02287172c934204b85f803d36"
+    },
+    {
+      "path": "figures/A03_2_ES_2023_end_euro95.svg",
+      "bytes": 36735,
+      "sha256": "7bc7b59bba13e9271519bf68e75461152f2a0834b858459033a8be645cd537f3"
+    },
+    {
+      "path": "figures/A03_2_FR_2022_discount_diesel.png",
+      "bytes": 166860,
+      "sha256": "d1f1e2e51f8267b8ece8cd1f28af6de7ca183959885637071a9d1c1ca71e6127"
+    },
+    {
+      "path": "figures/A03_2_FR_2022_discount_diesel.svg",
+      "bytes": 34387,
+      "sha256": "8de14ef87db860dac28bd7ebb9db5f0c11b91c6e588333b5ab17cbc570980c19"
+    },
+    {
+      "path": "figures/A03_2_FR_2022_discount_euro95.png",
+      "bytes": 139063,
+      "sha256": "481bffee77b0a9cab71be9b546c5ebb587eb64390da142e69bdcb23e7ccdcf1e"
+    },
+    {
+      "path": "figures/A03_2_FR_2022_discount_euro95.svg",
+      "bytes": 34138,
+      "sha256": "3f3697bee76ab88ef4415b7425baba58ac0512095fdadb9521797c79ef41ef94"
+    },
+    {
+      "path": "figures/A03_2_IT_2022_cut_diesel.png",
+      "bytes": 160582,
+      "sha256": "e407cf787823baec5ff0c7b40ea49bb55efd73487b5518c238d03b4e9f180c75"
+    },
+    {
+      "path": "figures/A03_2_IT_2022_cut_diesel.svg",
+      "bytes": 33374,
+      "sha256": "0172022a4d9bc0db2f0beff166d12ca72c50f0f43f5ed0b874425d900db0d844"
+    },
+    {
+      "path": "figures/A03_2_IT_2022_cut_euro95.png",
+      "bytes": 145026,
+      "sha256": "0650ef28a4079cf3be9aea29326bccc51151cca400a407ae08225566a9e70a48"
+    },
+    {
+      "path": "figures/A03_2_IT_2022_cut_euro95.svg",
+      "bytes": 34552,
+      "sha256": "2bc9a837831ad1c4c70d5e489fd7fc1bf23e808948ea5e482d6408e246fdb1ff"
+    },
+    {
+      "path": "figures/A03_2_IT_2023_restore_diesel.png",
+      "bytes": 190313,
+      "sha256": "78666575b560622b28dba665f713d906fa981dd96bfacdf9ca127d91ed44f14d"
+    },
+    {
+      "path": "figures/A03_2_IT_2023_restore_diesel.svg",
+      "bytes": 36889,
+      "sha256": "da7e3f97e7297a2c14088903151066219506b03b87a10a7f4034e29354d21f66"
+    },
+    {
+      "path": "figures/A03_2_IT_2023_restore_euro95.png",
+      "bytes": 184622,
+      "sha256": "d089414e6b7eadff976bb945f255d8411fd32b1f0e3b1848825713730f081055"
+    },
+    {
+      "path": "figures/A03_2_IT_2023_restore_euro95.svg",
+      "bytes": 36802,
+      "sha256": "50ac431034cb16d0d64dbc5be08bd83bf270cd180e6e246819077d105c4b65af"
+    },
+    {
+      "path": "figures/A03_2_IT_2026_cut_diesel.png",
+      "bytes": 194859,
+      "sha256": "b7dc0231ddadf4e3afb64bf2e43cff1f06c58e4d0dcf90aff3bb9d47c25e6f68"
+    },
+    {
+      "path": "figures/A03_2_IT_2026_cut_diesel.svg",
+      "bytes": 34651,
+      "sha256": "802759a6915dd9fed4d3fd066c9c78871109e3c41c0a9eef2ec3cd3c47f9a462"
+    },
+    {
+      "path": "figures/A03_2_IT_2026_cut_euro95.png",
+      "bytes": 161228,
+      "sha256": "9dc2b9df21caba6a80c5bd97ec9b31fe0c4aa66a3a50c9053bcdf78674768f70"
+    },
+    {
+      "path": "figures/A03_2_IT_2026_cut_euro95.svg",
+      "bytes": 36834,
+      "sha256": "2574d3ca1f5dfa99049f3ea08456a214033594f1659d59b592b8899ee58f9756"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_DE_2022_cut_diesel.csv",
+      "bytes": 8310,
+      "sha256": "3b0e77605f4d17e95a785b6b43c0e57075ea46a12ade1919c2e8c8847608ca30"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_DE_2022_cut_euro95.csv",
+      "bytes": 8347,
+      "sha256": "340ff8ad5aa7d4cfca9836bf0cfceeff5b5be6a1e769675084e92ceb91340c70"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_DE_2022_end_diesel.csv",
+      "bytes": 7974,
+      "sha256": "4678111f702194ce18d68cce5a4e691b4b79ef305427c58d3008cbbd7035c555"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_DE_2022_end_euro95.csv",
+      "bytes": 7928,
+      "sha256": "87f569048844430338b89a28d974bf3578c7b16fb367790e2aa7740cedc6f0c4"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_ES_2022_subsidy_diesel.csv",
+      "bytes": 7542,
+      "sha256": "8f55ccd89d555c0b0467232d8c58b0e644f3bb0fff76a7c38f99c1bc139b0ef0"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_ES_2022_subsidy_euro95.csv",
+      "bytes": 7565,
+      "sha256": "1111e1031a740889700febfef73aaa9b6796ddde9bec892ac975b57f42ce2b1a"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_ES_2023_end_diesel.csv",
+      "bytes": 8197,
+      "sha256": "45e6bdf105539cbb89f21d800cea3a78110244ffee225ca56feca285ef4bf327"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_ES_2023_end_euro95.csv",
+      "bytes": 8086,
+      "sha256": "54899b41830d425081f49090b6f7f5b82da216dea4aef06683228d2847e63684"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_FR_2022_discount_diesel.csv",
+      "bytes": 7633,
+      "sha256": "fda6ae4091267e7a3d9a1293cfd27948583b760b74aa75ebc39780a41b7cb140"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_FR_2022_discount_euro95.csv",
+      "bytes": 7648,
+      "sha256": "7b4c479f1a46d1510cea403a9213084b016ceb8244070f9da98eb6b65b76613a"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_IT_2022_cut_diesel.csv",
+      "bytes": 7485,
+      "sha256": "058f7d2440960670c3b77adc621e2a8d870e5960c24ab4b6f20e1980c0d12e07"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_IT_2022_cut_euro95.csv",
+      "bytes": 7461,
+      "sha256": "edd84ca46dd310e603b626e00e713f5ddc273e8f5a5d86c32aeee03dc5638b13"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_IT_2023_restore_diesel.csv",
+      "bytes": 8322,
+      "sha256": "b6e53b2c03a313bfb5d09b3d458cc859d999388db051619a4db98284d1df79ba"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_IT_2023_restore_euro95.csv",
+      "bytes": 8216,
+      "sha256": "c33103f1ff7505378281a856f9689824d9ac966255f3e33256596f0e0bffb38e"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_IT_2026_cut_diesel.csv",
+      "bytes": 9281,
+      "sha256": "472dcd35b5c6d29107a1166dc19e9493de2851e78fe44f07dbbf69cee964228b"
+    },
+    {
+      "path": "outputs/chart_data/A03_2_IT_2026_cut_euro95.csv",
+      "bytes": 9310,
+      "sha256": "055c4ff3fe99551cfa6ba4f7609e7f27e203c61d4ed30e4c18d488a92d722f0a"
+    },
+    {
+      "path": "outputs/event_registry.csv",
+      "bytes": 1241,
+      "sha256": "04eec71fa05cf9967eabc07e8b26126d17d2808ef5d169e865c5e598de1cc367"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 215,
+      "sha256": "1dbd3661749ba899c7bd1c0c873f6d411505676ddb015af72361dca7f06a93b1"
+    },
+    {
+      "path": "outputs/weekly_event_summary.csv",
+      "bytes": 24022,
+      "sha256": "d2048f1b6fd854997ceb0c63e804554422d052d3484b614cacf42c0ff6ed04ca"
+    },
+    {
+      "path": "outputs/weekly_event_windows.csv",
+      "bytes": 120639,
+      "sha256": "a30d08c613b99d332dcd124e1a6021585b144f3d634cd4a50355b943b5de092d"
+    }
+  ]
+}
