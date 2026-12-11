@@ -1,0 +1,125 @@
+{
+  "commit": "a0199aa1e50db1f495b4b5d84949ca197c16c15e",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "database": "WDS_analytical_restore_a83b59ef93d66d1f",
+  "study_start": "2019-01-01",
+  "study_end_exclusive": "2026-01-01",
+  "utc": "2026-12-11T18:25:54.496130+00:00",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A01.1",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A01_1_01.png",
+      "bytes": 317233,
+      "sha256": "ebd131d3670461942dd3a31152b1a649deac9155db1cacd05134f969cbc3837c"
+    },
+    {
+      "path": "figures/A01_1_01.svg",
+      "bytes": 47916,
+      "sha256": "41664deaf841c21299ba087e89263edc844bd2ce28cf41eac3d9b36a46c36768"
+    },
+    {
+      "path": "figures/A01_1_02.png",
+      "bytes": 203086,
+      "sha256": "4b27e66b6d9715a25e74aa6524d2ae27f1b06c0beea860f6b3a6c1988dd423c0"
+    },
+    {
+      "path": "figures/A01_1_02.svg",
+      "bytes": 36364,
+      "sha256": "02621217afdf6a1cc33b9e9a381ce7d29659f930e66ac16cc09bccd1674e9e04"
+    },
+    {
+      "path": "figures/A01_1_03.png",
+      "bytes": 163596,
+      "sha256": "df7bba836976795f310617c769c8796c99f1d5f0678387b703ddb7d9cc99856e"
+    },
+    {
+      "path": "figures/A01_1_03.svg",
+      "bytes": 108731,
+      "sha256": "f1a54bbafc7f498db5a11693d6f1f0cd429422627996ba5def783cd235940acf"
+    },
+    {
+      "path": "figures/A01_1_04.png",
+      "bytes": 174818,
+      "sha256": "ebd7a4bb88946553b19ce329a867ecdf2962a0380a08c8f9cd4443c7c07b4d2b"
+    },
+    {
+      "path": "figures/A01_1_04.svg",
+      "bytes": 31350,
+      "sha256": "ac210f200db32a6520e48e2186c7bfe50ca8234e739751deeec2f924063e0d5a"
+    },
+    {
+      "path": "figures/A01_1_05.png",
+      "bytes": 228168,
+      "sha256": "89f7324e4f6705c66ef438e479f24e5f9d7a3f7aa3754f94c2f9dbf4b6cc526f"
+    },
+    {
+      "path": "figures/A01_1_05.svg",
+      "bytes": 39028,
+      "sha256": "e0c79638ef874415ab719b223d930c65700fa878884010c9a342c7b59c5a64e5"
+    },
+    {
+      "path": "outputs/chart_data/A01_1_01.csv",
+      "bytes": 58616,
+      "sha256": "bc1f5fe67427d45285f66cab254f55794ee97b3e3acfec25931ddc6074262b8e"
+    },
+    {
+      "path": "outputs/chart_data/A01_1_02.csv",
+      "bytes": 5258,
+      "sha256": "4ed47164260ed67681b6432fe9bb39401f29f8b109176190fd821119ef9afd2a"
+    },
+    {
+      "path": "outputs/chart_data/A01_1_03.csv",
+      "bytes": 1112464,
+      "sha256": "1f00d0a31b9c9f04e075bc95356654504f4bf741e2fb4afaf7d927b248f35379"
+    },
+    {
+      "path": "outputs/chart_data/A01_1_04.csv",
+      "bytes": 996,
+      "sha256": "81d06dd9cab8fcbbf8d337917e539fa39dd38b1544aef1f953d3986b6e05ded8"
+    },
+    {
+      "path": "outputs/chart_data/A01_1_05.csv",
+      "bytes": 52123,
+      "sha256": "2c8eeb51f47d9a32769cdf435982c7cf4097a44314d4b47bcca56a1c8abc7445"
+    },
+    {
+      "path": "outputs/daily_volatility.csv",
+      "bytes": 979483,
+      "sha256": "7910c3044b0583841ad579c2d4d3729614a05399fb094d0a2628b254de793bba"
+    },
+    {
+      "path": "outputs/mimit_mase_comparison.csv",
+      "bytes": 50930,
+      "sha256": "86176bd65f96163e584507e0516179025af72682a28ea97c98fb134975da44a0"
+    },
+    {
+      "path": "outputs/national_annual.csv",
+      "bytes": 5073,
+      "sha256": "4b3721ba5c0365a9dc6933652ab08be4d446d088b73cdefec3e2573124e089af"
+    },
+    {
+      "path": "outputs/national_monthly.csv",
+      "bytes": 56583,
+      "sha256": "0e9b0f719fd341879d89fcaa9f89f1d6c579fa6940c2f29ca8841ab5a5807b0e"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 134,
+      "sha256": "04b9967d0bb1dbb058505783b6f0d8dfbc902d2c880222b7dffecb6f5859a214"
+    },
+    {
+      "path": "outputs/seasonality.csv",
+      "bytes": 811,
+      "sha256": "f573f154f49c8a2417f44980bedfd7dc08bdd4f52e5967ec57d224731e865062"
+    }
+  ]
+}

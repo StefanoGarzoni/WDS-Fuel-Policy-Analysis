@@ -1,0 +1,24 @@
+{
+  "rows": 10192,
+  "keys": [
+    "period_start",
+    "fuel_family",
+    "is_self"
+  ],
+  "missing": {
+    "period_start": 0,
+    "fuel_family": 0,
+    "is_self": 0,
+    "observation_count": 0,
+    "eligible_count": 0,
+    "anomaly_count": 0,
+    "matched_count": 0,
+    "raw_sum_milli": 0,
+    "raw_square_sum": 0,
+    "eligible_sum_milli": 0,
+    "eligible_square_sum": 0
+  },
+  "seconds": 1.432,
+  "min_period_start": "2019-01-01 00:00:00",
+  "max_period_start": "2025-12-31 00:00:00"
+}

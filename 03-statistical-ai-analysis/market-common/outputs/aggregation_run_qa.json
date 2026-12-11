@@ -1,0 +1,15 @@
+{
+  "rows": 1,
+  "keys": [
+    "aggregation_run_id"
+  ],
+  "missing": {
+    "aggregation_run_id": 0,
+    "profile": 0,
+    "contract_version": 0,
+    "source_index_sha256": 0,
+    "scope_start": 0,
+    "scope_end_exclusive": 0
+  },
+  "seconds": 0.006
+}

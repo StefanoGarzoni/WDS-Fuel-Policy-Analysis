@@ -1,0 +1,18 @@
+{
+  "rows": 6684,
+  "keys": [
+    "observation_date"
+  ],
+  "missing": {
+    "source_id": 0,
+    "source_snapshot_sha256": 0,
+    "observation_date": 0,
+    "ecb_snapshot_sha256": 42,
+    "brent_usd_per_barrel": 0,
+    "usd_per_eur": 42,
+    "brent_eur_per_barrel": 42
+  },
+  "seconds": 0.092,
+  "min_observation_date": "1999-01-04 00:00:00",
+  "max_observation_date": "2026-11-17 00:00:00"
+}

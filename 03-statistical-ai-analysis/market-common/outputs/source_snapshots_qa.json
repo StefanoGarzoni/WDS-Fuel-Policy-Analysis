@@ -1,0 +1,14 @@
+{
+  "rows": 5699,
+  "keys": [
+    "source_id",
+    "snapshot_sha256"
+  ],
+  "missing": {
+    "source_id": 0,
+    "snapshot_sha256": 0,
+    "retrieved_at": 170,
+    "published_at": 5484
+  },
+  "seconds": 0.034
+}
