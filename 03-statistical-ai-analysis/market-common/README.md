@@ -9,3 +9,5 @@ R2 recovery: R1 stopped before extraction after reader-password confirmation. Ex
 P3-S01 R2 completed in 85.955 s: A00 + five A01 runs PASS, 26 PNG/SVG/CSV triples, 150 files, manifest SHA and OPT07B moment reconciliation verified. [Review](evidence/p3_s01_r2_review.json). R2 password retries observed; reader successfully created. Import accepted archive with `archive_s01.py` before committing results. A02 uses the accepted ZIP directly; no SQL re-extraction.
 
 P3-S02B: run `python run_extension_2026.py --s01 <accepted ZIP> --s02 <accepted ZIP> --restore-work <fixed PC restore> --out <new external folder>`. Uses existing analysis environment and permanent reader only. No package installation or core reruns; output separate. `archive_s02.py` imports reviewed baseline artifacts first.
+
+P3-S02B R1 stopped before extraction on SQL authentication 28000/18456; baseline A02 artifacts already published. R2 allows up to three interactive login attempts; rerun extension only. If all fail, inspect login state separately; do not reset existing credentials automatically.

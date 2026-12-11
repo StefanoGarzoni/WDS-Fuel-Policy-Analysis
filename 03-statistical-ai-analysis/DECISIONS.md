@@ -22,3 +22,4 @@
 | P3-D18 | Calendar-slot HAC plus ADL(1) on same complete cases; exploratory stationarity/cointegration diagnostics | Address baseline weekly residual dependence and gaps; conditional slopes are not causal or long-run elasticities. |
 | P3-D19 | Separate immutable extension manifests under each analysis; use permanent reader without SA | No overwritten core evidence, no DB writes, no redundant imports. |
 | P3-D20 | Retain separate Brent USD/FX and Brent EUR robust specifications | Extend all baseline determinant specifications, not just crude in euros; synthetic HAC and week checks pass. |
+| P3-D21 | Retry existing reader credentials at most three times on 28000/18456 | Preserve least privilege; no reset or SA access. R1 stopped before extraction, baseline artifact push passed. |

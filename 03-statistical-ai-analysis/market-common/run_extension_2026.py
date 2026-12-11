@@ -38,11 +38,23 @@ def read_only(work):
     req(json.loads(subprocess.check_output(["docker","inspect","--format","{{json .State.Running}}",cid])) is True,"Start existing SQL container first")
     ports=json.loads(subprocess.check_output(["docker","inspect","--format","{{json .NetworkSettings.Ports}}",cid]))["1433/tcp"]
     req(len(ports)==1 and ports[0]["HostIp"]=="127.0.0.1","Local SQL binding")
-    pwd=getpass.getpass("Existing wds_research_reader password: ")
-    cs="DRIVER={ODBC Driver 18 for SQL Server};SERVER="+m.quote("127.0.0.1,"+ports[0]["HostPort"])+";DATABASE="+m.quote(m.DB)+";UID="+m.quote(m.LOGIN)+";PWD="+m.quote(pwd)+";Encrypt=yes;TrustServerCertificate=yes;"
-    try:conn=pyodbc.connect(cs,autocommit=True,timeout=15)
-    except pyodbc.Error as ex:raise RuntimeError("READER_CONNECT "+m.safe_sql_codes(ex)) from None
-    finally:del cs,pwd
+    conn=None
+    for attempt in range(1,4):
+        pwd=getpass.getpass("Existing wds_research_reader password (attempt "+str(attempt)+"/3): ")
+        cs="DRIVER={ODBC Driver 18 for SQL Server};SERVER="+m.quote("127.0.0.1,"+ports[0]["HostPort"])+";DATABASE="+m.quote(m.DB)+";UID="+m.quote(m.LOGIN)+";PWD="+m.quote(pwd)+";Encrypt=yes;TrustServerCertificate=yes;"
+        try:
+            conn=pyodbc.connect(cs,autocommit=True,timeout=15)
+            break
+        except pyodbc.Error as ex:
+            detail=m.safe_sql_codes(ex)
+            # Retry authentication only; no reset, privilege escalation or raw error text.
+            if detail.startswith("SQLSTATE=28000 ") and "18456" in detail.split("native_codes=",1)[-1].split(",") and attempt<3:
+                print("P3_READER_LOGIN_REJECTED "+detail+"; re-enter existing password",flush=True)
+            else:
+                raise RuntimeError("READER_CONNECT "+detail) from None
+        finally:
+            del cs,pwd
+    req(conn is not None,"Reader connection unavailable")
     try:
         c=conn.cursor()
         req(tuple(c.execute("SELECT DB_NAME(),USER_NAME(),IS_SRVROLEMEMBER('sysadmin')").fetchone())==(m.DB,m.LOGIN,0),"Reader identity")

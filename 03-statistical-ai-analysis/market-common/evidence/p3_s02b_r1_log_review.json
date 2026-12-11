@@ -1,0 +1,20 @@
+{
+  "status": "PARTIAL_PRE_EXTRACTION",
+  "date": "2026-12-11",
+  "owner_commit": "c573f27a96965fc3bc386a57f084569eabe88d61",
+  "owner_reported_archive_sha256": "92d5b63766bcd8023fbfa7ea21ced777c3f124d8fbf24f77756f65ed0fbc5d20",
+  "archive_independently_reviewed": false,
+  "terminal_log_reviewed": true,
+  "integrity_pass": true,
+  "s02_artifact_import_count": 56,
+  "s02_artifact_push_verified": true,
+  "selftest_pass": true,
+  "sqlstate": "28000",
+  "native_code": 18456,
+  "root_cause": "SQL authentication rejected; password mismatch plausible but not proven",
+  "seconds": 127.022,
+  "analyses_executed": 0,
+  "figures": 0,
+  "research_tables_modified": false,
+  "recovery": "Up to three interactive attempts for 28000/18456; no password reset or SA access. Resume extension only."
+}
