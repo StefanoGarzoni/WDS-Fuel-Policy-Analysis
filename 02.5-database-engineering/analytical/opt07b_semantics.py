@@ -178,8 +178,9 @@ def integration(c,national,out):
     demand=unique(rows(c,"SELECT [month],product,value_tonnes FROM wds.v_fuel_demand_core_monthly WHERE [month]>='20190101' AND [month]<'20260101' AND source_id='SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION' AND family='annual_consumption' AND product IN ('petrol_auto_total','diesel_motors')"),("month","product"),"Definitive MASE demand")
     # MASE official price rows: require a single row per month/fuel within
     # the explicit monthly source. Do not silently average duplicate series.
-    price=unique(rows(c,"SELECT period_start,fuel_type,retail_price_eur_l,excise_eur_l FROM wds.fuel_prices WHERE "+PERIOD+" AND country_code='IT' AND frequency='month' AND source_id='MASE_MONTHLY_FUEL_PRICES' AND fuel_type IN ('petrol','diesel')"),("period_start","fuel_type"),"MASE official price")
+    price=unique(rows(c,"SELECT period_start,fuel_type,retail_price_eur_l,excise_eur_l FROM wds.fuel_prices WHERE "+PERIOD+" AND country_code='IT' AND frequency='month' AND source_id='MASE_MONTHLY_FUEL_PRICES' AND service_mode='self_service' AND fuel_grade='source_defined' AND fuel_type IN ('petrol','diesel')"),("period_start","fuel_type"),"MASE official price")
     req(all((brent,fx,ev,demand,price)),"Empty integrated source")
+    req(len(price)==len(demand)==168,"Certified 2019–2025 MASE price/demand coverage")
     # Use already validated temporal semantics of the C5 joins.
     events={}
     for view,field in (("v_policy_timeline_monthly_excise","acts_published_before_month"),("v_sanction_monthly_mase","energy_acts_published_before_month"),("v_official_press_monthly_mase","fuel_items_prev_month")):
@@ -198,7 +199,7 @@ def integration(c,national,out):
     ev_by_month=collections.defaultdict(list)
     for (day,vintage),v in ev.items():ev_by_month[day].append((vintage,v))
     for (day,fuel,mode),m in sorted(national.items()):
-        if not 2019<=day.year<=2025:continue
+        if not 2019<=day.year<=2025 or mode!=1:continue
         k=(day,fuel)
         b=brent.get((day,),{});f=fx.get((day,),{});pr=price.get(k,{})
         dem=demand.get((day,"petrol_auto_total" if fuel=="petrol" else "diesel_motors"),{})
@@ -207,6 +208,7 @@ def integration(c,national,out):
             panel.append(row)
             for name,val in zip(fields[4:],row[4:]):coverage[name]+=int(val is not None)
     req(panel and len({v[:4] for v in panel})==len(panel),"Integrated panel unique keys")
+    req(len({v[0] for v in panel})==84,"Core monthly window coverage")
     req(all(coverage[k]>0 for k in ("brent_usd_bbl","ecb_usd_eur","mase_retail_eur_l","demand_tonnes","ev_registrations","excise_acts_known_before_month")),"Integrated join coverage")
     write_csv(out/"integration_smoke_panel.csv",fields,panel)
     return {"rows":len(panel),"distinct_months":len({v[0] for v in panel}),"coverage_nonnull":dict(coverage),"seconds":round(time.perf_counter()-t0,3),"forecast_ready":False}
