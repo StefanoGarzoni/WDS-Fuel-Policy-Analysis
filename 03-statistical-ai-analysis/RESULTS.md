@@ -4,12 +4,12 @@ No scientific findings accepted yet. Only evidence-backed results enter this reg
 
 | ID | Owner | Status | Finding / meaning | Evidence |
 |---|---|---|---|---|
-| A00 | Stefano | PLANNED | — | [Results](market-common/RESULTS.md) · [Colleague](colleague-common/RESULTS.md) |
-| A01.1 | Stefano | PLANNED | — | [Results](01-market-eda/A01.1/RESULTS.md) |
-| A01.2 | Stefano | PLANNED | — | [Results](01-market-eda/A01.2/RESULTS.md) |
-| A01.3 | Stefano | PLANNED | — | [Results](01-market-eda/A01.3/RESULTS.md) |
-| A01.4 | Stefano | PLANNED | — | [Results](01-market-eda/A01.4/RESULTS.md) |
-| A01.5 | Stefano | PLANNED | — | [Results](01-market-eda/A01.5/RESULTS.md) |
+| A00 | Stefano | IMPLEMENTED | — | [Results](market-common/RESULTS.md) · [Colleague](colleague-common/RESULTS.md) |
+| A01.1 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.1/RESULTS.md) |
+| A01.2 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.2/RESULTS.md) |
+| A01.3 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.3/RESULTS.md) |
+| A01.4 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.4/RESULTS.md) |
+| A01.5 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.5/RESULTS.md) |
 | A02.1 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.1/RESULTS.md) |
 | A02.2 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.2/RESULTS.md) |
 | A02.3 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.3/RESULTS.md) |

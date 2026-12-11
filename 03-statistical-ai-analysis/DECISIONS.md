@@ -9,3 +9,6 @@
 | P3-D05 | Brand comparison top 12 by observations; within matched province/week/fuel/mode peer groups | Descriptive comparison, not market shares or causal brand effects. Minimum 30 observations per cell; peer group at least two brands. |
 | P3-D06 | Store plotted values + QA + hashes; concise Markdown | Reproducible dashboard and report, no repeated prose. |
 | P3-D07 | Shared scaffold on main before separate implementations | Both branches have identical paths and standards; no duplicate global edits. |
+| P3-D08 | A00 extracts shared market series once, with exact daily/monthly reconciliation and explicit partial-week flags | Reuse for A02/A03 without rebuilding DB. |
+| P3-D09 | Brand peer comparison excludes own brand and uses screened same-cell peers | Descriptive within-cell contrasts; selection and coverage reported. |
+| P3-D10 | Annual MIMIT means observation-weighted, MASE/Oil Bulletin equal reported months/weeks | Source estimands differ; compare only with clear denominator. |

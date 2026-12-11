@@ -1,3 +1,3 @@
 # A00 — Extraction status
 
-PLANNED. Record extracted panels, row counts, date coverage, QA and evidence after execution.
+IMPLEMENTED; runtime pending. Exact SQL queries, intermediate Parquet, QA and checksums will be emitted by P3-S01. No scientific results accepted.

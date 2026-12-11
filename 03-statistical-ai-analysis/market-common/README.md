@@ -1,3 +1,5 @@
-# A00 — Market & policy (A01–03, A06.3–4)
+# P3-S01 — Scientific foundation and market EDA
 
-Shared extraction, QA, feature preparation and reusable utilities for this workstream. Read-only Analytical SQL; no new DB. Save exact queries, keys, units, source vintage, coverage, hashes and run metadata. Cache large Parquet outside Git; small aggregate deliverables under analysis folders. [Contract](../OUTPUT_CONTRACT.md). No runtime result yet.
+Run `python 03-statistical-ai-analysis/market-common/run_market.py --restore-work <accepted fixed-PC restore directory> --out <new external run directory>`. Install requirements in a separate Python 3.11 analysis environment. The runner creates a dedicated reader on first use (interactive secret, no logs) or uses the existing reader without reset. Source database is the previously certified fixed-PC restore; no data import or research-table mutation.
+
+A00 caches national daily/weekly/monthly, native province monthly, region monthly, MASE, Oil Bulletin, Brent/ECB, events and provenance. Query SQL saved verbatim. Weekly brand peer comparison uses full study weeks only, known province and nonempty native labels, at least 30 eligible observations per screened brand-cell. Compare with remaining screened brands in same province/week/fuel/service; weight by own eligible count. Rank top 12 by eligible counts over screened cells, not sales. A01.1–5 export chart CSV, PNG/SVG, data and QA. Partial failures are recorded independently; output ZIP outside Git. Results remain unreviewed until actual run acceptance.
