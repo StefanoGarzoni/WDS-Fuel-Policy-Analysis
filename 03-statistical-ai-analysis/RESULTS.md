@@ -13,11 +13,11 @@ A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifacts publ
 | A02.1 | Stefano | REVIEWED (baseline) | [A] IT monthly contemporaneous Brent-EUR correlation: petrol 0.6113, diesel 0.5804; weekly petrol lag 0 r=0.4402, diesel lag 1 r=0.4181. | [Results](02-price-determinants/A02.1/RESULTS.md) |
 | A02.2 | Stefano | REVIEWED (baseline) | [A] IT monthly finite cumulative Brent-EUR slope (0–3): petrol 0.5118 [0.2731,0.7506], diesel 0.5226 [0.2451,0.8001]; historical 0.6802/0.6701. | [Results](02-price-determinants/A02.2/RESULTS.md) |
 | A02.3 | Stefano | REVIEWED (baseline) | [A] All eight IT core equality contrasts at impact and final horizon fail to reject at 5%; monthly cumulative p=0.4903 petrol/0.8660 diesel; weekly 0.2296/0.4232. | [Results](02-price-determinants/A02.3/RESULTS.md) |
-| A02.4 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.4/RESULTS.md) |
+| A02.4 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.4/RESULTS.md) |
 | A03.1 | Stefano | REVIEWED (baseline) | [D] MIMIT self-service, first seven days vs −15…−2: 2022 cut petrol −22.68/diesel −21.49 cent/L; 2023 restoration +14.18/+13.68; 2026 cut −4.80/+2.18. | [Results](03-policy-and-events/A03.1/RESULTS.md) |
 | A03.2 | Stefano | REVIEWED (baseline) | [D] IT 2026 gross four-week gap change vs DE petrol −20.73/diesel −17.88; FR −16.13/−14.75; ES −1.56/−3.54 cent/L. | [Results](03-policy-and-events/A03.2/RESULTS.md) |
 | A03.3 | Stefano | REVIEWED (baseline) | [A] Six monthly models (91 same-month, 92 prior-month observations); all 18 event coefficients have p>0.05 (minimum p=.2006). Current Brent and lagged price change significant in all four fuel models. | [Results](03-policy-and-events/A03.3/RESULTS.md) |
-| A03.4 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.4/RESULTS.md) |
+| A03.4 | Stefano | IMPLEMENTED | — | [Results](03-policy-and-events/A03.4/RESULTS.md) |
 | A06.3 | Stefano | REVIEWED | [P] Chronological explanatory holdout: validation selects Gradient Boosting for all four IT series; MAE reduction vs zero-change 22.2–26.8%. | [Results](06-machine-learning/market/A06.3/RESULTS.md) |
 | A06.4 | Stefano | REVIEWED | [A] Oil USD largest mean absolute grouped Shapley contribution in 9/10 series; removal increases holdout MAE in all ten. Prior-event group zero in both Italian monthly selected models. | [Results](06-machine-learning/market/A06.4/RESULTS.md) |
 | A04.1 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.1/RESULTS.md) |
@@ -63,3 +63,5 @@ P3-S03 A03.1–3 baseline implemented; no new measured findings. A03.2 controls 
 P3-S03 baseline reviewed: 88 ZIP entries, 84 manifest artifacts, 23 figure triples, 7.734 s. 93 figure triples in total. R3 extension artifacts published in a5a6918; A03 artifacts published in 360ff9f. Causal policy identification and daily geopolitical event designs remain unresolved.
 
 P3-S04 A06.3/A06.4 reviewed: 60 held-out model evaluations, 450 validation evaluations, 32 grouped ablations, 160 shifts; 16 figure triples. Metrics and Shapley additivity independently reconciled; exact artifact publication pending. Total 109 figure triples. All 13 market P0 analyses have reviewed baselines; not all original identification/extension ambitions met.
+
+P3-S05 implemented: A02.4 and A03.4 plus A03.1–3 targeted robustness/extensions. No new measured results. Independent press-label review pending; policy designs still noncausal; supply controls not included.

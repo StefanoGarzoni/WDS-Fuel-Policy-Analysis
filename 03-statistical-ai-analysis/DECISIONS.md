@@ -34,3 +34,7 @@
 | P3-D30 | ML fixed chronological split, training/validation-only tuning, identical complete cases per series | Fair holdout comparison; explanatory nowcast not Phase 4 forecast. |
 | P3-D31 | Exact finite-background grouped Shapley + same-config ablation + circular group shifts | Interpret held-out model dependence; no individual conditional/causal attribution, no extra SHAP dependency. |
 | P3-D32 | Accept S04 retrospective holdout benchmark and grouped XAI, without reselecting models on test | Oil importance robust across model-specific ablations; event-count result limited to measured features. No operational forecasting or causal claim. |
+| P3-D33 | Refined quotes modeled separately, margins descriptive, native dimensions and conflicts retained | Avoid circular margin predictor and incompatible unit conversions; no supply regression in targeted block. |
+| P3-D34 | Daily/weekly policy alternative windows, accounting and pretrend sensitivity | Quantify design dependence, not causal pass-through. |
+| P3-D35 | OPEC next-day availability and nonoverlapping quote windows | No inferred trading date or surprise; preserve mixed/overlap exclusions. |
+| P3-D36 | Press NLP benchmark against certified adopted rule labels with held-out period and explicit review sample | Rule agreement is not human semantic ground truth; no raw body duplication. |

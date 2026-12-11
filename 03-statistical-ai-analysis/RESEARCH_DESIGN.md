@@ -46,3 +46,5 @@ P3-S02B operational method: matched 2026 YTD coverage and calendar-aware dynamic
 P3-S03 baseline implementation uses certified Italian effective dates, literature-sourced comparison boundaries, descriptive daily/weekly contrasts and monthly sanctions/OPEC associations. See A03.1–3 individual methodology files. Stronger causal identification and daily OPEC event windows require additional evidence; results pending.
 
 P3-S04: ten market-price series, identical samples and chronological validation, six model families, test 2025–available 2026. A06.4 exact finite-background grouped Shapley, ablation and permutation sensitivity. Explanatory prediction, not operational forecast. See A06.3/A06.4 methods. Results pending.
+
+P3-S05 targeted closure: A02.4 refined quotation incremental association and native margins; A03.1/2 sensitivity; A03.3 nonoverlapping OPEC quote windows; A03.4 rule-label NLP and separate independent review sample. No new data acquisition or causal claim. See local methods.
