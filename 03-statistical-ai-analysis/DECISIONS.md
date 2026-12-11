@@ -13,3 +13,6 @@
 | P3-D09 | Brand peer comparison excludes own brand and uses screened same-cell peers | Descriptive within-cell contrasts; selection and coverage reported. |
 | P3-D10 | Annual MIMIT means observation-weighted, MASE/Oil Bulletin equal reported months/weeks | Source estimands differ; compare only with clear denominator. |
 | P3-D11 | Reader setup R2: stage-specific redacted SQL diagnostics and local password retries | Avoid needless repeated setup; never log secrets or reset existing reader. |
+| P3-D12 | Accept A01 descriptive outputs; retain nine missing Oil Bulletin Mondays and native label limitations | No imputation, no volume weighting, no causal inference. |
+| P3-D13 | A02 baseline distributed-lag log differences with HAC, weekly oil/FX from preceding completed calendar week | No artificial bridging of missing weeks, no long-run interpretation without cointegration. |
+| P3-D14 | Archive import verifies all file hashes and never overwrites different artifacts | Exact owner outputs preserved; no duplicated ZIP in Git. |

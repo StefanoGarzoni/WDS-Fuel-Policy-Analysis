@@ -1,18 +1,18 @@
 # Results — Phase 3
 
-No scientific findings accepted yet. Only evidence-backed results enter this register. [D] descriptive; [A] associative; [C] causal with explicit identification; [P] predictive.
+A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifact publication from the fixed PC pending. Only evidence-backed results enter this register. [D] descriptive; [A] associative; [C] causal with explicit identification; [P] predictive.
 
 | ID | Owner | Status | Finding / meaning | Evidence |
 |---|---|---|---|---|
-| A00 | Stefano | IMPLEMENTED | — | [Results](market-common/RESULTS.md) · [Colleague](colleague-common/RESULTS.md) |
-| A01.1 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.1/RESULTS.md) |
-| A01.2 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.2/RESULTS.md) |
-| A01.3 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.3/RESULTS.md) |
-| A01.4 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.4/RESULTS.md) |
-| A01.5 | Stefano | IMPLEMENTED | — | [Results](01-market-eda/A01.5/RESULTS.md) |
-| A02.1 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.1/RESULTS.md) |
-| A02.2 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.2/RESULTS.md) |
-| A02.3 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.3/RESULTS.md) |
+| A00 | Stefano | REVIEWED | 178,087,782 comparable observations; 178,075,743 eligible; 521,790 unresolved geography | [Results](market-common/RESULTS.md) · [Colleague](colleague-common/RESULTS.md) |
+| A01.1 | Stefano | REVIEWED | [D] June 2022 monthly self-service peaks: petrol 2.0243 EUR/L, diesel 1.9637; 2025 vs 2019 nominal +9.8% and +12.0% | [Results](01-market-eda/A01.1/RESULTS.md) |
+| A01.2 | Stefano | REVIEWED | [D] 2025 region spread: petrol 5.65 cent/L (Marche 1.7221 to Trentino-Alto Adige 1.7786); diesel 6.53 (Campania 1.6446 to Trentino-Alto Adige 1.7099) | [Results](01-market-eda/A01.2/RESULTS.md) |
+| A01.3 | Stefano | REVIEWED | [D] 2025 equal-month served premium 14.07 petrol and 14.05 diesel cent/L; Pompe Bianche peer gap -1.28/-1.43 cent/L self-service | [Results](01-market-eda/A01.3/RESULTS.md) |
+| A01.4 | Stefano | REVIEWED | [D] 2025 petrol IT–ES gross gap +23.78 cent/L, net gap -6.14, tax component gap +29.92 | [Results](01-market-eda/A01.4/RESULTS.md) |
+| A01.5 | Stefano | REVIEWED | [D] Tax share petrol 64.31% (2019), 47.95% (2022), 59.51% (2025); diesel 59.76%, 41.77%, 55.96% | [Results](01-market-eda/A01.5/RESULTS.md) |
+| A02.1 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.1/RESULTS.md) |
+| A02.2 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.2/RESULTS.md) |
+| A02.3 | Stefano | IMPLEMENTED | — | [Results](02-price-determinants/A02.3/RESULTS.md) |
 | A02.4 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.4/RESULTS.md) |
 | A03.1 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.1/RESULTS.md) |
 | A03.2 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.2/RESULTS.md) |
