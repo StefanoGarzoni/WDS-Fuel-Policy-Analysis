@@ -12,3 +12,4 @@
 | P3-D08 | A00 extracts shared market series once, with exact daily/monthly reconciliation and explicit partial-week flags | Reuse for A02/A03 without rebuilding DB. |
 | P3-D09 | Brand peer comparison excludes own brand and uses screened same-cell peers | Descriptive within-cell contrasts; selection and coverage reported. |
 | P3-D10 | Annual MIMIT means observation-weighted, MASE/Oil Bulletin equal reported months/weeks | Source estimands differ; compare only with clear denominator. |
+| P3-D11 | Reader setup R2: stage-specific redacted SQL diagnostics and local password retries | Avoid needless repeated setup; never log secrets or reset existing reader. |

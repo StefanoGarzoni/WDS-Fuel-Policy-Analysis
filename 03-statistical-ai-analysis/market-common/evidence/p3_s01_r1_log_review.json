@@ -1,0 +1,17 @@
+{
+  "status": "PARTIAL_PRE_EXTRACTION",
+  "date": "2026-12-11",
+  "runner_commit": "0d6eb08d5667f71ebc91552e275e2f9d507df8ac",
+  "owner_reported_evidence_sha256": "952f7f93c8607025e951cd518bc1c557ed85b89a8c6b0e9c160656408044b44d",
+  "evidence_zip_independently_reviewed": false,
+  "seconds": 49.364,
+  "integrity_pass": true,
+  "dependencies_installed": true,
+  "selftest_pass": true,
+  "reader_setup_failed": true,
+  "root_cause": "Not determined; R1 generic RuntimeError masks password and SQL stage",
+  "extraction_started": false,
+  "figures": 0,
+  "chart_csv": 0,
+  "research_tables_modified": false
+}

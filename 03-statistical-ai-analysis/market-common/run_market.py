@@ -45,6 +45,28 @@ def sha(path):
 def quote(s):return "{"+str(s).replace("}","}}")+"}"
 def literal(s):return "N'"+s.replace("'","''")+"'"
 
+def reader_password():
+    for _ in range(5):
+        pw=getpass.getpass("Choose NEW reader password (16+ chars, upper/lower/digit/symbol): ")
+        missing=[]
+        if not 16<=len(pw)<=128:missing.append("length 16-128")
+        for label,check in (("uppercase",str.isupper),("lowercase",str.islower),("digit",str.isdigit),("symbol",lambda c:not c.isalnum() and not c.isspace())):
+            if not any(check(ch) for ch in pw):missing.append(label)
+        if "\0" in pw:missing.append("no NUL")
+        if missing:
+            print("READER_PASSWORD_INVALID: "+", ".join(missing)+"; retry",flush=True);continue
+        if pw!=getpass.getpass("Confirm NEW reader password: "):
+            print("READER_PASSWORD_MISMATCH: retry",flush=True);continue
+        return pw
+    raise RuntimeError("READER_PASSWORD_ATTEMPTS_EXHAUSTED")
+
+def safe_sql_codes(ex):
+    # Only SQLSTATE and numeric native codes, never a SQL error string or SQL text.
+    state=str(ex.args[0]) if ex.args else ""
+    if not re.fullmatch(r"[A-Z0-9]{5}",state):state="UNKNOWN"
+    native=sorted(set(re.findall(r"\((-?\d+)\)(?=\s|;|$)", " ".join(map(str,ex.args)))))
+    return "SQLSTATE="+state+" native_codes="+",".join(native)
+
 def connect(work):
     import pyodbc
     pyodbc.pooling=False
@@ -61,39 +83,64 @@ def connect(work):
         return pyodbc.connect(cs,autocommit=True,timeout=15)
     admin_pwd=next(x.split("=",1)[1] for x in v["Config"]["Env"] if x.startswith("MSSQL_SA_PASSWORD="))
     del v
-    master=target=None;created_login=created_user=False
+    master=target=reader=None;created_login=created_user=False
+    stage="ADMIN_CONNECT"
     try:
         master=op("master","sa",admin_pwd);target=op(DB,"sa",admin_pwd)
         del admin_pwd
+        print("P3_ADMIN_CONNECTION_PASS",flush=True)
+        stage="PRINCIPAL_INVENTORY"
         mc,tc=master.cursor(),target.cursor()
         exists=mc.execute("SELECT COUNT(*) FROM sys.server_principals WHERE name=?",LOGIN).fetchone()[0]
         user_exists=tc.execute("SELECT COUNT(*) FROM sys.database_principals WHERE name=?",LOGIN).fetchone()[0]
         require(exists==user_exists and exists in (0,1),"Existing reader login/user mismatch; no change")
         if not exists:
-            pw=getpass.getpass("Choose research reader password (16+ chars, upper/lower/digit/symbol): ")
-            require(pw==getpass.getpass("Confirm password: "),"Password mismatch")
-            require(16<=len(pw)<=128 and all(any(fn(ch) for ch in pw) for fn in (str.isupper,str.islower,str.isdigit,lambda c:not c.isalnum() and not c.isspace())) and "\0" not in pw,"Weak password")
+            stage="PASSWORD_VALIDATION"
+            pw=reader_password()
+            print("P3_READER_PASSWORD_VALIDATION_PASS",flush=True)
+            stage="CREATE_LOGIN"
             mc.execute("CREATE LOGIN ["+LOGIN+"] WITH PASSWORD="+literal(pw)+", CHECK_POLICY=ON, DEFAULT_DATABASE=["+DB+"]");created_login=True
+            print("P3_READER_LOGIN_CREATED",flush=True)
+            stage="CREATE_USER"
             tc.execute("CREATE USER ["+LOGIN+"] FOR LOGIN ["+LOGIN+"]");created_user=True
+            stage="GRANT_SELECT"
             tc.execute("GRANT SELECT ON SCHEMA::wds TO ["+LOGIN+"]")
-        else:pw=getpass.getpass("Existing research reader password: ")
+            print("P3_READER_GRANT_PASS",flush=True)
+        else:
+            stage="EXISTING_PASSWORD"
+            print("P3_READER_REUSE_EXISTING",flush=True)
+            pw=getpass.getpass("Existing research reader password: ")
+        stage="READER_CONNECT"
         reader=op(DB,LOGIN,pw);del pw
-        try:
-            rc=reader.cursor()
-            require(tuple(rc.execute("SELECT DB_NAME(),USER_NAME(),IS_SRVROLEMEMBER('sysadmin')").fetchone())==(DB,LOGIN,0),"Reader identity")
-            for perm,expected in [("SELECT",1),("INSERT",0),("UPDATE",0),("DELETE",0),("ALTER",0),("CONTROL",0)]:
-                require(rc.execute("SELECT HAS_PERMS_BY_NAME('wds.fuel_prices_province_monthly','OBJECT',?)",perm).fetchone()[0]==expected,"Reader permission "+perm)
-            require(rc.execute("SELECT COUNT_BIG(*) FROM wds.fuel_prices_province_monthly").fetchone()[0]==423402,"Restored census drift")
-        except BaseException:reader.close();raise
+        print("P3_READER_CONNECTION_PASS",flush=True)
+        stage="READER_IDENTITY"
+        rc=reader.cursor()
+        require(tuple(rc.execute("SELECT DB_NAME(),USER_NAME(),IS_SRVROLEMEMBER('sysadmin')").fetchone())==(DB,LOGIN,0),"Reader identity")
+        for perm,expected in [("SELECT",1),("INSERT",0),("UPDATE",0),("DELETE",0),("ALTER",0),("CONTROL",0)]:
+            stage="READER_PERMISSION_"+perm
+            require(rc.execute("SELECT HAS_PERMS_BY_NAME('wds.fuel_prices_province_monthly','OBJECT',?)",perm).fetchone()[0]==expected,"Reader permission "+perm)
+        stage="CENSUS"
+        require(rc.execute("SELECT COUNT_BIG(*) FROM wds.fuel_prices_province_monthly").fetchone()[0]==423402,"Restored census drift")
         return reader,server
-    except BaseException:
-        if created_user:target.cursor().execute("DROP USER ["+LOGIN+"]")
-        if created_login:master.cursor().execute("DROP LOGIN ["+LOGIN+"]")
-        # No raw SQL error text is emitted during credential creation.
-        raise RuntimeError("Reader setup/connect failed; check password, SQL availability or existing account") from None
+    except BaseException as ex:
+        # Cleanup only principals created by this invocation, in reverse order.
+        if reader:reader.close()
+        cleanup=[]
+        if created_user:
+            try:target.cursor().execute("DROP USER ["+LOGIN+"]")
+            except Exception:cleanup.append("USER")
+        if created_login:
+            try:master.cursor().execute("DROP LOGIN ["+LOGIN+"]")
+            except Exception:cleanup.append("LOGIN")
+        detail=safe_sql_codes(ex) if isinstance(ex,pyodbc.Error) else type(ex).__name__
+        msg="P3_READER_STOP stage="+stage+" "+detail+" cleanup="+(",".join(cleanup) if cleanup else "OK")
+        print(msg,flush=True)
+        if isinstance(ex,(KeyboardInterrupt,SystemExit)):raise
+        raise RuntimeError(msg) from None
     finally:
         if target:target.close()
         if master:master.close()
+
 
 def path_for(stage,id):
     p=stage/("market-common" if id=="A00" else "01-market-eda/"+id)
@@ -103,7 +150,10 @@ def path_for(stage,id):
 
 def extract(conn,p,name,sql,keys=None):
     (p/"queries"/(name+".sql")).write_text(sql.strip()+"\n",encoding="utf-8")
-    t=time.perf_counter();cur=conn.cursor();cur.execute(sql)
+    print("EXTRACT_START",name,flush=True)
+    t=time.perf_counter();cur=conn.cursor()
+    try:cur.execute(sql)
+    except Exception as ex:raise RuntimeError("EXTRACT_STOP "+name+" "+safe_sql_codes(ex)) from None
     cols=[x[0] for x in cur.description]
     d=pd.DataFrame.from_records([tuple(r) for r in cur.fetchall()],columns=cols)
     require(not d.empty,"Empty "+name)
@@ -395,6 +445,13 @@ def manifest(p,id,meta,qa,status):
 
 def selftest():
     import tempfile
+    from unittest.mock import patch
+    import io
+    from contextlib import redirect_stdout
+    with patch.object(getpass,"getpass",side_effect=["short","CorrectExample!123","mismatch","CorrectExample!123","CorrectExample!123"]),redirect_stdout(io.StringIO()) as log:
+        require(reader_password()=="CorrectExample!123","Password validation retry fixture")
+        require("READER_PASSWORD_INVALID" in log.getvalue() and "READER_PASSWORD_MISMATCH" in log.getvalue() and "CorrectExample" not in log.getvalue(),"No secret diagnostic fixture")
+    require(safe_sql_codes(Exception("42000","Secret omitted (15118)"))=="SQLSTATE=42000 native_codes=15118","Safe SQL diagnostics fixture")
     require(len(REGION)==111,"Region mapping")
     d=pd.DataFrame([["2019-01-01","petrol",1,2,2,0,2,3000,5000000,3000,5000000],["2019-01-01","petrol",1,1,1,0,1,3000,9000000,3000,9000000]],columns=["period_start","fuel_family","is_self"]+MOM)
     r=derive(grouped(d,["period_start","fuel_family","is_self"]))
