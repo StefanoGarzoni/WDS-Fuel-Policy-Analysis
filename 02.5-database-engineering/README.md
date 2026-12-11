@@ -1,6 +1,6 @@
 # Phase 2.5 — Database Engineering & Optimization
 
-**Status 2026-12-11: Analytical OPT09 restore PASS; final reader test and Release promotion pending. Full not certified.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase defines two SQL Server database profiles from the same frozen inputs; Analytical has passed independent database restore, Full remains incomplete. It does not collect new sources or produce Phase 3 scientific findings.
+**Status 2026-12-11: Analytical PASS_ANALYTICAL_DELIVERY — completed and released. Full not certified.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase defines two SQL Server database profiles from the same frozen inputs; Analytical has passed independent database restore, Full remains incomplete. It does not collect new sources or produce Phase 3 scientific findings.
 
 ## Motivation
 
@@ -54,4 +54,4 @@ See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent
 
 **2026-12-11 OPT08A R2 PASS:** verified evidence and manifest; 5,335,990,272-byte backup, ten chunks, 138.315 seconds, 107 tables / 43,069,215 rows. Root setup and private prerelease upload/independent restore candidates implemented, runtime pending. See [delivery gate](analytical/OPT08B_DELIVERY.md). Full/rebuild remain uncertified; final release not yet promoted.
 
-**Current acceptance supersedes historical checkpoints above:** [OPT09 PASS](analytical/OPT09_RESTORE.md). Do not interpret earlier candidate statuses as current. Final administrative closure pending.
+**Current acceptance supersedes historical checkpoints above:** [OPT09 PASS](analytical/OPT09_RESTORE.md). Do not interpret earlier candidate statuses as current. Final administrative closure PASS: [certificate](analytical/DELIVERY_FINAL.md).

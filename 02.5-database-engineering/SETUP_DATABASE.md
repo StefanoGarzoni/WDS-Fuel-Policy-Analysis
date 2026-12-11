@@ -1,6 +1,6 @@
 # Setup and usage — analytical database
 
-OPT08A backup PASS (5,335,990,272 bytes, 10 parts). Root `setup_database.py` and private Release publication/restore candidate implemented. **OPT09 clean-clone download and independent-database restore PASS.** Final Release promotion and reader smoke test pending. Full and source rebuild explicitly fail closed; no analytical substitution.
+OPT08A backup PASS (5,335,990,272 bytes, 10 parts). Root `setup_database.py` implemented. **PASS_ANALYTICAL_DELIVERY:** OPT09 clean-clone download and distinct-database restore, read-only smoke test and final private Release promotion passed. [Final certificate](analytical/DELIVERY_FINAL.md). Full and source rebuild explicitly fail closed; no analytical substitution.
 
 ## Manual prerequisites
 
@@ -23,4 +23,8 @@ Release is private and pinned by tag, commit, asset name/size and local SHA-256;
 
 ## Accepted release and limits
 
-[Private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211) · [OPT09 acceptance](analytical/OPT09_RESTORE.md). 15 original assets; optional exact restore evidence becomes the 16th asset on promotion. Backup manifest is immutable and records creation-time candidate status; current certification is in OPT09 review, not a modified backup manifest. 16 min 16 s measured clean-clone download/restore/validation on the fixed PC. Full/rebuild remain guarded. The original source candidate and the restored database are distinct; never remove either automatically.
+[Private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211) · [OPT09 acceptance](analytical/OPT09_RESTORE.md). 16 final assets: 15 original backup/manifest/evidence assets and the exact OPT09 restore evidence. Backup manifest is immutable and records creation-time candidate status; current certification is in OPT09 review, not a modified backup manifest. 16 min 16 s measured clean-clone download/restore/validation on the fixed PC. Full/rebuild remain guarded. The original source candidate and the restored database are distinct; never remove either automatically.
+
+## Already installed on the fixed PC
+
+No restore needed to start Phase 3. Last successful endpoint: `127.0.0.1,61581`, database `WDS_analytical_restore_a83b59ef93d66d1f`, schema `wds`. Confirm container/endpoint availability and create a dedicated permanent reader using the GUI guide. Temporary test login removed; never archive passwords. No need to rerun final promotion.

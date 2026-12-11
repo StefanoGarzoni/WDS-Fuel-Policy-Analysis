@@ -1,0 +1,58 @@
+{
+  "status": "PASS_ANALYTICAL_DELIVERY",
+  "date": "2026-12-11",
+  "final_evidence": {
+    "file": "WDS_DELIVERY_FINAL_EVIDENCE.zip",
+    "sha256": "1c7f83388d9e1c36039e9ff08f91a0e9a21052a27b49c084e4634b7ae8f086b4",
+    "bytes": 953,
+    "git_blob": "ded6df69cc29282586e5a095e49ebb6864036afb",
+    "crc_pass": true,
+    "seconds": 6.95
+  },
+  "release": {
+    "id": 477946296,
+    "url": "https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211",
+    "tag": "wds-analytical-opt08-20261211",
+    "prerelease": false,
+    "draft": false,
+    "assets": 16,
+    "restore_evidence_id": 865037528,
+    "restore_evidence_sha256": "a6d472f39b08a8c392745991adfcd11830a301c22024cef28f0640441dc881ae"
+  },
+  "backup": {
+    "bytes": 5335990272,
+    "sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+    "parts": 10
+  },
+  "census": {
+    "active_dataset_routes": 42,
+    "physical_tables": 107,
+    "physical_rows": 43069215,
+    "views": 70,
+    "inline_table_valued_functions": 23,
+    "foreign_keys": 124
+  },
+  "reader_test": {
+    "permissions": {
+      "SELECT": 1,
+      "INSERT": 0,
+      "UPDATE": 0,
+      "DELETE": 0,
+      "ALTER": 0,
+      "CONTROL": 0
+    },
+    "monthly_rows": 423402,
+    "select_pass": true,
+    "update_denied": true,
+    "temporary_reader_removed": true
+  },
+  "independent_restore_pass": true,
+  "same_existing_container": true,
+  "restore_seconds": 975.701,
+  "full_certified": false,
+  "fresh_container_certified": false,
+  "cross_host_certified": false,
+  "source_rebuild_certified": false,
+  "research_tables_modified": false,
+  "phase3_aggregate_input_ready": true
+}

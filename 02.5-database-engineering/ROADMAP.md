@@ -1,6 +1,6 @@
 # Implementation roadmap
 
-**2026-12-11: Analytical OPT01–OPT09 runtime gates PASS (same-instance independent database restore); final reader smoke test and Release promotion pending. Full incomplete.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
+**2026-12-11: Analytical OPT01–OPT09 and final delivery PASS within certified scope. Full incomplete; fresh-container/cross-host and source rebuild not certified.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
 
 | Gate | Deliverable / acceptance |
 | --- | --- |
@@ -21,6 +21,10 @@ The first owner gate is [2019Q1 pilot](analytical/PILOT_2019Q1.md). Final territ
 Revised OPT03/04: fixed PC only, run MIMIT pilot first and five-flow HICP lossless packer next. OPT06 must test 083 SQL bulk loading and filtered expansion before activation; Full uses 080. [Decision and review](OPTIMIZATION_REVIEW_20261209.md).
 
 2026-12-09 owner terminal OPT04: MIMIT and five HICP flows PASS, evidence ZIP reported but not supplied for independent byte review. OPT05 global runner candidate committed; owner fixture and cumulative execution pending. The prior 2019Q1 pilot is reused only after exact artifact, source and boundary readback. All 47 source-label partitions and global weekly reconciliation required before SQL; province/brand/fuel mapping inventory remains a downstream gate.
+
+## Analytical final acceptance (closed)
+
+[PASS_ANALYTICAL_DELIVERY](analytical/DELIVERY_FINAL.md). Reader test and promotion passed in 6.95 s; original final ZIP archived in Git; final private Release contains 16 assets. Phase 3 aggregate research can begin. Earlier dated engineering notes are historical checkpoints, not current blockers. Full and untested deployment variants remain explicit open items.
 
 ## Deferred repository maintenance — Actions artifact cleanup (TODO)
 
@@ -59,3 +63,5 @@ Read-only audit on 2026-12-09: 933 unexpired Actions artifacts, 7,020,154,404 by
 **2026-12-11 OPT08A R2 PASS:** verified evidence and manifest; 5,335,990,272-byte backup, ten chunks, 138.315 seconds, 107 tables / 43,069,215 rows. Root setup and private prerelease upload/independent restore candidates implemented, runtime pending. See [delivery gate](analytical/OPT08B_DELIVERY.md). Full/rebuild remain uncertified; final release not yet promoted.
 
 2026-12-11 OPT08B publication and OPT09 actual restore PASS: clean sparse clone, 15 original assets all independently downloaded by owner runner, 5,335,990,272 bytes, 975.701 s, same SQL instance/distinct database. Independent review confirms exact prior schema, source and physical census, three semantic CSV hashes, 15 remote asset metadata pins. [OPT09 acceptance](analytical/OPT09_RESTORE.md). Final reader smoke test + OPT09 ZIP archival + private Release promotion pending; Full/source rebuild and fresh-container test not certified. Deferred Actions artifact cleanup remains a separate TODO; no deletion performed.
+
+2026-12-11 final delivery PASS: exact ZIP SHA/CRC verified; SELECT and actual UPDATE denial PASS; final Release verified live. No additional analytical runtime gate required. Full/source rebuild/fresh-container remain outside accepted scope. Deferred read-only artifact inventory refresh can now be undertaken separately; no artifact deletion authorized or performed.

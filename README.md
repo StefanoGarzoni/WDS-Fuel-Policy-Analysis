@@ -14,7 +14,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Integrated build checkpoint (2026-12-05)
 
-**29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity PASS](01-data-collection/database/b03f0_review_20261208.json) · [B03F1 first-quarter candidate](01-data-collection/database/B03F1_INTEGRATED_LOAD_20261208.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Later-category work is tracked independently; final backup and independent restore remain open.
+**29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity PASS](01-data-collection/database/b03f0_review_20261208.json) · [B03F1 first-quarter candidate](01-data-collection/database/B03F1_INTEGRATED_LOAD_20261208.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Historical checkpoint; superseded for Analytical by the final December 11 delivery below. Full remains incomplete.
 
 ## Global database implementation (2026-12-09)
 
@@ -28,7 +28,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Phase 2.5 — Database Engineering & Optimization (2026-12-11)
 
-**Analytical profile OPT09 PASS:** 107 tables, 43,069,215 physical rows, 5.34 GB backup, independent clean-clone download and distinct database restore validated in 975.701 seconds on the fixed PC. [Setup](02.5-database-engineering/SETUP_DATABASE.md) · [Private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211) · [OPT09 acceptance](02.5-database-engineering/analytical/OPT09_RESTORE.md) · [Physical ER](02.5-database-engineering/analytical/ER.md). Analytical core ready for Phase 3; final reader smoke test/evidence upload/Release promotion pending. Full historical microdata and source rebuild not delivered. Fresh-container and cross-host restore not yet tested.
+**Analytical profile PASS_ANALYTICAL_DELIVERY (completed):** 107 tables, 43,069,215 physical rows, 5.34 GB backup, independent clean-clone download and distinct database restore validated in 975.701 seconds on the fixed PC. [Setup](02.5-database-engineering/SETUP_DATABASE.md) · [Private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211) · [OPT09 acceptance](02.5-database-engineering/analytical/OPT09_RESTORE.md) · [Physical ER](02.5-database-engineering/analytical/ER.md). Read-only access tested and final Release promoted; [final certification](02.5-database-engineering/analytical/DELIVERY_FINAL.md). Analytical core ready for Phase 3. Full historical microdata and source rebuild not delivered. Fresh-container and cross-host restore not yet tested.
 
 ## Repository map
 
