@@ -1,0 +1,12 @@
+{
+  "status": "FAIL_CONNECTION_BEFORE_SQL_VALIDATION",
+  "sha256": "bcea9933f4748c18f696eb690b87f7c6639a5d53cab5120df4de069bf05b8f9c",
+  "crc_pass": true,
+  "seconds": 4.895,
+  "r3_evidence_pass": true,
+  "sqlstate": "08001",
+  "tcp_error": 10054,
+  "persistent_sql_writes": false,
+  "full_db_modified": false,
+  "root_cause_confirmed": false
+}

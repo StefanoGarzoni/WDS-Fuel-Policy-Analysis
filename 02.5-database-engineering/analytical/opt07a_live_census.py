@@ -9,6 +9,7 @@ import io
 import json
 import re
 import sys
+import subprocess
 import time
 import traceback
 import zipfile
@@ -133,7 +134,91 @@ def sources(c, schema):
     req("data_sources" in result and result["data_sources"], "Source registry unavailable")
     return result
 
+def connection_state(container_id):
+    # Only State; never export Config.Env (contains the local SA password).
+    try:
+        p = subprocess.run(["docker","inspect","--format","{{json .State}}",container_id],
+                           capture_output=True,text=True,timeout=10,check=True)
+        state = json.loads(p.stdout)
+        return {k:state.get(k) for k in ("Status","Running","Restarting","OOMKilled","Dead","ExitCode","StartedAt","FinishedAt")}
+    except (OSError,ValueError,subprocess.SubprocessError) as ex:
+        return {"diagnostic_error":type(ex).__name__}
+
+def transient_connect(ex):
+    return bool(ex.args) and str(ex.args[0]) in {"08001","08006","08S01","HYT00","HYT01"}
+
+def wait_for_sql(connect, error_type, database, expected, state, report, *,
+                 timeout=240, sleep=time.sleep, clock=time.monotonic):
+    deadline = clock() + timeout
+    attempts = 0
+    history = []
+    while True:
+        attempts += 1
+        master = target = None
+        stage = "master"
+        try:
+            master = connect("master", True)
+            c = master.cursor()
+            ver = c.execute("SELECT CONVERT(nvarchar(128),SERVERPROPERTY('ProductVersion')),CONVERT(nvarchar(128),SERVERPROPERTY('Edition'))").fetchone()
+            req(tuple(ver)==(expected["server_version"],expected["edition"]), "SQL version/edition mismatch")
+            row = c.execute("SELECT state_desc FROM sys.databases WHERE name=?",database).fetchone()
+            req(row is not None, "Analytical database missing; no automatic restore")
+            dbstate = str(row[0]).strip()
+            if dbstate == "RECOVERING":
+                history.append({"attempt":attempts,"stage":"database_recovery","state":dbstate})
+            else:
+                req(dbstate=="ONLINE", "Analytical database not ONLINE: "+dbstate)
+                stage = "analytical"
+                target = connect(database, False)
+                req(target.cursor().execute("SELECT DB_NAME()").fetchone()[0]==database,"SQL target")
+                target.rollback()
+                report({"status":"PASS","attempts":attempts,"history":history,"container":state(),"database":database})
+                print("OPT07A_SQL_READY",attempts,flush=True)
+                ready = target
+                target = None
+                return ready
+        except error_type as ex:
+            if not transient_connect(ex):
+                report({"status":"NONRETRYABLE","attempts":attempts,"stage":stage,"sqlstate":str(ex.args[0]) if ex.args else None,"history":history,"container":state()})
+                raise
+            history.append({"attempt":attempts,"stage":stage,"sqlstate":str(ex.args[0])})
+        finally:
+            if target is not None:target.close()
+            if master is not None:master.close()
+        snapshot=state()
+        report({"status":"WAITING","attempts":attempts,"history":history,"container":snapshot})
+        req(snapshot.get("Running") is not False and not snapshot.get("OOMKilled"),"SQL container stopped or OOM; inspect readiness evidence")
+        if clock() >= deadline:
+            report({"status":"TIMEOUT","attempts":attempts,"history":history,"container":snapshot})
+            raise RuntimeError("SQL readiness timeout; inspect sql_readiness.json; no automatic restart or restore")
+        print("OPT07A_SQL_WAIT",attempts,history[-1],flush=True)
+        sleep(min(4,max(0,deadline-clock())))
+
+def readiness_selftest():
+    class FakeError(Exception):pass
+    class Cursor:
+        def execute(self,sql,*params):
+            self.row=("16.0","Developer") if "SERVERPROPERTY" in sql else ("ONLINE",) if "sys.databases" in sql else ("analytical",)
+            return self
+        def fetchone(self):return self.row
+    class Conn:
+        def cursor(self):return Cursor()
+        def rollback(self):pass
+        def close(self):pass
+    calls=[]
+    reports=[]
+    def connect(db,auto):
+        calls.append((db,auto))
+        if len(calls)==1:raise FakeError("08001")
+        return Conn()
+    settings={"server_version":"16.0","edition":"Developer"}
+    c=wait_for_sql(connect,FakeError,"analytical",settings,lambda:{"Running":True},reports.append,sleep=lambda _:None)
+    c.close()
+    req(calls==[("master",True),("master",True),("analytical",False)] and reports[-1]["status"]=="PASS","Readiness retry fixture")
+    req(not transient_connect(FakeError("28000")) and transient_connect(FakeError("08001")),"SQLSTATE fixture")
+
 def selftest():
+    readiness_selftest()
     req({str(v).strip() for v in ("U ","V ","FN")}=={"U","V","FN"}, "Object type fixture")
     req(len(C5_KEYS)==6 and sum(v[1] for v in a.GRAINS.values())==19592220, "Scope fixture")
     print("OPT07A_SELF_TEST_PASS",flush=True)
@@ -166,7 +251,11 @@ def main():
         req(st==aa.read(x.cache/"b03_instance.json") and st["container_id"]==identity["container_id"] and st["database"]!=identity["database"],"Full/analytical identity")
         actual,port,pwd=aa.instance(x.cache,e);req(actual==st,"SQL instance changed")
         req(old["counts"]==baseline,"Baseline evidence identity")
-        conn=pyodbc.connect(r2.conn_string(port,pwd,identity["database"]),autocommit=False,timeout=10)
+        def connect(database, auto):
+            return pyodbc.connect(r2.conn_string(port,pwd,database),autocommit=auto,timeout=10)
+        conn=wait_for_sql(connect,pyodbc.Error,identity["database"],e,
+                          lambda:connection_state(st["container_id"]),
+                          lambda report:put(x.out/"sql_readiness.json",report))
         c=conn.cursor()
         c.execute("SET XACT_ABORT ON; SET NOCOUNT ON; SET LOCK_TIMEOUT 30000")
         req(c.execute("SELECT DB_NAME()").fetchone()[0]==identity["database"],"SQL target")
