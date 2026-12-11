@@ -14,9 +14,9 @@ A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifacts publ
 | A02.2 | Stefano | REVIEWED (baseline) | [A] IT monthly finite cumulative Brent-EUR slope (0–3): petrol 0.5118 [0.2731,0.7506], diesel 0.5226 [0.2451,0.8001]; historical 0.6802/0.6701. | [Results](02-price-determinants/A02.2/RESULTS.md) |
 | A02.3 | Stefano | REVIEWED (baseline) | [A] All eight IT core equality contrasts at impact and final horizon fail to reject at 5%; monthly cumulative p=0.4903 petrol/0.8660 diesel; weekly 0.2296/0.4232. | [Results](02-price-determinants/A02.3/RESULTS.md) |
 | A02.4 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.4/RESULTS.md) |
-| A03.1 | Stefano | IMPLEMENTED (baseline) | — | [Results](03-policy-and-events/A03.1/RESULTS.md) |
-| A03.2 | Stefano | IMPLEMENTED (baseline) | — | [Results](03-policy-and-events/A03.2/RESULTS.md) |
-| A03.3 | Stefano | IMPLEMENTED (baseline) | — | [Results](03-policy-and-events/A03.3/RESULTS.md) |
+| A03.1 | Stefano | REVIEWED (baseline) | [D] MIMIT self-service, first seven days vs −15…−2: 2022 cut petrol −22.68/diesel −21.49 cent/L; 2023 restoration +14.18/+13.68; 2026 cut −4.80/+2.18. | [Results](03-policy-and-events/A03.1/RESULTS.md) |
+| A03.2 | Stefano | REVIEWED (baseline) | [D] IT 2026 gross four-week gap change vs DE petrol −20.73/diesel −17.88; FR −16.13/−14.75; ES −1.56/−3.54 cent/L. | [Results](03-policy-and-events/A03.2/RESULTS.md) |
+| A03.3 | Stefano | REVIEWED (baseline) | [A] Six monthly models (91 same-month, 92 prior-month observations); all 18 event coefficients have p>0.05 (minimum p=.2006). Current Brent and lagged price change significant in all four fuel models. | [Results](03-policy-and-events/A03.3/RESULTS.md) |
 | A03.4 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.4/RESULTS.md) |
 | A06.3 | Stefano | PLANNED | — | [Results](06-machine-learning/market/A06.3/RESULTS.md) |
 | A06.4 | Stefano | PLANNED | — | [Results](06-machine-learning/market/A06.4/RESULTS.md) |
@@ -56,6 +56,8 @@ P3-S02B R2: reader PASS, 1,088 national daily and 3,888 native province-month ro
 | A02.2 | REVIEWED | [A] 80 models, no skips. Extended monthly EUR ADL(1) conditional lag sum petrol 0.4264 [0.1700,0.6828], diesel 0.4248 [0.0959,0.7538], n=94. Weekly residual calendar lag-one correlation DL→ADL petrol 0.152→−0.028, diesel 0.349→−0.047, n=386. ADF levels not rejected, differences rejected; Engle–Granger p=0.118–0.207 across four monthly diagnostics, no supported ECM here. Conditional sums not total dynamic response or long-run elasticities. ST001/ST033/ST032 context. | [Extension results](02-price-determinants/A02.2/extensions/2026/RESULTS.md) |
 | A02.3 | REVIEWED | [A] 40 models/80 contrasts. Extended IT ADL petrol impact asymmetry monthly p=.0410, weekly p=.0234 (positive-minus-negative slopes +.302/+ .205); cumulative p=.454/.359. Diesel impact p=.100/.087; cumulative p=.557/.624. Exploratory nominal significance only: no multiplicity correction, not proof of structural break or causal asymmetry. ST004/ST032/ST001/ST033 context. | [Extension results](02-price-determinants/A02.3/extensions/2026/RESULTS.md) |
 
-70 figure triples total, 180 econometric models total (60 baseline + 120 robustness, not independent samples); 120 symmetry contrasts total. R3 exact artifact import pending. Historical/core evidence unchanged.
+70 figure triples total, 180 econometric models total (60 baseline + 120 robustness, not independent samples); 120 symmetry contrasts total. R3 exact artifact publication completed in a5a6918. Historical/core evidence unchanged.
 
 P3-S03 A03.1–3 baseline implemented; no new measured findings. A03.2 controls and subsidy price basis unresolved; A03.3 monthly feature associations precede event-level design. A02.4/A03.4 remain P1.
+
+P3-S03 baseline reviewed: 88 ZIP entries, 84 manifest artifacts, 23 figure triples, 7.734 s. 93 figure triples in total. R3 extension artifacts published in a5a6918; A03 artifacts pending checked import. Causal policy identification and daily geopolitical event designs remain unresolved.

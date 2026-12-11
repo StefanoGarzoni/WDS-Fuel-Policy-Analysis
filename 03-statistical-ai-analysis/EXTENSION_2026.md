@@ -33,3 +33,5 @@ R2 reader and two extractions PASS; halted by overly strict daily-calendar asser
 ## R3 completion
 
 All nine activities RUN_PASS, 21.762 s. Verified ZIP CRC/SHA, nine manifests with 157 artifact hashes and 32 PNG/SVG/CSV triples; CSV results reviewed, PNG contact sheet inspected. 18,593,095 eligible MIMIT observations; daily/monthly moments reconcile by month/fuel/mode per runtime. 46 common EU weeks, ten MASE months; 120 models, 80 symmetry contrasts, four exploratory stationarity/cointegration diagnostics. Full independent Parquet decoding unavailable. [Global findings](RESULTS.md); exact artifact publication pending.
+
+R3 artifact publication PASS: 167 exact imported files pushed in a5a6918 (owner log; remote head verified). Core unchanged.

@@ -30,3 +30,4 @@
 | P3-D26 | Use certified Italian cut dates and explicitly sourced Phase 2 reference amounts; separate daily raw response from identification | No causal claim from pre/post, no exact legal-rate reconstruction. |
 | P3-D27 | Compare published gross/net weekly prices with strict post Monday, overlap flags and pretrend slopes | Controls not certified untreated; no mechanical Spanish subsidy adjustment, no synthetic claim. |
 | P3-D28 | Sanctions/OPEC baseline monthly first-publication features, same/prior month, calendar HAC | Respect knowledge timing; no causal or daily event-level claim. |
+| P3-D29 | A03 baseline accepted only as descriptive/associative; preserve control overlap and null event effects | No causal identification or replication claim. |
