@@ -1,7 +1,7 @@
 # Market branch handoff — 2026-12-11
 
 ## Status
-15/15 market scientific analyses reviewed at scoped baseline/extension level, plus A00. S01/S02/S02B/S03/S04 artifacts published. S05 accepted archive `576dc8035b2b0568c27f4eddb068f1eedd246397af92e548d427d664e6c72a50` (85 files, 79 manifest artifacts) awaits checked import. No SQL writes or DB rebuild. 125 figure triples, 198 econometric specifications (not independent experiments), 60 ML held-out evaluations, 450 validation evaluations. A07 not yet merged.
+15/15 market scientific analyses reviewed at scoped baseline/extension level, plus A00. All six evidence archives published and committed-byte verification PASS at `2e217045e9ea921d0042c39ffabdf4eccec75fab`. S05 accepted archive `576dc8035b2b0568c27f4eddb068f1eedd246397af92e548d427d664e6c72a50` imported (85 files, 79 manifest artifacts). Market scoped execution and evidence delivery complete. No SQL writes or DB rebuild. 125 figure triples, 198 econometric specifications (not independent experiments), 60 ML held-out evaluations, 450 validation evaluations. A07 not yet merged.
 
 ## Main findings for joint synthesis
 - 2026 matched 271 day comparison: petrol +6.08%, diesel +19.67%; all 20 regions increase in observed-month comparison.
@@ -20,3 +20,6 @@ After S05 artifact publication, verify remote manifests and result links. Keep c
 
 ## Final mechanical gate
 All six accepted archives independently reconciled: 610 unique destination files, 28 manifests, 576 manifest artifacts and 125 PNG/SVG/chart-CSV triples. Run `market-common/verify_market_handoff.py --downloads <Downloads> --ref origin/phase3/market-policy` after the S05 import/commit/push/fetch. Requires clean checkout and exact local bytes and Git blob identities. No SQL or model rerun. A successful gate verifies artifact publication, not stronger scientific claims.
+
+## Closure receipt
+Owner terminal 2026-12-11: `MARKET_ARTIFACT_HANDOFF_PASS`, exit 0; all six `ARCHIVE_COMMITTED_PASS` records. Remote market head independently confirmed at `2e217045e9ea921d0042c39ffabdf4eccec75fab` before this documentation-only update. 610 exact files, 28 manifests, 576 manifest artifacts, 125 PNG/SVG/CSV triples. No further market execution required for scoped handoff. A07 and colleague review pending; independent NLP semantic review optional for stronger claims, not performed. See [receipt](market-common/evidence/market_handoff_receipt.json).

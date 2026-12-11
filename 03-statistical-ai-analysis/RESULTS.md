@@ -76,4 +76,8 @@ P3-S05 runtime/review PASS for A02.4, A03.4 and A03.1–3 extensions. Independen
 | A03.3 | [D] 84 certified first decisions → 55 covered quote anchors, six overlap-flagged; 21 isolated directional anchors (17 increase, four decrease). | [Results](03-policy-and-events/A03.3/extensions/opec-event-windows/RESULTS.md) |
 | A03.4 | [P] TF-IDF balanced logistic improves held-out agreement with rule labels: macro F1 .3227→.5865; accuracy .9380→.9594. | [Results](03-policy-and-events/A03.4/RESULTS.md) |
 
-125 figure triples, 198 econometric specifications (186+12), 60 ML holdout evaluations and 450 validation evaluations across the market branch. All 15 planned market analyses have reviewed scoped results; not all identification or semantic-validation ambitions achieved. S05 exact artifact import pending; A07 joint synthesis pending.
+125 figure triples, 198 econometric specifications (186+12), 60 ML holdout evaluations and 450 validation evaluations across the market branch. All 15 planned market analyses have reviewed scoped results; not all identification or semantic-validation ambitions achieved. S05 exact artifact import and cumulative committed-byte verification PASS in 2e21704; A07 joint synthesis pending.
+
+## Market closure — 2026-12-11
+
+15/15 scoped analyses reviewed; A00 complete. All six archives (610 files, 28 manifests, 576 manifest artifacts, 125 figure triples) verified against the fetched remote commit `2e217045e9ea921d0042c39ffabdf4eccec75fab`; owner exit code 0. Market analytical and artifact delivery work complete. A07 joint review/merge remains open. Scientific limits above remain unchanged.

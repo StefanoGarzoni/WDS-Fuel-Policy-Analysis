@@ -5,4 +5,4 @@
 - [D] 288 gross/net/tax contrasts pass coverage; 2026 relative gross changes highly sensitive to pretrend extrapolation.
 - Accounting max absolute residual independently recomputed 2.05e-14 cent/L. IT 2026 vs DE diesel raw −17.88 and trend residual −0.11 cent/L (8-week pre); 4-week pre raw −13.97 and residual +30.77. FR diesel residual −9.71 vs +4.15 for 8/4 weeks. Overlaps/untreated status unresolved; linear extrapolation not identification. ST020/ST042/ST005 context.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication and committed-byte verification PASS in 2e21704.

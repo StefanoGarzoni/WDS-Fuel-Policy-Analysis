@@ -29,3 +29,5 @@ P3-S05: `python run_market_extensions.py --s01 <ZIP> --s03 <ZIP> --s04 <ZIP> --r
 P3-S05 runtime/review PASS; import exact 85 files with `archive_s05.py --archive <S05 ZIP>`. S04 published in b190603. Market scoped results 15/15 reviewed; see `MARKET_HANDOFF.md` for freeze/merge limits.
 
 Final mechanical gate: `verify_market_handoff.py --downloads <Downloads> --ref origin/phase3/market-policy` checks all six archives, local bytes and committed blob IDs. Run after S05 commit/push/fetch; no SQL or dependencies beyond Python standard library.
+
+Market final mechanical gate PASS at 2e21704 (owner exit 0, remote head confirmed). All six archives published and verified. See `evidence/market_handoff_receipt.json`; no further market execution required for scoped handoff.
