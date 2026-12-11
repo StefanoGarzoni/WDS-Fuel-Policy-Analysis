@@ -1,0 +1,103 @@
+{
+  "commit": "415d3205224d5ab7119020e147c8f63013cff052",
+  "input_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "windows": {
+    "core": [
+      "2019-01-01",
+      "2026-01-01"
+    ],
+    "historical": [
+      "2005-01-01",
+      "2019-01-01"
+    ]
+  },
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A02.1",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A02_1_month_diesel.png",
+      "bytes": 159569,
+      "sha256": "59e05043ef7ec2ff1903791f679f21add51c0dfc1a2f21bcc7e14e1855795eaf"
+    },
+    {
+      "path": "figures/A02_1_month_diesel.svg",
+      "bytes": 38197,
+      "sha256": "db626280fc958bef4060da060e75afb40c76803a9ab2a3e517d5fa87c693f674"
+    },
+    {
+      "path": "figures/A02_1_month_petrol.png",
+      "bytes": 156060,
+      "sha256": "d89aa3ed789b38ae25b8f635b394a4df8cbcc5286038be3a2f1609e3cf0ba885"
+    },
+    {
+      "path": "figures/A02_1_month_petrol.svg",
+      "bytes": 38764,
+      "sha256": "bfdfee0d59f83c97f78e639aedafa88e0412031aabf270e368fe1ec196c94de2"
+    },
+    {
+      "path": "figures/A02_1_week_diesel.png",
+      "bytes": 158972,
+      "sha256": "c6b7b18e88d3f63600c00af0dce6790f45ee57e7dc5cf753fa1a4c91d2f083c6"
+    },
+    {
+      "path": "figures/A02_1_week_diesel.svg",
+      "bytes": 38575,
+      "sha256": "55f55d938be903966ce8e5bfc298d600bf6c533a18d5f9199e4f3341c9a1f183"
+    },
+    {
+      "path": "figures/A02_1_week_petrol.png",
+      "bytes": 148705,
+      "sha256": "cd756c346a62b89cc1bdd909b1b59aa58b85098727517ffe56e63448938ac959"
+    },
+    {
+      "path": "figures/A02_1_week_petrol.svg",
+      "bytes": 39120,
+      "sha256": "83fca8fb2e9644b0fb320b6a81699e6751c0d5b35fa01262deecfe0884b1f895"
+    },
+    {
+      "path": "outputs/chart_data/A02_1_month_diesel.csv",
+      "bytes": 1508,
+      "sha256": "66a51dc25f37be5dfd00ec642549b58fc30ce7828a785dcef157c0bf84aafdab"
+    },
+    {
+      "path": "outputs/chart_data/A02_1_month_petrol.csv",
+      "bytes": 1513,
+      "sha256": "b18b9f372832790499ed8ef8d9047c98a94238a8e652dddd381f16dbce7466c3"
+    },
+    {
+      "path": "outputs/chart_data/A02_1_week_diesel.csv",
+      "bytes": 2120,
+      "sha256": "90faaf14a15ddcd91864334199c172ed0c5685b13c230aff028b7e7eaf627ca7"
+    },
+    {
+      "path": "outputs/chart_data/A02_1_week_petrol.csv",
+      "bytes": 2125,
+      "sha256": "685af264f055b856a67c42e5ed473e4a004b77a6265585c441262b156af4ea4d"
+    },
+    {
+      "path": "outputs/lag_correlations.csv",
+      "bytes": 35004,
+      "sha256": "a1408a307d1b389f38e30d08b946eb99b766392d52403bb6eb39a613415e290a"
+    },
+    {
+      "path": "outputs/market_panel.parquet",
+      "bytes": 1291761,
+      "sha256": "a85d8e2a81b67bb86805b353370a0abd22affd7b2b940e370058d452d22084a4"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 121,
+      "sha256": "9f617e34fa270d819a6437e588957850f9727742191a27169ec563b2e8a45a38"
+    }
+  ]
+}
