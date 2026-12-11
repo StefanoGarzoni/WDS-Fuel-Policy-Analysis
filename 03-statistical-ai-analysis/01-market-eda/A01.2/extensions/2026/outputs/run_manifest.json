@@ -1,0 +1,76 @@
+{
+  "commit": "4068c479bf622f094ff464edd23fc447f1591351",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s02_archive_sha256": "9f32c839b89d534ae3db3f9f62e4447683ca0a8764b5d8c1482653e607337390",
+  "recovery_archive_sha256": "e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A01.2",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A01_2_2026_region_diesel.png",
+      "bytes": 141860,
+      "sha256": "20a15622a6e19d8b21994bbc33712125b8f0eb4749e575f83b95d39d27b225f6"
+    },
+    {
+      "path": "figures/A01_2_2026_region_diesel.svg",
+      "bytes": 55033,
+      "sha256": "8ee97dd00e88beb116bf5782ff7d375e2f0acdc8062b8c33267e6db530da9e5b"
+    },
+    {
+      "path": "figures/A01_2_2026_region_petrol.png",
+      "bytes": 138437,
+      "sha256": "91f9ce93a8d26300bdd1afd2fce0f54058991c1add6c21ce1c9997688acbc068"
+    },
+    {
+      "path": "figures/A01_2_2026_region_petrol.svg",
+      "bytes": 54730,
+      "sha256": "edcb03b0934dcff10383b088f1c9900c829604d7612eb9ae4a8c6ef12ef13eb8"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_2026_region_diesel.csv",
+      "bytes": 6535,
+      "sha256": "a792b82baf980f1e0d103ee0ad32e57bc7dac309679624af84a70f4d05a3d27e"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_2026_region_petrol.csv",
+      "bytes": 6556,
+      "sha256": "614ece4b032abdcb79495725f2bf3c9f3680d9aa712291283245ff5ff122beb1"
+    },
+    {
+      "path": "outputs/native_province_ytd.csv",
+      "bytes": 56158,
+      "sha256": "2d34c2ac34aee68c0769c162595e8257e149d5c4adea8a8436a5aef2b709f659"
+    },
+    {
+      "path": "outputs/province_ytd_comparison.csv",
+      "bytes": 59506,
+      "sha256": "7c1781a451a02bf0479bd4c1227dccda74b99fd8317c2653316ca2ef0f8c8e47"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 119,
+      "sha256": "1ac0fbae8ee6d50c8f76882a1652957ebca38eb4fe939cb22da1261d2def2f7b"
+    },
+    {
+      "path": "outputs/regional_ytd.csv",
+      "bytes": 12197,
+      "sha256": "720dc62cdad99beae5dd43d4686e532a5f6acb96869abd5b4d45786fa4242a23"
+    },
+    {
+      "path": "outputs/regional_ytd_comparison.csv",
+      "bytes": 12791,
+      "sha256": "881e96f7c4f9df1e8619782c9bcd13e3804a44b08b9026acf908468d6f8c4de1"
+    }
+  ]
+}

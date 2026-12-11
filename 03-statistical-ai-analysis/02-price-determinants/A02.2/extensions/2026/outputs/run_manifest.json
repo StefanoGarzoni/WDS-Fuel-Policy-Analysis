@@ -1,0 +1,176 @@
+{
+  "commit": "4068c479bf622f094ff464edd23fc447f1591351",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s02_archive_sha256": "9f32c839b89d534ae3db3f9f62e4447683ca0a8764b5d8c1482653e607337390",
+  "recovery_archive_sha256": "e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A02.2",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A02_2_2026_month_diesel_eur.png",
+      "bytes": 105635,
+      "sha256": "dddbe658a8b1bb4b784f78c4f26ad66140482d5653797e413b82e1852788167e"
+    },
+    {
+      "path": "figures/A02_2_2026_month_diesel_eur.svg",
+      "bytes": 41274,
+      "sha256": "e7cd9d0953a4aa6678fb3b45bb1cb42bd06aad1d116fb94277336fc50c352f4b"
+    },
+    {
+      "path": "figures/A02_2_2026_month_diesel_usd_fx.png",
+      "bytes": 130592,
+      "sha256": "5ac638630bee97650c086e43f3de61a87659028f67a53a0d99e33ba11da745bd"
+    },
+    {
+      "path": "figures/A02_2_2026_month_diesel_usd_fx.svg",
+      "bytes": 44641,
+      "sha256": "866358986e94c51d73e3aa32835621bfb018ec4d47bec02e856247065fac9b6c"
+    },
+    {
+      "path": "figures/A02_2_2026_month_petrol_eur.png",
+      "bytes": 111811,
+      "sha256": "6a5c40c62f3d3fae3482609e94ef7a88bb2560a15fce84da5e3f9960b87f3ecc"
+    },
+    {
+      "path": "figures/A02_2_2026_month_petrol_eur.svg",
+      "bytes": 41286,
+      "sha256": "b24dab93ffdff7a60545136ee37e74c5f98944b68e1cf64cf4263d56e6d51609"
+    },
+    {
+      "path": "figures/A02_2_2026_month_petrol_usd_fx.png",
+      "bytes": 143558,
+      "sha256": "979970b2eca96d797a63567f54dbb85b84948aaafa1f7a8360e8b0716a7e56d4"
+    },
+    {
+      "path": "figures/A02_2_2026_month_petrol_usd_fx.svg",
+      "bytes": 44180,
+      "sha256": "eac3293f9f138048b2e0e6ec9b09daeebf39787e2d8f0251ad3b7eef283f4147"
+    },
+    {
+      "path": "figures/A02_2_2026_week_diesel_eur.png",
+      "bytes": 115888,
+      "sha256": "0d2ee5857a996d0defd3ea9bc571647811a09af20007d4c1bc362f751a4d16cf"
+    },
+    {
+      "path": "figures/A02_2_2026_week_diesel_eur.svg",
+      "bytes": 40000,
+      "sha256": "d2f3125e6a4e9547cdfa681ed22075c428f1a93eba5e46566434b63ffd00d684"
+    },
+    {
+      "path": "figures/A02_2_2026_week_diesel_usd_fx.png",
+      "bytes": 150395,
+      "sha256": "8535a4a771c06740ede1415920d154af0676c6a3ad7648f41dbffedc28e8c67d"
+    },
+    {
+      "path": "figures/A02_2_2026_week_diesel_usd_fx.svg",
+      "bytes": 48812,
+      "sha256": "ca08e9f81d44d1d8169c81935170f709cf70d7ccd05ad8be1c4f9e16c4778de6"
+    },
+    {
+      "path": "figures/A02_2_2026_week_petrol_eur.png",
+      "bytes": 115686,
+      "sha256": "9a04835f5bfad7c172c98021b5e4d9d10dd75c9f109f576ae1a0256d3c5baa4d"
+    },
+    {
+      "path": "figures/A02_2_2026_week_petrol_eur.svg",
+      "bytes": 40776,
+      "sha256": "49506043080708ece685f1f3808c551eb7ab85e72e65ace6dc9a85d31fcef283"
+    },
+    {
+      "path": "figures/A02_2_2026_week_petrol_usd_fx.png",
+      "bytes": 165717,
+      "sha256": "0b7155d830f5ee33bce5a2794c077bd585287667aed175b4c199d932f8a14816"
+    },
+    {
+      "path": "figures/A02_2_2026_week_petrol_usd_fx.svg",
+      "bytes": 51486,
+      "sha256": "a50a66ff6920357e46c00d594bc479ea65ddf551de77b873cb30426322f13fd6"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_month_diesel_eur.csv",
+      "bytes": 2691,
+      "sha256": "cabc6ca97c83b1303a67689356e72891d12d49d231ddf2189a453d04d151ce73"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_month_diesel_usd_fx.csv",
+      "bytes": 5196,
+      "sha256": "cfaec56f1030569c40199094f484a4de0bd7ce28907b333a1bd2b39f0d2358bf"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_month_petrol_eur.csv",
+      "bytes": 2695,
+      "sha256": "2ccea475064841282ad5a2b103343ec19594b6f6163192b7b0ef83db35d2d8a3"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_month_petrol_usd_fx.csv",
+      "bytes": 5178,
+      "sha256": "468c6f0983e6087fbed7eca0b6974ed80243bf1dc56a9f9a7b03037fa8b484de"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_week_diesel_eur.csv",
+      "bytes": 3406,
+      "sha256": "c22b6bf7c7cf87385d318c13b4af3cf6cb2f2a57cf00363cb004fc49d50e5c92"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_week_diesel_usd_fx.csv",
+      "bytes": 6612,
+      "sha256": "b4d556621366dc51e1883fc0e18d2d90eed258007cb16898c026e54a3937fe02"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_week_petrol_eur.csv",
+      "bytes": 3405,
+      "sha256": "a62733df97a0f1b93c327ceea1fc0e13519fcca6b42692e87ea7a0cfe133dade"
+    },
+    {
+      "path": "outputs/chart_data/A02_2_2026_week_petrol_usd_fx.csv",
+      "bytes": 6618,
+      "sha256": "b52d4fd61084105ec3064a6a732286729d243d8c0cbdc0b5031aba3ecff715e8"
+    },
+    {
+      "path": "outputs/coefficients.csv",
+      "bytes": 175813,
+      "sha256": "69191436f2357299799b85f5e740d2ec0a786aecb9f9eabde67c910220048ae4"
+    },
+    {
+      "path": "outputs/cumulative_coefficients.csv",
+      "bytes": 155545,
+      "sha256": "5d447ba053e6bc1ee1aa51501b158d07664f8d832ff5dea72fe2e516cb8d19fe"
+    },
+    {
+      "path": "outputs/diagnostics.csv",
+      "bytes": 19774,
+      "sha256": "126c4406f198ea83eb15ff1d118dbc29e8be9ba1ffbdb490c58497a52f60b2e2"
+    },
+    {
+      "path": "outputs/fitted_values.parquet",
+      "bytes": 537855,
+      "sha256": "ea077036ddc8d6ed67443aa02e1d5c0ef05ba4004b86caa0740ba312343ebd50"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 249,
+      "sha256": "8c3f254e19a73d7365d879644dae28592093bdb087e4e865c79b53aca7bc34e2"
+    },
+    {
+      "path": "outputs/skipped_models.csv",
+      "bytes": 8,
+      "sha256": "36f24cf8664d184d32bf5bd5355a82d5387010837a815869327cd57e8992f571"
+    },
+    {
+      "path": "outputs/stationarity_exploratory.csv",
+      "bytes": 797,
+      "sha256": "9a85b9baaf30d127d82feb673dd37690d3f234825fa5fbb435c168dacced5ff6"
+    }
+  ]
+}

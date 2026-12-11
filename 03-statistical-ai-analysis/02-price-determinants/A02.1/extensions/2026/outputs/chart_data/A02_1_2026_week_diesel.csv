@@ -1,0 +1,19 @@
+source,frequency,country,fuel,window,feature,lag,n_obs,pearson_r,last_pair_date,chart_value_unit
+Oil Bulletin,week,IT,diesel,core,d_eur,0,348,0.38183550407321565,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,1,348,0.41812015604811825,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,2,348,0.2542877282642705,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,3,348,0.1622509542310602,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,4,348,0.05897914137832444,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,5,348,0.10351776766434838,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,6,348,0.11810838317470437,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,7,348,0.1005906690979305,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,core,d_eur,8,348,0.08480815748795871,2025-12-29,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,0,394,0.4171482386943866,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,1,394,0.43556155808249536,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,2,394,0.26592522889418385,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,3,394,0.07903195196019909,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,4,394,0.029437588367696263,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,5,394,0.04719126661064198,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,6,394,0.06204091969421707,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,7,394,0.046415322955752,2026-11-16,Pearson r
+Oil Bulletin,week,IT,diesel,extended,d_eur,8,394,0.07241422316535595,2026-11-16,Pearson r
