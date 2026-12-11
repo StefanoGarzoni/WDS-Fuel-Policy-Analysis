@@ -29,3 +29,7 @@ Runtime checkpoint R1: baseline A02 56 artifacts published in c573f27; self-test
 ## R2 review / R3 recovery
 
 R2 reader and two extractions PASS; halted by overly strict daily-calendar assertion. Verified ZIP SHA/CRC and Parquet date dictionaries: 272/273 dates in each YTD, 2025-01-11 and 2026-09-05 absent; all nine 2026 months present. Source-gap cause undetermined. R3 reuses exact archived extracts, reconciles eight moments by month/fuel/service and rechecks live aggregation lineage. Only remaining brand and provenance SQL. National main YTD uses observed months; separate 271 common month-day estimate. Regional/province and service monthly comparisons retain observed months with gap disclosed, not exact matched-day estimates. Brands use 36 common complete ISO weeks (2–39 excluding 2 and 36); supersedes earlier planned 38 weeks. No fabricated data. [R2 review](market-common/evidence/p3_s02b_r2_review.json). R3 runtime pending.
+
+## R3 completion
+
+All nine activities RUN_PASS, 21.762 s. Verified ZIP CRC/SHA, nine manifests with 157 artifact hashes and 32 PNG/SVG/CSV triples; CSV results reviewed, PNG contact sheet inspected. 18,593,095 eligible MIMIT observations; daily/monthly moments reconcile by month/fuel/mode per runtime. 46 common EU weeks, ten MASE months; 120 models, 80 symmetry contrasts, four exploratory stationarity/cointegration diagnostics. Full independent Parquet decoding unavailable. [Global findings](RESULTS.md); exact artifact publication pending.

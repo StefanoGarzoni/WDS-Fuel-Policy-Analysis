@@ -26,3 +26,4 @@
 | P3-D22 | R2 reader PASS; MIMIT lacks 11 Jan 2025 and 5 Sep 2026 in comparable national extracts | Preserve observed-month estimates and explicit 271 common month-day sensitivity; no imputation. |
 | P3-D23 | Brand comparison restricts to 36 common complete ISO weeks (2–39 excluding 2 and 36) | Avoid incomplete-week comparisons; keep pooled top-12 rule. |
 | P3-D24 | Reuse pinned R2 extracts; validate exact 8 moments by month/fuel/mode and live lineage | No repeated daily/monthly SQL scans; retain original inputs, QA and query bytes. |
+| P3-D25 | Accept R3 extension descriptive and associative findings | Matched calendar sensitivity supports price result; ADL improves lag-one residual diagnostic; nominal asymmetry exploratory, no causal or long-run claim. |

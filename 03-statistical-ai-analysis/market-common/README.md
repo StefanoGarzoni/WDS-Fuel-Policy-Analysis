@@ -13,3 +13,5 @@ P3-S02B: run `python run_extension_2026.py --s01 <accepted ZIP> --s02 <accepted 
 P3-S02B R1 stopped before extraction on SQL authentication 28000/18456; baseline A02 artifacts already published. R2 allows up to three interactive login attempts; rerun extension only. If all fail, inspect login state separately; do not reset existing credentials automatically.
 
 P3-S02B R3: pass `--recovery <R2 evidence ZIP>` in addition to original arguments. Reuses pinned daily/monthly extracts; only brand and lineage queries remain. R2 missing-calendar evidence documented, no re-extraction or credential reset.
+
+P3-S02B R3 complete and reviewed. Import exact accepted artifact bytes with `archive_s02b.py --archive <R3 ZIP>` before publishing. A03 reuses S01 and R3 evidence without SQL extraction.
