@@ -38,3 +38,5 @@
 | P3-D34 | Daily/weekly policy alternative windows, accounting and pretrend sensitivity | Quantify design dependence, not causal pass-through. |
 | P3-D35 | OPEC next-day availability and nonoverlapping quote windows | No inferred trading date or surprise; preserve mixed/overlap exclusions. |
 | P3-D36 | Press NLP benchmark against certified adopted rule labels with held-out period and explicit review sample | Rule agreement is not human semantic ground truth; no raw body duplication. |
+| P3-D37 | Accept S05 scoped results, including unsuccessful identification/rare-class outcomes | Retain source conflicts, sensitivity, OPEC outlier and rule-label limits; no causal claims. |
+| P3-D38 | Market baseline and targeted P1 complete; freeze after artifact import, independent press review remains explicit | Prioritize joint synthesis and selected evidence over multiplying specifications. No merge before colleague review. |

@@ -25,3 +25,5 @@ P3-S04 uses accepted S02B and S03 archives, requires `requirements-ml.txt` only,
 P3-S04 runtime/review PASS; import exact 64 artifacts with `archive_s04.py --archive <S04 ZIP>`. A03 artifacts published in 360ff9f. All 13 priority analysis baselines reviewed; remaining original P1 and identification/robustness extensions not claimed complete.
 
 P3-S05: `python run_market_extensions.py --s01 <ZIP> --s03 <ZIP> --s04 <ZIP> --restore-work <certified restore> --out <new external folder>`. Two offline policy sensitivities, then three targeted read-only extracts for refined quotes, OPEC decisions and certified press. Reuse ML dependencies and permanent reader; no SA or DB writes. Exact S04 artifact publication first. Runtime pending.
+
+P3-S05 runtime/review PASS; import exact 85 files with `archive_s05.py --archive <S05 ZIP>`. S04 published in b190603. Market scoped results 15/15 reviewed; see `MARKET_HANDOFF.md` for freeze/merge limits.

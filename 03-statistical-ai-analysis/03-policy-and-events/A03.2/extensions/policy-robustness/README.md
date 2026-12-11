@@ -1,3 +1,5 @@
 # A03.2 — P3-S05 extension
 
-IMPLEMENTED; runtime pending. Separate robustness: compare two pre-windows on identical complete gross/net paired weeks. Tax gap derived as gross minus net. Raw gap change and residual relative to linear pretrend extrapolation; verify accounting identity. Keep overlap flags. Not causal DiD or synthetic control.
+REVIEWED; exact artifact publication pending. Separate robustness: compare two pre-windows on identical complete gross/net paired weeks. Tax gap derived as gross minus net. Raw gap change and residual relative to linear pretrend extrapolation; verify accounting identity. Keep overlap flags. Not causal DiD or synthetic control.
+
+[Reviewed findings](RESULTS.md).
