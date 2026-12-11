@@ -45,3 +45,6 @@ Read-only audit on 2026-12-09: 933 unexpired Actions artifacts, 7,020,154,404 by
 
 
 2026-12-11 OPT07A first execution: evidence ZIP SHA-256 `bcea9933f4748c18f696eb690b87f7c6639a5d53cab5120df4de069bf05b8f9c`, CRC PASS. R3 evidence/inventory PASS; ODBC 08001/TCP 10054 at initial connect after 4.895 s. No SQL validation or persistent writes. R2 adds bounded master/target readiness retries for transient connection SQLSTATEs, verifies pinned SQL version/edition and ONLINE target, records sanitized container State and retry history, never restarts/recreates/restores the instance. Existing helper may start a stopped owned container before SQL initialization finishes. This is a plausible cause, not confirmed. Real readiness and live census remain pending.
+
+
+**2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](analytical/OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.

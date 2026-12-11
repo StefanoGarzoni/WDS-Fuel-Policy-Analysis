@@ -55,3 +55,6 @@ See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent
 **OPT06A owner terminal PASS:** analytical SQL database restored and 182/182 MIMIT partitions loaded; 19,592,220 aggregate groups. OPT06B coordinated loader candidate published; no final certification yet.
 
 **OPT06B R3:** C4/C5 candidate passed; independently reviewed evidence including nested archive checks. Global physical census in R3 invalid (empty table enumeration); [OPT07](analytical/OPT07_ACCEPTANCE.md) corrects the census without reloading data. Semantic mapping, query acceptance, final backup and restore remain open.
+
+
+**2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](analytical/OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.

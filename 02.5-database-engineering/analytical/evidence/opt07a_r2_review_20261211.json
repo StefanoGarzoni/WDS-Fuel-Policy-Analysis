@@ -1,0 +1,29 @@
+{
+  "status": "PASS_LIVE_CENSUS_NOT_FINAL",
+  "date": "2026-12-11",
+  "zip_sha256": "71568cf63db5217cac60c8988ab148639d30708ff0a28a850888d8eeef86e1e6",
+  "crc_pass": true,
+  "seconds": 23.356,
+  "physical_tables": 107,
+  "physical_rows": 43069215,
+  "views": 70,
+  "inline_table_valued_functions": 23,
+  "table_and_view_columns": 2432,
+  "foreign_keys": 124,
+  "registered_source_ids": 58,
+  "baseline_rows": 13748528,
+  "aggregate_rows": 19592220,
+  "other_added_rows": 9728467,
+  "reported_live_opt06b_receipts": 52,
+  "reported_live_mimit_partitions": 182,
+  "sql_readiness_attempts": 1,
+  "trusted_constraints": true,
+  "semantic_mapping_complete": false,
+  "final_db_ready": false,
+  "source_files": {
+    "physical_census_sha256": "3dccff31e8b497c467a30d6bd87b9350b97159585a26ad312f180bb5f63168a1",
+    "schema_snapshot_sha256": "12f052627f6350fd433085f1aa6cf941afb4a5b67a0fe48cc424eaf081c92b09",
+    "source_census_sha256": "def1579a5a94dbe8ec4f4f7184682e80536413f22d2eaeac385ee0ee49399938"
+  },
+  "original_zip_archived": false
+}

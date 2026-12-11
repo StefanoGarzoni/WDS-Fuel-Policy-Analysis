@@ -67,3 +67,6 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 **Artifact preservation:** the private GitHub repository is the authoritative project archive. All research inputs, outputs, code and evidence must be retrievable from dataset paths or immutable GitHub Release assets indexed there. Local copies are caches/backups; source rights exceptions must be explicit. [Phase storage contract](01-data-collection/README.md#large-immutable-source-archives).
 
 [OPT07 integrated acceptance](02.5-database-engineering/analytical/OPT07_ACCEPTANCE.md) · [R3 evidence review](02.5-database-engineering/analytical/evidence/opt06b_r3_review_20261210.json).
+
+
+**2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](02.5-database-engineering/analytical/OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.

@@ -13,3 +13,6 @@ Fixed PC only. [HICP packing pilot](pack_hicp.py) and [083 SQL candidate](schema
 [OPT05 global MIMIT runner](aggregate_mimit_global.py): fixed-PC-only resumable 47-quarter processing, exact weekly boundary recomputation, mapping inventories; 47/47 quarters and 19,592,220 groups loaded under independent analytical identity. OPT06B R3 C4/C5 passed scoped integration; independent ZIP review complete. Final global certification pending.
 
 [OPT07 acceptance](OPT07_ACCEPTANCE.md) · [OPT06B R3 review](evidence/opt06b_r3_review_20261210.json). Actual table census and physical ER verification are pending OPT07A; semantic mapping is pending OPT07B.
+
+
+**2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.

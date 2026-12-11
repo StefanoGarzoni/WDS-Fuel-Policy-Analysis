@@ -34,3 +34,8 @@ Analytical uses `hicp_packed_scope` 1:N `hicp_packed_original`, `hicp_packed_axi
 ## Current implementation status (2026-12-10)
 
 OPT06A/OPT06B R3 candidate SQL loads completed. The table names in this diagram are conceptual until checked against the actual OPT07A schema snapshot; do not treat it as the final physical ER. OPT07A corrects an empty R3 census and exports exact tables/columns/keys. OPT07B supplies reviewed historical territory and mapping semantics. [Acceptance](OPT07_ACCEPTANCE.md).
+
+
+**2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.
+
+Physical delta verified from owner schema: `aggregation_run`, `aggregation_input`, `aggregation_quality`, `opt_mimit_receipt`, `opt06b_receipt`, `fuel_prices_province_daily`, `fuel_prices_province_weekly_brand`, `fuel_prices_province_monthly`, `hicp_packed_scope`, `hicp_packed_original`, `hicp_packed_axis`, `hicp_packed_series`. Source-label tables store `aggregation_run_id`, `group_sha256`, `partition_sha256`, `period_start`, native province state/code and native fuel family/label/unit/service (weekly additionally `brand_source`), exact moments and original grain distribution/coverage metrics. No physical territory or brand dimension is asserted; V1 regional mapping is a derived crosswalk. Physical schema snapshot is pinned in the OPT07A evidence review, not yet archived as the final dictionary.
