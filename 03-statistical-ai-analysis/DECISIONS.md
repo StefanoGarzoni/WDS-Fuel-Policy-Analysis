@@ -41,3 +41,6 @@
 | P3-D37 | Accept S05 scoped results, including unsuccessful identification/rare-class outcomes | Retain source conflicts, sensitivity, OPEC outlier and rule-label limits; no causal claims. |
 | P3-D38 | Market baseline and targeted P1 complete; freeze after artifact import, independent press review remains explicit | Prioritize joint synthesis and selected evidence over multiplying specifications. No merge before colleague review. |
 | P3-D39 | Accept final market artifact handoff and freeze scoped execution | Owner gate PASS, remote head confirmed; 610 evidence files verified. Joint synthesis remains open; no new model required. |
+| P3-D40 | Reopen market work only for four high-value cross-domain extensions; preserve reviewed 15-analysis handoff | No destructive rewrite or merge. Pin colleague inputs, verify source and price overlap. |
+| P3-D41 | Core-fit clustering, anomaly detection and fixed lagged-model comparisons | Modest monthly sample; exploratory and retrospective, no deep learning or causal inference. |
+| P3-D42 | Supply original source vintage and matched-sample incremental models; convex donor sensitivity | No stock/import aggregation, no untreated donor assumption or fiscal causal claim. |

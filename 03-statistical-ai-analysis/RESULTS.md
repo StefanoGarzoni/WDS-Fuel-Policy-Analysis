@@ -81,3 +81,10 @@ P3-S05 runtime/review PASS for A02.4, A03.4 and A03.1–3 extensions. Independen
 ## Market closure — 2026-12-11
 
 15/15 scoped analyses reviewed; A00 complete. All six archives (610 files, 28 manifests, 576 manifest artifacts, 125 figure triples) verified against the fetched remote commit `2e217045e9ea921d0042c39ffabdf4eccec75fab`; owner exit code 0. Market analytical and artifact delivery work complete. A07 joint review/merge remains open. Scientific limits above remain unchanged.
+
+## Advanced discovery — P3-S06
+
+- A08.1: Market regimes and anomalies — IMPLEMENTED, no measured results yet.
+- A08.2: Cross-domain lag discovery — IMPLEMENTED, no measured results yet.
+- A08.3: Oil supply sensitivity — IMPLEMENTED, no measured results yet.
+- A08.4: Synthetic fiscal benchmarks — IMPLEMENTED, no measured results yet.

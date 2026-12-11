@@ -48,3 +48,7 @@ P3-S03 baseline implementation uses certified Italian effective dates, literatur
 P3-S04: ten market-price series, identical samples and chronological validation, six model families, test 2025–available 2026. A06.4 exact finite-background grouped Shapley, ablation and permutation sensitivity. Explanatory prediction, not operational forecast. See A06.3/A06.4 methods. Results pending.
 
 P3-S05 targeted closure: A02.4 refined quotation incremental association and native margins; A03.1/2 sensitivity; A03.3 nonoverlapping OPEC quote windows; A03.4 rule-label NLP and separate independent review sample. No new data acquisition or causal claim. See local methods.
+
+## Advanced discovery (P3-S06)
+
+A08.1–4: A08.1 Market regimes and anomalies; A08.2 Cross-domain lag discovery; A08.3 Oil supply sensitivity; A08.4 Synthetic fiscal benchmarks. Separate exploratory results, not causal claims; 2026 remains a projection/stress window or source-specific extension. See [methods](08-advanced-discovery/README.md).

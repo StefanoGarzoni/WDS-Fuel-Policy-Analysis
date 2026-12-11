@@ -31,3 +31,5 @@ P3-S05 runtime/review PASS; import exact 85 files with `archive_s05.py --archive
 Final mechanical gate: `verify_market_handoff.py --downloads <Downloads> --ref origin/phase3/market-policy` checks all six archives, local bytes and committed blob IDs. Run after S05 commit/push/fetch; no SQL or dependencies beyond Python standard library.
 
 Market final mechanical gate PASS at 2e21704 (owner exit 0, remote head confirmed). All six archives published and verified. See `evidence/market_handoff_receipt.json`; no further market execution required for scoped handoff.
+
+P3-S06: fetch colleague branch objects (no checkout/merge), then `python run_advanced_discovery.py --s01 <accepted ZIP> --s03 <accepted ZIP> --restore-work <certified restore> --out <new external directory>`. Existing environment only. Three offline analyses and one targeted SQL read. Runtime pending.
