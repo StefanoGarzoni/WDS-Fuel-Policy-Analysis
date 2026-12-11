@@ -23,3 +23,6 @@ All six accepted archives independently reconciled: 610 unique destination files
 
 ## Closure receipt
 Owner terminal 2026-12-11: `MARKET_ARTIFACT_HANDOFF_PASS`, exit 0; all six `ARCHIVE_COMMITTED_PASS` records. Remote market head independently confirmed at `2e217045e9ea921d0042c39ffabdf4eccec75fab` before this documentation-only update. 610 exact files, 28 manifests, 576 manifest artifacts, 125 PNG/SVG/CSV triples. No further market execution required for scoped handoff. A07 and colleague review pending; independent NLP semantic review optional for stronger claims, not performed. See [receipt](market-common/evidence/market_handoff_receipt.json).
+
+## Authorized follow-up
+The original 15-analysis handoff remains closed and verified. P3-S06 A08.1–4 are new, separate extensions authorized after closure; runtime pending. See [advanced discovery](08-advanced-discovery/README.md). Colleague branch unchanged; Phase 4 forecasting may proceed on reviewed inputs before A07 merge, as a distinct stage.

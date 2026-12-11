@@ -68,6 +68,9 @@ def panel(data):
     a=a.rename(columns={"period_start":"month","fuel_type":"fuel"})
     cmp=d.merge(a,on=["month","fuel"],validate="one_to_one")
     req(len(cmp)==188,"MASE matched rows")
+    req(d.loc[d.month.dt.year==2026,"demand_series_role"].eq("preliminary_monthly_workbook").all(),"2026 preliminary role")
+    req(d.loc[d.month.dt.year<2026,"demand_series_role"].ne("preliminary_monthly_workbook").all(),"Core demand role")
+
     for x in ["retail_price_eur_l","net_price_eur_l","vat_eur_l","excise_eur_l"]:
         req(np.allclose(cmp["mase_"+x],cmp[x],atol=1e-9,rtol=0),"Independent MASE match "+x)
     cols=["consumption_tonnes","mase_retail_price_eur_l","mase_net_price_eur_l","mase_excise_eur_l","mase_vat_eur_l"]
@@ -117,13 +120,27 @@ def regime(p,z):
     # Sensitivity: remove all 2020 from fitting, compare labels only on shared core observations.
     noncovid=core.loc[core.index.year!=2020];s2=StandardScaler().fit(noncovid);k2=KMeans(n_clusters=k,n_init=30,random_state=SEED).fit(s2.transform(noncovid))
     ari=adjusted_rand_score(km.predict(scale.transform(noncovid)),k2.predict(s2.transform(noncovid)))
+    # Balance the five economic blocks: redundant fuel variables must not
+    # automatically dominate simply because more columns describe them.
+    blocks=[["brent_yoy","fx_yoy"],["petrol_retail_yoy","diesel_retail_yoy"],
+            ["petrol_excise_yoy_cent","diesel_excise_yoy_cent"],
+            ["petrol_demand_yoy","diesel_demand_yoy"],["bev_yoy_pp","phev_yoy_pp","registrations_yoy"]]
+    block_weight={f:1/np.sqrt(len(group)) for group in blocks for f in group}
+    bw=np.array([block_weight[f] for f in FEATURES])
+    balanced=KMeans(n_clusters=k,n_init=30,random_state=SEED).fit(xc*bw)
+    balanced_labels=balanced.predict(x*bw)
+    block_ari=float(adjusted_rand_score(km.labels_,balanced.labels_))
+    out["balanced_cluster"]=["B"+str(i) for i in balanced_labels]
+    m.save(p,"monthly_regimes",out);m.save(p,"anomalies_ranked",out.sort_values("isolation_score",ascending=False))
+    m.save(p,"balanced_feature_weights",pd.DataFrame({"feature":FEATURES,"weight":bw}))
+
     contrib=pd.DataFrame(x,columns=FEATURES).assign(month=q.index).melt(id_vars="month",var_name="feature",value_name="core_standardized_value")
     contrib["abs_z"]=contrib.core_standardized_value.abs();m.save(p,"anomaly_feature_context",contrib)
     m.plot(p,"A08_1_pca",out,"PC1","PC2","cluster","Monthly regimes — PCA display, clusters fit in full space","PC2","scatter")
     m.plot(p,"A08_1_anomaly",out,"month","isolation_score","sample","Isolation Forest — retrospective anomaly score","score")
     m.plot(p,"A08_1_cluster_timeline",out.assign(cluster_id=labels),"month","cluster_id","sample","Assigned cluster (labels nominal)","cluster ID","scatter")
     m.plot(p,"A08_1_PC1",load,"feature","PC1",None,"First PCA component loadings","loading","bar")
-    return {"core_rows":len(core),"extension_rows":len(q)-len(core),"features":len(FEATURES),"selected_k":k,"core_silhouette":float(silhouette_score(xc,km.labels_)),"pca_variance_ratio":pca.explained_variance_ratio_.tolist(),"noncovid_adjusted_rand":float(ari),"threshold":float(threshold),"flags":int(out.above_core_threshold.sum()),"clusters_are_not_causal_regimes":True}
+    return {"core_rows":len(core),"extension_rows":len(q)-len(core),"features":len(FEATURES),"selected_k":k,"core_silhouette":float(silhouette_score(xc,km.labels_)),"pca_variance_ratio":pca.explained_variance_ratio_.tolist(),"noncovid_adjusted_rand":float(ari),"block_balanced_adjusted_rand":block_ari,"threshold":float(threshold),"flags":int(out.above_core_threshold.sum()),"clusters_are_not_causal_regimes":True}
 
 LINKS=[
  ("petrol_retail_yoy","petrol_demand_yoy"),("diesel_retail_yoy","diesel_demand_yoy"),

@@ -44,3 +44,4 @@
 | P3-D40 | Reopen market work only for four high-value cross-domain extensions; preserve reviewed 15-analysis handoff | No destructive rewrite or merge. Pin colleague inputs, verify source and price overlap. |
 | P3-D41 | Core-fit clustering, anomaly detection and fixed lagged-model comparisons | Modest monthly sample; exploratory and retrospective, no deep learning or causal inference. |
 | P3-D42 | Supply original source vintage and matched-sample incremental models; convex donor sensitivity | No stock/import aggregation, no untreated donor assumption or fiscal causal claim. |
+| P3-D43 | Check cluster sensitivity to COVID exclusion and equal block weighting | Avoid overstating regimes driven by one unusual year or duplicated feature families. |
