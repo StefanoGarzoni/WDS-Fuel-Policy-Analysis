@@ -1,7 +1,10 @@
 # A01.3 — Method
 
-- Question: Marchi e modalità di servizio.
-- Inputs: MIMIT weekly_brand, daily.
-- Method: Differenziali self/served e confronti top brand entro provincia-settimana-carburante-servizio; non causali.
-- Literature: ST023 (contrasto aggregato), ST043.
-- Acceptance: report actual keys/sample, exclusions, coverage and reproducible artifacts; distinguish descriptive/associative/identified effects. No result pre-specified.
+- **Question:** Marchi e modalità di servizio.
+- **Data:** MIMIT weekly_brand, daily.
+- **Method:** Differenziali self/served e confronti top brand entro provincia-settimana-carburante-servizio; non causali.
+- **QA / limits:** Record actual grain, units, sample, exclusions, diagnostics and uncertainty; respect Analytical scope. No causal claim without identification.
+- **Phase 2:** ST023 (contrasto aggregato), ST043. [Synthesis](../../../02-literature-review/SYNTHESIS.md).
+- **Deliverables:** CSV/Parquet, reproducible code, QA, manifest, figures and their source CSV.
+
+Record deviations in local RESULTS or run manifest; update method before accepting results.

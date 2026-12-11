@@ -1,7 +1,10 @@
 # A01.1 — Method
 
-- Question: Prezzi, stagionalità e volatilità.
-- Inputs: MIMIT daily/monthly, MASE.
-- Method: Serie, variazioni annuali, stagionalità detrended e volatilità giornaliera; baseline descrittiva.
-- Literature: ST004, ST038.
-- Acceptance: report actual keys/sample, exclusions, coverage and reproducible artifacts; distinguish descriptive/associative/identified effects. No result pre-specified.
+- **Question:** Prezzi, stagionalità e volatilità.
+- **Data:** MIMIT daily/monthly, MASE.
+- **Method:** Serie, variazioni annuali, stagionalità detrended e volatilità giornaliera; baseline descrittiva.
+- **QA / limits:** Record actual grain, units, sample, exclusions, diagnostics and uncertainty; respect Analytical scope. No causal claim without identification.
+- **Phase 2:** ST004, ST038. [Synthesis](../../../02-literature-review/SYNTHESIS.md).
+- **Deliverables:** CSV/Parquet, reproducible code, QA, manifest, figures and their source CSV.
+
+Record deviations in local RESULTS or run manifest; update method before accepting results.

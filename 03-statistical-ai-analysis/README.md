@@ -33,4 +33,6 @@ Outputs: original results, reproducible notebooks/scripts, figures, statistical 
 
 ## Working registers
 
-[Research design](RESEARCH_DESIGN.md) · [Global results](RESULTS.md) · [Execution plan](EXECUTION_PLAN.md) · [Output contract](OUTPUT_CONTRACT.md) · [Decision log](DECISIONS.md). Market branch owns A00/A01–03/A06.3–4/A07; colleague owns A04–05/A06.1–2. See colleague handoff after merge.
+[Research design](RESEARCH_DESIGN.md) · [Global results](RESULTS.md) · [Execution plan](EXECUTION_PLAN.md) · [Output contract](OUTPUT_CONTRACT.md) · [Decision log](DECISIONS.md). Market branch owns A00/A01–03/A06.3–4/A07; colleague owns A04–05/A06.1–2. Both workstreams use the same structure from main. [Colleague common](colleague-common/) · [Market common](market-common/).
+
+**Scaffold complete:** 26 numbered scientific analyses, two A00 preparation folders and A07 synthesis. Each has the standard directory layout; no scientific results claimed.

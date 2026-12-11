@@ -1,7 +1,10 @@
 # A01.2 — Method
 
-- Question: Differenze territoriali.
-- Inputs: MIMIT monthly + crosswalk OPT07B.
-- Method: Prezzi regionali/provinciali, dispersione, coverage; confini storici non armonizzati.
-- Literature: ST043 (alternativa aggregata, non replica).
-- Acceptance: report actual keys/sample, exclusions, coverage and reproducible artifacts; distinguish descriptive/associative/identified effects. No result pre-specified.
+- **Question:** Differenze territoriali.
+- **Data:** MIMIT monthly + crosswalk OPT07B.
+- **Method:** Prezzi regionali/provinciali, dispersione, coverage; confini storici non armonizzati.
+- **QA / limits:** Record actual grain, units, sample, exclusions, diagnostics and uncertainty; respect Analytical scope. No causal claim without identification.
+- **Phase 2:** ST043 (alternativa aggregata, non replica). [Synthesis](../../../02-literature-review/SYNTHESIS.md).
+- **Deliverables:** CSV/Parquet, reproducible code, QA, manifest, figures and their source CSV.
+
+Record deviations in local RESULTS or run manifest; update method before accepting results.

@@ -1,3 +1,9 @@
 # A02.1 — Results
 
-Status: PLANNED / no scientific results accepted. After runtime review: record measured values, units, meaning, literature comparison, limits, artifact links.
+**Status: PLANNED — no measured result.**
+
+| Finding / value / unit | Interpretation | Phase 2 comparison | Evidence |
+|---|---|---|---|
+| — | — | — | — |
+
+**Sample / limitations:** pending run.

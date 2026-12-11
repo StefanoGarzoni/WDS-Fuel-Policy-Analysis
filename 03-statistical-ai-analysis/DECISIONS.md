@@ -8,3 +8,4 @@
 | P3-D04 | MASE and Oil Bulletin stay separate; same-month joins explanatory | Different source methods; no real-time availability assumption. |
 | P3-D05 | Brand comparison top 12 by observations; within matched province/week/fuel/mode peer groups | Descriptive comparison, not market shares or causal brand effects. Minimum 30 observations per cell; peer group at least two brands. |
 | P3-D06 | Store plotted values + QA + hashes; concise Markdown | Reproducible dashboard and report, no repeated prose. |
+| P3-D07 | Shared scaffold on main before separate implementations | Both branches have identical paths and standards; no duplicate global edits. |

@@ -1,3 +1,3 @@
-# A00 / P3-S01 — market data and EDA
+# A00 — Market & policy (A01–03, A06.3–4)
 
-Run `run_market.py --out <new external directory>` using dedicated reader and Python analysis environment. `--self-test` runs synthetic fixtures; no SQL. Runtime writes only files, never research tables. Query SQL is generated from fixed templates in the runner and saved verbatim per extraction. Output is a staged tree matching analysis folders; inspect and accept before committing. Do not copy local credentials or entire cache to Git.
+Shared extraction, QA, feature preparation and reusable utilities for this workstream. Read-only Analytical SQL; no new DB. Save exact queries, keys, units, source vintage, coverage, hashes and run metadata. Cache large Parquet outside Git; small aggregate deliverables under analysis folders. [Contract](../OUTPUT_CONTRACT.md). No runtime result yet.

@@ -1,0 +1,10 @@
+# Local analysis environment and non-deliverable cache
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+*.bak
+*.bak.part*

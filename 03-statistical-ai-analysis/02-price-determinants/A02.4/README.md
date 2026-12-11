@@ -1,3 +1,7 @@
 # A02.4 — Wholesale e margini
 
-P1. [Design](../../RESEARCH_DESIGN.md) (global index at Phase 3 root); method in [METHODOLOGY.md](METHODOLOGY.md), findings in [RESULTS.md](RESULTS.md). Implementation pending; no results yet.
+**Owner:** Stefano · **Priority:** P1 · **Status:** PLANNED.
+
+[Research design](../../RESEARCH_DESIGN.md) · [Output contract](../../OUTPUT_CONTRACT.md) · [Method](METHODOLOGY.md) · [Results](RESULTS.md).
+
+Implementation pending; add reproducible entry point before execution.

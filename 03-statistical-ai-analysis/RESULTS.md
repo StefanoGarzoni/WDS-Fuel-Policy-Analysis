@@ -1,37 +1,37 @@
 # Results — Phase 3
 
-No scientific findings accepted yet. Update only after reviewing actual run artifacts. [D] descriptive; [A] associative; [C] causal only under explicit identification; [P] predictive.
+No scientific findings accepted yet. Only evidence-backed results enter this register. [D] descriptive; [A] associative; [C] causal with explicit identification; [P] predictive.
 
-| ID | Status | Finding / meaning | Evidence |
-|---|---|---|---|
-| A00 | IMPLEMENTING | — | [Folder](market-common/) |
-| A01.1 | IMPLEMENTING | — | [Folder](01-market-eda/A01.1/) |
-| A01.2 | IMPLEMENTING | — | [Folder](01-market-eda/A01.2/) |
-| A01.3 | IMPLEMENTING | — | [Folder](01-market-eda/A01.3/) |
-| A01.4 | IMPLEMENTING | — | [Folder](01-market-eda/A01.4/) |
-| A01.5 | IMPLEMENTING | — | [Folder](01-market-eda/A01.5/) |
-| A02.1 | PLANNED | — | [Folder](02-price-determinants/A02.1/) |
-| A02.2 | PLANNED | — | [Folder](02-price-determinants/A02.2/) |
-| A02.3 | PLANNED | — | [Folder](02-price-determinants/A02.3/) |
-| A02.4 | PLANNED | — | [Folder](02-price-determinants/A02.4/) |
-| A03.1 | PLANNED | — | [Folder](03-policy-and-events/A03.1/) |
-| A03.2 | PLANNED | — | [Folder](03-policy-and-events/A03.2/) |
-| A03.3 | PLANNED | — | [Folder](03-policy-and-events/A03.3/) |
-| A03.4 | PLANNED | — | [Folder](03-policy-and-events/A03.4/) |
-| A06.3 | PLANNED | — | [Folder](06-machine-learning/market/A06.3/) |
-| A06.4 | PLANNED | — | [Folder](06-machine-learning/market/A06.4/) |
-| A04.1 | PLANNED | — | [Folder](04-fuel-demand/A04.1/) |
-| A04.2 | PLANNED | — | [Folder](04-fuel-demand/A04.2/) |
-| A04.3 | PLANNED | — | [Folder](04-fuel-demand/A04.3/) |
-| A05.1 | PLANNED | — | [Folder](05-ev-adoption/A05.1/) |
-| A05.2 | PLANNED | — | [Folder](05-ev-adoption/A05.2/) |
-| A05.3 | PLANNED | — | [Folder](05-ev-adoption/A05.3/) |
-| A05.4 | PLANNED | — | [Folder](05-ev-adoption/A05.4/) |
-| A05.5 | PLANNED | — | [Folder](05-ev-adoption/A05.5/) |
-| A05.6 | PLANNED | — | [Folder](05-ev-adoption/A05.6/) |
-| A06.1 | PLANNED | — | [Folder](06-machine-learning/colleague/A06.1/) |
-| A06.2 | PLANNED | — | [Folder](06-machine-learning/colleague/A06.2/) |
-| A07 | PLANNED | — | [Folder](07-scientific-synthesis/) |
+| ID | Owner | Status | Finding / meaning | Evidence |
+|---|---|---|---|---|
+| A00 | Stefano | PLANNED | — | [Results](market-common/RESULTS.md) · [Colleague](colleague-common/RESULTS.md) |
+| A01.1 | Stefano | PLANNED | — | [Results](01-market-eda/A01.1/RESULTS.md) |
+| A01.2 | Stefano | PLANNED | — | [Results](01-market-eda/A01.2/RESULTS.md) |
+| A01.3 | Stefano | PLANNED | — | [Results](01-market-eda/A01.3/RESULTS.md) |
+| A01.4 | Stefano | PLANNED | — | [Results](01-market-eda/A01.4/RESULTS.md) |
+| A01.5 | Stefano | PLANNED | — | [Results](01-market-eda/A01.5/RESULTS.md) |
+| A02.1 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.1/RESULTS.md) |
+| A02.2 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.2/RESULTS.md) |
+| A02.3 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.3/RESULTS.md) |
+| A02.4 | Stefano | PLANNED | — | [Results](02-price-determinants/A02.4/RESULTS.md) |
+| A03.1 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.1/RESULTS.md) |
+| A03.2 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.2/RESULTS.md) |
+| A03.3 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.3/RESULTS.md) |
+| A03.4 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.4/RESULTS.md) |
+| A06.3 | Stefano | PLANNED | — | [Results](06-machine-learning/market/A06.3/RESULTS.md) |
+| A06.4 | Stefano | PLANNED | — | [Results](06-machine-learning/market/A06.4/RESULTS.md) |
+| A04.1 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.1/RESULTS.md) |
+| A04.2 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.2/RESULTS.md) |
+| A04.3 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.3/RESULTS.md) |
+| A05.1 | Colleague | PLANNED | — | [Results](05-ev-adoption/A05.1/RESULTS.md) |
+| A05.2 | Colleague | PLANNED | — | [Results](05-ev-adoption/A05.2/RESULTS.md) |
+| A05.3 | Colleague | PLANNED | — | [Results](05-ev-adoption/A05.3/RESULTS.md) |
+| A05.4 | Colleague | PLANNED | — | [Results](05-ev-adoption/A05.4/RESULTS.md) |
+| A05.5 | Colleague | PLANNED | — | [Results](05-ev-adoption/A05.5/RESULTS.md) |
+| A05.6 | Colleague | PLANNED | — | [Results](05-ev-adoption/A05.6/RESULTS.md) |
+| A06.1 | Colleague | PLANNED | — | [Results](06-machine-learning/colleague/A06.1/RESULTS.md) |
+| A06.2 | Colleague | PLANNED | — | [Results](06-machine-learning/colleague/A06.2/RESULTS.md) |
+| A07 | Joint | PLANNED | — | [Results](07-scientific-synthesis/RESULTS.md) |
 
 ## Synthesis
-Pending measured results and merge. Do not copy literature findings as our own.
+Pending measured results and merge. Literature results are not our own findings.

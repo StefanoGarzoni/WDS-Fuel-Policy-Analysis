@@ -4,7 +4,7 @@
 
 | ID | Priority | Why / research question | Data | Method / how | Phase 2 |
 |---|---|---|---|---|---|
-| [A00](market-common/) | P0 | Estrazione e QA | MIMIT, MASE, Oil Bulletin, Brent, ECB, eventi | Chiavi, copertura, momenti, provenienza; pannelli riutilizzabili | Supporto a tutte le repliche |
+| [A00](market-common/) / [colleague](colleague-common/) | P0 | Estrazione e QA | MIMIT, MASE, Oil Bulletin, Brent, ECB, eventi | Chiavi, copertura, momenti, provenienza; pannelli riutilizzabili | Supporto a tutte le repliche |
 | [A01.1](01-market-eda/A01.1/) | P0 | Prezzi, stagionalità e volatilità | MIMIT daily/monthly, MASE | Serie, variazioni annuali, stagionalità detrended e volatilità giornaliera; baseline descrittiva | ST004, ST038 |
 | [A01.2](01-market-eda/A01.2/) | P0 | Differenze territoriali | MIMIT monthly + crosswalk OPT07B | Prezzi regionali/provinciali, dispersione, coverage; confini storici non armonizzati | ST043 (alternativa aggregata, non replica) |
 | [A01.3](01-market-eda/A01.3/) | P0 | Marchi e modalità di servizio | MIMIT weekly_brand, daily | Differenziali self/served e confronti top brand entro provincia-settimana-carburante-servizio; non causali | ST023 (contrasto aggregato), ST043 |
@@ -34,3 +34,5 @@
 | [A07](07-scientific-synthesis/) | P0 | Sintesi e merge | Tutti gli output accettati | Confronto letteratura, limiti, figure e claim | Tutti gli studi pertinenti |
 
 **Limits:** station-level designs (ST023/ST005/ST043), foreign station controls and proprietary quotes are not available in Analytical. No exact replication claim. No GDELT. Same-period explanation is not a forecast. See per-analysis methods for exclusions and actual sample.
+
+**Ownership:** A01–A03 and A06.3–4 Stefano; A04–A05 and A06.1–2 colleague; A00 in separate common folders; A07 joint. All methods are planned, subject to actual coverage and diagnostics.

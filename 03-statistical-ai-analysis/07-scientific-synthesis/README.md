@@ -1,3 +1,7 @@
 # A07 — Sintesi e merge
 
-P0. [Design](../../RESEARCH_DESIGN.md) (global index at Phase 3 root); method in [METHODOLOGY.md](METHODOLOGY.md), findings in [RESULTS.md](RESULTS.md). Implementation pending; no results yet.
+**Owner:** Joint review / Stefano · **Priority:** P0 · **Status:** PLANNED.
+
+[Research design](../RESEARCH_DESIGN.md) · [Output contract](../OUTPUT_CONTRACT.md) · [Method](METHODOLOGY.md) · [Results](RESULTS.md).
+
+Start only after both workstreams have reviewed results.
