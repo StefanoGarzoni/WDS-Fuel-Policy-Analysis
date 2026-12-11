@@ -1,6 +1,6 @@
 # Implementation roadmap
 
-**OPT01 documentation delivered; OPT02/03 candidate schema and quarter pilot committed. OPT04 owner execution pending.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
+**2026-12-10: OPT01–OPT05 delivered/owner executed; OPT06A MIMIT and OPT06B R3 C4/C5 SQL candidate PASS, evidence reviewed. OPT07A candidate implemented, runtime pending.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
 
 | Gate | Deliverable / acceptance |
 | --- | --- |
@@ -40,3 +40,5 @@ Read-only audit on 2026-12-09: 933 unexpired Actions artifacts, 7,020,154,404 by
 2026-12-10 OPT06B R1 evidence independently reviewed (ZIP CRC/SHA and nested OPT06A/global evidence PASS). All 14 migrations and 30 statistical scopes PASS, 47,522,741 numeric and 27,360,381 missing positions; elapsed 1952.472 s. R1 stops in document scoped staging due to ODBC array binding truncation (1422 bytes vs 510-byte buffer). R2 reuses exact staged assets and SQL statistical receipts, replaces variable-width ODBC array transport for documents/oil and MASE with bounded JSON row batches, preserves exact comparisons and repeat-zero checks. Offline helper fixtures PASS; real SQL long-Unicode/NULL/decimal roundtrip gate required before proceeding. No reset or rerun of MIMIT or accepted scopes. C4 docs/oil, MASE and C5 remain open.
 
 2026-12-10 OPT06B R2 owner log: JSON SQL fixture PASS, 30 scopes reused, documents/oil repeat-zero PASS, MASE exact readback/repeat-zero/rollback PASS. C5 generation stops on missing tracked EU XHTML, before C5 SQL. R3 C5-only continuation reconstructs the exact 307 referenced originals from frozen Git and SHA checks, generates all six pinned SQL loaders before writing, verifies 46 prior live receipts and C4/MIMIT census, then completes C5. R2 ZIP hash reported; actual byte review deferred to local R3 gate. No C4 reload or schema changes.
+
+2026-12-10 OPT06B R3 independently reviewed: exact ZIP SHA/recursive CRC, prior R2 report identity, six C5 loaders, 141 checks PASS, repeat PASS. R3 empty physical census is invalid; the likely padded CHAR(2) enumeration defect is addressed by [OPT07A](analytical/OPT07_ACCEPTANCE.md). No repeated imports; OPT07A live census/source and partition reconciliation pending. OPT07B semantic mapping and cross-source acceptance, OPT08 delivery and OPT09 independent restore remain open.

@@ -1,6 +1,6 @@
 # Phase 2.5 — Database Engineering & Optimization
 
-**Status: design initiated 2026-12-09; OPT02/03 candidate artifacts implemented; owner benchmark and integrated build pending.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase delivers two independently reproducible SQL Server database profiles from the same frozen inputs. It does not collect new sources or produce Phase 3 scientific findings.
+**Status 2026-12-10: Analytical OPT06B R3 SQL candidate populated; evidence reviewed; OPT07A read-only census candidate implemented, runtime pending. Final acceptance and delivery remain open; Full not certified.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase delivers two independently reproducible SQL Server database profiles from the same frozen inputs. It does not collect new sources or produce Phase 3 scientific findings.
 
 ## Motivation
 
@@ -53,3 +53,5 @@ See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent
 **OPT05 owner terminal PASS:** 47/47 historical quarters, 19,592,220 source-label aggregate rows. OPT06A coordinated restore and MIMIT SQL bulk load candidate implemented; owner SQL runtime pending. Analytical remains unpublished until remaining C4/C5 and final acceptance.
 
 **OPT06A owner terminal PASS:** analytical SQL database restored and 182/182 MIMIT partitions loaded; 19,592,220 aggregate groups. OPT06B coordinated loader candidate published; no final certification yet.
+
+**OPT06B R3:** C4/C5 candidate passed; independently reviewed evidence including nested archive checks. Global physical census in R3 invalid (empty table enumeration); [OPT07](analytical/OPT07_ACCEPTANCE.md) corrects the census without reloading data. Semantic mapping, query acceptance, final backup and restore remain open.

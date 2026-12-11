@@ -1,0 +1,65 @@
+{
+  "status": "PASS_OPT06B_R3_EVIDENCE_C4_C5_NOT_FINAL",
+  "r3_sha256": "830d238e59e3c373e1dad850bb54477ac10a48bb640f30c3761f60826be43691",
+  "bytes": 253800,
+  "seconds": 526.48,
+  "nested": {
+    "r2_sha256": "1b3c0cf83d75f3a9564ff17af148bbb14e6ef91d20a530a750d1e63e3e3cc0e6",
+    "r1_sha256": "3bc7b2ae083de10d97ff1eb9a82feffe67be3e665911c08860323664a28d391f",
+    "opt06a_sha256": "c7fe702d65339b39b253fab2062183840ef6881f44a2d41e3b6102ba7a67d0dc",
+    "opt05_sha256": "b7b8acb588454595e5b8a2c7152f9cd9fe741c4b4ca0ddf7533fefbd8f46955c",
+    "all_crc_pass": true,
+    "prior_report_matches": true
+  },
+  "reported_sql": {
+    "prior_receipts": 46,
+    "c5_loaders": 6,
+    "c5_checks": 141,
+    "c5_repeat_pass": true,
+    "eu_originals": 307,
+    "hicp_series": 182712,
+    "hicp_numeric": 40810752,
+    "hicp_missing": 25432592,
+    "native_scopes": 25,
+    "native_numeric": 6711989,
+    "native_missing": 1927789,
+    "document_cells": 88604,
+    "oil_revisions": 151522,
+    "mase_facts": 983925,
+    "mase_evidence": 1074148,
+    "mase_repeat_zero": true,
+    "mase_rollback_pass": true,
+    "mimit_groups": {
+      "daily": 12750038,
+      "weekly": 6418780,
+      "monthly": 423402
+    }
+  },
+  "mapping_inventory": {
+    "observations_each": 385935154,
+    "province_keys": 1333,
+    "brand_labels": 354,
+    "fuel_keys": 69,
+    "province_states": {
+      "MATCHED": 385060168,
+      "UNMATCHED": 865012,
+      "MISSING": 9974
+    },
+    "fuel_families": {
+      "petrol": 143970453,
+      "diesel": 143570642,
+      "unclassified": 98394059
+    }
+  },
+  "defect": {
+    "reported_physical_census": {
+      "tables": 0,
+      "rows": 0
+    },
+    "likely_cause": "Python equality against padded sys.objects.type CHAR(2)",
+    "disposition": "OPT07A direct sys.tables census with nonempty guard; live test pending"
+  },
+  "final_db_ready": false,
+  "full_certified": false,
+  "raw_zip_archived_in_repo": false
+}

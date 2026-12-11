@@ -28,7 +28,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 ## Phase 2.5 — Database Engineering & Optimization (2026-12-09)
 
-Implementation candidates committed; fixed PC only: [two database profiles](02.5-database-engineering/README.md), Analytical (default) and Full (optional). The source scope, certificates and prior build evidence remain intact. No completed optimized build or restore is claimed. [Literature replication matrix](02-literature-review/SYNTHESIS.md#handoff-to-phase-03) identifies analyses needing station-level history.
+OPT06B R3 C4/C5 SQL candidate PASS (owner evidence ZIP independently reviewed); OPT07A live census candidate implemented, runtime pending. Fixed PC only: [two database profiles](02.5-database-engineering/README.md), Analytical (default) and Full (optional). The source scope, certificates and prior build evidence remain intact. The analytical candidate is populated; global semantic acceptance, final backup and independent restore remain open. No completed delivery or Full certification is claimed. [Literature replication matrix](02-literature-review/SYNTHESIS.md#handoff-to-phase-03) identifies analyses needing station-level history.
 
 ## Repository map
 
@@ -65,3 +65,5 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 [Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
 
 **Artifact preservation:** the private GitHub repository is the authoritative project archive. All research inputs, outputs, code and evidence must be retrievable from dataset paths or immutable GitHub Release assets indexed there. Local copies are caches/backups; source rights exceptions must be explicit. [Phase storage contract](01-data-collection/README.md#large-immutable-source-archives).
+
+[OPT07 integrated acceptance](02.5-database-engineering/analytical/OPT07_ACCEPTANCE.md) · [R3 evidence review](02.5-database-engineering/analytical/evidence/opt06b_r3_review_20261210.json).

@@ -30,3 +30,7 @@ Keys include source/mapping version identity as needed to prevent combining inco
 ## HICP physical representation (083 candidate)
 
 Analytical uses `hicp_packed_scope` 1:N `hicp_packed_original`, `hicp_packed_axis`, `hicp_packed_series`. Series are lossless compressed JSON runs with original flags and exact decimal projection strings. The filtered `fn_hicp_packed_positions` expands by scope and geography. Original Phase 1 080 remains Full's canonical representation; do not activate unpopulated FULL scopes. Final ER and actual SQL equivalence pending.
+
+## Current implementation status (2026-12-10)
+
+OPT06A/OPT06B R3 candidate SQL loads completed. The table names in this diagram are conceptual until checked against the actual OPT07A schema snapshot; do not treat it as the final physical ER. OPT07A corrects an empty R3 census and exports exact tables/columns/keys. OPT07B supplies reviewed historical territory and mapping semantics. [Acceptance](OPT07_ACCEPTANCE.md).
