@@ -1,7 +1,7 @@
 {
   "ablation_rows": 46,
   "importance_rows": 52,
-  "shap": "NOT_RUN: shap not installed (optional)",
+  "shap": "RUN: PermutationExplainer, selected HGB, shap 0.51.0",
   "test_used_for_decisions": false,
   "protocol": "groups and configs fixed from A06.1 selection before ablation"
 }

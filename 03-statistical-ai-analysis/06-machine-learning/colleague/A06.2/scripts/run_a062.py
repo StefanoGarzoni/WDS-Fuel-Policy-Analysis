@@ -1,4 +1,4 @@
-"""A06.2 ablation by feature groups (predeclared), block permutation importance, standardized Ridge coefficients, partial dependence (HGB). No SHAP (not installed)."""
+"""A06.2 ablation by feature groups (predeclared), block permutation importance, standardized Ridge coefficients, partial dependence (HGB). SHAP (PermutationExplainer, selected HGB, test rows, descriptive)."""
 import os, sys, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "A06.1", "scripts"))
 from data_inputs import *
@@ -9,7 +9,7 @@ A61 = os.path.abspath(os.path.join(TASK, "..", "A06.1"))
 cfg = pd.read_csv(os.path.join(A61, "outputs", "model_configs.csv")); cfg = cfg[cfg.selected]
 import ast
 rng_seed = SEED
-ABL, IMP, COEF, PD = [], [], [], []
+ABL, IMP, COEF, PD, SH = [], [], [], [], []
 ds_all = datasets()
 for label, (d, groups) in ds_all.items():
     d = d[d.month <= TEST_HI].copy(); gnames = list(groups); allc = sum(groups.values(), [])
@@ -55,10 +55,16 @@ for label, (d, groups) in ds_all.items():
         X = tv[allc].sample(min(len(tv), 1000), random_state=SEED)
         pdp = partial_dependence(m, X, [f], grid_resolution=15, kind="average")
         for gv, av in zip(pdp["grid_values"][0], pdp["average"][0]): PD.append(dict(dataset=label, model="hgb", feature=f, group=imp_d.index[0], grid_value=float(gv), partial_dependence=float(av), n_background=len(X), note="association, not causal; sample = training rows"))
-abl = pd.DataFrame(ABL); imp = pd.DataFrame(IMP); coef = pd.DataFrame(COEF); pdf = pd.DataFrame(PD)
+    # ---- SHAP on the selected HGB (fit <=2023): background = <=100 training rows, explained rows = test 2024-2025; descriptive, not used for any decision
+    import shap
+    bg = tv[allc].sample(min(len(tv), 100), random_state=SEED); xt = te[allc]
+    ex = shap.PermutationExplainer(lambda z: m.predict(pd.DataFrame(z, columns=allc)), bg, seed=SEED); sv = ex(xt, max_evals=4 * len(allc) + 1, silent=True).values
+    gof = {c: g for g, cs in groups.items() for c in cs}
+    for c, a in zip(allc, np.abs(sv).mean(axis=0)): SH.append(dict(dataset=label, model='hgb', feature=c, group=gof[c], mean_abs_shap=float(a), n_explained=len(xt), n_background=len(bg), note='descriptive on test rows; association, not causal'))
+abl = pd.DataFrame(ABL); imp = pd.DataFrame(IMP); coef = pd.DataFrame(COEF); pdf = pd.DataFrame(PD); shp = pd.DataFrame(SH)
 write_csv(abl, TASK, "ablation.csv")
 fi = imp.groupby(["dataset", "model", "group"]).agg(importance_mean=("importance_mae_increase_mean", "mean"), importance_sd_between_folds=("importance_mae_increase_mean", "std"), mean_sd_over_repeats=("importance_sd_over_repeats", "mean"), n_folds=("fold", "nunique")).reset_index()
-write_csv(fi, TASK, "feature_importance.csv")
+write_csv(fi, TASK, "feature_importance.csv"); write_csv(shp, TASK, "shap_importance.csv")
 interp = pd.concat([coef.assign(kind="ridge_standardized_coefficient", model="ridge").rename(columns={"standardized_coefficient": "value"}), pdf.assign(kind="hgb_partial_dependence").rename(columns={"partial_dependence": "value"})], ignore_index=True)
 write_csv(interp, TASK, "interpretation.csv")
 # ---- figures
@@ -86,7 +92,7 @@ if len(pdf):
     for ax, (ds_, f) in zip(axs, keys):
         g = pdf[(pdf.dataset == ds_) & (pdf.feature == f)]; ax.plot(g.grid_value, g.partial_dependence, "o-", color="#f58518"); ax.set_title(f"{ds_}\n{f}", fontsize=7); ax.set_ylabel("partial dependence")
     save_fig(fig, TASK, "A06.2_fig04_partial_dependence", pdf, "WDS panels", "HistGB fitted on <=2023, training-row background (<= 1000 rows); not causal.")
-write_json({"ablation_rows": len(abl), "importance_rows": len(imp), "shap": "NOT_RUN: shap not installed (optional)", "test_used_for_decisions": False, "protocol": "groups and configs fixed from A06.1 selection before ablation"}, os.path.join(TASK, "outputs", "qa.json"))
+write_json({"ablation_rows": len(abl), "importance_rows": len(imp), "shap": "RUN: PermutationExplainer, selected HGB, shap " + __import__("shap").__version__, "test_used_for_decisions": False, "protocol": "groups and configs fixed from A06.1 selection before ablation"}, os.path.join(TASK, "outputs", "qa.json"))
 run_manifest(TASK, "A06.2", [os.path.join(A61, "outputs", "model_configs.csv")], "2020-2025 (train/val <=2023, test 2024-2025)", "cumulative group ablation, drop-one, block permutation", len(abl), len(imp), t0)
 pd.set_option("display.width", 250, "display.max_colwidth", 50)
 print(abl[abl.feature_set.str.startswith("cum_")][["dataset", "model", "feature_set", "val_mae", "test_mae", "delta_val_mae_vs_ref", "delta_test_mae_vs_ref"]].round(3).to_string()); print(fi.round(3).to_string())

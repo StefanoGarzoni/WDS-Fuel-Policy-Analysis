@@ -18,7 +18,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 | A05.5 cost per 100 km | RUN_PASS | RUN_PASS (2026-S1 + public tariffs to Oct 2026; 2026-S2 has no electricity value) |
 | A05.6 regional (P1) | PLANNED (not run: time; ACI/Motus/NUTS2 crosswalk not started; no files created) | PLANNED (not run: time) |
 | A06.1 baseline vs Ridge vs HistGB | RUN_PASS (re-run with Oil Bulletin features for all four countries; frozen test 2024-2025 scored once) | RUN_PASS (separate evaluation of frozen models) |
-| A06.2 ablation/interpretation | PARTIAL (ablation, permutation importance, Ridge coefficients, PD run on the re-run features; SHAP not run: package not installed) | PLANNED (not run: no 2026 interpretation re-run) |
+| A06.2 ablation/interpretation | RUN_PASS (ablation, permutation importance, Ridge coefficients, PD and SHAP run on the re-run features) | PLANNED (not run: no 2026 interpretation re-run) |
 | mobility_region_annual (P1 panel) | PLANNED (not run: time; no file created) | - |
 
 ## 2. Main numeric findings (see each RESULTS.md)
@@ -52,12 +52,12 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 - Ecobonus booking opening/exhaustion dates are not verified in the DB (missing, not imputed); the 2019 event was dropped (only two pre-months); events overlap other determinants.
 - EAFO stock declines in the source (ITA 2022Q1, ESP three, DEU 2024Q3) are kept and flagged.
 - ML: two validation folds, 59 training rows per fuel; observed-lag protocol, not a forecast.
-- Time budget: A04.3, A05.6 and the regional panel are PLANNED (not run: time); SHAP not run (package not installed).
+- Time budget: A04.3, A05.6 and the regional panel are PLANNED (not run: time); SHAP now run (shap 0.51.0 installed afterwards).
 
 ## 5b. Deviations
 - An earlier delivery wrongly stated that the DB has no harmonised DE/FR/ES fuel prices; corrected: A05.2 (main and 2026) and A06 (BEV features) were re-run with the Oil Bulletin series. A04.2 uses Italian MASE/MIMIT prices (demand is Italy only) and is unchanged.
 - Figures regenerated at 250 dpi + SVG per the output contract.
-- A06.2 lacks a 2026 extension; SHAP not installed.
+- A06.2 lacks a 2026 extension; SHAP is done for the main period only.
 
 ## 6. Reproduction
 Python venv `%LOCALAPPDATA%\WDS-phase3\venv` (3.11; `colleague-common/requirements-lock.txt`). Modelling reads Parquet only; extraction scripts need the read-only DB login (password in the Windows Credential Manager, never in the repo; env `WDS_SQL_SERVER`, `WDS_SQL_DATABASE`, `WDS_SQL_USER=wds_research_reader`).

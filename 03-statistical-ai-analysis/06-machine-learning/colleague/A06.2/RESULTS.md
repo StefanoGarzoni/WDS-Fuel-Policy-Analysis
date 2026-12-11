@@ -21,7 +21,7 @@ METHODOLOGY.md.
 Short-run changes in BEV share are mostly explained by their own dynamics and seasonality; monthly electricity cost, charging stock, fuel prices and statutory amounts add no stable out-of-sample information in this sample.
 
 ## 6. Robustness and limits
-Two validation folds; permutation importance with correlated, mostly missing features; HGB ablation differences are within the noise of small training sets (47-59 rows for demand); test numbers are descriptive and not used to choose anything; SHAP not run.
+Two validation folds; permutation importance with correlated, mostly missing features; HGB ablation differences are within the noise of small training sets (47-59 rows for demand); test numbers are descriptive and not used to choose anything; SHAP (permutation explainer) is computed on few test rows (24 per demand series, 96 for the BEV panel) and is descriptive only; its ranking was not compared formally with permutation importance.
 
 ## 7. Literature
 No ML benchmark in the study records; see A06.1.

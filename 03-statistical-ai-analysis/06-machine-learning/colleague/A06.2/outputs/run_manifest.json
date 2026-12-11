@@ -1,6 +1,6 @@
 {
   "analysis_id": "A06.2",
-  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "code_commit": "58349f6aa37977519fee731491403b79ce1ad09d",
   "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
   "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
   "inputs": {
@@ -21,12 +21,13 @@
     "pyarrow": "26.0.1",
     "matplotlib": "3.11.2"
   },
-  "runtime_seconds": 16.28,
+  "runtime_seconds": 18.63,
   "output_sha256": {
     "ablation.csv": "e8fd56de924b1c7bf090309dd113c26277bf7e655fa7db73c4835ada23946be7",
     "feature_importance.csv": "aba8341234a6ca88d76c5a48c4fa96be1f541ea8ea16c22c6246411ccac758fa",
     "interpretation.csv": "12e0973bacde70a36529c031c569130e23fc7d7bf0d23186c106eac5e762117e",
-    "qa.json": "0df4e363b151932dba21ce6bea7902b34739a040f384dee8b01fc72f6e56fef3",
+    "qa.json": "22916d024b09e29ad3104748d8796ef5ba95b7d3a573303647bda4925589f5b2",
+    "shap_importance.csv": "aa1ade0b7ba0b718246119184ab1339d12e02ddbf920b7bd2970a20b71f9d0f4",
     "chart_data/A06.2_fig01_ablation.csv": "35e1306053c70d6d2234cd4ee35b3f59c76410d279fb471f6a81fe672e2fa8ed",
     "chart_data/A06.2_fig02_permutation_importance.csv": "aba8341234a6ca88d76c5a48c4fa96be1f541ea8ea16c22c6246411ccac758fa",
     "chart_data/A06.2_fig03_ridge_coefficients.csv": "61e5647c3c375b9383f8fb3c076fdd5af2035cd4eca94ee85c6f7ceb2632ef86",
