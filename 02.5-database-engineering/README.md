@@ -1,6 +1,6 @@
 # Phase 2.5 — Database Engineering & Optimization
 
-**Status 2026-12-10: Analytical OPT06B R3 SQL candidate populated; evidence reviewed; OPT07A read-only census candidate implemented, runtime pending. Final acceptance and delivery remain open; Full not certified.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase delivers two independently reproducible SQL Server database profiles from the same frozen inputs. It does not collect new sources or produce Phase 3 scientific findings.
+**Status 2026-12-11: Analytical OPT09 restore PASS; final reader test and Release promotion pending. Full not certified.** Phase 1 source handoff is complete in certified scope; Phase 2 literature review is complete. This phase defines two SQL Server database profiles from the same frozen inputs; Analytical has passed independent database restore, Full remains incomplete. It does not collect new sources or produce Phase 3 scientific findings.
 
 ## Motivation
 
@@ -13,7 +13,7 @@ The 47 MIMIT quarter pairs contain 385,935,154 certified price facts and 94,609,
 | [Analytical](analytical/README.md) (default) | Phase 3–6 aggregate research and ordinary use | Province-day without brand, province-week with brand, province-month without brand; QA and lineage; current daily feed retained | Same certified scope; lossless packed HICP, full ACI |
 | [Full](full/README.md) | Station-level studies, granular replication and unrestricted historical queries | All certified historical price and registry facts plus the Analytical outputs | Same certified scope; original 080 HICP, full ACI |
 
-The Full profile is a semantic superset of Analytical. Both are independently usable and have separate database identities, manifests, build/restore evidence and backups. No silent empty-table interpretation in Analytical: a profile capability manifest and documentation identify unavailable historical-grain queries; compatibility views must reject or clearly expose unavailable scope, not suggest historical completeness.
+The Full profile is a semantic superset of Analytical. They require separate database identities, manifests, build/restore evidence and backups; only Analytical has passed restore. No silent empty-table interpretation in Analytical: a profile capability manifest and documentation identify unavailable historical-grain queries; compatibility views must reject or clearly expose unavailable scope, not suggest historical completeness.
 
 ## Shared documents
 
@@ -25,20 +25,9 @@ The Full profile is a semantic superset of Analytical. Both are independently us
 - [Analytical ER](analytical/ER.md) / [Full ER](full/ER.md)
 - [Literature replication matrix](../02-literature-review/SYNTHESIS.md#handoff-to-phase-03)
 
-## Planned entry point
+## Working entry point — Analytical
 
-From repository root after following manual prerequisites:
-
-```bash
-python setup_database.py
-python setup_database.py --mode analytical --rebuild
-python setup_database.py --mode full
-python setup_database.py --mode full --rebuild
-python setup_database.py --mode analytical --verify
-python setup_database.py --mode full --verify
-```
-
-These are the interface contract, **not executable commands yet**. Default mode is Analytical; default operation is verified backup download and restore. Rebuild uses certified source inputs (D19 structured route for OPEC rights exception), verify is read-only. No automatic system dependency installation. A single entry point delegates to separate profile-specific Python modules.
+Follow [setup guide](SETUP_DATABASE.md), then run `python setup_database.py --mode analytical --work-dir <local-directory>`. `--verify` revalidates the restored database. Same-instance separate-database restore is tested; fresh container route is not yet tested. Full and `--rebuild` fail closed. No auto-install.
 
 ## Storage and provenance
 
@@ -64,3 +53,5 @@ See [first executable pilot contract](analytical/PILOT_2019Q1.md). No persistent
 
 
 **2026-12-11 OPT08A R2 PASS:** verified evidence and manifest; 5,335,990,272-byte backup, ten chunks, 138.315 seconds, 107 tables / 43,069,215 rows. Root setup and private prerelease upload/independent restore candidates implemented, runtime pending. See [delivery gate](analytical/OPT08B_DELIVERY.md). Full/rebuild remain uncertified; final release not yet promoted.
+
+**Current acceptance supersedes historical checkpoints above:** [OPT09 PASS](analytical/OPT09_RESTORE.md). Do not interpret earlier candidate statuses as current. Final administrative closure pending.

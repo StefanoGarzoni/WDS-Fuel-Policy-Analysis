@@ -28,6 +28,8 @@ TARGET="472b4a26439a408014765ced8b08c57f0967c41e"
 MANIFEST_SHA="46d3019ab7a13b2d881f87e82980047d86bfa2dac5bc04fd2d11c61ecc396c51"
 E08_SHA="a42a6f1e19212262d7831bd7969cbc609346c56eb4f5f85ed6e11d86d592eb65"
 BACKUP_SHA="c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1"
+RESTORE_EVIDENCE={"name":"OPT09_EVIDENCE.zip","bytes":498481,"sha256":"a6d472f39b08a8c392745991adfcd11830a301c22024cef28f0640441dc881ae"}
+IMAGE_REGISTRY="mcr.microsoft.com/mssql/server@sha256:4525e3efac9f3e241cb003bb2ff2a82818b502f37e12049d788b1a9fa7e13b7f"
 IMAGE="sha256:548ecf4a83632020d95dfc744bac431f91e31458c2a785b61275941abae7c2bf"
 GIB=1024**3
 BLOCK=8*1024**2
@@ -67,13 +69,17 @@ def release(m,allow_missing=False):
     ref=api("repos/"+REPO+"/git/ref/tags/"+TAG)["object"]
     req(ref["type"]=="commit" and ref["sha"]==TARGET,"Release tag target")
     expected={e["name"]:e for e in entries(m)}
+    required=set(expected)
+    expected[RESTORE_EVIDENCE["name"]]=RESTORE_EVIDENCE
     assets={e["name"]:e for e in v["assets"]}
     req(len(assets)==len(v["assets"]) and set(assets)<=set(expected),"Unexpected Release assets")
     for name,e in assets.items():
         pin=expected[name]
         req(e["state"]=="uploaded" and e["size"]==pin["bytes"],"Release asset size/state "+name)
         if e.get("digest"):req(e["digest"]=="sha256:"+pin["sha256"],"Release asset digest "+name)
-    if not allow_missing:req(set(assets)==set(expected),"Incomplete Release")
+    if not allow_missing:
+        req(required<=set(assets),"Incomplete Release")
+        if not v["prerelease"]:req(RESTORE_EVIDENCE["name"] in assets,"Final Release lacks restore evidence")
     return v,assets
 
 def publish(package,evidence,out):

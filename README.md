@@ -24,11 +24,11 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 
 **42/42 active datasets have scoped S09 certification; GDELT is excluded (D13).** 13 fuel market, 8 policy, 10 electric mobility, 7 socioeconomic demand and 4 events/news. The final schema inventory has 81 numbered migrations and 95 physical table definitions. S09 does not imply full historical coverage or deployment of the single persistent database.
 
-[Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final source handoff acceptance PASS; see [closure record](01-data-collection/PHASE1_CLOSURE_20261209.md). The single physical database is a separate workstream and remains incomplete.
+[Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final source handoff acceptance PASS; see [closure record](01-data-collection/PHASE1_CLOSURE_20261209.md). The Analytical database is restored and validated; Full remains a separate incomplete workstream.
 
-## Phase 2.5 — Database Engineering & Optimization (2026-12-09)
+## Phase 2.5 — Database Engineering & Optimization (2026-12-11)
 
-OPT06B R3 C4/C5 SQL candidate PASS (owner evidence ZIP independently reviewed); OPT07A live census candidate implemented, runtime pending. Fixed PC only: [two database profiles](02.5-database-engineering/README.md), Analytical (default) and Full (optional). The source scope, certificates and prior build evidence remain intact. The analytical candidate is populated; global semantic acceptance, final backup and independent restore remain open. No completed delivery or Full certification is claimed. [Literature replication matrix](02-literature-review/SYNTHESIS.md#handoff-to-phase-03) identifies analyses needing station-level history.
+**Analytical profile OPT09 PASS:** 107 tables, 43,069,215 physical rows, 5.34 GB backup, independent clean-clone download and distinct database restore validated in 975.701 seconds on the fixed PC. [Setup](02.5-database-engineering/SETUP_DATABASE.md) · [Private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211) · [OPT09 acceptance](02.5-database-engineering/analytical/OPT09_RESTORE.md) · [Physical ER](02.5-database-engineering/analytical/ER.md). Analytical core ready for Phase 3; final reader smoke test/evidence upload/Release promotion pending. Full historical microdata and source rebuild not delivered. Fresh-container and cross-host restore not yet tested.
 
 ## Repository map
 
@@ -66,13 +66,3 @@ Directories for files, scripts and outputs are source-specific: only artifacts r
 
 **Artifact preservation:** the private GitHub repository is the authoritative project archive. All research inputs, outputs, code and evidence must be retrievable from dataset paths or immutable GitHub Release assets indexed there. Local copies are caches/backups; source rights exceptions must be explicit. [Phase storage contract](01-data-collection/README.md#large-immutable-source-archives).
 
-[OPT07 integrated acceptance](02.5-database-engineering/analytical/OPT07_ACCEPTANCE.md) · [R3 evidence review](02.5-database-engineering/analytical/evidence/opt06b_r3_review_20261210.json).
-
-
-**2026-12-11 OPT07A R2 PASS:** verified evidence archive, 107 tables, 43,069,215 physical rows, 70 views, 23 inline table-valued functions, 124 foreign keys; 52 OPT06B receipts and 182 MIMIT partitions reported PASS. OPT07B read-only core semantic/cross-source regression candidate implemented; runtime pending. See [current gate](02.5-database-engineering/analytical/OPT07B_SEMANTICS.md). Final delivery and Full certification remain open.
-
-
-**2026-12-11 OPT07B runtime PASS:** 42 dataset routes, exact live inventories, 564 national / 11,796 regional monthly groups, 287,541,095 comparable MIMIT observations, 336 unique smoke-panel rows over 84 months. Independent ZIP SHA/CRC and eight additive-statistic CSV reconciliation PASS. Core semantic gate accepted within documented limits; OPT08A backup candidate implemented, runtime pending. See [backup gate](02.5-database-engineering/analytical/OPT08A_BACKUP.md). Final release and independent restore remain open; Full not certified.
-
-
-**2026-12-11 OPT08A R2 PASS:** verified evidence and manifest; 5,335,990,272-byte backup, ten chunks, 138.315 seconds, 107 tables / 43,069,215 rows. Root setup and private prerelease upload/independent restore candidates implemented, runtime pending. See [delivery gate](02.5-database-engineering/analytical/OPT08B_DELIVERY.md). Full/rebuild remain uncertified; final release not yet promoted.

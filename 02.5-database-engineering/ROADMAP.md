@@ -1,6 +1,6 @@
 # Implementation roadmap
 
-**2026-12-10: OPT01–OPT05 delivered/owner executed; OPT06A MIMIT and OPT06B R3 C4/C5 SQL candidate PASS, evidence reviewed. OPT07A candidate implemented, runtime pending.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
+**2026-12-11: Analytical OPT01–OPT09 runtime gates PASS (same-instance independent database restore); final reader smoke test and Release promotion pending. Full incomplete.** Phase 1 source certification and previous SQL tests are reused, not relabeled as new profile certification.
 
 | Gate | Deliverable / acceptance |
 | --- | --- |
@@ -57,3 +57,5 @@ Read-only audit on 2026-12-09: 933 unexpired Actions artifacts, 7,020,154,404 by
 
 
 **2026-12-11 OPT08A R2 PASS:** verified evidence and manifest; 5,335,990,272-byte backup, ten chunks, 138.315 seconds, 107 tables / 43,069,215 rows. Root setup and private prerelease upload/independent restore candidates implemented, runtime pending. See [delivery gate](analytical/OPT08B_DELIVERY.md). Full/rebuild remain uncertified; final release not yet promoted.
+
+2026-12-11 OPT08B publication and OPT09 actual restore PASS: clean sparse clone, 15 original assets all independently downloaded by owner runner, 5,335,990,272 bytes, 975.701 s, same SQL instance/distinct database. Independent review confirms exact prior schema, source and physical census, three semantic CSV hashes, 15 remote asset metadata pins. [OPT09 acceptance](analytical/OPT09_RESTORE.md). Final reader smoke test + OPT09 ZIP archival + private Release promotion pending; Full/source rebuild and fresh-container test not certified. Deferred Actions artifact cleanup remains a separate TODO; no deletion performed.
