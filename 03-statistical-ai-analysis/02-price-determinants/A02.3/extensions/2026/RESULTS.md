@@ -4,4 +4,4 @@
 
 [A] 40 models/80 contrasts. Extended IT ADL petrol impact asymmetry monthly p=.0410, weekly p=.0234 (positive-minus-negative slopes +.302/+ .205); cumulative p=.454/.359. Diesel impact p=.100/.087; cumulative p=.557/.624. Exploratory nominal significance only: no multiplicity correction, not proof of structural break or causal asymmetry. ST004/ST032/ST001/ST033 context.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication completed in a5a6918.

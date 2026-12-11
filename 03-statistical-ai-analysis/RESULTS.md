@@ -18,8 +18,8 @@ A00 and A01.1–A01.5 reviewed from the actual P3-S01 R2 archive; artifacts publ
 | A03.2 | Stefano | REVIEWED (baseline) | [D] IT 2026 gross four-week gap change vs DE petrol −20.73/diesel −17.88; FR −16.13/−14.75; ES −1.56/−3.54 cent/L. | [Results](03-policy-and-events/A03.2/RESULTS.md) |
 | A03.3 | Stefano | REVIEWED (baseline) | [A] Six monthly models (91 same-month, 92 prior-month observations); all 18 event coefficients have p>0.05 (minimum p=.2006). Current Brent and lagged price change significant in all four fuel models. | [Results](03-policy-and-events/A03.3/RESULTS.md) |
 | A03.4 | Stefano | PLANNED | — | [Results](03-policy-and-events/A03.4/RESULTS.md) |
-| A06.3 | Stefano | PLANNED | — | [Results](06-machine-learning/market/A06.3/RESULTS.md) |
-| A06.4 | Stefano | PLANNED | — | [Results](06-machine-learning/market/A06.4/RESULTS.md) |
+| A06.3 | Stefano | IMPLEMENTED | — | [Results](06-machine-learning/market/A06.3/RESULTS.md) |
+| A06.4 | Stefano | IMPLEMENTED | — | [Results](06-machine-learning/market/A06.4/RESULTS.md) |
 | A04.1 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.1/RESULTS.md) |
 | A04.2 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.2/RESULTS.md) |
 | A04.3 | Colleague | PLANNED | — | [Results](04-fuel-demand/A04.3/RESULTS.md) |
@@ -61,3 +61,5 @@ P3-S02B R2: reader PASS, 1,088 national daily and 3,888 native province-month ro
 P3-S03 A03.1–3 baseline implemented; no new measured findings. A03.2 controls and subsidy price basis unresolved; A03.3 monthly feature associations precede event-level design. A02.4/A03.4 remain P1.
 
 P3-S03 baseline reviewed: 88 ZIP entries, 84 manifest artifacts, 23 figure triples, 7.734 s. 93 figure triples in total. R3 extension artifacts published in a5a6918; A03 artifacts pending checked import. Causal policy identification and daily geopolitical event designs remain unresolved.
+
+P3-S04 A06.3/A06.4 implemented; held-out benchmark and grouped interpretation pending runtime. No ML findings accepted yet.

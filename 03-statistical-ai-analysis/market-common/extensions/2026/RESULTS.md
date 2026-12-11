@@ -4,4 +4,4 @@
 
 18,593,095 comparable and eligible observations, Jan–Sep 2026; 30,547 unresolved geography; exact monthly reconciliation by fuel/service reported PASS. 271 shared month-days, 36 common complete brand ISO weeks. Archive 167 files, nine manifests, 157 artifact hashes verified; no repeated daily/monthly SQL scans. Full independent Parquet decoding not available.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication completed in a5a6918.

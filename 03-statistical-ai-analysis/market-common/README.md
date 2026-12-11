@@ -19,3 +19,5 @@ P3-S02B R3 complete and reviewed. Import exact accepted artifact bytes with `arc
 P3-S03: `python run_policy_events.py --s01 <accepted S01 ZIP> --s02b <accepted R3 ZIP> --out <new external directory>`. No SQL or dependency changes. A03.1 daily Italian responses; A03.2 weekly pairwise European contrasts; A03.3 monthly event-feature associations. Baseline only; scientific interpretation after runtime.
 
 P3-S03 reviewed; import with `archive_s03.py --archive <S03 ZIP>`. No SQL required for ML on accepted panels.
+
+P3-S04 uses accepted S02B and S03 archives, requires `requirements-ml.txt` only, no SQL. `python run_price_ml.py --s02b <ZIP> --s03 <ZIP> --out <new external directory>`. Models selected via expanding yearly validation, test isolated; exact grouped Shapley, ablation, circular shifts. Runtime pending.

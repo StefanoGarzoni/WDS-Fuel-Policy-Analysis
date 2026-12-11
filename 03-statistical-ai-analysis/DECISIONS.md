@@ -31,3 +31,5 @@
 | P3-D27 | Compare published gross/net weekly prices with strict post Monday, overlap flags and pretrend slopes | Controls not certified untreated; no mechanical Spanish subsidy adjustment, no synthetic claim. |
 | P3-D28 | Sanctions/OPEC baseline monthly first-publication features, same/prior month, calendar HAC | Respect knowledge timing; no causal or daily event-level claim. |
 | P3-D29 | A03 baseline accepted only as descriptive/associative; preserve control overlap and null event effects | No causal identification or replication claim. |
+| P3-D30 | ML fixed chronological split, training/validation-only tuning, identical complete cases per series | Fair holdout comparison; explanatory nowcast not Phase 4 forecast. |
+| P3-D31 | Exact finite-background grouped Shapley + same-config ablation + circular group shifts | Interpret held-out model dependence; no individual conditional/causal attribution, no extra SHAP dependency. |

@@ -4,4 +4,4 @@
 
 [D] 271 common month-days: petrol self 1.746716→1.852981 EUR/L (+10.63 cent/L, +6.08%); diesel 1.659425→1.985753 (+32.63 cent/L, +19.67%). Observed-month comparison +10.56/+32.52 cent/L; conclusions robust to the missing-day restriction. Observation weighted, not volume weighted. ST004/ST038 context.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication completed in a5a6918.

@@ -4,4 +4,4 @@
 
 [A] IT monthly lag-zero Brent-EUR correlation rises petrol 0.6113→0.6555, diesel 0.5804→0.6300, n=84→94. Weekly core vs extended n=348→394 at lag zero, prior completed oil week. 516 correlations. ST004/ST038 context.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication completed in a5a6918.

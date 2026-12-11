@@ -4,4 +4,4 @@
 
 [D] Equal-month served premium falls from 14.08 to 13.67 cent/L petrol and 14.10 to 13.63 diesel. 96 native brand-year-fuel-mode rows, 48 matched keys, 36 complete common ISO weeks; conditional peer gaps not causal or market shares. ST023/ST043 context.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication completed in a5a6918.

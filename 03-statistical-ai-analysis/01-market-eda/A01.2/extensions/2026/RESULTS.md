@@ -4,4 +4,4 @@
 
 [D] All 20 regions show increases. Jan–Sep observed-month regional petrol increases range from Sardegna +8.92 to Campania +11.49 cent/L; diesel from Valle d’Aosta +29.70 to Puglia +33.57. 214 matched native province/fuel keys; historical boundaries not harmonized. Unknown geography separate. ST043 context, no station-level replication.
 
-[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication pending checked import.
+[QA](outputs/qa.json) · [Manifest](outputs/run_manifest.json) · [Outputs](outputs/) · [Figures](figures/). Exact artifact publication completed in a5a6918.
