@@ -17,3 +17,6 @@ No causal policy identification, long-run elasticity or prospective point-in-tim
 
 ## Merge protocol
 After S05 artifact publication, verify remote manifests and result links. Keep colleague paths untouched until colleague handoff; review their manifests, claims, timing, 2026 coverage and common keys. Centralize shared RESULTS/DECISIONS without overwriting either side. Select a concise figure set for report from existing PNG/SVG and chart CSV; no new model solely to increase count. A07 synthesis compares study designs/estimands and integrates demand/EV results after colleague review. No main merge yet.
+
+## Final mechanical gate
+All six accepted archives independently reconciled: 610 unique destination files, 28 manifests, 576 manifest artifacts and 125 PNG/SVG/chart-CSV triples. Run `market-common/verify_market_handoff.py --downloads <Downloads> --ref origin/phase3/market-policy` after the S05 import/commit/push/fetch. Requires clean checkout and exact local bytes and Git blob identities. No SQL or model rerun. A successful gate verifies artifact publication, not stronger scientific claims.

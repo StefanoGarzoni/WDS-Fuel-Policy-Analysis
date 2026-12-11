@@ -27,3 +27,5 @@ P3-S04 runtime/review PASS; import exact 64 artifacts with `archive_s04.py --arc
 P3-S05: `python run_market_extensions.py --s01 <ZIP> --s03 <ZIP> --s04 <ZIP> --restore-work <certified restore> --out <new external folder>`. Two offline policy sensitivities, then three targeted read-only extracts for refined quotes, OPEC decisions and certified press. Reuse ML dependencies and permanent reader; no SA or DB writes. Exact S04 artifact publication first. Runtime pending.
 
 P3-S05 runtime/review PASS; import exact 85 files with `archive_s05.py --archive <S05 ZIP>`. S04 published in b190603. Market scoped results 15/15 reviewed; see `MARKET_HANDOFF.md` for freeze/merge limits.
+
+Final mechanical gate: `verify_market_handoff.py --downloads <Downloads> --ref origin/phase3/market-policy` checks all six archives, local bytes and committed blob IDs. Run after S05 commit/push/fetch; no SQL or dependencies beyond Python standard library.
