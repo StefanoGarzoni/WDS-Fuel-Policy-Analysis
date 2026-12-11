@@ -1,0 +1,93 @@
+{
+  "commit": "b190603ff4e494dee8aa9c911fd44ca85944374c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s03_archive_sha256": "90bd04117e653da7188ac42d3996616ea01f0680554770749941d8eebaa4fd7e",
+  "s04_archive_sha256": "8af2584f206e2d5b3d0d657aafa381a647df657c3a7563b1d3667eded3086fdf",
+  "seed": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A03.4",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A03_4_macro_f1.png",
+      "bytes": 69248,
+      "sha256": "636438d3948346433d836760d609063279a00fdc9eabf50cc8b6e668638d309c"
+    },
+    {
+      "path": "figures/A03_4_macro_f1.svg",
+      "bytes": 29118,
+      "sha256": "001c2e6d85795d937e64e5dd1a76f3e24efa52182a5309852ed812fe71360080"
+    },
+    {
+      "path": "figures/A03_4_topics.png",
+      "bytes": 178051,
+      "sha256": "daff87013ea2c85baccf6b0ab561834eb5a51d02580bf5a838c406f83388b0f6"
+    },
+    {
+      "path": "figures/A03_4_topics.svg",
+      "bytes": 38291,
+      "sha256": "72cb38bf45dc09ce5ff00926f03050395a45f5b31752cac1516a0c15333d8359"
+    },
+    {
+      "path": "outputs/certified_item_index.csv",
+      "bytes": 905829,
+      "sha256": "d12d509ed72a20d067f76323111eb3e63ef54cfcff2d87d256e09b71c457ab07"
+    },
+    {
+      "path": "outputs/chart_data/A03_4_macro_f1.csv",
+      "bytes": 252,
+      "sha256": "fc2c3f24ca12a345397cecbbfb51907595e586fd2ac130c3e0dfaa3ceab4315f"
+    },
+    {
+      "path": "outputs/chart_data/A03_4_topics.csv",
+      "bytes": 3696,
+      "sha256": "6cf9ba71fad5c5ab69817dfe36bd6ea060f060ef3d437fd4c1cea05a380561a7"
+    },
+    {
+      "path": "outputs/classification_metrics.csv",
+      "bytes": 802,
+      "sha256": "37dc1a1a6884c1d79304b0e6344eca20be5f5f2745406e4ebe3aa69b5fc4bbbf"
+    },
+    {
+      "path": "outputs/confusion_matrix.csv",
+      "bytes": 718,
+      "sha256": "af1fa11236bf34aa3749c88d48e45a1af76f94193e4ae7870f208dacb7c2e9c5"
+    },
+    {
+      "path": "outputs/monthly_topic_counts.csv",
+      "bytes": 4431,
+      "sha256": "1cc6074c73e1c3460163f49c6270d75a65929a04c5324c74fcef671e940ae66b"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 342,
+      "sha256": "c68af44117fc74ad4fe917a00bd65ce81d3f555f4e937c2b42f745703751d3e5"
+    },
+    {
+      "path": "outputs/review_sample.csv",
+      "bytes": 16214,
+      "sha256": "900b8b7af20416da81c1677584a0718618753e5913ca3f1dace5b84e1c693e03"
+    },
+    {
+      "path": "outputs/test_predictions.csv",
+      "bytes": 1039824,
+      "sha256": "065d63a5dda5d5332b192d0427f63f919212f74cda8fd493c629214fe4333d1d"
+    },
+    {
+      "path": "queries/press_certified.sql",
+      "bytes": 540,
+      "sha256": "205d80437ccd34df8db3b3d504d4d3676092bb13b0bc042317c83ffeb756ad25"
+    }
+  ]
+}

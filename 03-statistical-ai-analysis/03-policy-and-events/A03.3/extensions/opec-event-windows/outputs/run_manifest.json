@@ -1,0 +1,73 @@
+{
+  "commit": "b190603ff4e494dee8aa9c911fd44ca85944374c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s03_archive_sha256": "90bd04117e653da7188ac42d3996616ea01f0680554770749941d8eebaa4fd7e",
+  "s04_archive_sha256": "8af2584f206e2d5b3d0d657aafa381a647df657c3a7563b1d3667eded3086fdf",
+  "seed": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A03.3",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A03_3_opec_isolated.png",
+      "bytes": 116398,
+      "sha256": "0ce39801a01d2d8a8727b655e77300e2c570366286154cf07977ef997ff27b64"
+    },
+    {
+      "path": "figures/A03_3_opec_isolated.svg",
+      "bytes": 31113,
+      "sha256": "a9182a87a70080b66942c01a004ad9fe56905d6db2b006260e39af5aa298ca2d"
+    },
+    {
+      "path": "outputs/all_event_windows.csv",
+      "bytes": 62628,
+      "sha256": "09a7e1d01ce8fb2080dcd986fd7c118b83a8e7a2e090e2297b4491ee2f150fc0"
+    },
+    {
+      "path": "outputs/certified_first_decisions.parquet",
+      "bytes": 15513,
+      "sha256": "a0811784265a9463c9b953cbc5b0da4c9fd9664995884c3a0f95918a0257bae1"
+    },
+    {
+      "path": "outputs/certified_first_decisions_qa.json",
+      "bytes": 441,
+      "sha256": "9d5f0d8146c471daa77dbb8c2131f1d30ec14e01c4622cdecd71a6ac7afce96c"
+    },
+    {
+      "path": "outputs/chart_data/A03_3_opec_isolated.csv",
+      "bytes": 1590,
+      "sha256": "9e98977c5a03c10a1f718338e134b4b07d663d1ffe43a0158a9faba752aa9ada"
+    },
+    {
+      "path": "outputs/event_anchor_registry.csv",
+      "bytes": 4158,
+      "sha256": "afe3be1c4115dc249b77f3a2d78956267f59b7882405fff989e682052b73f6f2"
+    },
+    {
+      "path": "outputs/isolated_directional_returns.csv",
+      "bytes": 1177,
+      "sha256": "c7464b2f2a556ffd94dc366642babfddb4a5fcd16226d1928c3ab70a3c5daee7"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 250,
+      "sha256": "31cc7da2876f84dfd9a0ed24cb44411005a0ec6380425828d7b5d8d1357e322f"
+    },
+    {
+      "path": "queries/certified_first_decisions.sql",
+      "bytes": 528,
+      "sha256": "fbc1fac92884c7b77718b52ad1f4a23d7a68716caf47d4d4349d02d572b23fc9"
+    }
+  ]
+}
