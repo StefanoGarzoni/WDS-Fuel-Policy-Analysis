@@ -29,4 +29,4 @@ with pyodbc.connect(cs, autocommit=True) as conn:
         print(tuple(row))
 ```
 
-For Pandas/Jupyter install separately in a research virtual environment; use parameterized SQL and bounded result sets. Prefer database-side filtering/aggregation; don't load 43 million rows into RAM. Exact moments and source vintage/units must be respected. Python GUI access test pending; no full rebuild or Full profile claimed.
+For Pandas/Jupyter install separately in a research virtual environment; use parameterized SQL and bounded result sets. Prefer database-side filtering/aggregation; don't load 43 million rows into RAM. Exact moments and source vintage/units must be respected. ODBC read-only runtime test PASS, including actual UPDATE denial, on the accepted restored database. The exact sample above and GUI interaction were not separately exercised. Temporary test login removed; configure a dedicated permanent reader. No full rebuild or Full profile claimed.

@@ -1,6 +1,6 @@
 # Phase 03 — Statistical & AI-Assisted Analysis
 
-**Status: planned.** This is the project's main original analytical contribution: investigate the integrated observations, test hypotheses and compare our results with the literature using transparent statistics and justified AI/ML techniques.
+**Status: ready to start (2026-12-11); scientific analyses not yet executed.** The default Analytical input has completed [final delivery acceptance](../02.5-database-engineering/analytical/DELIVERY_FINAL.md). This is the project's main original analytical contribution: investigate the integrated observations, test hypotheses and compare our results with the literature using transparent statistics and justified AI/ML techniques.
 
 ## What belongs in this phase
 
@@ -25,7 +25,7 @@ Keep association, identified policy effects and prediction distinct. Use chronol
 
 ## Connection to the rest of the repository
 
-Inputs: certified sources from [Phase 01](../01-data-collection/README.md), the [Phase 2.5 Analytical database](../02.5-database-engineering/analytical/README.md) by default (Full profile or certified targeted extracts when station-level detail is required), and published findings/methods/hypotheses from [Phase 02](../02-literature-review/README.md). Consult the [replication matrix](../02-literature-review/SYNTHESIS.md#handoff-to-phase-03) before choosing a profile; preserve actual study designs and identify unavailable external variables.
+Inputs: certified sources from [Phase 01](../01-data-collection/README.md), the [Phase 2.5 Analytical database](../02.5-database-engineering/analytical/README.md) by default (Full profile or certified targeted extracts when station-level detail is required), and published findings/methods/hypotheses from [Phase 02](../02-literature-review/README.md). Use the accepted existing restored database with a dedicated reader; engineering smoke CSVs are regression fixtures, not scientific results. Full is not certified; use a separately certified targeted extract for designs requiring unavailable microdata. Consult the [replication matrix](../02-literature-review/SYNTHESIS.md#handoff-to-phase-03) before choosing a profile; preserve actual study designs and identify unavailable external variables.
 
 Outputs: original results, reproducible notebooks/scripts, figures, statistical summaries, hypothesis-to-evidence map and benchmark comparisons for Phases 04–06.
 

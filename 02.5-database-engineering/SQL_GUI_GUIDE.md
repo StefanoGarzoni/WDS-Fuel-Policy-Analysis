@@ -26,4 +26,4 @@ WHERE fuel_family = 'petrol' AND price_unit = 'L'
 ORDER BY period_start, province_source;
 ```
 
-The sample is an individual source-label group, not a regional/national mean. Never sum across daily/weekly/monthly grains or combine unknown units. Use [scope](analytical/ANALYSIS_SCOPE.md). SQL GUI/runtime reader validation remains to be demonstrated at delivery.
+The sample is an individual source-label group, not a regional/national mean. Never sum across daily/weekly/monthly grains or combine unknown units. Use [scope](analytical/ANALYSIS_SCOPE.md). ODBC runtime reader validation PASS (2026-12-11): 423,402 monthly rows readable; actual UPDATE denied; temporary login removed. Actual SSMS interaction was not tested. Create the permanent reader as documented; do not reuse SA for ordinary analysis. See [final certificate](analytical/DELIVERY_FINAL.md).
