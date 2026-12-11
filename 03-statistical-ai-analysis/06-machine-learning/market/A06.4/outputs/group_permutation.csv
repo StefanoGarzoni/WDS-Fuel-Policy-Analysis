@@ -1,0 +1,161 @@
+source,frequency,country,fuel,series_id,model,n_test,n_train,full_mae_log_pp,feature_group,shift_rows,permuted_mae_log_pp,delta_mae_log_pp
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,oil_usd,1,7.748248705866244,1.8246997619324032
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,oil_usd,2,9.211169033670119,3.2876200897362784
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,oil_usd,5,8.21530671398752,2.291757770053679
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,oil_usd,11,9.90040952082814,3.976860576894299
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,oil_usd,16,7.868419667934432,1.944870724000591
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,fx,1,5.784783493687773,-0.13876545024606735
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,fx,2,5.748134488599218,-0.1754144553346224
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,fx,5,5.69624052257194,-0.22730842136190077
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,fx,11,5.643283353263414,-0.28026559067042633
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,fx,16,5.496087820435913,-0.42746112349792753
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,price_dynamics,1,6.836500088033567,0.9129511440997264
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,price_dynamics,2,6.576429331640589,0.6528803877067482
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,price_dynamics,5,7.066636197501341,1.1430872535675007
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,price_dynamics,11,6.547826445737774,0.6242775018039337
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,price_dynamics,16,5.220590479314813,-0.7029584646190274
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,prior_events,1,5.923548943933841,0.0
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,prior_events,2,5.923548943933841,0.0
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,prior_events,5,5.923548943933841,0.0
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,prior_events,11,5.923548943933841,0.0
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,22,71,5.923548943933841,prior_events,16,5.923548943933841,0.0
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,oil_usd,1,5.165738803462143,1.408240627459052
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,oil_usd,2,6.156391119193269,2.3988929431901775
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,oil_usd,5,5.797625127481151,2.04012695147806
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,oil_usd,11,7.309071863920455,3.5515736879173634
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,oil_usd,16,5.727444090639382,1.9699459146362912
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,fx,1,3.58276755890117,-0.1747306171019214
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,fx,2,3.3840301892889273,-0.3734679867141639
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,fx,5,3.3609373546978523,-0.39656082130523895
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,fx,11,3.2561686110184627,-0.5013295649846286
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,fx,16,3.6700029519157984,-0.08749522408729282
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,price_dynamics,1,3.415851646798613,-0.34164652920447836
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,price_dynamics,2,3.1524269595057435,-0.6050712164973477
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,price_dynamics,5,4.1959570174292935,0.4384588414262023
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,price_dynamics,11,3.579136159067537,-0.1783620169355542
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,price_dynamics,16,2.892596705512033,-0.8649014704910583
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,prior_events,1,3.757498176003091,0.0
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,prior_events,2,3.757498176003091,0.0
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,prior_events,5,3.757498176003091,0.0
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,prior_events,11,3.757498176003091,0.0
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,prior_events,16,3.757498176003091,0.0
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,oil_usd,1,3.4514466643566304,0.8658927516254913
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,oil_usd,2,3.5635375401882574,0.9779836274571183
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,oil_usd,24,3.4770512094070622,0.8914972966759231
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,oil_usd,49,3.670452638381825,1.0848987256506857
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,oil_usd,73,3.4997370058274107,0.9141830930962715
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,fx,1,2.614912108069273,0.029358195338133886
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,fx,2,2.563770030194075,-0.02178388253706398
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,fx,24,2.6076956127536963,0.02214170002255722
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,fx,49,2.594547911059964,0.008993998328824748
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,fx,73,2.575905666020952,-0.00964824671018727
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,price_dynamics,1,2.585553912731139,0.0
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,price_dynamics,2,2.559784236065749,-0.025769676665390318
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,price_dynamics,24,2.5453315361095146,-0.040222376621624534
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,price_dynamics,49,2.616063276188023,0.030509363456884042
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,98,288,2.585553912731139,price_dynamics,73,2.569390390597679,-0.016163522133460173
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,oil_usd,1,2.8394747515358922,1.0230684510053574
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,oil_usd,2,2.5386907257009845,0.7222844251704497
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,oil_usd,24,2.749019845365764,0.9326135448352293
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,oil_usd,49,2.79845615763899,0.9820498571084553
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,oil_usd,73,2.850219806362812,1.0338135058322773
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,fx,1,2.021983930505069,0.20557762997453422
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,fx,2,1.99675370716127,0.18034740663073512
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,fx,24,1.9165603162286537,0.10015401569811888
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,fx,49,1.903061611127879,0.08665531059734422
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,fx,73,1.9680802726358262,0.15167397210529132
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,price_dynamics,1,1.773358787062601,-0.043047513467933785
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,price_dynamics,2,1.7774730841019062,-0.03893321642862868
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,price_dynamics,24,1.7458286470032465,-0.0705776535272884
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,price_dynamics,49,1.7559362125660845,-0.060470087964450414
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,98,288,1.8164063005305349,price_dynamics,73,1.7572142182937869,-0.05919208223674799
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,oil_usd,1,1.4287006100928394,0.4158917910593334
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,oil_usd,2,1.768657817741652,0.755848998708146
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,oil_usd,24,1.6503249346388134,0.6375161156053073
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,oil_usd,49,1.8146284750488226,0.8018196560153166
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,oil_usd,73,1.7596474560429656,0.7468386370094595
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,fx,1,1.0615747923406365,0.048765973307130395
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,fx,2,1.1543764575601583,0.14156763852665222
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,fx,24,1.0814353879391263,0.06862656890562024
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,fx,49,1.1377102860611346,0.1249014670276285
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,fx,73,1.1265561561572954,0.11374733712378937
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,price_dynamics,1,1.4620251780035007,0.4492163589699947
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,price_dynamics,2,1.6298010366139746,0.6169922175804685
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,price_dynamics,24,1.836065216053349,0.823256397019843
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,price_dynamics,49,2.025890780555189,1.0130819615216828
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,98,288,1.012808819033506,price_dynamics,73,1.8018605414813678,0.7890517224478617
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,oil_usd,1,1.2686020127495363,0.4436244296863787
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,oil_usd,2,1.5423316038759496,0.717354020812792
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,oil_usd,24,1.4730103232541851,0.6480327401910275
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,oil_usd,49,1.6915213792558437,0.8665437961926861
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,oil_usd,73,1.6327324265036118,0.8077548434404542
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,fx,1,0.8785069959917312,0.053529412928573605
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,fx,2,0.9545094936599113,0.12953191059675373
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,fx,24,0.9058853955460491,0.08090781248289147
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,fx,49,0.9037243545675188,0.07874677150436116
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,fx,73,0.9419953631900969,0.11701778012693931
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,price_dynamics,1,0.9931698157793803,0.16819223271622274
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,price_dynamics,2,1.1212921836476157,0.29631460058445813
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,price_dynamics,24,1.0822274908129332,0.25724990774977563
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,price_dynamics,49,1.1779519731890251,0.3529743901258675
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,98,288,0.8249775830631576,price_dynamics,73,1.0995612629218339,0.27458367985867627
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,oil_usd,1,2.6788461879712573,0.2439113436400553
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,oil_usd,2,3.4187750496302827,0.9838402052990807
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,oil_usd,24,3.256783334878425,0.821848490547223
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,oil_usd,49,3.3471098245897486,0.9121749802585466
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,oil_usd,73,3.4291943401024962,0.9942594957712942
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,fx,1,2.4544882662515475,0.019553421920345482
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,fx,2,2.4465626575759343,0.011627813244732277
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,fx,24,2.447222194279942,0.012287349948739923
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,fx,49,2.4235403899227754,-0.011394454408426569
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,fx,73,2.4828583993681588,0.04792355503695678
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,price_dynamics,1,2.517570731054639,0.08263588672343714
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,price_dynamics,2,2.5519791971152834,0.11704435278408143
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,price_dynamics,24,2.4766950680491924,0.041760223717990375
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,price_dynamics,49,2.64232680200377,0.2073919576725678
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,98,288,2.434934844331202,price_dynamics,73,2.666133630932915,0.2311987866017131
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,oil_usd,1,2.1525917705804414,0.5137791483862852
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,oil_usd,2,2.629494098376503,0.990681476182347
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,oil_usd,24,2.4849444995772916,0.8461318773831354
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,oil_usd,49,2.578794450341408,0.9399818281472518
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,oil_usd,73,2.683796605873678,1.0449839836795218
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,fx,1,1.710424489022412,0.07161186682825593
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,fx,2,1.8512771353043502,0.2124645131101941
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,fx,24,1.7508224256833453,0.11200980348918921
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,fx,49,1.7278850387858373,0.08907241659168119
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,fx,73,1.7590064059182866,0.12019378372413048
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,price_dynamics,1,1.7399577073103176,0.10114508511616149
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,price_dynamics,2,1.6707270574078246,0.031914435213668435
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,price_dynamics,24,1.603861316904712,-0.03495130528944412
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,price_dynamics,49,1.6578598496375467,0.019047227443390602
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,98,288,1.6388126221941561,price_dynamics,73,1.6224062130109196,-0.016406409183236548
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,oil_usd,1,2.1099169046257016,0.17776285437158457
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,oil_usd,2,2.620847954406281,0.688693904152164
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,oil_usd,24,2.6138697491610263,0.6817156989069093
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,oil_usd,49,2.7311104116997758,0.7989563614456587
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,oil_usd,73,2.4680545562849048,0.5359005060307878
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,fx,1,1.8485489534284738,-0.08360509682564321
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,fx,2,1.9864114294791617,0.0542573792250447
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,fx,24,1.9882019686268366,0.05604791837271961
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,fx,49,1.9954400057355408,0.0632859554814238
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,fx,73,2.029446810631494,0.097292760377377
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,price_dynamics,1,2.2952359557350777,0.36308190548096064
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,price_dynamics,2,2.56647782235515,0.6343237721010331
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,price_dynamics,24,2.6961995949866724,0.7640455447325554
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,price_dynamics,49,2.7567462842386754,0.8245922339845584
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,98,288,1.932154050254117,price_dynamics,73,2.65365822051212,0.7215041702580032
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,1,1.9151699343058486,0.27723103206387556
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,2,2.26768248883506,0.6297435865930872
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,24,2.1736071164442112,0.5356682142022382
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,49,2.39522792679627,0.7572890245542971
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,73,2.1262618562095614,0.4883229539675884
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,1,1.6499883130361728,0.012049410794199744
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,2,1.6428981873176585,0.004959285075685438
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,24,1.6185527946953326,-0.019386107546640385
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,49,1.6653656650631437,0.027426762821170625
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,73,1.6535322567567172,0.015593354514744195
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,1,1.9457451302614288,0.3078062280194558
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,2,2.1361071155574183,0.49816821331544525
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,24,2.181713322843815,0.543774420601842
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,49,2.2569216569966923,0.6189827547547193
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,73,2.1807691845308157,0.5428302822888427

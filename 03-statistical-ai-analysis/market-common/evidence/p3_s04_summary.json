@@ -1,0 +1,27 @@
+{
+  "commit": "360ff9f57f48b0166798b910c02dd1014dd90e9d",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s02b_archive_sha256": "8e7cd86c9247f655c7751ca009e968721010b3ea1d58d852910c1c7607e70d0a",
+  "s03_archive_sha256": "90bd04117e653da7188ac42d3996616ea01f0680554770749941d8eebaa4fd7e",
+  "seed": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "scientific_review_pending": true,
+  "status": "RUN_PASS",
+  "analyses": {
+    "A06.3": "RUN_PASS",
+    "A06.4": "RUN_PASS"
+  },
+  "seconds": 25.529,
+  "png_figures": 16,
+  "chart_csv": 16,
+  "research_tables_modified": false
+}
