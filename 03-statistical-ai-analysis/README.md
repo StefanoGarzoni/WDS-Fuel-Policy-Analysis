@@ -1,6 +1,6 @@
 # Phase 03 — Statistical & AI-Assisted Analysis
 
-**Status: ready to start (2026-12-11); scientific analyses not yet executed.** The default Analytical input has completed [final delivery acceptance](../02.5-database-engineering/analytical/DELIVERY_FINAL.md). This is the project's main original analytical contribution: investigate the integrated observations, test hypotheses and compare our results with the literature using transparent statistics and justified AI/ML techniques.
+**Status: started (2026-12-11); scientific results pending runtime review.** The default Analytical input has completed [final delivery acceptance](../02.5-database-engineering/analytical/DELIVERY_FINAL.md). This is the project's main original analytical contribution: investigate the integrated observations, test hypotheses and compare our results with the literature using transparent statistics and justified AI/ML techniques.
 
 ## What belongs in this phase
 
@@ -30,3 +30,7 @@ Inputs: certified sources from [Phase 01](../01-data-collection/README.md), the 
 Outputs: original results, reproducible notebooks/scripts, figures, statistical summaries, hypothesis-to-evidence map and benchmark comparisons for Phases 04–06.
 
 [Project navigation](../README.md).
+
+## Working registers
+
+[Research design](RESEARCH_DESIGN.md) · [Global results](RESULTS.md) · [Execution plan](EXECUTION_PLAN.md) · [Output contract](OUTPUT_CONTRACT.md) · [Decision log](DECISIONS.md). Market branch owns A00/A01–03/A06.3–4/A07; colleague owns A04–05/A06.1–2. See colleague handoff after merge.

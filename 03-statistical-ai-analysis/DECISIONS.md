@@ -1,0 +1,10 @@
+# Decision log
+
+| Date / ID | Choice | Reason / consequence |
+|---|---|---|
+| 2026-12-11 P3-D01 | Separate market/colleague branches and per-analysis standard | Parallel work; merge after review. |
+| P3-D02 | 2019–2025 primary; historical/2026 extensions labelled | Comparable study period; partial 2026 excluded from annual comparisons. |
+| P3-D03 | Exact eligible MIMIT moments; native brand, region V1; service modes separate | No volume weights, historical province boundaries not harmonized; no pooled unknown fuels. |
+| P3-D04 | MASE and Oil Bulletin stay separate; same-month joins explanatory | Different source methods; no real-time availability assumption. |
+| P3-D05 | Brand comparison top 12 by observations; within matched province/week/fuel/mode peer groups | Descriptive comparison, not market shares or causal brand effects. Minimum 30 observations per cell; peer group at least two brands. |
+| P3-D06 | Store plotted values + QA + hashes; concise Markdown | Reproducible dashboard and report, no repeated prose. |
