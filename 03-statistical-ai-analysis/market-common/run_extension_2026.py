@@ -220,37 +220,38 @@ def robust(p,v,asym):
     coeff=[];cum=[];tests=[];diags=[];skip=[];res=[];stationarity=[]
     for key,g in windows(v):
         K=4 if key["frequency"]=="week" else 3
-        features=["pos","neg"] if asym else ["d_eur"]
-        terms=[f+"_L"+str(i) for f in features for i in range(K+1)]
-        # Keep identical complete cases for static and dynamic variants.
-        g=g.reset_index(drop=True);sample=g[["period_start","d_price","d_price_L1"]+terms].dropna()
-        for model in ["dl_common_sample","adl1_common_sample"]:
-            regressors=terms+(["d_price_L1"] if model.startswith("adl") else [])
-            labels=["const"]+regressors;n=len(sample)
-            meta={**key,"analysis_id":"A02.3" if asym else "A02.2","model_id":model,"target":"log_change_pre_tax_price","n_obs":n,"method":"OLS_calendar_HAC","unit":"log-point/log-point","lag_max":K}
-            if n<max(30,4*len(labels)):skip.append({**meta,"reason":"insufficient complete cases"});continue
-            X=sm.add_constant(sample[regressors],has_constant="add").to_numpy(float)
-            if np.linalg.matrix_rank(X)<len(labels):skip.append({**meta,"reason":"rank deficient"});continue
-            y=sample.d_price.to_numpy(float);fit=sm.OLS(y,X).fit();beta=np.asarray(fit.params);err=np.asarray(fit.resid)
-            idx=sample.index.to_numpy(int)
-            cov=calendar_cov(X,err,idx,len(g),K)
-            # Same-sample conventional row-order HAC as a diagnostic only.
-            rowcov=np.asarray(fit.get_robustcov_results(cov_type="HAC",maxlags=K,use_correction=True).cov_params())
-            for term in labels:
-                coeff.append({**meta,"term":term,**contrast(beta,cov,n,labels,{term:1}),"status":"estimated"})
-            for f in features:
-                for h in range(K+1):
-                    weights={f+"_L"+str(i):1 for i in range(h+1)}
-                    z=contrast(beta,cov,n,labels,weights)
-                    cum.append({**meta,"feature":f,"horizon":h,**z,"row_order_hac_se":contrast(beta,rowcov,n,labels,weights)["std_error"],"status":"estimated"})
-            if asym:
-                for h in (0,K):
-                    weights={f+"_L"+str(i):(1 if f=="pos" else -1) for f in features for i in range(h+1)}
-                    tests.append({**meta,"horizon":h,"test":"equal conditional slopes",**contrast(beta,cov,n,labels,weights)})
-            er=pd.Series(np.nan,index=g.index);er.loc[idx]=err
-            phi=float(beta[-1]) if model.startswith("adl") else None
-            diags.append({**meta,"sample_start":sample.period_start.min(),"sample_end":sample.period_start.max(),"calendar_rows":len(g),"dropped_rows":len(g)-n,"r_squared":fit.rsquared,"condition_number":fit.condition_number,"residual_calendar_lag1_r":er.corr(er.shift(1)),"residual_lag1_pairs":int((er.notna()&er.shift(1).notna()).sum()),"phi":phi,"stable_ar1":abs(phi)<1 if phi is not None else None,"hac_bandwidth":K,"long_run_claim":False})
-            res.extend([{**meta,"period_start":day,"observed":obs,"fitted":pred,"residual":r} for day,obs,pred,r in zip(sample.period_start,y,fit.fittedvalues,err)])
+        variants=[("asymmetric_eur",["pos","neg"])] if asym else [("eur",["d_eur"]),("usd_fx",["d_usd","d_fx"])]
+        for spec,features in variants:
+            terms=[f+"_L"+str(i) for f in features for i in range(K+1)]
+            # Keep identical complete cases for static and dynamic variants.
+            g=g.reset_index(drop=True);sample=g[["period_start","d_price","d_price_L1"]+terms].dropna()
+            for model in ["dl_common_sample","adl1_common_sample"]:
+                regressors=terms+(["d_price_L1"] if model.startswith("adl") else [])
+                labels=["const"]+regressors;n=len(sample)
+                meta={**key,"specification":spec,"analysis_id":"A02.3" if asym else "A02.2","model_id":model,"target":"log_change_pre_tax_price","n_obs":n,"method":"OLS_calendar_HAC","unit":"log-point/log-point","lag_max":K}
+                if n<max(30,4*len(labels)):skip.append({**meta,"reason":"insufficient complete cases"});continue
+                X=sm.add_constant(sample[regressors],has_constant="add").to_numpy(float)
+                if np.linalg.matrix_rank(X)<len(labels):skip.append({**meta,"reason":"rank deficient"});continue
+                y=sample.d_price.to_numpy(float);fit=sm.OLS(y,X).fit();beta=np.asarray(fit.params);err=np.asarray(fit.resid)
+                idx=sample.index.to_numpy(int)
+                cov=calendar_cov(X,err,idx,len(g),K)
+                # Same-sample conventional row-order HAC as a diagnostic only.
+                rowcov=np.asarray(fit.get_robustcov_results(cov_type="HAC",maxlags=K,use_correction=True).cov_params())
+                for term in labels:
+                    coeff.append({**meta,"term":term,**contrast(beta,cov,n,labels,{term:1}),"status":"estimated"})
+                for f in features:
+                    for h in range(K+1):
+                        weights={f+"_L"+str(i):1 for i in range(h+1)}
+                        z=contrast(beta,cov,n,labels,weights)
+                        cum.append({**meta,"feature":f,"horizon":h,**z,"row_order_hac_se":contrast(beta,rowcov,n,labels,weights)["std_error"],"status":"estimated"})
+                if asym:
+                    for h in (0,K):
+                        weights={f+"_L"+str(i):(1 if f=="pos" else -1) for f in features for i in range(h+1)}
+                        tests.append({**meta,"horizon":h,"test":"equal conditional slopes",**contrast(beta,cov,n,labels,weights)})
+                er=pd.Series(np.nan,index=g.index);er.loc[idx]=err
+                phi=float(beta[-1]) if model.startswith("adl") else None
+                diags.append({**meta,"sample_start":sample.period_start.min(),"sample_end":sample.period_start.max(),"calendar_rows":len(g),"dropped_rows":len(g)-n,"r_squared":fit.rsquared,"condition_number":fit.condition_number,"residual_calendar_lag1_r":er.corr(er.shift(1)),"residual_lag1_pairs":int((er.notna()&er.shift(1).notna()).sum()),"phi":phi,"stable_ar1":abs(phi)<1 if phi is not None else None,"hac_bandwidth":K,"long_run_claim":False})
+                res.extend([{**meta,"period_start":day,"observed":obs,"fitted":pred,"residual":r} for day,obs,pred,r in zip(sample.period_start,y,fit.fittedvalues,err)])
         # Exploratory monthly tests; no automatic ECM or long-run conclusion.
         if not asym and key["frequency"]=="month":
             z=g[["price","eur"]].where(g[["price","eur"]]>0).dropna()
@@ -268,8 +269,8 @@ def robust(p,v,asym):
     else:m.save(p,"stationarity_exploratory",pd.DataFrame(stationarity))
     v=b.loc[(b.country=="IT")&(b.model_id=="adl1_common_sample")].copy()
     v["series"]=v.window+" | "+v.feature
-    for (freq,fuel),g in v.groupby(["frequency","fuel"]):
-        e.chart(p,("A02_3" if asym else "A02_2")+"_2026_"+freq+"_"+fuel,g,"horizon","estimate","series","Conditional lag slopes: core vs extended","Finite sum of conditional slopes",("ci_low","ci_high"))
+    for (freq,fuel,spec),g in v.groupby(["frequency","fuel","specification"]):
+        e.chart(p,("A02_3" if asym else "A02_2")+"_2026_"+freq+"_"+fuel+"_"+spec,g,"horizon","estimate","series","Conditional lag slopes: core vs extended","Finite sum of conditional slopes",("ci_low","ci_high"))
     return {"estimated_models":len(d),"skipped_models":len(skip),"coefficient_rows":len(a),"symmetry_tests":len(tests),"stationarity_tests":len(stationarity),"calendar_aware_hac":True,"same_sample_static_dynamic":True,"long_run_elasticity_estimated":False}
 
 def selftest():
