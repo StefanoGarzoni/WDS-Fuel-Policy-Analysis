@@ -1,10 +1,10 @@
-# A05.2 — Method
-
-- **Question:** Prezzo e EV.
-- **Data:** Ember, MASE/Oil Bulletin.
-- **Method:** Panel paese/mese; prezzi carburanti, lag 0–3 mesi, quote BEV/PHEV; effetti paese/tempo compatibili con variazione disponibile.
-- **QA / limits:** Campione comune, stagionalità, shock e collinearità; quattro paesi non bastano per inferenza cluster standard affidabile.
-- **Phase 2:** ST026. [Synthesis](../../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** ev_price_panel.parquet; coefficients.csv; sensitivity.csv. Figures: Serie allineate, lag e coefficienti.
-
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+# A05.2 methodology
+- Outcome: BEV (and PHEV) share of new registrations, % (Ember, vintage 901e40e7), one outcome per country-month; petrol and diesel prices in separate regressions (never in the same price term except the S3 collinearity check).
+- Price: EU Oil Bulletin, with tax, EUR/l, euro95 = petrol and diesel; the same source for ITA/DEU/FRA/ESP. Monthly value = mean of the weekly observations whose Monday falls in the month (3-5 weeks; see `colleague-common/outputs/qa_oil_bulletin.json` for months flagged < 4 weeks, caused by gaps in the weekly source). Snapshot sha256 d03df345... Italy sensitivities: MASE self-service and MIMIT price, and Oil Bulletin without tax.
+- Scaling: price changes in units of +0.10 EUR/l; coefficients are pp of share per +0.10 EUR/l.
+- Italy baseline S1 (main): month-over-month change in share (pp) on price change at t..t-3 jointly, month-of-year effects, HAC(3). Lag convention: price at t-k vs share change at t. Reported: each lag and the sum of lags 0-3. S1b single lags, S2 levels with quadratic trend (HAC 6; spurious-prone, warning only), S3 both fuels jointly (collinearity check).
+- Comparative panel (country x month, 4 countries): same differenced distributed-lag spec. P1 = country FE + month-of-year effects, SE clustered by month (common shocks). P2 = country FE + month-year FE (absorbs every shock common to the four countries; identifies only from cross-country differences in price changes; HC1 because four clusters are too few for reliable country clustering). Residual price-change variation after FE is reported in `panel_identifying_variation.csv` (SD falls from 0.65-0.68 to 0.27-0.34 in units of 0.10 EUR/l: enough variation to estimate, but the four countries' prices are driven by the same crude and tax episodes).
+- Leave-one-country-out (LOO) for both panels, and exclusion of Mar-Dec 2020 (with the 3 following months, as in A04.2).
+- Cautions: 4 x 80 country-months are not independent (common shocks, near-identical price movements, serial correlation, policy shocks differ by country: Ecobonus in Italy, German environmental bonus end Dec 2023, French social leasing, etc.). Inference is approximate; intervals are descriptive of uncertainty, not exact. Many tests (lag correlations: 144) - isolated p < 0.05 are expected by chance.
+- Robustness (Italy): MASE, MIMIT, Oil Bulletin without tax, excluding 2020, 2021-/2022- onward, HAC 6/12.
+- No activity/charging-cost/incentive controls in the monthly model (Ecobonus in A05.3, charging in A05.4). Tag [A]; no causal reading. 2026 extension in `extensions/2026/`.

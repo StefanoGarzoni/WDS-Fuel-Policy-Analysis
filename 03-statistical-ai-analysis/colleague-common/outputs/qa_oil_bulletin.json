@@ -1,0 +1,81 @@
+{
+  "snapshot_sha256": "d03df345caa9b7ddad9a70b4fccf81b658dd7122fa55f61b49f6637e968f70d5",
+  "weeks_total": 402,
+  "month_n_weeks_min_max": [
+    3,
+    5
+  ],
+  "months_flag_lt4": 32,
+  "files": {
+    "mobility_country_monthly": {
+      "rows": 336,
+      "ob_columns": [
+        "ob_diesel_with_tax_eur_l",
+        "ob_petrol_with_tax_eur_l",
+        "ob_diesel_without_tax_eur_l",
+        "ob_petrol_without_tax_eur_l",
+        "ob_n_weeks",
+        "ob_flag_lt4_weeks",
+        "ob_snapshot_sha256"
+      ],
+      "ob_nulls": 0
+    },
+    "mobility_country_monthly_2026": {
+      "rows": 40,
+      "ob_columns": [
+        "ob_diesel_with_tax_eur_l",
+        "ob_petrol_with_tax_eur_l",
+        "ob_diesel_without_tax_eur_l",
+        "ob_petrol_without_tax_eur_l",
+        "ob_n_weeks",
+        "ob_flag_lt4_weeks",
+        "ob_snapshot_sha256"
+      ],
+      "ob_nulls": 0
+    },
+    "mobility_country_quarterly": {
+      "rows": 112,
+      "ob_columns": [
+        "ob_q_diesel_with_tax_eur_l",
+        "ob_q_petrol_with_tax_eur_l",
+        "ob_q_diesel_without_tax_eur_l",
+        "ob_q_petrol_without_tax_eur_l",
+        "ob_q_n_weeks",
+        "ob_q_flag_lt12_weeks",
+        "ob_snapshot_sha256"
+      ],
+      "ob_nulls": 0
+    },
+    "mobility_country_quarterly_2026": {
+      "rows": 12,
+      "ob_columns": [
+        "ob_q_diesel_with_tax_eur_l",
+        "ob_q_petrol_with_tax_eur_l",
+        "ob_q_diesel_without_tax_eur_l",
+        "ob_q_petrol_without_tax_eur_l",
+        "ob_q_n_weeks",
+        "ob_q_flag_lt12_weeks",
+        "ob_snapshot_sha256"
+      ],
+      "ob_nulls": 0
+    }
+  },
+  "ob_it_vs_mase_self_service_with_tax": {
+    "petrol": {
+      "mean_gap_eur_l": 0.0005167936507936751,
+      "sd": 0.008165897069369422,
+      "min": -0.01761799999999991,
+      "max": 0.03660999999999981,
+      "corr_levels": 0.9988233242371096,
+      "corr_monthly_changes": 0.9868666698884853
+    },
+    "diesel": {
+      "mean_gap_eur_l": 0.0006028769841269765,
+      "sd": 0.007819267270231885,
+      "min": -0.015850000000000142,
+      "max": 0.032527500000000265,
+      "corr_levels": 0.9991692750565226,
+      "corr_monthly_changes": 0.9850872116839912
+    }
+  }
+}

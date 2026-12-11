@@ -1,0 +1,8 @@
+parameter,value,unit,source_and_rule,sensitivity
+petrol_consumption_l_100km,6.5,L/100 km,declared scenario (not fleet data),sensitivity 5-8
+diesel_consumption_l_100km,5.5,L/100 km,declared scenario,sensitivity 4.5-7
+bev_consumption_kwh_100km,18.0,kWh/100 km,"declared scenario, measured at the charging point (includes charging losses)",sensitivity 15-23
+fuel_price,"MASE self-service retail, consumption-weighted over the 6 months of the semester",EUR/l,MASE_MONTHLY_FUEL_PRICES; weights = MASE monthly consumption tonnes,
+home_electricity_price,"Eurostat household band 2500-4999 kWh/yr, all taxes included, Italy, semester value as published",EUR/kWh,wds.v_household_electricity_eur_kwh; never interpolated to months,
+public_charging_tariff,"MIMIT survey national mean pay-per-use price, operator group all, class AC/DC/HPC, monthly",EUR/kWh,"wds.v_mimit_charging_exact_prices (printed labels, manually transcribed); only Nov 2024 onward; per-minute tariffs not converted; digitised vector/raster estimates NOT used",
+scope,energy cost only,,"NOT total cost of ownership: no purchase price, maintenance, insurance, depreciation, real driving",

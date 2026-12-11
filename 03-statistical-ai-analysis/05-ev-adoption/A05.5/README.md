@@ -1,7 +1,10 @@
-# A05.5 — Costi per 100 km
+Status: RUN_PASS (not REVIEWED) - scenarios [D], not TCO
 
-**Owner:** Colleague · **Priority:** P0 · **Status:** PLANNED.
+# A05.5 - Energy cost per 100 km (P0, light)
 
-[Research design](../../RESEARCH_DESIGN.md) · [Output contract](../../OUTPUT_CONTRACT.md) · [Method](METHODOLOGY.md) · [Results](RESULTS.md).
+    python scripts/run_a055.py
+    python extensions/2026/scripts/run_a055_2026.py
 
-Implementation pending; add reproducible entry point before execution.
+Outputs: `outputs/{cost_scenarios,break_even,scenario_assumptions,sensitivity_grid,public_charging_monthly}.csv`, `chart_data/`, `figures/`, `qa.json`, `run_manifest.json`. Energy cost only, NOT total cost of ownership.
+
+Shared inputs (linked, not copied): `../../colleague-common/queries/household_electricity_semester.sql`; `../../colleague-common/queries/mase_prices_monthly.sql`; `../../colleague-common/scripts/build_mobility_quarterly.py`; `../../colleague-common/outputs/` (panels, QA).

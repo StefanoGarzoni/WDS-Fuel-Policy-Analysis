@@ -1,0 +1,39 @@
+{
+  "analysis_id": "A05.5",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528",
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_quarterly.parquet": "0321649c3f59e41ee11a979163605a1492104d320d59b54ee780c4749ebb5a00",
+    "03-statistical-ai-analysis/colleague-common/outputs/extracts/mimit_charging_exact_prices.parquet": "d1b9f7cc4a3bd00ca983eee4d0a0b9257ab91377b71b4fcc874e67fc06d2dad2"
+  },
+  "period": "2019-S1..2025-S2",
+  "definitions": "cost = price x consumption; break-even = thermal cost / kWh per 100 km",
+  "n_input_rows": 168,
+  "n_output_rows": 14,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 1.8,
+  "output_sha256": {
+    "break_even.csv": "a476cf9f7e5ecc457b6b5c93817634cbc5d2a26938ed63d8e06f1bc69f5f99a6",
+    "cost_scenarios.csv": "359ab3cdeedd453b70c90b22a43cba60c147621d8c99d23aafa5f30597ab9aaa",
+    "public_charging_monthly.csv": "7e0785143486bdbd12ab289fe4aa64455a5b20c6356c9ccac0e70c707ff17fb9",
+    "qa.json": "7b350ca583fac86421d2783cb0e9bea3e75189377fc1b0134283a775b9a7b540",
+    "scenario_assumptions.csv": "d353a5e52c3482a966a9857337825cdb3ecc79cd8707fef9d0fd216e987de43c",
+    "sensitivity_grid.csv": "a09fdc4d6cb0e6fda9be69be3bcc4bd220c274c9770cb44146734b8b74a72664",
+    "chart_data/A05.5_fig01_cost_per_100km.csv": "82cdd1ab104711eff39818dca5698426d238b8861410738f734507918763629b",
+    "chart_data/A05.5_fig02_differential.csv": "395f49fa95f4317b262b4ba2d783f9ed15362a65bf5ed49b3d5d182d42a076e9",
+    "chart_data/A05.5_fig03_break_even.csv": "72b5ec355fd5258d63439e18e0c0be74b749d8fdebfd5c3bd1823ca1fe7a9a82",
+    "chart_data/A05.5_fig04_sensitivity_heatmap.csv": "af2c8d0e390e00514470baad7f36b6c1635f25c1d529cdeaef2530551075a4dd"
+  }
+}

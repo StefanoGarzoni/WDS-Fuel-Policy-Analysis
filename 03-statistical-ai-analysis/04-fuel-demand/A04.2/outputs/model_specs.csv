@@ -1,0 +1,9 @@
+model_id,fuel,formula,window,n_obs,hac_lags,price_series
+M1_loglog_levels_petrol,petrol,lq ~ lp + C(moy) + trend,2019-01..2025-12,84,3,mase
+M2a_static_petrol,petrol,dlq ~ dlp + C(moy),2019-01..2025-12,81,3,mase
+M2b_dl_petrol,petrol,dlq ~ dlp + dlp_l1 + dlp_l2 + C(moy),2019-01..2025-12,81,3,mase
+M2c_dl_ar_petrol,petrol,dlq ~ dlq_l1 + dlp + dlp_l1 + dlp_l2 + C(moy),2019-01..2025-12,81,3,mase
+M1_loglog_levels_diesel,diesel,lq ~ lp + C(moy) + trend,2019-01..2025-12,84,3,mase
+M2a_static_diesel,diesel,dlq ~ dlp + C(moy),2019-01..2025-12,81,3,mase
+M2b_dl_diesel,diesel,dlq ~ dlp + dlp_l1 + dlp_l2 + C(moy),2019-01..2025-12,81,3,mase
+M2c_dl_ar_diesel,diesel,dlq ~ dlq_l1 + dlp + dlp_l1 + dlp_l2 + C(moy),2019-01..2025-12,81,3,mase

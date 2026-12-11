@@ -1,0 +1,1429 @@
+variable,month,available
+consumption_tonnes [petrol],2019-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-01-01 00:00:00,0.0
+ember_bev_share_pct [DEU],2019-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-01-01 00:00:00,0.0
+ember_bev_share_pct [FRA],2019-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-01-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2019-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-01-01 00:00:00,0.0
+unrae_battery_electric [ITA],2019-01-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-02-01 00:00:00,
+ember_bev_share_pct [DEU],2019-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-02-01 00:00:00,
+ember_bev_share_pct [FRA],2019-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-02-01 00:00:00,
+ember_bev_share_pct [ESP],2019-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-02-01 00:00:00,
+unrae_battery_electric [ITA],2019-02-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-03-01 00:00:00,
+ember_bev_share_pct [DEU],2019-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-03-01 00:00:00,
+ember_bev_share_pct [FRA],2019-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-03-01 00:00:00,
+ember_bev_share_pct [ESP],2019-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-03-01 00:00:00,
+unrae_battery_electric [ITA],2019-03-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-04-01 00:00:00,0.0
+ember_bev_share_pct [DEU],2019-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-04-01 00:00:00,0.0
+ember_bev_share_pct [FRA],2019-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-04-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2019-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-04-01 00:00:00,0.0
+unrae_battery_electric [ITA],2019-04-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-05-01 00:00:00,
+ember_bev_share_pct [DEU],2019-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-05-01 00:00:00,
+ember_bev_share_pct [FRA],2019-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-05-01 00:00:00,
+ember_bev_share_pct [ESP],2019-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-05-01 00:00:00,
+unrae_battery_electric [ITA],2019-05-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-06-01 00:00:00,
+ember_bev_share_pct [DEU],2019-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-06-01 00:00:00,
+ember_bev_share_pct [FRA],2019-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-06-01 00:00:00,
+ember_bev_share_pct [ESP],2019-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-06-01 00:00:00,
+unrae_battery_electric [ITA],2019-06-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-07-01 00:00:00,0.0
+ember_bev_share_pct [DEU],2019-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-07-01 00:00:00,0.0
+ember_bev_share_pct [FRA],2019-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-07-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2019-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-07-01 00:00:00,0.0
+unrae_battery_electric [ITA],2019-07-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-08-01 00:00:00,
+ember_bev_share_pct [DEU],2019-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-08-01 00:00:00,
+ember_bev_share_pct [FRA],2019-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-08-01 00:00:00,
+ember_bev_share_pct [ESP],2019-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-08-01 00:00:00,
+unrae_battery_electric [ITA],2019-08-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-09-01 00:00:00,
+ember_bev_share_pct [DEU],2019-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-09-01 00:00:00,
+ember_bev_share_pct [FRA],2019-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-09-01 00:00:00,
+ember_bev_share_pct [ESP],2019-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-09-01 00:00:00,
+unrae_battery_electric [ITA],2019-09-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-10-01 00:00:00,0.0
+ember_bev_share_pct [DEU],2019-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-10-01 00:00:00,0.0
+ember_bev_share_pct [FRA],2019-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-10-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2019-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-10-01 00:00:00,0.0
+unrae_battery_electric [ITA],2019-10-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-11-01 00:00:00,
+ember_bev_share_pct [DEU],2019-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-11-01 00:00:00,
+ember_bev_share_pct [FRA],2019-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-11-01 00:00:00,
+ember_bev_share_pct [ESP],2019-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-11-01 00:00:00,
+unrae_battery_electric [ITA],2019-11-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2019-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2019-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2019-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2019-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2019-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2019-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2019-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2019-12-01 00:00:00,
+ember_bev_share_pct [DEU],2019-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2019-12-01 00:00:00,
+ember_bev_share_pct [FRA],2019-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2019-12-01 00:00:00,
+ember_bev_share_pct [ESP],2019-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2019-12-01 00:00:00,
+unrae_battery_electric [ITA],2019-12-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2019-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2019-12-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-01-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2020-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-01-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2020-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-01-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2020-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-01-01 00:00:00,1.0
+unrae_battery_electric [ITA],2020-01-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2020-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-02-01 00:00:00,
+ember_bev_share_pct [DEU],2020-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-02-01 00:00:00,
+ember_bev_share_pct [FRA],2020-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-02-01 00:00:00,
+ember_bev_share_pct [ESP],2020-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-02-01 00:00:00,
+unrae_battery_electric [ITA],2020-02-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2020-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-03-01 00:00:00,
+ember_bev_share_pct [DEU],2020-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-03-01 00:00:00,
+ember_bev_share_pct [FRA],2020-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-03-01 00:00:00,
+ember_bev_share_pct [ESP],2020-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-03-01 00:00:00,
+unrae_battery_electric [ITA],2020-03-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2020-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-04-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2020-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-04-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2020-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-04-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2020-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-04-01 00:00:00,1.0
+unrae_battery_electric [ITA],2020-04-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2020-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-05-01 00:00:00,
+ember_bev_share_pct [DEU],2020-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-05-01 00:00:00,
+ember_bev_share_pct [FRA],2020-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-05-01 00:00:00,
+ember_bev_share_pct [ESP],2020-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-05-01 00:00:00,
+unrae_battery_electric [ITA],2020-05-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2020-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-06-01 00:00:00,
+ember_bev_share_pct [DEU],2020-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-06-01 00:00:00,
+ember_bev_share_pct [FRA],2020-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-06-01 00:00:00,
+ember_bev_share_pct [ESP],2020-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-06-01 00:00:00,
+unrae_battery_electric [ITA],2020-06-01 00:00:00,0.0
+unrae_plug-in_hybrid [ITA],2020-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-07-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2020-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-07-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2020-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-07-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2020-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-07-01 00:00:00,1.0
+unrae_battery_electric [ITA],2020-07-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2020-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-08-01 00:00:00,
+ember_bev_share_pct [DEU],2020-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-08-01 00:00:00,
+ember_bev_share_pct [FRA],2020-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-08-01 00:00:00,
+ember_bev_share_pct [ESP],2020-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-08-01 00:00:00,
+unrae_battery_electric [ITA],2020-08-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2020-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-09-01 00:00:00,
+ember_bev_share_pct [DEU],2020-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-09-01 00:00:00,
+ember_bev_share_pct [FRA],2020-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-09-01 00:00:00,
+ember_bev_share_pct [ESP],2020-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-09-01 00:00:00,
+unrae_battery_electric [ITA],2020-09-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2020-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-10-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2020-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-10-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2020-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-10-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2020-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-10-01 00:00:00,1.0
+unrae_battery_electric [ITA],2020-10-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2020-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-11-01 00:00:00,
+ember_bev_share_pct [DEU],2020-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-11-01 00:00:00,
+ember_bev_share_pct [FRA],2020-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-11-01 00:00:00,
+ember_bev_share_pct [ESP],2020-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-11-01 00:00:00,
+unrae_battery_electric [ITA],2020-11-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2020-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2020-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2020-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2020-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2020-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2020-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2020-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2020-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2020-12-01 00:00:00,
+ember_bev_share_pct [DEU],2020-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2020-12-01 00:00:00,
+ember_bev_share_pct [FRA],2020-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2020-12-01 00:00:00,
+ember_bev_share_pct [ESP],2020-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2020-12-01 00:00:00,
+unrae_battery_electric [ITA],2020-12-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2020-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2020-12-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-01-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2021-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-01-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2021-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-01-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2021-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-01-01 00:00:00,1.0
+unrae_battery_electric [ITA],2021-01-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-02-01 00:00:00,
+ember_bev_share_pct [DEU],2021-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-02-01 00:00:00,
+ember_bev_share_pct [FRA],2021-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-02-01 00:00:00,
+ember_bev_share_pct [ESP],2021-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-02-01 00:00:00,
+unrae_battery_electric [ITA],2021-02-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-03-01 00:00:00,
+ember_bev_share_pct [DEU],2021-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-03-01 00:00:00,
+ember_bev_share_pct [FRA],2021-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-03-01 00:00:00,
+ember_bev_share_pct [ESP],2021-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-03-01 00:00:00,
+unrae_battery_electric [ITA],2021-03-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-04-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2021-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-04-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2021-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-04-01 00:00:00,0.0
+ember_bev_share_pct [ESP],2021-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-04-01 00:00:00,1.0
+unrae_battery_electric [ITA],2021-04-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-05-01 00:00:00,
+ember_bev_share_pct [DEU],2021-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-05-01 00:00:00,
+ember_bev_share_pct [FRA],2021-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-05-01 00:00:00,
+ember_bev_share_pct [ESP],2021-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-05-01 00:00:00,
+unrae_battery_electric [ITA],2021-05-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-06-01 00:00:00,
+ember_bev_share_pct [DEU],2021-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-06-01 00:00:00,
+ember_bev_share_pct [FRA],2021-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-06-01 00:00:00,
+ember_bev_share_pct [ESP],2021-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-06-01 00:00:00,
+unrae_battery_electric [ITA],2021-06-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-07-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2021-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-07-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2021-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-07-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2021-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-07-01 00:00:00,1.0
+unrae_battery_electric [ITA],2021-07-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-08-01 00:00:00,
+ember_bev_share_pct [DEU],2021-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-08-01 00:00:00,
+ember_bev_share_pct [FRA],2021-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-08-01 00:00:00,
+ember_bev_share_pct [ESP],2021-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-08-01 00:00:00,
+unrae_battery_electric [ITA],2021-08-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-09-01 00:00:00,
+ember_bev_share_pct [DEU],2021-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-09-01 00:00:00,
+ember_bev_share_pct [FRA],2021-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-09-01 00:00:00,
+ember_bev_share_pct [ESP],2021-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-09-01 00:00:00,
+unrae_battery_electric [ITA],2021-09-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-10-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2021-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-10-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2021-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-10-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2021-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-10-01 00:00:00,1.0
+unrae_battery_electric [ITA],2021-10-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-11-01 00:00:00,
+ember_bev_share_pct [DEU],2021-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-11-01 00:00:00,
+ember_bev_share_pct [FRA],2021-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-11-01 00:00:00,
+ember_bev_share_pct [ESP],2021-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-11-01 00:00:00,
+unrae_battery_electric [ITA],2021-11-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2021-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2021-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2021-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2021-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2021-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2021-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2021-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2021-12-01 00:00:00,
+ember_bev_share_pct [DEU],2021-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2021-12-01 00:00:00,
+ember_bev_share_pct [FRA],2021-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2021-12-01 00:00:00,
+ember_bev_share_pct [ESP],2021-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2021-12-01 00:00:00,
+unrae_battery_electric [ITA],2021-12-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2021-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2021-12-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-01-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2022-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-01-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2022-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-01-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2022-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-01-01 00:00:00,1.0
+unrae_battery_electric [ITA],2022-01-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-02-01 00:00:00,
+ember_bev_share_pct [DEU],2022-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-02-01 00:00:00,
+ember_bev_share_pct [FRA],2022-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-02-01 00:00:00,
+ember_bev_share_pct [ESP],2022-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-02-01 00:00:00,
+unrae_battery_electric [ITA],2022-02-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-03-01 00:00:00,
+ember_bev_share_pct [DEU],2022-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-03-01 00:00:00,
+ember_bev_share_pct [FRA],2022-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-03-01 00:00:00,
+ember_bev_share_pct [ESP],2022-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-03-01 00:00:00,
+unrae_battery_electric [ITA],2022-03-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-04-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2022-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-04-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2022-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-04-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2022-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-04-01 00:00:00,1.0
+unrae_battery_electric [ITA],2022-04-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-05-01 00:00:00,
+ember_bev_share_pct [DEU],2022-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-05-01 00:00:00,
+ember_bev_share_pct [FRA],2022-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-05-01 00:00:00,
+ember_bev_share_pct [ESP],2022-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-05-01 00:00:00,
+unrae_battery_electric [ITA],2022-05-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-06-01 00:00:00,
+ember_bev_share_pct [DEU],2022-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-06-01 00:00:00,
+ember_bev_share_pct [FRA],2022-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-06-01 00:00:00,
+ember_bev_share_pct [ESP],2022-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-06-01 00:00:00,
+unrae_battery_electric [ITA],2022-06-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-07-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2022-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-07-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2022-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-07-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2022-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-07-01 00:00:00,1.0
+unrae_battery_electric [ITA],2022-07-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-08-01 00:00:00,
+ember_bev_share_pct [DEU],2022-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-08-01 00:00:00,
+ember_bev_share_pct [FRA],2022-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-08-01 00:00:00,
+ember_bev_share_pct [ESP],2022-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-08-01 00:00:00,
+unrae_battery_electric [ITA],2022-08-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-09-01 00:00:00,
+ember_bev_share_pct [DEU],2022-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-09-01 00:00:00,
+ember_bev_share_pct [FRA],2022-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-09-01 00:00:00,
+ember_bev_share_pct [ESP],2022-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-09-01 00:00:00,
+unrae_battery_electric [ITA],2022-09-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-10-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2022-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-10-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2022-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-10-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2022-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-10-01 00:00:00,1.0
+unrae_battery_electric [ITA],2022-10-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-11-01 00:00:00,
+ember_bev_share_pct [DEU],2022-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-11-01 00:00:00,
+ember_bev_share_pct [FRA],2022-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-11-01 00:00:00,
+ember_bev_share_pct [ESP],2022-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-11-01 00:00:00,
+unrae_battery_electric [ITA],2022-11-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2022-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2022-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2022-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2022-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2022-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2022-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2022-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2022-12-01 00:00:00,
+ember_bev_share_pct [DEU],2022-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2022-12-01 00:00:00,
+ember_bev_share_pct [FRA],2022-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2022-12-01 00:00:00,
+ember_bev_share_pct [ESP],2022-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2022-12-01 00:00:00,
+unrae_battery_electric [ITA],2022-12-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2022-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2022-12-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-01-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2023-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-01-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2023-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-01-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2023-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-01-01 00:00:00,1.0
+unrae_battery_electric [ITA],2023-01-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-02-01 00:00:00,
+ember_bev_share_pct [DEU],2023-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-02-01 00:00:00,
+ember_bev_share_pct [FRA],2023-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-02-01 00:00:00,
+ember_bev_share_pct [ESP],2023-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-02-01 00:00:00,
+unrae_battery_electric [ITA],2023-02-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-03-01 00:00:00,
+ember_bev_share_pct [DEU],2023-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-03-01 00:00:00,
+ember_bev_share_pct [FRA],2023-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-03-01 00:00:00,
+ember_bev_share_pct [ESP],2023-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-03-01 00:00:00,
+unrae_battery_electric [ITA],2023-03-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-04-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2023-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-04-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2023-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-04-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2023-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-04-01 00:00:00,1.0
+unrae_battery_electric [ITA],2023-04-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-05-01 00:00:00,
+ember_bev_share_pct [DEU],2023-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-05-01 00:00:00,
+ember_bev_share_pct [FRA],2023-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-05-01 00:00:00,
+ember_bev_share_pct [ESP],2023-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-05-01 00:00:00,
+unrae_battery_electric [ITA],2023-05-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-06-01 00:00:00,
+ember_bev_share_pct [DEU],2023-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-06-01 00:00:00,
+ember_bev_share_pct [FRA],2023-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-06-01 00:00:00,
+ember_bev_share_pct [ESP],2023-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-06-01 00:00:00,
+unrae_battery_electric [ITA],2023-06-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-07-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2023-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-07-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2023-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-07-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2023-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-07-01 00:00:00,1.0
+unrae_battery_electric [ITA],2023-07-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-08-01 00:00:00,
+ember_bev_share_pct [DEU],2023-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-08-01 00:00:00,
+ember_bev_share_pct [FRA],2023-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-08-01 00:00:00,
+ember_bev_share_pct [ESP],2023-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-08-01 00:00:00,
+unrae_battery_electric [ITA],2023-08-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-09-01 00:00:00,
+ember_bev_share_pct [DEU],2023-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-09-01 00:00:00,
+ember_bev_share_pct [FRA],2023-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-09-01 00:00:00,
+ember_bev_share_pct [ESP],2023-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-09-01 00:00:00,
+unrae_battery_electric [ITA],2023-09-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-10-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2023-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-10-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2023-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-10-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2023-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-10-01 00:00:00,1.0
+unrae_battery_electric [ITA],2023-10-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-11-01 00:00:00,
+ember_bev_share_pct [DEU],2023-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-11-01 00:00:00,
+ember_bev_share_pct [FRA],2023-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-11-01 00:00:00,
+ember_bev_share_pct [ESP],2023-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-11-01 00:00:00,
+unrae_battery_electric [ITA],2023-11-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2023-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2023-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2023-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2023-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2023-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2023-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2023-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2023-12-01 00:00:00,
+ember_bev_share_pct [DEU],2023-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2023-12-01 00:00:00,
+ember_bev_share_pct [FRA],2023-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2023-12-01 00:00:00,
+ember_bev_share_pct [ESP],2023-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2023-12-01 00:00:00,
+unrae_battery_electric [ITA],2023-12-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2023-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2023-12-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-01-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2024-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-01-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2024-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-01-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2024-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-01-01 00:00:00,1.0
+unrae_battery_electric [ITA],2024-01-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-02-01 00:00:00,
+ember_bev_share_pct [DEU],2024-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-02-01 00:00:00,
+ember_bev_share_pct [FRA],2024-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-02-01 00:00:00,
+ember_bev_share_pct [ESP],2024-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-02-01 00:00:00,
+unrae_battery_electric [ITA],2024-02-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-03-01 00:00:00,
+ember_bev_share_pct [DEU],2024-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-03-01 00:00:00,
+ember_bev_share_pct [FRA],2024-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-03-01 00:00:00,
+ember_bev_share_pct [ESP],2024-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-03-01 00:00:00,
+unrae_battery_electric [ITA],2024-03-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-04-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2024-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-04-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2024-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-04-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2024-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-04-01 00:00:00,1.0
+unrae_battery_electric [ITA],2024-04-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-05-01 00:00:00,
+ember_bev_share_pct [DEU],2024-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-05-01 00:00:00,
+ember_bev_share_pct [FRA],2024-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-05-01 00:00:00,
+ember_bev_share_pct [ESP],2024-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-05-01 00:00:00,
+unrae_battery_electric [ITA],2024-05-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-06-01 00:00:00,
+ember_bev_share_pct [DEU],2024-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-06-01 00:00:00,
+ember_bev_share_pct [FRA],2024-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-06-01 00:00:00,
+ember_bev_share_pct [ESP],2024-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-06-01 00:00:00,
+unrae_battery_electric [ITA],2024-06-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-07-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2024-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-07-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2024-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-07-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2024-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-07-01 00:00:00,1.0
+unrae_battery_electric [ITA],2024-07-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-08-01 00:00:00,
+ember_bev_share_pct [DEU],2024-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-08-01 00:00:00,
+ember_bev_share_pct [FRA],2024-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-08-01 00:00:00,
+ember_bev_share_pct [ESP],2024-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-08-01 00:00:00,
+unrae_battery_electric [ITA],2024-08-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-09-01 00:00:00,
+ember_bev_share_pct [DEU],2024-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-09-01 00:00:00,
+ember_bev_share_pct [FRA],2024-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-09-01 00:00:00,
+ember_bev_share_pct [ESP],2024-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-09-01 00:00:00,
+unrae_battery_electric [ITA],2024-09-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-10-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2024-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-10-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2024-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-10-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2024-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-10-01 00:00:00,1.0
+unrae_battery_electric [ITA],2024-10-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-11-01 00:00:00,
+ember_bev_share_pct [DEU],2024-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-11-01 00:00:00,
+ember_bev_share_pct [FRA],2024-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-11-01 00:00:00,
+ember_bev_share_pct [ESP],2024-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-11-01 00:00:00,
+unrae_battery_electric [ITA],2024-11-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2024-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2024-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2024-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2024-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2024-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2024-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2024-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2024-12-01 00:00:00,
+ember_bev_share_pct [DEU],2024-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2024-12-01 00:00:00,
+ember_bev_share_pct [FRA],2024-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2024-12-01 00:00:00,
+ember_bev_share_pct [ESP],2024-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2024-12-01 00:00:00,
+unrae_battery_electric [ITA],2024-12-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2024-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2024-12-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-01-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-01-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-01-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-01-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-01-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-01-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-01-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2025-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-01-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2025-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-01-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2025-01-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-01-01 00:00:00,1.0
+unrae_battery_electric [ITA],2025-01-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-01-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-01-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-02-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-02-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-02-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-02-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-02-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-02-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-02-01 00:00:00,
+ember_bev_share_pct [DEU],2025-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-02-01 00:00:00,
+ember_bev_share_pct [FRA],2025-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-02-01 00:00:00,
+ember_bev_share_pct [ESP],2025-02-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-02-01 00:00:00,
+unrae_battery_electric [ITA],2025-02-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-02-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-02-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-03-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-03-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-03-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-03-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-03-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-03-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-03-01 00:00:00,
+ember_bev_share_pct [DEU],2025-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-03-01 00:00:00,
+ember_bev_share_pct [FRA],2025-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-03-01 00:00:00,
+ember_bev_share_pct [ESP],2025-03-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-03-01 00:00:00,
+unrae_battery_electric [ITA],2025-03-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-03-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-03-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-04-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-04-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-04-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-04-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-04-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-04-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-04-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2025-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-04-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2025-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-04-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2025-04-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-04-01 00:00:00,1.0
+unrae_battery_electric [ITA],2025-04-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-04-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-04-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-05-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-05-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-05-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-05-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-05-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-05-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-05-01 00:00:00,
+ember_bev_share_pct [DEU],2025-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-05-01 00:00:00,
+ember_bev_share_pct [FRA],2025-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-05-01 00:00:00,
+ember_bev_share_pct [ESP],2025-05-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-05-01 00:00:00,
+unrae_battery_electric [ITA],2025-05-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-05-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-05-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-06-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-06-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-06-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-06-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-06-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-06-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-06-01 00:00:00,
+ember_bev_share_pct [DEU],2025-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-06-01 00:00:00,
+ember_bev_share_pct [FRA],2025-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-06-01 00:00:00,
+ember_bev_share_pct [ESP],2025-06-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-06-01 00:00:00,
+unrae_battery_electric [ITA],2025-06-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-06-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-06-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-07-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-07-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-07-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-07-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-07-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-07-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-07-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2025-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-07-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2025-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-07-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2025-07-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-07-01 00:00:00,1.0
+unrae_battery_electric [ITA],2025-07-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-07-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-07-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-08-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-08-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-08-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-08-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-08-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-08-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-08-01 00:00:00,
+ember_bev_share_pct [DEU],2025-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-08-01 00:00:00,
+ember_bev_share_pct [FRA],2025-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-08-01 00:00:00,
+ember_bev_share_pct [ESP],2025-08-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-08-01 00:00:00,
+unrae_battery_electric [ITA],2025-08-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-08-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-08-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-09-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-09-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-09-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-09-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-09-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-09-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-09-01 00:00:00,
+ember_bev_share_pct [DEU],2025-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-09-01 00:00:00,
+ember_bev_share_pct [FRA],2025-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-09-01 00:00:00,
+ember_bev_share_pct [ESP],2025-09-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-09-01 00:00:00,
+unrae_battery_electric [ITA],2025-09-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-09-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-09-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-10-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-10-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-10-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-10-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-10-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-10-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-10-01 00:00:00,1.0
+ember_bev_share_pct [DEU],2025-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-10-01 00:00:00,1.0
+ember_bev_share_pct [FRA],2025-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-10-01 00:00:00,1.0
+ember_bev_share_pct [ESP],2025-10-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-10-01 00:00:00,1.0
+unrae_battery_electric [ITA],2025-10-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-10-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-10-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-11-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-11-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-11-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-11-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-11-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-11-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-11-01 00:00:00,
+ember_bev_share_pct [DEU],2025-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-11-01 00:00:00,
+ember_bev_share_pct [FRA],2025-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-11-01 00:00:00,
+ember_bev_share_pct [ESP],2025-11-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-11-01 00:00:00,
+unrae_battery_electric [ITA],2025-11-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-11-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-11-01 00:00:00,1.0
+consumption_tonnes [petrol],2025-12-01 00:00:00,1.0
+mase_retail_price_eur_l [petrol],2025-12-01 00:00:00,1.0
+mimit_price_eur_l [petrol],2025-12-01 00:00:00,1.0
+consumption_tonnes [diesel],2025-12-01 00:00:00,1.0
+mase_retail_price_eur_l [diesel],2025-12-01 00:00:00,1.0
+mimit_price_eur_l [diesel],2025-12-01 00:00:00,1.0
+ember_bev_share_pct [ITA],2025-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ITA],2025-12-01 00:00:00,
+ember_bev_share_pct [DEU],2025-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [DEU],2025-12-01 00:00:00,
+ember_bev_share_pct [FRA],2025-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [FRA],2025-12-01 00:00:00,
+ember_bev_share_pct [ESP],2025-12-01 00:00:00,1.0
+eafo_charging_points (quarter-end) [ESP],2025-12-01 00:00:00,
+unrae_battery_electric [ITA],2025-12-01 00:00:00,1.0
+unrae_plug-in_hybrid [ITA],2025-12-01 00:00:00,1.0
+household_electricity_eur_kwh (semester) [all],2025-12-01 00:00:00,1.0

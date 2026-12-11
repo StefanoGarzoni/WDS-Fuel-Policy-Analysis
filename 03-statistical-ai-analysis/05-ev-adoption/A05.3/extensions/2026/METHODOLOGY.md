@@ -1,0 +1,2 @@
+# A05.3 2026 extension - methodology
+No new Ecobonus event for M1 plug-in vehicles is dated in 2026 in the DB (DPCM 10 Jun 2026, effective 2026-06-26, and DD 27 Jul 2026 carry N1/N2 and retrofit terms only), so no new event is created. The extension follows ECO2024_DPCM from rel -6 to +29 (Nov 2023..Oct 2026, complete Ember months) using YoY share change (pp) and YoY registrations (%), summarised in consecutive windows against the same pre-window (-6..-1).

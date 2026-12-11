@@ -1,0 +1,36 @@
+{
+  "demand_2026": {
+    "rows": 20,
+    "months": "2026-01..2026-10",
+    "series_role": "preliminary_monthly_workbook (kept separate from definitive)",
+    "mimit_na_months": [
+      "2026-10"
+    ],
+    "ratio_2026_to_2025_same_months_by_fuel": {
+      "diesel": 0.9484,
+      "petrol": 1.0483
+    }
+  },
+  "bev_plus_phev_vs_published_ev_max_abs_gap": 0.0,
+  "mobility_monthly_2026": {
+    "rows": 40,
+    "ember_last_month_by_country_in_main_vintage": {
+      "DEU": "2026-10",
+      "ESP": "2026-10",
+      "FRA": "2026-10",
+      "ITA": "2026-11"
+    },
+    "kept_months": "2026-01..2026-10 (ITA 2026-11 dropped: not available for DEU/FRA/ESP)"
+  },
+  "mobility_quarterly_2026": {
+    "rows": 12,
+    "quarters": [
+      "2026-01",
+      "2026-04",
+      "2026-07"
+    ],
+    "eafo": "excluded (flag 2026_partial_or_unverified_cutoff; FRA Q4 == Q3)",
+    "electricity_2026S2": "not available (S1 only)",
+    "elec_na_rows": 4
+  }
+}

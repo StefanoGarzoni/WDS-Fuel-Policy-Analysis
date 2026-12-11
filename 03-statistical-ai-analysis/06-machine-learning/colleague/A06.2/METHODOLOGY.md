@@ -1,10 +1,4 @@
-# A06.2 — Method
-
-- **Question:** Interpretabilità domanda/EV.
-- **Data:** A06.1.
-- **Method:** Permutation importance fuori campione, ablation per gruppi; SHAP solo se modello/campione lo giustificano.
-- **QA / limits:** Correlazione tra feature, stabilità nei fold, nessuna interpretazione causale; stessa partizione di A06.1.
-- **Phase 2:** ST040 (estensione). [Synthesis](../../../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** importance.csv; ablation.csv; stability.csv. Figures: Importanza, ablation, eventuali SHAP.
-
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+# A06.2 methodology
+- Groups and configurations are fixed from A06.1 before ablation. Cumulative ablation: A, +B, +C, ... (BEV: A lags/season/country, B electricity cost, C charging, D fuel prices (Oil Bulletin, all four countries), E policy ITA; demand: A lags/season, B prices, C fiscal, D 2020 flag) and drop-one-group from the full model. Each set is scored on the two validation folds (2022, 2023; mean MAE; decision metric) and, reported afterwards and not used for any decision, on the frozen test 2024-2025.
+- Permutation importance on the validation folds, full model fitted on the training months of each fold; a group's columns are permuted by whole months (all countries of a month move together; 20 repeats, seed 42); importance = MAE increase. Correlated features share importance.
+- Ridge standardized coefficients (fit on <=2023) and HistGB partial dependence (training rows, at most 1,000, first two informative features of the top group). Not causal. SHAP not run (not installed).

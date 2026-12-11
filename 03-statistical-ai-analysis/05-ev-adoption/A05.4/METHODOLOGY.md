@@ -1,10 +1,5 @@
-# A05.4 — Method
-
-- **Question:** Ricarica e EV.
-- **Data:** EAFO, Ember.
-- **Method:** Panel a frequenza comune, preferibilmente trimestrale; stock punti AC/DC e potenza se osservata, quote EV e lag.
-- **QA / limits:** Non sommare stock nel tempo; denominatori comparabili; non dedurre potenza da conteggi; causalità inversa.
-- **Phase 2:** ST048, ST026. [Synthesis](../../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** charging_panel.parquet; coverage.csv; coefficients.csv. Figures: Trend, scatter e coefficienti.
-
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+# A05.4 methodology
+- Stock vs flow: EAFO public points (AC, DC, total) at quarter end (one document and hash per country, kept in the CSV); Ember BEV and All registrations summed over the quarter, share recomputed as a ratio of sums. 2020Q1-2025Q4 only (EAFO legacy annual 2012-2019 is not spliced; 2026 quarters are flagged partial/unverified in the source and excluded). France has no value before 2021Q2 (missing, not zero).
+- Not used: AFIR power (kW) with unverified scale; points per 1000 vehicles (the ACI stock denominator was not extracted); new registrations are not used as a denominator of a stock.
+- Anomalies: source stock declines (ITA 2022Q1 -487; ESP 2023Q3 -31, 2024Q1 -1,717, 2025Q1 -3,271; DEU 2024Q3 -11,935) are flagged; a robustness model excludes those quarters and the following one.
+- Models [A] on quarterly changes: BEV share change (pp) on log growth of points, country fixed effects, quarter-of-year dummies; cluster by quarter (common shocks; four countries make country clusters unreliable); lag 1 sensitivity; country + quarter FE exploratory (HC1); leave-one-country-out; Italy-only (N = 23) with HAC(2); DC-share change added as technology proxy; PHEV outcome. No causal reading: more EVs can also stimulate charging.

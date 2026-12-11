@@ -1,0 +1,28 @@
+panel,column,dtype,unit,definition,source
+demand_it_monthly,month,date,YYYY-MM-01,Month start,key
+demand_it_monthly,fuel,str,,petrol (petrol_auto_total) / diesel (diesel_motors),key
+demand_it_monthly,consumption_tonnes,float,tonnes,MASE definitive monthly consumption (multiples of 1000 t),SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION
+demand_it_monthly,mase_retail_price_eur_l,float,EUR/l,"MASE national monthly self-service retail price, taxes included",MASE_MONTHLY_FUEL_PRICES
+demand_it_monthly,mase_net_price_eur_l,float,EUR/l,MASE ex-tax price,MASE_MONTHLY_FUEL_PRICES
+demand_it_monthly,mase_vat_eur_l,float,EUR/l,MASE VAT component,MASE_MONTHLY_FUEL_PRICES
+demand_it_monthly,mase_excise_eur_l,float,EUR/l,MASE excise component,MASE_MONTHLY_FUEL_PRICES
+demand_it_monthly,mimit_n_eligible,int,count,MIMIT eligible price observations in month (self-service),wds.fuel_prices_province_monthly
+demand_it_monthly,mimit_price_eur_l,float,EUR/l,"MIMIT national self-service price, ratio of eligible sums (not mean of means; not volume-weighted)",wds.fuel_prices_province_monthly
+mobility_country_monthly,iso3,str,ISO3,ITA/DEU/FRA/ESP,key
+mobility_country_monthly,all_registrations,int,vehicles,"Ember monthly new registrations, all drivetrains (flow)",wds.ev_registrations
+mobility_country_monthly,bev_registrations,int,vehicles,Ember Battery electric registrations,wds.ev_registrations
+mobility_country_monthly,phev_registrations,int,vehicles,Ember Plug-in hybrid registrations,wds.ev_registrations
+mobility_country_monthly,ev_registrations,int,vehicles,BEV+PHEV (checked equal to published EV series),wds.ev_registrations
+mobility_country_monthly,bev_share_pct,float,% (0-100),100*BEV/All,derived
+mobility_country_monthly,phev_share_pct,float,% (0-100),100*PHEV/All,derived
+mobility_country_monthly,ev_share_pct,float,% (0-100),100*(BEV+PHEV)/All,derived
+mobility_country_monthly,mase_retail_petrol_eur_l / mase_retail_diesel_eur_l,float,EUR/l,Italy only (MASE national source); NaN for DEU/FRA/ESP,MASE_MONTHLY_FUEL_PRICES
+mobility_country_monthly,"ob_{petrol,diesel}_{with,without}_tax_eur_l",float,EUR/l,"EU Oil Bulletin weekly national average (euro95 = petrol, diesel), monthly mean of weekly observations whose Monday falls in the month; all four countries; with/without taxes",wds.v_eu_oil_bulletin_road_fuels
+mobility_country_monthly,ob_n_weeks / ob_flag_lt4_weeks,int / bool,weeks / flag,Number of weekly observations in the month (3-5); flag if < 4 (gaps in the weekly source),derived
+mobility_country_monthly,ob_snapshot_sha256,str,sha256,Oil Bulletin source snapshot,wds.v_eu_oil_bulletin_road_fuels
+mobility_country_quarterly,"ob_q_{petrol,diesel}_{with,without}_tax_eur_l",float,EUR/l,"Mean of weekly Oil Bulletin observations whose Monday falls in the quarter (= n_weeks-weighted mean of monthly values); ob_q_n_weeks, ob_q_flag_lt12_weeks",wds.v_eu_oil_bulletin_road_fuels
+mobility_country_quarterly,quarter,date,YYYY-MM-01,"Quarter start; flows = sums of the 3 months, shares recomputed as ratio of sums",key
+mobility_country_quarterly,charging_ac_points / charging_dc_points / charging_total_points,float,points,EAFO public points at quarter end (stock); NaN before 2020Q1 (France before 2021Q2),wds.v_eafo_quarterly_public_points
+mobility_country_quarterly,charging_dc_share_pct,float,% (0-100),100*DC/(AC+DC),derived
+mobility_country_quarterly,elec_household_price_eur_kwh,float,EUR/kWh,"Eurostat household electricity, band KWH2500-4999, taxes included (I_TAX), semester as-of (never interpolated)",wds.v_household_electricity_eur_kwh
+mobility_country_quarterly,mase_retail_q_petrol_eur_l / mase_retail_q_diesel_eur_l,float,EUR/l,Italy quarterly mean of monthly MASE prices,derived

@@ -1,0 +1,37 @@
+{
+  "panel": "mobility_country_monthly",
+  "rows": 336,
+  "keys_unique": true,
+  "countries": [
+    "DEU",
+    "ESP",
+    "FRA",
+    "ITA"
+  ],
+  "month_min": "2019-01-01",
+  "month_max": "2025-12-01",
+  "main_vintage_sha256": "901e40e7037a7dfa0900d8bca3823d700ac5a7b5bc4d43ee89ff7d31511cfd10",
+  "alt_vintage_prefix": "3b118fc2f7",
+  "alt_vintage_identical_on_window": true,
+  "bev_plus_phev_vs_published_ev_max_abs_gap": 0.0,
+  "ev_share_vs_view_max_abs_gap_pp": 0.004933222241282564,
+  "na_counts": {
+    "mase_retail_diesel_eur_l": 252,
+    "mase_retail_petrol_eur_l": 252
+  },
+  "ranges_pct": {
+    "bev_share_pct": [
+      0.141,
+      33.191
+    ],
+    "phev_share_pct": [
+      0.151,
+      22.207
+    ],
+    "ev_share_pct": [
+      0.291,
+      55.398
+    ]
+  },
+  "note": "mase_retail_* columns exist for ITA only (national MASE source); harmonised EU Oil Bulletin prices for all four countries are in the ob_* columns (added by build_oil_bulletin_panels.py, see qa_oil_bulletin.json)"
+}

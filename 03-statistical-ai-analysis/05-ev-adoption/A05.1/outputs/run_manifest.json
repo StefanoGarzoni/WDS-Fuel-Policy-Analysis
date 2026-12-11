@@ -1,0 +1,39 @@
+{
+  "analysis_id": "A05.1",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_monthly.parquet": "486301fe46e8e9e6ee53ff4a2a5cd3d56ec8ab338e07ee936d938ff92c0f58d3",
+    "03-statistical-ai-analysis/colleague-common/outputs/extracts/unrae_monthly_ev_counts.parquet": "95634062972d5e3fcd39644137d8f46167c0728ae6a40e2950f7389148e1d328"
+  },
+  "period": "2019-01..2025-12",
+  "definitions": "shares=100*count/All; annual=ratio of sums; EV=BEV+PHEV; Ember main vintage 901e40e7",
+  "n_input_rows": 336,
+  "n_output_rows": 336,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 2.38,
+  "output_sha256": {
+    "country_gap.csv": "6199a50dd10607e64802fa44ebc156dc678b4ca08c0432cf3322a8d0e47fb19f",
+    "qa.json": "dca81719f445e21023660af2920eae9d4d1b5a2323dd5adb29a706760670c568",
+    "reconciliation_summary.json": "6a71fb64b50833b92ddfae0989746c2b43be3b48f3c5a103c0db6f50965ba49f",
+    "registrations_annual.csv": "2527c3e6611ffa3bfd302ad2aee920a88a9773c82683a4c05a82411bcc368e34",
+    "registrations_monthly.csv": "7dde30eb54e72249e3d56d520efc363abbc2a806cc336a3145e60a336298259b",
+    "source_reconciliation.csv": "cda8cb53e45cff11e50e0511ca1fd4dfee2995921003c5268b6b5c92352b98d6",
+    "chart_data/A05.1_fig01_bev_phev_share.csv": "d10864bc4d2b906dd1a3c85b1f73bff3a9bfe85ffd39b813570ea66c8b6a1636",
+    "chart_data/A05.1_fig02_italy_stacked.csv": "9308fc23f4e15beff7c8ff8992a206fbc052974baad4de53c941c1ed7d2c385f",
+    "chart_data/A05.1_fig03_annual_shares.csv": "7ac41f7984a3f652e8ea9c8e898ad1c3384890c975eae3607ef741991cfefa7a",
+    "chart_data/A05.1_fig04_ember_vs_unrae.csv": "22a5170e2ccd1fc9d6f0467c0832e22cfea5286fa9418f06ebd5aa2ac0682fcf",
+    "chart_data/A05.1_fig05_bev_gap_pp.csv": "590def1d031535d9c8f7ea9457b5768fc328e48f8feac1bbcaac2cd50b2ed987"
+  }
+}

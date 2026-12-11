@@ -1,0 +1,30 @@
+{
+  "datasets": {
+    "bev_share_panel": {
+      "rows": 336,
+      "train_val_rows": 236,
+      "test_rows": 96,
+      "max_train_month": "2023-12-01",
+      "min_test_month": "2024-01-01"
+    },
+    "demand_petrol": {
+      "rows": 84,
+      "train_val_rows": 59,
+      "test_rows": 24,
+      "max_train_month": "2023-12-01",
+      "min_test_month": "2024-01-01"
+    },
+    "demand_diesel": {
+      "rows": 84,
+      "train_val_rows": 59,
+      "test_rows": 24,
+      "max_train_month": "2023-12-01",
+      "min_test_month": "2024-01-01"
+    }
+  },
+  "n_configs_per_dataset": 11,
+  "seed": 42,
+  "threads": "6",
+  "no_2026_in_main": true,
+  "shap": "not installed; not run"
+}

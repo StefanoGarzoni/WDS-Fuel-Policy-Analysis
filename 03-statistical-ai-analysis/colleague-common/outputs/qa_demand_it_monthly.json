@@ -1,0 +1,41 @@
+{
+  "panel": "demand_it_monthly",
+  "rows": 168,
+  "keys_unique": true,
+  "months": 84,
+  "fuels": [
+    "diesel",
+    "petrol"
+  ],
+  "month_min": "2019-01-01",
+  "month_max": "2025-12-01",
+  "na_counts": {},
+  "ranges": {
+    "consumption_tonnes": [
+      161000.0,
+      2266000.0
+    ],
+    "mase_retail_price_eur_l": [
+      1.25559,
+      2.03416
+    ],
+    "mase_net_price_eur_l": [
+      0.39063,
+      1.24937
+    ],
+    "mase_vat_eur_l": [
+      0.22642,
+      0.36682
+    ],
+    "mase_excise_eur_l": [
+      0.3674,
+      0.7284
+    ],
+    "mimit_price_eur_l": [
+      1.2926933797252909,
+      2.0242921802414826
+    ]
+  },
+  "max_abs_price_identity_gap_eur_l": 2.220446049250313e-16,
+  "max_abs_mase_vs_mimit_gap_eur_l": 0.05263782152197383
+}

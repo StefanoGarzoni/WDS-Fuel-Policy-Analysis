@@ -1,10 +1,3 @@
-# A05.5 — Method
-
-- **Question:** Costi per 100 km.
-- **Data:** Prezzi elettricità, MIMIT charging, MASE.
-- **Method:** Costo energia EUR/100 km = consumo × prezzo; scenari benzina/diesel/BEV con ipotesi esplicite; ricarica domestica/pubblica e soglia di pareggio.
-- **QA / limits:** Compatibilità prezzi/unità e tasse; distinguere perdite di ricarica e bande; prezzi offerta non equivalgono a spesa effettiva.
-- **Phase 2:** ST026, ST047. [Synthesis](../../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** assumptions.csv; costs_100km.csv; breakeven.csv. Figures: Costi per scenario, sensitivity e break-even.
-
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+# A05.5 methodology
+Declared scenarios (see `outputs/scenario_assumptions.csv`): petrol 6.5 L/100 km, diesel 5.5 L/100 km, BEV 18 kWh/100 km at the charging point. Cost = price x consumption. Fuel price per semester = MASE self-service retail price weighted by monthly consumption tonnes (six complete months); home electricity = Eurostat household band 2500-4999 kWh/yr, taxes included, as published per semester (step-wise, never interpolated). Break-even electricity price = thermal cost / 18 kWh. Sensitivity grid: petrol 5-8 L, diesel 4.5-7 L, BEV 15-23 kWh/100 km (illustrative ranges, not certified).
+Public charging: MIMIT national mean pay-per-use price (operator group all; AC, DC, HPC), observation months from Nov 2024 (the only months with printed labels), kept monthly and compared with the fuel price of the same month; no aggregation across months, no per-minute tariff conversion; digitised vector/raster estimates (including MIMIT's own cost_per_100km) are not used. Public and home charging are not mixed.

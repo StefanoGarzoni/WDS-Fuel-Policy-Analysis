@@ -1,0 +1,93 @@
+object_name,object_type,n_columns
+cat4_document_cells,BASE TABLE,14
+cat4_document_objects,BASE TABLE,5
+cat4_euro_axis,BASE TABLE,4
+cat4_euro_missing,BASE TABLE,6
+cat4_euro_numeric,BASE TABLE,6
+cat4_euro_series,BASE TABLE,5
+cat4_istat_binding,BASE TABLE,6
+cat4_istat_obs,BASE TABLE,9
+cat4_istat_response,BASE TABLE,4
+cat4_istat_series,BASE TABLE,5
+cat4_native_batches,BASE TABLE,8
+cat4_native_originals,BASE TABLE,4
+cat4_native_scopes,BASE TABLE,13
+cat4_oil_revision_pairs,BASE TABLE,9
+cat4_oil_revisions,BASE TABLE,9
+charging_infrastructure,BASE TABLE,18
+charging_obligations,BASE TABLE,28
+charging_source_documents,BASE TABLE,16
+eafo_companion_observations,BASE TABLE,18
+eurostat_charging_observations,BASE TABLE,14
+ev_fleet_impact,BASE TABLE,12
+ev_registrations,BASE TABLE,28
+exchange_rates,BASE TABLE,7
+fuel_demand,BASE TABLE,17
+fuel_demand_core_map,BASE TABLE,8
+fuel_demand_decisions,BASE TABLE,4
+fuel_demand_evidence,BASE TABLE,16
+fuel_prices,BASE TABLE,14
+fuel_prices_province_daily,BASE TABLE,27
+fuel_prices_province_monthly,BASE TABLE,27
+fuel_prices_province_weekly_brand,BASE TABLE,28
+hicp_packed_axis,BASE TABLE,3
+hicp_packed_original,BASE TABLE,4
+hicp_packed_scope,BASE TABLE,10
+hicp_packed_series,BASE TABLE,8
+iea_ev_observations,BASE TABLE,20
+incentive_application_windows,BASE TABLE,13
+incentive_funding,BASE TABLE,12
+incentive_grant_terms,BASE TABLE,19
+incentive_programs,BASE TABLE,5
+incentive_utilization,BASE TABLE,20
+incentive_utilization_reported,BASE TABLE,18
+market_event_decisions,BASE TABLE,16
+market_event_quantities,BASE TABLE,28
+market_event_snapshot_lineage,BASE TABLE,10
+market_events,BASE TABLE,18
+mimit_charging_observations,BASE TABLE,17
+mimit_charging_reports,BASE TABLE,10
+motus_workbook_cells,BASE TABLE,7
+news_event_act_links,BASE TABLE,15
+news_event_relevance,BASE TABLE,14
+news_events,BASE TABLE,26
+policy_events,BASE TABLE,18
+station_fuel_prices,BASE TABLE,13
+unrae_european_market_observations,BASE TABLE,21
+unrae_november_native_tokens,BASE TABLE,9
+unrae_registration_observations,BASE TABLE,25
+unrae_report_snapshots,BASE TABLE,9
+v_brent_eur_daily,VIEW,9
+v_brent_monthly,VIEW,7
+v_cat4_document_numeric_candidates,VIEW,18
+v_cat4_euro_numeric_native,VIEW,12
+v_cat4_istat_numeric_native,VIEW,14
+v_cat4_oil_supply_candidate,VIEW,17
+v_eafo_quarterly_public_points,VIEW,11
+v_ember_monthly_ev_share,VIEW,9
+v_eurostat_charging_annual_points,VIEW,11
+v_eurostat_regional_charging,VIEW,15
+v_exchange_rates_monthly,VIEW,7
+v_fuel_demand_core_monthly,VIEW,10
+v_fuel_demand_native_resolved,VIEW,19
+v_fuel_prices_monthly,VIEW,15
+v_fuel_prices_weekly,VIEW,16
+v_household_electricity_eur_kwh,VIEW,9
+v_iea_ev_2025_vintage,VIEW,14
+v_iea_ev_2026_canonical,VIEW,15
+v_iea_ev_historical,VIEW,15
+v_iea_ev_legacy,VIEW,15
+v_iea_ev_legacy_supplement,VIEW,18
+v_iea_ev_model_assumptions,VIEW,18
+v_iea_ev_periodic_supplement,VIEW,18
+v_iea_ev_projections,VIEW,15
+v_incentive_terms,VIEW,23
+v_mimit_charging_estimates,VIEW,17
+v_mimit_charging_exact_prices,VIEW,17
+v_mimit_charging_headlines,VIEW,17
+v_mimit_charging_survey,VIEW,17
+v_motus_charging_observations_exact,VIEW,21
+v_nonhousehold_electricity_eur_kwh,VIEW,8
+v_sanction_events_brent,VIEW,7
+v_unrae_monthly_ev_counts,VIEW,11
+vehicle_fleet,BASE TABLE,21

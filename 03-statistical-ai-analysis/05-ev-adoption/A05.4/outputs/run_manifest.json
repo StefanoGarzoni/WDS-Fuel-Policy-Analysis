@@ -1,0 +1,37 @@
+{
+  "analysis_id": "A05.4",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_quarterly.parquet": "0321649c3f59e41ee11a979163605a1492104d320d59b54ee780c4749ebb5a00"
+  },
+  "period": "2020Q1..2025Q4",
+  "definitions": "dBEVshare_pp on dlog(points); country FE; quarter-of-year",
+  "n_input_rows": 96,
+  "n_output_rows": 13,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 2.09,
+  "output_sha256": {
+    "charging_country_comparison.csv": "675ef46feaf058696868d57199b646c760e823ffd3773841b2eecfac33e4826e",
+    "charging_ev_panel.csv": "1dd286bb7aee19e65e8e3ac90355492ed5aa0a2576d50a7abe8c9ab9bd98fc14",
+    "charging_quarterly.csv": "bb1598ab317820620177a4f87a42a691752a4d0a8674ef846befcfe9edda4592",
+    "coefficients.csv": "3e9b247c243115195444fbf7a20864699c03b2c943ddf9c044236abf6f781a65",
+    "qa.json": "2d47ee6e1263ae703c2296df2d2d4d4814d0570ed7e7cbbff132d35db98fdc04",
+    "chart_data/A05.4_fig01_points_and_bev_share.csv": "d52d27d1cecd9740daf9887ab3a4d7ab55caefecb1f2b094b46b0bba2a5bf0b8",
+    "chart_data/A05.4_fig02_dc_share.csv": "d10b623ee39f79dccf6b502890a4c021cba8daf20dd209792de4bac492ca474e",
+    "chart_data/A05.4_fig03_italy_ac_dc.csv": "931c5e77972eb78b9841a87af870b236d674ae58ba3b9af3ec46cbf31cc6ec4e",
+    "chart_data/A05.4_fig04_scatter.csv": "18b0c0436bd5b288a743216550bbca2fbac78af5a91826a41b54d064d8a01640",
+    "chart_data/A05.4_fig05_coefficients.csv": "b8e2c07e003881774a67894bc2f8e3fcadd64c77832bad600d6682cafa766128"
+  }
+}
