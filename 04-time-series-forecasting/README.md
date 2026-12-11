@@ -21,3 +21,7 @@ Predict Italian petrol and diesel prices using explicitly defined forecast horiz
 Inputs: time-aligned validated price and market series plus supported policy/EV features. Outputs: backtest tables, reproducible models, forecast plots and model comparisons in EUR/L.
 
 See [project navigation](../README.md) for the full six-phase hierarchy.
+
+## P4-S01 — Implemented retrospective forecasting benchmark
+
+Separate `phase4/forecasting` branch from reviewed S06 checkpoint; no Phase 3 merge required. [Design](RESEARCH_DESIGN.md) · [Results](RESULTS.md) · [Decisions](DECISIONS.md). Run `scripts/run_forecast_benchmark.py --s01 <accepted S01 ZIP> --out <new external directory>`. Runtime pending. No new SQL or dependency installation.
