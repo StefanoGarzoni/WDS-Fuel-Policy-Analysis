@@ -7,3 +7,6 @@ The output directory contains a package subdirectory with chunk files, evidence 
 
 ## Next delivery gates
 OPT08B: root setup/verify entry point with manual prerequisites, private Release download and verified local reassembly, independent target identity, explicit read-only query access, SQL GUI/Python guides and physical ER/dictionary packaging. Publish only verified immutable chunks and evidence. OPT09: clean-clone download/restore into a different database, exact schema/census/source/receipt/moment and semantic regression, document resource and timing measurements. No rebuild claim until actual source-replay integration is verified. Full profile remains a distinct implementation path.
+
+
+2026-12-11 OPT08A R1: owner evidence SHA-256 `909da8a553326abf2606fdcb81a225938a5acd22b24bc3114b13320b8a1df483`, ZIP CRC PASS; SQL readiness and pre-backup reconciliation passed. Stopped at capacity check after 12.606 s because Docker command helper was referenced on the wrong module (`load_mimit_analytical.cmd` does not exist). `owned_backup_scratch=null`: backup not started. R2 dispatches every Docker command through the pinned `build_integrated_a.cmd` helper, injects it into capacity check and adds a capacity/dispatch fixture; existing validated database and all acceptance checks remain unchanged. Runtime backup still pending.

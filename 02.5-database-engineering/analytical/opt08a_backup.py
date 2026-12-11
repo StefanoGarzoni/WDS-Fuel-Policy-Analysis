@@ -56,6 +56,22 @@ def selftest():
         req([v["bytes"] for v in result["parts"]]==[128,128,114],"Split boundary fixture")
         req(b"".join((root/v["name"]).read_bytes() for v in result["parts"])==data,"Reassembly fixture")
         req(result["sha256"]==hashlib.sha256(data).hexdigest(),"Whole digest fixture")
+    # Exercise capacity with an injected Docker command (no real Docker in fixtures).
+    class FakeCursor:
+        def execute(self,sql):
+            req("sys.database_files" in sql,"Capacity SQL fixture")
+            return self
+        def fetchone(self):return (GIB,)
+    from unittest.mock import patch
+    from types import SimpleNamespace
+    calls=[]
+    def fake_cmd(*args):
+        calls.append(args)
+        return b"Filesystem 1024-blocks Used Available Capacity Mounted on\nfixture 99999999 1 8388608 1% /var/opt/mssql/data\n"
+    with patch.object(shutil,"disk_usage",return_value=SimpleNamespace(free=8*GIB)):
+        result=capacity(FakeCursor(),"fixture",Path("."),fake_cmd)
+    req(result=={"database_allocated_bytes":GIB,"host_free_bytes":8*GIB,"docker_free_bytes":8*GIB},"Capacity fixture")
+    req(calls==[("docker","exec","fixture","df","-Pk","/var/opt/mssql/data")],"Docker dispatch fixture")
     print("OPT08A_SELF_TEST_PASS",flush=True)
 
 def evidence(x):
@@ -70,11 +86,11 @@ def evidence(x):
     req(physical["tables"]==107 and physical["physical_rows"]==43069215 and physical["constraints_trusted"],"OPT07A census")
     return physical,schema,source
 
-def capacity(c,cid,out):
+def capacity(c,cid,out,cmd):
     size=int(c.execute("SELECT SUM(CONVERT(bigint,size))*8192 FROM sys.database_files").fetchone()[0])
     req(size>0,"Database allocation")
     free=shutil.disk_usage(out).free
-    lines=a.cmd("docker","exec",cid,"df","-Pk","/var/opt/mssql/data").decode().splitlines()
+    lines=cmd("docker","exec",cid,"df","-Pk","/var/opt/mssql/data").decode().splitlines()
     docker_free=int(lines[-1].split()[3])*1024
     # Conservative combined headroom for Docker storage and host destination
     # potentially on same physical disk. No unverified compression assumption.
@@ -129,7 +145,7 @@ def main():
             req(p.mimit_partitions(c,global_summary)==182,"Partition census")
             b.inventories_live(c,native)
         verify(c)
-        put(x.out/"capacity.json",capacity(c,cid,package))
+        put(x.out/"capacity.json",capacity(c,cid,package,aa.cmd))
         fileinfo=[{"logical_name":str(v[0]),"type":str(v[1]),"allocated_bytes":int(v[2])*8192}
                   for v in c.execute("SELECT name,type_desc,size FROM sys.database_files ORDER BY file_id").fetchall()]
         req(len(fileinfo)==2 and {v["type"] for v in fileinfo}=={"ROWS","LOG"},"Expected data/log layout")
@@ -137,7 +153,7 @@ def main():
         admin=connect("master",True);c=admin.cursor()
         inside="/var/opt/mssql/data/wds_opt08_"+uuid.uuid4().hex+".bak"
         req(re.fullmatch(r"/var/opt/mssql/data/wds_opt08_[0-9a-f]{32}\.bak",inside),"Backup path")
-        a.cmd("docker","exec",cid,"test","!","-e",inside)
+        aa.cmd("docker","exec",cid,"test","!","-e",inside)
         put(x.out/"backup_location.json",{"container_backup_path":inside,"database":db})
         print("OPT08A_BACKUP_START",db,flush=True)
         a.drain(c,"BACKUP DATABASE "+a.ident(db)+" TO DISK="+a.qlit(inside)+" WITH COPY_ONLY, COMPRESSION, CHECKSUM, STATS=10")
@@ -148,8 +164,8 @@ def main():
         req(len(fl)==2 and {str(v["Type"]).strip() for v in fl}=={"D","L"},"Backup file layout")
         req({v["LogicalName"] for v in fl}=={v["logical_name"] for v in fileinfo},"Backup logical identity")
         admin.close();admin=None
-        remote_sha=a.cmd("docker","exec",cid,"sha256sum",inside).decode().split()[0]
-        remote_bytes=int(a.cmd("docker","exec",cid,"stat","-c","%s",inside).decode().strip())
+        remote_sha=aa.cmd("docker","exec",cid,"sha256sum",inside).decode().split()[0]
+        remote_bytes=int(aa.cmd("docker","exec",cid,"stat","-c","%s",inside).decode().strip())
         print("OPT08A_BACKUP_BYTES",remote_bytes,flush=True)
         # No TTY: preserve raw binary bytes. Keep stderr separate from the stream.
         with (x.out/"transfer_stderr.log").open("wb") as err:
@@ -175,7 +191,7 @@ def main():
         put(package/"manifest.json",manifest)
         put(x.out/"backup_review.json",manifest)
         # Remove only this run's private scratch, after complete local hash verification.
-        a.cmd("docker","exec",cid,"rm","--",inside)
+        aa.cmd("docker","exec",cid,"rm","--",inside)
         status="PASS_BACKUP_PACKAGE_NOT_RESTORE_CERTIFIED"
         print("OPT08A_PACKAGE_PASS",package,flush=True)
     except (Exception,KeyboardInterrupt) as ex:

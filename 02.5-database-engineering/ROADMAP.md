@@ -51,3 +51,6 @@ Read-only audit on 2026-12-09: 933 unexpired Actions artifacts, 7,020,154,404 by
 
 
 **2026-12-11 OPT07B runtime PASS:** 42 dataset routes, exact live inventories, 564 national / 11,796 regional monthly groups, 287,541,095 comparable MIMIT observations, 336 unique smoke-panel rows over 84 months. Independent ZIP SHA/CRC and eight additive-statistic CSV reconciliation PASS. Core semantic gate accepted within documented limits; OPT08A backup candidate implemented, runtime pending. See [backup gate](analytical/OPT08A_BACKUP.md). Final release and independent restore remain open; Full not certified.
+
+
+2026-12-11 OPT08A R1: owner evidence SHA-256 `909da8a553326abf2606fdcb81a225938a5acd22b24bc3114b13320b8a1df483`, ZIP CRC PASS; SQL readiness and pre-backup reconciliation passed. Stopped at capacity check after 12.606 s because Docker command helper was referenced on the wrong module (`load_mimit_analytical.cmd` does not exist). `owned_backup_scratch=null`: backup not started. R2 dispatches every Docker command through the pinned `build_integrated_a.cmd` helper, injects it into capacity check and adds a capacity/dispatch fixture; existing validated database and all acceptance checks remain unchanged. Runtime backup still pending.
