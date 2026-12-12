@@ -1,0 +1,33 @@
+{
+  "analysis_id": "A04.3-2026",
+  "code_commit": "7e165ad0c0cc078837f226a43535184a95899116",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528",
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly_2026.parquet": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9"
+  },
+  "period": "2019-01..2026-10",
+  "definitions": "A04.3 spec on main, extended and extended excl. 2020",
+  "n_input_rows": 188,
+  "n_output_rows": 54,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 0.74,
+  "output_sha256": {
+    "coefficients_extended.csv": "a3e75e3cb49b7a34c023f1766765a2c2e884d41b31cfa6ee3a0a8e94975a984f",
+    "diagnostics_extended.csv": "bb51999ccfda0ede05d69e64484bcada4e56e896444b596f1c4e4efe3937f54b",
+    "excise_change_months_extended.csv": "775a3b21265057f517556dfaecef12973114b9fa6f2e47b7c30918683f779628",
+    "main_vs_extended.csv": "5c577b467e5b43d4ebd051ddfde4eea8e1df4893b8dfd63744fcb8076e4d911a",
+    "chart_data/A04.3_ext2026_fig01_main_vs_extended.csv": "f0be49f5ce32e01b142c5ff8278fd5b5c073c9ac8360476920b9f58e8da6a199"
+  }
+}

@@ -10,7 +10,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 | Common panels + QA | RUN_PASS (`colleague-common/`; now includes EU Oil Bulletin prices for ITA/DEU/FRA/ESP) | RUN_PASS (`*_2026.parquet`, `coverage_2026.csv`) |
 | A04.1 consumption evolution | RUN_PASS | RUN_PASS (preliminary 2026 demand) |
 | A04.2 price elasticity | RUN_PASS (result: not distinguishable from zero) | RUN_PASS |
-| A04.3 excise vs market (P1) | PLANNED (not run: time; no files created) | PLANNED (not run: time) |
+| A04.3 excise vs market (P1) | RUN_PASS (associative; market and excise components not distinguishable from zero or from each other; excise identified from 6 months) | RUN_PASS (89 obs; more excise changes in 2026; same conclusion) |
 | A05.1 BEV/PHEV IT vs DE/FR/ES | RUN_PASS | RUN_PASS |
 | A05.2 fuel price vs EV share | RUN_PASS: Italy baseline plus 4-country panel (EU Oil Bulletin prices, country FE, month-year FE, leave-one-country-out); result null/uncertain | RUN_PASS (Italy and panel, Jan-Oct 2026) |
 | A05.3 Ecobonus event study | PARTIAL (3 events, descriptive; opening/exhaustion dates missing in the DB, not imputed) | PARTIAL (ECO2024 persistence to Oct 2026; no new M1 event in 2026) |
@@ -39,7 +39,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 
 ## 4. Literature comparison (from the study records)
 - ST016 (BVAR Italy 2002-2020, impact -0.22 to -0.31): benchmark; our monthly 2019-2025 aggregate estimates are imprecise and not negative.
-- ST007 (household pseudo-panel 1997-2019, oil-price elasticity -0.073 / -0.143, excise -0.826 / -0.601) and ST050 (France bank data, IV -0.31): benchmarks, different data and identification; A04.3 (tax vs market) was not run.
+- ST007 (household pseudo-panel 1997-2019, oil-price elasticity -0.073 / -0.143, excise -0.826 / -0.601) and ST050 (France bank data, IV -0.31): benchmarks, different data and identification; A04.3 (tax vs market) was run and is also inconclusive.
 - ST026 (EU-27, March-April 2026 oil shock, BEV registrations +14-22%): different design/window; our Italy and four-country extensions (Jan-Oct 2026, Oil Bulletin prices) find no robust price-share association; Italy's gap widens in 2026 (A05.1/A05.2).
 - ST036/ST030/ST044 (incentives): benchmarks only; our event windows do not detect an immediate jump; no causal replication.
 - ST048 (Germany, charging abundance in kW) and ST030 (charging coefficients near zero): consistent with our null on point counts; kW not used.
@@ -52,7 +52,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 - Ecobonus booking opening/exhaustion dates are not verified in the DB (missing, not imputed); the 2019 event was dropped (only two pre-months); events overlap other determinants.
 - EAFO stock declines in the source (ITA 2022Q1, ESP three, DEU 2024Q3) are kept and flagged.
 - ML: two validation folds, 59 training rows per fuel; observed-lag protocol, not a forecast.
-- Time budget: A04.3, A05.6 and the regional panel are PLANNED (not run: time); SHAP now run (shap 0.51.0 installed afterwards).
+- Time budget: A05.6 and the regional panel are PLANNED (not run: time); SHAP now run (shap 0.51.0 installed afterwards).
 
 ## 5b. Deviations
 - An earlier delivery wrongly stated that the DB has no harmonised DE/FR/ES fuel prices; corrected: A05.2 (main and 2026) and A06 (BEV features) were re-run with the Oil Bulletin series. A04.2 uses Italian MASE/MIMIT prices (demand is Italy only) and is unchanged.

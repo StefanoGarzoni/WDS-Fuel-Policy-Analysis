@@ -1,0 +1,36 @@
+{
+  "analysis_id": "A04.3",
+  "code_commit": "7e165ad0c0cc078837f226a43535184a95899116",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528"
+  },
+  "period": "2019-01..2025-12",
+  "definitions": "differenced distributed lag (0-2) of consumption on VAT-inclusive net-price and excise components, lagged dependent, month FE, HAC(3); tests sum_market=sum_excise",
+  "n_input_rows": 168,
+  "n_output_rows": 90,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 1.26,
+  "output_sha256": {
+    ".gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "coefficients.csv": "915242684dddcd64c5010214aa83705695f51c78ff39d8eeb6617be8e2092106",
+    "diagnostics.csv": "00925ac9aaa3f16d9d5354e1426a86bf5d51e444c5fbea8eeba44b2e44b82374",
+    "excise_change_months.csv": "8fc89326dd5969b7ebec1cfd1fbff7562b6d38907ef0e5bf4bf4e0b3e58fbcfe",
+    "qa.json": "d937f2b6887beeb9ba7b5742cae6f9e4b4758d273be716a4c36475f23ed50553",
+    "tax_market_sample.parquet": "4ede5c8f0b4542f749ba64c7000097581939c8d56196e436c88e6a6e58f2ce78",
+    "chart_data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "chart_data/A04.3_fig01_tax_vs_market_coefficients.csv": "a80a16b70edf491842194711486d17638072c4fed0eef8aab13c4121d02533d2",
+    "chart_data/A04.3_fig02_component_changes.csv": "af5465ae5a063f9e5c6604c0b5636438f869d8f0b1204645cda19799b776e16f"
+  }
+}
