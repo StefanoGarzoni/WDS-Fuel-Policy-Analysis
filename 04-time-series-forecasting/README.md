@@ -25,3 +25,7 @@ See [project navigation](../README.md) for the full six-phase hierarchy.
 ## P4-S01 — Implemented retrospective forecasting benchmark
 
 Separate `phase4/forecasting` branch from reviewed S06 checkpoint; no Phase 3 merge required. [Design](RESEARCH_DESIGN.md) · [Results](RESULTS.md) · [Decisions](DECISIONS.md). Run `scripts/run_forecast_benchmark.py --s01 <accepted S01 ZIP> --out <new external directory>`. Runtime pending. No new SQL or dependency installation.
+
+## Existing Phase 3 sparse clone
+
+If `run_forecast_benchmark.py` is absent locally after checking out the forecast commit, first inspect `git config --bool core.sparseCheckout`. For a cone-mode sparse checkout use `git sparse-checkout add 04-time-series-forecasting` (retain existing Phase 3 paths). For a non-cone checkout append `/04-time-series-forecasting/` through `git sparse-checkout add --stdin`. Then `git sparse-checkout reapply`; verify runner path and Git blob hash before execution. Do not disable sparse checkout and materialize the full raw-data repository. If sparse checkout is disabled, restore only the runner from HEAD after checking a clean tree. Incident 2026-12-12: owner log confirms S06 import/push PASS and forecast checkout ff117c5, then local file missing before Python started; remote runner blob edd010bffb25c604949bbeed8ac7986e826ad41b verified. Local sparse configuration remains to be confirmed. No forecast results produced in that attempt.
