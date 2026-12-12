@@ -96,4 +96,6 @@ P3-S05 runtime/review PASS for A02.4, A03.4 and A03.1–3 extensions. Independen
 - [A08.3](08-advanced-discovery/A08.3/RESULTS.md): [A] Original Eurostat direct Russian crude import share peaks at 30.87% Nov 2022; reported zero Dec 2022–Aug 2026. Emergency-stock lag coefficient negative for both fuels in core and extended models.
 - [A08.4](08-advanced-discovery/A08.4/RESULTS.md): [D] All-donor benchmark gross post gap 2022 petrol −21.21/diesel −25.14 cent/L; 2026 −9.33/−5.95. 2026 donor-set diesel range −29.56 to +.85.
 
-Four additional reviewed analyses, 17 figure triples, 24 econometric specifications and 100 paired ML scores. All 85 archive files/80 manifest artifacts verified, publication pending. 19 market analyses, 142 figure triples, 222 econometric specifications (not independent experiments). No new causal/operational forecast claim.
+Four additional reviewed analyses, 17 figure triples, 24 econometric specifications and 100 paired ML scores. All 85 archive files/80 manifest artifacts verified, publication PASS at 495ae6e. 19 market analyses, 142 figure triples, 222 econometric specifications (not independent experiments). No new causal/operational forecast claim.
+
+S06 archive import (85 files) and push PASS at `495ae6e876568353e8d85cbe9d097aa6dc675dfe`; 80/80 declared artifact paths and sizes independently reconciled against remote tree. Remote byte-for-byte recomputation not performed for this extension. Original six-archive committed-byte gate remains valid.

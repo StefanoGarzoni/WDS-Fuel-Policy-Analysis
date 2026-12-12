@@ -26,5 +26,8 @@
   "synthetic_weight_sum_max_error": 2.220446049250313e-16,
   "synthetic_accounting_max_csv_error": 5.551115123125783e-14,
   "research_tables_modified": false,
-  "artifact_publication_pending": true
+  "artifact_publication_pending": false,
+  "artifact_publication_commit": "495ae6e876568353e8d85cbe9d097aa6dc675dfe",
+  "remote_manifest_paths_and_sizes_verified": 80,
+  "remote_blob_bytes_independently_recomputed": false
 }
