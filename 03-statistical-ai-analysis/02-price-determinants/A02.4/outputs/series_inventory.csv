@@ -1,0 +1,13 @@
+source_id,dataset,series,product,market,service,network,measure_basis,delivery_basis,frequency,unit,series_key,months,agreed_months,first,last,source_cells
+FUEL_MARKET__REFINED_WHOLESALE,wholesale,FIGISC_MONTHLY_CIF_MED_COMPONENT,diesel,Mediterranean,not_specified,not_specified,CIF MED; source grade unspecified,CIF,M,EUR/L,02889d6df19299c9,65,65,2019-01-01,2024-05-01,65
+FUEL_MARKET__REFINED_WHOLESALE,wholesale,FIGISC_MONTHLY_CIF_MED_COMPONENT,petrol,Mediterranean,not_specified,not_specified,CIF MED; source grade unspecified,CIF,M,EUR/L,6d04b27eb71e73f1,65,65,2019-01-01,2024-05-01,65
+FUEL_MARKET__REFINED_WHOLESALE,wholesale,MIMIT_MONTHLY_CIF_MED,diesel,Mediterranean,not_specified,not_specified,CIF MED 10ppm,CIF,M,EUR/L,7cda14f66497a228,58,55,2022-01-01,2026-10-01,1032
+FUEL_MARKET__REFINED_WHOLESALE,wholesale,MIMIT_MONTHLY_CIF_MED,petrol,Mediterranean,not_specified,not_specified,CIF MED 10ppm,CIF,M,EUR/L,ae1f5cd4c789da98,58,57,2022-01-01,2026-10-01,1032
+FUEL_MARKET__REFINED_WHOLESALE,wholesale,MIMIT_QUARTERLY_CIF_MED,diesel,Mediterranean,not_specified,not_specified,CIF MED 10ppm,CIF,M,EUR/L,212f4b2839e531fc,54,54,2022-01-01,2026-09-01,281
+FUEL_MARKET__REFINED_WHOLESALE,wholesale,MIMIT_QUARTERLY_CIF_MED,petrol,Mediterranean,not_specified,not_specified,CIF MED 10ppm,CIF,M,EUR/L,f0e18a0526a3fee3,57,57,2022-01-01,2026-09-01,297
+FUEL_MARKET__RETAIL_MARGINS,margin,FIGISC_MONTHLY_GROSS_MARGIN,diesel,IT,not_specified,not_specified,published gross distribution margin,not_applicable,M,EUR/L,50ee3259bea7728e,65,65,2019-01-01,2024-05-01,65
+FUEL_MARKET__RETAIL_MARGINS,margin,FIGISC_MONTHLY_GROSS_MARGIN,petrol,IT,not_specified,not_specified,published gross distribution margin,not_applicable,M,EUR/L,848bfb273d4e9abd,65,65,2019-01-01,2024-05-01,65
+FUEL_MARKET__RETAIL_MARGINS,margin,MIMIT_MONTHLY_THEORETICAL_MARGIN,diesel,IT,not_specified,not_specified,gross theoretical distribution,not_applicable,M,EUR/L,052edfcf42953e2d,58,54,2022-01-01,2026-10-01,1026
+FUEL_MARKET__RETAIL_MARGINS,margin,MIMIT_MONTHLY_THEORETICAL_MARGIN,petrol,IT,not_specified,not_specified,gross theoretical distribution,not_applicable,M,EUR/L,f73dd28bb5e1f2f9,58,55,2022-01-01,2026-10-01,1032
+FUEL_MARKET__RETAIL_MARGINS,margin,MIMIT_QUARTERLY_THEORETICAL_MARGIN,diesel,IT,not_specified,not_specified,gross theoretical distribution,not_applicable,M,EUR/L,c70894de94efc21b,56,56,2022-01-01,2026-09-01,296
+FUEL_MARKET__RETAIL_MARGINS,margin,MIMIT_QUARTERLY_THEORETICAL_MARGIN,petrol,IT,not_specified,not_specified,gross theoretical distribution,not_applicable,M,EUR/L,1f5723d3c6508ef5,57,57,2022-01-01,2026-09-01,297

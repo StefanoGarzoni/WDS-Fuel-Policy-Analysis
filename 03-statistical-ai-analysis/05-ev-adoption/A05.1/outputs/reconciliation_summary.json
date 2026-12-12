@@ -1,0 +1,45 @@
+{
+  "all": {
+    "n_months": 84,
+    "n_identical": 84,
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "max_abs_pct": 0.0
+  },
+  "bev": {
+    "n_months": 66,
+    "n_identical": 66,
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "max_abs_pct": 0.0
+  },
+  "phev": {
+    "n_months": 84,
+    "n_identical": 84,
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "max_abs_pct": 0.0
+  },
+  "ev": {
+    "n_months": 66,
+    "n_identical": 66,
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "max_abs_pct": 0.0
+  },
+  "bev_share_pp": {
+    "n": 66,
+    "mean_abs_pp": 0.0,
+    "max_abs_pp": 0.0
+  },
+  "phev_share_pp": {
+    "n": 84,
+    "mean_abs_pp": 0.0,
+    "max_abs_pp": 0.0
+  },
+  "ev_share_pp": {
+    "n": 66,
+    "mean_abs_pp": 0.0,
+    "max_abs_pp": 0.0
+  }
+}

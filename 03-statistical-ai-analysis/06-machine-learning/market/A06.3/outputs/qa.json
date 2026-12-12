@@ -1,0 +1,9 @@
+{
+  "series": 10,
+  "benchmark_models": 60,
+  "validation_evaluations": 450,
+  "holdout_predictions": 4968,
+  "selection_uses_test": false,
+  "forecast_claim": false,
+  "test_window": "2025\u2013available 2026"
+}

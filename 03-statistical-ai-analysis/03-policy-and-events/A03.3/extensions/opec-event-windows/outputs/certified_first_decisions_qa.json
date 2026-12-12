@@ -1,0 +1,23 @@
+{
+  "rows": 84,
+  "keys": [
+    "source_id",
+    "release_key",
+    "decision_index"
+  ],
+  "missing": {
+    "source_id": 0,
+    "release_key": 0,
+    "decision_index": 0,
+    "decision_type": 0,
+    "published_date": 0,
+    "available_from_date": 0,
+    "quantity_value": 31,
+    "unit_text": 31,
+    "effective_from": 54,
+    "source_snapshot_sha256": 0,
+    "url": 0,
+    "attribution": 0
+  },
+  "seconds": 0.034
+}

@@ -1,0 +1,235 @@
+{
+  "commit": "a0199aa1e50db1f495b4b5d84949ca197c16c15e",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "database": "WDS_analytical_restore_a83b59ef93d66d1f",
+  "study_start": "2019-01-01",
+  "study_end_exclusive": "2026-01-01",
+  "utc": "2026-12-11T18:25:54.496130+00:00",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A00",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "outputs/aggregation_run.parquet",
+      "bytes": 4549,
+      "sha256": "60cbdf95b8377517d851d20ec68a35b3d2a6a60cd289f87470909ab69c0185be"
+    },
+    {
+      "path": "outputs/aggregation_run_qa.json",
+      "bytes": 268,
+      "sha256": "786544f982b557810238a80b2e11c89c68472275b18bad1bdd9c1602bda0035f"
+    },
+    {
+      "path": "outputs/brand_peer_annual.parquet",
+      "bytes": 13945,
+      "sha256": "b0c2825b8d0c0e2c866959fb84e08b24dff6a1e3302436a57ffc1a8805a533cd"
+    },
+    {
+      "path": "outputs/brand_peer_annual_qa.json",
+      "bytes": 333,
+      "sha256": "3cf85790be3cab517ef472c5c9c477744e25bdb7c0a7e27db3ebd09ba32ab1a0"
+    },
+    {
+      "path": "outputs/brent_fx_daily.parquet",
+      "bytes": 198247,
+      "sha256": "bd339d3f384a10108dd7a34d047cccae5037fb5c430d99030dbdfd2447b0476a"
+    },
+    {
+      "path": "outputs/brent_fx_daily_qa.json",
+      "bytes": 411,
+      "sha256": "4638e43823d661ca2fad9aa09abcf18b9a036f967c6a201275d8523fe599da44"
+    },
+    {
+      "path": "outputs/eu_weekly.parquet",
+      "bytes": 227621,
+      "sha256": "6d932a3a1468ccb0a0bbd589b6a77a81ee7d6cff186f48c981b8dca7ae7a30c2"
+    },
+    {
+      "path": "outputs/eu_weekly_qa.json",
+      "bytes": 490,
+      "sha256": "f85963ab967f8f8ffabbc49e48a6aaeac0849066911e52d84f89c97ee3e0def4"
+    },
+    {
+      "path": "outputs/excise_features.parquet",
+      "bytes": 8739,
+      "sha256": "fe1e1fbdd2c54864578c3d6b0c252d72773d2ca936858d68327eb071797c8a96"
+    },
+    {
+      "path": "outputs/excise_features_qa.json",
+      "bytes": 451,
+      "sha256": "94d231fa0996185eb0d8134b5271958e17f540631c21e5c931549960a7e7024d"
+    },
+    {
+      "path": "outputs/mase_prices.parquet",
+      "bytes": 72168,
+      "sha256": "8bf58991a9799eb94b2a203d1691c17cd807b887fd76162ad9a57299fa2dd0de"
+    },
+    {
+      "path": "outputs/mase_prices_qa.json",
+      "bytes": 495,
+      "sha256": "c1e529a636bbcc865c845f45ce0152dbe00fa97b562f93c130a32a0121ce1fde"
+    },
+    {
+      "path": "outputs/mimit_national_daily.parquet",
+      "bytes": 438994,
+      "sha256": "47c66f471ffcfb9dca2879141ee46bcc6cf0f565c970d4f7896836d519d57598"
+    },
+    {
+      "path": "outputs/mimit_national_daily_qa.json",
+      "bytes": 515,
+      "sha256": "983dc03e36da528b0cbc47f533562314e806af99ad2063188c9f2faab5112f97"
+    },
+    {
+      "path": "outputs/mimit_national_monthly.parquet",
+      "bytes": 35049,
+      "sha256": "26c7d8423489d8fae19c190d17c2a7ba30ccdb548cb3b317f02eec774fb8f2ba"
+    },
+    {
+      "path": "outputs/mimit_national_weekly.parquet",
+      "bytes": 117998,
+      "sha256": "94437ecc05e521d9f2ee27dd24c4c8a8d448933ec8b6d111283a0074467ac439"
+    },
+    {
+      "path": "outputs/mimit_province_monthly.parquet",
+      "bytes": 1536864,
+      "sha256": "a71ed0c7673c9d2cdda2110143716bab8f2c0b82e32f82b8d25c160500e8b7f3"
+    },
+    {
+      "path": "outputs/mimit_province_monthly_qa.json",
+      "bytes": 614,
+      "sha256": "38ce401a73d42258c847d5441e491ea4e6d837f5ada2417ba33eb8baf0d7423a"
+    },
+    {
+      "path": "outputs/mimit_regional_monthly.parquet",
+      "bytes": 485674,
+      "sha256": "65a6b657cf49e8606648fc5666c67c20a2db27fe422c53ecc76e8e0552678235"
+    },
+    {
+      "path": "outputs/opec_features.parquet",
+      "bytes": 14777,
+      "sha256": "8253f8e18bad777b5bf19625e6e01d1b4cff7f9a477eb8caf2cce1d912894749"
+    },
+    {
+      "path": "outputs/opec_features_qa.json",
+      "bytes": 834,
+      "sha256": "e424bc52f61f627c17dab07a5535fee0ee00ea66b473f9f0cc24a881c9a3e81c"
+    },
+    {
+      "path": "outputs/policy_events.parquet",
+      "bytes": 56432,
+      "sha256": "88a45a660654fe21394d558622e1910ee4a493455fe22f494182c53fd2899f11"
+    },
+    {
+      "path": "outputs/policy_events_qa.json",
+      "bytes": 450,
+      "sha256": "12241d9fdc9dfced3c980d7598ee9456a57a80ec52915b10e5788c2cd7fb0df7"
+    },
+    {
+      "path": "outputs/press_features.parquet",
+      "bytes": 8703,
+      "sha256": "f6daea651eab962967f5f2be3ebb6a856ec45715e47b734a284706caadf8df8b"
+    },
+    {
+      "path": "outputs/press_features_qa.json",
+      "bytes": 461,
+      "sha256": "b25b64ee6fe3a28d69d4284d2c4a3a85500f644de3681772358590cc939cd0fc"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 381,
+      "sha256": "de169695b91011bac5c37acde7f570c0e52f82d5a01c0248dde6ed063b1c6c80"
+    },
+    {
+      "path": "outputs/sanction_features.parquet",
+      "bytes": 9489,
+      "sha256": "5bbc5d6be812af0a29441e53a7ecfdc3a2a8eee6b7aca4022f027aba34d090e8"
+    },
+    {
+      "path": "outputs/sanction_features_qa.json",
+      "bytes": 473,
+      "sha256": "0b6e89d7bbab4938237db669900766cadf3ff5ae307e106d396e5d068bbba012"
+    },
+    {
+      "path": "outputs/source_snapshots.parquet",
+      "bytes": 419676,
+      "sha256": "337c53cfd5a39d50407ea65bfcd045ece75459688b03557f0f54bdba8c4793db"
+    },
+    {
+      "path": "outputs/source_snapshots_qa.json",
+      "bytes": 225,
+      "sha256": "9dd8a119a6652f976fcfd24aea10c98b2d10d2eeba74c867d3239a1e9e4f1389"
+    },
+    {
+      "path": "queries/aggregation_run.sql",
+      "bytes": 172,
+      "sha256": "2f7fbc3886f44f85cf47e7101bd6ead8e4958ee1ebc3d545e5b8becc0d0a2a34"
+    },
+    {
+      "path": "queries/brand_peer_annual.sql",
+      "bytes": 1663,
+      "sha256": "dd66f4a2842860a660a412cfc0e03d7201ecdeb1628bf12a19e61bcaf3dd0669"
+    },
+    {
+      "path": "queries/brent_fx_daily.sql",
+      "bytes": 268,
+      "sha256": "90376c21f0b5e6f18d3bb71f2f09dee8de5702a6ec4673196d4a04f15860fff2"
+    },
+    {
+      "path": "queries/eu_weekly.sql",
+      "bytes": 415,
+      "sha256": "28fb80aaa468b67e2eb5fbcbc52a2035f7735a7d1ccab5d067f983082390fe02"
+    },
+    {
+      "path": "queries/excise_features.sql",
+      "bytes": 115,
+      "sha256": "69d4886e9f7e63c7949bfb8ee3e6fdefe857898e782fa13b74ae9187f898c297"
+    },
+    {
+      "path": "queries/mase_prices.sql",
+      "bytes": 563,
+      "sha256": "a9dd9f910d9a59c2317864f378be741ac17261ad68580fd35ee3fee963a2d538"
+    },
+    {
+      "path": "queries/mimit_national_daily.sql",
+      "bytes": 856,
+      "sha256": "7ad5061696aa01d2eedf577d03336b04780cac454ea64c8771a039ca7d32fba8"
+    },
+    {
+      "path": "queries/mimit_province_monthly.sql",
+      "bytes": 951,
+      "sha256": "50f76fea93a6226fab37d19b7775d7e6f4e1d34abf0d35de351499b814879d30"
+    },
+    {
+      "path": "queries/opec_features.sql",
+      "bytes": 113,
+      "sha256": "2940da1b3a38c639fe223e83107427de3405447b573e1424a58959d806e5c47a"
+    },
+    {
+      "path": "queries/policy_events.sql",
+      "bytes": 351,
+      "sha256": "fca7141bd638cccf23b948a0e30aee2e306b6a5f4779e09a4fc8dcccd5859b77"
+    },
+    {
+      "path": "queries/press_features.sql",
+      "bytes": 112,
+      "sha256": "55228f01df848ece2aaef37c15011840d66fe274598ca18bb9acef50892dbee0"
+    },
+    {
+      "path": "queries/sanction_features.sql",
+      "bytes": 106,
+      "sha256": "84c386e9216809d8d2899067c36fc344135c701d3e2576ed4963a44b92b105b9"
+    },
+    {
+      "path": "queries/source_snapshots.sql",
+      "bytes": 121,
+      "sha256": "6b4ea72643c496f786b3268f808075a1e0fc28c06048398569bc86403da40107"
+    }
+  ]
+}

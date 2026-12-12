@@ -1,0 +1,21 @@
+source,frequency,country,fuel,window,model_id,analysis_id,target,method,n_obs,unit,lag_max,r_squared,condition_number,ljung_box_p_sample_order,sample_start,sample_end,calendar_rows,dropped_rows
+MASE,month,IT,diesel,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,84,log-point/log-point,3,0.5710657064266026,31.536065505053543,0.020023767114936013,2019-01-01,2025-12-01,84,0
+MASE,month,IT,diesel,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,163,log-point/log-point,3,0.8248693785649368,33.94157092621075,0.13800448370672466,2005-01-01,2018-12-01,168,5
+MASE,month,IT,petrol,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,84,log-point/log-point,3,0.6024673223046004,31.536065505053543,0.039638951685327495,2019-01-01,2025-12-01,84,0
+MASE,month,IT,petrol,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,163,log-point/log-point,3,0.7510471776486858,33.94157092621075,0.037749354014802644,2005-01-01,2018-12-01,168,5
+Oil Bulletin,week,DE,diesel,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3447632455610634,54.10677989426308,8.830186683380393e-09,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,DE,diesel,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.3210146624558545,65.16708599292889,1.917829704523028e-09,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,DE,petrol,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.39124879352407516,54.10677989426308,0.004647511084995557,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,DE,petrol,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.31554994380663426,65.16708599292889,3.444400223475552e-08,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,ES,diesel,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.4399382068084231,54.10677989426308,1.0216646182266655e-20,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,ES,diesel,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.7009260488413054,65.07467691412529,0.01720720728637452,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,ES,petrol,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.47468760814489974,54.10677989426308,3.481277580046477e-07,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,ES,petrol,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.6166921632516327,65.07467691412529,2.143048636646197e-05,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,FR,diesel,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3012382253502093,54.10677989426308,3.616070189254924e-06,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,FR,diesel,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.6768814378447893,65.16708599292889,0.2947587807314164,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,FR,petrol,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.31929845567891,54.10677989426308,0.005000487946297426,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,FR,petrol,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.5216109391268584,65.16708599292889,0.15590664609056554,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,IT,diesel,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3398362321991053,54.10677989426308,2.5673277272962094e-10,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,IT,diesel,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.6474911526092011,65.07467691412529,0.0003828958592734479,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,IT,petrol,core,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.38938306812855317,54.10677989426308,2.2298540617067193e-09,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,IT,petrol,historical,asymmetric_eur,A02.3,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.593242723138679,65.07467691412529,0.00035069062119173685,2005-02-07,2018-12-17,731,85

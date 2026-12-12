@@ -1,0 +1,15 @@
+source,frequency,country,fuel,window,feature,lag,n_obs,pearson_r,last_pair_date,chart_value_unit
+MASE,month,IT,diesel,core,d_eur,0,84,0.580411870429563,2025-12-01,Pearson r
+MASE,month,IT,diesel,core,d_eur,1,84,0.4552680884148297,2025-12-01,Pearson r
+MASE,month,IT,diesel,core,d_eur,2,84,0.11821354242858446,2025-12-01,Pearson r
+MASE,month,IT,diesel,core,d_eur,3,84,-0.08771159754252228,2025-12-01,Pearson r
+MASE,month,IT,diesel,core,d_eur,4,84,-0.0009589135875852763,2025-12-01,Pearson r
+MASE,month,IT,diesel,core,d_eur,5,84,0.10213952082247992,2025-12-01,Pearson r
+MASE,month,IT,diesel,core,d_eur,6,84,0.07356590149819005,2025-12-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,0,94,0.6299521171572454,2026-10-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,1,94,0.38574191584031947,2026-10-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,2,94,0.01798458526250378,2026-10-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,3,94,-0.1566314785084317,2026-10-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,4,94,0.013901162556232003,2026-10-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,5,94,0.13239546469831823,2026-10-01,Pearson r
+MASE,month,IT,diesel,extended,d_eur,6,94,0.07596282019581076,2026-10-01,Pearson r

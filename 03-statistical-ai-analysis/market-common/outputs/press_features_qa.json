@@ -1,0 +1,20 @@
+{
+  "rows": 188,
+  "keys": [
+    "period_start",
+    "fuel_type"
+  ],
+  "missing": {
+    "price_source_id": 0,
+    "period_start": 0,
+    "fuel_type": 0,
+    "retail_price_eur_l": 0,
+    "press_prev_month_covered": 0,
+    "fuel_items_prev_month": 94,
+    "energy_items_prev_month": 94,
+    "last_relevant_published_date": 94
+  },
+  "seconds": 0.339,
+  "min_period_start": "2019-01-01 00:00:00",
+  "max_period_start": "2026-10-01 00:00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "analysis_id": "A04.1",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528"
+  },
+  "period": "2019-01-01..2025-12-01",
+  "definitions": "YoY=Q_t/Q_{t-12}-1; index base 2019 mean; lag convention price(t-k) vs consumption(t); seasonality=ratio to 2x12 centred MA",
+  "n_input_rows": 168,
+  "n_output_rows": 168,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 3.42,
+  "output_sha256": {
+    "annual_totals.csv": "7a0a2f9f06db698c03ed671918d5afc111050165e43726116f593f457578e67e",
+    "lag_correlations.csv": "ce93763027ad8ee6acea8bc893deb6ea580aad4906d0affb5f1d34a6843d4fa5",
+    "monthly_trends.csv": "47ab04637eed313c52f45efd267748cdbdca8ee654b2fd5d3c53347f7a189139",
+    "qa.json": "ac2f15f77b0171b5460b862892425994ba1e0fb5e50406beed108f64dcd6d87d",
+    "seasonality.csv": "21e6e0d542841cdb553fb10a01ed83fcf3218509c373e371776d04bcd3bb8ae5",
+    "chart_data/A04.1_fig01_monthly_trends.csv": "5b4210eca97037be69e1c24608409de23ac73f56dadfba418bb2cdcc53080f5a",
+    "chart_data/A04.1_fig02_index_2019.csv": "1b7bd253455b25329ba4b44263db920f205cb06eff649109cbb658767ced3438",
+    "chart_data/A04.1_fig03_yoy_heatmap.csv": "81fb1fd3e4e7538db454699ce7cfb1f05d7db96c883da8d3f436220074bc0951",
+    "chart_data/A04.1_fig04_lag_correlations.csv": "56cf1f808863d741fe226a7addc0bdc550a21f156c0fd23ab09223b874c8c86e",
+    "chart_data/A04.1_fig05_scatter_yoy.csv": "4a89d4361db914b31f4d5640f757fa441e64c074802d1616a7d18ba571888064",
+    "chart_data/A04.1_fig06_seasonality.csv": "21e6e0d542841cdb553fb10a01ed83fcf3218509c373e371776d04bcd3bb8ae5"
+  }
+}

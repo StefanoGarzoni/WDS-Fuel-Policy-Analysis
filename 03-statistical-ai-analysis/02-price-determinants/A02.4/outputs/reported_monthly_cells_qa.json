@@ -1,0 +1,33 @@
+{
+  "rows": 5553,
+  "keys": [
+    "observation_id"
+  ],
+  "missing": {
+    "observation_id": 0,
+    "source_id": 0,
+    "source_snapshot_sha256": 0,
+    "source_archive_sha256": 0,
+    "dataset": 0,
+    "series": 0,
+    "product": 0,
+    "market": 0,
+    "service": 0,
+    "network": 0,
+    "measure_basis": 0,
+    "delivery_basis": 0,
+    "frequency": 0,
+    "period_start": 0,
+    "period_end": 0,
+    "unit": 0,
+    "value": 0,
+    "source_url": 0,
+    "publication_vintage": 0,
+    "pdf_page": 0,
+    "locator": 0,
+    "corpus": 0
+  },
+  "seconds": 0.459,
+  "min_period_start": "2019-01-01 00:00:00",
+  "max_period_start": "2026-10-01 00:00:00"
+}

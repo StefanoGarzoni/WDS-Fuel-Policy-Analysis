@@ -1,0 +1,25 @@
+frequency,fuel,horizon,split,model,selected,n,mae_cent_l,rmse_cent_l,bias_cent_l,chart_value_unit
+month,diesel,1,test_common,arima,False,20,5.45150274572222,8.018868864843649,-1.6448143335177337,MAE cent/L
+month,diesel,3,test_common,arima,False,19,12.593313941016806,17.64641755557624,-7.554402309955656,MAE cent/L
+month,diesel,6,test_common,arima,False,16,18.549218181367387,24.15727969025613,-16.083456667881556,MAE cent/L
+month,diesel,1,test_common,boost,False,20,5.795141347819464,8.619987595967915,-2.265123055386099,MAE cent/L
+month,diesel,3,test_common,boost,False,19,13.273597743272067,19.240976465245158,-10.556863139785504,MAE cent/L
+month,diesel,6,test_common,boost,False,16,21.91867213093294,28.319262351489243,-21.036344193384203,MAE cent/L
+month,diesel,1,test_common,boost_market,False,20,6.101309842650925,8.751145395610843,-2.1599884205584683,MAE cent/L
+month,diesel,3,test_common,boost_market,False,19,12.754003158515422,18.752570266242486,-9.963596448763141,MAE cent/L
+month,diesel,6,test_common,boost_market,False,16,21.654811020190817,28.0344780946427,-20.767253976236898,MAE cent/L
+month,diesel,1,test_common,ets,False,20,5.448373224418694,8.125352556410812,-1.7588681489492486,MAE cent/L
+month,diesel,3,test_common,ets,False,19,11.947225370448244,17.253265897296153,-7.702565284424237,MAE cent/L
+month,diesel,6,test_common,ets,False,16,18.517463554146858,23.99876534235753,-16.03704064212184,MAE cent/L
+month,diesel,1,test_common,naive,True,20,5.452550000000002,8.134632059902893,-1.9284500000000002,MAE cent/L
+month,diesel,3,test_common,naive,True,19,12.271578947368418,17.514302792740263,-7.766210526315789,MAE cent/L
+month,diesel,6,test_common,naive,True,16,18.825437500000003,24.423525898454955,-16.428437499999998,MAE cent/L
+month,diesel,1,test_common,ridge,False,20,5.279221698136923,7.990911964321127,-2.3149515560552927,MAE cent/L
+month,diesel,3,test_common,ridge,False,19,12.643355084391672,18.41401199184414,-9.978768048634736,MAE cent/L
+month,diesel,6,test_common,ridge,False,16,20.54314523999134,26.75841201344984,-19.75649558868689,MAE cent/L
+month,diesel,1,test_common,ridge_market,False,20,5.414573319222558,8.053589740737578,-2.1928033709862738,MAE cent/L
+month,diesel,3,test_common,ridge_market,False,19,12.7333497304684,18.47136095342713,-9.991329155925703,MAE cent/L
+month,diesel,6,test_common,ridge_market,False,16,19.802015658784704,26.4611660426534,-19.372500014555342,MAE cent/L
+month,diesel,1,test_common,seasonal_naive,False,20,19.397599999999997,26.894902522597103,-10.921400000000004,MAE cent/L
+month,diesel,3,test_common,seasonal_naive,False,19,22.55431578947368,30.77888027955465,-15.806526315789474,MAE cent/L
+month,diesel,6,test_common,seasonal_naive,False,16,24.205125,32.96593331759318,-21.348375,MAE cent/L

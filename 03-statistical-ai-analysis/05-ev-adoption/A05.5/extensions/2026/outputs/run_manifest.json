@@ -1,0 +1,33 @@
+{
+  "analysis_id": "A05.5-ext2026",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly_2026.parquet": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9",
+    "03-statistical-ai-analysis/colleague-common/outputs/extracts/electricity_2026.parquet": "967173a0a01fd987459725630042128b9b3acbf16a14c8145484960bf0e1dd96"
+  },
+  "period": "2019-S1..2026-S1; public 2025-01..2026-10",
+  "definitions": "as main",
+  "n_input_rows": 180,
+  "n_output_rows": 15,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 1.23,
+  "output_sha256": {
+    "cost_scenarios_extended.csv": "3bc969870b6080c426acf62086c7b553cfefe200777e769e9cdf5cecbfef84fc",
+    "public_charging_monthly_2025_2026.csv": "e051549e820c7ebd59aef32b0b0ec4d4d3d43038cbb9ffefcd672d340aee384b",
+    "qa.json": "6293aae6900d0d2c006b67278614d7671904438e6518b5f8e44eb2d7a8366844",
+    "chart_data/A05.5x26_fig01_cost_with_2026S1.csv": "cc8df9ad49ae357ee4540a76dae21b2df542d75b52852be53d1848ccd0c30d0b",
+    "chart_data/A05.5x26_fig02_public_vs_fuel_monthly.csv": "e051549e820c7ebd59aef32b0b0ec4d4d3d43038cbb9ffefcd672d340aee384b"
+  }
+}

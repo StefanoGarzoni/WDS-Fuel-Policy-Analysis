@@ -1,0 +1,9 @@
+fuel,series,n,adf_stat,adf_p,adf_lags,kpss_stat,kpss_p_bounded,reading
+petrol,log_consumption,84,-1.0237123532494612,0.7445178258222149,8,0.8887376423896987,0.01,unit root / trend-stationary unresolved
+petrol,log_price,84,-1.5489501914218446,0.5091725466607442,2,0.865705511471312,0.01,unit root / trend-stationary unresolved
+petrol,dlog_consumption,83,-5.783417903526658,5.063786927786368e-07,7,0.023365821208649003,0.1,"stationary (ADF rejects, KPSS does not)"
+petrol,dlog_price,83,-7.468107861595086,5.1400357901957505e-11,1,0.10947393052487267,0.1,"stationary (ADF rejects, KPSS does not)"
+diesel,log_consumption,84,-4.675485975274652,9.35434722922838e-05,0,0.2610271622776125,0.1,"stationary (ADF rejects, KPSS does not)"
+diesel,log_price,84,-1.489597527368654,0.5386508736367842,0,0.8121224616502561,0.01,unit root / trend-stationary unresolved
+diesel,dlog_consumption,83,-3.506362648160746,0.007825183480228738,12,0.06737489125483241,0.1,"stationary (ADF rejects, KPSS does not)"
+diesel,dlog_price,83,-7.485329186659568,4.6553767047822775e-11,1,0.11748495797854679,0.1,"stationary (ADF rejects, KPSS does not)"

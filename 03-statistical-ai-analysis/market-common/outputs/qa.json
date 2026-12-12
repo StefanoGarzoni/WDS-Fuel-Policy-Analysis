@@ -1,0 +1,12 @@
+{
+  "daily_monthly_moments_equal": true,
+  "region_conservation": true,
+  "study_window": [
+    "2019-01-01",
+    "2026-01-01"
+  ],
+  "comparable_observations": 178087782,
+  "eligible": 178075743,
+  "unresolved_geography": 521790,
+  "brand_scope": "full weeks, matched native province, >=30 per own and other brand pool, top 12 by eligible rows among screened cells"
+}

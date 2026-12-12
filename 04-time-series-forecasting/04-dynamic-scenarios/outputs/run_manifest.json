@@ -1,0 +1,108 @@
+{
+  "commit": "f7d051a84721986149083b356c29006df1029a6c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "p4_s01_archive_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "p4_s02_archive_sha256": "ac4200bdb8a84651b7e00028703fca75b10cc6b4ec932a7ff053302b6de4e74a",
+  "scientific_review_pending": true,
+  "test_previously_explored": true,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.1",
+    "scipy": "1.15.3"
+  },
+  "analysis_id": "04-dynamic-scenarios",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/P4_S03_dynamic_mae_diesel.png",
+      "bytes": 188940,
+      "sha256": "5cb9514c068cf670106270335b66cc30a4b8e1574f8e961c1ccc9e12c4013257"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_mae_diesel.svg",
+      "bytes": 37520,
+      "sha256": "efc8d77d215952ef94c88e98138775fff5d388ec520acbaee6b647756f938c87"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_mae_petrol.png",
+      "bytes": 183305,
+      "sha256": "536dc834b7e3602043129a0b941c57b1c6cd452282bd023e060552f16eb5ff87"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_mae_petrol.svg",
+      "bytes": 36126,
+      "sha256": "65ba2675927a73c398c113f9d31acf3dec555ca926e9291d5a7f641e7570b783"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_scenarios_diesel.png",
+      "bytes": 149323,
+      "sha256": "b6d1793509428aefcb76b360870e773259e4904eb789b193911810f5655058cf"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_scenarios_diesel.svg",
+      "bytes": 44517,
+      "sha256": "1b4a65c0cff2384f777d3c9fcc326917229d90efe404627a2321b736bdfb76c0"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_scenarios_petrol.png",
+      "bytes": 144185,
+      "sha256": "9f401184b588cbcc0e892366e3d79ace754e545154453169f5a609d624be3c98"
+    },
+    {
+      "path": "figures/P4_S03_dynamic_scenarios_petrol.svg",
+      "bytes": 43385,
+      "sha256": "e54a73506e8b5a7afb96cba59072fdd23140e23e97a7349dc9a0aa5e1acbb647"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_dynamic_mae_diesel.csv",
+      "bytes": 1818,
+      "sha256": "f1a8b5ef1a4e3262e18a3d69d131327bc77fa74a10ce323f05d858ec82142156"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_dynamic_mae_petrol.csv",
+      "bytes": 1829,
+      "sha256": "646b909947e5bd326e8ac2621b27fcea0f5f3be9c081639a42f047497364094c"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_dynamic_scenarios_diesel.csv",
+      "bytes": 7332,
+      "sha256": "616be830e517ae952a36ecf1a56a066e229fef2d8fa0be592e0326654baf0e4d"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_dynamic_scenarios_petrol.csv",
+      "bytes": 7445,
+      "sha256": "54c7412a26187e20f4fc399b02ec962eb6dae496469b815bc50bb10caca6c31d"
+    },
+    {
+      "path": "outputs/coefficients.csv",
+      "bytes": 17512,
+      "sha256": "2a1445eb62faf598456e39b25bec451934ec5c68e14e85f185db4fd1ddf56422"
+    },
+    {
+      "path": "outputs/conditional_scenarios.csv",
+      "bytes": 14136,
+      "sha256": "4b3ec298db5557fbbeade8319c7febce8b2c2ffff97c5d142773475c4ee54cbd"
+    },
+    {
+      "path": "outputs/fit_failures.csv",
+      "bytes": 20,
+      "sha256": "a202225972bf14048e45d59595eeee5c04f4280940d63dac7d4e4dbadab66104"
+    },
+    {
+      "path": "outputs/model_metrics.csv",
+      "bytes": 6456,
+      "sha256": "8daf2e216287e3741f6634407404e2eae0d932c7221c15a89ea1c435d3a68cde"
+    },
+    {
+      "path": "outputs/paired_predictions.csv",
+      "bytes": 179793,
+      "sha256": "6814d64c8c9f80c5193671752f5750ca6fcff3c1471590f419689fbabe27b003"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 203,
+      "sha256": "8e25a3253c273ec741208d44668e8708993b9272ce8fcf566b7fe9517387fc1a"
+    }
+  ]
+}

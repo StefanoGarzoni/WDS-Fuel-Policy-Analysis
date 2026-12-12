@@ -1,0 +1,78 @@
+{
+  "commit": "b190603ff4e494dee8aa9c911fd44ca85944374c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s03_archive_sha256": "90bd04117e653da7188ac42d3996616ea01f0680554770749941d8eebaa4fd7e",
+  "s04_archive_sha256": "8af2584f206e2d5b3d0d657aafa381a647df657c3a7563b1d3667eded3086fdf",
+  "seed": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A03.1",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A03_1_robust_IT_2022_cut.png",
+      "bytes": 136554,
+      "sha256": "3c73324e456369fa712d3ca1f875056693785024507f5c46fbcdf29f3f67acc4"
+    },
+    {
+      "path": "figures/A03_1_robust_IT_2022_cut.svg",
+      "bytes": 34282,
+      "sha256": "72c24e354591b2a5724c5c563ed9042e3c4a24f0c18397a2b5a5ef05c83e875d"
+    },
+    {
+      "path": "figures/A03_1_robust_IT_2023_restore.png",
+      "bytes": 116537,
+      "sha256": "6fa42a926dd93be596b45a8cd23484cb0f37f05294363b1a9f4b9f6f526919b6"
+    },
+    {
+      "path": "figures/A03_1_robust_IT_2023_restore.svg",
+      "bytes": 31906,
+      "sha256": "8c4deb4e987f592d6c23d642a425b35eed8a21ae67cb6a16570e37773b6a2a3a"
+    },
+    {
+      "path": "figures/A03_1_robust_IT_2026_cut.png",
+      "bytes": 116926,
+      "sha256": "e0c5ce03cc13c5d33ce929064501bd665b222a1f07bdedca23dd84e949063210"
+    },
+    {
+      "path": "figures/A03_1_robust_IT_2026_cut.svg",
+      "bytes": 31472,
+      "sha256": "9198f147d0cdcc3c00f100c663a92fa704c2052a9436e4950fc0c828a992ccf7"
+    },
+    {
+      "path": "outputs/chart_data/A03_1_robust_IT_2022_cut.csv",
+      "bytes": 522,
+      "sha256": "09a094a00a8af0aed89c269a6eb5d2f923ad0e37eb25aaa3077a925772caac9d"
+    },
+    {
+      "path": "outputs/chart_data/A03_1_robust_IT_2023_restore.csv",
+      "bytes": 578,
+      "sha256": "a4543813759eaa61fa2d11413ffbcdd1e16e973ba729327d4869b648c55785fb"
+    },
+    {
+      "path": "outputs/chart_data/A03_1_robust_IT_2026_cut.csv",
+      "bytes": 555,
+      "sha256": "eb7a1a8bfe8f6b2ed3a046b7244d7aee3a197ef41441ba4e517ef95de791ed51"
+    },
+    {
+      "path": "outputs/daily_window_sensitivity.csv",
+      "bytes": 9581,
+      "sha256": "0e89b78844022ab7d9aafd7ce78048406d094fad73fcc18a45827f310376cec5"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 99,
+      "sha256": "c4ec8326bbe1425386a716614d12d12c2d6fc93c93d5ef431e469e06dbc4a57d"
+    }
+  ]
+}

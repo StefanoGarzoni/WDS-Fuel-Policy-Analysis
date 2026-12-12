@@ -1,0 +1,46 @@
+{
+  "status": "REVIEWED_RETROSPECTIVE",
+  "date": "2026-12-12",
+  "code_commit": "5858bf2a63b447210cf6dd0212fc40a94ef1be6b",
+  "remote_head_confirmed": true,
+  "owner_exit_code": 0,
+  "owner_s01_s02_committed_pass": 45,
+  "models": [
+    {
+      "model": "chronos2",
+      "jobs": 705,
+      "failed_calls": 0,
+      "archive": "WDS_P45_S03_chronos2_20261212-141058_EVIDENCE.zip",
+      "reported_sha256": "d0897bf0402efb6c4cffb9e29ccabba5603843581625725ec36e34568a7c6802"
+    },
+    {
+      "model": "timesfm30",
+      "jobs": 705,
+      "failed_calls": 0,
+      "archive": "WDS_P45_S03_timesfm30_20261212-141149_EVIDENCE.zip",
+      "reported_sha256": "e96bf798d62361aea6142ee9bcc161a1a7ef41240a7970ba585d8819c5198275"
+    },
+    {
+      "model": "timesfm25",
+      "jobs": 705,
+      "failed_calls": 0,
+      "archive": "WDS_P45_S03_timesfm25_20261212-141443_EVIDENCE.zip",
+      "reported_sha256": "9ac8430eaadb2c54151475d6e1eb70338fe65b43011c01820dc63a8cbc71b701"
+    }
+  ],
+  "expected_prediction_rows": 11718,
+  "reported_successful_jobs": 2115,
+  "archive_bytes_received": true,
+  "independent_archive_validation": true,
+  "scientific_review_pending": false,
+  "publication_pending": false,
+  "actual_prediction_rows": 11718,
+  "archive_files": 33,
+  "manifest_artifacts": 30,
+  "metrics_recomputed": 1128,
+  "max_abs_metric_difference": 8.881784197001252e-14,
+  "context_windows_checked": 363,
+  "returned_quantile_crossings": 0,
+  "publication_commit": "5a95c4aabd5d0beda6a5d98e2903dce256a7991b",
+  "owner_committed_byte_gate_pass": true
+}

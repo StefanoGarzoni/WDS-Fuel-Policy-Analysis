@@ -1,0 +1,30 @@
+{
+  "rows": 95,
+  "keys": [
+    "available_month"
+  ],
+  "missing": {
+    "available_month": 0,
+    "releases_available": 0,
+    "decisions_certifiable": 0,
+    "decisions_first_publication": 0,
+    "decisions_repeat": 0,
+    "decisions_restricted_excluded": 0,
+    "first_increase": 0,
+    "first_decrease": 0,
+    "first_level": 0,
+    "first_maintain": 0,
+    "first_extension": 0,
+    "first_compensation": 0,
+    "first_reaffirmation": 0,
+    "first_adjustment": 0,
+    "signed_change_mb_d_as_printed": 0,
+    "signed_change_thousand_barrels_per_day_as_printed": 0,
+    "directed_other_unit_or_no_quantity": 0,
+    "table_cells_certifiable": 0,
+    "table_cells_restricted": 0
+  },
+  "seconds": 0.119,
+  "min_available_month": "2019-01-01 00:00:00",
+  "max_available_month": "2026-11-01 00:00:00"
+}

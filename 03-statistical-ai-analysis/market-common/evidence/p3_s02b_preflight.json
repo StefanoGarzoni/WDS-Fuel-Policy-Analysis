@@ -1,0 +1,13 @@
+{
+  "status": "PASS_SYNTHETIC_COMPONENT_CHECKS_NOT_FULL_RUNTIME",
+  "date": "2026-12-11",
+  "calendar_HAC_contiguous_max_abs_difference": 1.3877787807814457e-17,
+  "calendar_HAC_gap_changes_covariance": true,
+  "matched_brand_iso_weeks": {
+    "2025": 38,
+    "2026": 38,
+    "first": 2,
+    "last": 39
+  },
+  "test_scope": "Independently executed equivalent calendar covariance function and ISO-week window checks in reviewer environment; full published runner and live 2026 SQL still pending."
+}

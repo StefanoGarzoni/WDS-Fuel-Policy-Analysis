@@ -1,0 +1,14 @@
+{
+  "certified_items": 1769,
+  "rule_counts": {
+    "fuel": 62,
+    "energy": 38,
+    "not_relevant": 1669
+  },
+  "train_items": 833,
+  "test_items": 936,
+  "review_sample": 30,
+  "human_ground_truth": false,
+  "independent_sample_review_pending": true,
+  "metric_target": "agreement with adopted rule, not semantic validity"
+}

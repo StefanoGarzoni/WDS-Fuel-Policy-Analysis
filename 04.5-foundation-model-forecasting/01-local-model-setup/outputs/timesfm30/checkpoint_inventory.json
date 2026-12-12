@@ -1,0 +1,28 @@
+{
+  "model": "timesfm30",
+  "repo_id": "google/timesfm-3.0-pytorch",
+  "revision": "2f9d3c45d5de6fd2c4107c48aa65622e12d42ad9",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 1273,
+      "sha256": "ff17bbc07b792c5a904cca265b8468579d736a4fe84981da25eb871b0a125bc6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 7270,
+      "sha256": "3e36db7240d23adb6ac6d7d931892dcc5706a14a7d31581f08c35d2f25736dfd"
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 1322898824,
+      "sha256": "a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1408,
+      "sha256": "71244410163eea36178f71548af6a57e82d0ffe8a5e75d7e289e9ad193008b1a"
+    }
+  ],
+  "snapshot_bytes": 1322908775
+}

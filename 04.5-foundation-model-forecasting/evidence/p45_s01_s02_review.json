@@ -1,0 +1,70 @@
+{
+  "status": "REVIEWED_RETROSPECTIVE",
+  "code_commit": "04e863adfeeac94b472adda3a961cb17d6af7d23",
+  "archives": [
+    {
+      "stage": "S01",
+      "model": "timesfm25",
+      "name": "WDS_P45_S01_timesfm25_20261212-133334_EVIDENCE.zip",
+      "sha256": "ce040bf63c23bbefe0a7d935e9787f663c2c94bd6b30cd775aa32957ded2ada5",
+      "files": 5
+    },
+    {
+      "stage": "S01",
+      "model": "timesfm30",
+      "name": "WDS_P45_S01_timesfm30_20261212-133831_EVIDENCE.zip",
+      "sha256": "72eb9bb7273cf59fe04ca77d636076efd7934b0b28bf098efbba6629667134a2",
+      "files": 5
+    },
+    {
+      "stage": "S01",
+      "model": "chronos2",
+      "name": "WDS_P45_S01_chronos2_20261212-134456_EVIDENCE.zip",
+      "sha256": "326f7855eecea6640b291df71ce835dd7213c113e00f7a178bbea5ea467496c7",
+      "files": 5
+    },
+    {
+      "stage": "S02",
+      "model": "timesfm25",
+      "name": "WDS_P45_S02_timesfm25_20261212-133539_EVIDENCE.zip",
+      "sha256": "5033068655430434925bed7a6781e7135223b232eb8019b370bb0571d425ed10",
+      "files": 10
+    },
+    {
+      "stage": "S02",
+      "model": "timesfm30",
+      "name": "WDS_P45_S02_timesfm30_20261212-134130_EVIDENCE.zip",
+      "sha256": "f2e7000caeb41d44a70d50ce19d4918ad31bedc833968ba9bbe8449ceb5c652b",
+      "files": 10
+    },
+    {
+      "stage": "S02",
+      "model": "chronos2",
+      "name": "WDS_P45_S02_chronos2_20261212-134614_EVIDENCE.zip",
+      "sha256": "41867ea6dd4f41eb45ad4c112161f325024188778176b83e7f7cc1254d41c25b",
+      "files": 10
+    }
+  ],
+  "total_files": 45,
+  "manifest_count": 6,
+  "manifest_artifacts": 39,
+  "all_crc_pass": true,
+  "all_archive_sha256_match_log": true,
+  "checkpoint_receipts_match": true,
+  "weights_independent_rehash": false,
+  "comparator_source_csv_reconciled": true,
+  "prediction_rows": 2028,
+  "validation_rows_per_model": 417,
+  "test_rows_per_model": 247,
+  "archived_origin_rows_per_model": 12,
+  "contexts_per_model": 238,
+  "failed_calls": 0,
+  "quantile_crossings_returned": 0,
+  "metrics_recomputed": 192,
+  "comparisons_recomputed": 1536,
+  "max_abs_metric_difference": 3.019806626980426e-14,
+  "publication_pending": false,
+  "publication_commit": "5858bf2a63b447210cf6dd0212fc40a94ef1be6b",
+  "owner_committed_byte_gate_pass": true,
+  "remote_head_confirmed": true
+}

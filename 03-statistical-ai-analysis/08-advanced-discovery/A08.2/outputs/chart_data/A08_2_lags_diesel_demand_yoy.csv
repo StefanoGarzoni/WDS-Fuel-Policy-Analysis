@@ -1,0 +1,19 @@
+source,target,lag_months,window,n,spearman,chart_value_unit
+diesel_excise_yoy_cent,diesel_demand_yoy,1,discovery_2020_2024,59,-0.0436542737354902,Spearman rho
+diesel_excise_yoy_cent,diesel_demand_yoy,2,discovery_2020_2024,58,0.016075810241381983,Spearman rho
+diesel_excise_yoy_cent,diesel_demand_yoy,3,discovery_2020_2024,57,0.0012212446587915556,Spearman rho
+diesel_excise_yoy_cent,diesel_demand_yoy,4,discovery_2020_2024,56,0.014333073161071566,Spearman rho
+diesel_excise_yoy_cent,diesel_demand_yoy,5,discovery_2020_2024,55,0.0014924397031410887,Spearman rho
+diesel_excise_yoy_cent,diesel_demand_yoy,6,discovery_2020_2024,54,-0.008263179656616935,Spearman rho
+diesel_retail_yoy,diesel_demand_yoy,1,discovery_2020_2024,59,0.5440465232393034,Spearman rho
+diesel_retail_yoy,diesel_demand_yoy,2,discovery_2020_2024,58,0.4605872310863628,Spearman rho
+diesel_retail_yoy,diesel_demand_yoy,3,discovery_2020_2024,57,0.3558198700860941,Spearman rho
+diesel_retail_yoy,diesel_demand_yoy,4,discovery_2020_2024,56,0.2880773766206087,Spearman rho
+diesel_retail_yoy,diesel_demand_yoy,5,discovery_2020_2024,55,0.22590595072128697,Spearman rho
+diesel_retail_yoy,diesel_demand_yoy,6,discovery_2020_2024,54,0.08972917343298079,Spearman rho
+phev_yoy_pp,diesel_demand_yoy,1,discovery_2020_2024,59,0.21917327841729467,Spearman rho
+phev_yoy_pp,diesel_demand_yoy,2,discovery_2020_2024,58,0.2159435224888978,Spearman rho
+phev_yoy_pp,diesel_demand_yoy,3,discovery_2020_2024,57,0.30263648300063273,Spearman rho
+phev_yoy_pp,diesel_demand_yoy,4,discovery_2020_2024,56,0.3998359507752404,Spearman rho
+phev_yoy_pp,diesel_demand_yoy,5,discovery_2020_2024,55,0.4128501597020773,Spearman rho
+phev_yoy_pp,diesel_demand_yoy,6,discovery_2020_2024,54,0.3955097296264268,Spearman rho

@@ -1,0 +1,7 @@
+fuel,horizon,selected_s02,eligible_candidates,validation_n,test_n,fixed_radius_eur_l,adaptive_multiplier
+diesel,1,gross_naive,gross_naive;net_arima;market_sarimax;stock_sarimax,35,21,0.08825999999999978,2.217576853526223
+diesel,3,gross_naive,gross_naive;net_arima;market_sarimax;stock_sarimax,33,19,0.15860999999999992,3.291495264517361
+diesel,6,gross_naive,gross_naive;net_arima;market_sarimax;stock_sarimax,30,16,0.16410999999999998,2.809126511152728
+petrol,1,gross_naive,gross_naive;net_arima;market_sarimax;stock_sarimax,35,21,0.08689999999999998,2.8456021140052954
+petrol,3,gross_naive,gross_naive;net_arima;market_sarimax;stock_sarimax,33,19,0.15495000000000014,4.535407136322056
+petrol,6,gross_naive,gross_naive;net_arima;market_sarimax;stock_sarimax,30,16,0.16744000000000003,3.4937712344280953

@@ -1,0 +1,22 @@
+{
+  "rows": 8740,
+  "keys": [
+    "period_start",
+    "geography_code",
+    "product_code"
+  ],
+  "missing": {
+    "source_id": 0,
+    "source_snapshot_sha256": 0,
+    "period_start": 0,
+    "geography_code": 0,
+    "product_code": 0,
+    "with_tax_eur_l": 1,
+    "without_tax_eur_l": 0,
+    "tax_component_eur_l": 1,
+    "observed_source_tax_rows": 0
+  },
+  "seconds": 0.542,
+  "min_period_start": "2005-01-03 00:00:00",
+  "max_period_start": "2026-11-16 00:00:00"
+}

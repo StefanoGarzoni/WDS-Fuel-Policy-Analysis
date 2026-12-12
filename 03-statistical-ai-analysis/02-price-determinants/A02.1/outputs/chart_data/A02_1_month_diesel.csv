@@ -1,0 +1,22 @@
+source,frequency,country,fuel,window,feature,lag,n_obs,pearson_r,chart_value_unit
+MASE,month,IT,diesel,core,d_eur,0,84,0.580411870429563,Pearson r
+MASE,month,IT,diesel,core,d_eur,1,84,0.4552680884148297,Pearson r
+MASE,month,IT,diesel,core,d_eur,2,84,0.11821354242858446,Pearson r
+MASE,month,IT,diesel,core,d_eur,3,84,-0.08771159754252228,Pearson r
+MASE,month,IT,diesel,core,d_eur,4,84,-0.0009589135875852763,Pearson r
+MASE,month,IT,diesel,core,d_eur,5,84,0.10213952082247992,Pearson r
+MASE,month,IT,diesel,core,d_eur,6,84,0.07356590149819005,Pearson r
+MASE,month,IT,diesel,core,d_fx,0,84,0.33219480967338694,Pearson r
+MASE,month,IT,diesel,core,d_fx,1,84,0.1337084660799232,Pearson r
+MASE,month,IT,diesel,core,d_fx,2,84,0.005280785219788083,Pearson r
+MASE,month,IT,diesel,core,d_fx,3,84,0.010805256906778169,Pearson r
+MASE,month,IT,diesel,core,d_fx,4,84,0.0329756098070051,Pearson r
+MASE,month,IT,diesel,core,d_fx,5,84,-0.07417056580868578,Pearson r
+MASE,month,IT,diesel,core,d_fx,6,84,-0.05103763220974629,Pearson r
+MASE,month,IT,diesel,core,d_usd,0,84,0.5394020864853875,Pearson r
+MASE,month,IT,diesel,core,d_usd,1,84,0.4391403901594484,Pearson r
+MASE,month,IT,diesel,core,d_usd,2,84,0.11698240123320154,Pearson r
+MASE,month,IT,diesel,core,d_usd,3,84,-0.08900627912263039,Pearson r
+MASE,month,IT,diesel,core,d_usd,4,84,-0.004687184434406272,Pearson r
+MASE,month,IT,diesel,core,d_usd,5,84,0.11098499190923049,Pearson r
+MASE,month,IT,diesel,core,d_usd,6,84,0.07963951819447167,Pearson r

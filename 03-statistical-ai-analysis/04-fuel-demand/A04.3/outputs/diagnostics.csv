@@ -1,0 +1,21 @@
+model_id,fuel,window,n_obs,n_months_excise_change,corr_dN_dE,max_vif,r2,adj_r2,identification_note
+T1_dl_ar_petrol,petrol,2019-01..2025-12,81,6,-0.2640559606657654,2.4710253807530314,0.3696849563806077,0.18669026629755836,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_petrol,petrol,2019-01..2025-12,80,6,-0.26442339702745576,3.2654363675072893,0.36568147043678967,0.16481393607510642,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_petrol|HAC6,petrol,2019-01..2025-12,81,6,-0.2640559606657654,2.4710253807530314,0.3696849563806077,0.18669026629755836,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_petrol|HAC6,petrol,2019-01..2025-12,80,6,-0.26442339702745576,3.2654363675072893,0.36568147043678967,0.16481393607510642,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_petrol|excl_2020,petrol,2019-01..2025-12,69,6,-0.2776855079781056,2.533047271832668,0.7338020166185095,0.6379707426011729,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_petrol|excl_2020,petrol,2019-01..2025-12,68,6,-0.2781481391152544,3.3975119308161412,0.727521828666956,0.6196658858476262,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_petrol|covid_dummy,petrol,2019-01..2025-12,81,6,-0.2640559606657654,2.476476492578553,0.37136067538865836,0.17555498411627335,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_petrol|covid_dummy,petrol,2019-01..2025-12,80,6,-0.26442339702745576,3.2674798396429927,0.3672212034743686,0.1527199165165275,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_petrol|excl_energy_shock_2022-02_2023-03,petrol,2019-01..2025-12,67,2,0.01610219640693312,2.2401179622837977,0.43198368265530385,0.21897756365104282,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_petrol|excl_energy_shock_2022-02_2023-03,petrol,2019-01..2025-12,66,2,0.01781461061905829,2.3798951685235137,0.4468649603631164,0.218396139643534,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_diesel,diesel,2019-01..2025-12,81,6,-0.37774571734932627,3.041251044908957,0.4753134824708426,0.322985138672055,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_diesel,diesel,2019-01..2025-12,80,6,-0.3784117981318539,3.90834377415508,0.4762826712033371,0.31043885041772723,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_diesel|HAC6,diesel,2019-01..2025-12,81,6,-0.37774571734932627,3.041251044908957,0.4753134824708426,0.322985138672055,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_diesel|HAC6,diesel,2019-01..2025-12,80,6,-0.3784117981318539,3.90834377415508,0.4762826712033371,0.31043885041772723,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_diesel|excl_2020,diesel,2019-01..2025-12,69,6,-0.3951309499072444,3.2207221227566527,0.7898204343322285,0.7141557906918308,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_diesel|excl_2020,diesel,2019-01..2025-12,68,6,-0.3959647949859594,4.008904650319306,0.7940175768481395,0.7124828676838613,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_diesel|covid_dummy,diesel,2019-01..2025-12,81,6,-0.37774571734932627,3.070308431049944,0.47538243972397165,0.31197697012979897,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_diesel|covid_dummy,diesel,2019-01..2025-12,80,6,-0.3784117981318539,3.9118238018546014,0.47628995879227,0.2987611312642259,excise identified from few months; do not read excise as exogenous
+T1_dl_ar_diesel|excl_energy_shock_2022-02_2023-03,diesel,2019-01..2025-12,67,2,-0.06829317135384216,2.119808351341264,0.5070996611679588,0.32226203410594334,excise identified from few months; do not read excise as exogenous
+T2_with_excise_lead_diesel|excl_energy_shock_2022-02_2023-03,diesel,2019-01..2025-12,66,2,-0.0703124880396708,2.3632297580054287,0.5197149108490595,0.32133628706932316,excise identified from few months; do not read excise as exogenous

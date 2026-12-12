@@ -1,0 +1,41 @@
+source,frequency,country,fuel,window,model_id,analysis_id,target,method,n_obs,unit,lag_max,r_squared,condition_number,ljung_box_p_sample_order,sample_start,sample_end,calendar_rows,dropped_rows
+MASE,month,IT,diesel,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,84,log-point/log-point,3,0.5538985749550047,91.02224940447225,0.3248457430628044,2019-01-01,2025-12-01,84,0
+MASE,month,IT,diesel,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,84,log-point/log-point,3,0.471152832576179,11.660241114462178,0.2350990609091124,2019-01-01,2025-12-01,84,0
+MASE,month,IT,diesel,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,163,log-point/log-point,3,0.8195543198737472,61.55490792574103,0.2867075699684667,2005-01-01,2018-12-01,168,5
+MASE,month,IT,diesel,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,163,log-point/log-point,3,0.8129133276978262,14.798516931525816,0.27100012620899855,2005-01-01,2018-12-01,168,5
+MASE,month,IT,petrol,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,84,log-point/log-point,3,0.5595549535036148,91.02224940447225,0.21350737348959564,2019-01-01,2025-12-01,84,0
+MASE,month,IT,petrol,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,84,log-point/log-point,3,0.5163963962376871,11.660241114462178,0.17803031913260572,2019-01-01,2025-12-01,84,0
+MASE,month,IT,petrol,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,163,log-point/log-point,3,0.7582602206735174,61.55490792574103,0.03704328394705341,2005-01-01,2018-12-01,168,5
+MASE,month,IT,petrol,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,163,log-point/log-point,3,0.7505200516295865,14.798516931525816,0.03416811190473936,2005-01-01,2018-12-01,168,5
+Oil Bulletin,week,DE,diesel,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3467090834418498,163.4406123393239,3.313676507718362e-07,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,DE,diesel,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.32146382145262176,24.27269670683368,3.807705772786397e-08,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,DE,diesel,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.3185358215102815,117.38697955847559,4.295887160954014e-09,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,DE,diesel,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.31675346940635285,34.8336452588524,2.8708009452295323e-09,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,DE,petrol,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.404430163128899,163.4406123393239,0.004511351478484191,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,DE,petrol,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3822665407981326,24.27269670683368,0.006063261250674366,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,DE,petrol,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.31215662919637677,117.38697955847559,7.438326167682915e-08,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,DE,petrol,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.30994343925425394,34.8336452588524,6.92165495831241e-08,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,ES,diesel,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.4643728849719878,163.4406123393239,1.9360659834897545e-18,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,ES,diesel,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.4178955445285193,24.27269670683368,1.6876174007414665e-21,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,ES,diesel,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.701887707539867,117.20934508502881,0.006508229995594507,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,ES,diesel,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.6964687798502489,34.78335373453948,0.024044318378240344,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,ES,petrol,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.4604683035821543,163.4406123393239,2.2523953981151938e-08,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,ES,petrol,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.44960291280540277,24.27269670683368,2.9430134282046338e-09,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,ES,petrol,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.6159551305665386,117.20934508502881,1.061464196066335e-05,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,ES,petrol,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.611037277757982,34.78335373453948,5.0888142739172226e-05,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,FR,diesel,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.28277915613307825,163.4406123393239,0.0003486523382852838,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,FR,diesel,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.2608984785811542,24.27269670683368,3.519185947849828e-05,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,FR,diesel,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.6674813738597675,117.38697955847559,0.13091583664381481,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,FR,diesel,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.6664272280246064,34.8336452588524,0.1308526816387992,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,FR,petrol,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.30089030756124135,163.4406123393239,0.002176123812301868,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,FR,petrol,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.28770935369332606,24.27269670683368,0.0017182198607817727,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,FR,petrol,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.5139686212561811,117.38697955847559,0.14254583956304218,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,FR,petrol,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,648,log-point/log-point,4,0.511002561280618,34.8336452588524,0.1355518300443417,2005-02-07,2018-12-17,731,83
+Oil Bulletin,week,IT,diesel,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.33360970352808705,163.4406123393239,2.202715153714764e-09,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,IT,diesel,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.2799178161475948,24.27269670683368,6.239443831594238e-12,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,IT,diesel,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.6464369369958121,117.20934508502881,0.0009561050476374081,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,IT,diesel,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.6390628039315087,34.78335373453948,0.0007880133104461492,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,IT,petrol,core,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3608263781666633,163.4406123393239,2.8420368395492088e-12,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,IT,petrol,core,eur,A02.2,log_change_pre_tax_price,OLS_HAC,348,log-point/log-point,4,0.3249573907803298,24.27269670683368,3.891851502937494e-13,2019-01-14,2025-12-29,365,17
+Oil Bulletin,week,IT,petrol,historical,usd_fx,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.5899001158200398,117.20934508502881,0.0004681244619628024,2005-02-07,2018-12-17,731,85
+Oil Bulletin,week,IT,petrol,historical,eur,A02.2,log_change_pre_tax_price,OLS_HAC,646,log-point/log-point,4,0.5848231318038388,34.78335373453948,0.00023126351272364335,2005-02-07,2018-12-17,731,85

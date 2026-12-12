@@ -1,0 +1,5 @@
+# Phase 4.5 — Results
+
+S01/S02 REVIEWED and published (45 exact files, gate PASS at 5858bf2). [Univariate](02-univariate-zero-shot/RESULTS.md) · [Local setup](01-local-model-setup/RESULTS.md). S03 REVIEWED: 33 files, 11,718 predictions, 1,128 metrics recalculated; [multivariate and ablation](03-multivariate-ablation/RESULTS.md). [Comparative conclusions](04-comparative-synthesis/RESULTS.md): 3/12 validation-selected foundation wins vs frozen P4, 4/12 vs naive. Original Phase4 selections unchanged. S04 synthesis/export and final Git-byte gate PASS; no further model runs.
+
+P45_FINAL_HANDOFF_PASS at `5a95c4aabd5d0beda6a5d98e2903dce256a7991b` (2026-12-12), owner exit code 0. Remote branch head and synthesis summary independently confirmed. All 110 files verified against fetched Git tree by owner gate: 78 exact source archive files (9 archives, 69 manifest-listed artifacts), 32 synthesis files (31 manifest-listed artifacts), seven PNG/SVG/chart CSV triples. No model loads or SQL. Scientific scope and limitations unchanged.

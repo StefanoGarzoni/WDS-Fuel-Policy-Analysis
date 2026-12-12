@@ -1,0 +1,39 @@
+{
+  "analysis_id": "A04.2",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528"
+  },
+  "period": "2019-01..2025-12",
+  "definitions": "log-log levels (month FE+trend) and differenced distributed lag with lagged dependent; HAC lag 3 (6, 12 sens.); price = MASE retail, MIMIT sens.",
+  "n_input_rows": 168,
+  "n_output_rows": 22,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 3.3,
+  "output_sha256": {
+    "diagnostics.csv": "ffd56a2294e6a29d8b7ae94f189ce0e0d57957dbe38aa778dc4ec4a50a1f1079",
+    "dynamic_response.csv": "22a43c48b1026533c0378413b83250933e0e1c73b4179a1a1778e33b91dca536",
+    "elasticities.csv": "85a6a2b3546b5a7f3dcbd10b09c828467bd3aeb505e241ae31e3fb4c1490542e",
+    "literature_benchmarks.csv": "0b00580dfcf5216097b38c43b961ee35cdf91488a4f2ddf0a5c23f57644711b5",
+    "model_specs.csv": "6890c9ae712441c39444befee80c71d282fc4200faf7f448caafd52788ba1a35",
+    "qa.json": "dc19ddf9b835dee7da5aa1d8ef9733b477a3c19ccdeaab07e4c30ecf68dc8353",
+    "robustness.csv": "7be1a025fe33c5b918823c5a0247fdf1ebdb2c54ffd2cf5c07c855e45c3c300a",
+    "unit_root_tests.csv": "5703b3aaf0c663d001502d6cd72361852182ae5563817521b7dcff19436c6d64",
+    "chart_data/A04.2_fig01_coefficient_plot.csv": "284812544c16408b8bc9de4dbe34861eb51f628db28e3f83d95cbd36869fcb28",
+    "chart_data/A04.2_fig02_dynamic_response.csv": "22a43c48b1026533c0378413b83250933e0e1c73b4179a1a1778e33b91dca536",
+    "chart_data/A04.2_fig03_residual_acf.csv": "c7ce495031dfcfafbb129bd9d6e44a363d0dee2fb94cb917afbfcfecfe4491ab",
+    "chart_data/A04.2_fig04_robustness.csv": "c0401dd011bfb991013bf6697bf99d884f8f9924431e0abb4180afc30954dafb"
+  }
+}

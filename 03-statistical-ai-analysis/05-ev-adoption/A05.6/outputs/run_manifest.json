@@ -1,0 +1,28 @@
+{
+  "analysis_id": "A05.6",
+  "code_commit": "bbcb3e9d29bb89399c208650429ab235bb0bc84f",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {},
+  "period": "coverage audit",
+  "definitions": "queries on vehicle_fleet, v_eurostat_regional_charging, ev_registrations, information_schema",
+  "n_input_rows": 16,
+  "n_output_rows": 16,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 0.31,
+  "output_sha256": {
+    "coverage.csv": "dcffcb0ee7b5fdf207282cd3c337d11bb08289e00b6aa835f93bff4e18fc9e49",
+    "qa.json": "e6c601b000c4416226b6076718fa1a52da47040e50679aacf069aa4f65f6ef71",
+    "chart_data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,7 @@
+fuel,horizon,model,interval_type,n,coverage,mean_width_eur_l,chart_value_unit
+diesel,1,gross_naive,adaptive,21,0.8095238095238095,0.15623356927581197,fraction
+diesel,3,gross_naive,adaptive,19,0.6842105263157895,0.2137497024777577,fraction
+diesel,6,gross_naive,adaptive,16,0.375,0.17613749936148462,fraction
+diesel,1,gross_naive,fixed,21,0.8095238095238095,0.1765199999999995,fraction
+diesel,3,gross_naive,fixed,19,0.7368421052631579,0.31721999999999984,fraction
+diesel,6,gross_naive,fixed,16,0.5625,0.32821999999999996,fraction

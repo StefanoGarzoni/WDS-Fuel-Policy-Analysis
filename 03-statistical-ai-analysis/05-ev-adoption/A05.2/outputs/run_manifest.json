@@ -1,0 +1,40 @@
+{
+  "analysis_id": "A05.2",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_monthly.parquet": "486301fe46e8e9e6ee53ff4a2a5cd3d56ec8ab338e07ee936d938ff92c0f58d3",
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528"
+  },
+  "period": "2019-01..2025-12",
+  "definitions": "dshare_pp on dprice (0.10 EUR/l units) lags 0-3, month FE (Italy) / country FE + month-year FE (panel), HAC3 / cluster-month / HC1",
+  "n_input_rows": 336,
+  "n_output_rows": 292,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 8.81,
+  "output_sha256": {
+    "coefficients.csv": "b9efb8120c58cf34a201c336aaa40ba45ef0595a75273315d3cd68ef2bbe1ab1",
+    "lag_correlations.csv": "dd15d07585fe7e16ee1d18c45fe54907226cc30ed5cc137aad734dd57bb3b132",
+    "model_diagnostics.csv": "91d66f0d9d16815558ecaa336f99ab2506abce01a9b6d2cb59009403d7f468ae",
+    "panel_identifying_variation.csv": "bbae0e73917e17c44d82716838ce954ccd6cf91dfaab1df5aa0cb84e3c6cfa89",
+    "price_ev_panel.csv": "e780aec91605a2f6e348bee80213ae997f95853b87bb437d523fa259d9e4dba2",
+    "qa.json": "28c3174c5a75a13a6f340aa0a442b5f25e88058daa6e39b2f88f2fc7e3e46b2c",
+    "robustness.csv": "ab5568670e50dc534bba3b441702a32f96b88894bbda739ce015636749cfc182",
+    "chart_data/A05.2_fig01_prices_and_shares.csv": "1da9787852a88f5f442799e8f6bbd438eb8f631b45cae96cd8ce295e962d80da",
+    "chart_data/A05.2_fig02_lag_correlations.csv": "d76495f2a039ad43257e6ef89baee53b4adcc0cb6a57d07160539eb489119414",
+    "chart_data/A05.2_fig03_coefficient_plot.csv": "f2a16177cc635110efb2a1a307d8b2deb432fd1beb7223cf9f6fb97af58e3f75",
+    "chart_data/A05.2_fig04_scatter_changes.csv": "298e3fed07627f4bf12d79171c62061c01a367e2f21512d942790f6b35e0d65a"
+  },
+  "price_snapshot_sha256": "d03df345caa9b7ddad9a70b4fccf81b658dd7122fa55f61b49f6637e968f70d5"
+}

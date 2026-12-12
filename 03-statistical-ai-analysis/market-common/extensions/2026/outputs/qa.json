@@ -1,0 +1,67 @@
+{
+  "comparable_observations": 18593095,
+  "eligible": 18593095,
+  "unresolved_geography": 30547,
+  "daily_rows": 1088,
+  "province_monthly_rows": 3888,
+  "national_monthly_rows": 36,
+  "regional_monthly_rows": 756,
+  "brand_rows": 96,
+  "brand_iso_weeks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38,
+    39
+  ],
+  "brand_excluded_iso_weeks": [
+    2,
+    36
+  ],
+  "missing_dates": {
+    "2025": [
+      "2025-01-11"
+    ],
+    "2026": [
+      "2026-09-05"
+    ]
+  },
+  "common_month_days": 271,
+  "recovered_archive_sha256": "e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5",
+  "moments_exact_by_month_fuel_mode": true,
+  "window": [
+    "2026-01-01",
+    "2026-10-01"
+  ]
+}

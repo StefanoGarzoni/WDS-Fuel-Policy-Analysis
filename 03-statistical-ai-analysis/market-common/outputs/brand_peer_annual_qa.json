@@ -1,0 +1,20 @@
+{
+  "rows": 320,
+  "keys": [
+    "year",
+    "fuel_family",
+    "is_self",
+    "brand_source"
+  ],
+  "missing": {
+    "year": 0,
+    "fuel_family": 0,
+    "is_self": 0,
+    "brand_source": 0,
+    "matched_cells": 0,
+    "eligible_count": 0,
+    "peer_gap_cent_l": 0,
+    "mean_eur_l": 0
+  },
+  "seconds": 2.476
+}

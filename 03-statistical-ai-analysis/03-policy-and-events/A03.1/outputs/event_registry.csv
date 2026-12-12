@@ -1,0 +1,4 @@
+event_id,country,event_date,date_reference,event_type,petrol_reference_tax_delta_eur_l,diesel_reference_tax_delta_eur_l,legal_event_code,legal_source_id,legal_snapshot_sha256,legal_url,public_known_date,effective_date
+IT_2022_cut,IT,2022-03-22,ST023,excise_cut,-0.305,-0.305,IT:22G00032:1.1,EVENTS_AND_NEWS__POLICY_TIMELINE,8dcaa3df3b4371c7fd84b112196db980bff9289dca80e609126e0b8674793f8d,https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2022-03-21;21,2022-03-21 00:00:00,2022-03-22 00:00:00
+IT_2023_restore,IT,2023-01-01,Phase 2 SYNTHESIS; restoration boundary,restoration,,,,,,,,
+IT_2026_cut,IT,2026-03-19,ST005,excise_cut,-0.244,-0.244,IT:26G00052:2.1,EVENTS_AND_NEWS__POLICY_TIMELINE,619d5059c6b69e83b56189d819eed5818df9235ff059b53d7ca5bb0120fb037e,https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-03-18;33,2026-03-18 00:00:00,2026-03-19 00:00:00

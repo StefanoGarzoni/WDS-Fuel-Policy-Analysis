@@ -14,3 +14,5 @@ Prioritize a sound baseline for every P0 before extensions. Use local SQL read-o
 ## Merge
 
 Both branches start from the same structural commit. Colleague modifies only `colleague-common/`, `04-fuel-demand/`, `05-ev-adoption/`, `06-machine-learning/colleague/`; Stefano modifies market folders and global registers. Record local deviations in each analysis; global DECISIONS updated centrally. Before merge: check clean Git status, verify manifests and chart CSVs, review result claims, merge colleague branch, then A07 and final main review.
+
+P3-S06 authorized after market handoff: A08.1–4 advanced discovery, review and publication before Phase 4 model development. Colleague audit and A07 remain separate.

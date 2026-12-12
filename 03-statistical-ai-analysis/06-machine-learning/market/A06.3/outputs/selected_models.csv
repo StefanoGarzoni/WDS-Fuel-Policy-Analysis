@@ -1,0 +1,11 @@
+source,frequency,country,fuel,series_id,best_overall_validation,best_learned_validation,best_overall_validation_mae,best_learned_validation_mae
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,gradient_boosting,3.9208264293388932,3.9208264293388932
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,gradient_boosting,3.2669267967840674,3.2669267967840674
+Oil Bulletin,week,DE,diesel,DE_week_diesel,gradient_boosting,gradient_boosting,2.077346224246206,2.077346224246206
+Oil Bulletin,week,DE,petrol,DE_week_petrol,linear,linear,1.8850346572407641,1.8850346572407641
+Oil Bulletin,week,ES,diesel,ES_week_diesel,linear,linear,1.199826245315245,1.199826245315245
+Oil Bulletin,week,ES,petrol,ES_week_petrol,ridge,ridge,1.1032028353027066,1.1032028353027066
+Oil Bulletin,week,FR,diesel,FR_week_diesel,random_forest,random_forest,2.718391658443444,2.718391658443444
+Oil Bulletin,week,FR,petrol,FR_week_petrol,ridge,ridge,2.1949076559754137,2.1949076559754137
+Oil Bulletin,week,IT,diesel,IT_week_diesel,gradient_boosting,gradient_boosting,1.5138584342848487,1.5138584342848487
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,gradient_boosting,1.331967731733749,1.331967731733749

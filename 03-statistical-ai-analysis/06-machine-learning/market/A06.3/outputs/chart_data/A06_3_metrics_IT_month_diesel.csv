@@ -1,0 +1,7 @@
+source,frequency,country,fuel,series_id,model,config_index,config,validation_mae_log_pp,n_train,n_test,selected_overall_by_validation,selected_learned_by_validation,mae_log_pp,rmse_log_pp,r2,direction_accuracy,mean_error_log_pp,chart_value_unit
+MASE,month,IT,diesel,IT_month_diesel,gradient_boosting,3,"{""max_depth"": 2, ""n_estimators"": 80}",3.9208264293388932,71,22,True,True,5.923548943933841,8.67293253133489,0.36135700763418677,0.6818181818181818,-0.8485196459709256,100 × absolute log error
+MASE,month,IT,diesel,IT_month_diesel,linear,0,{},5.328246566873319,71,22,False,False,7.357866457226912,9.830175212790522,0.17955639768293508,0.5909090909090909,-3.5938383236902065,100 × absolute log error
+MASE,month,IT,diesel,IT_month_diesel,persistence,0,{},6.934537979730749,71,22,False,False,9.65686645377605,12.809441690351003,-0.39311387430841527,0.5,0.43404384405096674,100 × absolute log error
+MASE,month,IT,diesel,IT_month_diesel,random_forest,3,"{""max_depth"": 4, ""min_samples_leaf"": 6}",4.06781946856331,71,22,False,False,5.447465508872025,8.70879788350113,0.3560640998841612,0.8181818181818182,-1.1482714393159341,100 × absolute log error
+MASE,month,IT,diesel,IT_month_diesel,ridge,2,"{""alpha"": 10.0}",5.071866004906778,71,22,False,False,6.656757796377531,9.430723566609027,0.2448795266947562,0.5909090909090909,-2.798904972536346,100 × absolute log error
+MASE,month,IT,diesel,IT_month_diesel,zero_change,0,{},5.466220697066876,71,22,False,False,7.616925381228577,11.060751562353358,-0.0387128171835589,0.0,-2.1353264551218896,100 × absolute log error

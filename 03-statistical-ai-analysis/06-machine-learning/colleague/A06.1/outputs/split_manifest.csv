@@ -1,0 +1,10 @@
+dataset,split,fold,train_range,val_range,whole_months_in_one_fold
+bev_share_panel,train/validation expanding,fold1_val2022,<=2021-12 (all rows from the first available month 2019-02; missing lags imputed with train medians fit on train only),2022-01..2022-12,True
+bev_share_panel,train/validation expanding,fold2_val2023,<=2022-12,2023-01..2023-12,True
+bev_share_panel,frozen test (scored once after selection),test,<=2023-12 (n=236),2024-01..2025-12 (n=96),True
+demand_petrol,train/validation expanding,fold1_val2022,<=2021-12 (all rows from the first available month 2019-02; missing lags imputed with train medians fit on train only),2022-01..2022-12,True
+demand_petrol,train/validation expanding,fold2_val2023,<=2022-12,2023-01..2023-12,True
+demand_petrol,frozen test (scored once after selection),test,<=2023-12 (n=59),2024-01..2025-12 (n=24),True
+demand_diesel,train/validation expanding,fold1_val2022,<=2021-12 (all rows from the first available month 2019-02; missing lags imputed with train medians fit on train only),2022-01..2022-12,True
+demand_diesel,train/validation expanding,fold2_val2023,<=2022-12,2023-01..2023-12,True
+demand_diesel,frozen test (scored once after selection),test,<=2023-12 (n=59),2024-01..2025-12 (n=24),True

@@ -1,0 +1,25 @@
+source,target,lag_months,window,n,spearman,chart_value_unit
+brent_yoy,bev_yoy_pp,1,discovery_2020_2024,59,-0.15423728813559323,Spearman rho
+brent_yoy,bev_yoy_pp,2,discovery_2020_2024,58,-0.07920883447660648,Spearman rho
+brent_yoy,bev_yoy_pp,3,discovery_2020_2024,57,-0.05989110707803993,Spearman rho
+brent_yoy,bev_yoy_pp,4,discovery_2020_2024,56,-0.15338345864661654,Spearman rho
+brent_yoy,bev_yoy_pp,5,discovery_2020_2024,55,-0.25663780663780666,Spearman rho
+brent_yoy,bev_yoy_pp,6,discovery_2020_2024,54,-0.29178578235182007,Spearman rho
+diesel_retail_yoy,bev_yoy_pp,1,discovery_2020_2024,59,-0.14915254237288136,Spearman rho
+diesel_retail_yoy,bev_yoy_pp,2,discovery_2020_2024,58,-0.14331415915592605,Spearman rho
+diesel_retail_yoy,bev_yoy_pp,3,discovery_2020_2024,57,-0.18796992481203006,Spearman rho
+diesel_retail_yoy,bev_yoy_pp,4,discovery_2020_2024,56,-0.3298017771701982,Spearman rho
+diesel_retail_yoy,bev_yoy_pp,5,discovery_2020_2024,55,-0.44826839826839826,Spearman rho
+diesel_retail_yoy,bev_yoy_pp,6,discovery_2020_2024,54,-0.43884124261482754,Spearman rho
+petrol_retail_yoy,bev_yoy_pp,1,discovery_2020_2024,59,-0.0006428988895382817,Spearman rho
+petrol_retail_yoy,bev_yoy_pp,2,discovery_2020_2024,58,-0.004890953274477837,Spearman rho
+petrol_retail_yoy,bev_yoy_pp,3,discovery_2020_2024,57,-0.08873476795436867,Spearman rho
+petrol_retail_yoy,bev_yoy_pp,4,discovery_2020_2024,56,-0.2701298701298701,Spearman rho
+petrol_retail_yoy,bev_yoy_pp,5,discovery_2020_2024,55,-0.46515151515151515,Spearman rho
+petrol_retail_yoy,bev_yoy_pp,6,discovery_2020_2024,54,-0.41558986087287975,Spearman rho
+registrations_yoy,bev_yoy_pp,1,discovery_2020_2024,59,-0.2510227936879018,Spearman rho
+registrations_yoy,bev_yoy_pp,2,discovery_2020_2024,58,-0.017502845365898675,Spearman rho
+registrations_yoy,bev_yoy_pp,3,discovery_2020_2024,57,0.09761472647135079,Spearman rho
+registrations_yoy,bev_yoy_pp,4,discovery_2020_2024,56,0.09924812030075188,Spearman rho
+registrations_yoy,bev_yoy_pp,5,discovery_2020_2024,55,0.11161616161616161,Spearman rho
+registrations_yoy,bev_yoy_pp,6,discovery_2020_2024,54,0.07268915570802363,Spearman rho

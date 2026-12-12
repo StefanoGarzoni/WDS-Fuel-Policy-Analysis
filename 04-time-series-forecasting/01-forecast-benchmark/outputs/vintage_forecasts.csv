@@ -1,0 +1,13 @@
+frequency,fuel,origin,target_date,horizon,model,prediction_eur_l,actual_eur_l,n_train,warnings,origin_forward_filled_history,lower_eur_l,upper_eur_l,forecast_type
+month,diesel,2026-10-01,2026-11-01,1,naive,2.24669,,0,,0,2.15843,2.33495,archived_vintage_origin_not_live
+month,diesel,2026-10-01,2027-01-01,3,naive,2.24669,,0,,0,2.08808,2.4053,archived_vintage_origin_not_live
+month,diesel,2026-10-01,2027-04-01,6,naive,2.24669,,0,,0,2.08258,2.4108,archived_vintage_origin_not_live
+month,petrol,2026-10-01,2026-11-01,1,naive,2.01911,,0,,0,1.93221,2.10601,archived_vintage_origin_not_live
+month,petrol,2026-10-01,2027-01-01,3,naive,2.01911,,0,,0,1.8641599999999998,2.17406,archived_vintage_origin_not_live
+month,petrol,2026-10-01,2027-04-01,6,seasonal_naive,1.76366,,0,,0,1.59582,1.9315,archived_vintage_origin_not_live
+week,diesel,2026-11-16,2026-11-23,1,boost_market,2.1788529039706837,,551,,19,2.1530035447208684,2.204702263220499,archived_vintage_origin_not_live
+week,diesel,2026-11-16,2026-12-14,4,ets,2.198224707690151,,620,,19,2.107615196664771,2.288834218715531,archived_vintage_origin_not_live
+week,diesel,2026-11-16,2027-02-08,12,boost,2.0939225204358394,,540,,19,1.934549732176783,2.253295308694896,archived_vintage_origin_not_live
+week,petrol,2026-11-16,2026-11-23,1,ridge_market,1.9542886450491292,,551,,19,1.9356121946319762,1.9729650954662823,archived_vintage_origin_not_live
+week,petrol,2026-11-16,2026-12-14,4,arima,1.9580652056893957,,620,,19,1.8840268100433721,2.032103601335419,archived_vintage_origin_not_live
+week,petrol,2026-11-16,2027-02-08,12,boost_market,1.9341989736629013,,540,,19,1.7769289506905164,2.091468996635286,archived_vintage_origin_not_live

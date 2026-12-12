@@ -1,0 +1,4 @@
+source,frequency,country,fuel,series_id,model,n_test,n_train,full_mae_log_pp,omitted_group,ablated_mae_log_pp,delta_mae_log_pp,refit_same_config,chart_value_unit
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,1.7667882566796071,0.12884935443763412,True,change in holdout MAE (log pp)
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,1.9076583167393815,0.26971941449740844,True,change in holdout MAE (log pp)
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,1.7534950175719026,0.1155561153299296,True,change in holdout MAE (log pp)

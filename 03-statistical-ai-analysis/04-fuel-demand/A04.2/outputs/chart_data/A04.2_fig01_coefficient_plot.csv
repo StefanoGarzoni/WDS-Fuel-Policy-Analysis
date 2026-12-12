@@ -1,0 +1,11 @@
+model_id,term,estimate,ci_low,ci_high,n_obs,unit
+M1_loglog_levels_diesel,log_price (elasticity),0.5498305633772689,0.124726212422755,0.9749349143317827,84,elasticity (% per %)
+M2b_dl_diesel,dlog_price_t (beta0),0.2563587146536214,-0.4381658867775197,0.9508833160847625,81,elasticity (% per %)
+M2b_dl_diesel,"sum_beta (cumulative price terms, conditional)",0.6713323276972866,-0.9355252978818255,2.2781899532763985,81,elasticity
+M2c_dl_ar_diesel,dlog_price_t (beta0),0.22723727180007394,-0.43108983183376537,0.8855643754339132,81,elasticity (% per %)
+M2c_dl_ar_diesel,"sum_beta (cumulative price terms, conditional)",0.5775141771763601,-0.9052103376107765,2.0602386919634967,81,elasticity
+M1_loglog_levels_petrol,log_price (elasticity),1.059698842808924,0.2191699774122685,1.9002277082055796,84,elasticity (% per %)
+M2b_dl_petrol,dlog_price_t (beta0),0.4943783224199664,-0.6711817951302367,1.6599384399701695,81,elasticity (% per %)
+M2b_dl_petrol,"sum_beta (cumulative price terms, conditional)",0.8075347510217613,-1.8325203012975582,3.4475898033410806,81,elasticity
+M2c_dl_ar_petrol,dlog_price_t (beta0),0.4331562818426192,-0.6437276800764784,1.5100402437617166,81,elasticity (% per %)
+M2c_dl_ar_petrol,"sum_beta (cumulative price terms, conditional)",0.6631436736222387,-1.7324453898718368,3.058732737116314,81,elasticity

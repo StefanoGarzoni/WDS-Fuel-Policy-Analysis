@@ -1,0 +1,25 @@
+frequency,fuel,horizon,split,model,selected,n,mae_cent_l,rmse_cent_l,bias_cent_l,chart_value_unit
+month,petrol,1,test_common,arima,False,21,5.00949841533768,6.443684883547183,-0.7503516918160303,MAE cent/L
+month,petrol,3,test_common,arima,False,19,8.32058857260317,11.019058959138958,-3.476635681325899,MAE cent/L
+month,petrol,6,test_common,arima,False,16,13.66902306665889,17.21284306820296,-7.670282301316908,MAE cent/L
+month,petrol,1,test_common,boost,False,21,5.269460534713629,6.948193033273041,-1.0499707877367668,MAE cent/L
+month,petrol,3,test_common,boost,False,19,12.468956345080565,15.086183099889519,-2.3256777371498005,MAE cent/L
+month,petrol,6,test_common,boost,False,16,13.7640995210927,17.75594974452176,-7.470007791792497,MAE cent/L
+month,petrol,1,test_common,boost_market,False,21,5.127961526317596,6.743826546834699,-1.1682291679586814,MAE cent/L
+month,petrol,3,test_common,boost_market,False,19,12.064885581134744,14.351197610518888,-2.746839196991201,MAE cent/L
+month,petrol,6,test_common,boost_market,False,16,14.034032125590166,18.510090026188195,-7.737180768726376,MAE cent/L
+month,petrol,1,test_common,ets,False,21,5.011098518141915,6.789090677830803,-0.8627002847532382,MAE cent/L
+month,petrol,3,test_common,ets,False,19,9.186264854377184,11.97298313146352,-3.5078956494610294,MAE cent/L
+month,petrol,6,test_common,ets,False,16,12.98767089233586,17.12109253867882,-7.300686106915813,MAE cent/L
+month,petrol,1,test_common,naive,True,21,4.817714285714286,6.3713246062412505,-0.9954285714285709,MAE cent/L
+month,petrol,3,test_common,naive,True,19,8.484052631578946,11.22322989677167,-3.7420526315789475,MAE cent/L
+month,petrol,6,test_common,naive,False,16,13.794874999999998,17.583811226523103,-7.989125,MAE cent/L
+month,petrol,1,test_common,ridge,False,21,5.204471017878061,6.7938643846053095,-1.1071370920209787,MAE cent/L
+month,petrol,3,test_common,ridge,False,19,9.600090882606967,12.704125713309669,-4.203529654808682,MAE cent/L
+month,petrol,6,test_common,ridge,False,16,13.165231981531333,17.864375371353493,-8.75457151807376,MAE cent/L
+month,petrol,1,test_common,ridge_market,False,21,5.202247552249371,6.7558949914477235,-1.1113482594739443,MAE cent/L
+month,petrol,3,test_common,ridge_market,False,19,9.808793081754983,12.740335748628716,-4.139731143868478,MAE cent/L
+month,petrol,6,test_common,ridge_market,False,16,12.945425596472337,18.221679493257618,-8.492150065361876,MAE cent/L
+month,petrol,1,test_common,seasonal_naive,False,21,14.579095238095242,17.743986336086888,-0.8677619047619032,MAE cent/L
+month,petrol,3,test_common,seasonal_naive,False,19,15.514526315789476,18.539636906681288,-1.5583157894736837,MAE cent/L
+month,petrol,6,test_common,seasonal_naive,True,16,15.223124999999998,18.769672389921993,-5.0508750000000004,MAE cent/L

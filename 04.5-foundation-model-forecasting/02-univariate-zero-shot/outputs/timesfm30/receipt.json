@@ -1,0 +1,50 @@
+{
+  "status": "RUN_PASS",
+  "model": "timesfm30",
+  "revision": "2f9d3c45d5de6fd2c4107c48aa65622e12d42ad9",
+  "snapshot_bytes": 1322908775,
+  "checkpoint_files": [
+    {
+      "path": "config.json",
+      "bytes": 1273,
+      "sha256": "ff17bbc07b792c5a904cca265b8468579d736a4fe84981da25eb871b0a125bc6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 7270,
+      "sha256": "3e36db7240d23adb6ac6d7d931892dcc5706a14a7d31581f08c35d2f25736dfd"
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 1322898824,
+      "sha256": "a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1408,
+      "sha256": "71244410163eea36178f71548af6a57e82d0ffe8a5e75d7e289e9ad193008b1a"
+    }
+  ],
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "logical_cpu": 20,
+    "torch": "2.8.0+cpu",
+    "model_package": "timesfm",
+    "model_package_version": "3.0.2",
+    "torch_threads": 8,
+    "device": "cpu"
+  },
+  "phase4_archive_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "expected_rows": 676,
+  "prediction_rows": 676,
+  "context_calls": 238,
+  "failed_calls": 0,
+  "load_seconds": 1.9727375999991636,
+  "inference_seconds": 33.701720500012016,
+  "median_call_seconds": 0.14000119999946037,
+  "rss_max_sampled_bytes": 1578618880,
+  "neural_weights_updated": false,
+  "future_actual_covariates_used": false,
+  "point_in_time_certified": false
+}

@@ -1,0 +1,7 @@
+event_id,co2_band_g_km,base_no_scrappage_eur,base_with_scrappage_eur,extra_no_scrappage_eur,extra_with_scrappage_eur,total_no_scrappage_eur,total_with_scrappage_eur,price_cap_eur,term_ids,note
+ECO2020_DL104,0-20,4000.0,6000.0,1000.0,2000.0,5000.0,8000.0,50000,"T122,T123,T132,T133",additional amounts (art. 74(1)) need seller discount >= amount; scrappage of >10-year-old vehicle for the larger figure; treated as additive to Law 145/2018 base
+ECO2020_DL104,21-60,1500.0,2500.0,1000.0,2000.0,2500.0,4500.0,50000,"T124,T125,T134,T135",as above
+ECO2022_DPCM,0-20,3000.0,3000.0,0.0,2000.0,3000.0,5000.0,35000,"T035,T036",base EUR 3000 + scrappage add-on below Euro 5
+ECO2022_DPCM,21-60,2000.0,2000.0,0.0,2000.0,2000.0,4000.0,35000,"T037,T038",base EUR 2000 + scrappage add-on
+ECO2024_DPCM,0-20,6000.0,6000.0,0.0,5000.0,6000.0,11000.0,35000,"T047,T048,T049,T050",base 6000 + scrappage add-on 3000-5000 by Euro class (max shown; Euro 5 special case art. 3(2) EUR 8000 not included)
+ECO2024_DPCM,21-60,4000.0,4000.0,0.0,4000.0,4000.0,8000.0,35000,"T051,T052,T053,T054",base 4000 + scrappage add-on 1500-4000 (max shown)

@@ -1,0 +1,10 @@
+{
+  "rows_panel": 336,
+  "keys_unique": true,
+  "n_obs_S1_italy": 80,
+  "n_obs_panel_P1": 320,
+  "corr_dprice_petrol_diesel_italy": 0.9064623875899832,
+  "price_source_main": "EU Oil Bulletin with tax, monthly mean of weekly Monday observations",
+  "ob_months_lt4_weeks": 28,
+  "status": "RUN_PASS comparative panel included"
+}
