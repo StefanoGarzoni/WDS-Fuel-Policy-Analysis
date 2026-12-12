@@ -1,6 +1,6 @@
 # A04.2 - Price elasticity of fuel demand (P0)
 
-Status: RUN_PASS (not REVIEWED) - associative [A]; result not distinguishable from zero
+Status: RUN_PASS - associative [A]; result not distinguishable from zero
 
     python scripts/run_a042.py                              # main 2019-2025 (from colleague-common/outputs/demand_it_monthly.parquet)
     python extensions/2026/scripts/run_a042_2026.py         # extension to 2026-10 (preliminary consumption)

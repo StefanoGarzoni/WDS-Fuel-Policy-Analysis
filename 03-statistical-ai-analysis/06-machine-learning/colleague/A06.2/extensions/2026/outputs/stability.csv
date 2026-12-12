@@ -1,0 +1,22 @@
+dataset,model,measure,a,b,spearman,n_items,top_a,top_b
+bev_share_panel,hgb,group permutation importance,validation,ext_2026,0.6,5,A_lags_season_country,A_lags_season_country
+bev_share_panel,hgb,group permutation importance,test_2024_2025,ext_2026,0.09999999999999999,5,A_lags_season_country,A_lags_season_country
+bev_share_panel,hgb,group permutation importance,validation,test_2024_2025,0.3,5,A_lags_season_country,A_lags_season_country
+bev_share_panel,ridge,group permutation importance,validation,ext_2026,0.0,5,A_lags_season_country,A_lags_season_country
+bev_share_panel,ridge,group permutation importance,test_2024_2025,ext_2026,0.39999999999999997,5,A_lags_season_country,A_lags_season_country
+bev_share_panel,ridge,group permutation importance,validation,test_2024_2025,0.6,5,A_lags_season_country,A_lags_season_country
+demand_diesel,hgb,group permutation importance,validation,ext_2026,0.3333333333333334,4,A_lags_season,A_lags_season
+demand_diesel,hgb,group permutation importance,test_2024_2025,ext_2026,0.3333333333333334,4,A_lags_season,A_lags_season
+demand_diesel,hgb,group permutation importance,validation,test_2024_2025,1.0,4,A_lags_season,A_lags_season
+demand_diesel,ridge,group permutation importance,validation,ext_2026,0.7999999999999999,4,A_lags_season,A_lags_season
+demand_diesel,ridge,group permutation importance,test_2024_2025,ext_2026,0.39999999999999997,4,A_lags_season,A_lags_season
+demand_diesel,ridge,group permutation importance,validation,test_2024_2025,0.7999999999999999,4,A_lags_season,A_lags_season
+demand_petrol,hgb,group permutation importance,validation,ext_2026,1.0,4,B_prices,B_prices
+demand_petrol,hgb,group permutation importance,test_2024_2025,ext_2026,0.7777777777777779,4,A_lags_season,B_prices
+demand_petrol,hgb,group permutation importance,validation,test_2024_2025,0.7777777777777779,4,B_prices,A_lags_season
+demand_petrol,ridge,group permutation importance,validation,ext_2026,0.19999999999999998,4,A_lags_season,A_lags_season
+demand_petrol,ridge,group permutation importance,test_2024_2025,ext_2026,0.7999999999999999,4,A_lags_season,A_lags_season
+demand_petrol,ridge,group permutation importance,validation,test_2024_2025,0.39999999999999997,4,A_lags_season,A_lags_season
+bev_share_panel,hgb,feature mean |SHAP|,test_2024_2025,ext_2026,0.9308270676691727,20,dy_l3,dy_l1
+demand_diesel,hgb,feature mean |SHAP|,test_2024_2025,ext_2026,0.9977246841962695,11,moy_cos,moy_cos
+demand_petrol,hgb,feature mean |SHAP|,test_2024_2025,ext_2026,0.9363636363636365,11,moy_cos,moy_cos

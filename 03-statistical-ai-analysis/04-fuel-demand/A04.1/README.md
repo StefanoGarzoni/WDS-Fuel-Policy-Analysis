@@ -1,6 +1,6 @@
 # A04.1 - Fuel consumption evolution and seasonality (P0)
 
-Status: RUN_PASS (not REVIEWED) - descriptive [D]; 2026 extension uses preliminary demand data
+Status: RUN_PASS - descriptive [D]; 2026 extension uses preliminary demand data
 
 Reproduce (no DB needed, reads `colleague-common/outputs/demand_it_monthly.parquet`):
 

@@ -106,15 +106,40 @@ if($('#trace')){
  el.innerHTML='<svg aria-hidden="true" width="100%" height="242">'+s+'</svg>'
   const errs=obs.map(r=>(r[2]-r[1])*100)
  const m=errs.reduce((a,b)=>a+Math.abs(b),0)/errs.length
- const tip=k=>obs[k][0]+' · '+fmt(errs[k],2)+' c€/L'
- $('#resPlot').innerHTML='<b>'+T('Scarto per data','Error by date')+'</b><small>'+T('Sopra lo zero il modello stima troppo, sotto lo zero troppo poco. Tocca una barra.','Above zero the forecast is too high, below zero too low. Select a bar.')+'</small><div class="residuals">'+errs.map((v,k)=>'<button aria-label="'+tip(k)+'" title="'+tip(k)+'" aria-pressed="'+(k===i)+'"><i style="height:'+Math.abs(v)*5+'%;'+(v>0?'bottom':'top')+':50%"></i></button>').join('')+'</div><small>'+T('Scala da −10 a +10 centesimi al litro','Scale from −10 to +10 cents per litre')+'</small>'
- const bars=[...document.querySelectorAll('#resPlot button')]
- bars.forEach((b,k)=>b.onclick=e=>{sl.value=k;plot();if(!e.detail)document.querySelectorAll('#resPlot button')[k].focus({preventScroll:true})})
+ const wrap=$('#resPlot'), locale=it?'it-IT':'en-GB'
+ const dateLabel=k=>new Date(obs[k][0]+'T12:00').toLocaleDateString(locale,{dateStyle:'medium'})
+ const delta=k=>(errs[k]>0?'+':'')+fmt(errs[k],2)+' c€/L'
+ const width=wrap.getBoundingClientRect().width
+ const target=matchMedia('(pointer:coarse)').matches||innerWidth<=1100||width<570?44:24
+ const count=[24,12,8,6,4,3,2,1].find(n=>n*target<=width)||1
+ const first=Math.floor(i/count)*count, last=first+count-1
+ const page=count===24?'':'<div class="res-nav"><button type="button" data-step="-1" aria-label="'+T('Date precedenti','Previous dates')+'" '+(first===0?'disabled':'')+'>←</button><span>'+T('Date ','Dates ')+(first+1)+'–'+(last+1)+' / 24</span><button type="button" data-step="1" aria-label="'+T('Date successive','Next dates')+'" '+(last===23?'disabled':'')+'>→</button></div>'
+ const bars=errs.slice(first,last+1).map((v,j)=>{
+   const k=first+j, tip=dateLabel(k)+' · '+delta(k)
+   return '<button type="button" data-obs="'+k+'" aria-label="'+tip+'" title="'+tip+'" aria-pressed="'+(k===i)+'"><i style="height:'+Math.abs(v)*5+'%;'+(v>0?'bottom':'top')+':50%"></i></button>'
+ }).join('')
+ wrap.innerHTML='<b>'+T('Scarto per data','Error by date')+'</b><small>'+T('Sopra lo zero la stima è troppo alta, sotto è troppo bassa. Seleziona una barra.','Above zero the forecast is too high, below zero too low. Select a bar.')+'</small>'+page+
+   '<div class="residuals" role="group" aria-label="'+T('Scarti in centesimi al litro','Errors in cents per litre')+'">'+bars+'</div><div class="signed"><span>'+dateLabel(i)+'</span><b>'+delta(i)+'</b></div><small>'+T('Scala da −10 a +10 centesimi al litro','Scale from −10 to +10 cents per litre')+'</small>'
+ wrap.onclick=e=>{
+   const button=e.target.closest('button')
+   if(!button||button.disabled)return
+   const step=Number(button.dataset.step)
+   sl.value=step?i+count*step:Number(button.dataset.obs)
+   plot()
+   if(!e.detail){
+     const next=step&&wrap.querySelector('[data-step="'+step+'"]:enabled')
+     ;(next||wrap.querySelector('[aria-pressed=true]')).focus({preventScroll:true})
+   }
+ }
  $('#example').textContent=T('Su un pieno da 50 litri, in questa data la stima è ','On a 50-litre tank, the forecast on this date is ')+fmt(Math.abs(errs[i])*.5,2)+' € '+(errs[i]>0?T('troppo alta','too high'):T('troppo bassa','too low'))+T('. Lo scarto medio sulle 24 date è ','. The average absolute miss across 24 dates is ')+fmt(m/2,2)+' €.'
 const [d,a,b,l,h]=obs[i]
- $('#detail').innerHTML='<b>'+new Date(d+'T12:00').toLocaleDateString(it?'it-IT':'en-GB',{dateStyle:'medium'})+'</b> · '+(it?'Reale ':'Actual ')+fmt(a,4)+' · '+(it?'Previsto ':'Forecast ')+fmt(b,4)+' €/L<br>'+(it?'Errore assoluto ':'Absolute error ')+fmt(Math.abs(a-b)*100,2)+' c€/L<br>'+(it?'Fascia centrale 80% ':'Central 80% band ')+fmt(l,3)+' – '+fmt(h,3)+' €/L'
+ $('#detail').innerHTML='<b>'+dateLabel(i)+'</b><br><span>'+T('Reale ','Actual ')+fmt(a,4)+' €/L</span> · <span>'+T('Previsto ','Forecast ')+fmt(b,4)+' €/L</span><br>'+T('Errore assoluto ','Absolute error ')+'<span>'+fmt(Math.abs(a-b)*100,2)+' c€/L</span><br>'+T('Fascia centrale 80% ','Central 80% ')+'<span>'+fmt(l,3)+' – '+fmt(h,3)+' €/L</span>'
  sl.setAttribute('aria-valuetext',$('#detail').innerText)
  }
  el.onclick=e=>{sl.value=Math.round((e.clientX-el.getBoundingClientRect().left-40)*23/(el.clientWidth-50));plot()}
- group('#engine',i=>{engine=i;select()});group('#kind',i=>{kind=i;select()});sl.oninput=plot;new ResizeObserver(plot).observe(el);plot()
+ group('#engine',i=>{engine=i;select()});group('#kind',i=>{kind=i;select()});sl.oninput=plot
+ const resize=()=>plot()
+ new ResizeObserver(resize).observe(el)
+ matchMedia('(pointer:coarse)').addEventListener('change',resize)
+ plot()
 }

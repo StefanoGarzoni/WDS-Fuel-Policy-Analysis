@@ -1,4 +1,4 @@
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 # A05.5 2026 extension - RESULTS ([D], scenarios)
 1. Question: how did the 2026 fuel price rise change the cost comparison?

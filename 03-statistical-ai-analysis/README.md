@@ -17,6 +17,6 @@ The study focuses on Italy in 2019–2025. Extensions use [source-specific cover
 
 ## Scope and reproducibility
 
-[Market evidence](MARKET_HANDOFF.md) and [demand and EV evidence](COLLEAGUE_HANDOFF.md) have separate review records. Execution status is distinct from scientific acceptance. Ecobonus timing is partial, the regional EV analysis lacks inputs, and the charging panel excludes the unverified extension. These boundaries apply to the synthesis.
+[Market evidence](MARKET_HANDOFF.md) and [demand and EV evidence](COLLEAGUE_HANDOFF.md) have separate review records. The [central review](07-scientific-synthesis/REVIEW.md) covers the findings used in A07. The regional comparison covers 20 regions. Ecobonus evidence separates booking dates from registrations. Charging data through Q2 2026 are provisional and used for sensitivity only.
 
 [Market inputs](market-common/README.md) · [Demand and EV inputs](colleague-common/README.md) · [Execution order](EXECUTION_PLAN.md) · [Output contract](OUTPUT_CONTRACT.md) · [Decisions](DECISIONS.md) · [Forecasts](../04-time-series-forecasting/README.md)

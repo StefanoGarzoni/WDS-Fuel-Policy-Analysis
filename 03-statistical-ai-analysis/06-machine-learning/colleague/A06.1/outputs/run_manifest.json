@@ -33,14 +33,15 @@
     "ml_features_demand_petrol.parquet": "335f10a90efca053fd575df98befb7e6dc738e7dbe55d4cda175f12f6b1eefaf",
     "model_configs.csv": "fe4ee821cbe2e8ffab308eb0c151e3eec37cb9cf8bb717cdc1fcc3fda6e325d6",
     "predictions.csv": "19503157c32ee0b6f37ff19ddf1393d9e4cb1f665fec75babbfdd45473ab9d84",
-    "qa.json": "5520236f63f5ae2a85d49010166288da886526c1d93f8b4af0882da3ca84ceb7",
+    "qa.json": "0e7af4b4356526691804033d6fdeca01e822b9d652a12318f4daf09c83f4225f",
     "split_manifest.csv": "33a6aa0697d5564a52fd26e4f82bba9df4d1de5d6a5faaeea28f9b782492dedf",
     "chart_data/A06.1_fig01_test_metrics.csv": "c65a6ca9e31ef3864e01cdb92a1bc0b20d4ef5af38c850e8bb978f098db37f8c",
     "chart_data/A06.1_fig02_observed_vs_pred_bev_share_panel.csv": "3815f5ecfd013612a835ab5b2c29aee00db121005b28cd12027c394c7adb447d",
     "chart_data/A06.1_fig02_observed_vs_pred_demand_diesel.csv": "5c12699985279805f3e6fb865702524e0c204d36bb11320ee2c85ad62c760b3e",
     "chart_data/A06.1_fig02_observed_vs_pred_demand_petrol.csv": "d08429247c8c78276772d1cdbd65c6d5b8199c12b9f9c81caf484a1968e95cb6",
     "chart_data/A06.1_fig03_residuals.csv": "df1528d5662fc940fbc5c371dfc2f6918b064d1ec04d1998a7bf8aa52a37c8fa",
-    "chart_data/A06.1_fig04_error_by_country.csv": "63f9d64b13aa67fbcbccf181ccb495974f7ea1441b9b458d0cc2dac2c5292b66"
+    "chart_data/A06.1_fig04_error_by_country.csv": "63f9d64b13aa67fbcbccf181ccb495974f7ea1441b9b458d0cc2dac2c5292b66",
+    "skill_intervals.csv": "d099e3573a7e5cb1eb8fe8b26b3a3fcd54a355fdfcf01687ca693ab5a974a00e"
   },
   "best_configs": {
     "bev_share_panel": {
@@ -54,6 +55,18 @@
     "demand_diesel": {
       "ridge": "ridge_a1000",
       "hgb": "hgb_2"
+    }
+  },
+  "post_run_review": {
+    "source_commit": "bd29cef0329f2227d6a386600a78f4734e06b27e",
+    "original_qa_sha256": "5520236f63f5ae2a85d49010166288da886526c1d93f8b4af0882da3ca84ceb7",
+    "changes": "SHAP reference corrected to A06.2. Added paired intervals using the archived main and extension predictions. No refit.",
+    "interval_script": "scripts/skill_intervals.py",
+    "bootstrap": {
+      "replications": 5000,
+      "block_months": 3,
+      "seed": 42,
+      "coverage": 0.95
     }
   }
 }

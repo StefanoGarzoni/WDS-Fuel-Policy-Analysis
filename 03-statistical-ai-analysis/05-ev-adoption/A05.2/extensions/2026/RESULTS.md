@@ -1,4 +1,4 @@
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 # A05.2 2026 extension - RESULTS ([A])
 1. Question: does adding Jan-Oct 2026 (a period with a large diesel price rise) change the association between fuel prices and plug-in shares?

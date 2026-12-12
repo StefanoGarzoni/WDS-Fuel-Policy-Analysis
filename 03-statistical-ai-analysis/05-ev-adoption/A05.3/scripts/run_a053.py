@@ -45,7 +45,7 @@ fig, ax = plt.subplots(figsize=(10, 3.6))
 for k, c in [("bev_share_pct", COL["BEV"]), ("phev_share_pct", COL["PHEV"])]: ax.plot(m.index, m[k], color=c, label=k.split("_")[0].upper())
 for _, e in cal.iterrows(): ax.axvline(e.t0_month, color=cs[e.event_id], ls="--"); ax.text(e.t0_month, ax.get_ylim()[1] * .95, f" {e.event_id}\n eff. {e.applies_from_terms.date()}", fontsize=7, va="top", color=cs[e.event_id])
 ax.set_ylabel("% of new registrations"); ax.legend(frameon=False, loc="upper left"); ax.set_title("Italy BEV/PHEV share with Ecobonus event months (t0 = month containing the effective date)")
-save_fig(fig, TASK, "A05.3_fig01_timeline", m.reset_index()[["month", "bev_share_pct", "phev_share_pct"]].merge(cal[["t0_month", "event_id", "applies_from_terms"]], left_on="month", right_on="t0_month", how="left"), "Ember; wds.policy_events / v_incentive_terms", "Opening/exhaustion dates not verified in the DB: left missing.")
+save_fig(fig, TASK, "A05.3_fig01_timeline", m.reset_index()[["month", "bev_share_pct", "phev_share_pct"]].merge(cal[["t0_month", "event_id", "applies_from_terms"]], left_on="month", right_on="t0_month", how="left"), "Ember; wds.policy_events / v_incentive_terms", "Booking dates and fund availability: see inputs/external_booking_dates.csv.")
 fig, axs = plt.subplots(2, 3, figsize=(13, 6), sharex=True)
 for j, (_, e) in enumerate(cal.iterrows()):
     g = ep[ep.event_id == e.event_id]
@@ -71,7 +71,8 @@ fig, ax = plt.subplots(figsize=(8, 3.6)); w = gs.copy(); x = np.arange(len(w))
 ax.bar(x - .2, w.total_no_scrappage_eur, .4, color="#bbbbbb", label="no scrappage"); ax.bar(x + .2, w.total_with_scrappage_eur, .4, color="#7b3fa0", label="with scrappage (max)")
 ax.set_xticks(x); ax.set_xticklabels([f"{a}\nCO2 {b}" for a, b in zip(w.event_id, w.co2_band_g_km)], fontsize=6.5); ax.set_ylabel("EUR per vehicle (statutory)"); ax.legend(frameon=False); ax.set_title("Statutory grant per vehicle by event (not funds spent)")
 save_fig(fig, TASK, "A05.3_fig05_grant_scenarios", gs, "wds.v_incentive_terms", "Maximum statutory amounts; allocated funds and actual take-up differ.")
-write_json({"events": len(cal), "event_ids_unique": bool(cal.event_id.is_unique), "panel_rows": len(ep), "missing_values_in_panel": int(ep[OUTC].isna().sum().sum()), "opening_dates_missing": int(cal.opening_date.isna().sum()), "exhaustion_dates_missing": int(cal.exhaustion_date.isna().sum()),
+write_json({"events": len(cal), "event_ids_unique": bool(cal.event_id.is_unique), "panel_rows": len(ep), "missing_values_in_panel": int(ep[OUTC].isna().sum().sum()), "opening_dates_missing": int(cal.opening_date.isna().sum()), "blank_exhaustion_dates": int(cal.exhaustion_date.isna().sum()),
+            "exhaustion_status_by_event": dict(zip(cal.event_id, cal.exhaustion_date_status)),
             "events_selected_before_looking_at_registrations": True, "dropped_candidate": "Ecobonus 2019 (Law 145/2018, effective 2019-03-01): only 2 pre-months in Ember window (-6 not available)"}, os.path.join(TASK, "outputs", "qa.json"))
 run_manifest(TASK, "A05.3", [os.path.join(COMMON_OUT, "mobility_country_monthly.parquet"), os.path.join(COMMON_OUT, "ecobonus_event_calendar.csv"), EXT], "2019-01..2025-12", "t0 = month containing effective date; pre -6..-1; post 0..+6; YoY pp vs same month previous year", len(m), len(est), t0)
 pd.set_option("display.width", 250, "display.max_colwidth", 60)

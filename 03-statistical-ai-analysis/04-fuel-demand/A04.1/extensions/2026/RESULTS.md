@@ -1,4 +1,4 @@
-Status: RUN_PASS (not REVIEWED); preliminary 2026 demand
+Status: RUN_PASS; preliminary 2026 demand
 
 # A04.1 2026 extension - RESULTS ([D], preliminary data)
 

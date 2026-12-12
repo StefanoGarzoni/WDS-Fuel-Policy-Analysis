@@ -28,7 +28,7 @@
 | [A05.3](05-ev-adoption/A05.3/) | P0 | Ecobonus | Incentivi, bookings, UNRAE | Scenari, date e finestre; non causalità automatica | ST036, ST030, ST047 |
 | [A05.4](05-ev-adoption/A05.4/) | P0 | Ricarica e EV | EAFO, Ember | Panel trimestrale, AC/DC, coverage | ST048, ST026 |
 | [A05.5](05-ev-adoption/A05.5/) | P0 | Costi per 100 km | Prezzi elettricità, MIMIT charging, MASE | Scenari e break-even, non TCO | ST026, ST047 |
-| [A05.6](05-ev-adoption/A05.6/) | P1 | Territorio EV | ACI, Motus-E, reddito | Copertura regionale e associazioni | ST011, ST044, ST048 |
+| [A05.6](05-ev-adoption/A05.6/) | P1 | Territorio EV | ACI, Eurostat (reddito e ricarica) | Copertura regionale e associazioni | ST011, ST044, ST048 |
 | [A06.1](06-machine-learning/colleague/A06.1/) | P0 | Benchmark domanda/EV | A04/A05 | Split temporali, baseline, alberi | ST040 (protocollo) |
 | [A06.2](06-machine-learning/colleague/A06.2/) | P0 | Interpretabilità domanda/EV | A06.1 | Ablation e importanza fuori campione | ST040 (estensione) |
 | [A07](07-scientific-synthesis/) | P0 | Sintesi dei risultati | Tutti gli output accettati | Confronto letteratura, limiti, figure e claim | Tutti gli studi pertinenti |

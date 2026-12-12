@@ -1,23 +1,27 @@
 {
-  "scope": "Evidence integration only. No SQL or model re-execution.",
-  "source_manifests": 19,
-  "output_hashes_verified": 149,
+  "scope": "Review of tracked inputs and published estimates. No database rebuild or model training.",
+  "source_manifests": 21,
+  "output_hashes_verified": 162,
   "empty_placeholders_excluded": [
-    "03-statistical-ai-analysis/05-ev-adoption/A05.6/outputs/chart_data/.gitkeep",
     "03-statistical-ai-analysis/04-fuel-demand/A04.3/outputs/.gitkeep",
-    "03-statistical-ai-analysis/04-fuel-demand/A04.3/outputs/chart_data/.gitkeep"
+    "03-statistical-ai-analysis/04-fuel-demand/A04.3/outputs/chart_data/.gitkeep",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.6/outputs/chart_data/.gitkeep"
   ],
-  "phase3_png_svg_csv_sets_checked_by_path": 200,
-  "selected_figures": 8,
+  "phase3_png_svg_csv_sets_checked_by_path": 203,
+  "selected_figures": 11,
   "findings": 17,
   "literature_comparisons": 7,
-  "partial": [
-    "A05.3"
+  "partial": [],
+  "blocked": [],
+  "provisional": [
+    "A05.4 sensitivity through 2026Q2",
+    "2026 demand"
   ],
-  "blocked": [
-    "A05.6"
+  "coverage_limits": [
+    "2020 extra fund balance observed on 14 December",
+    "No 2026 regional fleet data",
+    "2025 regional comparison uses 2024 income"
   ],
-  "excluded_extension": [
-    "A05.4 2026"
-  ]
+  "regional_rows_checked": 160,
+  "skill_intervals_checked": 24
 }

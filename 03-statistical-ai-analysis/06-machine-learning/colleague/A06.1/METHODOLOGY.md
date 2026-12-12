@@ -5,4 +5,4 @@ Interpretive out-of-sample comparison with observed lags (one-step protocol); no
 - Splits (time-ordered): expanding validation folds (val 2022 trained on <=2021; val 2023 trained on <=2022), whole months in one fold (all countries of a month together); selection by mean validation MAE; final fit on <=2023-12 (only train rows, preprocessing fitted on train only: median imputation with missing indicators and standardisation for Ridge); frozen test Jan 2024-Dec 2025 scored once. Training rows start at the first available month (2019-02) with missing lags imputed.
 - Models: baselines (zero change; seasonal naive = change 12 months earlier), Ridge (alpha in {0.1,1,10,100,1000}), HistGradientBoosting (6 configs, depth 2-4, leaf 10-20). 11 configurations per dataset, seed 42. No deep learning.
 - Metrics: MAE, RMSE, R2 and skill = 1 - MAE/MAE_naive; train MAE reported for the train/test gap. 2026 is a separate evaluation of the same frozen models (`extensions/2026`), never used for selection.
-- SHAP not installed: not run.
+- SHAP and other interpretation: see A06.2.

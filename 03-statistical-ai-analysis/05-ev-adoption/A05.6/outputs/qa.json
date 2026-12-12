@@ -1,10 +1,23 @@
 {
-  "regional_bev_stock_available": false,
-  "regional_income_available": false,
-  "regional_ev_registrations_available": false,
-  "regional_charging_nuts_years": [
-    2023,
+  "regions": 20,
+  "years": [
+    2019,
     2025
   ],
-  "decision": "BLOCKED: regional BEV stock/registrations and income are not in the delivered DB; no imputation"
+  "trentino_alto_adige": "Bolzano and Trento merged (ACI publishes one region)",
+  "unattributed_cars_pct_max": 0.042,
+  "bev_national_with_unattributed": {
+    "2019": 22728,
+    "2020": 53079,
+    "2021": 118034,
+    "2022": 158131,
+    "2023": 219540,
+    "2024": 279607,
+    "2025": 362224
+  },
+  "income_last_year": 2024,
+  "charging_years": [
+    2023,
+    2025
+  ]
 }

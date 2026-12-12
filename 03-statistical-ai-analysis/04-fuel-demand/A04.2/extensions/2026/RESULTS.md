@@ -1,4 +1,4 @@
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 # A04.2 2026 extension - RESULTS ([A], preliminary 2026 consumption)
 

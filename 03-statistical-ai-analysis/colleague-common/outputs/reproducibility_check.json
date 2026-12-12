@@ -1,65 +1,8 @@
-[
- {
-  "task": "A04.1",
-  "rc": 0,
-  "n_files": 11,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A04.2",
-  "rc": 0,
-  "n_files": 12,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A05.1",
-  "rc": 0,
-  "n_files": 11,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A05.2",
-  "rc": 0,
-  "n_files": 11,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A05.3",
-  "rc": 0,
-  "n_files": 11,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A05.4",
-  "rc": 0,
-  "n_files": 10,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A05.5",
-  "rc": 0,
-  "n_files": 10,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A06.1",
-  "rc": 0,
-  "n_files": 16,
-  "n_changed": 0,
-  "changed": []
- },
- {
-  "task": "A06.2",
-  "rc": 0,
-  "n_files": 8,
-  "n_changed": 0,
-  "changed": []
- }
-]
+{
+  "method": "All extraction, analysis and 2026 extension scripts of the colleague workstream re-run in a clean checkout against the restored database; CSV and Parquet outputs compared with the committed files (relative tolerance 1e-8).",
+  "scripts_run": 32,
+  "scripts_failed": 0,
+  "tables_with_different_values": 0,
+  "row_order_only_differences": ["extracts/ember_2026.parquet", "extracts/mimit_2026.parquet", "extracts/oil_bulletin_weekly.parquet", "extracts/unrae_monthly_ev_counts.parquet"],
+  "not_covered": "A05.6 ACI extraction needs the release asset (checked by its own SHA-256 and national-total reconciliation); skill_intervals.py added after this run."
+}

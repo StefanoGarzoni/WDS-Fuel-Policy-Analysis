@@ -1,0 +1,79 @@
+{
+  "release": "electric-mobility-aci-fleet-archive-20261129",
+  "asset_sha256": "e47bbc80dccbd019683977e8917744894828f03c0cef7247e1bd170d64428371",
+  "licence": "ACI open data, CC BY 4.0",
+  "sheets": [
+    {
+      "year": 2019,
+      "basis": "owner",
+      "member_path": "Autoritratto 2019 OD/Autoritratto 2019 OD/Autoritratto2019_Parco veicolare.zip!/Circolante_Copert_2019.ods",
+      "member_sha256": "85138653a6b4591a0c273f2bed96175d0d8593ff35ef4ebc0de9550787976207",
+      "sheet": "AV per regione",
+      "national_total": 39545232,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2020,
+      "basis": "owner",
+      "member_path": "Autoritratto OD/Autoritratto2020_Parco veicolare OD/Circolante_Copert_2020.ods",
+      "member_sha256": "9201ff05af544e4ef26398f017b5af9f0f7354f4238d49c1dc31ea9c80b8dc45",
+      "sheet": "AV per regione",
+      "national_total": 39717874,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2021,
+      "basis": "owner",
+      "member_path": "Autoritratto 2021 Open data/Autoritratto2021_Parco veicolare OD/Circolante_Copert_2021.ods",
+      "member_sha256": "24be17d7a3cf54ec6c2e3c3d2aa5be612315fd624c840d7eff78392c3589f6bb",
+      "sheet": "AV per regione",
+      "national_total": 39822723,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2022,
+      "basis": "owner",
+      "member_path": "Autoritratto 2022 OD/Consistenza Parco veicoli 2022/Circolante_Copert_2022.ods",
+      "member_sha256": "9a8d595966b5de78cdcd39fbd546248e9e11eb4ae8ee45f40cb5c33827a1392e",
+      "sheet": "AV_per_regione",
+      "national_total": 40213061,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2023,
+      "basis": "owner",
+      "member_path": "Autoritratto 2023 OD/Consistenza parco veicoli 2023 ODS/Circolante_Copert_2023.ods",
+      "member_sha256": "8d9d0849a8b8efc1911227debddbfa48ec31963fe0717d4575781d0bf877101f",
+      "sheet": "AV per regione",
+      "national_total": 40915229,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2024,
+      "basis": "owner",
+      "member_path": "Autoritratto2024_Parco_veicolare/Circolante_Copert_2024.xlsx",
+      "member_sha256": "700e7fbc0a1f3d68502aec979a11fc6d25f4c07ecc563fc356ee9d610b77dabc",
+      "sheet": "2 AV per Regione",
+      "national_total": 41340516,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2025,
+      "basis": "owner",
+      "member_path": "Circolante_Copert_2025.xlsx",
+      "member_sha256": "36172b651272ba8060b989c8980283937f1f8434d8452e1fb04943bd175919c2",
+      "sheet": "2 AV per Regione",
+      "national_total": 41795962,
+      "rows_reconciled": true
+    },
+    {
+      "year": 2025,
+      "basis": "user",
+      "member_path": "Circolante_Copert_2025_UTILIZZATORE.xlsx",
+      "member_sha256": "a57ac9dce397c953c135465a147c508544fbed1843c52cec9dbff8a7fbd5d7c8",
+      "sheet": "2 AV per Regione",
+      "national_total": 41795962,
+      "rows_reconciled": true
+    }
+  ]
+}

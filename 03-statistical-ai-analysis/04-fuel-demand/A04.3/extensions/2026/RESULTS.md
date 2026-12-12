@@ -1,6 +1,6 @@
 # A04.3 2026 extension - RESULTS ([A], preliminary 2026 consumption)
 
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 1. Question: does adding Jan-Oct 2026 change the tax-vs-market picture?
 2. Data: 2019-01..2026-10; N differenced = 89 (main recomputed: 81). 2026 consumption is preliminary. 2026 adds several excise changes (11 months with a change for petrol, 14 for diesel in the extended sample, against 6 in the main one), see `outputs/excise_change_months_extended.csv`.
