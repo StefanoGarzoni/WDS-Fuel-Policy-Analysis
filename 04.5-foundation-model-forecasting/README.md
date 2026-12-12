@@ -7,3 +7,7 @@ Read in order: [scientific overview](SCIENTIFIC_OVERVIEW.md), [model sources and
 S01/S02 reviewed, all three models PASS. [Univariate findings](02-univariate-zero-shot/RESULTS.md). Six reviewed ZIPs/45 files; exact publication via `scripts/archive_univariate.py --downloads <Downloads>` followed by committed-byte gate `--verify-ref FETCH_HEAD`. No reinstallation. S03/S04 remain open.
 
 P45-S03 implementation: [methodology](03-multivariate-ablation/METHODOLOGY.md). `scripts/run_multivariate.ps1` reuses existing local environments and frozen inputs. S04 remains planned.
+
+S01/S02 exact import, push and owner fetched-tree byte gate PASS (45 files) at `5858bf2a63b447210cf6dd0212fc40a94ef1be6b`; remote head independently confirmed.
+
+S03 owner runtime PASS for all three models, 705/705 jobs each, zero reported failures, exit 0. Expected 11,718 prediction rows; actual row counts, metrics, quantile checks and archive hashes pending receipt of the three S03 ZIPs. No scientific conclusion or artifact publication claimed yet. See [runtime receipt](evidence/p45_s03_runtime_receipt.json).

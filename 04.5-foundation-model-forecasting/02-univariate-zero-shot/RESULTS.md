@@ -33,4 +33,4 @@ P4 champion fixed nominal80 empirical coverage 184/247 (74.49%), width .21347 EU
 
 ## Next step
 
-S03 native joint and covariate ablation remains pending; do not conclude the full foundation experiment from univariate results. All three models merit retained comparison. Use identical dates within each nested context, past-only inputs, no reinstallation/redownload of successful snapshots. Exact six-archive publication pending checked import; code and review published now.
+S03 native joint and covariate ablation remains pending; do not conclude the full foundation experiment from univariate results. All three models merit retained comparison. Use identical dates within each nested context, past-only inputs, no reinstallation/redownload of successful snapshots. Exact six-archive publication and owner fetched-tree byte gate PASS at 5858bf2.

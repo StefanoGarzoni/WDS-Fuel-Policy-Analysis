@@ -63,5 +63,8 @@
   "metrics_recomputed": 192,
   "comparisons_recomputed": 1536,
   "max_abs_metric_difference": 3.019806626980426e-14,
-  "publication_pending": true
+  "publication_pending": false,
+  "publication_commit": "5858bf2a63b447210cf6dd0212fc40a94ef1be6b",
+  "owner_committed_byte_gate_pass": true,
+  "remote_head_confirmed": true
 }
