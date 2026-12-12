@@ -1,0 +1,74 @@
+[
+  {
+    "fuel": "petrol",
+    "model": "market_sarimax",
+    "origin": "2026-10-01 00:00:00",
+    "n_train": 92,
+    "optimizer": "lbfgs:converged:",
+    "param_names": [
+      "x1",
+      "ar.L1",
+      "sigma2"
+    ],
+    "params": [
+      -0.02608747678263338,
+      0.3799525018204161,
+      0.0036904753646005064
+    ]
+  },
+  {
+    "fuel": "petrol",
+    "model": "stock_sarimax",
+    "origin": "2026-10-01 00:00:00",
+    "n_train": 92,
+    "optimizer": "lbfgs:converged:",
+    "param_names": [
+      "x1",
+      "x2",
+      "ar.L1",
+      "sigma2"
+    ],
+    "params": [
+      -0.027095973344493228,
+      0.05319670912004363,
+      0.3847347113015705,
+      0.003681860131689816
+    ]
+  },
+  {
+    "fuel": "diesel",
+    "model": "market_sarimax",
+    "origin": "2026-10-01 00:00:00",
+    "n_train": 92,
+    "optimizer": "lbfgs:converged:",
+    "param_names": [
+      "x1",
+      "ar.L1",
+      "sigma2"
+    ],
+    "params": [
+      -0.050311704723675,
+      0.3784673938846208,
+      0.0054659477174120565
+    ]
+  },
+  {
+    "fuel": "diesel",
+    "model": "stock_sarimax",
+    "origin": "2026-10-01 00:00:00",
+    "n_train": 92,
+    "optimizer": "lbfgs:converged:",
+    "param_names": [
+      "x1",
+      "x2",
+      "ar.L1",
+      "sigma2"
+    ],
+    "params": [
+      -0.05065452849956247,
+      0.032191413663179715,
+      0.37950912784999175,
+      0.005462769475314586
+    ]
+  }
+]
