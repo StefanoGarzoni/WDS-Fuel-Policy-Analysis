@@ -45,7 +45,7 @@ fig, ax = plt.subplots(figsize=(10, 3.6))
 for k, c in [("bev_share_pct", COL["BEV"]), ("phev_share_pct", COL["PHEV"])]: ax.plot(m.index, m[k], color=c, label=k.split("_")[0].upper())
 for _, e in cal.iterrows(): ax.axvline(e.t0_month, color=cs[e.event_id], ls="--"); ax.text(e.t0_month, ax.get_ylim()[1] * .95, f" {e.event_id}\n eff. {e.applies_from_terms.date()}", fontsize=7, va="top", color=cs[e.event_id])
 ax.set_ylabel("% of new registrations"); ax.legend(frameon=False, loc="upper left"); ax.set_title("Italy BEV/PHEV share with Ecobonus event months (t0 = month containing the effective date)")
-save_fig(fig, TASK, "A05.3_fig01_timeline", m.reset_index()[["month", "bev_share_pct", "phev_share_pct"]].merge(cal[["t0_month", "event_id", "applies_from_terms"]], left_on="month", right_on="t0_month", how="left"), "Ember; wds.policy_events / v_incentive_terms", "Opening/exhaustion dates not verified in the DB: left missing.")
+save_fig(fig, TASK, "A05.3_fig01_timeline", m.reset_index()[["month", "bev_share_pct", "phev_share_pct"]].merge(cal[["t0_month", "event_id", "applies_from_terms"]], left_on="month", right_on="t0_month", how="left"), "Ember; wds.policy_events / v_incentive_terms", "Booking dates and fund availability: see inputs/external_booking_dates.csv.")
 fig, axs = plt.subplots(2, 3, figsize=(13, 6), sharex=True)
 for j, (_, e) in enumerate(cal.iterrows()):
     g = ep[ep.event_id == e.event_id]

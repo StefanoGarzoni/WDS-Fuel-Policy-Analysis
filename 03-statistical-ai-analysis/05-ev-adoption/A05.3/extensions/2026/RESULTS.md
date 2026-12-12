@@ -1,4 +1,4 @@
-Status: PARTIAL (not REVIEWED)
+Status: RUN_PASS
 
 # A05.3 2026 extension - RESULTS ([D])
 1. Question: what happens to BEV/PHEV registrations after ECO2024 beyond six months, up to Oct 2026?

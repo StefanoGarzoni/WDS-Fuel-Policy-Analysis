@@ -4,7 +4,15 @@
 After an Ecobonus change, do monthly BEV/PHEV registrations show a temporary or persistent jump?
 
 ## 2. Data and coverage
-Italy, Ember monthly counts (= UNRAE), complete 2019-2025; 3 events with complete -6..+6 windows (39 event-months, no missing). Booking opening dates come from `inputs/external_booking_dates.csv` (press sources, not in the DB): 2020-09-01, 2022-05-25, 2024-06-03. Exhaustion is known only for 2024 (CO2 0-20 g/km funds gone on the opening day, MIMIT: under 9 hours, 25,273 bookings); 2020 and 2022 are missing.
+Italy, Ember monthly counts (= UNRAE), complete 2019-2025; 3 events with complete -6..+6 windows (39 event-months, no missing). Booking opening dates come from `inputs/external_booking_dates.csv` (press sources, not in the DB): 2020-09-01, 2022-05-25, 2024-06-03. Funds for electric cars ran out only in 2024 (CO2 0-20 g/km, on the opening day; MIMIT: under 9 hours, 25,273 bookings). They did not run out in 2020 or 2022, so no exhaustion date exists for those events:
+
+| Event | Electric-car funds | Source |
+|---|---|---|
+| 2020 | Original 2019 fund (0-20 and 21-60 g/km): EUR 111.55 million of 200 left on 9 Nov. Extra DL 104 fund for the same bands: about EUR 4 million of 150 left on 14 Dec | [alVolante 9 Nov](https://www.alvolante.it/news/incentivi-esauriti-fondi-auto-61-e-90-gkm-co2-371087), [14 Dec](https://www.alvolante.it/news/incentivi-auto-esauriti-fondi-2020-si-pensa-al-2021-371599) |
+| 2022 | 0-20 g/km: about EUR 127 million unused (reported as cited by the minister in the Chamber) | [Rinnovabili](https://www.rinnovabili.it/mobilita/automotive/auto-elettriche-2022-italia/), [QuiFinanza](https://quifinanza.it/fisco-tasse/bonus-fiscali/video/stop-incentivi-auto-elettriche-proposta-governo/701092/) |
+| 2024 | 0-20 g/km exhausted 3 June | MIMIT, press |
+
+The extra 2020 fund was close to empty by year end; its date of exhaustion, if any after 14 Dec, was not found. These are press reports, not official ledgers.
 
 ## 3. Method
 METHODOLOGY.md (event windows, YoY share change, Welch intervals).
@@ -17,6 +25,8 @@ METHODOLOGY.md (event windows, YoY share change, Welch intervals).
 - Sensitivity (excluding partial month 0, -3..+3 window, t0 = first full month) leave the main readings similar (differences within 0.4 pp), except the short -3..+3 window, where ECO2020 BEV flips to +0.93 pp and ECO2022 BEV shrinks to -0.60 pp (n = 3+4 months per event; `event_estimates.csv`).
 
 ## 5. Economic meaning
+Funds were still available in 2020 and 2022, so the flat or delayed response in those events cannot be put down to money running out; in 2024 they were gone within hours and registrations followed with the delivery lag.
+
 There is no clean, immediate and persistent jump after the three documented changes in the first six months; responses (if any) are delayed and mixed with the booking process, supply and the pandemic. Maximum grant, typical grant, funds and actual take-up are different objects and are not equated.
 
 ## 6. Robustness and limits

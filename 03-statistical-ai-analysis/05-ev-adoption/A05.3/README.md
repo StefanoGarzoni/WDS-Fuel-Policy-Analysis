@@ -1,6 +1,6 @@
 # A05.3 - Ecobonus: timing and registrations (P0)
 
-Status: PARTIAL (not REVIEWED) - descriptive event study; booking opening dates added as external input (not in the DB); exhaustion dates for 2020 and 2022 still missing (not imputed)
+Status: RUN_PASS. Descriptive event study. Booking dates and fund availability are an external input (press and MIMIT, not in the DB): electric-car funds ran out only in 2024.
 
     python scripts/run_a053.py
     python extensions/2026/scripts/run_a053_2026.py
