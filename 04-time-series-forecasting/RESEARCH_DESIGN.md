@@ -13,3 +13,7 @@ Targets: Italian **gross retail EUR/L** petrol/diesel, MASE monthly and Oil Bull
 ## Follow-up
 
 P4-S02: release-lag audit for additional exogenous variables, SARIMAX conditional scenarios (future oil/tax assumptions explicit), finer rolling origins or robust intervals if justified by baseline. No model selection based on final test; distinguish conditional scenarios and future projections. Preserve P4-S01 evidence.
+
+## P4-S02 implemented follow-up
+
+[Conditional SARIMAX methodology](02-conditional-sarimax/METHODOLOGY.md): monthly net-price model, assumed lagged oil/stock availability, fiscal accounting, fixed and volatility-scaled empirical intervals and conditional scenario paths. S01 selection and evidence frozen. No prospective validation claim.

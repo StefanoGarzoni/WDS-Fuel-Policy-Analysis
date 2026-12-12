@@ -16,3 +16,7 @@ Sparse-checkout recovery confirmed; successful execution at a51ec24ba96b5d1622b0
 Validation selection preserved. Weekly one-step MAE improvement vs naive 24.1% petrol, 4.8% diesel, four-week 12.2%/3.0%; twelve-week chosen models worse than naive. Monthly simple baselines dominate validation. No re-selection on test. Pooled interval coverage 184/247 = 74.49%; descriptive pooling across heterogeneous horizons, not independent samples. Monthly six-month coverage 56.25% both fuels; systematic underprediction in 2026, especially diesel. Intervals not guaranteed. Weekly last origin 2026-11-16 and monthly 2026-10; no current live forecast claim. Reference-period timing and historical source vintages not point-in-time certified.
 
 [Benchmark evidence](01-forecast-benchmark/README.md). Exact 36-file publication pending checked import. Next P4-S02: monthly net price conditional SARIMAX, fiscal reconstruction, market/supply sensitivity and calibrated uncertainty; retrospective follow-up, not independent untouched test.
+
+## P4-S02
+
+Implemented, runtime pending. Conditional SARIMAX and gross reconstruction, comparison with S01, empirical interval sensitivity, illustrative oil/stock/fiscal paths. No measured findings yet.

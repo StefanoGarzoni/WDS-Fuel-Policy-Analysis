@@ -8,3 +8,6 @@
 | P4-D04 | Empirical validation residual intervals, measure test coverage | No guaranteed distribution-free coverage with dependent series. |
 | P4-D05 | Defer full exogenous SARIMAX until timing and scenario assumptions verified | Avoid using actual future regressors as if known. |
 | P4-D06 | Retain S01 validation choices and report weak long-horizon test and interval coverage | No retrospective champion replacement or suppressing nonconvergent fits. |
+| P4-D07 | Model industrial prices separately, use lagged Brent and emergency stocks, reconstruct gross with fixed origin fiscal components | Test incremental predictive content and separate assumed policy paths from actual forecasts. |
+| P4-D08 | Compare fixed and volatility-scaled nominal intervals calibrated on validation only | Investigate long-horizon undercoverage without choosing interval method on test. |
+| P4-D09 | Freeze unknown exogenous levels in backtests; scenario multipliers explicitly hypothetical | No actual future regressors or claims of verified historical release timing. |
