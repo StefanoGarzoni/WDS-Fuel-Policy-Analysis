@@ -1,7 +1,9 @@
-# A05.6 — Territorio EV
+Status: BLOCKED (not REVIEWED) - regional BEV stock/registrations and regional income are not in the delivered DB; only a coverage audit was run, no regional analysis
 
-**Owner:** Colleague · **Priority:** P1 · **Status:** PLANNED.
+# A05.6 - Territorio EV
 
-[Research design](../../RESEARCH_DESIGN.md) · [Output contract](../../OUTPUT_CONTRACT.md) · [Method](METHODOLOGY.md) · [Results](RESULTS.md).
+**Owner:** Colleague - **Priority:** P1.
 
-Implementation pending; add reproducible entry point before execution.
+[Research design](../../RESEARCH_DESIGN.md) - [Output contract](../../OUTPUT_CONTRACT.md) - [Method](METHODOLOGY.md) - [Results](RESULTS.md).
+
+Entry point: `scripts/run_a056_coverage.py` (read-only queries through the reader login). Output: `outputs/coverage.csv`, `qa.json`, `run_manifest.json`. No `regional_panel.csv` or `associations.csv`: they would require data the DB does not contain, and the method forbids imputation to force coverage.

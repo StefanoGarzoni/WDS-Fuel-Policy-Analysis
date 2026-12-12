@@ -1,0 +1,10 @@
+{
+  "regional_bev_stock_available": false,
+  "regional_income_available": false,
+  "regional_ev_registrations_available": false,
+  "regional_charging_nuts_years": [
+    2023,
+    2025
+  ],
+  "decision": "BLOCKED: regional BEV stock/registrations and income are not in the delivered DB; no imputation"
+}

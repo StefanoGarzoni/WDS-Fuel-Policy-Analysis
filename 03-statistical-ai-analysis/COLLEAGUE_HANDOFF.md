@@ -16,7 +16,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 | A05.3 Ecobonus event study | PARTIAL (3 events, descriptive; opening/exhaustion dates missing in the DB, not imputed) | PARTIAL (ECO2024 persistence to Oct 2026; no new M1 event in 2026) |
 | A05.4 charging vs adoption | RUN_PASS (quarterly 2020Q1-2025Q4) | BLOCKED (EAFO 2026 flagged partial/unverified) |
 | A05.5 cost per 100 km | RUN_PASS | RUN_PASS (2026-S1 + public tariffs to Oct 2026; 2026-S2 has no electricity value) |
-| A05.6 regional (P1) | PLANNED (not run: time; ACI/Motus/NUTS2 crosswalk not started; no files created) | PLANNED (not run: time) |
+| A05.6 regional (P1) | BLOCKED (coverage audit only: no regional BEV stock/registrations and no regional income in the DB; see `A05.6/outputs/coverage.csv`) | BLOCKED (same) |
 | A06.1 baseline vs Ridge vs HistGB | RUN_PASS (re-run with Oil Bulletin features for all four countries; frozen test 2024-2025 scored once) | RUN_PASS (separate evaluation of frozen models) |
 | A06.2 ablation/interpretation | RUN_PASS (ablation, permutation importance, Ridge coefficients, PD and SHAP run on the re-run features) | PLANNED (not run: no 2026 interpretation re-run) |
 | mobility_region_annual (P1 panel) | PLANNED (not run: time; no file created) | - |
@@ -43,7 +43,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 - ST026 (EU-27, March-April 2026 oil shock, BEV registrations +14-22%): different design/window; our Italy and four-country extensions (Jan-Oct 2026, Oil Bulletin prices) find no robust price-share association; Italy's gap widens in 2026 (A05.1/A05.2).
 - ST036/ST030/ST044 (incentives): benchmarks only; our event windows do not detect an immediate jump; no causal replication.
 - ST048 (Germany, charging abundance in kW) and ST030 (charging coefficients near zero): consistent with our null on point counts; kW not used.
-- ST011 (PCA/k-means regional BEV adoption): A05.6 not run.
+- ST011 (PCA/k-means regional BEV adoption): A05.6 blocked by missing regional data.
 
 ## 5. Limits
 - Fuel prices: the EU Oil Bulletin gives harmonised weekly ITA/DEU/FRA/ESP prices (28 country-months have only 3 weekly observations); the four-country panel has few independent units (common price shocks, country-specific incentives omitted) so intervals are approximate. MASE exists for Italy only and is a sensitivity.
@@ -52,7 +52,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 - Ecobonus booking opening/exhaustion dates are not verified in the DB (missing, not imputed); the 2019 event was dropped (only two pre-months); events overlap other determinants.
 - EAFO stock declines in the source (ITA 2022Q1, ESP three, DEU 2024Q3) are kept and flagged.
 - ML: two validation folds, 59 training rows per fuel; observed-lag protocol, not a forecast.
-- Time budget: A05.6 and the regional panel are PLANNED (not run: time); SHAP now run (shap 0.51.0 installed afterwards).
+- A05.6 is BLOCKED by missing regional data (not time); the regional panel is PLANNED (not built); SHAP now run (shap 0.51.0 installed afterwards).
 
 ## 5b. Deviations
 - An earlier delivery wrongly stated that the DB has no harmonised DE/FR/ES fuel prices; corrected: A05.2 (main and 2026) and A06 (BEV features) were re-run with the Oil Bulletin series. A04.2 uses Italian MASE/MIMIT prices (demand is Italy only) and is unchanged.
