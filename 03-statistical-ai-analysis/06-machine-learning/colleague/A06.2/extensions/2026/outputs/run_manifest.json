@@ -1,0 +1,36 @@
+{
+  "analysis_id": "A06.2-ext2026",
+  "code_commit": "1ca87609017a89d3679e8f890d05de281f6ab8da",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.1/outputs/model_configs.csv": "fe4ee821cbe2e8ffab308eb0c151e3eec37cb9cf8bb717cdc1fcc3fda6e325d6",
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly_2026.parquet": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9",
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_monthly_2026.parquet": "0ccbb0b4a5009c51d11f2adcd3b3be6c243e05ad4b7029af137b5e7f053a3a0a",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.2/outputs/feature_importance.csv": "aba8341234a6ca88d76c5a48c4fa96be1f541ea8ea16c22c6246411ccac758fa"
+  },
+  "period": "2026-01..2026-10 against 2024-2025",
+  "definitions": "frozen models; group permutation, drop-one ablation, SHAP",
+  "n_input_rows": 84,
+  "n_output_rows": 64,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 39.9,
+  "output_sha256": {
+    "ablation_2026.csv": "65c5a8c8ab299d30c0a584dcfc16ccd3e10ea4f6577363bf338cc826bfa29ce2",
+    "feature_importance_2026.csv": "15338951f2e55dc49b67650a09e5fefd19a379f5b00b76e45740141654380922",
+    "qa.json": "d992fa4a8f6757d83c3437ace54cd75a82b11a8885d3bc541f87270bd9f21358",
+    "shap_importance_2026.csv": "db7ab1e56e03140d07da8d4e44c33de6a32e5f6e204b3d44d0a1e77aae0c41ac",
+    "stability.csv": "f1d558368bb8908da222ef496ef7c06b1b09cd63d55283579261b1b1140aba75",
+    "chart_data/A06.2x26_fig01_importance_stability.csv": "15338951f2e55dc49b67650a09e5fefd19a379f5b00b76e45740141654380922"
+  }
+}
