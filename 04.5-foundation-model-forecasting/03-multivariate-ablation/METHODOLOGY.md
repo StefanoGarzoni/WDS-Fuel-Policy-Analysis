@@ -21,3 +21,7 @@ S06 2019–Oct 2026 integrated values; stock original Jan2018–Aug2026; 2026 de
 ## Outputs and interpretation
 
 Per model: source context panels, smoke, exact receipt/lock, predictions, failures, metrics by split/year/post-release, matched gain relative to S02 longer history, matched control, joint, full and P4 champion. Negative/positive full-vs-without group gains interpreted only as predictive ablation, not causal contribution. Native intervals vs XReg-adjusted intervals clearly labeled. All expected variants and keys required for RUN_PASS; partial evidence retained. Final S04 will reconcile all models and produce plots, paired comparisons with all eligible P4 models, interval/cost analysis, scientific synthesis and exact committed-byte gate. No test-based replacement of P4 primary forecast.
+
+## Source preflight (2026-12-12)
+
+Independent local Python check against exact accepted P4-S01 and P3-S06 evidence plus S02 evaluation keys: all 57 monthly and 64 weekly origin windows complete and finite, MASE price identity and weekly market equality PASS. Monthly 313 keys × 9 configurations = 2,817 predictions; weekly 363 keys × 3 = 1,089; 3,906 predictions and 705 grouped jobs/model (11,718 predictions across three). Archived-origin keys included; these are not independent observations. This data-only preflight did not load foundation weights or validate the multivariate inference API. Full local run pending.

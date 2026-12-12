@@ -139,10 +139,13 @@ def metrics(out,d,evidence,model,comp):
     z=z.merge(old[KEY+["actual_eur_l","s02_q50"]],on=KEY,validate="many_to_one",suffixes=("","_s02"))
     req(len(z)==len(d.loc[d.split!="archived_origin"]) and np.allclose(z.actual_eur_l,z.actual_eur_l_s02,atol=1e-12,rtol=0),"S02 key mismatch")
     ch=comp.loc[comp.phase4_champion,KEY+["phase4_prediction"]]
+    expected=len(z)
     z=z.merge(ch,on=KEY,validate="many_to_one")
+    req(len(z)==expected,"P4 champion key coverage")
     ctrl=z.loc[z.variant=="matched_univariate",KEY+["q50"]].rename(columns={"q50":"control_q50"})
     req(not ctrl.duplicated(KEY).any(),"Control keys")
     z=z.merge(ctrl,on=KEY,validate="many_to_one")
+    req(len(z)==expected,"Matched control key coverage")
     joint=z.loc[z.variant=="joint",KEY+["q50"]].rename(columns={"q50":"joint_q50"})
     z=z.merge(joint,on=KEY,how="left",validate="many_to_one")
     full=z.loc[z.variant=="full",KEY+["q50"]].rename(columns={"q50":"full_q50"})
@@ -191,6 +194,7 @@ def run(a,out):
             for origin,g in ev.loc[ev.frequency==freq].groupby("origin"):
                 jobs.append((freq,variant,groups,origin,g))
                 expected+=len(g)
+    req(expected==3906 and len(jobs)==705,"Frozen S03 evaluation census")
     jobs.sort(key=lambda t:(t[1]!="matched_univariate",t[0],t[1],t[3]))
     configured=False
     for i,(freq,variant,groups,origin,g) in enumerate(jobs,1):
