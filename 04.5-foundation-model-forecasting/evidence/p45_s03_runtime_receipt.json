@@ -1,5 +1,5 @@
 {
-  "status": "OWNER_RUN_PASS_ARCHIVES_PENDING_REVIEW",
+  "status": "REVIEWED_RETROSPECTIVE",
   "date": "2026-12-12",
   "code_commit": "5858bf2a63b447210cf6dd0212fc40a94ef1be6b",
   "remote_head_confirmed": true,
@@ -30,8 +30,15 @@
   ],
   "expected_prediction_rows": 11718,
   "reported_successful_jobs": 2115,
-  "archive_bytes_received": false,
-  "independent_archive_validation": false,
-  "scientific_review_pending": true,
-  "publication_pending": true
+  "archive_bytes_received": true,
+  "independent_archive_validation": true,
+  "scientific_review_pending": false,
+  "publication_pending": true,
+  "actual_prediction_rows": 11718,
+  "archive_files": 33,
+  "manifest_artifacts": 30,
+  "metrics_recomputed": 1128,
+  "max_abs_metric_difference": 8.881784197001252e-14,
+  "context_windows_checked": 363,
+  "returned_quantile_crossings": 0
 }

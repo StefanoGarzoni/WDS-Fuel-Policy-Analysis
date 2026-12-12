@@ -12,3 +12,6 @@
 | P45-D08 | Fix S03 matched windows 30 months / 156 weeks; retain S02 longer histories | Isolate covariate gains from context-length differences; stable XReg input shapes. |
 | P45-D09 | Native past-only joint forecasts vs separate external XReg persistence paths | No actual future covariates; clearly label architectural and assumption differences. |
 | P45-D10 | Add optional XReg dependencies with original freeze as constraints, verify installed versions | No checkpoint redownload or original package replacement. |
+| P45-D11 | Accept S03 scoped evidence; retain all negative/positive ablations | Stock test contribution promising, demand removal helps; mobility shifts by split; XReg undercoverage severe. |
+| P45-D12 | Retrospective validation-only foundation selection is sensitivity, not new champion | 3/12 test wins vs P4; prior test already inspected. |
+| P45-D13 | End scientific execution after S03; S04 export and final byte verification only | No further fitting without untouched data. |
