@@ -38,4 +38,6 @@ P4-S02 review complete; publish exact archive via `scripts/archive_forecast_s02.
 
 P4-S03: `scripts/run_forecast_robustness.py --p4-s01 <S01 ZIP> --p4-s02 <S02 ZIP> --out <new external directory>`. Existing environment, no SQL. Publish reviewed S02 artifacts first. Two blocks, no original model selection changes.
 
-P4-S03 reviewed. S02 artifacts published at f7d051a. [Final handoff](FORECAST_HANDOFF.md) consolidates original primary predictions, alternatives, scenarios and limitations. P4-S04 is exact archive import and committed-byte verification only; no further model runs. Scientific execution complete, final publication gate pending.
+P4-S03 reviewed. S02 artifacts published at f7d051a. [Final handoff](FORECAST_HANDOFF.md) consolidates original primary predictions, alternatives, scenarios and limitations. P4-S04 is exact archive import and committed-byte verification only; no further model runs. Scientific execution and final publication gate complete.
+
+**Phase 4 COMPLETED (2026-12-12).** P4_FORECAST_HANDOFF_PASS at e1de939d6dc11c1e214484bc1843af003b807d04; owner exit code 0; remote branch head independently confirmed. All 124 archive files verified against fetched Git tree, including 4 manifests, 117 manifest artifacts and 28 figure triples. No SQL access or model refits. See [handoff](FORECAST_HANDOFF.md). Main integration remains separate.

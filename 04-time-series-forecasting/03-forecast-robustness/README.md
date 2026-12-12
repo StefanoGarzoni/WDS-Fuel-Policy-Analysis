@@ -1,3 +1,3 @@
 # P4-S03 — Forecast robustness
 
-REVIEWED; exact artifact publication pending. See [methodology](METHODOLOGY.md) and [results](RESULTS.md).
+REVIEWED; artifact publication and committed-byte verification PASS at e1de939. See [methodology](METHODOLOGY.md) and [results](RESULTS.md).

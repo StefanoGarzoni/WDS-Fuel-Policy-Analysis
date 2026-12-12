@@ -1,6 +1,6 @@
 # Phase 4 — Forecast handoff (P4-S04)
 
-**Scientific work reviewed; exact S03 publication and final Git-byte gate pending.** No additional model fitting needed. The primary forecast remains the validation-selected S01 model for each fuel/frequency/horizon. S02/S03 are retrospective follow-ups on already inspected test data, not a new independent model-selection exercise.
+**COMPLETED — scientific review, exact archive publication and final Git-byte gate PASS.** No additional model fitting needed. The primary forecast remains the validation-selected S01 model for each fuel/frequency/horizon. S02/S03 are retrospective follow-ups on already inspected test data, not a new independent model-selection exercise.
 
 ## Primary archived-vintage forecast
 
@@ -31,4 +31,10 @@ Gross EUR/L, Italy. Monthly reference origin October 2026 (MASE); weekly referen
 
 ## Final gate and integration
 
-Import reviewed S03 using `scripts/archive_forecast_s03.py --archive <S03 ZIP>`; commit and push Phase 4 paths only; fetch and run `scripts/verify_forecast_handoff.py --downloads <Downloads> --ref FETCH_HEAD`. Expected P4_FORECAST_HANDOFF_PASS, 124 files. Final receipt requires actual owner gate. Preserve S01/S02/S03 raw bytes and individual manifests. Phase 4 branch was created before final market S06 artifact publication, so it is not itself a consolidated Phase 3 branch. Later integration must merge both Phase 3 branches, review colleague, reconcile global documents, complete A07, and integrate Phase 4; do not overwrite Phase 3 final evidence. No main merge in this step.
+Import reviewed S03 using `scripts/archive_forecast_s03.py --archive <S03 ZIP>`; commit and push Phase 4 paths only; fetch and run `scripts/verify_forecast_handoff.py --downloads <Downloads> --ref FETCH_HEAD`. Expected P4_FORECAST_HANDOFF_PASS, 124 files. Final owner gate completed successfully; see closure receipt below. Preserve S01/S02/S03 raw bytes and individual manifests. Phase 4 branch was created before final market S06 artifact publication, so it is not itself a consolidated Phase 3 branch. Later integration must merge both Phase 3 branches, review colleague, reconcile global documents, complete A07, and integrate Phase 4; do not overwrite Phase 3 final evidence. No main merge in this step.
+
+## Closure receipt — 2026-12-12
+
+P4_FORECAST_HANDOFF_PASS at e1de939d6dc11c1e214484bc1843af003b807d04; owner exit code 0; remote branch head independently confirmed. All 124 archive files verified against fetched Git tree, including 4 manifests, 117 manifest artifacts and 28 figure triples. No SQL access or model refits.
+
+[Machine-readable receipt](evidence/forecast_handoff_receipt.json). Scoped Phase 4 delivery complete. Limitations and joint integration requirements above unchanged.

@@ -4,4 +4,4 @@
 
 For champion, pooled coverage fixed80 184/247 (74.49%), expanding80 181/247 (73.28%), expanding90 201/247 (81.38%); mean widths .21347/.20382/.27966 EUR/L. All 2,223 test and 108 archived-option interval endpoints independently recomputed from settled residuals, max error 1.34e-15 EUR/L. 90% nominal sensitivity is wider but undercovers, not guaranteed. Origin-year metrics retained. No re-selection on test.
 
-Exact S03 artifact publication pending checked import.
+Exact S03 artifact publication and committed-byte verification PASS at e1de939.

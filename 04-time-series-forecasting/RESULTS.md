@@ -45,4 +45,6 @@ For champion, pooled coverage fixed80 184/247 (74.49%), expanding80 181/247 (73.
 
 ## P4-S04 handoff
 
-[Primary archived-vintage forecasts and limits](FORECAST_HANDOFF.md). All scientific blocks reviewed. 124 files across three accepted ZIPs, 28 figure triples, 648 metric rows independently reconciled. S03 exact publication and final committed-byte gate pending. No new fits required.
+[Primary archived-vintage forecasts and limits](FORECAST_HANDOFF.md). All scientific blocks reviewed. 124 files across three accepted ZIPs, 28 figure triples, 648 metric rows independently reconciled. S03 exact publication and final committed-byte gate PASS at e1de939. No new fits required.
+
+P4_FORECAST_HANDOFF_PASS at e1de939d6dc11c1e214484bc1843af003b807d04; owner exit code 0; remote branch head independently confirmed. All 124 archive files verified against fetched Git tree, including 4 manifests, 117 manifest artifacts and 28 figure triples. No SQL access or model refits.
