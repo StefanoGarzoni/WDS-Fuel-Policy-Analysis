@@ -1,0 +1,54 @@
+{
+  "artifacts": [
+    {
+      "path": "context_panel_month.csv",
+      "bytes": 16099,
+      "sha256": "fdee5c30b5f74b4a55295755565be274ac3d75f03b01a171d5b090702519e16b"
+    },
+    {
+      "path": "context_panel_week.csv",
+      "bytes": 37393,
+      "sha256": "4eb27e25de2a8bddd31fd2ceca6999dbe401734c93d7f3c9de6ed9fbf77015b7"
+    },
+    {
+      "path": "failures.csv",
+      "bytes": 47,
+      "sha256": "e11830d52bcffef9e09d66eb912d2e487ed76af03f0c6214464bad7e343b834b"
+    },
+    {
+      "path": "matched_comparisons.csv",
+      "bytes": 1126083,
+      "sha256": "0db1242298ecd677507b1a5ed5b6a7e02afe2b4c8e6ebc9909cd4168b872cb01"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 132435,
+      "sha256": "17ae42899f928fda730fd47ed988bddbcc7f5265dbd17ad4411ec311519fa868"
+    },
+    {
+      "path": "pip-freeze.txt",
+      "bytes": 506,
+      "sha256": "71d092c6b93c26e1fde7fa1c7e82e3f96dfef7025465f548822b1e05d8fe8bcf"
+    },
+    {
+      "path": "predictions.csv",
+      "bytes": 801019,
+      "sha256": "f91fb55696e1e697c6df0d57248fb6975d01291891ef645d6376248e2877e50b"
+    },
+    {
+      "path": "receipt.json",
+      "bytes": 1264,
+      "sha256": "5700e07513e5c4d55696619023d5058419be9cb7a135a04c0c44c534058fc147"
+    },
+    {
+      "path": "smoke.json",
+      "bytes": 1471,
+      "sha256": "a67b7e397f0da4dacf7d48107231850f643020075518c2517af21b8984b5d401"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 178,
+      "sha256": "129f7f5b3552a7ca5b5917e95af21daca03eb0e057b5af1cf2a84ab3e5f13e89"
+    }
+  ]
+}

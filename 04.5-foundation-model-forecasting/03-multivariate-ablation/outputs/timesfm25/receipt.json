@@ -1,0 +1,51 @@
+{
+  "status": "RUN_PASS",
+  "model": "timesfm25",
+  "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "logical_cpu": 20,
+    "torch": "2.8.0+cpu",
+    "model_package": "timesfm",
+    "model_package_version": "2.0.2",
+    "torch_threads": 8,
+    "device": "cpu"
+  },
+  "additional_dependencies": {
+    "cloudpickle": "3.1.3",
+    "jax": "0.4.38",
+    "jaxlib": "0.4.38",
+    "joblib": "1.6.0",
+    "ml-dtypes": "0.7.0",
+    "opt-einsum": "3.4.0",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.8.0"
+  },
+  "source_p4_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "source_p3_sha256": "8e87c70ad1dc094126d6a4fedd1920b4857d5ff52406269855caa94ba050779c",
+  "window": {
+    "month": 30,
+    "week": 156
+  },
+  "availability_reference_lags": {
+    "market_month": 1,
+    "market_week": 0,
+    "fiscal": 1,
+    "supply": 3,
+    "demand": 2,
+    "mobility": 2
+  },
+  "expected_rows": 3906,
+  "prediction_rows": 3906,
+  "successful_calls": 705,
+  "failed_calls": 0,
+  "load_seconds": 1.480897699999332,
+  "inference_seconds": 261.6866230000196,
+  "rss_max_sampled_bytes": 1475977216,
+  "neural_weights_updated": false,
+  "future_actual_covariates_used": false,
+  "xreg_future_assumption": "last_available_value_persistence",
+  "point_in_time_certified": false
+}

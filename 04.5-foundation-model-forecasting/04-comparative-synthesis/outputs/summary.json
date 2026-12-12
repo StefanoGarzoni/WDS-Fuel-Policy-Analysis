@@ -1,0 +1,18 @@
+{
+  "status": "P45_S04_SYNTHESIS_PASS",
+  "foundation_prediction_rows": 13746,
+  "observed_prediction_rows": 13494,
+  "archived_rows": 252,
+  "all_cohort_metrics": 504,
+  "cohort_metrics": 1320,
+  "phase4_pairwise_rows": 5976,
+  "foundation_pairwise_rows": 504,
+  "ablation_rows": 180,
+  "validation_choices": 12,
+  "validation_selected_beats_phase4": 3,
+  "validation_selected_beats_naive": 4,
+  "figures": 7,
+  "sql_access": false,
+  "models_loaded": false,
+  "retrospective_selection": true
+}

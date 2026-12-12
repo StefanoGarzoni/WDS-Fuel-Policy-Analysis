@@ -1,0 +1,159 @@
+{
+  "artifacts": [
+    {
+      "path": "figures/P45_S04_ablation_test.png",
+      "bytes": 44155,
+      "sha256": "088f3c0cd7d276e30a97646f265b28d89997ae4af3701f1d7090a5c2ff78ad3a"
+    },
+    {
+      "path": "figures/P45_S04_ablation_test.svg",
+      "bytes": 38655,
+      "sha256": "a1f089e842f5b61210f61fe0b32e0b53d1b9a01aa864197e711601dab653f8b2"
+    },
+    {
+      "path": "figures/P45_S04_ablation_validation.png",
+      "bytes": 44878,
+      "sha256": "e82f211ff1dc0d614a00944dffb369e58b2a835f177a385189ecebe73fdfa607"
+    },
+    {
+      "path": "figures/P45_S04_ablation_validation.svg",
+      "bytes": 38966,
+      "sha256": "eef679829809d8f70e2c94da7705d824a44a8fdf4d9c49726e5964103bd23284"
+    },
+    {
+      "path": "figures/P45_S04_cpu_cost.png",
+      "bytes": 36241,
+      "sha256": "bb15eba124fb7b473a0e77a1757237264bf868113b9cda50579a50065c9d3e41"
+    },
+    {
+      "path": "figures/P45_S04_cpu_cost.svg",
+      "bytes": 30425,
+      "sha256": "3c96a1e028015cfeacd7916be7e21aaa2a2e4a8772cffa286415bd40a1c9e74b"
+    },
+    {
+      "path": "figures/P45_S04_monthly_accuracy.png",
+      "bytes": 38155,
+      "sha256": "387a9173131b9f2127f4042c56fbb18fd0b9717d1c1ddc848d02dbc3ef81b901"
+    },
+    {
+      "path": "figures/P45_S04_monthly_accuracy.svg",
+      "bytes": 35970,
+      "sha256": "85880966d0d7f3664e3fa1f17867266ca0be8046e22dd473c56cfa664d12e65a"
+    },
+    {
+      "path": "figures/P45_S04_monthly_coverage.png",
+      "bytes": 45146,
+      "sha256": "d8d1c592bb1a5ab0d389994111994519803c2d91dc11f57142f28a95030dda53"
+    },
+    {
+      "path": "figures/P45_S04_monthly_coverage.svg",
+      "bytes": 38499,
+      "sha256": "78033ea455c4236863266aa0dcdc1b2b09e42f6582197f29fa115a120fb2d957"
+    },
+    {
+      "path": "figures/P45_S04_univariate_vs_phase4.png",
+      "bytes": 68984,
+      "sha256": "c24258f41f76143e293d21c2e5fcc0e8fad81fe1f9b7fc291a7108d999e9540d"
+    },
+    {
+      "path": "figures/P45_S04_univariate_vs_phase4.svg",
+      "bytes": 65149,
+      "sha256": "d4f0263087c0a3846b130bee2e77d00fa9079e5fbe8a71744845e46c253c7b20"
+    },
+    {
+      "path": "figures/P45_S04_validation_selected.png",
+      "bytes": 65761,
+      "sha256": "9372c012a7c7d155d0ad584415748bd6aa49e4c0c2a166ed216e386875cc195e"
+    },
+    {
+      "path": "figures/P45_S04_validation_selected.svg",
+      "bytes": 59383,
+      "sha256": "3e63ca38ceefc1a8d1aa6de0ece194e21b0420067412b3743703a34a6513e41a"
+    },
+    {
+      "path": "outputs/ablation.csv",
+      "bytes": 18320,
+      "sha256": "8db7b0329bac6e34b88b395e0dd8308bd9220e214823588e24b9773a1e223d3f"
+    },
+    {
+      "path": "outputs/all_metrics.csv",
+      "bytes": 266920,
+      "sha256": "c007f9057ccabb7b6da726c887fc4a7c0673d0535c7a5335036438e74ed346d1"
+    },
+    {
+      "path": "outputs/archived_vintage_options.csv",
+      "bytes": 33192,
+      "sha256": "b9b2996d9a526b8a11b716076797a78e46d986f8716d9016c358498288c0a3f6"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_ablation_test.csv",
+      "bytes": 612,
+      "sha256": "7cee70ab32ddc31545d6e1393661e72f697cda45c8b03037258aa6b706a4cefd"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_ablation_validation.csv",
+      "bytes": 621,
+      "sha256": "c95606077f334196f42830297798758d6aee97a92c51f2b1d02dcb050f6e1f85"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_cpu_cost.csv",
+      "bytes": 543,
+      "sha256": "4315ad634d800d5c060ace7ecd573c6bf99be99b86176abc67facd4656a19bc4"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_monthly_accuracy.csv",
+      "bytes": 1845,
+      "sha256": "be490467c4c91b38a050e0554b09f073795e5206f33dfb10648398c753dca1cd"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_monthly_coverage.csv",
+      "bytes": 1845,
+      "sha256": "be490467c4c91b38a050e0554b09f073795e5206f33dfb10648398c753dca1cd"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_univariate_vs_phase4.csv",
+      "bytes": 3717,
+      "sha256": "5fa6d84c90196f6e44352d7440d7fae5cb562b1b82f3103e7d4b8d3c40fa6509"
+    },
+    {
+      "path": "outputs/chart_data/P45_S04_validation_selected.csv",
+      "bytes": 2390,
+      "sha256": "7190445e9c58b14d1a3b888964ed5072aecc89ddd265eecf1ba039ee6af0e7c8"
+    },
+    {
+      "path": "outputs/foundation_pairwise.csv",
+      "bytes": 58110,
+      "sha256": "a119bc0b09fba0dbd36466db853d89159bade1e70f5c0f846bf8c38a4767c64b"
+    },
+    {
+      "path": "outputs/phase4_pairwise.csv",
+      "bytes": 950385,
+      "sha256": "5a7d9ebb79bb34d81dec42e7e62befb0174f763e3f687bdaff325665183cb6ac"
+    },
+    {
+      "path": "outputs/pooled_diagnostics.csv",
+      "bytes": 16159,
+      "sha256": "2e7fe6cf8c4d824e4b24725f6952fabb149eca69a698a338f8d8b55ff862fbba"
+    },
+    {
+      "path": "outputs/resource_costs.csv",
+      "bytes": 543,
+      "sha256": "4315ad634d800d5c060ace7ecd573c6bf99be99b86176abc67facd4656a19bc4"
+    },
+    {
+      "path": "outputs/summary.json",
+      "bytes": 514,
+      "sha256": "7d4fedeb6806bb4a7a109a153dcbd10a1cb20f7a8338cb148c8e926e245ba710"
+    },
+    {
+      "path": "outputs/validation_selected.csv",
+      "bytes": 1947,
+      "sha256": "c7dd169daba29cd5b5d17e69109c9a6cb7756b29f26b026b6493e3266aefd9dd"
+    },
+    {
+      "path": "outputs/validation_selected_per_model.csv",
+      "bytes": 5576,
+      "sha256": "b076c9ec5944d029cba24401c4a0a8c25c1bcb76c8887fa5924692fbd2f0838f"
+    }
+  ]
+}
