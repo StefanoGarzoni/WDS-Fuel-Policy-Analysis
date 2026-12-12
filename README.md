@@ -39,6 +39,7 @@ Web and Data Science research on the relationships between Italian petrol/diesel
 | **[02.5 · Database Engineering & Optimization](02.5-database-engineering/README.md)** | Analytical and full SQL database profiles, aggregation contracts, ER, build/restore, performance evidence | Delivers reproducible databases suited to different research grains |
 | **[03 · Statistical & AI-Assisted Analysis](03-statistical-ai-analysis/README.md)** | EDA, statistical inference, policy-event studies, figures, ML and benchmarking | Produces the project's original analytical results |
 | **[04 · Time-Series Forecasting](04-time-series-forecasting/README.md)** | Historical backtests, temporal features and petrol/diesel forecasting models | Evaluates out-of-sample prediction |
+| **[04.5 · Foundation Model Forecasting](04.5-foundation-model-forecasting/README.md)** | TimesFM 2.5/3.0 and Chronos-2 zero-shot, covariate ablation and common-date benchmark | Tests pretrained forecasting against frozen Phase 4 results |
 | **[05 · Agentic Analytics Platform](05-agentic-dashboard/README.md)** | Analytics dashboard, ingestion agent and analytical research agent | Makes evidence queryable and extensible |
 | **[06 · Reporting & Presentation](06-reporting-and-presentation/README.md)** | Technical report, results, bibliography, figures and presentation materials | Communicates reproducible conclusions |
 | **[CONTRIBUTING.md](CONTRIBUTING.md)** | Dataset contracts, error-handling rules and collaboration conventions | Keeps all phases consistent |
