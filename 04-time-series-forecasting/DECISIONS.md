@@ -19,3 +19,4 @@
 | P4-D15 | Keep dynamic ARX as conditional scenario sensitivity, not primary forecast | Plausible unconstrained sign but no validation gain against naive. |
 | P4-D16 | Freeze Phase 4 scientific execution after reviewed S03, S04 exact artifact handoff only | No additional algorithms without justified new data; joint merge and final report separate. |
 | P4-D17 | Accept final P4-S04 owner gate and freeze Phase 4 scoped delivery | All 124 evidence files verified against fetched remote commit e1de939; no additional fits needed. Joint integration remains open. |
+| P4-D18 | Preserve certified Phase 4 and add explanatory scientific overview | Separate Phase 4.5 foundation model research; do not overwrite original selections or evidence. |

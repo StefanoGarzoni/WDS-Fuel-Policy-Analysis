@@ -2,6 +2,10 @@
 
 Predict Italian petrol and diesel prices using explicitly defined forecast horizons and chronological evaluation.
 
+## Scientific reading guide
+
+Start with [what, how, why and conclusions](SCIENTIFIC_OVERVIEW.md), then [research design](RESEARCH_DESIGN.md), [results](RESULTS.md), [handoff](FORECAST_HANDOFF.md) and [decisions](DECISIONS.md). Phase 4 remains closed. The separate Phase 4.5 extension compares pretrained foundation models on the same frozen evaluation protocol.
+
 ## What belongs in this branch
 
 | Workstream / artifact | What it contains |
