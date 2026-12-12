@@ -33,3 +33,5 @@ If `run_forecast_benchmark.py` is absent locally after checking out the forecast
 P4-S01 R2 reviewed: 5,622 observed predictions, 36 verified files, 384 metric rows independently reconciled; publication with `scripts/archive_forecast_s01.py --archive <S01 R2 ZIP>`. See RESULTS.md for measured findings and limits.
 
 P4-S02 implemented: `scripts/run_conditional_sarimax.py --p4-s01 <R2 ZIP> --p3-s06 <accepted S06 ZIP> --out <new external directory>`. See [methodology](02-conditional-sarimax/METHODOLOGY.md). No SQL or new dependencies. Publish S01 artifacts first.
+
+P4-S02 review complete; publish exact archive via `scripts/archive_forecast_s02.py --archive <S02 ZIP>`. Negative lag-only oil scenario response is retained as diagnostic, not endorsed economic interpretation. S01 artifacts published at 4429d77.

@@ -11,3 +11,5 @@
 | P4-D07 | Model industrial prices separately, use lagged Brent and emergency stocks, reconstruct gross with fixed origin fiscal components | Test incremental predictive content and separate assumed policy paths from actual forecasts. |
 | P4-D08 | Compare fixed and volatility-scaled nominal intervals calibrated on validation only | Investigate long-horizon undercoverage without choosing interval method on test. |
 | P4-D09 | Freeze unknown exogenous levels in backtests; scenario multipliers explicitly hypothetical | No actual future regressors or claims of verified historical release timing. |
+| P4-D10 | Accept S02 scoped results; retain S01 choices, no test-based reselection | SARIMAX lacks validation gains; stock and adaptive intervals do not reliably improve forecasts. |
+| P4-D11 | Treat lag-only oil scenarios as diagnostic, not endorsed economic response | Negative lagged oil coefficients warrant conditional contemporaneous/lagged dynamic sensitivity rather than imposed signs. |
