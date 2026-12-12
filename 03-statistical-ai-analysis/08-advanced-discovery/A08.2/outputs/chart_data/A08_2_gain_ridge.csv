@@ -1,0 +1,11 @@
+source,target,model,validation_gain_pct,positive_validation_years,gain_2025_pct,gain_2026_pct,stable_positive,link,chart_value_unit
+bev_yoy_pp,petrol_demand_yoy,ridge,1.8775178612931211,2,5.468261712397604,-22.729575891433385,False,bev_yoy_pp → petrol_demand_yoy,mean MAE reduction (%)
+brent_yoy,bev_yoy_pp,ridge,-10.31818929922729,1,-0.545462202223157,-15.786878032730689,False,brent_yoy → bev_yoy_pp,mean MAE reduction (%)
+diesel_excise_yoy_cent,diesel_demand_yoy,ridge,-23.028738292785107,2,0.08806173948266993,1.9217522423592759,False,diesel_excise_yoy_cent → diesel_demand_yoy,mean MAE reduction (%)
+diesel_retail_yoy,bev_yoy_pp,ridge,-25.67421389315918,0,3.5290957799995026,-8.805791393087748,False,diesel_retail_yoy → bev_yoy_pp,mean MAE reduction (%)
+diesel_retail_yoy,diesel_demand_yoy,ridge,-16.53093403157048,1,-0.7538368724460565,-32.04795152667683,False,diesel_retail_yoy → diesel_demand_yoy,mean MAE reduction (%)
+petrol_excise_yoy_cent,petrol_demand_yoy,ridge,-3.0533183314857624,1,-0.004144259364058378,-7.280909544594039,False,petrol_excise_yoy_cent → petrol_demand_yoy,mean MAE reduction (%)
+petrol_retail_yoy,bev_yoy_pp,ridge,-16.254275803505134,2,0.8227739424661373,-1.8861008724901263,False,petrol_retail_yoy → bev_yoy_pp,mean MAE reduction (%)
+petrol_retail_yoy,petrol_demand_yoy,ridge,-23.10920313609034,0,-4.201984923743418,-80.2312805958154,False,petrol_retail_yoy → petrol_demand_yoy,mean MAE reduction (%)
+phev_yoy_pp,diesel_demand_yoy,ridge,-116.43213824141402,0,-5.5346450203123565,-59.47797043434579,False,phev_yoy_pp → diesel_demand_yoy,mean MAE reduction (%)
+registrations_yoy,bev_yoy_pp,ridge,-5.040823719502818,1,-8.695225092476777,4.489408252272198,False,registrations_yoy → bev_yoy_pp,mean MAE reduction (%)
