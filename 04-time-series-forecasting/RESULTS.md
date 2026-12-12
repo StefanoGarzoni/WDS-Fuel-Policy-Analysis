@@ -19,7 +19,7 @@ Validation selection preserved. Weekly one-step MAE improvement vs naive 24.1% p
 
 ## P4-S02
 
-Implemented, runtime pending. Conditional SARIMAX and gross reconstruction, comparison with S01, empirical interval sensitivity, illustrative oil/stock/fiscal paths. No measured findings yet.
+Reviewed; exact S02 artifact publication PASS at f7d051a. See findings below.
 
 ## S02 reviewed findings
 
@@ -33,8 +33,16 @@ Neither market nor stock model beats naive in validation; stocks do not consiste
 
 All 168 scenario accounting identities independently verified (max residual 7.77e-16 EUR/L); tax-only ±.10 EUR/L yields ±12.2 cent/L gross mechanically at fixed net/VAT. Final market log-oil lag-2 coefficients negative (petrol −.02609, diesel −.05031), likewise stock variant (−.02710/−.05065); at h6 +20% unknown oil implies market scenario −.543/−1.240 cent/L. Do not interpret as structural oil response: lag-only model omits contemporaneous transmission; convergence does not establish economic validity. Retain all scenarios as diagnostics; not endorsed as economically credible directional oil scenarios. Stock coefficients positive in this specification; not comparable with Phase 3 YoY regression estimands. Frozen reference-period origin and assumed availability lags, not verified historical public-release times. No live forecast or causal claim.
 
-Next S03: conditional dynamic log-change ARX including contemporaneous oil scenario and lagged oil, plus fixed forecast combination and settled-residual interval sensitivity. Test already inspected, exploratory follow-up. Exact artifact publication pending checked import.
+Next S03: conditional dynamic log-change ARX including contemporaneous oil scenario and lagged oil, plus fixed forecast combination and settled-residual interval sensitivity. Test already inspected, exploratory follow-up. Exact S02 import/push PASS at f7d051a.
 
 ## P4-S03
 
-Implemented, runtime pending. Frozen equal blend, annual stress metrics, settled-residual intervals and dynamic conditional oil scenario sensitivity. No measured results accepted yet.
+**REVIEWED — 2026-12-12.** S03 archive `5c02a18295bdfae040c3dac8e2e4e18edb54fc0ceb765771ad6b2403c13a53c7`. 1,992 prediction rows (three forecast options × 664 common origin/horizon observations, including identical options where champion is naive); 72 metric rows independently reconciled, max absolute error 7.99e-15 cent/L. Equal blend improves diesel weekly h1 test MAE 2.033→1.787; petrol h1 worsens 1.478→1.670. Weekly h12 blend attenuates champion error but naive remains better for both fuels. Monthly petrol h6 blend 14.268 vs champion 15.223 and naive 13.795; all other monthly blends identical to naive. Preserve S01 selection; no claim of independent validation of blend.
+
+For champion, pooled coverage fixed80 184/247 (74.49%), expanding80 181/247 (73.28%), expanding90 201/247 (81.38%); mean widths .21347/.20382/.27966 EUR/L. All 2,223 test and 108 archived-option interval endpoints independently recomputed from settled residuals, max error 1.34e-15 EUR/L. 90% nominal sensitivity is wider but undercovers, not guaranteed. Origin-year metrics retained. No re-selection on test.
+
+**REVIEWED — 2026-12-12.** 308 new ARX predictions, 114 coefficient rows including two final fits, zero failures, 72 comparison metric rows independently reconciled (max error 7.11e-15 cent/L), 72 conditional paths. Dynamic ARX loses to naive in all six validation comparisons; some exploratory test gains at longer horizons, not a basis for promotion. Final unconstrained contemporaneous Brent log-change coefficients .304085 petrol/.348900 diesel, lag sums .433350/.452654; recursive AR coefficient .160839/.181708. These are associations, not causal elasticities. Final +20% assumed Brent level shock produces gross difference +6.86/+9.43 cent/L after 1 month and +12.15/+15.63 after 6 months (petrol/diesel). −20% at 6 months −13.39/−17.10. +20% oil and −10 cent/L excise at 6 months −.05/+3.43. Accounting max residual 6.66e-16 EUR/L; tax-only shifts ±12.2 cent/L verified. Unlike lag-only S02, directional responses align with economic intuition; not validated structural effects. Use as hypothetical conditional sensitivity only, not primary forecast. Stocks omitted after weak validation.
+
+## P4-S04 handoff
+
+[Primary archived-vintage forecasts and limits](FORECAST_HANDOFF.md). All scientific blocks reviewed. 124 files across three accepted ZIPs, 28 figure triples, 648 metric rows independently reconciled. S03 exact publication and final committed-byte gate pending. No new fits required.

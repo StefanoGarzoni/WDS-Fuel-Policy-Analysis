@@ -15,3 +15,6 @@
 | P4-D11 | Treat lag-only oil scenarios as diagnostic, not endorsed economic response | Negative lagged oil coefficients warrant conditional contemporaneous/lagged dynamic sensitivity rather than imposed signs. |
 | P4-D12 | Fixed equal champion/naive blend and settled-residual interval sensitivity, no retrospective champion replacement | Examine robustness under regime change without tuning weights on test. |
 | P4-D13 | Dynamic log-change ARX includes contemporaneous and lagged oil, using assumed future path only | Address lag-only scenario sign issue without sign constraints; stock omitted after weak validation. |
+| P4-D14 | Retain original validation-selected S01 primary forecasts and fixed nominal80 intervals; publish naive/blend and expanding intervals separately | Avoid test-based re-selection; empirical coverage below nominal. |
+| P4-D15 | Keep dynamic ARX as conditional scenario sensitivity, not primary forecast | Plausible unconstrained sign but no validation gain against naive. |
+| P4-D16 | Freeze Phase 4 scientific execution after reviewed S03, S04 exact artifact handoff only | No additional algorithms without justified new data; joint merge and final report separate. |
