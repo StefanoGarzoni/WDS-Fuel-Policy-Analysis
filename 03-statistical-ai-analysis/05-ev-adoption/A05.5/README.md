@@ -1,6 +1,6 @@
 # A05.5 - Energy cost per 100 km (P0, light)
 
-Status: RUN_PASS (not REVIEWED) - scenarios [D], not TCO
+Status: RUN_PASS - scenarios [D], not TCO
 
     python scripts/run_a055.py
     python extensions/2026/scripts/run_a055_2026.py

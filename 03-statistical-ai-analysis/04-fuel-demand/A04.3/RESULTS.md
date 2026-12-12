@@ -1,6 +1,6 @@
 # A04.3 RESULTS - tax vs market (associative [A])
 
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 ## 1. Question
 Is consumption more or less sensitive to the excise part of the price than to the market part?

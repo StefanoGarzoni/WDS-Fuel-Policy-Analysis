@@ -10,7 +10,7 @@ Rebuild order (needs DB only for the extraction scripts): `build_demand_panel.py
 3. EAFO: quarter-end stock, one document per country; source stock declines (ITA 2022Q1 -487; ESP 2023Q3 -31, 2024Q1 -1,717, 2025Q1 -3,271; DEU 2024Q3 -11,935) are kept and flagged, not corrected. France starts 2021Q2. 2026 quarters carry `2026_partial_or_unverified_cutoff` (FRA Q4 = Q3) and are excluded.
 4. Electricity: Eurostat household band 2500-4999 kWh/yr, all taxes (I_TAX), semester value used as-of (never interpolated to months; for ML the last complete semester before the month).
 5. Demand: definitive annual workbook series for 2019-2025; the 2026 preliminary monthly workbook (THS_T) is kept in separate files. Tab 9 (bulletin, different perimeter) not used.
-6. Controls: no Cat4 (traffic/activity/HICP) series selected within the time budget (packed encodings); documented as a limit in A04.2.
-7. Ecobonus calendar: events fixed from documented dates before any registration was examined; opening and exhaustion dates are not verified in the DB and are left missing.
+6. Controls: no Cat4 (traffic/activity/HICP) series is used (packed encodings); a limit of A04.2.
+7. Ecobonus calendar: events fixed from documented dates before any registration was examined. Booking opening dates and fund availability are not in the DB and come from external sources (`../05-ev-adoption/A05.3/inputs/`).
 8. Ember Italy monthly counts are identical to UNRAE counts in every overlapping month (A05.1): the reconciliation is not independent evidence.
-9. mobility_region_annual (P1): BLOCKED. Regional income and BEV data do not overlap in the analytical database. See [coverage audit](../05-ev-adoption/A05.6/RESULTS.md).
+9. Regional data: the analytical database has no electric cars by region. A05.6 builds its own region-year panel from the Phase 1 ACI release asset and Eurostat income and charging (`../05-ev-adoption/A05.6/`).

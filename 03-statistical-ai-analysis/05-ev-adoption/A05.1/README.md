@@ -1,6 +1,6 @@
 # A05.1 - BEV and PHEV evolution, Italy vs DE/FR/ES (P0)
 
-Status: RUN_PASS (not REVIEWED) - descriptive [D]
+Status: RUN_PASS - descriptive [D]
 
     python scripts/run_a051.py                          # main 2019-2025
     python extensions/2026/scripts/run_a051_2026.py     # Jan-Oct 2026 extension

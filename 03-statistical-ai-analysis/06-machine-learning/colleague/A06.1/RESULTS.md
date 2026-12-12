@@ -1,6 +1,6 @@
 # A06.1 RESULTS - baseline vs Ridge vs HistGradientBoosting ([A], out-of-sample)
 
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 ## 1. Question
 Do non-linear models represent the relation between economic variables, consumption and BEV adoption better than simple baselines out of sample?

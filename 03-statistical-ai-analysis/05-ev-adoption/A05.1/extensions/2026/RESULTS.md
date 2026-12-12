@@ -1,4 +1,4 @@
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 # A05.1 2026 extension - RESULTS ([D])
 1. Question: how do Jan-Oct 2026 shares compare with Jan-Oct of earlier years?

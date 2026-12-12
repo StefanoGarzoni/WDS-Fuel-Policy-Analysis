@@ -1,4 +1,4 @@
-Status: RUN_PASS (not REVIEWED)
+Status: RUN_PASS
 
 # A06.1 2026 extension - RESULTS ([A], separate evaluation)
 1. Question: do the frozen models and baselines behave the same in Jan-Oct 2026?
