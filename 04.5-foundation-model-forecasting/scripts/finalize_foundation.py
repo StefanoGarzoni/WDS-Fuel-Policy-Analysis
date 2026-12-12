@@ -116,6 +116,7 @@ def synth(data,downloads,p):
             req(np.allclose(h.actual_eur_l,h.actual_eur_l_other,atol=1e-12,rtol=0),"Cross-model actual")
             x=scores(h,"q50");y=scores(h,"q50_other")
             cross.append({**meta(S+["variant"],key),"model_a":m,"model_b":n,"n":len(h),"mae_a_cent_l":x["mae_cent_l"],"mae_b_cent_l":y["mae_cent_l"],"gain_a_cent_l":y["mae_cent_l"]-x["mae_cent_l"]})
+    req(len(pair)==5976 and len(cross)==504,"Comparison census")
     metrics=pd.DataFrame(metric);allm=metrics[metrics.cohort=="all"].copy();req(len(allm)==504,"All-cohort metric count")
     for key,g in allm[allm.frequency=="month"].groupby(S+["model"]):
         full=float(g.loc[g.variant=="full","mae_cent_l"].iloc[0])
@@ -168,7 +169,7 @@ def synth(data,downloads,p):
     q=selected[C+["test_mae_cent_l","phase4_mae_cent_l","naive_mae_cent_l"]].melt(id_vars=C,var_name="model",value_name="mae_cent_l");q["task"]=label(q)
     plot("P45_S04_validation_selected",q,"task","mae_cent_l","model","Retrospective validation-only foundation selection","Test MAE (cent/L)")
     plot("P45_S04_cpu_cost",cost,"model","inference_seconds","stage","Total measured CPU inference time (different job counts)","Seconds")
-    qa=dict(status="P45_S04_SYNTHESIS_PASS",foundation_prediction_rows=len(a),observed_prediction_rows=len(z),archived_rows=sum(a.split=="archived_origin").item(),all_cohort_metrics=len(allm),cohort_metrics=len(metrics),phase4_pairwise_rows=len(pair),foundation_pairwise_rows=len(cross),ablation_rows=len(ab),validation_choices=len(selected),validation_selected_beats_phase4=int((selected.test_mae_cent_l<selected.phase4_mae_cent_l-1e-9).sum()),validation_selected_beats_naive=int((selected.test_mae_cent_l<selected.naive_mae_cent_l-1e-9).sum()),figures=7,sql_access=False,models_loaded=False,retrospective_selection=True)
+    qa=dict(status="P45_S04_SYNTHESIS_PASS",foundation_prediction_rows=len(a),observed_prediction_rows=len(z),archived_rows=int((a.split=="archived_origin").sum()),all_cohort_metrics=len(allm),cohort_metrics=len(metrics),phase4_pairwise_rows=len(pair),foundation_pairwise_rows=len(cross),ablation_rows=len(ab),validation_choices=len(selected),validation_selected_beats_phase4=int((selected.test_mae_cent_l<selected.phase4_mae_cent_l-1e-9).sum()),validation_selected_beats_naive=int((selected.test_mae_cent_l<selected.naive_mae_cent_l-1e-9).sum()),figures=7,sql_access=False,models_loaded=False,retrospective_selection=True)
     req(qa["validation_selected_beats_phase4"]==3 and qa["validation_selected_beats_naive"]==4,"Independent review selection check")
     f.dump(out/"summary.json",qa)
     f.dump(out/"manifest.json",{"artifacts":f.inventory(p)})
