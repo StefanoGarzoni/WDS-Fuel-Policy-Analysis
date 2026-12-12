@@ -1,0 +1,10 @@
+frequency,fuel,horizon,split,model,n,mae_cent_l,rmse_cent_l,bias_cent_l,chart_value_unit
+month,diesel,1,test,equal_blend,20,5.452550000000001,8.134632059902891,-1.9284499999999998,MAE cent/L
+month,diesel,3,test,equal_blend,19,12.271578947368418,17.514302792740263,-7.766210526315789,MAE cent/L
+month,diesel,6,test,equal_blend,16,18.8254375,24.423525898454958,-16.4284375,MAE cent/L
+month,diesel,1,test,naive,20,5.452550000000001,8.134632059902891,-1.9284499999999998,MAE cent/L
+month,diesel,3,test,naive,19,12.271578947368418,17.514302792740263,-7.766210526315789,MAE cent/L
+month,diesel,6,test,naive,16,18.8254375,24.423525898454958,-16.4284375,MAE cent/L
+month,diesel,1,test,s01_champion,20,5.452550000000001,8.134632059902891,-1.9284499999999998,MAE cent/L
+month,diesel,3,test,s01_champion,19,12.271578947368418,17.514302792740263,-7.766210526315789,MAE cent/L
+month,diesel,6,test,s01_champion,16,18.8254375,24.423525898454958,-16.4284375,MAE cent/L

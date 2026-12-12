@@ -1,0 +1,10 @@
+frequency,fuel,horizon,model,method,nominal,n,coverage,mean_width_eur_l,chart_value_unit
+week,petrol,1,s01_champion,settled_expanding80,0.8,24,0.7083333333333334,0.03752473789518223,fraction
+week,petrol,4,s01_champion,settled_expanding80,0.8,23,0.8695652173913043,0.13811762845374,fraction
+week,petrol,12,s01_champion,settled_expanding80,0.8,21,0.7142857142857143,0.3124926656532456,fraction
+week,petrol,1,s01_champion,settled_expanding90,0.9,24,0.7916666666666666,0.0602630011248974,fraction
+week,petrol,4,s01_champion,settled_expanding90,0.9,23,0.9130434782608695,0.21145612802769828,fraction
+week,petrol,12,s01_champion,settled_expanding90,0.9,21,0.8095238095238095,0.37433921177995255,fraction
+week,petrol,1,s01_champion,validation_fixed80,0.8,24,0.6666666666666666,0.037352900834306084,fraction
+week,petrol,4,s01_champion,validation_fixed80,0.8,23,0.8695652173913043,0.1480767912920471,fraction
+week,petrol,12,s01_champion,validation_fixed80,0.8,21,0.7142857142857143,0.3145400459447698,fraction

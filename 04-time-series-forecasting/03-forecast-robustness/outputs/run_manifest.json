@@ -1,0 +1,173 @@
+{
+  "commit": "f7d051a84721986149083b356c29006df1029a6c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "p4_s01_archive_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "p4_s02_archive_sha256": "ac4200bdb8a84651b7e00028703fca75b10cc6b4ec932a7ff053302b6de4e74a",
+  "scientific_review_pending": true,
+  "test_previously_explored": true,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.1",
+    "scipy": "1.15.3"
+  },
+  "analysis_id": "03-forecast-robustness",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/P4_S03_combination_month_diesel.png",
+      "bytes": 101560,
+      "sha256": "3b7fe214280297691932befb80ed05eb6c540737e9f0245c3dbdf372c24f9cb5"
+    },
+    {
+      "path": "figures/P4_S03_combination_month_diesel.svg",
+      "bytes": 33490,
+      "sha256": "87d0a31a8991012164908d310bd9c31e52b5cc67a2bfc1ec9735df4f538424e5"
+    },
+    {
+      "path": "figures/P4_S03_combination_month_petrol.png",
+      "bytes": 128925,
+      "sha256": "05cf0f56a5bf88a1b4b767e91bd4ecf7f1426c4a9248d0055182ff0f9526fbc3"
+    },
+    {
+      "path": "figures/P4_S03_combination_month_petrol.svg",
+      "bytes": 32069,
+      "sha256": "59aba0dd63a7d95e0dec606f5837af3f4758c76e5d225d22361f90f07a92b11f"
+    },
+    {
+      "path": "figures/P4_S03_combination_week_diesel.png",
+      "bytes": 150423,
+      "sha256": "be0051c5d47d076c137bbb884fa4a8b90ab5554a0a5efcc8ddaf01bee9c06bd1"
+    },
+    {
+      "path": "figures/P4_S03_combination_week_diesel.svg",
+      "bytes": 32555,
+      "sha256": "1f73b140266a4218bfe16a1b30907855e0edeb853148ff2659ab75e6cec9b8a9"
+    },
+    {
+      "path": "figures/P4_S03_combination_week_petrol.png",
+      "bytes": 146742,
+      "sha256": "79f04d01461ea775e8544a8d10f07b5f4a8de84ce0510218645376fadfff1718"
+    },
+    {
+      "path": "figures/P4_S03_combination_week_petrol.svg",
+      "bytes": 31129,
+      "sha256": "8e7ba5bc1fb702e815c906eb85e9a3434ef569faa314b4dddee80ad43486da31"
+    },
+    {
+      "path": "figures/P4_S03_interval_month_diesel.png",
+      "bytes": 133704,
+      "sha256": "833bf491841b5102d2c18f96dcdccd3491657a2efb958c1f6be79adb1a5a4421"
+    },
+    {
+      "path": "figures/P4_S03_interval_month_diesel.svg",
+      "bytes": 38680,
+      "sha256": "0ca676121bb6e6b67ed43f6f99719a9dde2aa002aac870044aed8a9cd64f14f7"
+    },
+    {
+      "path": "figures/P4_S03_interval_month_petrol.png",
+      "bytes": 168616,
+      "sha256": "752cf0bcdde6a6017a9fcfdef5fdf34bdf1210c48fa402421c3de6f9f6fa24f5"
+    },
+    {
+      "path": "figures/P4_S03_interval_month_petrol.svg",
+      "bytes": 38678,
+      "sha256": "63b3da4983a5ee9cfeb98776a580fcdc4643a5284ed13f2838a9a8d2739c9e62"
+    },
+    {
+      "path": "figures/P4_S03_interval_week_diesel.png",
+      "bytes": 177791,
+      "sha256": "25a0d2804996e58cf0f7610df05b20d0e9f6c8b1d2e3053e1819a5cb98b0a678"
+    },
+    {
+      "path": "figures/P4_S03_interval_week_diesel.svg",
+      "bytes": 35933,
+      "sha256": "2fd12e9e7d2682336782be9e3f73df2082221ed7dd0e9331cbb6ea7268e49c58"
+    },
+    {
+      "path": "figures/P4_S03_interval_week_petrol.png",
+      "bytes": 169602,
+      "sha256": "fb438f141c37e7db01f26a6ec1af9d5103a9e2bcbd63da47d288c11b334d315e"
+    },
+    {
+      "path": "figures/P4_S03_interval_week_petrol.svg",
+      "bytes": 35049,
+      "sha256": "32b25aa4f560cbefbb3a4abca135a349431a3cf2d98b05fbd19988a03782cdc8"
+    },
+    {
+      "path": "outputs/archived_vintage_options.csv",
+      "bytes": 16857,
+      "sha256": "a454c0be7f293a78371036b4b4760dec70e0eeee139a9552da9f94153442b786"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_combination_month_diesel.csv",
+      "bytes": 963,
+      "sha256": "7a42b63c181ea0bbfdac30d959c76aeca9d8e9cd59c9febcbac1aafcf1413735"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_combination_month_petrol.csv",
+      "bytes": 987,
+      "sha256": "c563390a0b4632df6b5674afe3b04f4c7dc235824f3b33a2692fd172ba33a990"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_combination_week_diesel.csv",
+      "bytes": 1004,
+      "sha256": "9431606b9fc904bfcc19b645c17a6e8aadb80d838b792acc34c9c2c04aaa3c41"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_combination_week_petrol.csv",
+      "bytes": 996,
+      "sha256": "f4d9614b142d8038a4faf3cf96dadb08afd42d806d0354601a25530cf904b57c"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_interval_month_diesel.csv",
+      "bytes": 941,
+      "sha256": "1f07b3bc09b2cd0c9d51beb8264770fc16635a8c54f0a155bfc1515a7271a364"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_interval_month_petrol.csv",
+      "bytes": 957,
+      "sha256": "0d98b47e2a066e02d43b0db1d75075ea39dc209b08ab0b899c6bb4543fe72d3a"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_interval_week_diesel.csv",
+      "bytes": 985,
+      "sha256": "d76ba75492f23d47cb9660786cd6e8d1e1198424c2c8b263ec250e43479d3d92"
+    },
+    {
+      "path": "outputs/chart_data/P4_S03_interval_week_petrol.csv",
+      "bytes": 1011,
+      "sha256": "2f41dbf3b6dcc5f617af6c08d7069685f6c499abbc55f644ccb8f1a5ef1ca2b1"
+    },
+    {
+      "path": "outputs/interval_coverage.csv",
+      "bytes": 9423,
+      "sha256": "edac7628c8f0fa3542a6ab56f7e8829f65b1cfba396de435d6d560d02ba1c15e"
+    },
+    {
+      "path": "outputs/model_metrics.csv",
+      "bytes": 6688,
+      "sha256": "33bc2e09ef4590eda5450be19e51f8249cca1d79537e61ee30bef0bc9b691dfc"
+    },
+    {
+      "path": "outputs/paired_predictions.csv",
+      "bytes": 169092,
+      "sha256": "e82ba9a66c032184a66fa2243e085235b29afca2269a59b8151f59545dbe558b"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 145,
+      "sha256": "401bef6d00dac7236e09d445f5b9f3954d6e1ca0275fb5f6e96fe0a58b8727a1"
+    },
+    {
+      "path": "outputs/test_intervals.csv",
+      "bytes": 328647,
+      "sha256": "99e007a83ce1b125de33cbed7ed70343c56cbdd1d0209d4f4fb3b0ce2ef334c7"
+    },
+    {
+      "path": "outputs/year_stress_metrics.csv",
+      "bytes": 6464,
+      "sha256": "3502ceef31387d74ac82df861fda7440a0359bc381bec51b101b9b7f5a1c7ee3"
+    }
+  ]
+}
