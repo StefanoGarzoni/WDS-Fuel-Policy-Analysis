@@ -1,10 +1,9 @@
-# A07 — Method
+# How the evidence was combined
 
-- **Question:** Sintesi e merge.
-- **Data:** Tutti gli output accettati.
-- **Method:** Raccogliere solo risultati accettati di entrambi i branch; confrontare direzione, ordine di grandezza, finestra e metodo con gli studi pertinenti.
-- **QA / limits:** Controllo claim-evidenza, unità, denominatori, dipendenze, conflitti; distinguere risultati nulli, bloccati e non replicabili.
-- **Phase 2:** Tutti gli studi pertinenti. [Synthesis](../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** findings.csv; literature_comparison.csv; figure_index.csv. Figures: Selezione delle figure centrali, confronto fra risultati.
+Use the 2019–2025 core for comparisons and keep later extensions separate. For every claim check outcome, unit, reference window, comparator, sample and source status against the linked result. D denotes a descriptive comparison, A an association and P a predictive or holdout comparison. Coverage entries report missing inputs.
 
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+Compare the direction and scale of estimates with the [literature synthesis](../../02-literature-review/SYNTHESIS.md) only where definitions permit. Do not pool incompatible elasticities, event windows or spot prices. Figures are referenced in place with their source CSV, PNG and SVG.
+
+The market analyses retain their documented review status. Demand and mobility results retain their original execution status. Their numerical checks do not constitute independent scientific sign-off. The partial incentive analysis and blocked regional design are included to define coverage. No missing outcomes were imputed.
+
+[Output checks](outputs/qa.json) · [File digests](outputs/run_manifest.json)

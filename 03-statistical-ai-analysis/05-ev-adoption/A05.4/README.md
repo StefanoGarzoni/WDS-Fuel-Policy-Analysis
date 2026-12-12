@@ -1,6 +1,6 @@
-Status: RUN_PASS (not REVIEWED) for the main 2019-2025 analysis; 2026 extension BLOCKED (EAFO 2026 flagged partial/unverified)
-
 # A05.4 - Charging infrastructure and BEV adoption (P0)
+
+Status: RUN_PASS (not REVIEWED) for the main 2019-2025 analysis; 2026 extension BLOCKED (EAFO 2026 flagged partial/unverified)
 
     python scripts/run_a054.py
 

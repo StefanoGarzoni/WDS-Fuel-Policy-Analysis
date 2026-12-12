@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **ecobonus-bookings**
 
-**Stage: S09 · Analysis Ready for one snapshot subset only** (74 of 79 counts, captured 2026-12-01): read [CERTIFICATION.md](CERTIFICATION.md) before use. **Additive S09 `ecobonus-bookings-S09-gr1` (2026-12-03):** 34 national figures printed in two MIMIT releases of 2024 (counts, EUR, shares), [certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md). No continuous history, no current funding amounts and no complete coverage are claimed; see [open issues](DISCREPANCIES.md).
+**Stage: S09 · Analysis Ready for one snapshot subset only** (74 of 79 counts, captured 2026-12-01): read [CERTIFICATION.md](CERTIFICATION.md) before use. **Additive S09 `ecobonus-bookings-S09-gr1`:** 34 national figures printed in two MIMIT releases of 2024 (counts, EUR, shares), [certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md). No continuous history, no current funding amounts and no complete coverage are claimed; see [open issues](DISCREPANCIES.md).
 
 ## Source and purpose
 
@@ -12,7 +12,7 @@
 
 ## Requirements (S01)
 
-**Status: approved by the dataset owner on 2026-12-01.** These are requirements derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories), not claims about what the source publishes. Source coverage and breakdowns were verified at assessment (S02) and profiling (S04) only for what the captures show; the source definitions of the measures were not captured (EBB-004). See the S04 profile.
+These are requirements derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories), not claims about what the source publishes. Source coverage and breakdowns were verified at assessment (S02) and profiling (S04) only for what the captures show; the source definitions of the measures were not captured (EBB-004). See the S04 profile.
 
 ### Research questions
 
@@ -47,7 +47,7 @@ They refine the project question "How do fiscal and EV policies relate to prices
 - A value or date that is not published or not verified stays null; relevant gaps and anomalies are documented in [DISCREPANCIES.md](DISCREPANCIES.md). An observation date is not inferred to be a publication date.
 - Natural keys are unique, and every published measure in the acquired scope is either represented or listed as excluded with a reason.
 
-## Source assessment (S02, 2026-12-01)
+## Source assessment (S02)
 
 **Source selected.** Automated acquisition is blocked ([EBB-001](DISCREPANCIES.md)); the table records what was known before the owner captures. The search for other publishers was limited and does not show that no other official utilization series exists.
 
@@ -61,13 +61,13 @@ They refine the project question "How do fiscal and EV policies relate to prices
 
 **Update after the owner captures:** they show booking counts (total, active, completed) for two-wheelers and commercial vehicles, their subcategories, 20 regions, and retrofit counts by fuel. One capture shows the update time and states 2026 funds. No time series or money value is visible in them. Whether other report views hold more history or measures is **not verified**.
 
-**Re-assessment (2026-12-03)**, detailed in [gap-recovery/S02_SOURCE_ASSESSMENT.md](gap-recovery/S02_SOURCE_ASSESSMENT.md) with every URL checked:
+**Re-assessment**, detailed in [gap-recovery/S02_SOURCE_ASSESSMENT.md](gap-recovery/S02_SOURCE_ASSESSMENT.md) with every URL checked:
 - [MIMIT press releases](https://www.mimit.gov.it/it/notizie-stampa/ecobonus-dopo-un-mese-utilizzate-il-61-delle-risorse-stanziate-l80-delle-prenotazioni-prevede-una-rottamazione) publish dated national utilization figures, counts and euro, at least in July 2024. They are an S03 candidate (not acquired) and the first official evidence of history and money values.
 - Microsoft's [Publish to web documentation](https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web) states that data export from published visuals is not supported, so manual captures remain the only route (EBB-001).
 - The Power BI terms of service (HTTP 403) and the two Internet Archive captures (fetch refused) were not read.
 - No official download was found on the portal, dati.gov.it or the Invitalia home page.
 
-**P01/P02 research (2026-12-03)**, in [gap-recovery/](gap-recovery/README.md): `www.mimit.gov.it` texts are CC BY 3.0 (images and logos excluded; no clause on press releases). A bounded inventory (two official lists read in full, 60 items; eight searches) found three pages with utilization figures: two MIMIT releases of 2024 and the portal FAQ residual-fund tables for 2022-2023. They are selected for one consolidated S03 handoff together with the Power BI views; **nothing is acquired yet**.
+**P01/P02 research**, in [gap-recovery/](gap-recovery/README.md): `www.mimit.gov.it` texts are CC BY 3.0 (images and logos excluded; no clause on press releases). A bounded inventory (two official lists read in full, 60 items; eight searches) found three pages with utilization figures: two MIMIT releases of 2024 and the portal FAQ residual-fund tables for 2022-2023. They are selected for one consolidated S03 handoff together with the Power BI views; **nothing is acquired yet**.
 
 ## What this directory contains
 
@@ -76,7 +76,7 @@ They refine the project question "How do fiscal and EV policies relate to prices
 | [README.md](README.md) | Meaning, provider, columns, pipeline and file navigation |
 | [DISCREPANCIES.md](DISCREPANCIES.md) | Data-quality issues, independent evidence, corrections and resolutions |
 | [CERTIFICATION.md](CERTIFICATION.md) | S09 version, scope, exclusions and limits |
-| [gap-recovery/](gap-recovery/README.md) | Post-S09 recovery of 2026-12-03: P01/P02 research, the [S02 re-assessment](gap-recovery/S02_SOURCE_ASSESSMENT.md), the S03-S09 build of the release figures and its [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
+| [gap-recovery/](gap-recovery/README.md) | Post-S09 recovery: P01/P02 research, the [S02 re-assessment](gap-recovery/S02_SOURCE_ASSESSMENT.md), the S03-S09 build of the release figures and its [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 | [raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv](raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv) | Second snapshot: two MIMIT releases, the portal FAQ, two legal notices and two robots.txt files (HTTP) |
 | [raw/](raw/SNAPSHOT_MANIFEST.csv) | Four unchanged owner screenshots and their manifest |
 | [normalize_ecobonus_bookings.py](normalize_ecobonus_bookings.py) | Manual transcription; builds the CSV and the SQL loader |
@@ -94,14 +94,14 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 
 **Quality checks:** Validate source-period coverage, units and identifiers, outlier behavior and consistency before joining with other tables. Document identified discrepancies and independent verification in [DISCREPANCIES.md](DISCREPANCIES.md); apply exact-match, source-backed corrections to processed outputs without rewriting raw data.
 
-## Acquisition (S03, 2026-12-01)
+## Acquisition (S03)
 
 - The dataset owner took four screenshots of the public report, 16:28:08-16:29:30 UTC. They are copied byte for byte into `raw/` with SHA-256, size and capture time in the [manifest](raw/SNAPSHOT_MANIFEST.csv). Times come from the file names; the +01:00 offset is that of the curating machine.
 - The owner stated that retrofit vehicles are included and that the file names give the order. Filters, browser and export options were not reported.
 - The screenshots are images of the report, not a provider data export. No export file was supplied.
 - To extend coverage, add new captures or a provider export as a **new** snapshot folder: detail pages, toggled views, the information panel, and any update time or funding year on the retrofit page. Never replace these files.
-- **Second snapshot (2026-12-03, gap recovery):** `raw/20261203T155510Z/`, 7 files fetched over HTTP. robots.txt allows the paths, and the texts are CC BY 3.0 with attribution; photos were not archived. [Manifest](raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv), [details](gap-recovery/README.md#execution-status-s03-s09-p03-p07-2026-12-03). **Not yet committed.**
-- The raw files are in the project GitHub repository (commit `8901ddd`) with bytes matching the manifest, checked 2026-12-01, as the [storage contract](../../README.md#large-immutable-source-archives) requires.
+- **Second snapshot (gap recovery):** `raw/20261203T155510Z/`, 7 files fetched over HTTP. robots.txt allows the paths, and the texts are CC BY 3.0 with attribution; photos were not archived. [Manifest](raw/SNAPSHOT_MANIFEST_20261203T155510Z.csv), [details](gap-recovery/README.md#execution-status-s03-s09-p03-p07). **Not yet committed.**
+- The raw files are in the project GitHub repository (commit `8901ddd`) with bytes matching the manifest, checked, as the [storage contract](../../README.md#large-immutable-source-archives) requires.
 
 ## SQL mapping & provenance
 
@@ -112,7 +112,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Natural record key | source, snapshot, program, report scope, geography level and name, dimension, entity, status and measure ([profile](processed/S04_PROFILE.md)) |
 | Fields | funding year, count, unit, printed share, report update time and its basis, retrieval time, extraction method, quality flag |
 | Source lineage | `source_id` and the SHA-256 of the screenshot that prints the value |
-| Database state | Verified only in disposable SQL Server 2022 containers, on 2026-12-01 (052) and 2026-12-03 (052 + 069, renumbered 068 on 2026-12-03 and re-run); **no persistent deployment** |
+| Database state | Verified only in disposable SQL Server 2022 containers, with migrations (052) and (052 + 069, renumbered 068 on 2026-12-03 and re-run); **no persistent deployment** |
 
 The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
 

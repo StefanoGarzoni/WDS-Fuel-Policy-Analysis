@@ -1,6 +1,6 @@
-Status: RUN_PASS (not REVIEWED) - Italy baseline and 4-country comparative panel (Italy, Germany, France, Spain) with EU Oil Bulletin prices; 2026 extension RUN_PASS.
-
 # A05.2 - Fuel prices and EV adoption (P0)
+
+Status: RUN_PASS (not REVIEWED) - Italy baseline and 4-country comparative panel (Italy, Germany, France, Spain) with EU Oil Bulletin prices; 2026 extension RUN_PASS.
 
     python scripts/run_a052.py
     python extensions/2026/scripts/run_a052_2026.py

@@ -2,7 +2,7 @@
 
 Present the research question, evidence, methodology, predictive results and scientific limitations.
 
-## What belongs in this branch
+## Contents
 
 | Workstream / artifact | What it contains |
 | --- | --- |

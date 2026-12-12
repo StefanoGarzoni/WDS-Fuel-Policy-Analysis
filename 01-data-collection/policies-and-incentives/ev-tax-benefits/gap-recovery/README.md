@@ -1,4 +1,4 @@
-# ev-tax-benefits post-S09 recovery (P01-P07, 2026-12-03)
+# ev-tax-benefits post-S09 recovery (P01-P07)
 
 [ev-tax-benefits](../README.md) · [S09 v2 certificate](../CERTIFICATION.md) · [discrepancies](../DISCREPANCIES.md) · [protocol](../../../POST_S09_RECOVERY.md)
 
@@ -21,9 +21,9 @@ Additive workspace for the post-S09 gates. **Nothing certified in S09 v2 is chan
 
 Open issues with a quantified gap: DISC-EVT-001, 002, 005, 007, 008, 010.
 
-## P02 — bounded search of the exact gaps (2026-12-03)
+## P02 — bounded search of the exact gaps
 
-Web searches and single read-only probes on 2026-12-03 (user agent `research-data-collector`; probe copies in a temporary folder, not in `raw/`). A secondary page is used only to find an official one, never for a value.
+Web searches and single read-only probes (user agent `research-data-collector`; probe copies in a temporary folder, not in `raw/`). A secondary page is used only to find an official one, never for a value.
 
 | Gap | Searched (official paths first) | Finding | Disposition |
 | --- | --- | --- | --- |
@@ -43,15 +43,15 @@ Web searches and single read-only probes on 2026-12-03 (user agent `research-dat
 | Campania art. 5 c. 1, 2020 and 2024 wordings | New region, EV-specific benefit longer than the national one, conditional on scrappage (RQ1-RQ3) | **Include**: 2 benefit rows, 2 events |
 | Campania art. 5 c. 2 (after the exemption, one quarter of the tax "dovuto per un'auto a benzina di pari cilindrata") | Its base is a petrol car's tax, not the ordinary tax of the vehicle, so it does not fit `payable_share` | **Kept in the text only**, not typed |
 | Campania hybrid and methane terms in the same comma | Outside the electric scope of v2 | **Exclude** (unchanged scope decision) |
-| National decree-law of 17 September 2026 (exemption for new cars up to 80 kW, payments due in 2027; found only in secondary press) | Ownership-tax benefit, but not for low-emission vehicles; possibly relevant to fuel demand | **Defer: owner scope decision** (not verified on an official source in this round) |
+| National decree-law of 17 September 2026 (exemption for new cars up to 80 kW, payments due in 2027; found only in secondary press) | Ownership-tax benefit, but not for low-emission vehicles; possibly relevant to fuel demand | **Defer: scope decision** (not verified on an official source in this round) |
 | Piemonte regional tax page | Administrative reading of DISC-EVT-001 | **Evidence only**, not transcribed |
 | Other 14 regions, municipal parking, registration-tax (IPT) benefits | One legal database per region or municipality; disproportionate for this round | **Defer** with the reasons already in [S02](../S02_SOURCE_ASSESSMENT.md) |
 
-## P04 — acquisition (2026-12-03)
+## P04 — acquisition
 
 One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py): snapshot `raw/20261203T161641Z/` (12 files saved with the expected HTTP status, 3 access blocks re-checked and recorded without a body), manifest [SNAPSHOT_MANIFEST_20261203T161641Z.csv](raw/SNAPSHOT_MANIFEST_20261203T161641Z.csv) (SHA-256 `804a0c44…`; SHA-256, size, source and final URL, UTC retrieval time, HTTP status and content type per file; every file re-hashed equal). Files: three Arianna act pages (l.r. 9/2004, 18/2017, 33/2023), the Piemonte tax page (evidence only), four Campania texts (l.r. 36/2020 testo storico and vigente, l.r. 24/2023 vigente, l.r. 5/2021 vigente), Campania legal notes and robots files (the `servizi-digitali` host answers 404 for robots.txt: no rule). No existing raw file was touched; no access restriction was bypassed.
 
-## P05 — additive normalization (2026-12-03)
+## P05 — additive normalization
 
 `python -I gap-recovery/build_gap_recovery.py` (from the dataset folder; needs `pdftotext`) writes, deterministically and without network or SQL:
 
@@ -64,7 +64,7 @@ One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py): snapshot `raw
 
 A separate source ID is used because the v2 loader and S08 script assert exact counts for their own ID, as in the ev-incentives and charging-grants examples. No new table, column or migration: 058 and 060 already hold the rows (`STATED_ENTRY_INTO_FORCE_RULE`, `STATED_EFFECTIVE_DATE`). [test_gap_recovery.py](test_gap_recovery.py): 10/10 ([report](processed/S05_GAP_RECOVERY_QA_REPORT.json)). The tests check that the v2 fingerprints are unchanged, that `raw/` still holds two folders, and that the snapshot hashes, sizes and blocks match. They also check the deterministic rebuild, a mutation check, keys and lineage, and that every text part occurs in its snapshot and every typed value is stated. Finally they check the Campania chain and the exact-key quoted fills. The 17 v2 tests still pass.
 
-## P06 — cumulative SQL gate (2026-12-03)
+## P06 — cumulative SQL gate
 
 [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) in a disposable SQL Server 2022 container (RTM-CU28, 16.0.4325.4; random password in the container environment only; no published port; removed on exit), exit 0, [log](processed/P06_SQL_RUN.log). Steps:
 - the additive loader alone on 001/049/058/060;

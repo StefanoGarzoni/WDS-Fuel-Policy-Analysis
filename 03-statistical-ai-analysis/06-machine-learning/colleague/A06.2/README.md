@@ -1,6 +1,6 @@
-Status: RUN_PASS (not REVIEWED) - ablation, permutation importance, Ridge coefficients, partial dependence and SHAP (selected HGB, descriptive on test rows) run with Oil Bulletin price features; no 2026 extension
-
 # A06.2 - Ablation and interpretation (P0 minimum)
+
+Status: RUN_PASS (not REVIEWED) - ablation, permutation importance, Ridge coefficients, partial dependence and SHAP (selected HGB, descriptive on test rows) run with Oil Bulletin price features; no 2026 extension
 
     python scripts/run_a062.py     # needs A06.1/outputs/model_configs.csv (selected configurations)
 

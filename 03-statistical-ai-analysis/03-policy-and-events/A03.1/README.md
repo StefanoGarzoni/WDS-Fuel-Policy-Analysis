@@ -1,6 +1,6 @@
 # A03.1 — Accise e pass-through
 
-**Owner:** Stefano · **Priority:** P0 · **Status:** REVIEWED (baseline).
+**Status:** REVIEWED (baseline).
 
 [Research design](../../RESEARCH_DESIGN.md) · [Output contract](../../OUTPUT_CONTRACT.md) · [Method](METHODOLOGY.md) · [Results](RESULTS.md).
 

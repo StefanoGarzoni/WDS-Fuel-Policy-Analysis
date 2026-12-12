@@ -1,9 +1,9 @@
-# Phase 3 colleague workstream - handoff (A04 fuel demand, A05 EV adoption, A06 interpretive ML)
+# Fuel demand, electric vehicles and predictive models
 
-Branch `phase3/colleague-demand-ev`, base commit `5ce2bd944d48591949607bb766cabeb0714247a3`, certified backup SHA-256 `c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1` (independent restore PASS, `colleague-common/setup_receipt.json`). Nothing is committed yet. Main period Italy 2019-2025 (DE/FR/ES only where data exist); 2026 only as separate extensions in `extensions/2026/` of each analysis. All estimates are associative [A] or descriptive [D]; none is causal. Null and uncertain results are reported as such.
+Certified backup SHA-256 `c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1` (independent restore PASS, `colleague-common/setup_receipt.json`). Main period Italy 2019-2025 (DE/FR/ES only where data exist); 2026 only as separate extensions in `extensions/2026/` of each analysis. All estimates are associative [A] or descriptive [D]; none is causal. Null and uncertain results are reported as such.
 
 ## 1. Status per ID
-Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEWED, or BLOCKED / PARTIAL. A successful run is not scientific acceptance: nothing is REVIEWED (only the project owner sets that).
+Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEWED, or BLOCKED / PARTIAL. A successful run is not scientific acceptance: the estimates below await scientific review.
 
 | ID | Status (main 2019-2025) | 2026 extension (Jan-Oct, equal months) |
 |---|---|---|
@@ -18,8 +18,8 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 | A05.5 cost per 100 km | RUN_PASS | RUN_PASS (2026-S1 + public tariffs to Oct 2026; 2026-S2 has no electricity value) |
 | A05.6 regional (P1) | BLOCKED (coverage audit only: no regional BEV stock/registrations and no regional income in the DB; see `A05.6/outputs/coverage.csv`) | BLOCKED (same) |
 | A06.1 baseline vs Ridge vs HistGB | RUN_PASS (re-run with Oil Bulletin features for all four countries; frozen test 2024-2025 scored once) | RUN_PASS (separate evaluation of frozen models) |
-| A06.2 ablation/interpretation | RUN_PASS (ablation, permutation importance, Ridge coefficients, PD and SHAP run on the re-run features) | PLANNED (not run: no 2026 interpretation re-run) |
-| mobility_region_annual (P1 panel) | PLANNED (not run: time; no file created) | - |
+| A06.2 ablation/interpretation | RUN_PASS (ablation, permutation importance, Ridge coefficients, PD and SHAP run on the re-run features) | Not run for 2026 |
+| mobility_region_annual (P1 panel) | Unavailable for A05.6 (no panel created) | - |
 
 ## 2. Main numeric findings (see each RESULTS.md)
 
@@ -52,23 +52,14 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 - Ecobonus booking dates are not in the DB: openings and the 2024 exhaustion come from external sources (`A05.3/inputs/`), 2020 and 2022 exhaustion are missing; the 2019 event was dropped (only two pre-months); events overlap other determinants.
 - EAFO stock declines in the source (ITA 2022Q1, ESP three, DEU 2024Q3) are kept and flagged.
 - ML: two validation folds, 59 training rows per fuel; observed-lag protocol, not a forecast.
-- A05.6 is BLOCKED by missing regional data (not time); the regional panel is PLANNED (not built); SHAP now run (shap 0.51.0 installed afterwards).
+- A05.6 is BLOCKED by missing regional data and has no regional panel.
 
-## 5b. Deviations
-- An earlier delivery wrongly stated that the DB has no harmonised DE/FR/ES fuel prices; corrected: A05.2 (main and 2026) and A06 (BEV features) were re-run with the Oil Bulletin series. A04.2 uses Italian MASE/MIMIT prices (demand is Italy only) and is unchanged.
 - Figures regenerated at 250 dpi + SVG per the output contract.
 - A06.2 lacks a 2026 extension; SHAP is done for the main period only.
 
 ## 6. Reproduction
-Python venv `%LOCALAPPDATA%\WDS-phase3\venv` (3.11; `colleague-common/requirements-lock.txt`). Modelling reads Parquet only; extraction scripts need the read-only DB login (password in the Windows Credential Manager, never in the repo; env `WDS_SQL_SERVER`, `WDS_SQL_DATABASE`, `WDS_SQL_USER=wds_research_reader`).
 
-    # extraction (once, DB needed): see colleague-common/README.md for the order
-    python 04-fuel-demand/A04.1/scripts/run_a041.py ; python 04-fuel-demand/A04.2/scripts/run_a042.py
-    python 05-ev-adoption/A05.1/scripts/run_a051.py ; ... A05.2/scripts/run_a052.py ; A05.3/scripts/run_a053.py ; A05.4/scripts/run_a054.py ; A05.5/scripts/run_a055.py
-    python 06-machine-learning/colleague/A06.1/scripts/run_a061.py ; python 06-machine-learning/colleague/A06.2/scripts/run_a062.py
-    # 2026 extensions: <task>/extensions/2026/scripts/run_*_2026.py
+See [panel construction](colleague-common/README.md) and the scripts linked from the [analysis index](RESULTS.md).
+Python 3.11 (`colleague-common/requirements-lock.txt`). Modelling reads Parquet only; extraction scripts need the read-only DB login (environment variables `WDS_SQL_SERVER`, `WDS_SQL_DATABASE`, `WDS_SQL_USER=wds_research_reader`).
 
 Reproducibility check: all P0 main scripts were re-run from the Parquet panels and the SHA-256 of every output file compared with the previous `run_manifest.json` (`colleague-common/outputs/reproducibility_check.json`).
-
-## 7. Notes for the merge
-`02.5-database-engineering/analytical/delivery.py` has an uncommitted local patch (`IMAGE_LOCAL`) and must not be staged. No file outside `03-statistical-ai-analysis/{colleague-common,04-fuel-demand,05-ev-adoption,06-machine-learning/colleague,COLLEAGUE_HANDOFF.md}` was changed. Large files: none above 50 MB (the biggest are small Parquet panels).

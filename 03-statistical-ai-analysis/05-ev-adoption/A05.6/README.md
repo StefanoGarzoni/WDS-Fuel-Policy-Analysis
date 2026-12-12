@@ -1,8 +1,6 @@
-Status: BLOCKED (not REVIEWED) - regional BEV stock/registrations and regional income are not in the delivered DB; only a coverage audit was run, no regional analysis
-
 # A05.6 - Territorio EV
 
-**Owner:** Colleague - **Priority:** P1.
+Status: BLOCKED (not REVIEWED) - regional BEV stock/registrations and regional income are not in the delivered DB; only a coverage audit was run, no regional analysis
 
 [Research design](../../RESEARCH_DESIGN.md) - [Output contract](../../OUTPUT_CONTRACT.md) - [Method](METHODOLOGY.md) - [Results](RESULTS.md).
 

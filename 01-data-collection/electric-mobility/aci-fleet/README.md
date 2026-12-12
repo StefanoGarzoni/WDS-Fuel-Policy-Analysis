@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready (2026-11-27), defined stock scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md).
+**S09 · Analysis Ready, defined stock scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json) · [QA](NORMALIZATION_REVIEW.md) · [Recovery](gap-recovery/README.md).
 
 | Source | Scope |
 | --- | --- |
@@ -37,14 +37,10 @@ Acquired flow-support files, non-stock international tables, interactive OPV exp
 - [stage_aci_sql_runner.py](stage_aci_sql_runner.py): `python stage_aci_sql_runner.py --out <new-runner-directory>`. Recreates the exact tested assets from Git, including CRLF on 001 if necessary (verified hash only, no canonical SQL changes).
 - [run_aci_sql_local.py](run_aci_sql_local.py): `python <new-runner-directory>/run_aci_sql_local.py --data <data-directory> --archives <base.zip> <historical.zip> <early.zip> --evidence <new-proof.json>`; Docker Linux, ODBC 18 and pyodbc required. `--preflight-only` skips SQL. The real test creates and removes its own SQL Server 2022 container. See [review](processed/s09_review.json).
 
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 8/8 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 8/8 additional pinned entries verified from a fresh GitHub clone or Release download. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 Historical delivery package inventory: [R3 recovery evidence](../archive_recovery_checkpoint.json) records 11 names / seven distinct ZIP hashes. Originals and five frozen exports already published; all seven distinct historical delivery packages uploaded and freshly downloaded with SHA-256 and ZIP CRC checks; [ordered part manifest](processed/historical_delivery_manifest.json).
 
-**Post-S09 P01–P04:** [bounded stock/turnover review](gap-recovery/POST_S09_REVIEW_20261202.md). Frozen stock scope unchanged; targeted annual deregistration and Auto-Trend acquisition, direct owner audit pending. No new data/DDL certified.
-
-**ACI post-S09 S06 candidate:** [turnover final candidate](gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md). 49 original objects verified, 409 selected sheets, local provisional 87,110 typed counts including 9,250 Auto-Trend positions; actual SQL and final reader census pending. Baseline S09 unchanged.
-
 **Current certified additive scope:** [post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md). 93,031 typed counts, 28,197 native rows, 49 snapshots; stock baseline unchanged. 25 complete monthly series Jan 2000–Oct 2026.
 
-**Persistent integration (2026-12-05):** [B03E2 PASS](../../database/b03e2_review_20261205.json). Frozen stock/turnover exports and original lineage verified, exact double load on the persistent instance; full original extraction replay and B04–B06 remain open.
+**Persistent integration:** [B03E2 PASS](../../database/b03e2_review_20261205.json). Frozen stock/turnover exports and original lineage verified, exact double load on the persistent instance; full original extraction replay and B04–B06 remain open.

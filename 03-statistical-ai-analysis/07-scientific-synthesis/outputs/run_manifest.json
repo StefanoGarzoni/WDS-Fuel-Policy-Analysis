@@ -1,0 +1,35 @@
+{
+  "analysis_id": "A07",
+  "method": "Editorial synthesis of fixed results. No random sampling or model fitting.",
+  "source_commits": {
+    "market": "24fd23962093c058193d8affc3958c5fd51b8579",
+    "demand_ev": "079883c449e5bf08d0d05b884b7e5c86cd20bc5e"
+  },
+  "input_manifests": {
+    "03-statistical-ai-analysis/04-fuel-demand/A04.1/extensions/2026/outputs/run_manifest.json": "76e5e8445ed6b5480ab637665323fa3ceee62577e0c0174648fd70033111b565",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.1/outputs/run_manifest.json": "d287b9ea7b4f856f930ccb0dcb79e5a4570c40f9aecd976feebbc43b91030a0c",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.2/extensions/2026/outputs/run_manifest.json": "3f41881f239f22ac72a5c8c174ed85bc9cd7e6f6e3b85ad8e32ac2b046ee8ce9",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.2/outputs/run_manifest.json": "8af6f0009ffe80ad2049b1328996e1e82a35fd26a50c64d8900852324141d285",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.3/extensions/2026/outputs/run_manifest.json": "14a2d54141a7052762fa515627dc996b727f2111565fce3e0a15ab5b787b731f",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.3/outputs/run_manifest.json": "425c55fcbb080cc115b621ba7197c5a8cd1aeb10079413d53f7ab3f601d6f54a",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.1/extensions/2026/outputs/run_manifest.json": "ee230dc0f8de6170e0db06e7ccb6e0edeae226e528bb810c6ea932d0e6f2ee33",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.1/outputs/run_manifest.json": "b9e4f42a5658aa2a100121617319875beb9d2b012575f05a309dd921c1b612e5",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.2/extensions/2026/outputs/run_manifest.json": "e8d2ffb90bf83e64fb3eda62b62007cf0370efadc29244afb1644bfeef416386",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.2/outputs/run_manifest.json": "cf4085eaf8ae065bbd2cb3d0d37cdcd698a66982ec68894ef63b7599d084c17b",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.3/extensions/2026/outputs/run_manifest.json": "ea2c917b410738f553d61140fddcbcda9f209f3069e33972f00670ba89ad929a",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.3/outputs/run_manifest.json": "5ba6c5c41944dbd1e6433adc6aab2ca35a6e3c7b3218eafabb9578927cacbd7d",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.4/outputs/run_manifest.json": "7651b41c1782df4aef3e0ef06f08d2814a2eaabc592618d2eae083cea9f2f10c",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.5/extensions/2026/outputs/run_manifest.json": "63f64a8e3f35d16cc0af01d0fdb684420dcf6324680dcca5e98c78ae202eca74",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.5/outputs/run_manifest.json": "74e1a54a3c43313e94010c91a02d7a2c9de074b54841941bf745d0c9559e5fa1",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.6/outputs/run_manifest.json": "29afc7b3b0a0141ca3b701b38c43cfd524f1eccd459dc936c6581284694c07fd",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.1/extensions/2026/outputs/run_manifest.json": "9e70ae2e0cd5952fc637fb166d47894d0500d646f809056a12fc5f6370ed5b2c",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.1/outputs/run_manifest.json": "a29c450b0a5ef39bde13920f57c363ecd1165841999cd197a1f7e85e07a524d7",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.2/outputs/run_manifest.json": "85a1513ef2852e8bc8a43ae4ff4fc0079e0ad6b30de18ed40589b129abf19bfe"
+  },
+  "output_sha256": {
+    "figure_index.csv": "73c54fd1b6bc378b8ea5372f369c2c20075df45dc7a332f31ede6a644b229ad5",
+    "findings.csv": "7596aec456c3059772ce4f99d28bb6fd6455a3182f30e2f1f571940ccf7465c1",
+    "literature_comparison.csv": "1fc90a33fb66b5047b44a2513c65ac7ca8d944b9e0a8272411608ff46d376fae",
+    "qa.json": "8d7e68d8c459e0f4dc8bfa925107a6ca4700d4a991efd757d66a7fad3887ffa8"
+  }
+}

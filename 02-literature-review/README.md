@@ -1,6 +1,6 @@
 # Phase 02 — Literature Review & Related Work
 
-**Status: complete (2026-12-07): all candidates screened and resolved; 22 study records written; studies without a verifiable full text excluded; synthesis ready with documented gaps.** Establish what others have already studied in fuel prices, energy policies and EV adoption, how they studied it and what they found. Keep the review focused: Phase 03 is the main original analytical contribution.
+The [synthesis](SYNTHESIS.md) compares 22 studies on fuel prices, energy policy and electric vehicles. Screening excluded studies without verifiable full text. See [Phase 3](../03-statistical-ai-analysis/07-scientific-synthesis/RESULTS.md) for a comparison with the project results.
 
 ## Scope
 

@@ -1,4 +1,4 @@
-# eu-co2-standards post-S09 recovery (P01-P07, 2026-12-03)
+# eu-co2-standards post-S09 recovery (P01-P07)
 
 [eu-co2-standards](../README.md) · [S09 v1 certificate](../CERTIFICATION.md) · [discrepancies](../DISCREPANCIES.md) · [protocol](../../../POST_S09_RECOVERY.md)
 
@@ -22,7 +22,7 @@ Additive workspace for the post-S09 gates. **Nothing certified in S09 v1 is chan
 
 Quantified gaps: EUC-001 23/23 `announced_date` NULL (applicable to the 7 acts adopted by Parliament and Council); EUC-003 11 provision groups not normalized although their text is in `raw/`; EUC-004 8 rows in % of the 2021 target, 0 absolute values; EUC-006 1970-2008 without rows; EUC-007 amender list as of 2026-12-02; EUC-008 legal notice is a bot-check page.
 
-## P02 — bounded search of the exact gaps (2026-12-03)
+## P02 — bounded search of the exact gaps
 
 Official sources only: Cellar SPARQL and Cellar content negotiation of the Publications Office. 7 SPARQL queries and 23 GETs between 16:11:12Z and 16:13:09Z, logged with query text, time and HTTP status in [P02_SEARCH_LOG.txt](P02_SEARCH_LOG.txt). Nothing was stored in `raw/` in P02; every value used is re-acquired and hashed in P04.
 
@@ -50,7 +50,7 @@ Official sources only: Cellar SPARQL and Cellar content negotiation of the Publi
 | Manufacturer performance values in the implementing decisions | Manufacturer-year grain, same as EEA data | **Exclude** |
 | Text of COM(2025) 995 (proposed 2035 wording) | Proposed values are not law | **Exclude as values**; event only |
 
-## P04 — acquisition (2026-12-03)
+## P04 — acquisition
 
 One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py) into `gap-recovery/raw/` (not `../raw/`: the certified v1 normalizer and `verify` read every `../raw/SNAPSHOT_MANIFEST_*.csv` and reject a second file with the same name). Manifests carry snapshot file, URL, kind, UTC retrieval time, SHA-256, bytes, content type, status and HTTP status; failed requests stay listed.
 
@@ -62,7 +62,7 @@ One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py) into `gap-reco
 
 `python -I gap-recovery/acquire_gap_recovery.py verify`: 44 files re-hashed equal, no unlisted file, stored query text equal to the regenerated one. The legal notice again returned a JavaScript bot-check page (HTTP 202); it was not bypassed (EUC-008 stays open). No access restriction was bypassed.
 
-## P05 — additive normalization (2026-12-03)
+## P05 — additive normalization
 
 `python -I gap-recovery/build_gap_recovery.py` writes, deterministically and without network or SQL:
 
@@ -81,7 +81,7 @@ The resolutions are **not applied to the v1 rows**: the v1 files stay certified 
 
 Repository fixes (EUC-009, EUC-010): [../.gitignore](../.gitignore) un-ignores the S07/S08 and P06 logs; [../.gitattributes](../.gitattributes) sets `-text` on the certified CSVs, the v1 loader and the logs, and those four files were rewritten from their HEAD blobs, so the working copy now equals the certified SHA-256 and the v1 rebuild test passes (15/15) on this Windows checkout; `git diff` shows no content change.
 
-## P06 — cumulative SQL gate (2026-12-03)
+## P06 — cumulative SQL gate
 
 [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) in a disposable SQL Server 2022 container (RTM-CU28, 16.0.4325.4; random password in the container environment only; no published port; removed on exit), 16:23:41Z-16:24:12Z, exit 0, [log](processed/P06_SQL_RUN.log) (input SHA-256 listed in it):
 

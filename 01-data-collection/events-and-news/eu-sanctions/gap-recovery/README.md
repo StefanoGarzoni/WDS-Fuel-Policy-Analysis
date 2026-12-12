@@ -1,14 +1,14 @@
-# eu-sanctions post-S09 recovery (P01-P05, 2026-12-05)
+# eu-sanctions post-S09 recovery (P01-P05)
 
 [Dataset](../README.md) · [S09 certificate](../CERTIFICATION.md) · [Discrepancies](../DISCREPANCIES.md) · [Protocol](../../../POST_S09_RECOVERY.md) · [Category recovery](../../gap-recovery/README.md)
 
 Additive workspace for the post-S09 gates. Nothing certified in `eu-sanctions-S09-v1` is changed; `raw/` is not read or written. This folder is not a dataset of its own.
 
-## P01 — baseline and audit (completed 2026-12-05)
+## P01 — baseline and audit (completed)
 
 Produced by [../../gap-recovery/p01_audit.py](../../gap-recovery/p01_audit.py) (offline, deterministic, `selftest` PASS): [post_s09_audit.json](post_s09_audit.json) and [post_s09_targets.json](post_s09_targets.json).
 
-**Baseline.** All 40 fingerprints of the certificate match: 38 committed files equal the working tree and the Git blobs of commit `4c08645a`; the 2 generated loaders (not in Git) equal their local rebuilt copies. Regression on 2026-12-05: `acquire_eu_sanctions.py verify` **VERIFY PASS** (11 manifests). The dataset has no separate certify script; the fingerprint check covers its S04-S06 outputs.
+**Baseline.** All 40 fingerprints of the certificate match: 38 committed files equal the working tree and the Git blobs of commit `4c08645a`; the 2 generated loaders (not in Git) equal their local rebuilt copies. Regression: `acquire_eu_sanctions.py verify` **VERIFY PASS** (11 manifests). The dataset has no separate certify script; the fingerprint check covers its S04-S06 outputs.
 
 | Table | Loaded = certified |
 | --- | ---: |
@@ -32,7 +32,7 @@ Produced by [../../gap-recovery/p01_audit.py](../../gap-recovery/p01_audit.py) (
 
 **Proposed P02/P03 (P01 text):** one Cellar refresh (EUS-G1) with the legal-notice retry (EUS-G4); EUS-G2 and EUS-G6 are code/analysis work for P05/P06. Results below.
 
-## P02-P05 — results (2026-12-05, owner-approved plan, no owner input needed except EUS-G4)
+## P02-P05 — results (scope excludes EUS-G4)
 
 Nothing certified changed: the new snapshot is in `gap-recovery/raw/`, which the v1 scripts never read (the v1 acquire module is imported with its `RAW` pointed here). No SQL was run; no migration was added.
 
@@ -41,7 +41,7 @@ Nothing certified changed: the new snapshot is in `gap-recovery/raw/`, which the
 | Gap | Result |
 | --- | --- |
 | EUS-G1 | `diff`: **0** CELEX in the refreshed relations that are neither stored nor in `s03_related_acts_review`. All 14 SPARQL CSVs are byte-identical to the v1 results of `raw/20261203T221412Z`. No new act as of 2026-12-05T12:05Z. |
-| EUS-G4 | The one plain retry of the legal notice got the WAF challenge again (`blocked: challenge page`, no bytes stored). Not bypassed. Goes to the owner handoff ([OWNER_HANDOFF_20261205.md](../../gap-recovery/OWNER_HANDOFF_20261205.md)) as one browser save. **D24 (2026-12-05): not requested by the owner**; EUS-002 stays open (documented limit). |
+| EUS-G4 | The one plain retry of the legal notice got the WAF challenge again (`blocked: challenge page`, no bytes stored). Not bypassed. Goes to the manual retrieval ([OWNER_HANDOFF_20261205.md](../../gap-recovery/OWNER_HANDOFF_20261205.md)) as one browser save. **D24: not requested by the reviewer**; EUS-002 stays open (documented limit). |
 
 **P03 review, EUS-G6** — [eus_g6_refined_join.py](eus_g6_refined_join.py) (offline, `selftest` PASS, two runs byte-identical) joins the 307 acts with the certified Category 1 refined-wholesale series, in EUR/L as stored and never spliced: `FIGISC_MONTHLY_CIF_MED` (2000-01 to 2024-05, `wholesale_recovery_observations.csv.gz`) and `MIMIT_MONTHLY_CIF_MED` (2024-01 to 2026-10, `wholesale_observations.csv.gz`). The quotes are monthly averages, so `prev_month_value` (month before the OJ publication) is the only leakage-safe feature; `publication_month_value_descriptive` is descriptive only. Output [eus_g6_refined_join.csv](eus_g6_refined_join.csv): 1,228 rows (307 acts × 2 series × petrol/diesel), SHA-256 `55417abce5c373bc83a36bcac281d05a413fee475ac228318e290a05835573b3`; every act has a leakage-safe quote from at least one series (146 of 146 acts with energy provisions); 588 rows are empty because a series does not cover the month (no value imputed).
 
@@ -49,7 +49,7 @@ Nothing certified changed: the new snapshot is in `gap-recovery/raw/`, which the
 
 **Exclusions:** none beyond the known limits (EUS-G3, EUS-G5, EUS-G7).
 
-## P06-P07 — SQL gate and post-S09 certificate (2026-12-05)
+## P06-P07 — SQL gate and post-S09 certificate
 
 **P06 decision:** the 7 rows go to a new table `wds.sanction_energy_provisions_by_reference` (migration [076](../../../database/schema/076_sanction_provisions_by_reference.sql)), not 070, because 070 keeps product terms printed in the provision and the certified v1 loader asserts 466 rows for the v1 source ID. [build_loader_post_s09.py](build_loader_post_s09.py) (`selftest` PASS; reuses the v1 S07 builder) writes [load_post_s09_sqlserver.sql](load_post_s09_sqlserver.sql); checks in [validate_post_s09.sql](validate_post_s09.sql); runner [../../gap-recovery/run_p06_sql.sh](../../gap-recovery/run_p06_sql.sh) `eu-sanctions`. Result in [P06_SQL_RUN.log](P06_SQL_RUN.log): **ALL CHECKS PASSED** (SQL Server 2022 RTM-CU28, 77 migrations; 7 rows, second pass 0; 11/11 checks incl. rule lineage in SQL; exact readback; EUS-G6 join recomputed in SQL = 1,228 rows of the CSV; 5 negative checks; every other source unchanged).
 

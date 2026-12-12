@@ -1,8 +1,8 @@
-# afir-charging-mandates post-S09 recovery (P01-P07, 2026-12-03)
+# afir-charging-mandates post-S09 recovery (P01-P07)
 
 [afir-charging-mandates](../README.md) · [S09 v1 certificate](../CERTIFICATION.md) · [additive certificate GR1](CERTIFICATION_GAP_RECOVERY.md) · [discrepancies](../DISCREPANCIES.md) · [protocol](../../../POST_S09_RECOVERY.md)
 
-Additive workspace for the post-S09 gates. **Nothing certified in S09 v1 is changed**: the processed CSVs, the loader, the scripts and `raw/` keep their bytes. This directory is not a dataset of its own. Work by an AI agent under the owner's approval of the whole P01-P07 run; no independent human review.
+Additive workspace for the post-S09 gates. **Nothing certified in S09 v1 is changed**: the processed CSVs, the loader, the scripts and `raw/` keep their bytes. This directory is not a dataset of its own. This assessment has no independent human review.
 
 ## P01 — baseline (completed)
 
@@ -20,15 +20,15 @@ Additive workspace for the post-S09 gates. **Nothing certified in S09 v1 is chan
 | Conflicting vintages | 2, both modelled versions: Reg. 2018/732 application clause replaced by Reg. 2020/858; DL 76/2020 art. 57 c. 12 reworded by D.Lgs. 199/2021 (unit text changes, value 180 days) |
 | Arithmetic | 10/10 pool power >= individual power x points; 20/20 consecutive minimum targets non-decreasing |
 | Dates | signature <= publication <= entry into force for 17/17 events; `announced_date` empty for all (no proposal acquired); first act 2012-06-22, last 2025-04-02; deadlines 2016-11-18 to 2035-12-31 |
-| 1970 to first act | No row fabricated; the bounded search is logged in the S02 coverage follow-ups (2026-12-03); unverified negative |
+| 1970 to first act | No row fabricated; the bounded search is logged in the S02 coverage follow-ups; unverified negative |
 | Open ledger issues | AFIR-003, -005, -006, -IT-001, -IT-002, -IT-003, -IT-004, -IT-006, each quantified in `gaps` |
 | New P01 gaps | AFIR-007 (log not publishable), AFIR-008 (EU corrigendum `32023R1804R(01)` and 11 citing acts not acquired; Italian candidates of AFIR-IT-003 not acquired) |
 
 Event-driven grain: there is no periodic series, so "missing periods" means missing acts or provisions, listed above.
 
-## P02 — bounded search of the exact gaps (2026-12-03)
+## P02 — bounded search of the exact gaps
 
-Probes on 2026-12-03 between 16:12Z and 16:14Z with a generic client (`research-data-collector`), one request at a time; probe responses stayed outside the repository and are **not** evidence: every value used later comes from the P04 snapshot. Earlier searches of the same day are logged in the S02 coverage follow-ups ([EU](../S02_EU_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03), [IT](../S02_IT_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03)) and were not repeated.
+Probes between 16:12Z and 16:14Z with a generic client (`research-data-collector`), one request at a time; probe responses stayed outside the repository and are **not** evidence: every value used later comes from the P04 snapshot. Earlier searches of the same day are logged in the S02 coverage follow-ups ([EU](../S02_EU_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03), [IT](../S02_IT_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03)) and were not repeated.
 
 | Gap | Searched (URL, time UTC) | Finding | Disposition |
 | --- | --- | --- | --- |
@@ -38,30 +38,30 @@ Probes on 2026-12-03 between 16:12Z and 16:14Z with a generic client (`research-
 | AFIR-IT-003 | Normattiva Open Data `POST .../ricerca/semplice` text `2023/1804` (16:13:05Z) and `AFIR` (16:13:12Z); `POST .../atto/dettaglio-atto` for D.Lgs. 5/2026 (`26G00018`), articles 1 and 99 | `2023/1804`: the same 5 decrees as on 10:44Z. `AFIR`: 0 acts. Article requests answer 200 per article and 404 after the last one, so whole acts can be archived article by article | **Acquire** every article of D.Lgs. 5/2026 and of the current D.Lgs. 199/2021, and article 1 with the preamble of D.Lgs. 187/2025, then screen offline for "2023/1804". D.Lgs. 10/2026 (VAT consolidated text) and 81/2025 (tax procedure) are **excluded on their subject**: a tax act states no charging deployment duty; the matching article is not located (bounded) |
 | AFIR-IT-004 | `POST .../ricerca/aggiornati` 2021-12-11..2026-12-03 (16:13:41Z): HTTP 400 "periodo di esportazione superiore a 12 mesi"; 2025-12-04..2026-12-03: 200, 793 acts | The endpoint lists acts updated by Normattiva in a window of at most 12 months | **Acquire** five consecutive windows covering 2021-12-11 to 2026-12-03 and test whether D.Lgs. 257/2016 (`17G00005`) and the other v1 Italian acts appear. The Gazzetta cross-check stays blocked |
 | AFIR-006 | Raw already in `raw/`: `eu_32019R1745.xhtml` Art. 8 and `eu_sparql_dates.csv` | Art. 7 "Commission Delegated Regulation (EU) 2018/674 is repealed." Art. 8: "It shall apply from 12 November 2021." with no exception; provider `end_of_validity` of 32018R0674 = 2021-11-11, the day before (same convention as the three AFIR Art. 25(1) repeals) | **Resolve** in P05 as a documented date resolution (`2021-11-12`, two independent official sources), exact-key entry in [corrections.json](corrections.json); not applied to the v1 row in SQL |
-| AFIR-IT-002 / AFIR-IT-001 | Repository, read only: `../../charging-grants/raw/20261203T155143Z/001_4e199b3deedc.pdf` (GU SG n. 151 of 2016-06-30, SHA-256 `01a57eae…`), `pdftotext -raw` | The issue carries the DPCM 18 aprile 2016 **and the full text of the 2015 PNIRE update** ("Il presente documento rappresenta l'aggiornamento del Piano Nazionale Infrastrutturale per la ricarica ..."); for the DPCM 26 settembre 2014, charging-grants holds only the Gazzetta ELI page `20261202T151359Z/009_c7d52d85333e.html` (`14A09267`), not checked for the plan text | **Deferred: owner decision.** This dataset's S02 classifies the Gazzetta Ufficiale as blocked until its reuse terms are verified; charging-grants selected the same Gazzetta PDFs citing L. 633/1941 art. 5 (official acts). The two decisions disagree and only the owner can align them; no Gazzetta file is used here |
+| AFIR-IT-002 / AFIR-IT-001 | Repository, read only: `../../charging-grants/raw/20261203T155143Z/001_4e199b3deedc.pdf` (GU SG n. 151 of 2016-06-30, SHA-256 `01a57eae…`), `pdftotext -raw` | The issue carries the DPCM 18 aprile 2016 **and the full text of the 2015 PNIRE update** ("Il presente documento rappresenta l'aggiornamento del Piano Nazionale Infrastrutturale per la ricarica ..."); for the DPCM 26 settembre 2014, charging-grants holds only the Gazzetta ELI page `20261202T151359Z/009_c7d52d85333e.html` (`14A09267`), not checked for the plan text | **Deferred: scope decision.** This dataset's S02 classifies the Gazzetta Ufficiale as blocked until its reuse terms are verified; charging-grants selected the same Gazzetta PDFs citing L. 633/1941 art. 5 (official acts). The two decisions disagree and only the owner can align them; no Gazzetta file is used here |
 | AFIR-005, AFIR-IT-006 | — | By design (usage restrictions, no missing value) | No search |
 | AFIR-007 | Repository | — | P07 (dataset `.gitignore`) |
 
-## P03 — complementary review (2026-12-03)
+## P03 — complementary review
 
-Against RQ1-RQ4 of the [S01 requirements](../README.md#requirements-s01). The S01 scope (decided by the user) is AFIR, Directive 2014/94/EU, their delegated/implementing acts and national implementation; a new act family is a scope change.
+Against RQ1-RQ4 of the [S01 requirements](../README.md#requirements-s01). The S01 scope is AFIR, Directive 2014/94/EU, their delegated/implementing acts and national implementation; a new act family is a scope change.
 
 | Candidate | Relevance | Decision |
 | --- | --- | --- |
 | Corrigendum `32023R1804R(01)` | Could correct a certified EU value | **Include** (gap AFIR-008) |
 | RED III 2023/2413, ITS 2023/2661, TEN-T 2024/1679 | May restate or reference AFIR duties; RED III has recharging-point provisions (smart and bidirectional charging) | **Acquire and screen**: a provision enters only if it states a road-vehicle charging deployment duty with a value or date not already represented; otherwise excluded with a reason |
-| EPBD recast 2024/1275 | Recharging points and pre-cabling in buildings: a charging deployment duty, but for buildings, a new act family (its predecessors 2010/31/EU and 2018/844 would be needed for history) | **Acquire, screen, defer: owner decision** on extending S01 to building charging obligations. Not normalized here |
+| EPBD recast 2024/1275 | Recharging points and pre-cabling in buildings: a charging deployment duty, but for buildings, a new act family (its predecessors 2010/31/EU and 2018/844 would be needed for history) | **Acquire, screen, defer: scope decision** on extending S01 to building charging obligations. Not normalized here |
 | FuelEU Maritime, ReFuelEU Aviation, HDV CO2 2024/1610, countervailing duties 2024/1866 and 2024/2754, cohesion 2025/1914, RIS 2025/2482 | Cite AFIR for definitions or context; HDV CO2 belongs to [eu-co2-standards](../../eu-co2-standards/README.md) | **Exclude** on subject (no road-charging deployment duty) |
 | Italian D.Lgs. 5/2026, 199/2021 (current), 187/2025 | Only Italian acts citing Regulation (EU) 2023/1804 | **Include** for screening (AFIR-IT-003) |
-| D.Lgs. 199/2021 art. 45-bis (found in P05) | Smart-charging certification of non-public points from 1 January 2027; transposes RED III Art. 20a | **Defer: owner decision**, with RED III and EPBD |
+| D.Lgs. 199/2021 art. 45-bis (found in P05) | Smart-charging certification of non-public points from 1 January 2027; transposes RED III Art. 20a | **Defer: scope decision**, with RED III and EPBD |
 | Italian D.Lgs. 10/2026, 81/2025 | Tax acts | **Exclude** on subject |
-| PNIRE plan texts (Gazzetta Ufficiale) | Italian national plan targets, high value for RQ1/RQ2 | **Defer: owner decision** (P02, AFIR-IT-002) |
+| PNIRE plan texts (Gazzetta Ufficiale) | Italian national plan targets, high value for RQ1/RQ2 | **Defer: scope decision** (P02, AFIR-IT-002) |
 | Regional/municipal charging rules, other member states, proposal/announcement stages | Outside S01 or no official source assessed | **Exclude** (unchanged S01/S02 decisions) |
 | ARERA tariff decisions, charging grants, charging-point counts | Belong to Electric Mobility and [charging-grants](../../charging-grants/README.md) | **Exclude** (redundant with other datasets) |
 
-**Owner decisions requested (P03):** (1) whether S01 extends to building and smart-charging obligations (EPBD 2024/1275 Art. 14, RED III 2023/2413 Art. 20a, D.Lgs. 199/2021 art. 45-bis); (2) the Gazzetta Ufficiale reuse basis for the PNIRE texts (AFIR-IT-002). Both are recorded as AFIR-009 in the [register](../DISCREPANCIES.md); the originals of (1) are already archived in P04.
+**Scope decisions requested (P03):** (1) whether S01 extends to building and smart-charging obligations (EPBD 2024/1275 Art. 14, RED III 2023/2413 Art. 20a, D.Lgs. 199/2021 art. 45-bis); (2) the Gazzetta Ufficiale reuse basis for the PNIRE texts (AFIR-IT-002). Both are recorded as AFIR-009 in the [register](../DISCREPANCIES.md); the originals of (1) are already archived in P04.
 
-## P04 — acquisition (2026-12-03)
+## P04 — acquisition
 
 [acquire_gap_recovery.py](acquire_gap_recovery.py), generic client, 1 s between requests, no access control bypassed, no Gazzetta request. Snapshots are kept in `gap-recovery/raw/`, **not** in `../raw/`: the certified v1 scripts treat every folder and manifest in `../raw/` as v1 input, so a new folder there would break the v1 tests and the v1 bytes. Manifest columns: `snapshot_file, source_url, method, request_body, kind, retrieved_at_utc, http_status, sha256, bytes, content_type, status`; failed requests are rows without a file.
 
@@ -75,7 +75,7 @@ Content (135 files, 51,051,062 bytes): 4 SPARQL queries and results (AFIR relati
 
 An earlier run (`20261203T161615Z`) crashed on a file-name bug before writing its manifest; its 15 unmanifested files were moved out of the repository (not used anywhere) and the script now writes the manifest in a `finally` block.
 
-## P05 — additive normalization and QA (2026-12-03)
+## P05 — additive normalization and QA
 
 `python -B gap-recovery/build_gap_recovery.py` (offline, deterministic; reads v1 rows and raw files read-only through the unchanged v1 module):
 
@@ -89,7 +89,7 @@ An earlier run (`20261203T161615Z`) crashed on a file-name bug before writing it
 
 Reused: `wds.policy_events` (049), `wds.charging_obligations` (055), source ID pattern of the worked examples; **no new DDL** (the reserved number 068 was not used; it was later assigned to ecobonus-bookings, renumbered from 069). [test_gap_recovery.py](test_gap_recovery.py): 10/10 ([report](processed/S05_GAP_RECOVERY_QA_REPORT.json)): 19 v1 fingerprints unchanged and v1 corrections empty, raw hashes and no unlisted file, expected failures only, deterministic rebuild, mutation detected, quotes/values/deadlines in the snapshot text, unique keys and no collision with v1, event date order, exact-key correction against the v1 row, every related act screened, update-window coverage. The 16 v1 tests and `acquire_afir_charging_mandates.py verify` still pass.
 
-## P06 — cumulative real SQL gate (2026-12-03)
+## P06 — cumulative real SQL gate
 
 [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) runs in a throwaway SQL Server 2022 container (RTM-CU28, 16.0.4325.4). It has no published port, uses a random password that is never written, and the container is removed on exit. Result: exit 0, [log](processed/P06_SQL_RUN.log).
 
@@ -100,11 +100,11 @@ Reused: `wds.policy_events` (049), `wds.charging_obligations` (055), source ID p
 5. The unfiltered v1 S08 fails, as expected, only on `no_obligation_attached_to_another_source` (AFIR-010). The [source-filtered copy](validate_afir_charging_mandates_s08_source_filtered.sql), which differs only in that check, passes 26/26.
 6. Negative checks: an altered additive target makes the loader throw and roll back (4 rows remain); a dangling setting event is rejected by the foreign key.
 
-## P07 — certification and publication (2026-12-03)
+## P07 — certification and publication
 
 - Additive S09 `afir-charging-mandates-GR1`: [CERTIFICATION_GAP_RECOVERY.md](CERTIFICATION_GAP_RECOVERY.md), with 22 fingerprints.
 - Regression re-run for P07: 10/10 additive tests, 16/16 v1 tests, `acquire_afir_charging_mandates.py verify` IDENTICAL.
 - AFIR-007: the dataset [.gitignore](../.gitignore) un-ignores both SQL logs. [.gitattributes](../.gitattributes) pins `gap-recovery/processed/**` and `gap-recovery/*.json` as `-text`, because `core.autocrlf` would otherwise rewrite them on checkout.
 - Registry: the companion source is added to [source_catalog.csv](../../../database/source_catalog.csv); [ER.md](../../../database/ER.md) and the [database README](../../../database/README.md) are updated. No new DDL.
-- **Dataset marked post-S09 reviewed.** Remaining limits: AFIR-003, -005, -IT-001 to -IT-004, -IT-006, -009 (two owner decisions) and -010.
-- Not committed or pushed: that is an owner gate.
+- **Dataset marked post-S09 reviewed.** Remaining limits: AFIR-003, -005, -IT-001 to -IT-004, -IT-006, -009 (two scope decisions) and -010.
+-

@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **charging-grants**
 
-**Stage: S09 · Analysis Ready for a defined subset only, v2** (63 events, 19 grant terms, 49 funding lines, 16 application windows, acts 2012-2026): read [CERTIFICATION.md](CERTIFICATION.md) before use. **Post-S09 reviewed (P01-P07, 2026-12-03):** additive certificate [charging-grants-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds the 2000-2001 Ministry of Environment grant and the 2018 PNIRE regional amounts under a companion source; not committed yet. Completeness is not claimed; see [open issues](DISCREPANCIES.md).
+**Stage: S09 · Analysis Ready for a defined subset only, v2** (63 events, 19 grant terms, 49 funding lines, 16 application windows, acts 2012-2026): read [CERTIFICATION.md](CERTIFICATION.md) before use. **Post-S09 reviewed (P01-P07):** additive certificate [charging-grants-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds the 2000-2001 Ministry of Environment grant and the 2018 PNIRE regional amounts under a companion source; not committed yet. Completeness is not claimed; see [open issues](DISCREPANCIES.md).
 
 ## Source and purpose
 
@@ -12,7 +12,7 @@
 
 ## Requirements (S01)
 
-**Status: confirmed by the dataset owner on 2026-12-02.** Owner-decided scope: grants for private/domestic chargers **and** grants for public charging infrastructure. Questions are derived from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md); they are requirements, not claims about acquired data.
+Scope: grants for private/domestic chargers **and** grants for public charging infrastructure. Questions are derived from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md); they are requirements, not claims about acquired data.
 
 ### Research questions
 
@@ -53,7 +53,7 @@ Refining the project question "How do fiscal and EV policies relate to prices an
 - An unpublished or unverified value stays null and is documented in [DISCREPANCIES.md](DISCREPANCIES.md). A date in a link title is not an announcement, enactment or effective date.
 - Natural keys are unique; every act or call in the acquired scope is either represented or listed as excluded with a reason.
 
-## Source assessment (S02, 2026-12-02)
+## Source assessment (S02)
 
 | Source | Use | Authority and coverage seen | Reuse terms seen | Method | Decision |
 | --- | --- | --- | --- | --- | --- |
@@ -68,11 +68,11 @@ Refining the project question "How do fiscal and EV policies relate to prices an
 
 ## Acquisition (S03)
 
-- 2026-12-02: 105 files saved, 6 failed on DNS/timeout, [manifest](raw/SNAPSHOT_MANIFEST_20261202T142548Z.csv) with URL, referrer, UTC retrieval time, SHA-256 and size. Script: [acquire_charging_grants.py](acquire_charging_grants.py); each run writes a new folder and never touches existing ones.
-- 2026-12-02, retry: the 6 failed 2026 MIMIT documents, 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T143111Z.csv)).
-- 2026-12-02: Gazzetta Ufficiale n. 232 of 4 October 2022 (DPCM 4 agosto 2022 text; the ELI page has no act text), 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T143240Z.csv)).
-- 2026-12-02 (v2): 14 files, 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T151359Z.csv)): Invitalia business/professional bonus pages and acts, Invitalia legal notes, Normattiva art. 17-septies, GU pages/PDF for the PNIRE DPCMs, the MIMIT press release and Invitalia FAQ for the first 2024 window. The seven 2026 MASE archives already in `20261202T142548Z` are read in place (members extracted to a temporary folder only).
-- About 60 MB, committed to the GitHub repository under `raw/` as the [storage contract](../../README.md#large-immutable-source-archives) requires: all 126 manifest files and the 4 manifests are tracked at commit `47b0372`, and every git blob equals its manifest SHA-256 ([P01 baseline](gap-recovery/P01_BASELINE_20261203.json)). The S07/S08 SQL logs in `processed/` were excluded by the root `.gitignore` rule `*.log` (CG-017); since 2026-12-03 a dataset-local [.gitignore](.gitignore) un-ignores them, and they are published once committed.
+- 105 files saved, 6 failed on DNS/timeout, [manifest](raw/SNAPSHOT_MANIFEST_20261202T142548Z.csv) with URL, referrer, UTC retrieval time, SHA-256 and size. Script: [acquire_charging_grants.py](acquire_charging_grants.py); each run writes a new folder and never touches existing ones.
+- Retry: the 6 failed 2026 MIMIT documents, 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T143111Z.csv)).
+- Gazzetta Ufficiale n. 232 of 4 October 2022 (DPCM 4 agosto 2022 text; the ELI page has no act text), 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T143240Z.csv)).
+- Version 2: 14 files, 0 failed ([manifest](raw/SNAPSHOT_MANIFEST_20261202T151359Z.csv)): Invitalia business/professional bonus pages and acts, Invitalia legal notes, Normattiva art. 17-septies, GU pages/PDF for the PNIRE DPCMs, the MIMIT press release and Invitalia FAQ for the first 2024 window. The seven 2026 MASE archives already in `20261202T142548Z` are read in place (members extracted to a temporary folder only).
+- About 60 MB, committed to the GitHub repository under `raw/` as the [storage contract](../../README.md#large-immutable-source-archives) requires: all 126 manifest files and the 4 manifests are tracked at commit `47b0372`, and every git blob equals its manifest SHA-256 ([P01 baseline](gap-recovery/P01_BASELINE_20261203.json)). The S07/S08 SQL logs in `processed/` were excluded by the root `.gitignore` rule `*.log` (CG-017); a dataset-local [.gitignore](.gitignore) un-ignores them, and they are published once committed.
 
 ## What this directory contains
 
@@ -113,7 +113,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 - Source ID `POLICIES_AND_INCENTIVES__CHARGING_GRANTS` ([registry](../../database/source_catalog.csv)); every row keys on `(source_id, source_snapshot_sha256)` of the act that states it. Column use and units: [S04 profile](processed/S04_PROFILE.md).
 - MIMIT `cap_eur` is the maximum grant per applicant; MASE `price_cap_eur` is the maximum eligible cost per charging station and `percent_value` an upper bound (CG-009). Do not sum funding across kinds or acts. v2 kinds: `fund_endowment` (statutory fund), `earmark`, `resource_share` (percent of a fund), `call_allocation`, `concession_total` (EUR granted by a concession decree, re-determined at final payment); for the business bonus `fiscal_year` is the 2020 fund year, for concession totals the decree year.
 - Window times are Europe/Rome local time as written; MASE call windows have rule text only (CG-004). `public_known_date` is NULL unless proven (CG-008).
-- **Database state:** verified only in a disposable SQL Server 2022 container on 2026-12-02; no persistent deployment is claimed.
+- **Database state:** verified only in a disposable SQL Server 2022 container; no persistent deployment is claimed.
 
 The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
 

@@ -1,6 +1,6 @@
-Status: PARTIAL (not REVIEWED) - descriptive event study; booking opening dates added as external input (not in the DB); exhaustion dates for 2020 and 2022 still missing (not imputed)
-
 # A05.3 - Ecobonus: timing and registrations (P0)
+
+Status: PARTIAL (not REVIEWED) - descriptive event study; booking opening dates added as external input (not in the DB); exhaustion dates for 2020 and 2022 still missing (not imputed)
 
     python scripts/run_a053.py
     python extensions/2026/scripts/run_a053_2026.py

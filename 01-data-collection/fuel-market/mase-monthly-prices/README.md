@@ -77,7 +77,6 @@ python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserv
 
 `--apply` installs `wds` DDL, registers the source/snapshot, imports and checks every record in one SQL transaction. Re-running it must insert **0** duplicates; a conflicting row causes rollback. The [GitHub Actions test](../../../.github/workflows/mase-sql-validation.yml) runs these checks in a temporary SQL Server DB. **S09 was verified by [SQL Server integration run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759);** a persistent project instance can be populated with the same loader. Release timestamps are not derived from the JSON; do not treat this historical source as a known-in-advance predictive covariate.
 
-
 ## Reproduce the processed dataset
 
 ```bash

@@ -1,69 +1,34 @@
-# WDS Fuel Policy Analysis
+# Fuel prices, energy policies and electric vehicle adoption
 
-**Fuel Prices, Energy Policies and Electric Vehicle Adoption — The Italian Case**
-
-Web and Data Science research on the relationships between Italian petrol/diesel pump prices, global petroleum markets, taxes, environmental policy and electric-vehicle adoption.
+**Stefano Garzoni and Mattia D’Onghia · Web and Data Science · Politecnico di Milano**
 
 ## Research focus
 
-- **Collection and processing horizon:** 1970-01-01 through the most recent source-published observation as of acquisition, **only when that source actually covers the period**. Preserve all original available years, with no fabricated pre-source values.
-- **Italy:** primary scientific analysis (2019–2025), with all available older/newer observations retained for data engineering and forecasting.
-- **European reference:** France, Germany and Spain for a small set of comparable indicators.
-- **Main questions:** What drives pump prices? How do fiscal and EV policies relate to prices and demand? Which variables improve forecasts?
-- **Evidence rule:** associations, identified policy effects and future predictions are reported as distinct claims.
+How closely do pump prices track crude oil? Do fuel taxes and prices help explain electric car adoption? Can a forecast beat today’s price? We study Italy over 2019–2025, using France, Germany and Spain as comparators. Later observations are reported separately where coverage permits.
 
-## Integrated build checkpoint (2026-12-05)
+[Explore the website](https://stefanogarzoni.altervista.org/WDS/index.html) · [Read the evidence](03-statistical-ai-analysis/07-scientific-synthesis/RESULTS.md) · [Restore the database](02.5-database-engineering/SETUP_DATABASE.md)
 
-**29/31 frozen primary datasets integrated on local SQL Server 2022; 13,748,528 physical rows, 64 tables, migrations 001–068.** [B03E2 evidence review](01-data-collection/database/b03e2_review_20261205.json) · [B03F0 capacity PASS](01-data-collection/database/b03f0_review_20261208.json) · [B03F1 first-quarter candidate](01-data-collection/database/B03F1_INTEGRATED_LOAD_20261208.md) · [Build/restore contract](01-data-collection/database/BUILD_RESTORE.md). Historical checkpoint; superseded for Analytical by the final December 11 delivery below. Full remains incomplete.
+## Main findings
 
-## Global database implementation (2026-12-09)
+- In 2025 Italian petrol cost 23.78 cents per litre more than Spanish petrol. The tax difference was +29.92 cents and the pre-tax difference was −6.14 cents. [Price decomposition](03-statistical-ai-analysis/01-market-eda/A01.4/RESULTS.md)
+- Battery electric cars accounted for 6.17% of new Italian registrations in 2025. The estimated relationship between petrol price changes and BEV share is imprecise. [Registrations](03-statistical-ai-analysis/05-ev-adoption/A05.1/RESULTS.md) · [Price models](03-statistical-ai-analysis/05-ev-adoption/A05.2/RESULTS.md)
+- Pretrained models reduced test error in 3 of 12 comparisons against the frozen Phase 4 selections. Both fuels improved at one week, only petrol at six months. [Matched comparisons](04.5-foundation-model-forecasting/04-comparative-synthesis/RESULTS.md)
 
-[DB01 static reconciliation PASS](01-data-collection/database/db01_static_reconciliation_20261209.json): 1,392/1,392 final path/blob references and 81/81 migrations. [DB02 cumulative loader and delivery plan](01-data-collection/database/GLOBAL_DB_IMPLEMENTATION_20261209.md) supersedes manual B03F1; single run for all 47 MIMIT quarter pairs, live preflight PASS and 11/47 historical quarters completed (101,558,899 historical rows). DB02 voluntarily stopped during 2017Q3; partial history retained and not globally certified. B03E2 remains the certified pre-history baseline. No final release claim.
+## Research guide
 
-## Phase 1 source handoff complete (2026-12-09)
+| Phase | Deliverable |
+| --- | --- |
+| [1 · Data](01-data-collection/README.md) | 42 certified source scopes in five categories. GDELT excluded. |
+| [2 · Literature](02-literature-review/README.md) | 22 studies, with methods, results and limits. |
+| [2.5 · Database](02.5-database-engineering/README.md) | Restored SQL Server analytical profile, 107 tables and 43,069,215 rows. |
+| [3 · Analysis](03-statistical-ai-analysis/README.md) | Market, policy, demand, mobility and machine learning results. [Coverage and qualifications](03-statistical-ai-analysis/RESULTS.md) |
+| [4 · Forecasts](04-time-series-forecasting/README.md) | Time-ordered benchmarks, uncertainty and conditional scenarios. |
+| [4.5 · Pretrained models](04.5-foundation-model-forecasting/README.md) | TimesFM 2.5, TimesFM 3.0 and Chronos-2 on the same evaluation dates. |
+| [5 · Research website](05-agentic-dashboard/README.md) | Bilingual static guide and interactive charts. |
+| [6 · Reporting](06-reporting-and-presentation/README.md) | Separate report and presentation workstream. |
 
-**42/42 active datasets have scoped S09 certification; GDELT is excluded (D13).** 13 fuel market, 8 policy, 10 electric mobility, 7 socioeconomic demand and 4 events/news. The final schema inventory has 81 numbered migrations and 95 physical table definitions. S09 does not imply full historical coverage or deployment of the single persistent database.
+## Reproduce the study
 
-[Current handoff](01-data-collection/PHASE1_GLOBAL_HANDOFF_20261208.md) · [Global dataset/asset/migration index](01-data-collection/gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) · [Current ER and dictionary](01-data-collection/database/ER_CURRENT_INDEX_20261208.md). Final source handoff acceptance PASS; see [closure record](01-data-collection/PHASE1_CLOSURE_20261209.md). The Analytical database is restored and validated; Full remains a separate incomplete workstream.
+Open the [Italian](05-agentic-dashboard/site/index.html) or [English](05-agentic-dashboard/site/en.html) entry point locally for the charts. For calculations, follow the [SQL setup](02.5-database-engineering/SETUP_DATABASE.md), then use the scripts and input conventions linked from each analysis. Some inputs require access to private release assets. [Source preservation](01-data-collection/README.md#large-immutable-source-archives) · [Repository conventions](CONTRIBUTING.md)
 
-## Phase 2.5 — Database Engineering & Optimization (2026-12-11)
-
-**Analytical profile PASS_ANALYTICAL_DELIVERY (completed):** 107 tables, 43,069,215 physical rows, 5.34 GB backup, independent clean-clone download and distinct database restore validated in 975.701 seconds on the fixed PC. [Setup](02.5-database-engineering/SETUP_DATABASE.md) · [Private Release](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/releases/tag/wds-analytical-opt08-20261211) · [OPT09 acceptance](02.5-database-engineering/analytical/OPT09_RESTORE.md) · [Physical ER](02.5-database-engineering/analytical/ER.md). Read-only access tested and final Release promoted; [final certification](02.5-database-engineering/analytical/DELIVERY_FINAL.md). Analytical core ready for Phase 3. Full historical microdata and source rebuild not delivered. Fresh-container and cross-host restore not yet tested.
-
-## Repository map
-
-| Phase / directory | What you find inside | Why it exists |
-| --- | --- | --- |
-| **[01 · Data Collection & Integration](01-data-collection/README.md)** | Five dataset categories → source folders → raw/processed data, ingestion code and discrepancy records | Builds comparable, provenance-backed facts |
-| **[02 · Literature Review & Related Work](02-literature-review/README.md)** | Relevant studies, data, methods, published findings and links to our research | Establishes the state of the art |
-| **[02.5 · Database Engineering & Optimization](02.5-database-engineering/README.md)** | Analytical and full SQL database profiles, aggregation contracts, ER, build/restore, performance evidence | Delivers reproducible databases suited to different research grains |
-| **[03 · Statistical & AI-Assisted Analysis](03-statistical-ai-analysis/README.md)** | EDA, statistical inference, policy-event studies, figures, ML and benchmarking | Produces the project's original analytical results |
-| **[04 · Time-Series Forecasting](04-time-series-forecasting/README.md)** | Historical backtests, temporal features and petrol/diesel forecasting models | Evaluates out-of-sample prediction |
-| **[04.5 · Foundation Model Forecasting](04.5-foundation-model-forecasting/README.md)** | TimesFM 2.5/3.0 and Chronos-2 zero-shot, covariate ablation and common-date benchmark | Tests pretrained forecasting against frozen Phase 4 results |
-| **[05 · Agentic Analytics Platform](05-agentic-dashboard/README.md)** | Analytics dashboard, ingestion agent and analytical research agent | Makes evidence queryable and extensible |
-| **[06 · Reporting & Presentation](06-reporting-and-presentation/README.md)** | Technical report, results, bibliography, figures and presentation materials | Communicates reproducible conclusions |
-| **[CONTRIBUTING.md](CONTRIBUTING.md)** | Dataset contracts, error-handling rules and collaboration conventions | Keeps all phases consistent |
-
-## How to navigate
-
-```text
-README.md                         ← project goals and phases, including Phase 2.5
-└── 01-data-collection/README.md ← dataset-category map and collection workflow
-    └── <category>/README.md     ← datasets in the category, with links and purpose
-        └── <dataset>/README.md  ← individual source, columns, files and processing
-            ├── DISCREPANCIES.md ← data-quality issues, evidence and corrections
-            ├── raw/             ← immutable source snapshots
-            ├── processed/       ← normalized tables and validation reports
-            └── *.py / *.sql     ← reproducible ingestion, QA and database code
-```
-
-Directories for files, scripts and outputs are source-specific: only artifacts relevant to a given dataset are stored there. Dataset README pages link the files present in their own folder.
-
-## End-to-end data flow
-
-**Research question → required variables → source discovery → raw snapshots → validation and verified corrections → certified source facts → related work → Phase 2.5 database profiles and integrated views → original statistical and AI-assisted analysis → forecasting → scientific report.**
-
-[Explore the five dataset categories and full workflow](01-data-collection/README.md). Numeric results remain traceable to their source files, transformations and validation evidence.
-
-**Artifact preservation:** the private GitHub repository is the authoritative project archive. All research inputs, outputs, code and evidence must be retrievable from dataset paths or immutable GitHub Release assets indexed there. Local copies are caches/backups; source rights exceptions must be explicit. [Phase storage contract](01-data-collection/README.md#large-immutable-source-archives).
-
+The analytical database supports aggregate research. Station-level histories require the original archives. The [full profile](02.5-database-engineering/full/README.md) remains a design. The [forecast limitations](04-time-series-forecasting/SCIENTIFIC_OVERVIEW.md) and [coverage gaps](03-statistical-ai-analysis/COLLEAGUE_HANDOFF.md) apply throughout.

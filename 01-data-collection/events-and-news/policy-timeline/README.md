@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **policy-timeline**
 
-**Post-S09 reviewed (2026-12-05):** version `policy-timeline-S09-v1+post-s09-r1` adds 57 events and 88 rate phrases (original article versions, companion source `EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY`), loaded and verified in SQL (P06); `policy-timeline-S09-v1` unchanged. View fix PT-018 (migration 077). [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
+**Post-S09 reviewed:** version `policy-timeline-S09-v1+post-s09-r1` adds 57 events and 88 rate phrases (original article versions, companion source `EVENTS_AND_NEWS__POLICY_TIMELINE_GAP_RECOVERY`), loaded and verified in SQL (P06); `policy-timeline-S09-v1` unchanged. View fix PT-018 (migration 077). [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
 
 ## Source and purpose
 
@@ -12,7 +12,7 @@
 
 ## Requirements (S01)
 
-Defined 2026-12-03 from scope decision D4 ([category assessment](../S02_CATEGORY_ASSESSMENT_20261203.md#decisions-recorded)) and the category S01 table. Sources, URLs and reuse terms are S02 work and are not selected here; no data has been acquired.
+Defined from scope decision D4 ([category assessment](../S02_CATEGORY_ASSESSMENT_20261203.md#decisions-recorded)) and the category S01 table. Sources, URLs and reuse terms are S02 work and are not selected here; no data has been acquired.
 
 | Item | Requirement |
 | --- | --- |
@@ -33,16 +33,16 @@ Defined 2026-12-03 from scope decision D4 ([category assessment](../S02_CATEGORY
 
 ## Source assessment (S02)
 
-Desk assessment 2026-12-03. Probe responses stayed outside the repository and are **not** evidence: every value used later must come from an S03 snapshot.
+Desk assessment. Probe responses stayed outside the repository and are **not** evidence: every value used later must come from an S03 snapshot.
 
 | Source | Use | Authority and coverage seen | Reuse terms seen | Method | Decision |
 | --- | --- | --- | --- | --- | --- |
-| [Normattiva](https://www.normattiva.it/) act pages (`uri-res/N2Ls?urn:nir:stato:<type>:<date>;<number>`) | Act header (title, Gazzetta reference, entry into force), article texts and versions, amendment notes | State portal (Presidency of the Council, IPZS); consolidated text, **not authentic**; "frutto di una selezione redazionale". Read 2026-12-03: DL 21/2022 page shows "(GU n.67 del 21-03-2022)", "Entrata in vigore del provvedimento: 22/03/2022", art. 1 "Riduzione delle aliquote di accisa sulla benzina e sul gasolio impiegato come carburante"; DL 5/2023 page shows GU n. 11 of 14-01-2023 (23G00007), in force 15/01/2023, converted by L. 23/2023, art. 1 on average-price display | [Legal notice](https://www.normattiva.it/staticPage/legal): reproduction allowed "purchè venga menzionata la fonte" and its "carattere non autentico e gratuito"; only the printed Gazzetta text is official | Plain HTTP, generic client name, 1 s between requests, as in `policies-and-incentives/environmental-regulations/acquire_environmental_regulations.py` | **Selected** for primary acts; rows flagged non-authentic |
+| [Normattiva](https://www.normattiva.it/) act pages (`uri-res/N2Ls?urn:nir:stato:<type>:<date>;<number>`) | Act header (title, Gazzetta reference, entry into force), article texts and versions, amendment notes | State portal (Presidency of the Council, IPZS); consolidated text, **not authentic**; "frutto di una selezione redazionale". Read: DL 21/2022 page shows "(GU n.67 del 21-03-2022)", "Entrata in vigore del provvedimento: 22/03/2022", art. 1 "Riduzione delle aliquote di accisa sulla benzina e sul gasolio impiegato come carburante"; DL 5/2023 page shows GU n. 11 of 14-01-2023 (23G00007), in force 15/01/2023, converted by L. 23/2023, art. 1 on average-price display | [Legal notice](https://www.normattiva.it/staticPage/legal): reproduction allowed "purchè venga menzionata la fonte" and its "carattere non autentico e gratuito"; only the printed Gazzetta text is official | Plain HTTP, generic client name, 1 s between requests, as in `policies-and-incentives/environmental-regulations/acquire_environmental_regulations.py` | **Selected** for primary acts; rows flagged non-authentic |
 | [Normattiva Open Data](https://dati.normattiva.it/) API, synchronous endpoints only (`https://api.normattiva.it/t/normattiva.api/bff-opendata/v1/api/v1/` `ricerca/semplice`, `ricerca/aggiornati`, `atto/dettaglio-atto`) | Enumeration of candidate acts; per-article JSON | Same corpus. Probes 2026-12-03T22:08Z: `ricerca/semplice` "aliquote di accisa sulla benzina" → 275 acts (110 laws, 102 decree-laws, 34 legislative decrees, 19 "DECRETO", 1 ministerial decree); "rideterminazione delle aliquote di accisa" → 243 acts; free-text hits, so every candidate must be screened by article | CC BY 4.0 from 2026-01-01, as recorded by Category 2 ([AFIR S02 IT](../../policies-and-incentives/afir-charging-mandates/S02_IT_SOURCE_ASSESSMENT.md)); to be re-snapshotted at S03 | Synchronous endpoints only, no e-mail address for asynchronous collections. `dati.normattiva.it/robots.txt` answered HTTP 409 to Category 2: stop at the first block, no retry | **Selected** for enumeration |
-| [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/) | Authentic text; ministerial decrees | Official gazette | Not verified: legal notice answered "Request Rejected" (Category 2, 2026-12-03) | None | **Blocked**; not bypassed |
-| [Agenzia delle Dogane e dei Monopoli](https://www.adm.gov.it/) rate tables ("Aliquote di imposta vigenti nel settore delle accise", dated PDF updates, e.g. 2022-01-01, 2022-08-03, 2022-10-06, 2023-02-28, 2026-09-18, seen in a web search) | Index of excise rate changes with legal references, including changes made by ministerial decree | Excise authority; point-in-time tables, no consolidated history found | [Note legali](https://www.adm.gov.it/portale/note-legali) read 2026-12-03: contents "non possono, né totalmente né in parte, essere copiati, riprodotti, trasferiti" without "preventivo consenso scritto"; saving or printing only "unicamente per utilizzo personale" | None | **Not selectable** without written consent (decision D6) |
-| [MIMIT decree page](https://www.mimit.gov.it/it/normativa/decreti-ministeriali/decreto-ministeriale-31-marzo-2023-comunicazione-prezzi-medi-carburanti) | Reference to the MIMIT decree of 31 March 2023 (average-price display) | Read 2026-12-03 (HTTP 200): no decree text or attachment on the page; "Decreto e allegato tecnico" links to the Gazzetta (blocked); states "pubblicato sulla Gazzetta Ufficiale del 22 maggio 2023 n. 118" | [MIMIT notes](https://www.mimit.gov.it/it/note): texts under CC-BY 3.0, source and page URL to be cited; third-party content excluded | Plain HTTP, snapshot at S03 | **Selected as secondary reference only** (existence and GU reference of the decree); not an authentic text |
-| MEF / Dipartimento Finanze websites | Texts of the 2022 interministerial excise decrees | `https://www.mef.gov.it/note-legali.html` and `/note-legali/`: HTTP 404; `https://www.finanze.gov.it/it/Fiscalita-dellenergia-e-dei-beni-strumentali/accise/`: HTTP 404 (2026-12-03). No page with the decree texts found | Not found | None | **Not selectable**; decree texts unreachable (D6 fallback, [PT-001](DISCREPANCIES.md)) |
+| [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/) | Authentic text; ministerial decrees | Official gazette | Not verified: legal notice answered "Request Rejected" (Category 2) | None | **Blocked**; not bypassed |
+| [Agenzia delle Dogane e dei Monopoli](https://www.adm.gov.it/) rate tables ("Aliquote di imposta vigenti nel settore delle accise", dated PDF updates, e.g. 2022-01-01, 2022-08-03, 2022-10-06, 2023-02-28, 2026-09-18, seen in a web search) | Index of excise rate changes with legal references, including changes made by ministerial decree | Excise authority; point-in-time tables, no consolidated history found | [Note legali](https://www.adm.gov.it/portale/note-legali) read: contents "non possono, né totalmente né in parte, essere copiati, riprodotti, trasferiti" without "preventivo consenso scritto"; saving or printing only "unicamente per utilizzo personale" | None | **Not selectable** without written consent (decision D6) |
+| [MIMIT decree page](https://www.mimit.gov.it/it/normativa/decreti-ministeriali/decreto-ministeriale-31-marzo-2023-comunicazione-prezzi-medi-carburanti) | Reference to the MIMIT decree of 31 March 2023 (average-price display) | Read (HTTP 200): no decree text or attachment on the page; "Decreto e allegato tecnico" links to the Gazzetta (blocked); states "pubblicato sulla Gazzetta Ufficiale del 22 maggio 2023 n. 118" | [MIMIT notes](https://www.mimit.gov.it/it/note): texts under CC-BY 3.0, source and page URL to be cited; third-party content excluded | Plain HTTP, snapshot at S03 | **Selected as secondary reference only** (existence and GU reference of the decree); not an authentic text |
+| MEF / Dipartimento Finanze websites | Texts of the 2022 interministerial excise decrees | `https://www.mef.gov.it/note-legali.html` and `/note-legali/`: HTTP 404; `https://www.finanze.gov.it/it/Fiscalita-dellenergia-e-dei-beni-strumentali/accise/`: HTTP 404. No page with the decree texts found | Not found | None | **Not selectable**; decree texts unreachable (D6 fallback, [PT-001](DISCREPANCIES.md)) |
 
 ### Candidate acts found (to be confirmed at S03 from snapshots)
 
@@ -53,18 +53,18 @@ Titles seen in the probes above, not yet screened by article:
 - **(a) excise changes:** D.Lgs. 43/2025 "Revisione delle disposizioni in materia di accise" (25G00052); decree-laws of 2026 titled "prezzi petroliferi" (DL 33/2026, 63/2026 and L. 113/2026, 133/2026, 157/2026, 162/2026); budget and omnibus laws in the hit list. The base acts (D.Lgs. 504/1995 and the excise-rate mechanism of L. 244/2007, art. 1, c. 290-291) still need to be enumerated.
 - **Category 2 overlap to check by article:** the hit lists include acts already loaded by Category 2 (e.g. DL 198/2022, DL 124/2019 and L. 157/2019, L. 190/2014 in `environmental-regulations`; L. 234/2021, L. 178/2020, L. 145/2018, DL 162/2019, L. 8/2020, L. 77/2020 in `ev-incentives`).
 
-### Coverage gap and decision D6 (settled 2026-12-03)
+### Coverage gap and decision D6 (settled)
 
-No 2022 ministerial excise decree appeared in either Normattiva probe (2022 hits are only laws and decree-laws). D6 (owner decision, [category assessment](../S02_CATEGORY_ASSESSMENT_20261203.md#decisions-recorded)): MEF and MIMIT were assessed; neither publishes the decree texts with usable terms (rows above). Applying the D6 fallback, the dataset is **limited to acts available on Normattiva**: the 2022 interministerial decrees extending the excise cut and the text of the MIMIT decree of 31 March 2023 are recorded as unreachable ([PT-001, PT-002](DISCREPANCIES.md)). Their effects stay visible only through the decree-laws and laws that authorised or confirmed them. The MIMIT page is kept as a secondary reference for the 2023 decree. S02 is complete for the selected sources; enumeration completeness is checked at S03.
+No 2022 ministerial excise decree appeared in either Normattiva probe (2022 hits are only laws and decree-laws). D6 (scope decision, [category assessment](../S02_CATEGORY_ASSESSMENT_20261203.md#decisions-recorded)): MEF and MIMIT were assessed; neither publishes the decree texts with usable terms (rows above). Applying the D6 fallback, the dataset is **limited to acts available on Normattiva**: the 2022 interministerial decrees extending the excise cut and the text of the MIMIT decree of 31 March 2023 are recorded as unreachable ([PT-001, PT-002](DISCREPANCIES.md)). Their effects stay visible only through the decree-laws and laws that authorised or confirmed them. The MIMIT page is kept as a secondary reference for the 2023 decree. S02 is complete for the selected sources; enumeration completeness is checked at S03.
 
-### Candidate rule extended by decision D7 (settled 2026-12-04)
+### Candidate rule extended by decision D7 (settled)
 
-D7 is an owner decision, recorded in the [S02 addendum](../S02_POLICY_TIMELINE_ADDENDUM_20261204.md).
+D7 is an scope decision, recorded in the [S02 addendum](../S02_POLICY_TIMELINE_ADDENDUM_20261204.md).
 - An act outside the four fixed title searches is admitted as a candidate when a MASE excise change points to it, that is, when it is a lead in [`processed/s08_mase_excise_gap_review.csv`](processed/s08_mase_excise_gap_review.csv).
 - Its articles still become events only if they pass the D4 scope test.
 - Method and D6 limits are unchanged.
 
-## Acquisition (S03, 2026-12-03)
+## Acquisition (S03)
 
 Script: [acquire_policy_timeline.py](acquire_policy_timeline.py) (`acquire`, `acquire-candidates`, `acquire-retry`, `lookup-l79`, `verify`). Normattiva Open Data synchronous endpoints only; no request to the Gazzetta Ufficiale or ADM; no block was met.
 
@@ -73,12 +73,12 @@ Script: [acquire_policy_timeline.py](acquire_policy_timeline.py) (`acquire`, `ac
 | `raw/20261203T221645Z/` | [SNAPSHOT_MANIFEST_20261203T221645Z.csv](raw/SNAPSHOT_MANIFEST_20261203T221645Z.csv) | 186 | 100 | Incomplete: transient HTTP 500s ended most acts early ([PT-003](DISCREPANCIES.md)); kept as received, superseded |
 | `raw/20261203T222504Z/` | [SNAPSHOT_MANIFEST_20261203T222504Z.csv](raw/SNAPSHOT_MANIFEST_20261203T222504Z.csv) | 761 | 464: 3 terms/reference pages, 33 search-result pages (4 fixed searches, all pages), 428 article JSON files of 18 acts | 295 HTTP 404 (end-of-act probes), 1 persistent HTTP 500 ([PT-004](DISCREPANCIES.md)), 1 act not found ([PT-005](DISCREPANCIES.md)) |
 
-- `python -I acquire_policy_timeline.py verify` (2026-12-03): **VERIFY PASS**, every stored file matches its manifest SHA-256 and byte size, no unlisted files. About 5.3 MB.
+- `python -I acquire_policy_timeline.py verify`: **VERIFY PASS**, every stored file matches its manifest SHA-256 and byte size, no unlisted files. About 5.3 MB.
 - Terms in the snapshot: Normattiva legal notice ("riproduzione ... consentita purchè venga menzionata la fonte, il carattere non autentico e gratuito"); MIMIT notes (CC-BY 3.0); MIMIT page of the 31 March 2023 decree (secondary reference). Normattiva Open Data licence (CC BY 4.0 from 2026-01-01) relies on the Category 2 snapshot `policies-and-incentives/afir-charging-mandates/gap-recovery/raw/20261203T161704Z/016_normattiva_opendata_bundle.js` (SHA-256 `903cd4e23889d0a991ff057c75b911289cdb7349cdebc24de8b466932d5ab0df`).
 - Articles per act (second snapshot): D.Lgs. 504/1995 118; DL 21/2022 89; DL 115/2022 72; DL 144/2022 49; DL 176/2022 33; D.Lgs. 43/2025 11; DL 5/2023 7; 2026 decree-laws 1 to 13 each; L. 244/2007 3; conversion laws 1 each. An act ends after two consecutive missing article numbers; acts with larger numbering gaps would be cut short (not observed, not proven absent).
 - Search hits are leads: 4 searches, 33 pages. Screening by article, Category 2 overlap and the historical (1970-1995) excise acts are S04 work. Texts are Normattiva consolidated texts, **not authentic**.
 
-### Supplementary acquisition (S03, 2026-12-03/04, after the S05 coverage check P5)
+### Supplementary acquisition (S03, after the S05 coverage check P5)
 
 S05 found 216 search hits since 1970 whose title names a fuel or excise measure, of which only 9 were acquired; the dataset went back to S03. `acquire-candidates` stores every article of each candidate act not yet acquired, in new snapshots (no earlier file rewritten):
 
@@ -88,11 +88,11 @@ S05 found 216 search hits since 1970 whose title names a fuel or excise measure,
 | `raw/20261204T084536Z/` | [SNAPSHOT_MANIFEST_20261204T084536Z.csv](raw/SNAPSHOT_MANIFEST_20261204T084536Z.csv) | 412 | 183 (the 23 acts with no stored article after the outage) | 229 HTTP 404 (end-of-act probes) |
 | `raw/20261204T085545Z/` | [SNAPSHOT_MANIFEST_20261204T085545Z.csv](raw/SNAPSHOT_MANIFEST_20261204T085545Z.csv) | 22 | 10 (act `008G0132`, cut at article 4 by the outage, re-acquired in full) | 12 HTTP 404 |
 
-- `verify` (2026-12-04): **VERIFY PASS** on all five manifests. `raw/` is about 19 MB.
+- `verify`: **VERIFY PASS** on all five manifests. `raw/` is about 19 MB.
 - Where an article is stored twice, the profile keeps the copy of the latest snapshot (3 articles of `008G0132`).
 - After this step every one of the 216 candidates has stored articles (S05 P5: acquired 216, missing 0).
 
-### Targeted re-acquisition (S03, 2026-12-04)
+### Targeted re-acquisition (S03)
 
 The manifests showed 6 article requests that had failed with a non-404 answer and were never stored later (PT-004, PT-007, PT-009). Each failure had been counted as an end-of-act miss, so the act could have been cut short. `acquire-retry` re-sends these requests and keeps probing until two consecutive 404s, without re-requesting articles already stored. It then runs the L. 79/2022 lookup (PT-005).
 
@@ -107,10 +107,10 @@ The manifests showed 6 article requests that had failed with a non-404 answer an
 - Result: 2 articles recovered. The other 4 requests now answer 404: `076U0118` ends at article 2, and L. 79/2026, L. 166/2026 and L. 202/2026 have article 1 only. No act was cut short: `095G0523` ends at article 68 and `000G0325` at article 10.
 - In `20261204T101201Z`, L. 79/2022 was not found: the text "conversione decreto-legge 30 aprile 2022, n. 36" gives 2,017 hits, newest first, and the 3 pages stored reach only 2025.
 - L. 79/2022 (PT-005) found with `acquire_policy_timeline.py lookup-l79` (`20261204T101618Z`): an exact type/number/year query on `ricerca/avanzata` (fields as sent by the dati.normattiva.it client) returns one act, `22G00091`, GU n. 150 of 2022-06-29, the conversion of DL 36/2022 (PNRR). Its title and article 1 name no fuel or excise term, so it is out of D4 scope and its articles are not stored. The re-run S02 probe (243 acts) contains L. 79/2022 and not L. 79/2026, so the S02 entry was correct.
-- `verify` (2026-12-04): **VERIFY PASS** on all six manifests after `20261204T101201Z`, and on all seven after `20261204T101618Z`.
+- `verify`: **VERIFY PASS** on all six manifests after `20261204T101201Z`, and on all seven after `20261204T101618Z`.
 - S04-S06 were rerun with this snapshot included; see "S04-S06 rerun after the targeted S03" below.
 
-### Gap-lead acquisition (S03, 2026-12-04, decision D7)
+### Gap-lead acquisition (S03, decision D7)
 
 Run with `acquire_policy_timeline.py acquire-gap-acts`. It made a new snapshot, `raw/20261204T111220Z/` ([manifest](raw/SNAPSHOT_MANIFEST_20261204T111220Z.csv), SHA-256 `525aaf9fa7a020ce8e0fa79f8d464d11527019712c7eb05675022c80c30799b1`), from 2026-12-04T11:12:20Z to 11:22:43Z.
 - **Volume:** 397 requests, 211 stored, 183 HTTP 404 and 3 HTTP 500.
@@ -141,18 +141,17 @@ Run with `acquire_policy_timeline.py acquire-gap-acts`. It made a new snapshot, 
 - The free-text search "allegato I decreto legislativo 26 ottobre 1995, n. 504" returns 1,442 unrelated acts, newest first.
 - The annex is **not reachable** through the Open Data requests tested ([PT-001](DISCREPANCIES.md)).
 
-**Verify and next step.**
-- **PT-014 retry.** Run with `acquire-retry --articles-only` (2026-12-04), which made the new snapshot `raw/20261204T112556Z/` ([manifest](raw/SNAPSHOT_MANIFEST_20261204T112556Z.csv), SHA-256 `1d1f4752b6e167ad048ed079d2561c31985a5b9016e0ae7271c31b0adc9fe136`), with 7 requests:
+**Verification.**
+- **PT-014 retry.** Run with `acquire-retry --articles-only`, which made the new snapshot `raw/20261204T112556Z/` ([manifest](raw/SNAPSHOT_MANIFEST_20261204T112556Z.csv), SHA-256 `1d1f4752b6e167ad048ed079d2561c31985a5b9016e0ae7271c31b0adc9fe136`), with 7 requests:
   - DL 262/2006 art. 2.1 is stored (HTTP 200, SHA-256 `f8a123cc…c753`). Its comma 57 sets gasolio to 416.00 EUR/1000 L, equal to MASE 2006-11;
   - DL 201/2011 art. 3.2 answers 404, so the earlier 500 came at the end of article 3;
   - continuation probes (2.2, 49, 50, 51, 52) answer 404.
 - Two script changes for the retry:
   - in `acquire_policy_timeline.py`, a later 404 now clears an earlier non-404 failure, so articles already answered as absent are not retried;
   - `--articles-only` skips the L. 79/2022 lookup (PT-005 resolved).
-- `verify` (2026-12-04): **VERIFY PASS** on all eight manifests, then on all nine after the retry.
-- The new articles are not yet profiled, screened or normalized: the S04-S06 rerun is the next step.
+- `verify`: **VERIFY PASS** on all eight manifests, then on all nine after the retry.
 
-## Profile and schema design (S04, 2026-12-03)
+## Profile and schema design (S04)
 
 Profiler: [profile_policy_timeline.py](profile_policy_timeline.py) (offline, re-hashes every input, profiles snapshot `20261203T222504Z` only, see PT-003) → [processed/s04_article_profile.csv](processed/s04_article_profile.csv) (428 articles) and [processed/s04_search_hits.csv](processed/s04_search_hits.csv) (1,121 distinct acts). No database write.
 
@@ -176,7 +175,7 @@ Profiler: [profile_policy_timeline.py](profile_policy_timeline.py) (offline, re-
 | `event_type` | Measure family from S01: `excise_rate_change`, `excise_cut_2022`, `excise_cut_extension`, `price_display_obligation`, `conversion_law` |
 | `event_title`, `event_url` | Act title + article heading; Normattiva URN of the act |
 | `document_date`, `enacted_date` | Act date |
-| `gazette_publication_date`, `public_known_date` | GU date; `public_date_basis = 'OFFICIAL_JOURNAL'` (owner decision 2026-12-04, aligned with Category 2 Gazzetta/OJ rows; S04 draft label `gazette_publication`) |
+| `gazette_publication_date`, `public_known_date` | GU date; `public_date_basis = 'OFFICIAL_JOURNAL'` (scope decision, aligned with Category 2 Gazzetta/OJ rows; S04 draft label `gazette_publication`) |
 | `effective_date`, `effective_evidence_sha256` | From the act's entry-into-force article (or a dated application clause of the provision), never from in-force-from; evidence = SHA-256 of that article JSON |
 | others | NULL |
 
@@ -188,7 +187,7 @@ The natural key of S01 (source, act + article, jurisdiction `IT`, event date) is
 
 After the supplementary S03 the profile covers all snapshots except `20261203T221645Z`: 1,548 articles of 225 acts (no empty text). After the targeted S03 (`20261204T101201Z`): **1,550 articles of 225 acts** (D.Lgs. 504/1995 now 119 articles, DL 268/2000 now 11); see the rerun below.
 
-## Quality and verification (S05, 2026-12-04)
+## Quality and verification (S05)
 
 Checks: [validate_policy_timeline.py](validate_policy_timeline.py) → [processed/s05_act_checks.csv](processed/s05_act_checks.csv) (one row per act) and [processed/s05_candidate_acts.csv](processed/s05_candidate_acts.csv). Result: **HARD CHECKS: PASS**. Nothing is corrected.
 
@@ -203,7 +202,7 @@ Checks: [validate_policy_timeline.py](validate_policy_timeline.py) → [processe
 
 Limits: 17 acts are served by Normattiva only as abrogation placeholders ("PROVVEDIMENTO ABROGATO", e.g. decree-laws merged into a conversion law such as DL 38/2022, DL 153 and 179/2022, the 2026 decree-laws 42, 89, 139, 153): their own text is not on the source ([PT-008](DISCREPANCIES.md)). Candidates come from four fixed free-text searches; an act whose title names no fuel or excise term is not a candidate.
 
-## Normalization (S06, 2026-12-04)
+## Normalization (S06)
 
 Script: [normalize_policy_timeline.py](normalize_policy_timeline.py) (offline). Rerunning profile, checks and normalization gives byte-identical outputs. No correction is applied.
 
@@ -215,11 +214,11 @@ Script: [normalize_policy_timeline.py](normalize_policy_timeline.py) (offline). 
 
 - **Scope rule (D4):** an article is an event when its text, without Normattiva's editorial "AGGIORNAMENTO" notes, names a fuel AND an excise term, or an average-price display duty. 276 of 1,550 articles from 166 acts, GU 1971-05-12 to 2026-09-17 (1970s 26, 1980s 110, 1990s 51, 2000s 53, 2010s 12, 2020s 24). Excluded: 1,098 without a fuel term, 176 without an excise or display term. 115 in-scope articles also name a non-road use (heating, agriculture, aviation...); they are kept and flagged in `s06_article_screen.csv` (`non_road_terms`), not dropped.
 - **event_type:** `excise_rate_change` 218, `excise_rate_reduction` 35, `excise_base_act_provision` 19 (D.Lgs. 504/1995), `conversion_law` 3, `price_display_obligation` 1 (DL 5/2023). Keyword rules, a screening label, not a legal classification.
-- **Dates:** `document_date` = `enacted_date` = act date; `gazette_publication_date` = `public_known_date` = GU date, `public_date_basis` = `OFFICIAL_JOURNAL` (owner decision 2026-12-04: same label as the Category 2 Gazzetta/OJ rows in 049; until then `GAZZETTA_UFFICIALE`, same meaning), the only date for forecasting joins; `effective_date` = act-level entry into force from P3 with its evidence hash, for 110 events, NULL otherwise. Provision-specific application dates stay in the text.
+- **Dates:** `document_date` = `enacted_date` = act date; `gazette_publication_date` = `public_known_date` = GU date, `public_date_basis` = `OFFICIAL_JOURNAL` (scope decision: same label as the Category 2 Gazzetta/OJ rows in 049; until then `GAZZETTA_UFFICIALE`, same meaning), the only date for forecasting joins; `effective_date` = act-level entry into force from P3 with its evidence hash, for 110 events, NULL otherwise. Provision-specific application dates stay in the text.
 - **`fuel_excise_rates` (deviation from the S04 design):** product and validity period cannot be read reliably from free text, so the export keeps each rate phrase as printed: `rate_value_as_printed`, `rate_unit_as_printed`, `context_as_printed`, keyed `(source_id, source_snapshot_sha256, event_code, rate_index)`; 380 phrases in 125 events. No unit conversion, no lire/euro conversion.
 - Asserts: 049 primary key unique; `CK_policy_events_effective`; GU never before the act; every rate row has its event; every article has a scope decision.
 
-### S04-S06 rerun after the targeted S03 (2026-12-04)
+### S04-S06 rerun after the targeted S03
 
 I reran profile, then validate, then normalize, using these six manifests: `SNAPSHOT_MANIFEST_20261203T221645Z.csv` (listed but skipped by the profiler, PT-003), `20261203T222504Z`, `20261203T232247Z`, `20261204T084536Z`, `20261204T085545Z` and `20261204T101201Z`. No manifest was added during the run. The orphan folder `20261204T100841Z` has no manifest and is not read (PT-010). `verify` PASS; **HARD CHECKS: PASS**; **ALL ASSERTIONS PASS**.
 
@@ -235,9 +234,9 @@ I reran profile, then validate, then normalize, using these six manifests: `SNAP
 
 - Neither recovered article is in D4 scope. `IT:095G0523:49.1` has no fuel term once the editorial notes are removed. `IT:000G0325:4.1` has no excise or display term, and its non-road term is "riscaldamento". The S05 results P2-P5 are unchanged (225 ok; P3 50/36/6/133; P4 0; P5 216 acquired).
 - The 049 primary key is unique across 276 rows, and there are 0 `CK_policy_events_effective` violations.
-- Rerun again after the PT-005 lookup (2026-12-04), with all seven manifests including `20261204T101618Z`: its rows are `it_lookup` / `it_lookup_article`, which the profiler re-hashes but does not profile. All seven `processed/` files are byte-identical to the hashes above; `verify` PASS, **HARD CHECKS: PASS**, **ALL ASSERTIONS PASS**.
+- Rerun again after the PT-005 lookup, with all seven manifests including `20261204T101618Z`: its rows are `it_lookup` / `it_lookup_article`, which the profiler re-hashes but does not profile. All seven `processed/` files are byte-identical to the hashes above; `verify` PASS, **HARD CHECKS: PASS**, **ALL ASSERTIONS PASS**.
 
-### S04-S06 rerun after the gap-lead S03 (2026-12-04, decision D7)
+### S04-S06 rerun after the gap-lead S03 (decision D7)
 
 Profile, validate and normalize were rerun over all manifests, including `20261204T111220Z` and `20261204T112556Z`. Only the existing scripts were used. No rule changed, and no event is inferred from MASE: every new row comes from stored article text.
 
@@ -278,16 +277,16 @@ The 14 new events (D4 test on the article text, Normattiva editorial notes exclu
 **Downstream state.**
 - S07 and S08 have **not** been rerun. `review_mase_excise_gaps.py` asserts the S08 set of 30 months, so it will need re-running at S08.
 
-### `public_date_basis` label (S06, 2026-12-04)
+### `public_date_basis` label (S06)
 
-Owner decision 2026-12-04: `public_date_basis` = `OFFICIAL_JOURNAL`, the label Category 2 already uses in 049 for Gazzetta and Official Journal publication dates. Only the label changes; the meaning (Gazzetta Ufficiale publication date) does not. This rerun used the six manifests above plus `20261204T101618Z` (PT-005 lookup). The profiler does not read that manifest's kinds (`it_lookup`, `it_lookup_article`). `verify` PASS; HARD CHECKS PASS; ALL ASSERTIONS PASS.
+Scope decision: `public_date_basis` = `OFFICIAL_JOURNAL`, the label Category 2 already uses in 049 for Gazzetta and Official Journal publication dates. Only the label changes; the meaning (Gazzetta Ufficiale publication date) does not. This rerun used the six manifests above plus `20261204T101618Z` (PT-005 lookup). The profiler does not read that manifest's kinds (`it_lookup`, `it_lookup_article`). `verify` PASS; HARD CHECKS PASS; ALL ASSERTIONS PASS.
 
 - Of the 7 outputs, only `policy_events.csv` changed: 276 rows, SHA-256 `1446f336…0102` → `453335a39f7c10a5045b0e55c1717fe744d77cb33a4c6435a5e133dc3fd43fa5`.
 - A column-by-column diff against the previous content (HEAD) differs only in `public_date_basis` (`GAZZETTA_UFFICIALE` → `OFFICIAL_JOURNAL`). Replacing the label back gives byte-identical files.
 
-## Database integration (S07, 2026-12-04)
+## Database integration (S07)
 
-Owner decisions of 2026-12-04: migration number **069** for this dataset, with 070 reserved for eu-sanctions; `public_date_basis` = `OFFICIAL_JOURNAL`.
+Scope decisions: migration number **069** for this dataset, with 070 reserved for eu-sanctions; `public_date_basis` = `OFFICIAL_JOURNAL`.
 
 - **DDL:** [069_fuel_excise_rates.sql](../../database/schema/069_fuel_excise_rates.sql) (SHA-256 `78eabf4d…bec5`) creates `wds.fuel_excise_rates`. It is additive: 049 and its existing rows are not changed. `initialize_schema.py` plans 001-069 as contiguous (PLAN_ONLY, 69 migrations, 119 batches). This was checked on a throwaway local clone, because the plan reads only from Git commits; nothing was committed in this repository.
 - **Loader:** `build_loader_policy_timeline.py` generates `load_policy_timeline_sqlserver.sql` (SHA-256 `91fa63a5…`) from `processed/` and the manifests. In one transaction it:
@@ -323,9 +322,9 @@ Owner decisions of 2026-12-04: migration number **069** for this dataset, with 0
   - in the database: 0 shared act URNs.
 - The B03D fingerprint covers rows whose `source_id` is not `POLICIES_AND_INCENTIVES__*`, comparing them before and after B03D. Rows of this source that already exist stay unchanged during B03D, so the fingerprint still holds. This source is not part of the B03 integrated load.
 
-### S07 re-proof after extending 069 (2026-12-04)
+### S07 re-proof after extending 069
 
-Owner decision of 2026-12-04: the S08 as-of objects go into this dataset's own 069, which was uncommitted and not deployed anywhere persistent. 070 and 071 were not used. The file keeps its name; its header now lists the added objects. 069 is now SHA-256 `60cd440e73bc7745f594361c251186cf40e2f721dcecf8c7af980e1107aabc47` (4 batches; was `78eabf4d…bec5`). `initialize_schema.py` plan, run on a throwaway clone: **PLAN_ONLY, 69 migrations, 122 batches**, 001-069 contiguous.
+Scope decision: the S08 as-of objects go into this dataset's own 069, which was uncommitted and not deployed anywhere persistent. 070 and 071 were not used. The file keeps its name; its header now lists the added objects. 069 is now SHA-256 `60cd440e73bc7745f594361c251186cf40e2f721dcecf8c7af980e1107aabc47` (4 batches; was `78eabf4d…bec5`). `initialize_schema.py` plan, run on a throwaway clone: **PLAN_ONLY, 69 migrations, 122 batches**, 001-069 contiguous.
 
 `run_sql_validation.sh s07` passed again, exit 0, ALL CHECKS PASSED:
 - 69 migrations;
@@ -338,7 +337,7 @@ Owner decision of 2026-12-04: the S08 as-of objects go into this dataset's own 0
 
 `processed/S07_SQL_RUN.log` (`8d540a9e…f692`) is byte-identical to the first S07 run: the output is deterministic, and the new objects print nothing. The loader is unchanged (`91fa63a5…1f24`).
 
-## Integration and analytical validation (S08, 2026-12-04)
+## Integration and analytical validation (S08)
 
 **Objects (in 069):**
 - `wds.policy_timeline_events_known_at(@as_of)`: events published on or before @as_of. Act date, publication date, effective date and retrieval time are separate columns. Retrieval time is provenance only and never filters.
@@ -346,7 +345,7 @@ Owner decision of 2026-12-04: the S08 as-of objects go into this dataset's own 0
 - `wds.v_policy_timeline_monthly_excise`: one row per MASE monthly price row. Distinct excise acts are counted by **publication date only**: `acts_published_before_month` (usable as a forecasting feature) and `acts_published_in_month` (same-month description). Effective dates are not used.
 
 **Join partner, MASE monthly prices** (`MASE_MONTHLY_FUEL_PRICES`, 740 rows, 1996-01 to 2026-10, with `excise_eur_l`). MASE weekly has no `excise_eur_l` values (0 of 2,206), so it cannot test the excise link.
-- **The certified Python loader (`load_canonical_sqlserver.py`) was not used.** It needs pyodbc and ODBC Driver 18, which are not installed here and were not to be installed (owner decision, 2026-12-04).
+- **The certified Python loader (`load_canonical_sqlserver.py`) was not used.** It needs pyodbc and ODBC Driver 18, which are not installed here and were not to be installed (scope decision).
 - Instead, `build_mase_monthly_s08_loader.py` generates an S08-only SQL loader, `mase_monthly_s08_loader.sql` (`e7ec6eed…0b6a`). It reads the CSV from Git HEAD, read-only, pinned to blob `0bba4a43…`. The canonical LF bytes have SHA-256 `2ee56b60…14dd`; the CRLF working copy differs. It also checks that the raw snapshot equals the SHA-256 certified in the MASE README:54 and CERTIFICATION.md:14 (`272950f3…ddc0`), and that `validation_report.json` holds the same value.
 - The CSV-to-table mapping follows MASE README:53.
 - Proof: 740 rows loaded and compared field by field; a second pass inserted 0; a 10-row round-trip sample equals the certified CSV.
@@ -378,7 +377,7 @@ Owner decision of 2026-12-04: the S08 as-of objects go into this dataset's own 0
   No wrong date was found. The mismatches come from the screening label and from act-level versus provision-level dates ([PT-012](DISCREPANCIES.md)).
 - **D2.** MASE excise changes in 51 months. 21 of them have a policy-timeline excise act published or entering into force in that month or the month before; from 2005, 16 of 37. The other months are **not explained** by this dataset. Possible causes, **not proven**: decree-set changes not on Normattiva (PT-001); acts whose title names no fuel term, outside the candidate searches (S05 limit); provision windows. MASE's own revisions were not examined.
 
-  **Offline review of the 30 unexplained months (2026-12-04, [review_mase_excise_gaps.py](review_mase_excise_gaps.py) → [processed/s08_mase_excise_gap_review.csv](processed/s08_mase_excise_gap_review.csv), no network, no database):**
+  **Offline review of the 30 unexplained months ([review_mase_excise_gaps.py](review_mase_excise_gaps.py) → [processed/s08_mase_excise_gap_review.csv](processed/s08_mase_excise_gap_review.csv), no network, no database):**
   - **4 explained by a stored act outside the ±1-month window:**
     - 1999-01: DPCM 15 Jan 1999, cited in the stored note of DPR 361/1999;
     - 2000-01 and 2000-03: ministerial decrees of 29 Dec 1999, 23 Feb 2000 and 17 Mar 2000, cited in the stored update notes of DL 383/1999 art. 1, whose rates in lire equal the MASE values;
@@ -393,7 +392,7 @@ Owner decision of 2026-12-04: the S08 as-of objects go into this dataset's own 0
 - PT-011: 57 events have no act URN, so URL-based joins don't apply to them; use `event_code`.
 - PT-012: `event_type` and act-level `effective_date` are not a legal classification or a provision window. Don't use them as a ground-truth rate-change signal without reading the provision.
 
-### S07 and S08 rerun after D7 (2026-12-04)
+### S07 and S08 rerun after D7
 
 The rerun covers the S06 output of 290 events and 421 rates. It was run with `run_sql_validation.sh s07` and then `s08`, each in a fresh disposable SQL Server 2022 (RTM-CU28) container with no published port, removed on exit. The password was read only from `MSSQL_SA_PASSWORD`; both logs contain 0 occurrences of it.
 
@@ -436,11 +435,11 @@ The rerun covers the S06 output of 290 events and 421 rates. It was run with `ru
   - **8 likely missing:** 1996-02, 2008-03, 2008-05, 2011-07, 2011-11, 2012-08, 2014-03, 2015-01.
   - **0 unknown.**
 
-## Certification (S09, 2026-12-04)
+## Certification (S09)
 
 **S09 · Analysis Ready, version `policy-timeline-S09-v1`**, for 191 of 290 events and 287 of 421 rate rows, with the exclusions, restrictions and limits in [CERTIFICATION.md](CERTIFICATION.md).
 
-Regression rerun on 2026-12-04:
+Regression rerun:
 - `acquire_policy_timeline.py verify`: VERIFY PASS on all 9 manifests.
 - `profile` → `validate` (HARD CHECKS: PASS) → `normalize` (ALL ASSERTIONS PASS) → `review_mase_excise_gaps.py`: all 8 `processed/*.csv` byte-identical to the S06/S08 outputs above. `build_loader_policy_timeline.py` and `build_mase_monthly_s08_loader.py` rebuild both loaders byte-identical (`c8dfc7ac…e21f`, `e7ec6eed…0b6a`).
 - `run_sql_validation.sh s07` and `s08`, each in a fresh disposable SQL Server 2022 (RTM-CU28) container. Both exit 0 with ALL CHECKS PASSED; the password does not appear in either log.
@@ -486,11 +485,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `EVENTS_AND_NEWS__POLICY_TIMELINE` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.policy_events` (049, unchanged) + `wds.fuel_excise_rates` ([069](../../database/schema/069_fuel_excise_rates.sql)) — **DDL defined, real SQL verified** in a disposable container (S07/S08, 2026-12-04); **S09 certified** `policy-timeline-S09-v1` for 191 events / 287 rates ([certificate](CERTIFICATION.md)) |
+| SQL destination | `wds.policy_events` (049, unchanged) + `wds.fuel_excise_rates` ([069](../../database/schema/069_fuel_excise_rates.sql)) — **DDL defined, real SQL verified** in a disposable container (S07/S08); **S09 certified** `policy-timeline-S09-v1` for 191 events / 287 rates ([certificate](CERTIFICATION.md)) |
 | Natural record key | source + `event_code` `IT:<codice_redazionale>:<article>.<sub-article>` + date columns |
 | Proposed fields | event ID, legal source, jurisdiction, scope, announcement, enactment, effective date. |
 | Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |
-| Database state | S07/S08 verified in a disposable SQL Server 2022 container only (S09 rerun 2026-12-04); **no persistent deployment**, not in the B03 integrated load; certified rows by `processed/s09_certified_rows.csv`, not by a database column; see [ER inventory](../../database/ER.md) |
+| Database state | S07/S08 verified in a disposable SQL Server 2022 container only (S09 rerun); **no persistent deployment**, not in the B03 integrated load; certified rows by `processed/s09_certified_rows.csv`, not by a database column; see [ER inventory](../../database/ER.md) |
 
 Maintain separate publication, real-world event and legal effective dates; never treat duplicate syndicated reports as independent events.
 

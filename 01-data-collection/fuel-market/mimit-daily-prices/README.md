@@ -1,6 +1,6 @@
 # MIMIT Current Daily — 08:00 Prices & Active Station Registry
 
-**Status: S09 · Analysis Ready for the verified 2026-11-22 single-day source vintage only.** Source data manually downloaded from the MIMIT public endpoints and uploaded unchanged. [S01–S09 certification](CERTIFICATION.md) · [real data SQL Server CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110).
+**Status: S09 · Analysis Ready for the verified single-day source vintage only.** Source data manually downloaded from the MIMIT public endpoints and uploaded unchanged. [S01–S09 certification](CERTIFICATION.md) · [real data SQL Server CI #45141029110](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45141029110).
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Fuel Market](../README.md) → **MIMIT current daily prices**.
 
@@ -9,7 +9,7 @@
 - [MIMIT — Prezzi praticati e anagrafica impianti](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti).
 - [Official daily price CSV](https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv) · [Official current active-station registry CSV](https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv).
 - Both complete original-source files internally state **`Estrazione del 2026-11-22`**, encoded UTF-8 with `|` separators. Distinguish source reference time **08:00** from every row's original `dtComu` last-communication time and from file upload/download time.
-- MIMIT HTTP acquisition was unavailable inside GitHub Actions, so the two original files were **downloaded/uploaded manually by the repository owner**. Their exact hashes and every row have been audited; do not misrepresent this as an independently re-fetched original from the ministerial HTTPS endpoint.
+- MIMIT HTTP acquisition was unavailable inside GitHub Actions, so the two original files were **downloaded/uploaded manually manually**. Their exact hashes and every row have been audited; do not misrepresent this as an independently re-fetched original from the ministerial HTTPS endpoint.
 
 **Source vintage boundary:** one **2026-11-22** original daily snapshot; NOT full 1970–2026 or all 2015–2026 days. The separately archived historical MIMIT quarterly price and registry sources (47 quarter pairs, 94 unchanged Release assets through 2026 Q3) are independently **S09**: [historical prices](../mimit-station-prices/CERTIFICATION.md) and [historical registry](../mimit-station-registry/CERTIFICATION.md). The project's 1970 lower bound applies **only where the provider has actually published observations**. For 2026 Q4, collect daily originals in distinct vintage folders or use the official historical quarterly source once published, without inventing unavailable days.
 
@@ -71,4 +71,4 @@ python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py
 python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py --check
 ```
 
-When new daily originals are collected, store both unmodified CSVs in separate date-based `raw/vintages/YYYY-MM-DD/` folders; record original bytes/hash and capture time, replay QA and independently certify each source vintage before adding SQL facts. **Never overwrite the already certified 2026-11-22 originals**. No missing 2026-10/11 daily records may be reconstructed from this single snapshot.
+When new daily originals are collected, store both unmodified CSVs in separate date-based `raw/vintages/YYYY-MM-DD/` folders; record original bytes/hash and capture time, replay QA and independently certify each source vintage before adding SQL facts. **Never overwrite the already certified originals**. No missing 2026-10/11 daily records may be reconstructed from this single snapshot.

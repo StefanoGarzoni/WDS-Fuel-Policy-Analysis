@@ -1,7 +1,5 @@
-# A07 — Sintesi e merge
+# A07 — Scientific synthesis
 
-**Owner:** Joint review / Stefano · **Priority:** P0 · **Status:** PLANNED.
+[Read the findings](RESULTS.md) · [Method](METHODOLOGY.md) · [Evidence register](../RESULTS.md)
 
-[Research design](../RESEARCH_DESIGN.md) · [Output contract](../OUTPUT_CONTRACT.md) · [Method](METHODOLOGY.md) · [Results](RESULTS.md).
-
-Start only after both workstreams have reviewed results.
+The synthesis links existing estimates across the two research streams. It introduces no new model fits. Download the [claim register](outputs/findings.csv), [literature comparison](outputs/literature_comparison.csv) or [figure index](outputs/figure_index.csv). Paths in the CSV files start at the repository root.

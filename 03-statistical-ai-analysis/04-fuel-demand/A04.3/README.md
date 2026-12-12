@@ -1,8 +1,6 @@
-Status: RUN_PASS (not REVIEWED) - associative [A]; tax and market components not distinguishable from zero or from each other; excise identified from 6 months only; 2026 extension RUN_PASS
-
 # A04.3 - Tasse vs mercato
 
-**Owner:** Colleague - **Priority:** P1.
+Status: RUN_PASS (not REVIEWED) - associative [A]; tax and market components not distinguishable from zero or from each other; excise identified from 6 months only; 2026 extension RUN_PASS
 
 [Research design](../../RESEARCH_DESIGN.md) - [Output contract](../../OUTPUT_CONTRACT.md) - [Method](METHODOLOGY.md) - [Results](RESULTS.md).
 

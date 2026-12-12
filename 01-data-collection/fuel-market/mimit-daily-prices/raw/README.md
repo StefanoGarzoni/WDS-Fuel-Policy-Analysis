@@ -13,7 +13,7 @@ Source download endpoints:
 - https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv
 - https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv
 
-**Actual provenance:** originals manually acquired and uploaded by the repository owner because the ministerial HTTPS downloads timed out from GitHub Actions. The 2026-11-22 original dates, official-source file shape and exact uploaded byte fingerprints were checked by CI, but a second independent HTTPS re-download was unavailable. [Full certification and restrictions](../CERTIFICATION.md).
+**Actual provenance:** originals manually acquired and uploaded because the ministerial HTTPS downloads timed out from GitHub Actions. The 2026-11-22 original dates, official-source file shape and exact uploaded byte fingerprints were checked by CI, but a second independent HTTPS re-download was unavailable. [Full certification and restrictions](../CERTIFICATION.md).
 
 **Do not overwrite the 2026-11-22 originals.** For new daily acquisitions, preserve each separate two-file original pair in a **dated subdirectory** under `raw/vintages/YYYY-MM-DD/` based on the source's first-line `Estrazione del YYYY-MM-DD`, with SHA-256, UTC acquisition timestamp and official direct URLs logged. Re-downloads of the *same* source-extraction date with differing hashes must be quarantined as revisions and never silently replace certified bytes. The historical 2015–2026 quarterly MIMIT originals already exist in GitHub Releases and are managed separately.
 

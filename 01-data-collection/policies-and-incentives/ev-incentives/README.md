@@ -12,7 +12,7 @@
 
 ## Requirements (S01)
 
-**Status: confirmed by the dataset owner on 2026-12-01.** The questions and thresholds below are derived from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md); they are requirements, not claims about acquired data.
+The questions and thresholds below are derived from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md); they are requirements, not claims about acquired data.
 
 ### Research questions
 
@@ -49,7 +49,7 @@ Uptake (reservations, used and remaining budget) belongs to [ecobonus-bookings](
 - A value that is not published or not verified stays null and is documented in [DISCREPANCIES.md](DISCREPANCIES.md). A date in a link title is not an announcement, enactment or effective date.
 - Natural keys are unique, and every legal act in the acquired scope is either represented or listed as excluded with a reason.
 
-## Source assessment (S02, 2026-12-01)
+## Source assessment (S02)
 
 | Source | Use | Authority and coverage seen | Reuse terms seen | Method | Decision |
 | --- | --- | --- | --- | --- | --- |
@@ -59,13 +59,13 @@ Uptake (reservations, used and remaining budget) belongs to [ecobonus-bookings](
 | [Normattiva](https://www.normattiva.it/) | Primary laws | Consolidated texts, declared non-authentic | [Notice](https://www.normattiva.it/staticPage/legal): reuse citing source and non-authentic nature | Article-version pages by HTTP in one session; `robots.txt` allows act pages | Selected for amendment history only |
 | Press releases | Context only | Ministry statements | As MIMIT | HTTP download | Evidence only, never the source of a legal value |
 
-### Gap search for 1970-2006 and 2016-2018 (S02, 2026-12-03)
+### Gap search for 1970-2006 and 2016-2018 (S02)
 
-A bounded, read-only search; nothing was downloaded into `raw/`. All pages were read on 2026-12-03. Decisions per source are in [gap-recovery/README.md](gap-recovery/README.md#d-source-assessment-for-1970-2006-and-2016-2018-s02-2026-12-03).
+A bounded, read-only search; nothing was downloaded into `raw/`. All pages were read. Decisions per source are in [gap-recovery/README.md](gap-recovery/README.md#d-source-assessment-for-1970-2006-and-2016-2018-s02).
 
 | Source | Use | Authority and coverage seen | Reuse terms seen | Method | Decision |
 | --- | --- | --- | --- | --- | --- |
-| [Gazzetta Ufficiale home](https://www.gazzettaufficiale.it/home) | Reuse terms of the Gazette | Official gazette | The home page body reads "La riproduzione dei testi forniti nel formato elettronico è consentita purché venga menzionata la fonte", with the non-authentic, free nature indicated; "l'unico testo definitivo è quello pubblicato sulla Gazzetta Ufficiale a mezzo stampa". No separate legal-notes page is linked in the footer | HTTP read | Terms **seen** (2026-12-03): reproduction allowed with source citation |
+| [Gazzetta Ufficiale home](https://www.gazzettaufficiale.it/home) | Reuse terms of the Gazette | Official gazette | The home page body reads "La riproduzione dei testi forniti nel formato elettronico è consentita purché venga menzionata la fonte", with the non-authentic, free nature indicated; "l'unico testo definitivo è quello pubblicato sulla Gazzetta Ufficiale a mezzo stampa". No separate legal-notes page is linked in the footer | HTTP read | Terms **seen**: reproduction allowed with source citation |
 | DM Ambiente 27 marzo 1998 "Mobilità sostenibile nelle aree urbane", GU n. 179 of 3 August 1998 | Candidate pre-2007 national measure: art. 6 earmarks "9 miliardi di lire per l'acquisto da parte di cittadini di veicoli elettrici su due ruote" and 5 billion lire for the extra cost of electric, natural-gas or LPG fleet vehicles | Read only in a secondary copy ([University of Pavia](https://web.unipv.it/mobilita/950003947decreto_27_marzo)); the Gazette issue is not acquired | As Gazette once acquired | Gazette PDF of GU n. 179/1998 | Candidate; acquisition needs a separate approved S03 step |
 | [Alternative Fuels Observatory, Italy incentives](https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/italy/incentives-legislations) | Context for 2016-2018 | European Commission observatory; the visible timeline starts with the 2019 Ecobonus | Not assessed | HTTP read | Context only: no national purchase grant listed before 2019, which is not proof that none existed |
 | [Commission competition case search](https://competition-cases.ec.europa.eu/search) | State aid decision for c. 79-bis of L 178/2020 (EVI-022) | Official Commission register of State aid cases | Not assessed | Interactive search; the page did not render for the automated reader | Selected as the source of record for EVI-022; search not yet executed |
@@ -73,12 +73,12 @@ A bounded, read-only search; nothing was downloaded into `raw/`. All pages were 
 
 ## Acquisition (S03)
 
-- 2026-11-29: landing page, [first manifest](raw/SNAPSHOT_MANIFEST.csv).
-- 2026-12-01: 72 files, 0 failed requests, [manifest](raw/SNAPSHOT_MANIFEST_20261201T145812Z.csv) with URL, referrer, retrieval time, SHA-256 and size. Script: [acquire_ev_incentives.py](acquire_ev_incentives.py); each run writes a new folder.
-- 2026-12-01, second run: 5 Gazzetta Ufficiale files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T151023Z.csv): Laws 145/2018 and 178/2020, DM 20 marzo 2019, DPCM 4 agosto 2022. Their URLs were found by web search or follow the Gazette ELI pattern; every file comes from the official site.
-- 2026-12-01, third run: 32 files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T152746Z.csv): 17 Gazette issues of amending and conversion acts (about 116 MB) and Normattiva pages with article versions (non-authentic). Identified changes are normalized: see the [amendment inventory](AMENDMENTS_INVENTORY.md).
-- 2026-12-01, fourth run: 7 Normattiva version pages, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T153545Z.csv). This is still not proven to be the full history.
-- 2026-12-01/02, gap-recovery batch: 43 files, 0 failed ([manifest 1](raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv), [manifest 2](raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv)): the 2012-2014 acts of the 2013-2015 scheme, five 2007-2010 acts (assessed), the two Gazette notices that resolve EVI-003 and EVI-017, and 26 Normattiva article versions. See [gap-recovery/](gap-recovery/README.md).
+- landing page, [first manifest](raw/SNAPSHOT_MANIFEST.csv).
+- 72 files, 0 failed requests, [manifest](raw/SNAPSHOT_MANIFEST_20261201T145812Z.csv) with URL, referrer, retrieval time, SHA-256 and size. Script: [acquire_ev_incentives.py](acquire_ev_incentives.py); each run writes a new folder.
+- Second run: 5 Gazzetta Ufficiale files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T151023Z.csv): Laws 145/2018 and 178/2020, DM 20 marzo 2019, DPCM 4 agosto 2022. Their URLs were found by web search or follow the Gazette ELI pattern; every file comes from the official site.
+- Third run: 32 files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T152746Z.csv): 17 Gazette issues of amending and conversion acts (about 116 MB) and Normattiva pages with article versions (non-authentic). Identified changes are normalized: see the [amendment inventory](AMENDMENTS_INVENTORY.md).
+- Fourth run: 7 Normattiva version pages, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T153545Z.csv). This is still not proven to be the full history.
+- Gap-recovery batch: 43 files, 0 failed ([manifest 1](raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv), [manifest 2](raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv)): the 2012-2014 acts of the 2013-2015 scheme, five 2007-2010 acts (assessed), the two Gazette notices that resolve EVI-003 and EVI-017, and 26 Normattiva article versions. See [gap-recovery/](gap-recovery/README.md).
 - The files are local until committed; the [storage contract](../../README.md#large-immutable-source-archives) requires the GitHub repository.
 
 ## What this directory contains
@@ -93,7 +93,7 @@ A bounded, read-only search; nothing was downloaded into `raw/`. All pages were 
 | [normalize_ev_incentives.py](normalize_ev_incentives.py) | Builds `processed/` and the SQL loader from raw files (needs `pdftotext`) |
 | [test_ev_incentives.py](test_ev_incentives.py) | S05/S06 checks; `--report` writes the QA JSON |
 | [run_sql_validation.sh](run_sql_validation.sh) | S07/S08 in a disposable SQL Server container ([log](processed/S07_S08_SQL_RUN.log)) |
-| [gap-recovery/](gap-recovery/README.md) | Additive step 2026-12-02: 2013-2015 scheme (4 events, 18 terms, 9 funding lines), date resolutions, amendment scan, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
+| [gap-recovery/](gap-recovery/README.md) | Additive step: 2013-2015 scheme (4 events, 18 terms, 9 funding lines), date resolutions, amendment scan, [additive certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) |
 | [processed/](processed/) | Program, 28 legal events, 171 grant terms, 110 funding lines and stage reports |
 
 The common source-directory convention uses `raw/` for immutable snapshots, `processed/` for normalized SQL-ready observations and quality reports, and source-specific Python/SQL scripts for reproducible transformations. Only files relevant to this source are stored here.
@@ -119,7 +119,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 - Every table keys on `(source_id, source_snapshot_sha256)` plus a local ID; the natural key is enforced by the tests, not by SQL. Source ID `POLICIES_AND_INCENTIVES__EV_INCENTIVES` ([registry](../../database/source_catalog.csv)).
 - `measure_item` is the letter or article **of the decree that states the funding line**. Funding kinds (ceilings, reallocations, shares, reserved subsets, residuals) must not be summed together.
 - **Filter by `applies_from` and `applies_to` of the view, never by `valid_from` alone** (empty where no start date is proven; `applies_from` then uses the publication date). `valid_to` is the date the act states; `applies_to` also applies a later replacement. Check `quality_flag`. Fund increases, ceilings, splits, reserves and reductions (negative) overlap: do not sum across kinds or acts. For percentage increases (ISEE, taxi/NCC), `vehicle_condition` names the base article.
-- **Database state:** verified only in a disposable SQL Server 2025 container on 2026-12-01; no persistent deployment is claimed.
+- **Database state:** verified only in a disposable SQL Server 2025 container; no persistent deployment is claimed.
 
 ## Integration
 

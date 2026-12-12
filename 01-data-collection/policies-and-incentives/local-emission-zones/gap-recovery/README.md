@@ -1,8 +1,8 @@
-# local-emission-zones post-S09 recovery (P01-P07, 2026-12-03)
+# local-emission-zones post-S09 recovery (P01-P07)
 
 [local-emission-zones](../README.md) · [S09 v1 certificate](../CERTIFICATION.md) · [discrepancies](../DISCREPANCIES.md) · [protocol](../../../POST_S09_RECOVERY.md)
 
-Additive workspace for the post-S09 gates. **Nothing certified in `local-emission-zones-S09-v1` is changed**: the three processed CSVs, the loader, the scripts and `raw/` keep their bytes. This directory is not a dataset of its own. Scope stays "Lombardy regional acts only" (owner decision, 2026-12-03).
+Additive workspace for the post-S09 gates. **Nothing certified in `local-emission-zones-S09-v1` is changed**: the three processed CSVs, the loader, the scripts and `raw/` keep their bytes. This directory is not a dataset of its own. Scope stays "Lombardy regional acts only" (scope decision).
 
 ## P01 — baseline (completed)
 
@@ -25,9 +25,9 @@ Additive workspace for the post-S09 gates. **Nothing certified in `local-emissio
 
 Every open ledger issue has a quantified entry under `gaps` in the r2 baseline.
 
-## P02 — bounded search of the exact gaps (2026-12-03)
+## P02 — bounded search of the exact gaps
 
-Web searches and direct reads on 2026-12-03 (UTC). Downloads in this step went to a scratch folder only, never to `raw/`; the files used later were downloaded again in P04. Search-result summaries were never used as evidence.
+Web searches and direct reads (UTC). Downloads in this step went to a scratch folder only, never to `raw/`; the files used later were downloaded again in P04. Search-result summaries were never used as evidence.
 
 | # | Query or read | Result |
 | --- | --- | --- |
@@ -47,13 +47,13 @@ Web searches and direct reads on 2026-12-03 (UTC). Downloads in this step went t
 | Gap | Finding | Disposition |
 | --- | --- | --- |
 | LEZ-002 (4843 Annex 1) | Gone from the regional host (R2). Available as the copy the Region sent to the municipalities, republished by Comune di Baranzate (R4, R5) | **Acquire** in P04 as an alternate path: the act part must stay text-identical to the official act; rows keep a flag naming the municipal copy |
-| LEZ-003, LEZ-016 (BURL dates) | Not stated in any acquired or found document; BURL search not usable without its credential API (R1) | **Owner handoff**: one manual BURL session for the issues carrying DGR 3606/2020, 1008/2023, 2634/2024, 4843/2025, 6846/2026 |
-| LEZ-015 (before 2020) | Earlier regional acts exist (Q7, secondary); official texts are in the BURL | **Owner handoff** in the same BURL session; nothing loaded; stays unsearched in official sources |
+| LEZ-003, LEZ-016 (BURL dates) | Not stated in any acquired or found document; BURL search not usable without its credential API (R1) | **Manual retrieval**: one manual BURL session for the issues carrying DGR 3606/2020, 1008/2023, 2634/2024, 4843/2025, 6846/2026 |
+| LEZ-015 (before 2020) | Earlier regional acts exist (Q7, secondary); official texts are in the BURL | **Manual retrieval** in the same BURL session; nothing loaded; stays unsearched in official sources |
 | LEZ-006 (exclusion changes) | Resolvable by text comparison once 4843 Annex 1 is acquired | **Resolve** in P05 |
 | LEZ-001 | Out of the owner-accepted scope | **Excluded by scope** |
 | LEZ-004, LEZ-007, LEZ-009, LEZ-010, LEZ-012 | Source content; nothing new found | Unchanged |
 | LEZ-005, LEZ-011 | Earlier list vintages and road geometry: not searched further (see P03) | Deferred |
-| LEZ-013 | Unchanged; note for the owner: art. 5 of Italian law 633/1941 excludes "testi degli atti ufficiali dello Stato e delle amministrazioni pubbliche" from copyright. This is a pointer for the owner's review, not a legal conclusion | Owner review |
+| LEZ-013 | Unchanged; note for the owner: art. 5 of Italian law 633/1941 excludes "testi degli atti ufficiali dello Stato e delle amministrazioni pubbliche" from copyright. This is a pointer for the owner's review, not a legal conclusion | Manual review |
 | LEZ-014 | Repository rule | Fix at P07 |
 
 ## P03 — complementary review
@@ -63,15 +63,15 @@ Web searches and direct reads on 2026-12-03 (UTC). Downloads in this step went t
 | DGR 4843 Annex 1 (municipal copy) | The 2025 regime (RQ1, RQ2); its own Euro 5 calendar and hours; attribution of exclusion changes (LEZ-006) | **Include** |
 | Regional cover letter to Fascia 1 municipalities (2025) | Authenticity chain of the copy; names the five Fascia 2 municipalities over 30,000 | **Include** as evidence only; no rows |
 | Official FAQ "aggiornamento 28 luglio 2025" | Independent official cross-check of the 4843 Euro 5 calendar; FAQ are never a value source (S04 rule) | **Include** as cross-check only |
-| BURL issues (5 acts) and pre-2020 regional acts | RQ4 publication dates; RQ1 history | **Defer: owner handoff** (credential-gated search application) |
+| BURL issues (5 acts) and pre-2020 regional acts | RQ4 publication dates; RQ1 history | **Defer: manual retrieval** (credential-gated search application) |
 | Allegato 2 of DGR 6846 (agreement with Comune di Milano, LEZ-007) | Milan alternative scheme | **Exclude**: municipal scope, not offered on the regional page |
-| Milan Area B / Area C, other regions | — | **Exclude** (owner scope decision) |
+| Milan Area B / Area C, other regions | — | **Exclude** (scope decision) |
 | Temporary smog-episode measures | Event-driven, not permanent rules | **Exclude** (S02 selected scope) |
 | Earlier zone-list vintages, DGR 2578/14 list, ISTAT population for the over-30,000 filter | Zone history; filter | **Defer**: the five municipalities over 30,000 are named in official text; list history needs BURL/older pages |
 | Copies of DGR 1008 and other acts on municipal sites | Redundant with official raw files | **Exclude** |
 | Press, associations, forums | Not authoritative | **Exclude** |
 
-## P04 — acquisition (2026-12-03)
+## P04 — acquisition
 
 One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py): snapshot `gap-recovery/raw/20261203T161508Z/`, manifest [SNAPSHOT_MANIFEST_20261203T161508Z.csv](raw/SNAPSHOT_MANIFEST_20261203T161508Z.csv) with URL, final URL, how found, UTC retrieval time, HTTP status, SHA-256, size, content type and `Last-Modified`. 4 files stored, 1 URL recorded and not stored:
 
@@ -83,11 +83,11 @@ One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py): snapshot `gap
 | G04 | `04_baranzate_robots.txt` | 404 | `a5204c38ae77` | 146 | No robots file on the municipal host (access evidence) |
 | — | official Annex 1 URL (LEZ-002) | 200 after redirect | — | — | Final URL `https://www.regione.lombardia.it/404`: recorded as failed, not stored |
 
-The snapshot is in `gap-recovery/raw/`, not `../raw/`, because the certified v1 test asserts exactly 47 files under `raw/*/*` and the v1 normalizer reads every `raw/SNAPSHOT_MANIFEST_*.csv`; placing it there would break the certified regression. No existing raw file was touched. No access restriction was bypassed. Reuse: the municipal files are regional acts and letters (LEZ-013 applies; owner review before redistribution).
+The snapshot is in `gap-recovery/raw/`, not `../raw/`, because the certified v1 test asserts exactly 47 files under `raw/*/*` and the v1 normalizer reads every `raw/SNAPSHOT_MANIFEST_*.csv`; placing it there would break the certified regression. No existing raw file was touched. No access restriction was bypassed. Reuse: the municipal files are regional acts and letters (LEZ-013 applies; manual review before redistribution).
 
-**Owner handoff (not executed, open):** one manual BURL session (the search application needs its own credential API) to save the BURL issues that publish DGR 3606/2020, 1008/2023, 2634/2024, 4843/2025 and 6846/2026, and the official texts of the earlier regional limitation acts (at least DGR 7635/2008, 9958/2009, 2578/2014, 2055/2019, 4173/2020 as cited). Save the files untouched in a new folder with their URLs and retrieval time.
+**Manual retrieval (not executed, open):** one manual BURL session (the search application needs its own credential API) to save the BURL issues that publish DGR 3606/2020, 1008/2023, 2634/2024, 4843/2025 and 6846/2026, and the official texts of the earlier regional limitation acts (at least DGR 7635/2008, 9958/2009, 2578/2014, 2055/2019, 4173/2020 as cited). Save the files untouched in a new folder with their URLs and retrieval time.
 
-## P05 — additive normalization (2026-12-03)
+## P05 — additive normalization
 
 `python -B gap-recovery/build_gap_recovery.py` (from the dataset folder; needs `pdftotext`, no network, no SQL) reuses the certified v1 parser **in memory** (its functions, codes and checks; no v1 file is changed) and writes deterministically:
 
@@ -108,7 +108,7 @@ The snapshot is in `gap-recovery/raw/`, not `../raw/`, because the certified v1 
 
 **Normalization (S06).** Same rules as v1 ([S06 notes](../processed/S06_NORMALIZATION_NOTES.md)): original labels, area wording and condition texts kept in Italian; one row per fuel; codes derived next to the printed text; unknown values NULL. Do not count rows across acts: all 16 base rules restate 2634.
 
-## P06 — cumulative SQL gate (2026-12-03)
+## P06 — cumulative SQL gate
 
 [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) in a disposable SQL Server 2022 container (RTM-CU28, 16.0.4325.4; random password in the container environment only; no published port; removed on exit). Exit 0, [log](processed/P06_SQL_RUN.log):
 
@@ -123,8 +123,8 @@ The snapshot is in `gap-recovery/raw/`, not `../raw/`, because the certified v1 
 
 No new DDL was needed; migration 073 stays unused.
 
-## P07 — review and additive certification (2026-12-03)
+## P07 — review and additive certification
 
-[CERTIFICATION_GAP_RECOVERY.md](CERTIFICATION_GAP_RECOVERY.md), version `local-emission-zones-GR1`: 3 rows certified, 16 rules and 6 condition sections loaded and not certified. Publication fix for LEZ-014: the dataset `.gitignore` re-includes both SQL logs and `.gitattributes` keeps their bytes. The v1 certificate received one dated note line only. Ledger: LEZ-002 partly resolved, LEZ-006 resolved, LEZ-014 fixed locally, LEZ-017 new; LEZ-003, LEZ-015 and LEZ-016 wait for the owner's BURL session (P04 handoff). **Dataset post-S09 reviewed** with the source limits stated in the certificate. Not committed or pushed (owner gate).
+[CERTIFICATION_GAP_RECOVERY.md](CERTIFICATION_GAP_RECOVERY.md), version `local-emission-zones-GR1`: 3 rows certified, 16 rules and 6 condition sections loaded and not certified. Publication fix for LEZ-014: the dataset `.gitignore` re-includes both SQL logs and `.gitattributes` keeps their bytes. The v1 certificate received one dated note line only. Ledger: LEZ-002 partly resolved, LEZ-006 resolved, LEZ-014 fixed locally, LEZ-017 new; LEZ-003, LEZ-015 and LEZ-016 wait for manual BURL access (P04 handoff). **Dataset post-S09 reviewed** with the source limits stated in the certificate.
 
 Known limit of [build_p01_baseline.py](build_p01_baseline.py): it describes the state at HEAD `47b0372`; re-run after the P07 edit of the tracked `.gitattributes`, its self-check "non-doc file differs from HEAD" fails by design until that edit is committed.

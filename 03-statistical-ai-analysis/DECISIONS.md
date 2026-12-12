@@ -46,3 +46,4 @@
 | P3-D42 | Supply original source vintage and matched-sample incremental models; convex donor sensitivity | No stock/import aggregation, no untreated donor assumption or fiscal causal claim. |
 | P3-D43 | Check cluster sensitivity to COVID exclusion and equal block weighting | Avoid overstating regimes driven by one unusual year or duplicated feature families. |
 | P3-D44 | Accept all four advanced discovery scoped results, including null stable-link gate | Keep 2026 preliminary demand flag, no causal or forecast claims; preserve donor sensitivity and stock endogeneity limits. |
+| P3-D45 | Integrate demand, mobility and market evidence in [A07](07-scientific-synthesis/RESULTS.md) at the source review level. | Execution checks establish file integrity only. Keep the partial Ecobonus design, missing regional sample and uneven 2026 coverage explicit. |

@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready (2026-11-29), selected quantitative scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json). [Acquisition](ACQUISITION_REVIEW.md) · [Profile](PROFILE_REVIEW.md) · [Normalization](NORMALIZATION_REVIEW.md) · [Gaps](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
+**S09 · Analysis Ready, selected quantitative scope.** [Certificate](CERTIFICATION.md) · [SQL evidence](processed/sql_integration_evidence.json). [Acquisition](ACQUISITION_REVIEW.md) · [Profile](PROFILE_REVIEW.md) · [Normalization](NORMALIZATION_REVIEW.md) · [Gaps](gap-recovery/README.md) · [Discrepancies](DISCREPANCIES.md).
 
 ## Scope and outputs
 
@@ -33,10 +33,6 @@ From this directory, install [requirements-replay.txt](requirements-replay.txt) 
 
 For SQL preflight/load, extract the byte-exact EAFO Italian AFIR CSV from the separately certified `WDS_EAFO_RECOVERY_20261127_140923.zip`, member `objects/c0/c088074432fb917063e5751dd4e758cf7d0ed12e463742a7e6ab9bfe2b44632e`, to `<new-data-directory>/eafo_italy_recharging_points_afir.csv`. The runner validates this hash and the canonical Ember raw CSV. Run `python run_motus_sql_local.py --data <new-data-directory> --archives <R1.zip> <R2.zip> --schema ../../database/schema --ember ../ev-registrations/raw/monthly_ev_sales.csv --evidence <new-proof.json>`. Add `--preflight-only` to skip SQL. Use an isolated Linux Docker SQL Server instance; no persistent deployment. Preserve both original ZIPs and the small handoff in durable project storage. [Independent review](processed/s09_review.json).
 
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 15/15 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
-
-**Post-S09 recovery:** [P01–P04 checkpoint](gap-recovery/POST_S09_REVIEW_20261201.md). Certified national quarterly counts complete over 2020-09–2026-09; territorial/activation recovery targeted in one 23-source batch (20 already archived, three public leads). No change to S09 or schema before actual review and SQL.
-
-**Post-S09 P05 candidate:** [selected recovery and final SQL handoff](gap-recovery/POST_S09_CANDIDATE_20261201.md). 192 new positions, 49 sections, three new snapshots; real SQL and original archive publication passed. See current certificate below.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 15/15 additional pinned entries verified from a fresh GitHub clone or Release download. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 
 **Current certified scope:** [post-S09 additive certificate](gap-recovery/CERTIFICATION_POST_S09.md), 1,849 positions / 329 snapshots / 241 sections. Original baseline preserved. No more marginal recovery before integrated category build.

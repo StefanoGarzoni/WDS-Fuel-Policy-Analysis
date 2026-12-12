@@ -10,7 +10,7 @@
 
 ## Requirements (S01)
 
-**Status: drafted 2026-12-01 by an AI agent; scope decisions confirmed by the user.** The user confirmed that Directive 2014/94/EU and national implementation are in scope. The remaining text has not been reviewed by the dataset owner. These are requirements derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories), not claims about what the sources publish. Source coverage is unverified until assessment (S02).
+**Preliminary source assessment.** Directive 2014/94/EU and national implementation are in scope. The remaining assessment is preliminary. These are requirements derived from the [project research focus](../../../README.md#research-focus), the [Phase 01 contract](../../README.md) and the [category analysis convention](../README.md#relationship-to-other-categories), not claims about what the sources publish. Source coverage is unverified until assessment (S02).
 
 ### Research questions
 
@@ -23,8 +23,8 @@ They refine the project question "How do fiscal and EV policies relate to prices
 
 ### Scope decisions
 
-- **In scope:** Regulation (EU) 2023/1804 (AFIR); its predecessor Directive 2014/94/EU, to keep the full available legal history (decided by the user); national implementation measures, with Italy required and other member states only where an official source is assessed at S02.
-- **Decided at S02 (2026-12-01):** no member state other than Italy is acquired; no official source for another member state was assessed. Italy is covered through Normattiva (see [Source assessment](#source-assessment-s02-2026-12-01)). The delegated and implementing acts under AFIR and the Directive found through Publications Office relations are in the EU inventory; technical-standard acts are catalogued as events only (S04 decides which carry extractable obligations).
+- **In scope:** Regulation (EU) 2023/1804 (AFIR); its predecessor Directive 2014/94/EU, to keep the full available legal history; national implementation measures, with Italy required and other member states only where an official source is assessed at S02.
+- **Decided at S02:** no member state other than Italy is acquired; no official source for another member state was assessed. Italy is covered through Normattiva (see [Source assessment](#source-assessment-s02)). The delegated and implementing acts under AFIR and the Directive found through Publications Office relations are in the EU inventory; technical-standard acts are catalogued as events only (S04 decides which carry extractable obligations).
 
 ### Variables
 
@@ -39,7 +39,7 @@ They refine the project question "How do fiscal and EV policies relate to prices
 ### Geography, period and grain
 
 - **Geography:** EU level plus member-state implementation, with Italy required.
-- **Period:** from 1970-01-01 through the latest published official observation at each acquisition, only where the sources actually cover it. No rows are fabricated before the first act; the legal history starts with the earliest acquired act. The 2019-2025 scientific comparison does not limit acquisition, QA or SQL. The AFIR application date of 2024-04-13 was verified against Article 26 of the acquired text (see [Source assessment](#source-assessment-s02-2026-12-01)); entry into force (2023-10-12) is a separate date.
+- **Period:** from 1970-01-01 through the latest published official observation at each acquisition, only where the sources actually cover it. No rows are fabricated before the first act; the legal history starts with the earliest acquired act. The 2019-2025 scientific comparison does not limit acquisition, QA or SQL. The AFIR application date of 2024-04-13 was verified against Article 26 of the acquired text (see [Source assessment](#source-assessment-s02)); entry into force (2023-10-12) is a separate date.
 - **Target grain (provisional until S04):** one row per source, act, provision, territory, scope and deadline. The mapping to `wds.policy_events` has a known gap: that table has no columns for target value, unit or scope. Resolved at S04 (possibly with a companion obligations table).
 - **Versions:** a later amendment is a new dated row, not an overwrite. Original wording and units are kept.
 
@@ -50,9 +50,9 @@ They refine the project question "How do fiscal and EV policies relate to prices
 - A date or value that is not stated or not verified stays null; gaps and anomalies are documented in [DISCREPANCIES.md](DISCREPANCIES.md). Entry into force is not inferred from publication.
 - Natural keys are unique, and every obligation in the acquired scope is either represented or listed as excluded with a reason.
 
-## Source assessment (S02, 2026-12-01)
+## Source assessment (S02)
 
-**Status: drafted by an AI agent from two assessments, not reviewed by the dataset owner.** Full notes: [EU](S02_EU_SOURCE_ASSESSMENT.md) and [Italy](S02_IT_SOURCE_ASSESSMENT.md). Completeness of legal coverage is **not claimed** for either scope.
+**Preliminary source assessment.** Full notes: [EU](S02_EU_SOURCE_ASSESSMENT.md) and [Italy](S02_IT_SOURCE_ASSESSMENT.md). Completeness of legal coverage is **not claimed** for either scope.
 
 | Scope | Selected source | Authority and reuse | Method | Decision |
 | --- | --- | --- | --- | --- |
@@ -65,17 +65,17 @@ They refine the project question "How do fiscal and EV policies relate to prices
 
 **Verified from the acquired texts:** AFIR enters into force on 2023-10-12 and applies from 2024-04-13 (Art. 26); Directive 2014/94/EU was signed on 2014-10-22, entered into force on 2014-11-17 and is repealed with effect from 2024-04-13 (AFIR Art. 25(1)). The earliest act in the acquired scope is Directive 2014/94/EU at EU level and Decree-Law 83/2012 (Gazzetta 2012-06-26) at national level; nothing earlier was assessed and no earlier row is fabricated.
 
-**Blocks and unproven items:** two EU consolidated versions (02023R1804-20230922, 02014L0094-20141117) return HTTP 404, and a retry on 2026-12-01 as a new snapshot returned 404 again ([AFIR-003](DISCREPANCIES.md)); Gazzetta Ufficiale not acquired; PNIRE DPCM texts of 2014 and 2016 not acquired ([AFIR-IT-002](DISCREPANCIES.md)); no Italian act implementing Regulation (EU) 2023/1804 was found, which is **not proven** ([AFIR-IT-003](DISCREPANCIES.md)).
+**Blocks and unproven items:** two EU consolidated versions (02023R1804-20230922, 02014L0094-20141117) return HTTP 404, and a retry as a new snapshot returned 404 again ([AFIR-003](DISCREPANCIES.md)); Gazzetta Ufficiale not acquired; PNIRE DPCM texts of 2014 and 2016 not acquired ([AFIR-IT-002](DISCREPANCIES.md)); no Italian act implementing Regulation (EU) 2023/1804 was found, which is **not proven** ([AFIR-IT-003](DISCREPANCIES.md)).
 
-**Coverage follow-up (S02, 2026-12-03; not reviewed by the owner).** Assessment only, nothing added to `raw/`; details, URLs and retrieval times in the [EU](S02_EU_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03) and [Italy](S02_IT_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03) notes.
+**Coverage follow-up (S02; preliminary).** Assessment only, nothing added to `raw/`; details, URLs and retrieval times in the [EU](S02_EU_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03) and [Italy](S02_IT_SOURCE_ASSESSMENT.md#coverage-follow-up-s02-2026-12-03) notes.
 
 - **Enumeration routes selected:** Cellar SPARQL relations for EU acts; the Normattiva Open Data API (`dati.normattiva.it`, CC BY 4.0 from 2026-01-01, synchronous endpoints only) for Italy. EUR-Lex web service not assessed (HTTP 202, empty body).
 - **EU candidates for S03:** the AFIR corrigendum `32023R1804R(01)` and 11 legal acts that cite AFIR; no new amending act or consolidated version after 2026-01-08.
 - **Italian candidates for S03:** articles mentioning "2023/1804" in D.Lgs. 5/2026, D.Lgs. 199/2021 (current text) and D.Lgs. 187/2025 (preamble), screened for charging obligations; D.Lgs. 10/2026 and 81/2025 (tax) to be excluded unless they state one. The absence of an implementing act is still unproven.
 - **D.Lgs. 257/2016:** Normattiva still shows its last update as 11/12/2021, so no later version is to be acquired. S03 confirms this with the update search.
-- **Gazzetta Ufficiale:** the legal notice was rejected again on 2026-12-03 ("Request Rejected"); the source stays blocked and no bypass was tried. The open-data host also rejected a `robots.txt` request, so S03 must stop at the first rejection.
+- **Gazzetta Ufficiale:** the legal notice was rejected again ("Request Rejected"); the source stays blocked and no bypass was tried. The open-data host also rejected a `robots.txt` request, so S03 must stop at the first rejection.
 
-## Acquisition (S03, 2026-12-01)
+## Acquisition (S03)
 
 Immutable snapshots under `raw/`, each with a manifest (`snapshot_file, source_url, kind, linked_from, retrieved_at_utc, sha256, bytes, content_type, status`). Retrieval time is taken immediately before each request.
 
@@ -130,8 +130,8 @@ The source has a distinct identifier even when its observations join other sourc
 
 EU public charging deployment obligations and national implementation. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
-## Status (2026-12-01)
+## Status
 
 **S09 for the defined scope only** ([CERTIFICATION.md](CERTIFICATION.md)): 17 legal events and 87 obligation rows from the EU texts as adopted and acquired non-authentic Normattiva versions. No independent human review; the owner did not review the S01 text. Open: AFIR-003, AFIR-005, AFIR-006, AFIR-IT-001 to AFIR-IT-004 and AFIR-IT-006 in [DISCREPANCIES.md](DISCREPANCIES.md).
 
-**Post-S09 (2026-12-03): P01-P07 reviewed, additive S09 `afir-charging-mandates-GR1`** ([certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md)): companion source `POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY` adds 1 event and 4 obligation rows from TEN-T Regulation (EU) 2024/1679 (HDV recharging at freight terminals, bus recharging at urban-node hubs, both by 2030-12-31; redefinition of AFIR network references). Real SQL in a disposable SQL Server 2022 container. AFIR-006 is resolved as a condition of use, not in SQL; AFIR-008 is resolved; AFIR-007 is resolved locally. Still open: AFIR-003, -005, -IT-001 to -IT-004, -IT-006, -009 (owner decisions), -010. Filter by `source_id`.
+**Post-S09: P01-P07 reviewed, additive S09 `afir-charging-mandates-GR1`** ([certificate](gap-recovery/CERTIFICATION_GAP_RECOVERY.md)): companion source `POLICIES_AND_INCENTIVES__AFIR_CHARGING_MANDATES_GAP_RECOVERY` adds 1 event and 4 obligation rows from TEN-T Regulation (EU) 2024/1679 (HDV recharging at freight terminals, bus recharging at urban-node hubs, both by 2030-12-31; redefinition of AFIR network references). Real SQL in a disposable SQL Server 2022 container. AFIR-006 is resolved as a condition of use, not in SQL; AFIR-008 is resolved; AFIR-007 is resolved locally. Still open: AFIR-003, -005, -IT-001 to -IT-004, -IT-006, -009 (scope decisions), -010. Filter by `source_id`.

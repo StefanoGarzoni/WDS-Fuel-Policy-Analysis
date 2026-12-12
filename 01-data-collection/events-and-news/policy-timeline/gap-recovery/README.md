@@ -1,14 +1,14 @@
-# policy-timeline post-S09 recovery (P01-P05, 2026-12-05)
+# policy-timeline post-S09 recovery (P01-P05)
 
 [Dataset](../README.md) · [S09 certificate](../CERTIFICATION.md) · [Discrepancies](../DISCREPANCIES.md) · [Protocol](../../../POST_S09_RECOVERY.md) · [Category recovery](../../gap-recovery/README.md)
 
 Additive workspace for the post-S09 gates. Nothing certified in `policy-timeline-S09-v1` is changed; `raw/` is not read or written. This folder is not a dataset of its own.
 
-## P01 — baseline and audit (completed 2026-12-05)
+## P01 — baseline and audit (completed)
 
 Produced by [../../gap-recovery/p01_audit.py](../../gap-recovery/p01_audit.py) (offline, deterministic, `selftest` PASS): [post_s09_audit.json](post_s09_audit.json) and [post_s09_targets.json](post_s09_targets.json).
 
-**Baseline.** All 36 fingerprints of the certificate equal the working tree and the Git blobs of commit `4c08645a`. Regression on 2026-12-05: `acquire_policy_timeline.py verify` **VERIFY PASS** (9 manifests); `certify_policy_timeline.py` rewrote `s09_certified_rows.csv` byte-identical (`2e1f92e5…9827`).
+**Baseline.** All 36 fingerprints of the certificate equal the working tree and the Git blobs of commit `4c08645a`. Regression: `acquire_policy_timeline.py verify` **VERIFY PASS** (9 manifests); `certify_policy_timeline.py` rewrote `s09_certified_rows.csv` byte-identical (`2e1f92e5…9827`).
 
 | Table | Loaded | Certified |
 | --- | ---: | ---: |
@@ -27,13 +27,13 @@ Produced by [../../gap-recovery/p01_audit.py](../../gap-recovery/p01_audit.py) (
 | PT-G4 | 2022 extension decrees, DL 74/2012 ADM measure, Allegato I D.Lgs. 504/1995, MIMIT decree 31 March 2023 | not asserted | known source limit (D6, PT-001, PT-002) | — |
 | PT-G5 | Ministerial-decree events with the portal home as URL | 57 (40 certified) | P05 derived (URN from stored JSON) | no |
 | PT-G6 | Abrogation placeholders | 17 acts | known source limit (PT-008) | — |
-| PT-G7 | Acts after the last snapshot (2026-12-04) | to be measured | P02 search (refresh, bundled with PT-G1/G3) | no |
+| PT-G7 | Acts after the last snapshot | to be measured | P02 search (refresh, bundled with PT-G1/G3) | no |
 | PT-G8 | 1970-01-01 to the first in-scope act (1971-05-12) | 0 found | no gap evidence | — |
 | PT-G9 | Excise changes before 1996 without an independent series | 25 years | P03 review (Category 1, read only) | no |
 
 **Proposed P02/P03 (P01 text):** one automated Normattiva run (PT-G1, PT-G3 probe, PT-G7 refresh; stop at the first refusal; D6/D7 unchanged) and the PT-G9 repository check. No owner download is needed. Results below.
 
-## P02-P05 — results (2026-12-05, owner-approved plan, no owner input needed)
+## P02-P05 — results
 
 Nothing certified changed: new snapshots are in `gap-recovery/raw/`, which the v1 scripts never read (the v1 acquire module is imported with its `RAW` pointed here). No SQL was run; no migration was added. Normattiva only (D6/D7 unchanged: no Gazzetta Ufficiale, no ADM); user agent `research-data-collector`, 1 s spacing, no refusal met.
 
@@ -76,7 +76,7 @@ The 37 events that fail PT-017 are kept, as in v1, so that P07 can list them; on
 
 **Not changed:** v1 `processed/`, `raw/`, `corrections.json`; no correction is applied (the original versions are additional texts, not corrections of the v1 rows).
 
-## P06-P07 — SQL gate and post-S09 certificate (2026-12-05)
+## P06-P07 — SQL gate and post-S09 certificate
 
 **P06** — [build_loader_post_s09.py](build_loader_post_s09.py) (`selftest` PASS; reuses the v1 S07 builder with the companion source ID) writes [load_post_s09_sqlserver.sql](load_post_s09_sqlserver.sql); checks in [validate_post_s09.sql](validate_post_s09.sql); runner [../../gap-recovery/run_p06_sql.sh](../../gap-recovery/run_p06_sql.sh) `policy-timeline`. Result in [P06_SQL_RUN.log](P06_SQL_RUN.log): **ALL CHECKS PASSED** (SQL Server 2022 RTM-CU28, 77 migrations; companion rows 144 snapshots / 94 events / 144 rates, second pass 0; 16/16 checks; exact readback; MASE join 740 rows by publication date; 6 negative checks; Category 2 and every other source unchanged).
 

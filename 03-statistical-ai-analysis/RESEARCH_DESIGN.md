@@ -31,21 +31,21 @@
 | [A05.6](05-ev-adoption/A05.6/) | P1 | Territorio EV | ACI, Motus-E, reddito | Copertura regionale e associazioni | ST011, ST044, ST048 |
 | [A06.1](06-machine-learning/colleague/A06.1/) | P0 | Benchmark domanda/EV | A04/A05 | Split temporali, baseline, alberi | ST040 (protocollo) |
 | [A06.2](06-machine-learning/colleague/A06.2/) | P0 | Interpretabilità domanda/EV | A06.1 | Ablation e importanza fuori campione | ST040 (estensione) |
-| [A07](07-scientific-synthesis/) | P0 | Sintesi e merge | Tutti gli output accettati | Confronto letteratura, limiti, figure e claim | Tutti gli studi pertinenti |
+| [A07](07-scientific-synthesis/) | P0 | Sintesi dei risultati | Tutti gli output accettati | Confronto letteratura, limiti, figure e claim | Tutti gli studi pertinenti |
 
 **Limits:** station-level designs (ST023/ST005/ST043), foreign station controls and proprietary quotes are not available in Analytical. No exact replication claim. No GDELT. Same-period explanation is not a forecast. See per-analysis methods for exclusions and actual sample.
 
-**Ownership:** A01–A03 and A06.3–4 Stefano; A04–A05 and A06.1–2 colleague; A00 in separate common folders; A07 joint. All methods are planned, subject to actual coverage and diagnostics.
+See the [results register](RESULTS.md) for the coverage and review status of each analysis.
 
-**2026 scope clarification (2026-12-11):** [EXTENSION_2026.md](EXTENSION_2026.md). 2019–2025 remains reference; 2026 mandatory where certified comparable observations exist, with matched YTD and extended model windows. No partial annual comparison.
+**2026 scope clarification:** [EXTENSION_2026.md](EXTENSION_2026.md). 2019–2025 remains reference; 2026 mandatory where certified comparable observations exist, with matched YTD and extended model windows. No partial annual comparison.
 
-P3-S02B operational method: matched 2026 YTD coverage and calendar-aware dynamic robustness are implemented in [EXTENSION_2026.md](EXTENSION_2026.md). Results pending runtime and scientific acceptance.
+P3-S02B operational method: matched 2026 YTD coverage and calendar-aware dynamic robustness are implemented in [EXTENSION_2026.md](EXTENSION_2026.md).
 
 2026 coverage refinement: matched national month-day sensitivity (271 days), observed-month territorial/service estimates and 36 common complete brand ISO weeks. See extension scope and decisions P3-D22–24.
 
-P3-S03 baseline implementation uses certified Italian effective dates, literature-sourced comparison boundaries, descriptive daily/weekly contrasts and monthly sanctions/OPEC associations. See A03.1–3 individual methodology files. Stronger causal identification and daily OPEC event windows require additional evidence; results pending.
+P3-S03 baseline implementation uses certified Italian effective dates, literature-sourced comparison boundaries, descriptive daily/weekly contrasts and monthly sanctions/OPEC associations. See A03.1–3 individual methodology files. Stronger causal identification and daily OPEC event windows require additional evidence.
 
-P3-S04: ten market-price series, identical samples and chronological validation, six model families, test 2025–available 2026. A06.4 exact finite-background grouped Shapley, ablation and permutation sensitivity. Explanatory prediction, not operational forecast. See A06.3/A06.4 methods. Results pending.
+P3-S04: ten market-price series, identical samples and chronological validation, six model families, test 2025–available 2026. A06.4 exact finite-background grouped Shapley, ablation and permutation sensitivity. Explanatory prediction, not operational forecast. See A06.3/A06.4 methods.
 
 P3-S05 targeted closure: A02.4 refined quotation incremental association and native margins; A03.1/2 sensitivity; A03.3 nonoverlapping OPEC quote windows; A03.4 rule-label NLP and separate independent review sample. No new data acquisition or causal claim. See local methods.
 

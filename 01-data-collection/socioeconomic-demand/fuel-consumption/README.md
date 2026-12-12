@@ -48,7 +48,7 @@
 | [r8_delta_qa.json](r8_delta_qa.json) | Exact delta/script/export pins and expected combined census |
 | [build_istat_comparison.py](build_istat_comparison.py) | Original Istat companion package and exact replay |
 | [load_mase_r9.py](load_mase_r9.py) | Scoped typed SQL loader, exact readback and repeat-zero |
-| [run_mase_r9_gate.py](run_mase_r9_gate.py) | Single publication/replay/SQL owner gate |
+| [run_mase_r9_gate.py](run_mase_r9_gate.py) | Single publication/replay/SQL verification |
 | [test_mase_r9.py](test_mase_r9.py) | Offline contract tests |
 | [R9_SQL_GATE_20261204.md](R9_SQL_GATE_20261204.md) | Historical source dispositions and selected gate |
 | [r9_gate_qa.json](r9_gate_qa.json) | R9 archive/code pins and verified SQL census |
@@ -70,7 +70,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `SOCIOECONOMIC_DEMAND__FUEL_CONSUMPTION` + `_ISTAT_ENV` and `_ISTAT_HISTORY` companion suffixes ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.fuel_demand`, `wds.fuel_demand_evidence`, `wds.fuel_demand_decisions`, `wds.fuel_demand_core_map` — [069](../../database/schema/069_fuel_demand.sql) |
+| SQL destination | `wds.fuel_demand`, `wds.fuel_demand_evidence`, `wds.fuel_demand_decisions`, `wds.fuel_demand_core_map` — [078](../../database/schema/078_fuel_demand.sql) |
 | Natural record key | source, native family, interval/grain, geography, product/channel, unit; value/state versions and separate physical evidence |
 | Proposed fields | month, fuel product, delivered/consumed volume or mass, unit and revisions. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
@@ -82,5 +82,4 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 
 Motor-fuel deliveries/consumption as intermediate variable from EV adoption. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
-
-**2026-12-08:** original [S09](CERTIFICATION.md) preserved; numbered migration 078 verified as part of 81-migration gate. [Shared Cat4 scope certification](../CAT4_S09_CERTIFICATION_20261208.md) and global M2 audit; no new additive MASE facts.
+**Certification:** Original [S09](CERTIFICATION.md) preserved; numbered migration 078 verified as part of 81-migration gate. [Shared Cat4 scope certification](../CAT4_S09_CERTIFICATION_20261208.md) and global M2 audit; no new additive MASE facts.

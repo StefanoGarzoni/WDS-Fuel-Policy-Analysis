@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Category 1](../README.md)
 
-**S09 · Analysis Ready (2026-11-26): 5,809 original source cells.** [Certificate](CERTIFICATION.md) · [Discrepancies](DISCREPANCIES.md). Source ID: `FUEL_MARKET__RETAIL_MARGINS`.
+**S09 · Analysis Ready: 5,809 original source cells.** [Certificate](CERTIFICATION.md) · [Discrepancies](DISCREPANCIES.md). Source ID: `FUEL_MARKET__RETAIL_MARGINS`.
 
 ## Source and purpose
 
@@ -41,7 +41,7 @@ Early quarterly glossary reverses subtraction wording: preserve positive printed
 
 Load base and recovery once each. The recovery workspace's intermediate exports are evidence/runner inputs, not additional facts. Unified series view returns NULL agreed value for conflicting comparable observations.
 
-## Normalization review — 2026-11-25
+## Normalization review
 
 Base original scope: [source audit](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md), [original manifest](../refined-wholesale/processed/source_manifest.json), [QA](../refined-wholesale/processed/extraction_qa.json), [base SQL proof](../refined-wholesale/processed/sql_integration_evidence.json). Printed source cells only; unlabeled or ambiguous chart points are excluded, not estimated.
 
@@ -49,7 +49,7 @@ Base original scope: [source audit](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20
 
 [Base extractor](../refined-wholesale/extract_cif.py) · [tests](../refined-wholesale/test_cif_pipeline.py) · [recovery extraction, routing and QA](../gap-recovery/README.md).
 
-### Owner-side final execution (no hosted Actions)
+### Local validation (no hosted Actions)
 
 [Base SQL runner](../refined-wholesale/run_cif_sql_local.py) and [combined SQL runner](../gap-recovery/run_gap_sql_local.py) were executed successfully. See [combined proof](../gap-recovery/recovery_20261125/sql_integration_evidence.json) and [independent review](../gap-recovery/recovery_20261125/s09_review.json). No new hosted Actions required.
 

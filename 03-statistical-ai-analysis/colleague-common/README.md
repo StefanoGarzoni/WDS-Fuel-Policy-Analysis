@@ -1,4 +1,4 @@
-# colleague-common - shared panels, QA and decisions (Phase 3 colleague workstream)
+# Shared demand and mobility panels
 
 Panels (Parquet, one DB extraction each, models read the Parquet): `outputs/demand_it_monthly.parquet` (month, fuel; 168 rows), `mobility_country_monthly.parquet` (iso3, month; 336), `mobility_country_quarterly.parquet` (quarter, iso3; 112), `ecobonus_event_calendar.csv` (event_id). 2026 extension panels are separate: `*_2026.parquet`. Small raw extracts used by the analyses: `outputs/extracts/*.parquet`. QA: `coverage.csv`, `coverage_2026.csv`, `join_audit.csv`, `data_dictionary.csv`, `source_manifest(.json|_2026.json)`, `qa_*.json`, figures `coverage_heatmap`, `missingness_by_variable`. Scripts in `scripts/` (connect.py reads the read-only password from the Windows Credential Manager; never stored in the repo), SQL in `queries/`.
 
@@ -13,4 +13,4 @@ Rebuild order (needs DB only for the extraction scripts): `build_demand_panel.py
 6. Controls: no Cat4 (traffic/activity/HICP) series selected within the time budget (packed encodings); documented as a limit in A04.2.
 7. Ecobonus calendar: events fixed from documented dates before any registration was examined; opening and exhaustion dates are not verified in the DB and are left missing.
 8. Ember Italy monthly counts are identical to UNRAE counts in every overlapping month (A05.1): the reconciliation is not independent evidence.
-9. mobility_region_annual (P1): PLANNED (not run: time).
+9. mobility_region_annual (P1): BLOCKED. Regional income and BEV data do not overlap in the analytical database. See [coverage audit](../05-ev-adoption/A05.6/RESULTS.md).
