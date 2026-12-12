@@ -21,7 +21,7 @@ Sum of lags 0-3, pp change in share per +0.10 EUR/l (95% CI).
 - Petrol and diesel price changes are almost collinear in Italy (r = 0.91); the joint model cannot separate them.
 
 ## 5. Economic meaning
-Monthly plug-in shares do not respond detectably to monthly fuel price changes in Italy, and the comparative panel adds no robust evidence of a positive association: the common-shock-robust P1 is centred near zero, the stricter P2 is positive but imprecise and unstable. Detectable effects would have to exceed about 1 pp per +0.10 EUR/l in Italy and about 1 pp (P1) in the panel. Adoption in these data is dominated by trend, supply, vehicle prices and national incentives.
+Monthly plug-in shares do not respond detectably to monthly fuel price changes in Italy, and the comparative panel adds no robust evidence of a positive association: the common-shock-robust P1 is centred near zero, the stricter P2 is positive but imprecise and unstable. Detectable effects would have to exceed about 1 pp per +0.10 EUR/l in Italy and about 1 pp (P1) in the panel. Trend, supply, vehicle prices and incentives are not measured in these models, so their role is not estimated.
 
 ## 6. Robustness and limits
 Four countries only; no country-specific incentives or charging controls in the monthly panel; incentive and supply shocks are omitted common factors; countries have correlated prices; clustered inference with four units is unreliable (so HC1 and cluster-by-month are approximate); monthly shares are noisy (registration timing). Oil Bulletin is a weekly national average (gross) while MASE/MIMIT are national self-service/station data. No causal reading.
