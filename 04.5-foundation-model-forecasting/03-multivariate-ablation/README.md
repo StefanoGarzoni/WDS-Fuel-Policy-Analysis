@@ -1,3 +1,3 @@
-# P45-S03 — Multivariate and covariate ablation
+# P45-S03 — Multivariate and ablation
 
-PLANNED after smoke; native joint targets and past-only groups, separate XReg baseline. See [protocol](../RESEARCH_DESIGN.md).
+IMPLEMENTED; runtime pending. [Methodology](METHODOLOGY.md) · [Results](RESULTS.md). Native joint price forecasts and past-only groups for TimesFM3/Chronos2; separately labeled external XReg for TimesFM2.5.

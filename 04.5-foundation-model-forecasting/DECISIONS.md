@@ -9,3 +9,6 @@
 | P45-D05 | Distinguish native multivariate from external XReg; past-only covariates and explicit assumptions | No future information leakage |
 | P45-D06 | Report retrospective and post-release subsets; no guaranteed pretraining independence | Public data may overlap pretraining |
 | P45-D07 | Accept scoped CPU setup and univariate results; retain all three models for next comparison | No test-based model promotion; 2.5 and Chronos competitive, newer 3.0 not uniformly better. |
+| P45-D08 | Fix S03 matched windows 30 months / 156 weeks; retain S02 longer histories | Isolate covariate gains from context-length differences; stable XReg input shapes. |
+| P45-D09 | Native past-only joint forecasts vs separate external XReg persistence paths | No actual future covariates; clearly label architectural and assumption differences. |
+| P45-D10 | Add optional XReg dependencies with original freeze as constraints, verify installed versions | No checkpoint redownload or original package replacement. |
