@@ -1,11 +1,12 @@
 {
   "analysis_id": "A05.3",
-  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "code_commit": "c65618bd3665f2a52c485fa4eac1e5ada2feb561",
   "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
   "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
   "inputs": {
     "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_monthly.parquet": "486301fe46e8e9e6ee53ff4a2a5cd3d56ec8ab338e07ee936d938ff92c0f58d3",
-    "03-statistical-ai-analysis/colleague-common/outputs/ecobonus_event_calendar.csv": "fae48a5a2dd0fe5a4a663127f6f20f30427f6b652e0d62d851ec7656ffd376af"
+    "03-statistical-ai-analysis/colleague-common/outputs/ecobonus_event_calendar.csv": "fae48a5a2dd0fe5a4a663127f6f20f30427f6b652e0d62d851ec7656ffd376af",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.3/inputs/external_booking_dates.csv": "71f6133abc4e89c2b9ad7598eb458d2e67abe4448486531cbb83574259a75188"
   },
   "period": "2019-01..2025-12",
   "definitions": "t0 = month containing effective date; pre -6..-1; post 0..+6; YoY pp vs same month previous year",
@@ -22,14 +23,14 @@
     "pyarrow": "26.0.1",
     "matplotlib": "3.11.2"
   },
-  "runtime_seconds": 2.79,
+  "runtime_seconds": 5.89,
   "output_sha256": {
-    "ecobonus_event_calendar.csv": "fae48a5a2dd0fe5a4a663127f6f20f30427f6b652e0d62d851ec7656ffd376af",
+    "ecobonus_event_calendar.csv": "5d625a9e5b616320448e719403c397b3f7d49f3d83191fca1d67fa2c57c78989",
     "event_estimates.csv": "c303b16152f2cf60f391b6f8d37fb87700ec0b4861a28a560bc65003b42ed90e",
     "event_panel.csv": "444bfefc7fe09e71bcced2d50260f003a688bb8f01c6758dbd7d6d7cf896dec5",
     "event_windows.csv": "b411e7874c7e41284a2539d87a7b1240b3f42faaf68cb213d50b71f5cf47c4ba",
     "grant_scenarios.csv": "3551178cea7bcdf904c12cafd13919d49785f13671447ff6417f7b587ab55ba0",
-    "qa.json": "2884946b14d753c8e56923d1e102a5c2d32455c506b2911a98e45bba34a4339b",
+    "qa.json": "36399d3d13b79a928c925fc5787745027be7c17cab4669e8770b5d57e7329e52",
     "chart_data/A05.3_fig01_timeline.csv": "f19a847aabd8e0a5ca6da2f338127a2d9eb30cc467673a9e47f01057140765b0",
     "chart_data/A05.3_fig02_event_plot_yoy_pp.csv": "19cd4ede2bc2a9553f06df2a40eac21e860ba3d9934694e55adc342e70ef063f",
     "chart_data/A05.3_fig03_event_levels.csv": "7f1edcbd3dca37200aa071152703a9da0dcebcf6d38cfac73e04e76bb709cfd8",

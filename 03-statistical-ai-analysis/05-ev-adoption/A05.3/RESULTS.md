@@ -4,7 +4,7 @@
 After an Ecobonus change, do monthly BEV/PHEV registrations show a temporary or persistent jump?
 
 ## 2. Data and coverage
-Italy, Ember monthly counts (= UNRAE), complete 2019-2025; 3 events with complete -6..+6 windows (39 event-months, no missing). Booking opening/exhaustion dates unverified -> missing.
+Italy, Ember monthly counts (= UNRAE), complete 2019-2025; 3 events with complete -6..+6 windows (39 event-months, no missing). Booking opening dates come from `inputs/external_booking_dates.csv` (press sources, not in the DB): 2020-09-01, 2022-05-25, 2024-06-03. Exhaustion is known only for 2024 (CO2 0-20 g/km funds gone on the opening day, MIMIT: under 9 hours, 25,273 bookings); 2020 and 2022 are missing.
 
 ## 3. Method
 METHODOLOGY.md (event windows, YoY share change, Welch intervals).
@@ -20,7 +20,7 @@ METHODOLOGY.md (event windows, YoY share change, Welch intervals).
 There is no clean, immediate and persistent jump after the three documented changes in the first six months; responses (if any) are delayed and mixed with the booking process, supply and the pandemic. Maximum grant, typical grant, funds and actual take-up are different objects and are not equated.
 
 ## 6. Robustness and limits
-Few months, descriptive Welch intervals ignoring autocorrelation; mid-month effective dates (exposure 0.23-0.55); opening dates unknown (the 2022 bookings and 2024 bookings opened after the effective date, which we cannot date from the DB); ECO2020 confounded by the pandemic; overlap with other measures; no control group.
+Few months, descriptive Welch intervals ignoring autocorrelation; mid-month effective dates (exposure 0.23-0.55); bookings opened after the effective date (2020: 2.5 weeks, 2022: 9 days, 2024: 9 days), so month 0 is largely or wholly without bookings; the existing `t0 = first full month` sensitivity coincides with the opening month for 2020 and 2024 and, for 2022, falls one month after it; registrations also lag bookings; ECO2020 confounded by the pandemic; overlap with other measures; no control group.
 
 ## 7. Literature
 ST036 (DiD of eco vehicles incl. all hybrids vs conventional, 2019 onward: +209,268 eco registrations per year, pre-trend F p = 0.38) uses a broader definition and annual DiD, so it is a benchmark, not comparable to our BEV/PHEV monthly event windows, which detect no immediate jump. ST030 (31 countries: +EUR 1,000 one-time incentive raises BEV registration share by 7.2-7.8% relative) is a cross-country level effect; our grant steps (+1,000 to +3,000 EUR) show no clear change within 6 months. ST044 (regional incentives and NO2 in Italy) is not comparable (different outcome).

@@ -13,7 +13,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 | A04.3 excise vs market (P1) | RUN_PASS (associative; market and excise components not distinguishable from zero or from each other; excise identified from 6 months) | RUN_PASS (89 obs; more excise changes in 2026; same conclusion) |
 | A05.1 BEV/PHEV IT vs DE/FR/ES | RUN_PASS | RUN_PASS |
 | A05.2 fuel price vs EV share | RUN_PASS: Italy baseline plus 4-country panel (EU Oil Bulletin prices, country FE, month-year FE, leave-one-country-out); result null/uncertain | RUN_PASS (Italy and panel, Jan-Oct 2026) |
-| A05.3 Ecobonus event study | PARTIAL (3 events, descriptive; opening/exhaustion dates missing in the DB, not imputed) | PARTIAL (ECO2024 persistence to Oct 2026; no new M1 event in 2026) |
+| A05.3 Ecobonus event study | PARTIAL (3 events, descriptive; booking opening dates added from external sources; 2020 and 2022 exhaustion dates still missing) | PARTIAL (ECO2024 persistence to Oct 2026; no new M1 event in 2026) |
 | A05.4 charging vs adoption | RUN_PASS (quarterly 2020Q1-2025Q4) | BLOCKED (EAFO 2026 flagged partial/unverified) |
 | A05.5 cost per 100 km | RUN_PASS | RUN_PASS (2026-S1 + public tariffs to Oct 2026; 2026-S2 has no electricity value) |
 | A05.6 regional (P1) | BLOCKED (coverage audit only: no regional BEV stock/registrations and no regional income in the DB; see `A05.6/outputs/coverage.csv`) | BLOCKED (same) |
@@ -49,7 +49,7 @@ Vocabulary of `OUTPUT_CONTRACT.md`: PLANNED -> IMPLEMENTED -> RUN_PASS -> REVIEW
 - Fuel prices: the EU Oil Bulletin gives harmonised weekly ITA/DEU/FRA/ESP prices (28 country-months have only 3 weekly observations); the four-country panel has few independent units (common price shocks, country-specific incentives omitted) so intervals are approximate. MASE exists for Italy only and is a sensitivity.
 - No Cat4 activity/traffic/HICP controls were selected (packed series): A04.2/A05.2 omit activity as a control.
 - 2026 consumption is the preliminary workbook (revisable; compared across vintages); 2026 EAFO excluded; electricity 2026-S1 only; Ember Italy has November 2026 but DE/FR/ES stop in October, so every extension uses Jan-Oct.
-- Ecobonus booking opening/exhaustion dates are not verified in the DB (missing, not imputed); the 2019 event was dropped (only two pre-months); events overlap other determinants.
+- Ecobonus booking dates are not in the DB: openings and the 2024 exhaustion come from external sources (`A05.3/inputs/`), 2020 and 2022 exhaustion are missing; the 2019 event was dropped (only two pre-months); events overlap other determinants.
 - EAFO stock declines in the source (ITA 2022Q1, ESP three, DEU 2024Q3) are kept and flagged.
 - ML: two validation folds, 59 training rows per fuel; observed-lag protocol, not a forecast.
 - A05.6 is BLOCKED by missing regional data (not time); the regional panel is PLANNED (not built); SHAP now run (shap 0.51.0 installed afterwards).

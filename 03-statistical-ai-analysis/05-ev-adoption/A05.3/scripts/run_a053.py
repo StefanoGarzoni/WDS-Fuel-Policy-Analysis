@@ -4,6 +4,14 @@ from a053_lib import *
 t0 = time.time()
 TASK = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 cal = pd.read_csv(os.path.join(COMMON_OUT, "ecobonus_event_calendar.csv"), parse_dates=["t0_month", "effective_date", "applies_from_terms", "public_known_date", "enacted_date"])
+# booking dates are not in the DB: external, hand-confirmed input with its sources (t0 is unaffected)
+EXT = os.path.join(TASK, "inputs", "external_booking_dates.csv")
+x = pd.read_csv(EXT).set_index("event_id")
+for c in ["opening_date", "exhaustion_date"]:
+    cal[c] = cal.event_id.map(x[c])
+    cal[c + "_status"] = cal.event_id.map(x[c + "_status"])
+for c in ["opening_source", "exhaustion_source", "exhaustion_band", "accessed"]:
+    cal[c] = cal.event_id.map(x[c])
 cal.to_csv(os.path.join(TASK, "outputs", "ecobonus_event_calendar.csv"), index=False, date_format="%Y-%m-%d")
 mob = panel("mobility_country_monthly"); m = italy(mob)
 EV = {}
@@ -63,9 +71,9 @@ fig, ax = plt.subplots(figsize=(8, 3.6)); w = gs.copy(); x = np.arange(len(w))
 ax.bar(x - .2, w.total_no_scrappage_eur, .4, color="#bbbbbb", label="no scrappage"); ax.bar(x + .2, w.total_with_scrappage_eur, .4, color="#7b3fa0", label="with scrappage (max)")
 ax.set_xticks(x); ax.set_xticklabels([f"{a}\nCO2 {b}" for a, b in zip(w.event_id, w.co2_band_g_km)], fontsize=6.5); ax.set_ylabel("EUR per vehicle (statutory)"); ax.legend(frameon=False); ax.set_title("Statutory grant per vehicle by event (not funds spent)")
 save_fig(fig, TASK, "A05.3_fig05_grant_scenarios", gs, "wds.v_incentive_terms", "Maximum statutory amounts; allocated funds and actual take-up differ.")
-write_json({"events": len(cal), "event_ids_unique": bool(cal.event_id.is_unique), "panel_rows": len(ep), "missing_values_in_panel": int(ep[OUTC].isna().sum().sum()), "opening_dates_missing": int(cal.opening_date.isna().sum()),
+write_json({"events": len(cal), "event_ids_unique": bool(cal.event_id.is_unique), "panel_rows": len(ep), "missing_values_in_panel": int(ep[OUTC].isna().sum().sum()), "opening_dates_missing": int(cal.opening_date.isna().sum()), "exhaustion_dates_missing": int(cal.exhaustion_date.isna().sum()),
             "events_selected_before_looking_at_registrations": True, "dropped_candidate": "Ecobonus 2019 (Law 145/2018, effective 2019-03-01): only 2 pre-months in Ember window (-6 not available)"}, os.path.join(TASK, "outputs", "qa.json"))
-run_manifest(TASK, "A05.3", [os.path.join(COMMON_OUT, "mobility_country_monthly.parquet"), os.path.join(COMMON_OUT, "ecobonus_event_calendar.csv")], "2019-01..2025-12", "t0 = month containing effective date; pre -6..-1; post 0..+6; YoY pp vs same month previous year", len(m), len(est), t0)
+run_manifest(TASK, "A05.3", [os.path.join(COMMON_OUT, "mobility_country_monthly.parquet"), os.path.join(COMMON_OUT, "ecobonus_event_calendar.csv"), EXT], "2019-01..2025-12", "t0 = month containing effective date; pre -6..-1; post 0..+6; YoY pp vs same month previous year", len(m), len(est), t0)
 pd.set_option("display.width", 250, "display.max_colwidth", 60)
 print(est[est.model_id.str.endswith("main_pre-6..-1_post0..6") | est.model_id.str.endswith("excl_partial_month0_post1..6")].query("target in ['bev_share_yoy_pp','phev_share_yoy_pp','bev_registrations','phev_registrations']")[["model_id", "target", "estimate", "ci_low", "ci_high", "p_value", "n_obs"]].round(2).to_string())
 print(win[win.spec.str.startswith("main")].query("outcome in ['bev_registrations','phev_registrations','bev_share_pct','phev_share_pct']")[["event_id", "outcome", "pre_mean", "post_mean", "month_minus1", "ratio_post_over_pre"]].round(2).to_string()); print(gs.to_string())
