@@ -33,12 +33,14 @@
   "archive_bytes_received": true,
   "independent_archive_validation": true,
   "scientific_review_pending": false,
-  "publication_pending": true,
+  "publication_pending": false,
   "actual_prediction_rows": 11718,
   "archive_files": 33,
   "manifest_artifacts": 30,
   "metrics_recomputed": 1128,
   "max_abs_metric_difference": 8.881784197001252e-14,
   "context_windows_checked": 363,
-  "returned_quantile_crossings": 0
+  "returned_quantile_crossings": 0,
+  "publication_commit": "5a95c4aabd5d0beda6a5d98e2903dce256a7991b",
+  "owner_committed_byte_gate_pass": true
 }

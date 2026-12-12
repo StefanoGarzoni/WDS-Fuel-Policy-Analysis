@@ -1,6 +1,6 @@
 # P45-S03 — REVIEWED, 2026-12-12
 
-All three accepted archives (11 files each, 30 manifest artifacts total) match terminal SHA-256, CRC and internal manifests. 11,718 predictions (11,502 observed, 216 archived-origin), 2,115 grouped jobs, zero failures, no returned quantile crossings. All variants match S02 keys and actuals; identical context panels across models; 363 model/frequency/origin window checks complete. All 1,128 metric rows independently reconstructed (max absolute difference 8.88e-14). Matched comparison rows independently rebuilt from S02 and S03 predictions and original S01 champion comparators. No direct independent rehash of model weights; local runner checked them against setup receipts. Exact S03 publication pending.
+All three accepted archives (11 files each, 30 manifest artifacts total) match terminal SHA-256, CRC and internal manifests. 11,718 predictions (11,502 observed, 216 archived-origin), 2,115 grouped jobs, zero failures, no returned quantile crossings. All variants match S02 keys and actuals; identical context panels across models; 363 model/frequency/origin window checks complete. All 1,128 metric rows independently reconstructed (max absolute difference 8.88e-14). Matched comparison rows independently rebuilt from S02 and S03 predictions and original S01 champion comparators. No direct independent rehash of model weights; local runner checked them against setup receipts. Exact S03 publication and committed-byte gate PASS at 5a95c4a.
 
 ## Matched-window comparison
 
