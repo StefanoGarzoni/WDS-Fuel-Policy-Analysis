@@ -1,0 +1,45 @@
+{
+  "status": "RUN_PASS",
+  "model": "chronos2",
+  "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "snapshot_bytes": 477939312,
+  "checkpoint_files": [
+    {
+      "path": "config.json",
+      "bytes": 1067,
+      "sha256": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031"
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 477930472,
+      "sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7773,
+      "sha256": "c7b29bc88f5bc3ebc6e7213b6353be80090d671fefa4aa74ed20498838c16558"
+    }
+  ],
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "logical_cpu": 20,
+    "torch": "2.8.0+cpu",
+    "model_package": "chronos-forecasting",
+    "model_package_version": "2.3.2",
+    "torch_threads": 8,
+    "device": "cpu"
+  },
+  "phase4_archive_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "expected_rows": 676,
+  "prediction_rows": 676,
+  "context_calls": 238,
+  "failed_calls": 0,
+  "load_seconds": 6.424997799998891,
+  "inference_seconds": 9.177994800003944,
+  "median_call_seconds": 0.03816224999991391,
+  "rss_max_sampled_bytes": 828760064,
+  "neural_weights_updated": false,
+  "future_actual_covariates_used": false,
+  "point_in_time_certified": false
+}

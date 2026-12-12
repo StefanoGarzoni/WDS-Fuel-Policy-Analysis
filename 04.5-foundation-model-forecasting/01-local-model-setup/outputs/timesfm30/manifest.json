@@ -1,0 +1,24 @@
+{
+  "artifacts": [
+    {
+      "path": "checkpoint_inventory.json",
+      "bytes": 795,
+      "sha256": "a39cdeab636aaf9b86bb020de304f1d42b6391493102d1dfd8fe3b03e9d9b88d"
+    },
+    {
+      "path": "pip-freeze.txt",
+      "bytes": 506,
+      "sha256": "71d092c6b93c26e1fde7fa1c7e82e3f96dfef7025465f548822b1e05d8fe8bcf"
+    },
+    {
+      "path": "receipt.json",
+      "bytes": 2491,
+      "sha256": "d585dca2b3ed47ef7c5a455a49d82a1eefa51674fc13089036e10d4d890df2cd"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 174,
+      "sha256": "62174b9c08533bb95dad517cac8de32757962f1516e55929664044c142be49a6"
+    }
+  ]
+}
