@@ -1,3 +1,3 @@
 # P45-S02 — Univariate zero-shot
 
-IMPLEMENTED; runtime pending. See [protocol](../RESEARCH_DESIGN.md). Three models on frozen Phase 4 common dates.
+REVIEWED; 676/676 predictions per model, no failed inference. [Results](RESULTS.md). Exact artifact publication pending.

@@ -1,3 +1,3 @@
 # Phase 4.5 — Results
 
-No model results measured yet. S01/S02 implemented; local environment and benchmark pending. S03/S04 planned. Record each model's exact revision, inference time, failure coverage, same-date results relative to every Phase 4 candidate, native intervals and post-release cohorts. No replacement of Phase 4 handoff.
+S01/S02 REVIEWED, all 3 models local PASS. [Full univariate comparison](02-univariate-zero-shot/RESULTS.md) · [Setup receipts](01-local-model-setup/RESULTS.md). All 6 archives and 45 files checked; 2,028 predictions including 36 archived-origin, 192 metric rows and 1,536 comparison rows recomputed. S03/S04 pending; original Phase 4 selections unchanged. Exact artifact publication pending checked import.

@@ -1,0 +1,3 @@
+# Local setup — REVIEWED
+
+All three Windows CPU installations and smoke tests passed. Exact full checkpoint revisions: TimesFM2.5 `1d952420fba87f3c6dee4f240de0f1a0fbc790e3`; TimesFM3 `2f9d3c45d5de6fd2c4107c48aa65622e12d42ad9`; Chronos2 `29ec3766d36d6f73f0696f85560a422f50e8498c`. Snapshots 925184075, 1322908775, 477939312 bytes, respectively; matching prepare and benchmark inventory, identical dependency freezes. Repeated smoke identical. Warnings about unauthenticated Hub requests, missing optional cli extra, and deprecated torch_dtype did not affect success. No SQL, no GPU. Weight bytes not uploaded; local hashes retained. See [univariate results](../02-univariate-zero-shot/RESULTS.md).
