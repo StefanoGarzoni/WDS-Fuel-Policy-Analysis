@@ -1,0 +1,51 @@
+analysis_id,model_id,target,term,estimate,std_error,ci_low,ci_high,p_value,n_obs,unit,window,method,status
+A05.6,corr_income_2019,bev_share_pct,pearson_r(income_eur_hab; all_20),0.5286761485933879,,,,0.01655039527061264,20,correlation,2019,pearson,descriptive
+A05.6,corr_income_2019,bev_share_pct,spearman_r(income_eur_hab; all_20),0.8601503759398496,,,,1.156723002497878e-06,20,correlation,2019,spearman,descriptive
+A05.6,corr_income_2019,bev_share_pct,pearson_r(income_eur_hab; without_TAA_VdA),0.7614339257926017,,,,0.00024161524821546672,18,correlation,2019,pearson,descriptive
+A05.6,corr_income_2019,bev_share_pct,spearman_r(income_eur_hab; without_TAA_VdA),0.8493292053663571,,,,8.231059713170531e-06,18,correlation,2019,spearman,descriptive
+A05.6,corr_income_2020,bev_share_pct,pearson_r(income_eur_hab; all_20),0.5496590224175488,,,,0.012053689733872166,20,correlation,2020,pearson,descriptive
+A05.6,corr_income_2020,bev_share_pct,spearman_r(income_eur_hab; all_20),0.8750943034088856,,,,4.4283351628964397e-07,20,correlation,2020,spearman,descriptive
+A05.6,corr_income_2020,bev_share_pct,pearson_r(income_eur_hab; without_TAA_VdA),0.8494034526630858,,,,8.200684842300527e-06,18,correlation,2020,pearson,descriptive
+A05.6,corr_income_2020,bev_share_pct,spearman_r(income_eur_hab; without_TAA_VdA),0.8615707076718083,,,,4.351337492892437e-06,18,correlation,2020,spearman,descriptive
+A05.6,corr_income_2021,bev_share_pct,pearson_r(income_eur_hab; all_20),0.5684573670710249,,,,0.008917418365010372,20,correlation,2021,pearson,descriptive
+A05.6,corr_income_2021,bev_share_pct,spearman_r(income_eur_hab; all_20),0.8416698601986179,,,,3.292703466963998e-06,20,correlation,2021,spearman,descriptive
+A05.6,corr_income_2021,bev_share_pct,pearson_r(income_eur_hab; without_TAA_VdA),0.8771721631427685,,,,1.7597045738312119e-06,18,correlation,2021,pearson,descriptive
+A05.6,corr_income_2021,bev_share_pct,spearman_r(income_eur_hab; without_TAA_VdA),0.8549304185256429,,,,6.192804243135729e-06,18,correlation,2021,spearman,descriptive
+A05.6,corr_income_2022,bev_share_pct,pearson_r(income_eur_hab; all_20),0.6028812762699902,,,,0.004897960112011541,20,correlation,2022,pearson,descriptive
+A05.6,corr_income_2022,bev_share_pct,spearman_r(income_eur_hab; all_20),0.849624060150376,,,,2.134870346341263e-06,20,correlation,2022,spearman,descriptive
+A05.6,corr_income_2022,bev_share_pct,pearson_r(income_eur_hab; without_TAA_VdA),0.8442683093844989,,,,1.054255589765604e-05,18,correlation,2022,pearson,descriptive
+A05.6,corr_income_2022,bev_share_pct,spearman_r(income_eur_hab; without_TAA_VdA),0.8617131062951496,,,,4.317684006760917e-06,18,correlation,2022,spearman,descriptive
+A05.6,corr_income_2023,bev_share_pct,pearson_r(income_eur_hab; all_20),0.6147342554723425,,,,0.0039229747125960075,20,correlation,2023,pearson,descriptive
+A05.6,corr_income_2023,bev_share_pct,spearman_r(income_eur_hab; all_20),0.8491914854014653,,,,2.187145755748572e-06,20,correlation,2023,spearman,descriptive
+A05.6,corr_income_2023,bev_share_pct,pearson_r(income_eur_hab; without_TAA_VdA),0.837863705280648,,,,1.4246870212913338e-05,18,correlation,2023,pearson,descriptive
+A05.6,corr_income_2023,bev_share_pct,spearman_r(income_eur_hab; without_TAA_VdA),0.8611255664859735,,,,4.457996151973749e-06,18,correlation,2023,spearman,descriptive
+A05.6,corr_income_2024,bev_share_pct,pearson_r(income_eur_hab; all_20),0.6624766534243473,,,,0.0014590238987906388,20,correlation,2024,pearson,descriptive
+A05.6,corr_income_2024,bev_share_pct,spearman_r(income_eur_hab; all_20),0.8105263157894737,,,,1.4687607586992225e-05,20,correlation,2024,spearman,descriptive
+A05.6,corr_income_2024,bev_share_pct,pearson_r(income_eur_hab; without_TAA_VdA),0.8273909307408657,,,,2.269873828058021e-05,18,correlation,2024,pearson,descriptive
+A05.6,corr_income_2024,bev_share_pct,spearman_r(income_eur_hab; without_TAA_VdA),0.8121775025799793,,,,4.239283893458813e-05,18,correlation,2024,spearman,descriptive
+A05.6,corr_income_2025_owner,bev_share_pct,pearson_r(income_2024; all_20),0.6714485551414388,,,,0.0011884962374435822,20,correlation,"stock 2025, income 2024",pearson,descriptive
+A05.6,corr_income_2025_owner,bev_share_pct,spearman_r(income_2024; all_20),0.813533834586466,,,,1.2867962423531985e-05,20,correlation,"stock 2025, income 2024",spearman,descriptive
+A05.6,corr_income_2025_owner,bev_share_pct,pearson_r(income_2024; without_TAA_VdA),0.8159760740090815,,,,3.646346953316237e-05,18,correlation,"stock 2025, income 2024",pearson,descriptive
+A05.6,corr_income_2025_owner,bev_share_pct,spearman_r(income_2024; without_TAA_VdA),0.8183694530443757,,,,3.3103070471624655e-05,18,correlation,"stock 2025, income 2024",spearman,descriptive
+A05.6,corr_income_2025_user,bev_share_pct,pearson_r(income_2024; all_20),0.6482971787270618,,,,0.0019911695968585818,20,correlation,"stock 2025, income 2024",pearson,descriptive
+A05.6,corr_income_2025_user,bev_share_pct,spearman_r(income_2024; all_20),0.825563909774436,,,,7.398824271092125e-06,20,correlation,"stock 2025, income 2024",spearman,descriptive
+A05.6,corr_income_2025_user,bev_share_pct,pearson_r(income_2024; without_TAA_VdA),0.8778208919353933,,,,1.690299259759269e-06,18,correlation,"stock 2025, income 2024",pearson,descriptive
+A05.6,corr_income_2025_user,bev_share_pct,spearman_r(income_2024; without_TAA_VdA),0.8390092879256965,,,,1.3512662470958448e-05,18,correlation,"stock 2025, income 2024",spearman,descriptive
+A05.6,corr_change_2019_2025,change_pp,pearson_r(income_eur_hab; all_20),0.6779859864273653,,,,0.0010191335701247128,20,correlation,"change 2019-2025, income 2019",pearson,descriptive
+A05.6,corr_change_2019_2025,change_pp,spearman_r(income_eur_hab; all_20),0.819548872180451,,,,9.806689618126176e-06,20,correlation,"change 2019-2025, income 2019",spearman,descriptive
+A05.6,corr_change_2019_2025,change_pp,pearson_r(income_eur_hab; without_TAA_VdA),0.8159273038084909,,,,3.6534857673893637e-05,18,correlation,"change 2019-2025, income 2019",pearson,descriptive
+A05.6,corr_change_2019_2025,change_pp,spearman_r(income_eur_hab; without_TAA_VdA),0.8183694530443757,,,,3.3103070471624655e-05,18,correlation,"change 2019-2025, income 2019",spearman,descriptive
+A05.6,cross_2025_owner,bev_share_pct,np.log(income_2024) (all_20),2.0947795577484136,2.8824591122587586,-3.9866775797627056,8.176236695259533,0.47727789491983696,20,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_owner,bev_share_pct,points_per_1000_cars (all_20),0.19755423053915258,0.7697388265303211,-1.4264527365376551,1.8215611976159605,0.8005284704411705,20,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_owner,bev_share_pct,np.log(income_2024) (without_TAA_VdA),2.5649439695975444,0.7220177839387478,1.0259994921352242,4.103888447059864,0.0028945480516518176,18,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_owner,bev_share_pct,points_per_1000_cars (without_TAA_VdA),-0.30145364345473025,0.17041663686000752,-0.6646881066458186,0.06178081973635807,0.09723039327492142,18,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_user,bev_share_pct,np.log(income_2024) (all_20),0.44366927729384514,2.7778591350407607,-5.417101198841731,6.304439753429422,0.874986895924334,20,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_user,bev_share_pct,points_per_1000_cars (all_20),0.5550457228339907,0.8440649172289175,-1.2257755882381678,2.3358670339061494,0.5196092104646325,20,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_user,bev_share_pct,np.log(income_2024) (without_TAA_VdA),2.0358887396003773,0.5215829718466751,0.9241609512860645,3.14761652791469,0.001411728533032916,18,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2025_user,bev_share_pct,points_per_1000_cars (without_TAA_VdA),-0.1443079817176598,0.11176894301604505,-0.3825378445169054,0.09392188108158586,0.2162033476202521,18,percentage points of stock,"stock 2025, income 2024","OLS HC3, cross-section",descriptive
+A05.6,cross_2024_owner,bev_share_pct,np.log(income_eur_hab) (all_20),1.2920212425643183,2.0828243605717867,-3.102354039260752,5.686396524389388,0.5432729502152901,20,percentage points of stock,2024,"OLS HC3, cross-section",descriptive
+A05.6,cross_2024_owner,bev_share_pct,points_per_1000_cars (all_20),0.36316112620158136,0.6481784010639624,-1.004375761578257,1.7306980139814199,0.5825976973116349,20,percentage points of stock,2024,"OLS HC3, cross-section",descriptive
+A05.6,cross_2024_owner,bev_share_pct,np.log(income_eur_hab) (without_TAA_VdA),2.0213554289994007,0.6649405626070247,0.6040681690063965,3.438642688992405,0.008272041538047187,18,percentage points of stock,2024,"OLS HC3, cross-section",descriptive
+A05.6,cross_2024_owner,bev_share_pct,points_per_1000_cars (without_TAA_VdA),-0.2747473849136643,0.21147736238987072,-0.7255007128757343,0.1760059430484056,0.21349701022249573,18,percentage points of stock,2024,"OLS HC3, cross-section",descriptive
+A05.6,change_2019_2025,change_pp,np.log(income_eur_hab) (all_20),2.289544098223546,0.7887755452097277,0.6323881704892875,3.9467000259578047,0.009490789774296668,20,percentage points of stock,change 2019-2025,"OLS HC3, cross-section",descriptive
+A05.6,change_2019_2025,change_pp,np.log(income_eur_hab) (without_TAA_VdA),1.287410839575545,0.19778887583956872,0.8681171535562285,1.7067045255948616,7.203600359700173e-06,18,percentage points of stock,change 2019-2025,"OLS HC3, cross-section",descriptive

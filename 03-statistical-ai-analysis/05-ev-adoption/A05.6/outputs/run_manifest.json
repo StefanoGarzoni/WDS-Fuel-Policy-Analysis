@@ -1,13 +1,19 @@
 {
   "analysis_id": "A05.6",
-  "code_commit": "bbcb3e9d29bb89399c208650429ab235bb0bc84f",
+  "code_commit": "a9aa17dcfa453db04df3d6f2b0a9ac5403413408",
   "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
   "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
-  "inputs": {},
-  "period": "coverage audit",
-  "definitions": "queries on vehicle_fleet, v_eurostat_regional_charging, ev_registrations, information_schema",
-  "n_input_rows": 16,
-  "n_output_rows": 16,
+  "inputs": {
+    "03-statistical-ai-analysis/05-ev-adoption/A05.6/inputs/aci_region_fuel.csv": "656407730924dafc75faa3a73872560dbf4fedb4b207dc2ed4c5333969698572",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.6/inputs/regional_income_nuts2.csv": "c070063677b185fb8256cdf0c5e8ceafa58263274973cfb5481d17cfcd477654",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.6/inputs/regional_charging_nuts2.csv": "dae0eb6f55660eedf0b318db33ebc5700e68477e1f19a49121b1ec3b36d4d793"
+  },
+  "period": "2019-2025 (income to 2024, charging 2023-2025)",
+  "definitions": {
+    "bev_share_pct": "ELETTRICITA cars / all passenger cars, end of year"
+  },
+  "n_input_rows": 1800,
+  "n_output_rows": 160,
   "seed": 42,
   "package_versions": {
     "python": "3.11.9",
@@ -19,10 +25,14 @@
     "pyarrow": "26.0.1",
     "matplotlib": "3.11.2"
   },
-  "runtime_seconds": 0.31,
+  "runtime_seconds": 2.73,
   "output_sha256": {
-    "coverage.csv": "dcffcb0ee7b5fdf207282cd3c337d11bb08289e00b6aa835f93bff4e18fc9e49",
-    "qa.json": "e6c601b000c4416226b6076718fa1a52da47040e50679aacf069aa4f65f6ef71",
-    "chart_data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    "associations.csv": "d08fa7da9cf439bab32c320deb7a2e8b7db24c632ec9d480c1fccbbe73476983",
+    "income_gap.csv": "8743ca5566b8d6776c7ddd352e38dde043169fa50a6ef593d3a7b3d302cac117",
+    "qa.json": "60d124f4a434722751cbec63b47e4456f0e1ec31568f58ed0edca4ff4c4d7c96",
+    "regional_panel.csv": "dae2f9c6f6f7959144d0f942eee61a2ad78ea6d0a7673adc0232a494d20fb23d",
+    "chart_data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "chart_data/F1_income_bev_share_2025.csv": "9c73f151e0622a101569a875e0e272a83eafc6c4280fc097e45be3371c506246",
+    "chart_data/F2_income_group_share.csv": "5bfdb466b6527d954f7f994c6000f9ef38a44fd0beb3adf8549cff2327469879"
   }
 }
