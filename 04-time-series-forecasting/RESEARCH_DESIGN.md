@@ -17,3 +17,7 @@ P4-S02: release-lag audit for additional exogenous variables, SARIMAX conditiona
 ## P4-S02 implemented follow-up
 
 [Conditional SARIMAX methodology](02-conditional-sarimax/METHODOLOGY.md): monthly net-price model, assumed lagged oil/stock availability, fiscal accounting, fixed and volatility-scaled empirical intervals and conditional scenario paths. S01 selection and evidence frozen. No prospective validation claim.
+
+## P4-S03 retrospective robustness
+
+[Frozen combination and settled-residual intervals](03-forecast-robustness/METHODOLOGY.md) and [dynamic oil scenarios](04-dynamic-scenarios/METHODOLOGY.md). Preserve original champion; no independent prospective validation claim. Final artifact delivery after review.

@@ -13,3 +13,5 @@
 | P4-D09 | Freeze unknown exogenous levels in backtests; scenario multipliers explicitly hypothetical | No actual future regressors or claims of verified historical release timing. |
 | P4-D10 | Accept S02 scoped results; retain S01 choices, no test-based reselection | SARIMAX lacks validation gains; stock and adaptive intervals do not reliably improve forecasts. |
 | P4-D11 | Treat lag-only oil scenarios as diagnostic, not endorsed economic response | Negative lagged oil coefficients warrant conditional contemporaneous/lagged dynamic sensitivity rather than imposed signs. |
+| P4-D12 | Fixed equal champion/naive blend and settled-residual interval sensitivity, no retrospective champion replacement | Examine robustness under regime change without tuning weights on test. |
+| P4-D13 | Dynamic log-change ARX includes contemporaneous and lagged oil, using assumed future path only | Address lag-only scenario sign issue without sign constraints; stock omitted after weak validation. |

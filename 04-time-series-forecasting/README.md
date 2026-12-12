@@ -35,3 +35,5 @@ P4-S01 R2 reviewed: 5,622 observed predictions, 36 verified files, 384 metric ro
 P4-S02 implemented: `scripts/run_conditional_sarimax.py --p4-s01 <R2 ZIP> --p3-s06 <accepted S06 ZIP> --out <new external directory>`. See [methodology](02-conditional-sarimax/METHODOLOGY.md). No SQL or new dependencies. Publish S01 artifacts first.
 
 P4-S02 review complete; publish exact archive via `scripts/archive_forecast_s02.py --archive <S02 ZIP>`. Negative lag-only oil scenario response is retained as diagnostic, not endorsed economic interpretation. S01 artifacts published at 4429d77.
+
+P4-S03: `scripts/run_forecast_robustness.py --p4-s01 <S01 ZIP> --p4-s02 <S02 ZIP> --out <new external directory>`. Existing environment, no SQL. Publish reviewed S02 artifacts first. Two blocks, no original model selection changes.
