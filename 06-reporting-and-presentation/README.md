@@ -2,6 +2,10 @@
 
 Present the research question, evidence, methodology, predictive results and scientific limitations.
 
+## Five-minute presentation
+
+[Italian slides](WDS-IT.pptx) and [English slides](WDS-EN.pptx) include the same six editable charts and speaker notes in the language of each deck. Slides 1–7 cover the research and methods in 3 minutes 30 seconds. Slides 8–10 present the main findings in the final 90 seconds.
+
 ## Contents
 
 | Workstream / artifact | What it contains |
