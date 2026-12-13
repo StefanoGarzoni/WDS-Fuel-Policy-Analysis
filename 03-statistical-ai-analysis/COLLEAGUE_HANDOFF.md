@@ -57,7 +57,7 @@ The table preserves execution states. [Central review](07-scientific-synthesis/R
 
 ## 5. Integrated findings
 
-The [synthesis](07-scientific-synthesis/RESULTS.md) and the [research website](../05-agentic-dashboard/site/analysis.html) use the following interpretations.
+The [synthesis](07-scientific-synthesis/RESULTS.md) and the [research website](https://stefanogarzoni.altervista.org/WDS/analysis.html) use the following interpretations.
 
 | Evidence | Interpretation |
 |---|---|

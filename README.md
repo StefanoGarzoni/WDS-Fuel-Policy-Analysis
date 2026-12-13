@@ -25,10 +25,10 @@ How closely do pump prices track crude oil? Do fuel taxes and prices help explai
 | [4 · Forecasts](04-time-series-forecasting/README.md) | Time-ordered benchmarks, uncertainty and conditional scenarios. |
 | [4.5 · Pretrained models](04.5-foundation-model-forecasting/README.md) | TimesFM 2.5, TimesFM 3.0 and Chronos-2 on the same evaluation dates. |
 | [5 · Research website](05-agentic-dashboard/README.md) | Bilingual static guide and interactive charts. |
-| [6 · Reporting](06-reporting-and-presentation/README.md) | Separate report and presentation workstream. |
+| [6 · Reporting](06-reporting-and-presentation/README.md) | Five-minute presentation in Italian and English, speaker notes and chart selection guide. |
 
 ## Reproduce the study
 
-Open the [Italian](05-agentic-dashboard/site/index.html) or [English](05-agentic-dashboard/site/en.html) entry point locally for the charts. For calculations, follow the [SQL setup](02.5-database-engineering/SETUP_DATABASE.md), then use the scripts and input conventions linked from each analysis. Some inputs require access to private release assets. [Source preservation](01-data-collection/README.md#large-immutable-source-archives) · [Repository conventions](CONTRIBUTING.md)
+Open the [Italian](https://stefanogarzoni.altervista.org/WDS/index.html) or [English](https://stefanogarzoni.altervista.org/WDS/en.html) website for the interactive charts. For calculations, follow the [SQL setup](02.5-database-engineering/SETUP_DATABASE.md), then use the scripts and input conventions linked from each analysis. Some inputs require access to private release assets. [Source preservation](01-data-collection/README.md#large-immutable-source-archives) · [Repository conventions](CONTRIBUTING.md)
 
 The analytical database supports aggregate research. Station-level histories require the original archives. The [full profile](02.5-database-engineering/full/README.md) remains a design. The [forecast limitations](04-time-series-forecasting/SCIENTIFIC_OVERVIEW.md) and [coverage gaps](03-statistical-ai-analysis/COLLEAGUE_HANDOFF.md) apply throughout.
