@@ -1,0 +1,38 @@
+{
+  "analysis_id": "A07",
+  "method": "Synthesis and review of fixed analytical outputs and paired model errors. See REVIEW.md.",
+  "source_commits": {
+    "market": "24fd23962093c058193d8affc3958c5fd51b8579",
+    "demand_ev": "bd29cef0329f2227d6a386600a78f4734e06b27e"
+  },
+  "input_manifests": {
+    "03-statistical-ai-analysis/04-fuel-demand/A04.1/extensions/2026/outputs/run_manifest.json": "76e5e8445ed6b5480ab637665323fa3ceee62577e0c0174648fd70033111b565",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.1/outputs/run_manifest.json": "d287b9ea7b4f856f930ccb0dcb79e5a4570c40f9aecd976feebbc43b91030a0c",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.2/extensions/2026/outputs/run_manifest.json": "3f41881f239f22ac72a5c8c174ed85bc9cd7e6f6e3b85ad8e32ac2b046ee8ce9",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.2/outputs/run_manifest.json": "8af6f0009ffe80ad2049b1328996e1e82a35fd26a50c64d8900852324141d285",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.3/extensions/2026/outputs/run_manifest.json": "14a2d54141a7052762fa515627dc996b727f2111565fce3e0a15ab5b787b731f",
+    "03-statistical-ai-analysis/04-fuel-demand/A04.3/outputs/run_manifest.json": "425c55fcbb080cc115b621ba7197c5a8cd1aeb10079413d53f7ab3f601d6f54a",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.1/extensions/2026/outputs/run_manifest.json": "ee230dc0f8de6170e0db06e7ccb6e0edeae226e528bb810c6ea932d0e6f2ee33",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.1/outputs/run_manifest.json": "b9e4f42a5658aa2a100121617319875beb9d2b012575f05a309dd921c1b612e5",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.2/extensions/2026/outputs/run_manifest.json": "e8d2ffb90bf83e64fb3eda62b62007cf0370efadc29244afb1644bfeef416386",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.2/outputs/run_manifest.json": "cf4085eaf8ae065bbd2cb3d0d37cdcd698a66982ec68894ef63b7599d084c17b",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.3/extensions/2026/outputs/run_manifest.json": "ea2c917b410738f553d61140fddcbcda9f209f3069e33972f00670ba89ad929a",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.3/outputs/run_manifest.json": "49735d78a210ff910091069d008901c7fc82f4b4cc90540a52f3d2009879bbba",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.4/extensions/2026/outputs/run_manifest.json": "d1c48425f1f66e8e7e2aa6e9061211067df05350328fefcf9092ca59a841f3e6",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.4/outputs/run_manifest.json": "7651b41c1782df4aef3e0ef06f08d2814a2eaabc592618d2eae083cea9f2f10c",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.5/extensions/2026/outputs/run_manifest.json": "63f64a8e3f35d16cc0af01d0fdb684420dcf6324680dcca5e98c78ae202eca74",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.5/outputs/run_manifest.json": "74e1a54a3c43313e94010c91a02d7a2c9de074b54841941bf745d0c9559e5fa1",
+    "03-statistical-ai-analysis/05-ev-adoption/A05.6/outputs/run_manifest.json": "fb9da632b64979f5e88e254fc41efef6d669da9f988997c2de54c4bed12014b2",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.1/extensions/2026/outputs/run_manifest.json": "9e70ae2e0cd5952fc637fb166d47894d0500d646f809056a12fc5f6370ed5b2c",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.1/outputs/run_manifest.json": "2e37bdf02c062eb75b000174b0d4f22ab453be10b04c7c09ca430f1e837ecfdf",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.2/extensions/2026/outputs/run_manifest.json": "f78ad3d558dc9b45a5f1e3769f7a7f7142dc1a352b6d6f63846342c68c561eac",
+    "03-statistical-ai-analysis/06-machine-learning/colleague/A06.2/outputs/run_manifest.json": "85a1513ef2852e8bc8a43ae4ff4fc0079e0ad6b30de18ed40589b129abf19bfe"
+  },
+  "output_sha256": {
+    "figure_index.csv": "a545285dfd462833a79c924bb9047ac7ed2245419de9d094a834d88351c4447f",
+    "findings.csv": "0e506720888a05896ed1e7731148dc8869909c9258846fec71ff472efcc954a0",
+    "literature_comparison.csv": "3e42e2046d09c771b46f6ffe9ee96957783d65242029f51de98f9e7f5617ac4d",
+    "qa.json": "980c4d0379f4566fdd822adee3069d38a22031010954a752c4a383e1d844acf1"
+  },
+  "review_script_sha256": "1cf13d19f69d3667304d275452a81dc74de32da7a6554dd0e5c6b3580829103c"
+}

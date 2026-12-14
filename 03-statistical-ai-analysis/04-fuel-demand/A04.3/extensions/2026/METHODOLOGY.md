@@ -1,0 +1,2 @@
+# A04.3 2026 extension - Method
+Same specification as the main run (T1/T2, `scripts/a043_lib.py`). Window 2019-01..2026-10 (89 differenced observations); 2026 consumption is preliminary and flagged by a level dummy; the Dec-2025 -> Jan-2026 difference (cross-vintage) is dropped. Compared with the main 2019-2025 estimate recomputed alongside, and with a version excluding Mar-Dec 2020. 2026 is not annualised. Entry point: `scripts/run_a043_2026.py`.

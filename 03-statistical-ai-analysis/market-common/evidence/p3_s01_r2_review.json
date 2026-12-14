@@ -1,0 +1,33 @@
+{
+  "status": "REVIEWED_DESCRIPTIVE",
+  "archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "owner_commit": "a0199aa1e50db1f495b4b5d84949ca197c16c15e",
+  "zip_crc_pass": true,
+  "files": 150,
+  "uncompressed_bytes": 16673283,
+  "manifest_artifacts": 143,
+  "all_manifest_hashes_match": true,
+  "figures_png": 26,
+  "figures_svg": 26,
+  "chart_csv": 26,
+  "all_chart_pairs_present": true,
+  "contact_sheet_reviewed": true,
+  "elapsed_seconds": 85.955,
+  "comparable_observations": 178087782,
+  "eligible_observations": 178075743,
+  "excluded_observations": 12039,
+  "unresolved_geography_observations": 521790,
+  "comparison_to_opt07b": {
+    "national_rows": 336,
+    "regional_rows": 7056,
+    "integer_moments_exact": true,
+    "max_mean_rounding_difference": 5e-9
+  },
+  "eu_observed_mondays": 356,
+  "eu_expected_mondays": 365,
+  "eu_missing_mondays": 9,
+  "parquet_hash_verified": true,
+  "parquet_independent_decode": false,
+  "research_tables_modified": false,
+  "artifact_publication_pending": true
+}

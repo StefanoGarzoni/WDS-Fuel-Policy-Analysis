@@ -1,0 +1,14 @@
+{
+  "extension": "2026 (separate panels)",
+  "ember_vintage_sha256": "901e40e7037a7dfa0900d8bca3823d700ac5a7b5bc4d43ee89ff7d31511cfd10",
+  "demand_series_role": "preliminary_monthly_workbook (THS_T converted to tonnes), kept separate from definitive",
+  "months_kept": "2026-01..2026-10 (MASE to 2026-10, MIMIT to 2026-09, Ember common to 2026-10, ITA Ember also 2026-11 not used)",
+  "oil_bulletin_snapshot_sha256": "d03df345caa9b7ddad9a70b4fccf81b658dd7122fa55f61b49f6637e968f70d5",
+  "eafo_2026": "excluded: quality_flag 2026_partial_or_unverified_cutoff; FRA Q4 equals Q3",
+  "electricity_2026": "2026-S1 only",
+  "panel_sha256": {
+    "demand_it_monthly_2026": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9",
+    "mobility_country_monthly_2026": "0ccbb0b4a5009c51d11f2adcd3b3be6c243e05ad4b7029af137b5e7f053a3a0a",
+    "mobility_country_quarterly_2026": "6d9bd2b1194ace131e0bf56b517388ec0b2c1162ebcca846cbe0398f65ed0440"
+  }
+}

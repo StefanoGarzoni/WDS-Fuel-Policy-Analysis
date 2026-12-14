@@ -1,0 +1,68 @@
+{
+  "panel": "mobility_country_quarterly",
+  "rows": 112,
+  "keys_unique": true,
+  "quarters": 28,
+  "quarter_min": "2019-01-01",
+  "quarter_max": "2025-10-01",
+  "charging_na_by_country": {
+    "DEU": 4,
+    "ESP": 4,
+    "FRA": 10,
+    "ITA": 4
+  },
+  "charging_first_valid_quarter": {
+    "DEU": "2020-01-01",
+    "ESP": "2020-01-01",
+    "FRA": "2021-07-01",
+    "ITA": "2020-01-01"
+  },
+  "charging_quarter_on_quarter_drops": [
+    {
+      "iso3": "ITA",
+      "quarter": "2022-01-01",
+      "delta": -487.0
+    },
+    {
+      "iso3": "ESP",
+      "quarter": "2023-07-01",
+      "delta": -31.0
+    },
+    {
+      "iso3": "ESP",
+      "quarter": "2024-01-01",
+      "delta": -1717.0
+    },
+    {
+      "iso3": "DEU",
+      "quarter": "2024-07-01",
+      "delta": -11935.0
+    },
+    {
+      "iso3": "ESP",
+      "quarter": "2025-01-01",
+      "delta": -3271.0
+    }
+  ],
+  "elec_na": 0,
+  "elec_band": "KWH2500-4999, I_TAX (all taxes), semester level, same value for both quarters of the semester",
+  "ranges": {
+    "bev_share_pct": [
+      0.214,
+      25.283
+    ],
+    "ev_share_pct": [
+      0.401,
+      43.975
+    ],
+    "charging_dc_share_pct": [
+      1.013,
+      25.466
+    ],
+    "elec_household_price_eur_kwh": [
+      0.178,
+      0.412
+    ]
+  },
+  "note": "2026 EAFO quarters excluded (flagged partial/unverified); France EAFO NaN until 2021Q2 in source"
+}

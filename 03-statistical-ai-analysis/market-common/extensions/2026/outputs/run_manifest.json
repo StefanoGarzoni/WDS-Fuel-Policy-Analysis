@@ -1,0 +1,121 @@
+{
+  "commit": "4068c479bf622f094ff464edd23fc447f1591351",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s02_archive_sha256": "9f32c839b89d534ae3db3f9f62e4447683ca0a8764b5d8c1482653e607337390",
+  "recovery_archive_sha256": "e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A00",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "inputs/mimit_daily_2026.parquet",
+      "bytes": 52305,
+      "sha256": "438b9d471dde2efd13ea4a7e55ced669a47803139d9a5f378a9275f23d4cc667"
+    },
+    {
+      "path": "inputs/mimit_province_monthly_2026.parquet",
+      "bytes": 178050,
+      "sha256": "ff258b37268380869b29e05dcaa8c7e1bfcffab5832349147c6f1a954b8e41fb"
+    },
+    {
+      "path": "inputs/r2_error.json",
+      "bytes": 76,
+      "sha256": "1c525a9e46e9394d5b67486b400e3d70077e17a448b07ad39e04da30197d9d89"
+    },
+    {
+      "path": "inputs/r2_summary.json",
+      "bytes": 719,
+      "sha256": "096e9ce6f690751d8f6d9abf1310ca4314b907d733c8737e36b3c2e57bb39241"
+    },
+    {
+      "path": "outputs/aggregation_run.parquet",
+      "bytes": 4549,
+      "sha256": "60cbdf95b8377517d851d20ec68a35b3d2a6a60cd289f87470909ab69c0185be"
+    },
+    {
+      "path": "outputs/aggregation_run_qa.json",
+      "bytes": 268,
+      "sha256": "409634a8118505d68451ffdd27e4a3d4df21318263c184aa07f36636e0311424"
+    },
+    {
+      "path": "outputs/brand_peer_ytd.parquet",
+      "bytes": 7693,
+      "sha256": "f49adf5bd4c1d4a23d7eb916a1b11cd1b86e373fe6cf88edd1bbe16daf4714a2"
+    },
+    {
+      "path": "outputs/brand_peer_ytd_qa.json",
+      "bytes": 332,
+      "sha256": "25a8fa141cd7aad1dce42c3bbe73a61cc0863f87e11c052030fedc6329bd7e9a"
+    },
+    {
+      "path": "outputs/daily_calendar_coverage.csv",
+      "bytes": 16854,
+      "sha256": "a3c117cf98697c37c658d01d54374fb4999354350e235e07dea9650dfcba60a6"
+    },
+    {
+      "path": "outputs/mimit_daily_2026.parquet",
+      "bytes": 52305,
+      "sha256": "438b9d471dde2efd13ea4a7e55ced669a47803139d9a5f378a9275f23d4cc667"
+    },
+    {
+      "path": "outputs/mimit_daily_2026_qa.json",
+      "bytes": 514,
+      "sha256": "e57a065e64232d8444efc0d7c65becbccb7265a2f8e2719ab4b0858a348ddf8e"
+    },
+    {
+      "path": "outputs/mimit_national_monthly_2026.parquet",
+      "bytes": 11451,
+      "sha256": "da5151f8045c238ba48d8cd30c500d7412057a742c52bb0641b2560150e387f5"
+    },
+    {
+      "path": "outputs/mimit_province_monthly_2026.parquet",
+      "bytes": 180013,
+      "sha256": "3565f6b3d9b687e342ef7039b569cce6ea84435dafa421f0e5326054ef50e3d4"
+    },
+    {
+      "path": "outputs/mimit_province_monthly_2026_qa.json",
+      "bytes": 614,
+      "sha256": "f5ab665132f11cafd2df2d1a4481c907107bb5aac8a78bf9386d982102a5f837"
+    },
+    {
+      "path": "outputs/mimit_regional_monthly_2026.parquet",
+      "bytes": 60200,
+      "sha256": "326ad0f0be7f9c3670afa082f182a2fb0232d54d190c589c021924e1858b80d9"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 992,
+      "sha256": "6fb7f8c4a12efe1e7b667bf8ec42f9630eb20d9700295a858f1e717ee3484b37"
+    },
+    {
+      "path": "queries/aggregation_run.sql",
+      "bytes": 172,
+      "sha256": "2f7fbc3886f44f85cf47e7101bd6ead8e4958ee1ebc3d545e5b8becc0d0a2a34"
+    },
+    {
+      "path": "queries/brand_peer_ytd.sql",
+      "bytes": 2442,
+      "sha256": "8d6dabbcfddcd4f2f867c09b4048342412cd3b46ca4d6e3132c027ad8d85e4ea"
+    },
+    {
+      "path": "queries/mimit_daily_2026.sql",
+      "bytes": 856,
+      "sha256": "977b0292a458e2ddbb387227e70aee64aa1c753dc6fd544b71eb5cd59b8247b9"
+    },
+    {
+      "path": "queries/mimit_province_monthly_2026.sql",
+      "bytes": 951,
+      "sha256": "972d392fe55930b1a8a2637a10833bcc4605e95fe25afe13ed5ec59a472e4191"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+frequency,fuel,origin,model,horizon,reason
+month,diesel,2026-08-01,arima,1,Nonconverged statistical fit
+month,diesel,2026-08-01,arima,3,Nonconverged statistical fit
+month,diesel,2026-08-01,arima,6,Nonconverged statistical fit
+week,diesel,2022-01-03,arima,1,Nonconverged statistical fit
+week,diesel,2022-01-03,arima,4,Nonconverged statistical fit
+week,diesel,2022-01-03,arima,12,Nonconverged statistical fit
+week,diesel,2022-04-25,arima,1,Nonconverged statistical fit
+week,diesel,2022-04-25,arima,4,Nonconverged statistical fit
+week,diesel,2022-04-25,arima,12,Nonconverged statistical fit
+week,petrol,2022-02-28,arima,1,Nonconverged statistical fit
+week,petrol,2022-02-28,arima,4,Nonconverged statistical fit
+week,petrol,2022-02-28,arima,12,Nonconverged statistical fit

@@ -1,0 +1,28 @@
+{
+  "status": "SOURCE_WINDOW_PREFLIGHT_PASS",
+  "date": "2026-12-12",
+  "monthly": {
+    "origins": 57,
+    "keys": 313,
+    "variants": 9,
+    "window": 30,
+    "predictions": 2817,
+    "jobs": 513,
+    "variables": 12
+  },
+  "weekly": {
+    "origins": 64,
+    "keys": 363,
+    "variants": 3,
+    "window": 156,
+    "predictions": 1089,
+    "jobs": 192,
+    "variables": 4
+  },
+  "expected_per_model": 3906,
+  "expected_total": 11718,
+  "actual_model_inference_run": false,
+  "phase4_source_identity_pass": true,
+  "weekly_market_identity_pass": true,
+  "all_context_values_finite": true
+}

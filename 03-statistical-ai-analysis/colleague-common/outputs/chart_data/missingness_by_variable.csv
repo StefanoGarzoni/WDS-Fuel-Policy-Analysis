@@ -1,0 +1,24 @@
+panel,variable,pct_missing,n_rows,label
+demand_it_monthly,consumption_tonnes,0.0,168.0,demand_it_monthly: consumption_tonnes
+demand_it_monthly,mase_excise_eur_l,0.0,168.0,demand_it_monthly: mase_excise_eur_l
+demand_it_monthly,mase_net_price_eur_l,0.0,168.0,demand_it_monthly: mase_net_price_eur_l
+demand_it_monthly,mase_retail_price_eur_l,0.0,168.0,demand_it_monthly: mase_retail_price_eur_l
+demand_it_monthly,mimit_price_eur_l,0.0,168.0,demand_it_monthly: mimit_price_eur_l
+mobility_country_monthly,all_registrations,0.0,336.0,mob_monthly: all_registrations
+mobility_country_monthly,bev_registrations,0.0,336.0,mob_monthly: bev_registrations
+mobility_country_monthly,bev_share_pct,0.0,336.0,mob_monthly: bev_share_pct
+mobility_country_monthly,ev_share_pct,0.0,336.0,mob_monthly: ev_share_pct
+mobility_country_monthly,ob_diesel_with_tax_eur_l,0.0,336.0,mob_monthly: ob_diesel_with_tax_eur_l
+mobility_country_monthly,ob_petrol_with_tax_eur_l,0.0,336.0,mob_monthly: ob_petrol_with_tax_eur_l
+mobility_country_monthly,ob_diesel_without_tax_eur_l,0.0,336.0,mob_monthly: ob_diesel_without_tax_eur_l
+mobility_country_monthly,ob_petrol_without_tax_eur_l,0.0,336.0,mob_monthly: ob_petrol_without_tax_eur_l
+mobility_country_monthly,phev_registrations,0.0,336.0,mob_monthly: phev_registrations
+mobility_country_quarterly,bev_registrations,0.0,112.0,mob_quarterly: bev_registrations
+mobility_country_monthly,phev_share_pct,0.0,336.0,mob_monthly: phev_share_pct
+mobility_country_quarterly,elec_household_price_eur_kwh,0.0,112.0,mob_quarterly: elec_household_price_eur_kwh
+unrae_extract,registrations,10.71428571428571,336.0,unrae_extract: registrations
+mobility_country_quarterly,charging_dc_points,19.64285714285714,112.0,mob_quarterly: charging_dc_points
+mobility_country_quarterly,charging_ac_points,19.64285714285714,112.0,mob_quarterly: charging_ac_points
+mobility_country_quarterly,charging_dc_share_pct,19.64285714285714,112.0,mob_quarterly: charging_dc_share_pct
+mobility_country_monthly,mase_retail_petrol_eur_l,75.0,336.0,mob_monthly: mase_retail_petrol_eur_l
+mobility_country_monthly,mase_retail_diesel_eur_l,75.0,336.0,mob_monthly: mase_retail_diesel_eur_l

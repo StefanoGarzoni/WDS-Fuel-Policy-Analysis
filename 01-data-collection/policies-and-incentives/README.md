@@ -21,7 +21,7 @@ Every row opens a dataset README with its **official source link, contents, fiel
 
 Statuses follow the [nine-stage data lifecycle](../README.md#standard-dataset-lifecycle) and describe evidenced repository progress. A source link means **catalogued**, not downloaded; SQL import scripts do not establish that a database import ran.
 
-## Post-S09 recovery (P01-P07), 2026-12-03
+## Post-S09 recovery (P01-P07)
 
 Every dataset in this category has its [P01-P07](../POST_S09_RECOVERY.md) disposition and an additive certificate (GR1). Each certificate is valid only for its listed rows and leaves the earlier S09 unchanged. Each P06 ran in a disposable SQL Server container. No persistent database is deployed, and no independent human review was performed.
 
@@ -44,7 +44,7 @@ This classification reads the status column of each register as of 2026-12-03. T
 
 | Class | Issues | Effect |
 | --- | --- | --- |
-| Accepted by owner decision (2026-12-03) | AFIR-009 (building and smart-charging scope; Gazzetta Ufficiale reuse basis, which also concerns charging-grants), CG-023 (ARERA ARG/elt 242/10), DISC-EVT-012 (national decree-law of 17 September 2026), EUC-014 (Art. 4 phase-in key), LEZ-003, LEZ-015, LEZ-016 (owner handoffs: BURL start dates, history before 2020-09-27, publication dates), LEZ-013 (reuse terms) | Closed without additions: the owner closed the category as is. No rows are created and the dates stay null |
+| Accepted by scope decision | AFIR-009 (building and smart-charging scope; Gazzetta Ufficiale reuse basis, which also concerns charging-grants), CG-023 (ARERA ARG/elt 242/10), DISC-EVT-012 (national decree-law of 17 September 2026), EUC-014 (Art. 4 phase-in key), LEZ-003, LEZ-015, LEZ-016 (manual retrievals: BURL start dates, history before 2020-09-27, publication dates), LEZ-013 (reuse terms) | Closed without additions: the owner closed the category as is. No rows are created and the dates stay null |
 | Access blocked or source unavailable | AFIR-003 (consolidated texts HTTP 404), AFIR-IT-002 (PNIRE plan texts), DISC-EVT-002 (BGBl HTTP 403), DISC-EVT-005 (Lombardia), LEZ-001 (Comune di Milano), EBB-001 (dashboard export) | No bypass attempted; the affected values are absent |
 | Authenticity or version of the text | AFIR-IT-001, ENV-001 (non-authentic Normattiva texts, flagged), ENV-002 (v1 decree rows excluded; shares certified additively from the authentic Gazzetta), AFIR-IT-004 (one update window uncovered, Gazzetta check blocked), LEZ-017 (municipal republication of the annex), EUC-008 (cross-folder evidence) | Rows are flagged; use them with the flag |
 | Conflicting or ambiguous sources | EUC-011, EUC-012, EVI-003, EVI-011, EVI-013, EVI-014, EVI-015, LEZ-004, LEZ-009, LEZ-010, CG-014 | Loaded as printed, or with an explicit flag; NULL is never imputed |
@@ -53,7 +53,7 @@ This classification reads the status column of each register as of 2026-12-03. T
 | By design, no missing value | AFIR-IT-006, AFIR-010, ENV-004, ENV-008, EBB-002, EBB-004, EBB-005, DISC-EVT-001, LEZ-012 | Documented modelling choices |
 | Documentation or repository | CG-018, DISC-EVT-008 (byte form of v1 fingerprints), ENV-013, EBB-010 (cross-dataset review with ev-incentives) | No data value affected |
 
-**Integration:** the whole block (68 canonical migrations, 16 loaders twice, 19 validators) passed on a disposable full schema ([proof](integration/processed/POLICY_BLOCK_SQL_RUN.log)). The persistent-build step is staged as [B03D](../database/B03D_INTEGRATED_LOAD_20261203.md), for the owner to run after B03C R2.
+**Integration:** the whole block (68 canonical migrations, 16 loaders twice, 19 validators) passed on a disposable full schema ([proof](integration/processed/POLICY_BLOCK_SQL_RUN.log)).
 
 **Category close is still open:** the B03D real SQL run, GitHub-first retrieval, full replay, integrated SQL build, backup and independent restore per the [database contract](../database/BUILD_RESTORE.md).
 
@@ -75,6 +75,6 @@ Grant programs and bookings, EV ownership benefits, emission rules, LEZ and char
 
 [Collection workflow and SQL-compatible data contract](../README.md).
 
-## Persistent integration — 2026-12-05
+## Persistent integration
 
 8/8 selected datasets integrated in B03D R2, 15 source IDs, 268 snapshots and 2,008 added physical rows including provenance. [Evidence review](../database/b03d_review_20261205.json) · [Guarded execution and validator exceptions](../database/B03D_INTEGRATED_LOAD_20261203.md). Full raw re-extraction, eight legacy validator scope exceptions, B04 and final restore remain open.

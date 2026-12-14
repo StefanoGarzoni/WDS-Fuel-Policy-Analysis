@@ -1,0 +1,2 @@
+# A04.1 2026 extension - methodology
+Period: Jan-Oct of each year 2019..2026 (Oct 2026 is the last complete month of the preliminary workbook; no annualisation, no partial-year vs full-year comparison). 2026 consumption = `preliminary_monthly_workbook` (published in THS_T, converted to tonnes), kept in a separate panel (`demand_it_monthly_2026.parquet`); 2019-2025 = definitive. Cross-vintage comparison, revisions possible. Prices: MASE retail, consumption-weighted over the 10 months. Tab 9 "internal market reported" (different perimeter, 3-8% higher for diesel) is not used.

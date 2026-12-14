@@ -1,0 +1,12 @@
+{
+  "source_rows": 312,
+  "observed_months_by_series": {
+    "crude_total": 104,
+    "crude_russia": 104,
+    "emergency_stock": 104
+  },
+  "models": 24,
+  "skipped": 0,
+  "original_vintages_only": true,
+  "no_causal_claim": true
+}

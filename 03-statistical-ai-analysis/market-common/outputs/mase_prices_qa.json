@@ -1,0 +1,23 @@
+{
+  "rows": 2874,
+  "keys": [
+    "frequency",
+    "period_start",
+    "fuel_type"
+  ],
+  "missing": {
+    "source_id": 0,
+    "source_snapshot_sha256": 0,
+    "period_start": 0,
+    "frequency": 0,
+    "fuel_type": 0,
+    "retail_price_eur_l": 0,
+    "net_price_eur_l": 2206,
+    "vat_eur_l": 2206,
+    "excise_eur_l": 2206,
+    "source_report_date": 668
+  },
+  "seconds": 0.064,
+  "min_period_start": "1999-01-01 00:00:00",
+  "max_period_start": "2026-11-09 00:00:00"
+}

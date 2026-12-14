@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11T20:12:17+01:00",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "branch": "phase3/colleague-demand-ev",
+  "restore_status": "PASS_INDEPENDENT_RESTORE_REGRESSION",
+  "restore_seconds": 815.301,
+  "database": "WDS_analytical_restore_7ed5e8ece8940977",
+  "release_tag": "wds-analytical-opt08-20261211",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "independent_restore_pass": true,
+  "full_db_modified": false,
+  "evidence_zip": {
+    "name": "WDS_OPT09_EVIDENCE_1797014978946745900.zip",
+    "bytes": 498481,
+    "sha256": "3d8dd1cf1f43a2113830f746fd865b1063e94e816b475dfba79f8004dd7d3309"
+  },
+  "host": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu_threads": 24,
+    "ram_gb": "31,1",
+    "docker_image_store": "containerd (IMAGE_LOCAL patch in delivery.py, local only, not committed)"
+  },
+  "python": "3.11.9",
+  "packages": {
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "pyodbc": "5.5.0",
+    "keyring": "25.7.0",
+    "jupyterlab": "4.6.7"
+  },
+  "reader_smoke": {
+    "login": "wds_research_reader",
+    "fuel_prices_province_monthly_rows": 423402,
+    "can_select": 1,
+    "can_update": 0
+  }
+}

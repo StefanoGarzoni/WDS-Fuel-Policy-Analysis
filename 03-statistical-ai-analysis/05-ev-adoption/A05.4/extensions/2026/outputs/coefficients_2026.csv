@@ -1,0 +1,7 @@
+analysis_id,model_id,target,term,estimate,std_error,ci_low,ci_high,p_value,n_obs,unit,window,method,status
+A05.4,panel_countryFE_qoy_to_2025Q4,d_bev_share_pp,dlog_points,-1.7338025453866783,1.3979285281725529,-4.473692113565969,1.0060870227926118,0.21487720321399917,86,pp per log point,to_2025Q4,as main P1 / I1,ok
+A05.4,italy_qoy_to_2025Q4,d_bev_share_pp,dlog_points,0.673498307548809,2.8882379908946727,-4.987344133385074,6.334340748482692,0.8156165347896063,23,pp per log point,to_2025Q4,as main P1 / I1,ok
+A05.4,panel_countryFE_qoy_to_2026Q2_provisional,d_bev_share_pp,dlog_points,-2.5805501725339988,1.3881925055028026,-5.3013574869279125,0.140257141859915,0.06303731863635462,94,pp per log point,to_2026Q2_provisional,as main P1 / I1,provisional
+A05.4,italy_qoy_to_2026Q2_provisional,d_bev_share_pp,dlog_points,0.08991179280854326,2.7112082055705238,-5.223958644699151,5.403782230316237,0.9735446050500703,25,pp per log point,to_2026Q2_provisional,as main P1 / I1,provisional
+A05.4,panel_countryFE_qoy_to_2026Q3_check,d_bev_share_pp,dlog_points,-3.0454911919854792,1.3666714349711075,-5.724117983228524,-0.366864400742434,0.025853825493992198,98,pp per log point,to_2026Q3_check,as main P1 / I1,provisional
+A05.4,italy_qoy_to_2026Q3_check,d_bev_share_pp,dlog_points,2.3478095109049675,2.817689859883186,-3.1747611340697888,7.870380155879724,0.4047098653921558,26,pp per log point,to_2026Q3_check,as main P1 / I1,provisional

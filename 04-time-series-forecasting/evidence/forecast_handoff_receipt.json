@@ -1,0 +1,22 @@
+{
+  "status": "P4_FORECAST_HANDOFF_PASS",
+  "date": "2026-12-12",
+  "verified_commit": "e1de939d6dc11c1e214484bc1843af003b807d04",
+  "remote_head_confirmed_before_documentation_update": true,
+  "owner_exit_code": 0,
+  "archive_file_counts": {
+    "S01": 36,
+    "S02": 36,
+    "S03": 52
+  },
+  "files": 124,
+  "manifests": 4,
+  "manifest_artifacts": 117,
+  "png": 28,
+  "svg": 28,
+  "chart_csv": 28,
+  "sql_access": false,
+  "models_refitted": false,
+  "scientific_scope": "retrospective archived-vintage forecasting, conditional scenarios and uncertainty; not live forecast",
+  "verification_basis": "owner terminal output plus remote branch head; documentation-only follow-up"
+}

@@ -1,0 +1,7 @@
+event_id,fuel_family,pre_start,pre_end,post_start,post_end,pre_n,post_n,estimator,delta_cent_l,coverage_pass,chart_value_unit
+IT_2023_restore,diesel,-28,-2,0,6,27,7,mean,10.288911080834673,True,cent/L
+IT_2023_restore,diesel,-15,-2,0,6,14,7,mean,13.679718729201817,True,cent/L
+IT_2023_restore,diesel,-8,-2,0,6,7,7,mean,14.614202320360391,True,cent/L
+IT_2023_restore,petrol,-28,-2,0,6,27,7,mean,11.043811209071187,True,cent/L
+IT_2023_restore,petrol,-15,-2,0,6,14,7,mean,14.18103603309726,True,cent/L
+IT_2023_restore,petrol,-8,-2,0,6,7,7,mean,15.092525015298918,True,cent/L

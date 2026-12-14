@@ -1,0 +1,125 @@
+{
+  "commit": "a0199aa1e50db1f495b4b5d84949ca197c16c15e",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "database": "WDS_analytical_restore_a83b59ef93d66d1f",
+  "study_start": "2019-01-01",
+  "study_end_exclusive": "2026-01-01",
+  "utc": "2026-12-11T18:25:54.496130+00:00",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A01.2",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A01_2_01_diesel.png",
+      "bytes": 142430,
+      "sha256": "1132e3fe01c2065a40bf2678f0daa989671e8215563f8a8147ec8bcf9233da53"
+    },
+    {
+      "path": "figures/A01_2_01_diesel.svg",
+      "bytes": 56650,
+      "sha256": "7c7317c247554f46e1a6dd0be5f147fece771f095b68ac72df251e9f20f897cb"
+    },
+    {
+      "path": "figures/A01_2_01_petrol.png",
+      "bytes": 142353,
+      "sha256": "dea320edc16ebed08976a87c7f01883243e726ef23f08150920669de1339f35d"
+    },
+    {
+      "path": "figures/A01_2_01_petrol.svg",
+      "bytes": 54791,
+      "sha256": "81026ef4c0a547b7c2f132a37e1305538127eeba8285c20dacb9fe8cb381ea94"
+    },
+    {
+      "path": "figures/A01_2_02.png",
+      "bytes": 236580,
+      "sha256": "3368db3970bede209c7a7e4b49096becca9173fd4cef5cc26c98cacd2f7fc894"
+    },
+    {
+      "path": "figures/A01_2_02.svg",
+      "bytes": 42729,
+      "sha256": "19f052f7ac8013bc7a8e3b65829368ea88473db7535cc3a151609e341a29af46"
+    },
+    {
+      "path": "figures/A01_2_03_diesel.png",
+      "bytes": 75905,
+      "sha256": "317b623221ca978e10dc984bde985abd79fda4084e6faa94fef006f0bc5da401"
+    },
+    {
+      "path": "figures/A01_2_03_diesel.svg",
+      "bytes": 40657,
+      "sha256": "580e33162e701a8fffa13041e6711c90dde8ceafb2994eda553cc15fbe6d3e5e"
+    },
+    {
+      "path": "figures/A01_2_03_petrol.png",
+      "bytes": 74731,
+      "sha256": "92a7765611bdf79c3d2a07b672dc334cd1eef17e7d8e42653c6a090d58d6e657"
+    },
+    {
+      "path": "figures/A01_2_03_petrol.svg",
+      "bytes": 40077,
+      "sha256": "7b412aacadd350be068474ee4fdab99c0a8f829a924a899f608dc00e3a2df97b"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_01_diesel.csv",
+      "bytes": 3222,
+      "sha256": "0093d6cbbe27e05d71ade968a3eb4c0566117561b4d55a34515d6edc4448d2c1"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_01_petrol.csv",
+      "bytes": 3234,
+      "sha256": "b3e2de63c3dea2c3accf6bab45a073bbc82ec0c59c7589d6c81074639c74eafb"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_02.csv",
+      "bytes": 19134,
+      "sha256": "cbc54ad4ebd5c3f10f0aed70574019f501137223c057d1a4caeac1bae387fcf0"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_03_diesel.csv",
+      "bytes": 2428,
+      "sha256": "a9f30e096bcbe1f75d8cd554f3e705b78aa974fd7f3e322962c30d7b76d99f3d"
+    },
+    {
+      "path": "outputs/chart_data/A01_2_03_petrol.csv",
+      "bytes": 2442,
+      "sha256": "db0c128e703ab9bbfb5ce8d4edb55b02e29156f12f786610762067fe73d3f416"
+    },
+    {
+      "path": "outputs/province_annual_native.csv",
+      "bytes": 202411,
+      "sha256": "7e5f3fc2663c54036ee0451589354a9148cc54f76146008c6506faa3e750b8a1"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 199,
+      "sha256": "262a184ad04d354551afa165575983ed1d47f6051eac0418021eefd6d3867c91"
+    },
+    {
+      "path": "outputs/regional_annual.csv",
+      "bytes": 41003,
+      "sha256": "9adf1b871ae7fe1c188fa0db648963a590a43bcc69a29576226de4756cddb848"
+    },
+    {
+      "path": "outputs/regional_dispersion.csv",
+      "bytes": 16261,
+      "sha256": "f40351e0973fb0a5449bf34d38812454d028fb0d9344425b099c51592cbfc44e"
+    },
+    {
+      "path": "outputs/regional_monthly.csv",
+      "bytes": 1006586,
+      "sha256": "6a82124ce76c2d0e15a477090b0643bc2fd93789b70e5531b86d522e5d314584"
+    },
+    {
+      "path": "outputs/regional_national_gap.csv",
+      "bytes": 608154,
+      "sha256": "b63c51d4621f8dec1b9414108f8b760551dbee88cb9998098254d6df84b48f80"
+    }
+  ]
+}

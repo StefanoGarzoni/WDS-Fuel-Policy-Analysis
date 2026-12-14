@@ -1,0 +1,33 @@
+{
+  "analysis_id": "A04.1-ext2026",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528",
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly_2026.parquet": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9"
+  },
+  "period": "Jan-Oct 2019..2026",
+  "definitions": "equal-period totals; price = consumption-weighted MASE retail",
+  "n_input_rows": 188,
+  "n_output_rows": 16,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 1.06,
+  "output_sha256": {
+    "equal_period_comparison.csv": "81ef37eb7412ce4f36d87c0f99e9b1656ae33214eddb3932a20af7f14956c422",
+    "monthly_yoy_2026.csv": "eb44a8ac89fc81ec16404d133566cfb1f77bfc55989448129e63527e6ee62e4c",
+    "qa.json": "42937e6a78fcb581d474c8525a32db497adc029b5f682cd3435a52b508f1405e",
+    "chart_data/A04.1x26_fig01_jan_oct_totals.csv": "81ef37eb7412ce4f36d87c0f99e9b1656ae33214eddb3932a20af7f14956c422",
+    "chart_data/A04.1x26_fig02_monthly_yoy_2026.csv": "eb44a8ac89fc81ec16404d133566cfb1f77bfc55989448129e63527e6ee62e4c"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "commit": "4429d773ca8496b927906ced728b313e42b7722d",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "p4_s01_archive_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "p3_s06_archive_sha256": "8e87c70ad1dc094126d6a4fedd1920b4857d5ff52406269855caa94ba050779c",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.1"
+  },
+  "scientific_review_pending": true,
+  "status": "RUN_PASS",
+  "qa": {
+    "monthly_series": 2,
+    "observed_prediction_rows": 1540,
+    "failed_fit_attempts_after_retry": 0,
+    "selection_rows": 6,
+    "scenario_rows": 168,
+    "scenario_origin": "2026-10",
+    "vat_assumption": 0.22,
+    "future_actual_covariates_used": false,
+    "assumed_availability_lags_months": {
+      "oil": 1,
+      "stock": 3
+    },
+    "reference_period_not_point_in_time_certified": true,
+    "test_previously_explored": true,
+    "sql_access": false
+  },
+  "seconds": 11.493,
+  "png_figures": 8,
+  "chart_csv": 8
+}

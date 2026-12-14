@@ -1,23 +1,17 @@
-# Phase 04 — Time-Series Forecasting
+# Phase 4 — Time-series forecasts
 
-Predict Italian petrol and diesel prices using explicitly defined forecast horizons and chronological evaluation.
+Can we predict Italian pump prices more accurately than repeating the latest observation? The benchmark covers petrol and diesel at 1, 4 and 12 weeks and 1, 3 and 6 months. Selection uses 2022–2024 validation errors. The test uses 2025–2026 forecast origins with observed targets.
 
-## What belongs in this branch
+[Scientific overview](SCIENTIFIC_OVERVIEW.md) · [Design](RESEARCH_DESIGN.md) · [Results](RESULTS.md) · [Archived forecasts](FORECAST_HANDOFF.md)
 
-| Workstream / artifact | What it contains |
-| --- | --- |
-| **Forecast datasets** | Weekly and monthly series with known-at-prediction-time covariates. |
-| **Baselines** | Last-value and seasonal-naïve forecasts. |
-| **Models** | ARIMA/SARIMAX, lagged regression, boosting and temporal neural approaches where justified. |
-| **Backtesting** | Rolling/expanding windows, MAE/RMSE, horizon-specific errors and intervals. |
-| **Scenario analysis** | Conditional oil-price or fiscal assumptions kept separate from unconditional forecasts. |
+## Experiments
 
-## Workflow
+1. [Benchmark](01-forecast-benchmark/) compares persistence, seasonal rules, statistical models, Ridge and boosting.
+2. [Conditional SARIMAX](02-conditional-sarimax/) models net prices and reconstructs gross prices using fiscal assumptions.
+3. [Robustness](03-forecast-robustness/) tests combinations and interval coverage. [Dynamic scenarios](04-dynamic-scenarios/) examine hypothetical oil and excise changes.
 
-`Forecast datasets` → `Baselines` → `Models` → `Backtesting` → `Scenario analysis`.
+At one week, selected models reduce mean absolute error against persistence by 24.1% for petrol and 4.8% for diesel. At twelve weeks both selected models lose to persistence. Scenario responses depend on assumptions and carry no causal interpretation.
 
-## Connection to the rest of the repository
+## Reproduction
 
-Inputs: time-aligned validated price and market series plus supported policy/EV features. Outputs: backtest tables, reproducible models, forecast plots and model comparisons in EUR/L.
-
-See [project navigation](../README.md) for the full six-phase hierarchy.
+The [scripts](scripts/) include the benchmark, conditional and robustness runners and archive checks. Retain the original selection before comparing [pretrained models](../04.5-foundation-model-forecasting/README.md). [Verification record for 124 files](evidence/forecast_handoff_receipt.json) · [Decisions](DECISIONS.md)

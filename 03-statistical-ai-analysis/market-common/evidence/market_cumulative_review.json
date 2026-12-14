@@ -1,0 +1,17 @@
+{
+  "status": "PASS_ARCHIVE_RECONCILIATION",
+  "archives": 6,
+  "distinct_destination_files": 610,
+  "manifests": 28,
+  "manifest_artifacts": 576,
+  "png": 125,
+  "svg": 125,
+  "chart_csv": 125,
+  "crc_and_manifest_hashes_verified_independently": true,
+  "duplicate_destinations": 0,
+  "committed_blob_verification_pending": false,
+  "parquet_independent_decode": false,
+  "committed_blob_verification_owner_pass": true,
+  "verified_commit": "2e217045e9ea921d0042c39ffabdf4eccec75fab",
+  "remote_head_confirmed": true
+}

@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly indicators if available
 - **Role in the study:** Road and freight activity, particularly relevant for diesel consumption.
 
-**Current stage:** S09 · Analysis Ready for the explicitly selected and tested scope — [certificate](CERTIFICATION.md). Earlier checkpoints below are historical. Scoped SQL and analytical proof; final integrated database remains M5.
+**Current stage:** S09 · Analysis Ready for the explicitly selected and tested scope — [certificate](CERTIFICATION.md). Scoped SQL and analytical proof; final integrated database remains M5.
 
 ## What this directory contains
 
@@ -38,7 +38,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Natural record key | Native flow/export/dimension tuple/period or report object/page/table/physical locator; network/unit/vehicle class/benchmark/edition |
 | Proposed fields | road/network, vehicle class, period, traffic intensity and/or freight flows. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
-| Database state | Verified scoped SQL; no permanent integrated deployment ([certificate](CERTIFICATION.md)) |
+| Database state | Verified SQL scope ([certificate](CERTIFICATION.md)) |
 
 Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
 
@@ -46,27 +46,4 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 
 Road and freight activity, particularly relevant for diesel consumption. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
-Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
-
-[MIT summary extraction](../S05_MIT_ROAD_SUMMARY_20261206.md) covers four recent reports and eight tables, keeping vehicle-km/TGM, benchmark, period and edition distinct. No graph estimates.
-
-[Closure review and historical supplement](../S06_CLOSURE_REVIEW_20261206.md): Targeted review staged for CNIT motorway levels and MIT fuel-specific mileage estimates; no new extraction claim.
-
-[Road supplement and fixed-PC inputs](../S06_ROAD_SUPPLEMENT_AND_FIXED_PC_INPUTS_20261206.md): owner targeted review PASS; 1457 selected road positions, 573 repeated equal CNIT keys, 645 distinct CNIT keys, eight MIT unit-conflict positions held. Local normalization PASS, final transfer consolidation staged; canonical SQL and S09 pending.
-
-[Road and canonical document PASS](../CAT4_ROAD_CANONICAL_PASS_20261207.md): seven raw PDFs and two structured files published and remotely verified, 81,149 canonical document positions SQL PASS, incremental 43,641, repeat-zero and rollback PASS. 326 historic positions held locally. Native canonical integration and S09 pending.
-
-
-**2026-12-07 latest checkpoint:** Two full Eurostat canonical scopes PASS (334,844 numeric observations); selected document SQL PASS; material residual document decisions and S08/S09 remain. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).
-
-
-[Material review PASS and bounded candidates](../CAT4_MATERIAL_REVIEW_PASS_20261207.md): 6/6 gates, 333 actual independently extracted new candidate positions, selected macro/visual original replay staged. No S09 increment or repeated full SQL. Actual new source publication and additive SQL pending.
-
-
-[Final material original replay PASS and incremental gate](../CAT4_FINAL_MATERIAL_INCREMENTAL_20261208.md): 2670 original-replayed positions, 32 additional visual printed road values, total delta 2702. Incremental SQL/publication staged, no S09 increment; no full native gate repetition.
-
-
-[Final incremental SQL and publication PASS; S08 gate](../CAT4_FINAL_INCREMENTAL_PASS_20261208.md): 2702 selected additions (83851 cumulative document positions), 13 new raw originals and three structured exports verified. M1.2 closed for selected scope; M1.3 bounded analytical gate staged; no S09 increment or full-category simultaneous persistence.
-
-
-**2026-12-08 latest checkpoint:** [S09 certificate](CERTIFICATION.md) supersedes previous pending stage labels; [global gap audit](../../gap-audit/M2_BASELINE_20261208.md) started. Full DB validation and any selected future recovery remain separate.
+[Dataset certificate](CERTIFICATION.md) · [Coverage and validation](../CAT4_S09_CERTIFICATION_20261208.md) · [Analytical database](../../../02.5-database-engineering/README.md)

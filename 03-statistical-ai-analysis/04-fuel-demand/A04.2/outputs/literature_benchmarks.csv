@@ -1,0 +1,4 @@
+study,reference,data,method,quantity,reported_value,relation_to_A04.2
+ST016,Marabucci & Marchetti 2023,Italy aggregate monthly 2002-02/2020,BVAR recursive,impact elasticity,-0.22 (diesel) to -0.31,"benchmark (different method, sample, no 2020+)"
+ST007,Bardazzi & Pazienza 2024,Italy household pseudo-panel 1997-2019,system GMM dynamic partial adjustment,short-run oil-price elasticity,"-0.073 petrol (s.e. 0.006), -0.143 diesel (0.010)",benchmark (micro data; net-price proxy)
+ST050,Bonnet et al. 2025,France bank transactions 2021-09..2023-02,"panel IV, anticipation windows excluded",short-run price elasticity,-0.31 (s.e. 0.08) preferred IV; -0.19 OLS,"benchmark (identified, France, daily)"

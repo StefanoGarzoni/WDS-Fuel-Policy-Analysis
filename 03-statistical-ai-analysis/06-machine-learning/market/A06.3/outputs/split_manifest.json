@@ -1,0 +1,628 @@
+{
+  "test_cutoff": "2025-01-01",
+  "validation_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "seed": 42,
+  "selection": "equal-year validation MAE only",
+  "series": [
+    {
+      "source": "MASE",
+      "frequency": "month",
+      "country": "IT",
+      "fuel": "diesel",
+      "series_id": "IT_month_diesel",
+      "calendar_rows": 94,
+      "complete_rows": 93,
+      "excluded_rows": 1,
+      "train_start": "2019-02-01",
+      "train_end": "2024-12-01",
+      "test_start": "2025-01-01",
+      "test_end": "2026-10-01",
+      "n_train": 71,
+      "n_test": 22,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ],
+        "prior_events": [
+          "energy_acts_prior",
+          "first_increase_prior",
+          "first_decrease_prior"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 35,
+          "n_validation": 12,
+          "train_end": "2021-12-01",
+          "validation_start": "2022-01-01",
+          "validation_end": "2022-12-01"
+        },
+        {
+          "year": 2023,
+          "n_train": 47,
+          "n_validation": 12,
+          "train_end": "2022-12-01",
+          "validation_start": "2023-01-01",
+          "validation_end": "2023-12-01"
+        },
+        {
+          "year": 2024,
+          "n_train": 59,
+          "n_validation": 12,
+          "train_end": "2023-12-01",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-01"
+        }
+      ]
+    },
+    {
+      "source": "MASE",
+      "frequency": "month",
+      "country": "IT",
+      "fuel": "petrol",
+      "series_id": "IT_month_petrol",
+      "calendar_rows": 94,
+      "complete_rows": 93,
+      "excluded_rows": 1,
+      "train_start": "2019-02-01",
+      "train_end": "2024-12-01",
+      "test_start": "2025-01-01",
+      "test_end": "2026-10-01",
+      "n_train": 71,
+      "n_test": 22,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ],
+        "prior_events": [
+          "energy_acts_prior",
+          "first_increase_prior",
+          "first_decrease_prior"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 35,
+          "n_validation": 12,
+          "train_end": "2021-12-01",
+          "validation_start": "2022-01-01",
+          "validation_end": "2022-12-01"
+        },
+        {
+          "year": 2023,
+          "n_train": 47,
+          "n_validation": 12,
+          "train_end": "2022-12-01",
+          "validation_start": "2023-01-01",
+          "validation_end": "2023-12-01"
+        },
+        {
+          "year": 2024,
+          "n_train": 59,
+          "n_validation": 12,
+          "train_end": "2023-12-01",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-01"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "DE",
+      "fuel": "diesel",
+      "series_id": "DE_week_diesel",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "DE",
+      "fuel": "petrol",
+      "series_id": "DE_week_petrol",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "ES",
+      "fuel": "diesel",
+      "series_id": "ES_week_diesel",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "ES",
+      "fuel": "petrol",
+      "series_id": "ES_week_petrol",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "FR",
+      "fuel": "diesel",
+      "series_id": "FR_week_diesel",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "FR",
+      "fuel": "petrol",
+      "series_id": "FR_week_petrol",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "IT",
+      "fuel": "diesel",
+      "series_id": "IT_week_diesel",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    },
+    {
+      "source": "Oil Bulletin",
+      "frequency": "week",
+      "country": "IT",
+      "fuel": "petrol",
+      "series_id": "IT_week_petrol",
+      "calendar_rows": 411,
+      "complete_rows": 386,
+      "excluded_rows": 25,
+      "train_start": "2019-01-21",
+      "train_end": "2024-12-30",
+      "test_start": "2025-01-06",
+      "test_end": "2026-11-16",
+      "n_train": 288,
+      "n_test": 98,
+      "feature_groups": {
+        "oil_usd": [
+          "d_usd_L0",
+          "d_usd_L1",
+          "d_usd_L2",
+          "d_usd_L3",
+          "d_usd_L4"
+        ],
+        "fx": [
+          "d_fx_L0",
+          "d_fx_L1",
+          "d_fx_L2",
+          "d_fx_L3",
+          "d_fx_L4"
+        ],
+        "price_dynamics": [
+          "d_price_L1"
+        ]
+      },
+      "folds": [
+        {
+          "year": 2022,
+          "n_train": 136,
+          "n_validation": 47,
+          "train_end": "2021-12-20",
+          "validation_start": "2022-01-17",
+          "validation_end": "2022-12-26"
+        },
+        {
+          "year": 2023,
+          "n_train": 183,
+          "n_validation": 52,
+          "train_end": "2022-12-26",
+          "validation_start": "2023-01-02",
+          "validation_end": "2023-12-25"
+        },
+        {
+          "year": 2024,
+          "n_train": 235,
+          "n_validation": 53,
+          "train_end": "2023-12-25",
+          "validation_start": "2024-01-01",
+          "validation_end": "2024-12-30"
+        }
+      ]
+    }
+  ]
+}

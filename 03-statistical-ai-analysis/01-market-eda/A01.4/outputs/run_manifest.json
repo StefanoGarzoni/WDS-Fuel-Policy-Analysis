@@ -1,0 +1,130 @@
+{
+  "commit": "a0199aa1e50db1f495b4b5d84949ca197c16c15e",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "database": "WDS_analytical_restore_a83b59ef93d66d1f",
+  "study_start": "2019-01-01",
+  "study_end_exclusive": "2026-01-01",
+  "utc": "2026-12-11T18:25:54.496130+00:00",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A01.4",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A01_4_01_diesel.png",
+      "bytes": 321642,
+      "sha256": "5471bce242e5e92525b66c786b650ae1febe12a2177e353ca269c9c9382be4e9"
+    },
+    {
+      "path": "figures/A01_4_01_diesel.svg",
+      "bytes": 70861,
+      "sha256": "215de652141fb16fe4b2afb0d33bc76c0ceabdfa06c93f040e56eadc49b1dad6"
+    },
+    {
+      "path": "figures/A01_4_01_euro95.png",
+      "bytes": 323839,
+      "sha256": "d932fafd28f59ad8fbfdb431635d9177a97be7c17ed3d461456e03bb611ec438"
+    },
+    {
+      "path": "figures/A01_4_01_euro95.svg",
+      "bytes": 70318,
+      "sha256": "1ba5b0511ece6aa319d4dfb55adc71e5255ffe02b04e96a6464e4029fec7de54"
+    },
+    {
+      "path": "figures/A01_4_02_diesel.png",
+      "bytes": 306414,
+      "sha256": "f9dfa9260c7371c3e5767ea337fe34051ed738702869c25780d4cde8d03fe6de"
+    },
+    {
+      "path": "figures/A01_4_02_diesel.svg",
+      "bytes": 70398,
+      "sha256": "ad28c2e0ad47cdcd16a0c88e9d5ffdf0f6f5aaf97bb384a65da221c3b7c37ad3"
+    },
+    {
+      "path": "figures/A01_4_02_euro95.png",
+      "bytes": 315294,
+      "sha256": "4fd9b06e0c09b1e9053b055f9224bf413b0c3b19620747f83f85fc0fa1c6b0e7"
+    },
+    {
+      "path": "figures/A01_4_02_euro95.svg",
+      "bytes": 69782,
+      "sha256": "221f24178c272e4b673a7325045feba2e65db03fee3a6ff09a59d7e95b6800e5"
+    },
+    {
+      "path": "figures/A01_4_03_diesel.png",
+      "bytes": 287142,
+      "sha256": "d4aea3d7c2cceba6adf1134c57014402802412fdd30eb0091c07112480b529b0"
+    },
+    {
+      "path": "figures/A01_4_03_diesel.svg",
+      "bytes": 59407,
+      "sha256": "ed8b96e875a4d73b2d2363b26b68c179a7fd97779639313b4651f63a3be44edf"
+    },
+    {
+      "path": "figures/A01_4_03_euro95.png",
+      "bytes": 286874,
+      "sha256": "ae458f53980671f09af7f01afb5dd3453241c7b8d87003ba6cc77dac15c8478c"
+    },
+    {
+      "path": "figures/A01_4_03_euro95.svg",
+      "bytes": 59171,
+      "sha256": "3097c621b1f5de85c7e84c2eab3c511fa72458017d520ff91be341595c8fece8"
+    },
+    {
+      "path": "outputs/chart_data/A01_4_01_diesel.csv",
+      "bytes": 217575,
+      "sha256": "55384209b41b3b8e47b412c902fd21564bf2d7a063e1e83a9bda6f6b1f18fbc3"
+    },
+    {
+      "path": "outputs/chart_data/A01_4_01_euro95.csv",
+      "bytes": 217634,
+      "sha256": "eab54a808df70f636a42e16b1f8c2bb27504d1853e74fae193e38296a4aff8f6"
+    },
+    {
+      "path": "outputs/chart_data/A01_4_02_diesel.csv",
+      "bytes": 217575,
+      "sha256": "55384209b41b3b8e47b412c902fd21564bf2d7a063e1e83a9bda6f6b1f18fbc3"
+    },
+    {
+      "path": "outputs/chart_data/A01_4_02_euro95.csv",
+      "bytes": 217634,
+      "sha256": "eab54a808df70f636a42e16b1f8c2bb27504d1853e74fae193e38296a4aff8f6"
+    },
+    {
+      "path": "outputs/chart_data/A01_4_03_diesel.csv",
+      "bytes": 191388,
+      "sha256": "05c5a1ab90660aadc2017dff9991b7502460fa353755c64d73a5fd7bb88f5b44"
+    },
+    {
+      "path": "outputs/chart_data/A01_4_03_euro95.csv",
+      "bytes": 191953,
+      "sha256": "820149b15651581d00acf3a17535b8e084bdda75d1fc3103a39376a52e14bd46"
+    },
+    {
+      "path": "outputs/eu_annual.csv",
+      "bytes": 3292,
+      "sha256": "3693f524f5135c31605a8e60ce4a06e5e032fcc83921e55021fbfbf4be9998bb"
+    },
+    {
+      "path": "outputs/eu_weekly.csv",
+      "bytes": 403684,
+      "sha256": "1bb13344a06a4a7abd25b0e70aac8ac223c7f18898d3313e431236b714e0b8d5"
+    },
+    {
+      "path": "outputs/eu_weekly_it_gaps.csv",
+      "bytes": 368164,
+      "sha256": "b4cd9ba925076179d11e9b75c467c50fd8a85c84593be74128bb465de78ee49a"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 124,
+      "sha256": "38c24265817812f28480d963ba21e332594dc75aa580b841035f06cb70428b58"
+    }
+  ]
+}

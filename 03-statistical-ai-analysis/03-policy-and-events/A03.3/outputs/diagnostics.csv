@@ -1,0 +1,7 @@
+analysis_id,model_id,target,fuel_family,timing,n_obs,method,window,unit,status,r_squared,sample_start,sample_end,condition_number
+A03.3,d_net_same,d_net,diesel,same,91,OLS_calendar_HAC,2019–2026-10,log-change per unit of regressor,exploratory association,0.5157530248266453,2019-03-01,2026-09-01,23.130812694557203
+A03.3,d_net_prior,d_net,diesel,prior,92,OLS_calendar_HAC,2019–2026-10,log-change per unit of regressor,exploratory association,0.49436710896801483,2019-03-01,2026-10-01,23.777399339780725
+A03.3,d_oil_same,d_oil,common,same,91,OLS_calendar_HAC,2019–2026-10,log-change per unit of regressor,exploratory association,0.10539383891611931,2019-03-01,2026-09-01,13.898905440914204
+A03.3,d_oil_prior,d_oil,common,prior,92,OLS_calendar_HAC,2019–2026-10,log-change per unit of regressor,exploratory association,0.15470403327580606,2019-03-01,2026-10-01,13.508912119843677
+A03.3,d_net_same,d_net,petrol,same,91,OLS_calendar_HAC,2019–2026-10,log-change per unit of regressor,exploratory association,0.5609441254860703,2019-03-01,2026-09-01,28.127362509554807
+A03.3,d_net_prior,d_net,petrol,prior,92,OLS_calendar_HAC,2019–2026-10,log-change per unit of regressor,exploratory association,0.5295095725006641,2019-03-01,2026-10-01,28.323137772722454

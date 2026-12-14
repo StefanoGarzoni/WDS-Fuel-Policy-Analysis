@@ -1,0 +1,29 @@
+{
+  "commit": "a0199aa1e50db1f495b4b5d84949ca197c16c15e",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "database": "WDS_analytical_restore_a83b59ef93d66d1f",
+  "study_start": "2019-01-01",
+  "study_end_exclusive": "2026-01-01",
+  "utc": "2026-12-11T18:25:54.496130+00:00",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "status": "RUN_PASS",
+  "analyses": {
+    "A00": "RUN_PASS",
+    "A01.1": "RUN_PASS",
+    "A01.2": "RUN_PASS",
+    "A01.3": "RUN_PASS",
+    "A01.4": "RUN_PASS",
+    "A01.5": "RUN_PASS"
+  },
+  "seconds": 85.955,
+  "png_figures": 26,
+  "chart_csv": 26,
+  "research_tables_modified": false
+}

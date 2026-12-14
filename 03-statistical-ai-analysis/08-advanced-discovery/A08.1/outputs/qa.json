@@ -1,0 +1,16 @@
+{
+  "core_rows": 72,
+  "extension_rows": 10,
+  "features": 11,
+  "selected_k": 2,
+  "core_silhouette": 0.3388361074790964,
+  "pca_variance_ratio": [
+    0.4291595796093253,
+    0.2567795805967899
+  ],
+  "noncovid_adjusted_rand": 0.8685499391150361,
+  "block_balanced_adjusted_rand": 1.0,
+  "threshold": 0.5334359986813918,
+  "flags": 8,
+  "clusters_are_not_causal_regimes": true
+}

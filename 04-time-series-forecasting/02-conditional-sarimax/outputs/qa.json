@@ -1,0 +1,17 @@
+{
+  "monthly_series": 2,
+  "observed_prediction_rows": 1540,
+  "failed_fit_attempts_after_retry": 0,
+  "selection_rows": 6,
+  "scenario_rows": 168,
+  "scenario_origin": "2026-10",
+  "vat_assumption": 0.22,
+  "future_actual_covariates_used": false,
+  "assumed_availability_lags_months": {
+    "oil": 1,
+    "stock": 3
+  },
+  "reference_period_not_point_in_time_certified": true,
+  "test_previously_explored": true,
+  "sql_access": false
+}

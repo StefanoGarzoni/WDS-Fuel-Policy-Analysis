@@ -4,14 +4,14 @@
 
 ## Source and purpose
 
-- **Status:** **S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `ev-tax-benefits-S09-v2` (2026-12-02): Italian national ownership-tax rules 1953 → present; Piemonte 2004 → present; Valle d'Aosta 2019 → present; Trento (from 2025); Germany (current text); Spain. No France, Lombardia, Bolzano or other region, no parking. **Post-S09 reviewed (2026-12-03):** additive [`ev-tax-benefits-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds Campania 2020 → present (2 rows, companion source `POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY`); [recovery workspace](gap-recovery/README.md).
+- **Status:** **S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `ev-tax-benefits-S09-v2`: Italian national ownership-tax rules 1953 → present; Piemonte 2004 → present; Valle d'Aosta 2019 → present; Trento (from 2025); Germany (current text); Spain. No France, Lombardia, Bolzano or other region, no parking. **Post-S09 reviewed:** additive [`ev-tax-benefits-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds Campania 2020 → present (2 rows, companion source `POLICIES_AND_INCENTIVES__EV_TAX_BENEFITS_GAP_RECOVERY`); [recovery workspace](gap-recovery/README.md).
 - **Official sources:** [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1953-02-05;39) (DPR 39/1953, L. 449/1997), [Bollettino Ufficiale Regione Piemonte](https://www.regione.piemonte.it/governo/bollettino/abbonati/2015/corrente/attach/l201531_auto.pdf) and [Arianna](http://arianna.cr.piemonte.it/iterlegcoordweb/dettaglioLegge.do?urnLegge=urn:nir:regione.piemonte:legge:2003-09-23;23), [gesetze-im-internet.de](https://www.gesetze-im-internet.de/kraftstg/__3d.html) (KraftStG § 3d), [BOE](https://www.boe.es/eli/es/rdlg/2004/03/05/2/con) (RDL 2/2004 art. 95). Assessment: [S02_SOURCE_ASSESSMENT.md](S02_SOURCE_ASSESSMENT.md). The ACI homepage formerly listed here is not a source.
 - **Original temporal grain:** Event-based legal text versions with validity intervals
 - **Role in the study:** Bollo exemptions, parking advantages and other purchase/ownership benefits.
 
 ## Requirements (S01)
 
-**Status: confirmed by the dataset owner on 2026-12-02.** The questions and thresholds below are derived from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md). They are requirements, not claims about acquired data; no source, act or date is asserted here.
+The questions and thresholds below are derived from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md). They are requirements, not claims about acquired data; no source, act or date is asserted here.
 
 ### Research questions
 
@@ -50,7 +50,7 @@ Purchase grants belong to [ev-incentives](../ev-incentives/README.md) and charge
 - A value that is not published or not verified stays null and is documented in [DISCREPANCIES.md](DISCREPANCIES.md).
 - Natural keys are unique, and every act in the acquired scope is represented or listed as excluded with a reason. Coverage limits (e.g. municipalities not acquired) are stated, not hidden.
 
-### Open items for S02 — outcome (2026-12-02)
+### Open items for S02 — outcome
 
 1. Authoritative sources identified and assessed in [S02_SOURCE_ASSESSMENT.md](S02_SOURCE_ASSESSMENT.md); ACI dropped.
 2. Municipal parking: no municipal subset met the selection rule in this version; **no parking rows**.
@@ -94,7 +94,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Natural record key | source, jurisdiction code, act, provision, text version and powertrain (`UQ_policy_benefits_natural`); PK adds the snapshot SHA |
 | Fields | see [S04 profile](processed/S04_PROFILE.md): payable share or reduction ceiling, duration, eligibility window, cap, validity interval and basis, verbatim text, quality flag |
 | Source lineage | `source_id` + `source_snapshot_sha256` → `wds.source_snapshots` on every row |
-| Database state | Executed in a **disposable** SQL Server 2022 container on 2026-12-02 (current: [v3 log](processed/S07_S08_SQL_RUN_v3.log), re-run after the 058/060 renumbering; earlier: [v2](processed/S07_S08_SQL_RUN_v2.log), [v1](processed/S07_S08_SQL_RUN.log)); no persistent deployment |
+| Database state | Executed in a **disposable** SQL Server 2022 container (current: [v3 log](processed/S07_S08_SQL_RUN_v3.log), re-run after the 058/060 renumbering; earlier: [v2](processed/S07_S08_SQL_RUN_v2.log), [v1](processed/S07_S08_SQL_RUN.log)); no persistent deployment |
 
 The source has a distinct identifier even when its observations join other sources in the same SQL table. Its legal/reporting dates and validity intervals remain explicit.
 

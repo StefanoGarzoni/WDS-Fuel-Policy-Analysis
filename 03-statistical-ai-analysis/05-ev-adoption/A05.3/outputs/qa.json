@@ -1,0 +1,15 @@
+{
+  "events": 3,
+  "event_ids_unique": true,
+  "panel_rows": 39,
+  "missing_values_in_panel": 0,
+  "opening_dates_missing": 0,
+  "events_selected_before_looking_at_registrations": true,
+  "dropped_candidate": "Ecobonus 2019 (Law 145/2018, effective 2019-03-01): only 2 pre-months in Ember window (-6 not available)",
+  "blank_exhaustion_dates": 2,
+  "exhaustion_status_by_event": {
+    "ECO2020_DL104": "NOT_EXHAUSTED_AS_OF_2020-12-14_PRESS",
+    "ECO2022_DPCM": "NOT_EXHAUSTED_IN_2022_PRESS",
+    "ECO2024_DPCM": "EXTERNAL_PRESS_AND_MIMIT_NOT_IN_DB"
+  }
+}

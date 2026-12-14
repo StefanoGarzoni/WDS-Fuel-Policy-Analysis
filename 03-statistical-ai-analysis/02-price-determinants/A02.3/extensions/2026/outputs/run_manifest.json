@@ -1,0 +1,116 @@
+{
+  "commit": "4068c479bf622f094ff464edd23fc447f1591351",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s02_archive_sha256": "9f32c839b89d534ae3db3f9f62e4447683ca0a8764b5d8c1482653e607337390",
+  "recovery_archive_sha256": "e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A02.3",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A02_3_2026_month_diesel_asymmetric_eur.png",
+      "bytes": 176634,
+      "sha256": "be77e152d270a74ac8f9cd903dc61e0f67b96f775e0aaef9d863375598170c20"
+    },
+    {
+      "path": "figures/A02_3_2026_month_diesel_asymmetric_eur.svg",
+      "bytes": 46694,
+      "sha256": "854732a9e5556dff5245f6425d1afc28d04c1665104bab5430f633b5efe849fa"
+    },
+    {
+      "path": "figures/A02_3_2026_month_petrol_asymmetric_eur.png",
+      "bytes": 189073,
+      "sha256": "de79369286125c8597ec86e221f3157ebbefa2be402c2e55062604404005398b"
+    },
+    {
+      "path": "figures/A02_3_2026_month_petrol_asymmetric_eur.svg",
+      "bytes": 45941,
+      "sha256": "c1460e8b2364905e7e5509d60835e094ea365e51464e51dee58ef48bb36ba3fc"
+    },
+    {
+      "path": "figures/A02_3_2026_week_diesel_asymmetric_eur.png",
+      "bytes": 190465,
+      "sha256": "717bcbbab601eaa84d3f0ec53c2c1d51bc37c09b2d78455e0640ef082611726f"
+    },
+    {
+      "path": "figures/A02_3_2026_week_diesel_asymmetric_eur.svg",
+      "bytes": 47504,
+      "sha256": "3bd6770950fdd858d375ac36c502f25d86aecff1e5ca1c4f5b06e4f6c8275310"
+    },
+    {
+      "path": "figures/A02_3_2026_week_petrol_asymmetric_eur.png",
+      "bytes": 209802,
+      "sha256": "34fba693bf357b7ca9547ba080f7745e823717af0e4600c7def2f0e05597026c"
+    },
+    {
+      "path": "figures/A02_3_2026_week_petrol_asymmetric_eur.svg",
+      "bytes": 50770,
+      "sha256": "fdd3da3f569f91ac1acdb50edc7d3713f7a730a418c8fdf6dadd8bfde75c6e19"
+    },
+    {
+      "path": "outputs/chart_data/A02_3_2026_month_diesel_asymmetric_eur.csv",
+      "bytes": 5264,
+      "sha256": "e31058e8c3ad3071cb8e95742fa71b66480fcce78fe56f9c1697e235a8856398"
+    },
+    {
+      "path": "outputs/chart_data/A02_3_2026_month_petrol_asymmetric_eur.csv",
+      "bytes": 5285,
+      "sha256": "fb2b024941267aab1e9160a005db2506012e2480ecea8c245f902d45881a3d12"
+    },
+    {
+      "path": "outputs/chart_data/A02_3_2026_week_diesel_asymmetric_eur.csv",
+      "bytes": 6724,
+      "sha256": "eb2fc954a2f6e4dc7ad098a1ef01b27f1e9b0bade5e9e1858cd259b079e3ab6d"
+    },
+    {
+      "path": "outputs/chart_data/A02_3_2026_week_petrol_asymmetric_eur.csv",
+      "bytes": 6720,
+      "sha256": "3a5ed0b1ad1a14f16be4a811f68a9a81f88006c0865d727443b56a2bd2147247"
+    },
+    {
+      "path": "outputs/coefficients.csv",
+      "bytes": 115605,
+      "sha256": "244b04be1ce922c072fab24713a0c16afc5ccf4ed0192416ff23d0927a439f0f"
+    },
+    {
+      "path": "outputs/cumulative_coefficients.csv",
+      "bytes": 106642,
+      "sha256": "a36dfecfc39b865ef917167cae842e41198e5be8a5deec970de6c5b4ca51afa5"
+    },
+    {
+      "path": "outputs/diagnostics.csv",
+      "bytes": 10376,
+      "sha256": "6af2b4b7db63057199d5f3d1bd896b3034c1811ba82b1aa43997197710844ff7"
+    },
+    {
+      "path": "outputs/fitted_values.parquet",
+      "bytes": 289642,
+      "sha256": "e56954b322bd7391ed988b17eeead77626ed51a5e883b677511411bb809ab05d"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 250,
+      "sha256": "ffdf22252c9f9c3b6fc6548e34fff9ab814004911371382970ffd9c3d3da4dd0"
+    },
+    {
+      "path": "outputs/skipped_models.csv",
+      "bytes": 8,
+      "sha256": "36f24cf8664d184d32bf5bd5355a82d5387010837a815869327cd57e8992f571"
+    },
+    {
+      "path": "outputs/symmetry_tests.csv",
+      "bytes": 21607,
+      "sha256": "998e4f323165d18c09bf841e1ccb50352b031af8c067118fc7f6faf9342eedd9"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "commit": "f7d051a84721986149083b356c29006df1029a6c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "p4_s01_archive_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "p4_s02_archive_sha256": "ac4200bdb8a84651b7e00028703fca75b10cc6b4ec932a7ff053302b6de4e74a",
+  "scientific_review_pending": true,
+  "test_previously_explored": true,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.1",
+    "scipy": "1.15.3"
+  },
+  "status": "RUN_PASS",
+  "analyses": {
+    "03-forecast-robustness": "RUN_PASS",
+    "04-dynamic-scenarios": "RUN_PASS"
+  },
+  "seconds": 5.43,
+  "png_figures": 12,
+  "chart_csv": 12,
+  "sql_access": false
+}

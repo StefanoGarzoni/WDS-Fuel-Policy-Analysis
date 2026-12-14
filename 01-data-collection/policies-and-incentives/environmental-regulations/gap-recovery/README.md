@@ -1,10 +1,10 @@
-# environmental-regulations post-S09 recovery (P01-P07, 2026-12-03)
+# environmental-regulations post-S09 recovery (P01-P07)
 
 [environmental-regulations](../README.md) · [S09 v1 certificate](../CERTIFICATION.md) · [discrepancies](../DISCREPANCIES.md) · [protocol](../../../POST_S09_RECOVERY.md)
 
 Additive workspace for the post-S09 gates. **Nothing certified in S09 v1 is changed**: the files fingerprinted in the v1 certificate keep their bytes, and `raw/` only gains new snapshot folders. This directory is not a dataset of its own.
 
-## P01 — baseline (completed 2026-12-03)
+## P01 — baseline (completed)
 
 [P01_BASELINE_20261203.json](P01_BASELINE_20261203.json), built read-only by [build_p01_baseline.py](build_p01_baseline.py) at HEAD `47b0372` (re-runnable; never overwrites a frozen baseline, it writes `_r2`, `_r3`...).
 
@@ -22,9 +22,9 @@ Additive workspace for the post-S09 gates. **Nothing certified in S09 v1 is chan
 
 Open issues quantified: ENV-001 (14 Italian rows, 18 Italian events non-authentic), ENV-002 (2 rows without shares; 3 graphic-only annex pages), ENV-004 (8 pre-2005 directives with Cellar-only entry into force), ENV-007 (50 related acts: 47 CELEX documents, 3 accession-treaty codes), ENV-008 (88 Law 190/2014 versions not acquired), ENV-009 (4 EU base acts event-only; no obligation before 1992; no Italian act before 2014).
 
-## P02 — bounded search of the exact gaps (2026-12-03)
+## P02 — bounded search of the exact gaps
 
-Searches and probes on 2026-12-03 (16:10-16:15 UTC); nothing was saved to `raw/` in P02. Official sources only for values; secondary results were used as leads.
+Searches and probes (16:10-16:15 UTC); nothing was saved to `raw/` in P02. Official sources only for values; secondary results were used as leads.
 
 | Gap | Searched | Finding | Disposition |
 | --- | --- | --- | --- |
@@ -45,12 +45,12 @@ Searches and probes on 2026-12-03 (16:10-16:15 UTC); nothing was saved to `raw/`
 | Amending acts of the base acts (ENV-007) | Changes to extracted dates; binding dates for vehicle classes not yet covered, including pre-1992 years | **Include**: acquire, scan; transcribe only material dated obligations |
 | D.Lgs. 187/2021 annex shares (ENV-002) | Italian procurement targets (RQ2) | **Include** if printed as text |
 | Euro 6 sub-steps (6c, 6d-TEMP, 6d) in implementing Regulations (EC) 692/2008 and (EU) 2017/1151 and their amendments | High for diesel registrations and fleet (RQ2-RQ3) | **Defer**: dates sit in annex tables of implementing acts amended many times; a dedicated table parser and a scope decision (implementing acts were not in S01) are needed. 692/2008 itself is acquired in this batch |
-| Fuel-quality rules (Directive 98/70/EC and amendments) | Direct for fuel prices, but they regulate fuels, not vehicles | **Defer: owner scope decision** (outside the S01 boundary) |
+| Fuel-quality rules (Directive 98/70/EC and amendments) | Direct for fuel prices, but they regulate fuels, not vehicles | **Defer: scope decision** (outside the S01 boundary) |
 | Two- and three-wheel timetables (97/24/EC, Regulation 168/2013 annex IV) | Low for car fuel demand | **Defer** (ENV-009) |
 | Ministerial exemption decrees | Condition notes only | **Defer** (ENV-009) |
 | Municipal/regional measures, DM 23 ottobre 1998 criteria | Owned by local-emission-zones | **Exclude** |
 
-## P04 — acquisition (2026-12-03)
+## P04 — acquisition
 
 One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py), 16:13:52-16:16:19 UTC: snapshot `raw/20261203T161352Z/`, **54 files, 51,853,431 bytes**, manifest [SNAPSHOT_MANIFEST_20261203T161352Z.csv](../raw/SNAPSHOT_MANIFEST_20261203T161352Z.csv) (SHA-256 `0cf5784a56fb…`; v1 columns plus `http_status`), every file re-hashed equal to its manifest SHA-256 and size. All 75 requests are logged in [ACQUISITION_ATTEMPTS_20261203T161352Z.csv](../raw/ACQUISITION_ATTEMPTS_20261203T161352Z.csv) (SHA-256 `bf22f8b31aa4…`), which the v1 manifest glob does not read. File names start with `gr_` so that no stem collides with v1.
 
@@ -64,7 +64,7 @@ One batch with [acquire_gap_recovery.py](acquire_gap_recovery.py), 16:13:52-16:1
 
 No access restriction was bypassed. The v1 tests still pass with the new snapshot present (22/22, byte-identical rebuild).
 
-## P05 — additive normalization (2026-12-03)
+## P05 — additive normalization
 
 `python -B gap-recovery/build_gap_recovery.py` (from the dataset folder; needs `pdftotext`, xpdf 4.00 here) writes, deterministically and without network or SQL:
 
@@ -83,7 +83,7 @@ Rules: only binding, dated, vehicle-level provisions are transcribed; permissive
 
 **Do not count rows as policy shocks:** 88/76 and 96/69 split one paragraph into several rows; 2002/80 and 2001/27 repeat earlier dates.
 
-## P06 — cumulative SQL gate (2026-12-03)
+## P06 — cumulative SQL gate
 
 [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) in a disposable SQL Server 2022 container (RTM-CU28, 16.0.4325.4; random password in the container environment only; no published port; removed on exit), exit 0, [log](processed/P06_SQL_RUN.log):
 
@@ -98,4 +98,4 @@ Not tested: the full unified build with all migrations, persistent deployment, j
 
 ## P07 — additive certification
 
-[CERTIFICATION_GAP_RECOVERY.md](CERTIFICATION_GAP_RECOVERY.md) (version `environmental-regulations-GR1`). The dataset is **post-S09 reviewed**; remaining source limits are listed there and in the [ledger](../DISCREPANCIES.md). Not committed or pushed (owner gate).
+[CERTIFICATION_GAP_RECOVERY.md](CERTIFICATION_GAP_RECOVERY.md) (version `environmental-regulations-GR1`). The dataset is **post-S09 reviewed**; remaining source limits are listed there and in the [ledger](../DISCREPANCIES.md).

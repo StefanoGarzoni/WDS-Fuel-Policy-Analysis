@@ -1,0 +1,8 @@
+{
+  "method": "All extraction, analysis and 2026 extension scripts of the colleague workstream re-run in a clean checkout against the restored database; CSV and Parquet outputs compared with the committed files (relative tolerance 1e-8).",
+  "scripts_run": 32,
+  "scripts_failed": 0,
+  "tables_with_different_values": 0,
+  "row_order_only_differences": ["extracts/ember_2026.parquet", "extracts/mimit_2026.parquet", "extracts/oil_bulletin_weekly.parquet", "extracts/unrae_monthly_ev_counts.parquet"],
+  "not_covered": "A05.6 ACI extraction needs the release asset (checked by its own SHA-256 and national-total reconciliation); skill_intervals.py added after this run."
+}

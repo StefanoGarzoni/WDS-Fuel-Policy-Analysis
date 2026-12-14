@@ -1,0 +1,21 @@
+{
+  "rows": 363,
+  "keys": [
+    "source_id",
+    "source_snapshot_sha256",
+    "event_code"
+  ],
+  "missing": {
+    "source_id": 0,
+    "source_snapshot_sha256": 0,
+    "event_code": 0,
+    "event_type": 0,
+    "event_title": 0,
+    "event_url": 0,
+    "public_known_date": 3,
+    "effective_date": 75
+  },
+  "seconds": 0.018,
+  "min_public_known_date": "2014-12-29 00:00:00",
+  "max_public_known_date": "2026-11-26 00:00:00"
+}

@@ -8,7 +8,7 @@
 - **Original temporal grain:** Monthly
 - **Role in the study:** General inflation and transport-price context.
 
-**Current stage:** S09 · Analysis Ready for the explicitly selected and tested scope — [certificate](CERTIFICATION.md). Earlier checkpoints below are historical. Full isolated batch coverage; simultaneous complete HICP persistence remains M5.
+**Current stage:** S09 · Analysis Ready for the explicitly selected and tested scope — [certificate](CERTIFICATION.md). Full isolated batch coverage; simultaneous complete HICP persistence remains M5.
 
 ## What this directory contains
 
@@ -37,7 +37,7 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Natural record key | Provider, flow, export SHA, exact native frequency/unit/classification/geography and month |
 | Proposed fields | country, month, harmonized CPI index/rate and reference base. |
 | Source lineage | `source_id` + `source_snapshot_sha256` identify the reporting provider and raw version |
-| Database state | Verified scoped SQL; no permanent integrated deployment ([certificate](CERTIFICATION.md)) |
+| Database state | Verified SQL scope ([certificate](CERTIFICATION.md)) |
 
 Keep native reporting units and temporal grain; any aggregation or deflation for cross-source analysis belongs to a documented derived view.
 
@@ -45,16 +45,4 @@ Keep native reporting units and temporal grain; any aggregation or deflation for
 
 General inflation and transport-price context. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
 
-Eurostat native matrix representation and full exact roundtrip PASS, two byte-identical runs. [S05 evidence](../S05_NATIVE_NORMALIZATION_20261206.md); semantic selection and actual SQL pending. No physical fact count or source closure inferred from compression.
-
-
-**2026-12-07 latest checkpoint:** Five remaining HICP matrices, canonical full isolated SQL and all-items diagnostic comparison staged; classification and base remain distinct. See [numbered integration evidence](../CAT4_NUMBERED_FULL_PASS_20261207.md) and [remaining work](../CAT4_REMAINING_CANONICAL_GATE_20261207.md).
-
-
-[Remaining canonical native R2 PASS](../CAT4_REMAINING_BOUNDED_PASS_20261207.md): 23/23 scopes, 65/65 batches, 45,095,923 numeric positions, SQL-extracted GDP/HICP comparison independently recomputed. M1.1 closed, no simultaneous HICP/whole-category persistence or new S09. [M1.2 material review](../CAT4_MATERIAL_REVIEW_20261207.md) staged; no repeated full SQL gate.
-
-
-[Final incremental SQL and publication PASS; S08 gate](../CAT4_FINAL_INCREMENTAL_PASS_20261208.md): 2702 selected additions (83851 cumulative document positions), 13 new raw originals and three structured exports verified. M1.2 closed for selected scope; M1.3 bounded analytical gate staged; no S09 increment or full-category simultaneous persistence.
-
-
-**2026-12-08 latest checkpoint:** [S09 certificate](CERTIFICATION.md) supersedes previous pending stage labels; [global gap audit](../../gap-audit/M2_BASELINE_20261208.md) started. Full DB validation and any selected future recovery remain separate.
+[Dataset certificate](CERTIFICATION.md) · [Coverage and validation](../CAT4_S09_CERTIFICATION_20261208.md) · [Analytical database](../../../02.5-database-engineering/README.md)

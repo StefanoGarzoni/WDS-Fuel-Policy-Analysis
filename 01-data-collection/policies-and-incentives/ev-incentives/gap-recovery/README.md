@@ -1,4 +1,4 @@
-# ev-incentives gap recovery (2026-12-01/02)
+# ev-incentives gap recovery
 
 [ev-incentives](../README.md) · [S09 v1 certificate](../CERTIFICATION.md) · [additive certificate](CERTIFICATION_GAP_RECOVERY.md) · [discrepancies](../DISCREPANCIES.md#gap-recovery-updates-2026-12-02)
 
@@ -6,7 +6,7 @@ Additive workspace for one bounded step: (a) history before December 2018, (b) a
 
 ## Acquisition (S03)
 
-One batch on 2026-12-01 (UTC), 43 files, 0 failed, 159,906,996 bytes in total: [manifest 1](../raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv) (16 Gazzetta Ufficiale issues and pages, `raw/20261201T230017Z/`) and [manifest 2](../raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv) (Normattiva act page and 26 article versions, `raw/20261201T230922Z/`). Script: [acquire_gap_recovery.py](acquire_gap_recovery.py); every PDF must have the announced length and be readable by `pdftotext`. Two earlier Normattiva attempts of this step (the first stored 26 server error pages as `ok`, the second failed all 26 requests on a script error) were deleted before any use, with their manifests; the script now rejects error pages. No certified or previously cited snapshot was touched.
+One batch (UTC), 43 files, 0 failed, 159,906,996 bytes in total: [manifest 1](../raw/SNAPSHOT_MANIFEST_20261201T230017Z.csv) (16 Gazzetta Ufficiale issues and pages, `raw/20261201T230017Z/`) and [manifest 2](../raw/SNAPSHOT_MANIFEST_20261201T230922Z.csv) (Normattiva act page and 26 article versions, `raw/20261201T230922Z/`). Script: [acquire_gap_recovery.py](acquire_gap_recovery.py); every PDF must have the announced length and be readable by `pdftotext`. Two earlier Normattiva attempts of this step (the first stored 26 server error pages as `ok`, the second failed all 26 requests on a script error) were deleted before any use, with their manifests; the script now rejects error pages. No certified or previously cited snapshot was touched.
 
 Reuse: the Gazette terms are **not verified** (as in the S02 assessment); the files are archived as research evidence. Normattiva texts are non-authentic and support in-force dates only.
 
@@ -26,7 +26,7 @@ Official Gazette data are the only source used. The 2013 decree text (DM 11 Janu
 | Method | Result |
 | --- | --- |
 | Text scan of the 12 acquired Gazette issues 2018-2022 that carry vehicle-grant provisions (list in `build_gap_recovery.CORPUS`) for purchase grants for vehicles ([scan](processed/gr_amendment_scan.csv), 22 passages) | Every passage belongs to an act already in the [inventory](../AMENDMENTS_INVENTORY.md): 0 new provisions. The scan is limited to the issues already acquired. |
-| Official list of acts ([Ecobonus portal](https://ecobonus.mimit.gov.it/normativa), read 2026-12-02) | DM 17 October 2023 is the only act described as amending DM 20 March 2019; no act amending DPCM 6 April 2022 other than DPCM 4 August 2022; no 2019-2021 acts listed (first page only). |
+| Official list of acts ([Ecobonus portal](https://ecobonus.mimit.gov.it/normativa), read) | DM 17 October 2023 is the only act described as amending DM 20 March 2019; no act amending DPCM 6 April 2022 other than DPCM 4 August 2022; no 2019-2021 acts listed (first page only). |
 | Normattiva versions of DL 83/2012 arts 17-bis to 17-terdecies (26 versions) | Three wordings of art. 17-decies (1 Jan 2013, 12 Nov 2014) and four of 17-undecies match the acts found. |
 
 **Not done:** a scan of acts after 2022 (budget laws 2023-2026, M1 grants from 2025: EVI-010), and of acts that are not Gazette-published ministerial decrees. The EVI-005 conclusion stays: completeness is not claimed.
@@ -43,9 +43,9 @@ Official Gazette data are the only source used. The 2013 decree text (DM 11 Janu
 | EVI-013, EVI-014, EVI-015 | **Still open**. The Gazette texts of L 8/2020 (art. 12 c. 2-bis), DL 104/2020 (art. 74) and L 106/2021 (art. 73-quinquies) contain no transitional or retroactive clause, and no official statement of the applicable table for 1-14 August 2020 or of the grant for 1-24 July 2021 was found in a bounded search (official lists, press). | texts re-read |
 | c. 77 (L 178/2020) authorisation | **Still open**. L 156/2021 inserts c. 79-bis (efficacy subject to Commission authorisation, art. 108(3) TFEU); no Commission decision or ministry statement was found. | `m027` |
 
-## (d) Source assessment for 1970-2006 and 2016-2018 (S02, 2026-12-03)
+## (d) Source assessment for 1970-2006 and 2016-2018 (S02)
 
-Read-only, bounded search (EVI-021, EVI-022); nothing was downloaded into `raw/` and no processed file changed. Every page was read on 2026-12-03.
+Read-only, bounded search (EVI-021, EVI-022); nothing was downloaded into `raw/` and no processed file changed. Every page was read.
 
 | Source | Period / issue | Finding | Decision |
 | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Read-only, bounded search (EVI-021, EVI-022); nothing was downloaded into `raw/`
 | Regional schemes (for example Trento, Emilia-Romagna) | 2016-2019 | Seen in search results | **Exclude**: this dataset covers national measures only (README S01) |
 | [Commission competition case search](https://competition-cases.ec.europa.eu/search) | EVI-022 | Official State aid register; the page did not render for the automated reader | **Include** as the source of record; search not yet run |
 | [Registro Nazionale Aiuti](https://www.incentivitalia.gov.it/rna) | EVI-022 | MIMIT register; transparency section public without login | **Include** as the cross-check; search not yet run |
-| [MIMIT Ecobonus updates](https://www.mimit.gov.it/it/ecobonus-aggiornamenti) | 1970-2006, 2016-2018 | Its list starts in April 2022 (S02 of 2026-12-01) | **Exclude** for these periods |
+| [MIMIT Ecobonus updates](https://www.mimit.gov.it/it/ecobonus-aggiornamenti) | 1970-2006, 2016-2018 | Its list starts in April 2022 (S02) | **Exclude** for these periods |
 
 ## Files
 

@@ -1,0 +1,10 @@
+{
+  "explained_series": 10,
+  "group_importance_rows": 32,
+  "local_attributions": 2528,
+  "ablation_refits": 32,
+  "permutation_evaluations": 160,
+  "max_shapley_efficiency_error": 2.0816681711721685e-17,
+  "conditional_shap": false,
+  "causal_effect_estimated": false
+}

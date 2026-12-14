@@ -1,12 +1,6 @@
-# Phase 01 — Data Collection & Integration
+# Phase 1 — Data collection and integration
 
-**Responsibility update (2026-12-08):** [Phase 1 final delivery contract](PHASE1_FINAL_HANDOFF_CONTRACT_20261208.md). This workstream delivers audited, complete-in-scope data, schema, documentation and reproducibility on main. M5 is branch consolidation/merge and technical handoff; physical integrated database build, load and restore are the separate receiving team's tasks. Earlier M5/physical-build references are historical for this workstream, not waived technical validations.
-
-The repository organizes datasets by **research domain** and then by **source**. A category README maps all its dataset folders; each dataset README documents official links, fields, local artifacts, transformations and its discrepancy ledger.
-
-**Integrated database (2026-12-05):** [B03E2 certified checkpoint](database/b03e2_review_20261205.json), 29/31 frozen primary datasets, 13,748,528 physical rows, 64 tables and migrations 001–068. [B03F0 capacity PASS](database/b03f0_review_20261208.json), [B03F1 first-quarter candidate](database/B03F1_INTEGRATED_LOAD_20261208.md) and [build/restore contract](database/BUILD_RESTORE.md). Separate later-category work is not included in this count.
-
-**Current source handoff:** 42 active scoped S09 certificates, one explicit exclusion (D13), 81 ordered migrations and 95 table definitions. See [global handoff](PHASE1_GLOBAL_HANDOFF_20261208.md) and [machine-readable index](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json). Final source handoff acceptance PASS (2026-12-09); [closure record](PHASE1_CLOSURE_20261209.md). The physical database build is independent and remains open.
+Across five categories, 42 of 43 dataset folders have certified scopes. GDELT was excluded after a pilot. The [closure record](PHASE1_CLOSURE_20261209.md) and [evidence index](gap-audit/PHASE1_GLOBAL_HANDOFF_INDEX_20261208.json) document coverage and exclusions. See [database engineering](../02.5-database-engineering/README.md) for the separate build and restore checks.
 
 ## Categories and what is beneath each one
 
@@ -19,11 +13,11 @@ The repository organizes datasets by **research domain** and then by **source**.
 | [Events, News & Geopolitics](events-and-news/README.md) | 5 (4 S09, post-S09 reviewed; 1 closed by D13) | Verified legal events, press, GDELT coverage, OPEC announcements and sanctions | External shocks and information timing |
 | **Total** | **43** | Each dataset has its own description and error register | |
 
-Current Category 3 recovery checkpoints are indexed in the [Electric Mobility recovery overview](electric-mobility/gap-recovery/README.md); additive certificates preserve earlier scopes without changing the dataset count.
+Category 3 recovery records are indexed in the [Electric Mobility recovery overview](electric-mobility/gap-recovery/README.md); additive certificates preserve earlier scopes without changing the dataset count.
 
 [Data collection reference notebook](resources/README.md) · [Python requirements](requirements.txt) · [Repository conventions](../CONTRIBUTING.md)
 
-## Temporal acquisition and certification policy (updated 2026-11-22)
+## Temporal acquisition and certification policy
 
 - **Requested minimum date:** 1970-01-01, **subject to actual provider availability**. Do not fabricate historical rows if a source begins later; retain valid pre-1970 original observations rather than discarding them.
 - **Requested upper boundary:** rolling present, interpreted as the latest *published* official observation accessible at each acquisition (not necessarily today's calendar date, since markets have nontrading days and publications are delayed).
@@ -137,29 +131,6 @@ For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/REA
 
 The continuously maintained [database ER diagram and table registry](database/ER.md) records **which tables are defined, how datasets share them, their keys and relationships, and whether deployment has been verified**. Its [source catalog](database/source_catalog.csv) maps 43 primary dataset folders, plus 17 companion source identifiers (60 registry entries), to stable `source_id` values and SQL destinations. Update this inventory when a dataset reaches S04 (logical design), S07 (executed SQL schema) or introduces a shared-table change.
 
-## Category 1 closure — 2026-11-26
-
-13/13 datasets S09, including 10,147 additional source cells from historical recovery (14,022 total wholesale/margin cells). [Category inventory](fuel-market/README.md) · [Recovery workspace](fuel-market/gap-recovery/README.md). The recovery workspace is not a 46th dataset. Category 2 is assigned to the other contributor; [Category 3 · Electric Mobility](electric-mobility/README.md) has 10/10 S09 for defined source scopes; systematic gap recovery, final audit and integrated database backup/restore remain open. No permanent database deployment or complete 1970–present coverage is claimed.
-
-UNRAE R16 additive S09: 64,424 positions across domestic and European companion tables; [certificate](electric-mobility/italy-registrations/gap-recovery/CERTIFICATION_R16.md). Category 3 recovery and integrated build/restore still open.
-
 ## Post-S09 category gate
 
-After all datasets have scoped S09, apply the [mandatory P01–P07 recovery protocol](POST_S09_RECOVERY.md) before the next category: quality and temporal audit, consolidated gap and material complementary acquisition, scoped normalization and ER review, one cumulative real SQL gate per dataset, then certification and category-wide integration/restore. Explicitly document low-value, redundant, inaccessible or disproportionate additions rather than pursuing exhaustive transcription indefinitely.
-
-Motus-E post-S09 P01–P07 closed (selected scope): 1,849 observations, 329 source snapshots. [Certificate](electric-mobility/motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). Next MIMIT public charging costs; UNRAE/EAFO residual disposition and integrated B01–B06 remain open.
-
-MIMIT charging post-S09 selected scope closed: 4,188 facts, 15 reports, 32 complete 24-month series. [Certificate](electric-mobility/public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat household electricity prices; integrated category build/restore remains open.
-
-Eurostat electricity post-S09 closed (selected scope): 927,768 physical positions, 381,537 numeric, six snapshots. [Certificate](electric-mobility/electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md). Next ACI fleet; category-wide B01–B06 pending.
-
-ACI post-S09 closed: 93,031 typed additions, 49 snapshots, 25 complete monthly series. [Certificate](electric-mobility/aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). Next Eurostat Charging.
-
-**Category 3 current checkpoint (2026-12-03):** 10/10 S09 and selected P01–P07 dispositions, 67 canonical migrations; [integration readiness](electric-mobility/gap-recovery/CATEGORY_INTEGRATION_READINESS_20261203.md). Final integrated archive/replay/build/backup/restore gates remain open before Category 4.
-
-**Category 5 post-S09 (2026-12-05):** P01 done for 4/4 certified datasets; P02–P05 automated recovery done (Normattiva, Cellar, MIMIT); owner declined the opec.org manual handoff (OPEC gaps stay documented limits). `gdelt-news` closed (D13). [Recovery workspace](events-and-news/gap-recovery/README.md). P06 SQL gates and P07 done: policy-timeline +57 events / 88 rates and eu-sanctions +7 by-reference provisions (migration 076) certified additively; official-press and opec-decisions post-S09 reviewed, no additions; migration 077 fixes the 069 view (PT-018). Category 5 **closed (2026-12-05)**: release gates B01-B06 pass from GitHub alone (fresh clone of `7647e288`, integrated build of 77 migrations, backup on private Release `events-and-news-category-close-20261205`, restore from the downloaded asset with DBCC CHECKDB and a 76-table census equal to the build); accepted limitation: opec-decisions original bytes local only (D19, D24), so B01 replay from originals is blocked by design for that source ([close report](events-and-news/gap-recovery/CATEGORY_CLOSE_20261205.md)).
-
-**Category 4 checkpoint (2026-12-07):** [selected publication and numbered integration](socioeconomic-demand/CAT4_NUMBERED_INTEGRATION_20261207.md), [oil full bounded SQL PASS](socioeconomic-demand/CAT4_OIL_EFFECTIVE_PASS_20261207.md). 83 originals and 36 exports published plus MASE assets. 1/7 S09; 078–081 staged; no global database certification. Data publication mandatory before any category closure; previously recorded rights exceptions remain subject to explicit global audit.
-
-
-**2026-12-08 latest status:** 42 scoped S09 datasets + 1 deliberately closed (GDELT D13), across 43 dataset folders. [Cat4 7/7 scope certificates](socioeconomic-demand/CAT4_S09_CERTIFICATION_20261208.md); [historical M2 audit baseline](gap-audit/M2_BASELINE_20261208.md). Full integrated category/phase build and restore pending; prior integrated census remains historical.
+The [recovery protocol](POST_S09_RECOVERY.md) covers additional acquisition, scope decisions, schema checks and SQL validation. The [Category 5 closure](events-and-news/gap-recovery/CATEGORY_CLOSE_20261205.md) records the local-only OPEC originals and the resulting replay restriction.

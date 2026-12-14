@@ -1,0 +1,144 @@
+{
+  "commit": "046e2f2f79f07509babf942a25c410f25c04d49c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s03_archive_sha256": "90bd04117e653da7188ac42d3996616ea01f0680554770749941d8eebaa4fd7e",
+  "colleague_commit": "58349f6aa37977519fee731491403b79ce1ad09d",
+  "colleague_panel_sha256": {
+    "demand_it_monthly": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528",
+    "mobility_country_monthly": "486301fe46e8e9e6ee53ff4a2a5cd3d56ec8ab338e07ee936d938ff92c0f58d3",
+    "demand_it_monthly_2026": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9",
+    "mobility_country_monthly_2026": "0ccbb0b4a5009c51d11f2adcd3b3be6c243e05ad4b7029af137b5e7f053a3a0a"
+  },
+  "seed": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A08.1",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A08_1_anomaly.png",
+      "bytes": 170509,
+      "sha256": "5d806a8eaea74e8514b055a88d27963b255ef17d4efc586e7ccd846b0768eeeb"
+    },
+    {
+      "path": "figures/A08_1_anomaly.svg",
+      "bytes": 36137,
+      "sha256": "8da7d8cd2cd37dc7e987020d2351580fe2283925edb5dcfe662a351259704ecd"
+    },
+    {
+      "path": "figures/A08_1_cluster_timeline.png",
+      "bytes": 73457,
+      "sha256": "46a74fb5a0e3b3376466aed9dd1dbd149aa14666b3e143d4774661c417f14f54"
+    },
+    {
+      "path": "figures/A08_1_cluster_timeline.svg",
+      "bytes": 47538,
+      "sha256": "60eba4ce5e12ca5de6e1f45e924baccf54c97db7a1a5ad8f8363dbd8f60abc06"
+    },
+    {
+      "path": "figures/A08_1_PC1.png",
+      "bytes": 153966,
+      "sha256": "7e4e71d7c84845a3c629f249ecc5e8baa2caf7271dcf87e489db0949436316e6"
+    },
+    {
+      "path": "figures/A08_1_PC1.svg",
+      "bytes": 44189,
+      "sha256": "f4d24301c6e1ef3d65dfbbd0bcda8e616fe992133271bef52b365b2977037958"
+    },
+    {
+      "path": "figures/A08_1_pca.png",
+      "bytes": 93122,
+      "sha256": "92c0facf8e58cf133bcd7f908f9357c1e842dfa224a5c8869366e5716a3d434a"
+    },
+    {
+      "path": "figures/A08_1_pca.svg",
+      "bytes": 42224,
+      "sha256": "9704f6d0a8dc165a394230d39284693c360d5f52eca1629476697c67b8fdf0e1"
+    },
+    {
+      "path": "outputs/anomalies_ranked.csv",
+      "bytes": 7626,
+      "sha256": "3ccc83e2814c2da13ba8ca7d11b7d69b385025e2c4c0e38b1ff95ca800a56a64"
+    },
+    {
+      "path": "outputs/anomaly_feature_context.csv",
+      "bytes": 60892,
+      "sha256": "7d6beafed0c7b47777f049967f471d802fcb97d1773ec06dbd4804fdefba7416"
+    },
+    {
+      "path": "outputs/balanced_feature_weights.csv",
+      "bytes": 412,
+      "sha256": "3ad862fdd9f573f198e8808d0e9c4940d408b4120bc6cd206a3358c9ec4640d8"
+    },
+    {
+      "path": "outputs/chart_data/A08_1_anomaly.csv",
+      "bytes": 8135,
+      "sha256": "5e84e08ed85b2a24dd68a07bcf5ba34efd5dabec6f15460af09896233256211b"
+    },
+    {
+      "path": "outputs/chart_data/A08_1_cluster_timeline.csv",
+      "bytes": 8720,
+      "sha256": "305702c60b83809722762ae8484352bbcc11ce1dcb69d603cf0b7fdc555271b9"
+    },
+    {
+      "path": "outputs/chart_data/A08_1_PC1.csv",
+      "bytes": 750,
+      "sha256": "e35af3f04311fd82d1b92f3418904e7d5921b003e9b83eb47175971b8c6bc503"
+    },
+    {
+      "path": "outputs/chart_data/A08_1_pca.csv",
+      "bytes": 7971,
+      "sha256": "71a26e0e39532557ed4db89c39fbefe9d08fa3045b965052756a6dd168ace9fd"
+    },
+    {
+      "path": "outputs/cluster_centroids_standardized.csv",
+      "bytes": 629,
+      "sha256": "1264450133278c32a1db42f6f404371b52926c8d405e3779b3ef27f9c10a3912"
+    },
+    {
+      "path": "outputs/cluster_means_native_units.csv",
+      "bytes": 606,
+      "sha256": "8bd03b1a2f849f5c7b5502b7fc3d8061e96a7e1be821ab7ad3b12679c3b5cd18"
+    },
+    {
+      "path": "outputs/cluster_selection.csv",
+      "bytes": 105,
+      "sha256": "78bec6845ed8e8b4cce6bc9327ae3de7d51c766dffd503bbcf3c75f5c47d7caa"
+    },
+    {
+      "path": "outputs/integrated_monthly_panel.csv",
+      "bytes": 36842,
+      "sha256": "dc4970d8c9e7d4156b55c1f2bafe137379bc3c7fa0fa77a560094e175463dda1"
+    },
+    {
+      "path": "outputs/integrated_monthly_panel.parquet",
+      "bytes": 38999,
+      "sha256": "09ef97ad6121799cbd8a4cbc9a0823113c03ea5183c97cf836a7ef2babde5482"
+    },
+    {
+      "path": "outputs/monthly_regimes.csv",
+      "bytes": 7626,
+      "sha256": "921636121436ba3dc897a54b8187ac9ada51e9e56b2241299b0a37b03a678ef3"
+    },
+    {
+      "path": "outputs/pca_loadings.csv",
+      "bytes": 645,
+      "sha256": "27ba22c7ca9ae7a5717e123858748d1685efe8bbfff5b9acc7ca58dd71977c48"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 397,
+      "sha256": "a5d63e853b10086a458bf6f4c8ad900fc681a624a08e183571e3c96181153db3"
+    }
+  ]
+}

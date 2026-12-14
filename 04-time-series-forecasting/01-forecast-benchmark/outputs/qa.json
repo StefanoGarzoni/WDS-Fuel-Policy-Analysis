@@ -1,0 +1,11 @@
+{
+  "series": 4,
+  "selection_rows": 12,
+  "observed_prediction_rows": 5622,
+  "failure_rows": 12,
+  "vintage_forecasts": 12,
+  "interval_nominal_coverage": 0.8,
+  "point_in_time_certified": false,
+  "future_covariates_used": false,
+  "sql_access": false
+}

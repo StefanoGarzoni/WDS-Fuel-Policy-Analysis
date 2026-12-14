@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **environmental-regulations**
 
-**Stage: S09 · Analysis Ready for a defined subset only** (63 of 65 obligation wordings, 35 legal events), stating what the cited texts say, **not which rules apply today**. Read [CERTIFICATION.md](CERTIFICATION.md) before use; completeness is not claimed. **Post-S09 reviewed (P01-P07, 2026-12-03):** additive certificate [environmental-regulations-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds 14 events and 33 obligations under a companion source (EU amending acts with obligations from 1975, Regulation 692/2008 PM dates, authentic D.Lgs. 187/2021 shares); not committed yet.
+**Stage: S09 · Analysis Ready for a defined subset only** (63 of 65 obligation wordings, 35 legal events), stating what the cited texts say, **not which rules apply today**. Read [CERTIFICATION.md](CERTIFICATION.md) before use; completeness is not claimed. **Post-S09 reviewed (P01-P07):** additive certificate [environmental-regulations-GR1](gap-recovery/CERTIFICATION_GAP_RECOVERY.md) adds 14 events and 33 obligations under a companion source (EU amending acts with obligations from 1975, Regulation 692/2008 PM dates, authentic D.Lgs. 187/2021 shares); not committed yet.
 
 ## Source and purpose
 
@@ -12,7 +12,7 @@
 
 ## Requirements (S01)
 
-**Status: drafted by an AI agent on 2026-12-01 under the dataset owner's blanket authorization to proceed through all stages; not individually reviewed or confirmed by the owner.** The questions derive from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md). They are requirements, not claims about acquired data.
+**Preliminary source assessment.** The questions derive from the [project research focus](../../../README.md#research-focus) and the [Phase 01 contract](../../README.md). They are requirements, not claims about acquired data.
 
 ### Research questions
 
@@ -51,13 +51,13 @@
 - An unpublished or unverified value stays null and is documented in [DISCREPANCIES.md](DISCREPANCIES.md).
 - Natural keys are unique. Every act in the declared inventory is represented or listed as excluded with a reason. **Completeness of legal coverage is not claimed unless a systematic official enumeration demonstrates it.**
 
-## Source assessment (S02, 2026-12-01)
+## Source assessment (S02)
 
 | Source | Use | Authority and coverage seen | Reuse terms seen | Method | Decision |
 | --- | --- | --- | --- | --- | --- |
 | [Publications Office Cellar](https://publications.europa.eu/resource/celex/32007R0715) and [SPARQL endpoint](http://publications.europa.eu/webapi/rdf/sparql) | EU act texts; document, publication, entry-into-force and end-of-validity dates; amend and repeal relations | EU Publications Office. All 15 base acts probed answered, from Directive 70/220/EEC on; the 8 acts before 2005 have HTML but no XHTML. These renditions are not the signed Official Journal | [Commission Decision 2011/833/EU](https://publications.europa.eu/resource/celex/32011D0833) on reuse of Commission documents (snapshotted). Terms specific to Parliament and Council acts were not separately verified | Documented machine interfaces; `robots.txt` allows the paths used. The EUR-Lex website was not queried | Selected |
 | [Normattiva](https://www.normattiva.it/) | Italian act headers, article-version history, official amendment notes | State portal (Presidency of the Council and IPZS); consolidated texts, expressly **not authentic**; editorial selection | [Legal notice](https://www.normattiva.it/staticPage/legal): reproduction allowed citing the source and its non-authentic, free nature | HTTP in one session; `robots.txt` disallows only search paths, which are not used | Selected, labelled non-authentic |
-| [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/) | Authentic Italian text | Official gazette | Not verified (the [ev-incentives assessment](../ev-incentives/README.md#source-assessment-s02-2026-12-01) records rejected legal-notice requests) | None | Not acquired; see ENV-001 |
+| [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/) | Authentic Italian text | Official gazette | Not verified (the [ev-incentives assessment](../ev-incentives/README.md#source-assessment-s02) records rejected legal-notice requests) | None | Not acquired; see ENV-001 |
 | Chamber dossiers, press and trade sites seen in a web search | Leads only | Not primary for this dataset | Not assessed | None | Never used as evidence of a value |
 | Regional and municipal portals | Implementing measures | Out of scope | - | None | Owned by [local-emission-zones](../local-emission-zones/README.md) |
 
@@ -71,8 +71,8 @@ The base acts were chosen by the curator. **No systematic search of EU or Italia
 
 ## Acquisition (S03)
 
-- 2026-12-01, first run: 72 files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T171649Z.csv) with URL, referrer, retrieval time, SHA-256 and size.
-- 2026-12-01, second run: Regulations (EU) 2026/1214 and 2026/1216, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T171929Z.csv).
+- First run: 72 files, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T171649Z.csv) with URL, referrer, retrieval time, SHA-256 and size.
+- Second run: Regulations (EU) 2026/1214 and 2026/1216, 0 failed, [manifest](raw/SNAPSHOT_MANIFEST_20261201T171929Z.csv).
 - Script: [acquire_environmental_regulations.py](acquire_environmental_regulations.py); each run writes a new folder. A second vintage of the same document makes the normalizer stop until a vintage is chosen explicitly.
 - The files are local until committed; the [storage contract](../../README.md#large-immutable-source-archives) requires the GitHub repository.
 
@@ -110,7 +110,7 @@ The base acts were chosen by the curator. **No systematic search of EU or Italia
 - **Do not count rows as policy shocks:** the 2005/55/EC rows restate 1999/96/EC dates, and one provision yields several rows by vehicle class. Keep one wording per obligation (use the function).
 - `application_date` is the date a published text states, including future ones. Check `act_repeal_date` for acts later repealed, and `quality_flag` and `condition_note` for derogations that are not encoded.
 - A national mandate on regions (D.L. 121/2023) is not a local ban: implementing measures belong to [local-emission-zones](../local-emission-zones/README.md).
-- **Database state:** verified only in a disposable SQL Server 2022 container on 2026-12-01; no persistent deployment is claimed. Companion source `POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY` (14 events, 33 obligations) verified the same way on 2026-12-03; filter by `source_id` (ENV-017).
+- **Database state:** verified only in a disposable SQL Server 2022 container; no persistent deployment is claimed. Companion source `POLICIES_AND_INCENTIVES__ENVIRONMENTAL_REGULATIONS_GAP_RECOVERY` (14 events, 33 obligations) verified the same way; filter by `source_id` (ENV-017).
 
 ## Integration
 

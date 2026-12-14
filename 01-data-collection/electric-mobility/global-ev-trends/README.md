@@ -38,17 +38,11 @@ python run_iea_sql_local.py --data "$HOME\Downloads\WDS_IEA_REPLAY" --contract p
 
 The real runner additionally requires `--repo`, `--ddl`, `--evidence`; it creates and removes a disposable SQL Server. Comparisons use frozen previously certified Eurostat/EAFO/Motus/Ember reference evidence, not simultaneous full-source load. No inferred first-publication timestamps or permanent deployment. Historical chart/body values outside the two complete statistical annexes, other annual editions and separate monthly 2026 products are not certified by this scope.
 
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 10/10 additional pinned entries verified from a fresh GitHub clone or Release download on 2026-11-30. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [GitHub artifact manifest](processed/github_archive_manifest.json) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 10/10 additional pinned entries verified from a fresh GitHub clone or Release download. Local copies are caches/backup only. Original certified data scope unchanged; full normalization replay and integrated SQL audit remain separate gates.
 Historical staging wrapper: [archived code](replay/history/run_handoff.ps1), retained for audit only; do not run on current main.
 
-**Joint regression (2026-11-30):** [045](../../database/schema/045_iea_affordability.sql) explicitly isolates the trend canonical and legacy views when sharing 043 with affordability. All four original trend views matched full contents before/after the new 48,589 annual rows; counts 26,778 / 25,512 / 1,261 / 3,615 unchanged. [Joint SQL evidence](../vehicle-affordability/processed/sql_integration_evidence.json).
-
-**Post-S09 P01–P04:** [review and consolidated acquisition](gap-recovery/POST_S09_REVIEW_20261202.md). Existing S09 unchanged; targeted legacy editions, 2025 workbook, 2026 H1 update, relevant chart data and baseline full census pending.
-
-**First batch verified; P05 partial:** [review](gap-recovery/FIRST_BATCH_REVIEW_20261202.md). 16,436 2025 workbook rows, 9,835 native annex cells from 2017–2019, 52 chart pages, two exact replays. Final acquisition frontier and SQL pending.
-
-**Cumulative P05 candidate:** [review](gap-recovery/CUMULATIVE_CANDIDATE_20261202.md), 35,051 new source-native positions, 176 snapshots, 168 charts; two exact replays and coordinate audit PASS. Both old IEA scopes remain unchanged; proposed 065, real SQL, archive publication pending.
+**Joint regression:** [045](../../database/schema/045_iea_affordability.sql) explicitly isolates the trend canonical and legacy views when sharing 043 with affordability. All four original trend views matched full contents before/after the new 48,589 annual rows; counts 26,778 / 25,512 / 1,261 / 3,615 unchanged. [Joint SQL evidence](../vehicle-affordability/processed/sql_integration_evidence.json).
 
 **Current post-S09 status: P07 closed (selected scope).** [Certificate](gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new native positions, 95,336 total trend positions, 176 additional snapshots, 065 certified; joint 043/045 regression PASS. Three private assets verified. Earlier candidate statuses below/above are historical.
 
-**Persistent integration (2026-12-05):** B03E1 PASS, baseline and 065 supplement replayed exactly and loaded with affordability on the same persistent database. [Evidence review](../../database/b03e1_review_20261205.json). Final B04–B06 remain open.
+**Persistent integration:** B03E1 PASS, baseline and 065 supplement replayed exactly and loaded with affordability on the same persistent database. [Evidence review](../../database/b03e1_review_20261205.json).

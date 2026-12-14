@@ -1,0 +1,10 @@
+{
+  "panel_rows": 188,
+  "estimated_distinct_models": 6,
+  "skipped_model_attempts": 0,
+  "monthly_features": true,
+  "event_level_opec_windows": false,
+  "energy_count_scope": "certified view base energy provision count; not all legal restrictions or by-reference provisions",
+  "same_month_explanatory_only": true,
+  "causal_effect_estimated": false
+}

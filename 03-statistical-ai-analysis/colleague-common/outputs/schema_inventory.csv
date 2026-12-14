@@ -1,0 +1,1264 @@
+object_name,object_type,pos,column_name,data_type
+cat4_document_cells,BASE TABLE,1,cell_key,char
+cat4_document_cells,BASE TABLE,2,object_key,char
+cat4_document_cells,BASE TABLE,3,scope,varchar
+cat4_document_cells,BASE TABLE,4,ref_year,int
+cat4_document_cells,BASE TABLE,5,ref_month,int
+cat4_document_cells,BASE TABLE,6,measure,nvarchar
+cat4_document_cells,BASE TABLE,7,state,varchar
+cat4_document_cells,BASE TABLE,8,raw_value,nvarchar
+cat4_document_cells,BASE TABLE,9,unit,nvarchar
+cat4_document_cells,BASE TABLE,10,projected,decimal
+cat4_document_cells,BASE TABLE,11,locator,nvarchar
+cat4_document_cells,BASE TABLE,12,payload,nvarchar
+cat4_document_cells,BASE TABLE,13,payload_sha,char
+cat4_document_cells,BASE TABLE,14,analytical_role,varchar
+cat4_document_objects,BASE TABLE,1,object_key,char
+cat4_document_objects,BASE TABLE,2,source_id,varchar
+cat4_document_objects,BASE TABLE,3,parent_sha,char
+cat4_document_objects,BASE TABLE,4,object_sha,char
+cat4_document_objects,BASE TABLE,5,member,nvarchar
+cat4_euro_axis,BASE TABLE,1,scope_id,int
+cat4_euro_axis,BASE TABLE,2,batch_no,int
+cat4_euro_axis,BASE TABLE,3,pos,int
+cat4_euro_axis,BASE TABLE,4,raw_period,varbinary
+cat4_euro_missing,BASE TABLE,1,scope_id,int
+cat4_euro_missing,BASE TABLE,2,batch_no,int
+cat4_euro_missing,BASE TABLE,3,row_id,int
+cat4_euro_missing,BASE TABLE,4,first_pos,int
+cat4_euro_missing,BASE TABLE,5,last_pos,int
+cat4_euro_missing,BASE TABLE,6,raw_token,varbinary
+cat4_euro_numeric,BASE TABLE,1,scope_id,int
+cat4_euro_numeric,BASE TABLE,2,batch_no,int
+cat4_euro_numeric,BASE TABLE,3,row_id,int
+cat4_euro_numeric,BASE TABLE,4,pos,int
+cat4_euro_numeric,BASE TABLE,5,raw_token,varbinary
+cat4_euro_numeric,BASE TABLE,6,projected,decimal
+cat4_euro_series,BASE TABLE,1,scope_id,int
+cat4_euro_series,BASE TABLE,2,batch_no,int
+cat4_euro_series,BASE TABLE,3,row_id,int
+cat4_euro_series,BASE TABLE,4,native_key,varbinary
+cat4_euro_series,BASE TABLE,5,geo,varchar
+cat4_istat_binding,BASE TABLE,1,scope_id,int
+cat4_istat_binding,BASE TABLE,2,batch_no,int
+cat4_istat_binding,BASE TABLE,3,response_sha,char
+cat4_istat_binding,BASE TABLE,4,ordinal,int
+cat4_istat_binding,BASE TABLE,5,sid,int
+cat4_istat_binding,BASE TABLE,6,periods,nvarchar
+cat4_istat_obs,BASE TABLE,1,scope_id,int
+cat4_istat_obs,BASE TABLE,2,batch_no,int
+cat4_istat_obs,BASE TABLE,3,sid,int
+cat4_istat_obs,BASE TABLE,4,period,varchar
+cat4_istat_obs,BASE TABLE,5,raw_value,nvarchar
+cat4_istat_obs,BASE TABLE,6,series_attrs,nvarchar
+cat4_istat_obs,BASE TABLE,7,obs_attrs,nvarchar
+cat4_istat_obs,BASE TABLE,8,present,int
+cat4_istat_obs,BASE TABLE,9,projected,decimal
+cat4_istat_response,BASE TABLE,1,scope_id,int
+cat4_istat_response,BASE TABLE,2,batch_no,int
+cat4_istat_response,BASE TABLE,3,response_sha,char
+cat4_istat_response,BASE TABLE,4,payload,nvarchar
+cat4_istat_series,BASE TABLE,1,scope_id,int
+cat4_istat_series,BASE TABLE,2,batch_no,int
+cat4_istat_series,BASE TABLE,3,sid,int
+cat4_istat_series,BASE TABLE,4,dimension_key,nvarchar
+cat4_istat_series,BASE TABLE,5,dimension_sha,char
+cat4_native_batches,BASE TABLE,1,scope_id,int
+cat4_native_batches,BASE TABLE,2,batch_no,int
+cat4_native_batches,BASE TABLE,3,first_series,int
+cat4_native_batches,BASE TABLE,4,last_series,int
+cat4_native_batches,BASE TABLE,5,series_count,bigint
+cat4_native_batches,BASE TABLE,6,numeric_count,bigint
+cat4_native_batches,BASE TABLE,7,missing_count,bigint
+cat4_native_batches,BASE TABLE,8,fingerprint,char
+cat4_native_originals,BASE TABLE,1,scope_id,int
+cat4_native_originals,BASE TABLE,2,source_id,varchar
+cat4_native_originals,BASE TABLE,3,original_sha,char
+cat4_native_originals,BASE TABLE,4,role,varchar
+cat4_native_scopes,BASE TABLE,1,scope_id,int
+cat4_native_scopes,BASE TABLE,2,scope_key,char
+cat4_native_scopes,BASE TABLE,3,source_id,varchar
+cat4_native_scopes,BASE TABLE,4,provider,varchar
+cat4_native_scopes,BASE TABLE,5,scope_code,varchar
+cat4_native_scopes,BASE TABLE,6,export_sha,char
+cat4_native_scopes,BASE TABLE,7,mode,varchar
+cat4_native_scopes,BASE TABLE,8,header,nvarchar
+cat4_native_scopes,BASE TABLE,9,expected_batches,int
+cat4_native_scopes,BASE TABLE,10,expected_series,bigint
+cat4_native_scopes,BASE TABLE,11,expected_numeric,bigint
+cat4_native_scopes,BASE TABLE,12,expected_missing,bigint
+cat4_native_scopes,BASE TABLE,13,complete,bit
+cat4_oil_revision_pairs,BASE TABLE,1,pair_key,char
+cat4_oil_revision_pairs,BASE TABLE,2,source_id,varchar
+cat4_oil_revision_pairs,BASE TABLE,3,dataset_code,varchar
+cat4_oil_revision_pairs,BASE TABLE,4,old_sha,char
+cat4_oil_revision_pairs,BASE TABLE,5,new_sha,char
+cat4_oil_revision_pairs,BASE TABLE,6,expected_rows,int
+cat4_oil_revision_pairs,BASE TABLE,7,additions,int
+cat4_oil_revision_pairs,BASE TABLE,8,revisions,int
+cat4_oil_revision_pairs,BASE TABLE,9,status,varchar
+cat4_oil_revisions,BASE TABLE,1,revision_key,char
+cat4_oil_revisions,BASE TABLE,2,pair_key,char
+cat4_oil_revisions,BASE TABLE,3,original_series_key,varchar
+cat4_oil_revisions,BASE TABLE,4,period_start,date
+cat4_oil_revisions,BASE TABLE,5,change_kind,varchar
+cat4_oil_revisions,BASE TABLE,6,raw_token,nvarchar
+cat4_oil_revisions,BASE TABLE,7,quantity_thousand_tonnes,decimal
+cat4_oil_revisions,BASE TABLE,8,payload,nvarchar
+cat4_oil_revisions,BASE TABLE,9,payload_sha,char
+charging_infrastructure,BASE TABLE,1,source_id,varchar
+charging_infrastructure,BASE TABLE,2,document_id,char
+charging_infrastructure,BASE TABLE,3,source_snapshot_sha256,char
+charging_infrastructure,BASE TABLE,4,row_no,int
+charging_infrastructure,BASE TABLE,5,column_no,int
+charging_infrastructure,BASE TABLE,6,geography,nvarchar
+charging_infrastructure,BASE TABLE,7,original_row_label,nvarchar
+charging_infrastructure,BASE TABLE,8,period_label,nvarchar
+charging_infrastructure,BASE TABLE,9,frequency,varchar
+charging_infrastructure,BASE TABLE,10,metric,varchar
+charging_infrastructure,BASE TABLE,11,unit,varchar
+charging_infrastructure,BASE TABLE,12,regime,nvarchar
+charging_infrastructure,BASE TABLE,13,original_header,nvarchar
+charging_infrastructure,BASE TABLE,14,series_label,nvarchar
+charging_infrastructure,BASE TABLE,15,original_value,nvarchar
+charging_infrastructure,BASE TABLE,16,cell_state,varchar
+charging_infrastructure,BASE TABLE,17,value,decimal
+charging_infrastructure,BASE TABLE,18,quality_flag,varchar
+charging_obligations,BASE TABLE,1,source_id,varchar
+charging_obligations,BASE TABLE,2,source_snapshot_sha256,char
+charging_obligations,BASE TABLE,3,obligation_id,varchar
+charging_obligations,BASE TABLE,4,act_code,varchar
+charging_obligations,BASE TABLE,5,event_code,varchar
+charging_obligations,BASE TABLE,6,event_snapshot_sha256,char
+charging_obligations,BASE TABLE,7,jurisdiction,char
+charging_obligations,BASE TABLE,8,territory,nvarchar
+charging_obligations,BASE TABLE,9,provision,varchar
+charging_obligations,BASE TABLE,10,obligation_type,varchar
+charging_obligations,BASE TABLE,11,addressee,varchar
+charging_obligations,BASE TABLE,12,scope_code,varchar
+charging_obligations,BASE TABLE,13,road_scope,nvarchar
+charging_obligations,BASE TABLE,14,metric_code,varchar
+charging_obligations,BASE TABLE,15,comparator,varchar
+charging_obligations,BASE TABLE,16,target_value,decimal
+charging_obligations,BASE TABLE,17,target_unit,nvarchar
+charging_obligations,BASE TABLE,18,target_text,nvarchar
+charging_obligations,BASE TABLE,19,period_code,varchar
+charging_obligations,BASE TABLE,20,deadline_date,date
+charging_obligations,BASE TABLE,21,deadline_text,nvarchar
+charging_obligations,BASE TABLE,22,application_date,date
+charging_obligations,BASE TABLE,23,wording_valid_from,date
+charging_obligations,BASE TABLE,24,wording_valid_to,date
+charging_obligations,BASE TABLE,25,public_known_date,date
+charging_obligations,BASE TABLE,26,quote_original,nvarchar
+charging_obligations,BASE TABLE,27,condition_note,nvarchar
+charging_obligations,BASE TABLE,28,quality_flag,varchar
+charging_source_documents,BASE TABLE,1,source_id,varchar
+charging_source_documents,BASE TABLE,2,document_id,char
+charging_source_documents,BASE TABLE,3,snapshot_sha256,char
+charging_source_documents,BASE TABLE,4,archive_sha256,char
+charging_source_documents,BASE TABLE,5,archive_name,nvarchar
+charging_source_documents,BASE TABLE,6,object_path,nvarchar
+charging_source_documents,BASE TABLE,7,source_url,nvarchar
+charging_source_documents,BASE TABLE,8,page_key,nvarchar
+charging_source_documents,BASE TABLE,9,page_sha256,varchar
+charging_source_documents,BASE TABLE,10,page_url,nvarchar
+charging_source_documents,BASE TABLE,11,retrieved_utc,varchar
+charging_source_documents,BASE TABLE,12,family,nvarchar
+charging_source_documents,BASE TABLE,13,file_geography,nvarchar
+charging_source_documents,BASE TABLE,14,header_present,bit
+charging_source_documents,BASE TABLE,15,data_rows,int
+charging_source_documents,BASE TABLE,16,columns,int
+eafo_companion_observations,BASE TABLE,1,source_id,varchar
+eafo_companion_observations,BASE TABLE,2,document_id,char
+eafo_companion_observations,BASE TABLE,3,source_snapshot_sha256,char
+eafo_companion_observations,BASE TABLE,4,row_no,int
+eafo_companion_observations,BASE TABLE,5,column_no,int
+eafo_companion_observations,BASE TABLE,6,geography,nvarchar
+eafo_companion_observations,BASE TABLE,7,original_row_label,nvarchar
+eafo_companion_observations,BASE TABLE,8,period_label,nvarchar
+eafo_companion_observations,BASE TABLE,9,frequency,varchar
+eafo_companion_observations,BASE TABLE,10,metric,varchar
+eafo_companion_observations,BASE TABLE,11,unit,varchar
+eafo_companion_observations,BASE TABLE,12,regime,nvarchar
+eafo_companion_observations,BASE TABLE,13,original_header,nvarchar
+eafo_companion_observations,BASE TABLE,14,series_label,nvarchar
+eafo_companion_observations,BASE TABLE,15,original_value,nvarchar
+eafo_companion_observations,BASE TABLE,16,cell_state,varchar
+eafo_companion_observations,BASE TABLE,17,value,decimal
+eafo_companion_observations,BASE TABLE,18,quality_flag,varchar
+eurostat_charging_observations,BASE TABLE,1,source_id,varchar
+eurostat_charging_observations,BASE TABLE,2,source_snapshot_sha256,char
+eurostat_charging_observations,BASE TABLE,3,dataset_code,varchar
+eurostat_charging_observations,BASE TABLE,4,flat_index,int
+eurostat_charging_observations,BASE TABLE,5,frequency,varchar
+eurostat_charging_observations,BASE TABLE,6,dimension_code,varchar
+eurostat_charging_observations,BASE TABLE,7,member_code,varchar
+eurostat_charging_observations,BASE TABLE,8,geo,varchar
+eurostat_charging_observations,BASE TABLE,9,observation_year,int
+eurostat_charging_observations,BASE TABLE,10,unit,varchar
+eurostat_charging_observations,BASE TABLE,11,original_value,varchar
+eurostat_charging_observations,BASE TABLE,12,source_flag,varchar
+eurostat_charging_observations,BASE TABLE,13,cell_state,varchar
+eurostat_charging_observations,BASE TABLE,14,value,decimal
+ev_fleet_impact,BASE TABLE,1,source_id,varchar
+ev_fleet_impact,BASE TABLE,2,source_snapshot_sha256,char
+ev_fleet_impact,BASE TABLE,3,source_row,int
+ev_fleet_impact,BASE TABLE,4,area,nvarchar
+ev_fleet_impact,BASE TABLE,5,iso3,varchar
+ev_fleet_impact,BASE TABLE,6,area_type,varchar
+ev_fleet_impact,BASE TABLE,7,latest_date,date
+ev_fleet_impact,BASE TABLE,8,fleet_vehicles,bigint
+ev_fleet_impact,BASE TABLE,9,electricity_gwh_year,decimal
+ev_fleet_impact,BASE TABLE,10,oil_kboe_year,decimal
+ev_fleet_impact,BASE TABLE,11,oil_value_musd_year,decimal
+ev_fleet_impact,BASE TABLE,12,brent_usd_bbl,decimal
+ev_registrations,BASE TABLE,1,source_id,varchar
+ev_registrations,BASE TABLE,2,source_snapshot_sha256,char
+ev_registrations,BASE TABLE,3,source_row,int
+ev_registrations,BASE TABLE,4,area,nvarchar
+ev_registrations,BASE TABLE,5,iso3,varchar
+ev_registrations,BASE TABLE,6,area_type,varchar
+ev_registrations,BASE TABLE,7,source_date,date
+ev_registrations,BASE TABLE,8,frequency,varchar
+ev_registrations,BASE TABLE,9,drivetrain,nvarchar
+ev_registrations,BASE TABLE,10,is_aggregate,bit
+ev_registrations,BASE TABLE,11,registrations,bigint
+ev_registrations,BASE TABLE,12,yoy_change,bigint
+ev_registrations,BASE TABLE,13,yoy_pct,decimal
+ev_registrations,BASE TABLE,14,share_pct,decimal
+ev_registrations,BASE TABLE,15,ytd_registrations,bigint
+ev_registrations,BASE TABLE,16,ytd_share_pct,decimal
+ev_registrations,BASE TABLE,17,rolling3_registrations,bigint
+ev_registrations,BASE TABLE,18,rolling3_share_pct,decimal
+ev_registrations,BASE TABLE,19,rolling12_registrations,bigint
+ev_registrations,BASE TABLE,20,rolling12_share_pct,decimal
+ev_registrations,BASE TABLE,21,continent,nvarchar
+ev_registrations,BASE TABLE,22,ember_region,nvarchar
+ev_registrations,BASE TABLE,23,eu_member,bit
+ev_registrations,BASE TABLE,24,oecd_member,bit
+ev_registrations,BASE TABLE,25,g20_member,bit
+ev_registrations,BASE TABLE,26,g7_member,bit
+ev_registrations,BASE TABLE,27,asean_member,bit
+ev_registrations,BASE TABLE,28,period_start,date
+exchange_rates,BASE TABLE,1,source_id,varchar
+exchange_rates,BASE TABLE,2,source_snapshot_sha256,char
+exchange_rates,BASE TABLE,3,quote_date,date
+exchange_rates,BASE TABLE,4,base_currency,char
+exchange_rates,BASE TABLE,5,quote_currency,char
+exchange_rates,BASE TABLE,6,usd_per_eur,decimal
+exchange_rates,BASE TABLE,7,eur_per_usd,decimal
+fuel_demand,BASE TABLE,1,source_id,varchar
+fuel_demand,BASE TABLE,2,observation_key,char
+fuel_demand,BASE TABLE,3,fact_value_id,char
+fuel_demand,BASE TABLE,4,family,varchar
+fuel_demand,BASE TABLE,5,reference_start,date
+fuel_demand,BASE TABLE,6,reference_end,date
+fuel_demand,BASE TABLE,7,grain,varchar
+fuel_demand,BASE TABLE,8,geo_level,varchar
+fuel_demand,BASE TABLE,9,geo_code,nvarchar
+fuel_demand,BASE TABLE,10,geo_name,nvarchar
+fuel_demand,BASE TABLE,11,product_code,nvarchar
+fuel_demand,BASE TABLE,12,product_label,nvarchar
+fuel_demand,BASE TABLE,13,channel,nvarchar
+fuel_demand,BASE TABLE,14,source_unit,varchar
+fuel_demand,BASE TABLE,15,cell_state,varchar
+fuel_demand,BASE TABLE,16,value,varchar
+fuel_demand,BASE TABLE,17,value_scale,smallint
+fuel_demand_core_map,BASE TABLE,1,source_id,varchar
+fuel_demand_core_map,BASE TABLE,2,month,date
+fuel_demand_core_map,BASE TABLE,3,product,varchar
+fuel_demand_core_map,BASE TABLE,4,family,varchar
+fuel_demand_core_map,BASE TABLE,5,fact_value_id,char
+fuel_demand_core_map,BASE TABLE,6,unit,varchar
+fuel_demand_core_map,BASE TABLE,7,conversion_multiplier,int
+fuel_demand_core_map,BASE TABLE,8,series_role,varchar
+fuel_demand_decisions,BASE TABLE,1,source_id,varchar
+fuel_demand_decisions,BASE TABLE,2,observation_key,char
+fuel_demand_decisions,BASE TABLE,3,selected_fact_id,char
+fuel_demand_decisions,BASE TABLE,4,decision,varchar
+fuel_demand_evidence,BASE TABLE,1,evidence_id,bigint
+fuel_demand_evidence,BASE TABLE,2,source_id,varchar
+fuel_demand_evidence,BASE TABLE,3,fact_value_id,char
+fuel_demand_evidence,BASE TABLE,4,snapshot_sha256,char
+fuel_demand_evidence,BASE TABLE,5,locator_kind,varchar
+fuel_demand_evidence,BASE TABLE,6,sheet_index,int
+fuel_demand_evidence,BASE TABLE,7,sheet_name,nvarchar
+fuel_demand_evidence,BASE TABLE,8,row_no,int
+fuel_demand_evidence,BASE TABLE,9,column_no,int
+fuel_demand_evidence,BASE TABLE,10,page,int
+fuel_demand_evidence,BASE TABLE,11,bbox,varchar
+fuel_demand_evidence,BASE TABLE,12,revision,varchar
+fuel_demand_evidence,BASE TABLE,13,evidence_role,varchar
+fuel_demand_evidence,BASE TABLE,14,original_token,nvarchar
+fuel_demand_evidence,BASE TABLE,15,unit_basis,varchar
+fuel_demand_evidence,BASE TABLE,16,quality_flag,varchar
+fuel_prices,BASE TABLE,1,source_id,varchar
+fuel_prices,BASE TABLE,2,source_snapshot_sha256,char
+fuel_prices,BASE TABLE,3,country_code,char
+fuel_prices,BASE TABLE,4,period_start,date
+fuel_prices,BASE TABLE,5,frequency,varchar
+fuel_prices,BASE TABLE,6,fuel_type,varchar
+fuel_prices,BASE TABLE,7,fuel_grade,varchar
+fuel_prices,BASE TABLE,8,service_mode,varchar
+fuel_prices,BASE TABLE,9,source_product_code,int
+fuel_prices,BASE TABLE,10,retail_price_eur_l,decimal
+fuel_prices,BASE TABLE,11,net_price_eur_l,decimal
+fuel_prices,BASE TABLE,12,vat_eur_l,decimal
+fuel_prices,BASE TABLE,13,excise_eur_l,decimal
+fuel_prices,BASE TABLE,14,source_report_date,date
+fuel_prices_province_daily,BASE TABLE,1,aggregation_run_id,uniqueidentifier
+fuel_prices_province_daily,BASE TABLE,2,group_sha256,binary
+fuel_prices_province_daily,BASE TABLE,3,partition_sha256,binary
+fuel_prices_province_daily,BASE TABLE,4,period_start,date
+fuel_prices_province_daily,BASE TABLE,5,province_state,varchar
+fuel_prices_province_daily,BASE TABLE,6,province_source,nvarchar
+fuel_prices_province_daily,BASE TABLE,7,fuel_family,varchar
+fuel_prices_province_daily,BASE TABLE,8,fuel_label,nvarchar
+fuel_prices_province_daily,BASE TABLE,9,price_unit,varchar
+fuel_prices_province_daily,BASE TABLE,10,is_self,bit
+fuel_prices_province_daily,BASE TABLE,11,observation_count,bigint
+fuel_prices_province_daily,BASE TABLE,12,eligible_count,bigint
+fuel_prices_province_daily,BASE TABLE,13,anomaly_count,bigint
+fuel_prices_province_daily,BASE TABLE,14,matched_count,bigint
+fuel_prices_province_daily,BASE TABLE,15,station_count,bigint
+fuel_prices_province_daily,BASE TABLE,16,eligible_station_count,bigint
+fuel_prices_province_daily,BASE TABLE,17,days_covered,bigint
+fuel_prices_province_daily,BASE TABLE,18,eligible_days,bigint
+fuel_prices_province_daily,BASE TABLE,19,raw_sum_milli,decimal
+fuel_prices_province_daily,BASE TABLE,20,raw_square_sum,decimal
+fuel_prices_province_daily,BASE TABLE,21,eligible_sum_milli,decimal
+fuel_prices_province_daily,BASE TABLE,22,eligible_square_sum,decimal
+fuel_prices_province_daily,BASE TABLE,23,min_milli,bigint
+fuel_prices_province_daily,BASE TABLE,24,max_milli,bigint
+fuel_prices_province_daily,BASE TABLE,25,p25_milli,decimal
+fuel_prices_province_daily,BASE TABLE,26,median_milli,decimal
+fuel_prices_province_daily,BASE TABLE,27,p75_milli,decimal
+fuel_prices_province_monthly,BASE TABLE,1,aggregation_run_id,uniqueidentifier
+fuel_prices_province_monthly,BASE TABLE,2,group_sha256,binary
+fuel_prices_province_monthly,BASE TABLE,3,partition_sha256,binary
+fuel_prices_province_monthly,BASE TABLE,4,period_start,date
+fuel_prices_province_monthly,BASE TABLE,5,province_state,varchar
+fuel_prices_province_monthly,BASE TABLE,6,province_source,nvarchar
+fuel_prices_province_monthly,BASE TABLE,7,fuel_family,varchar
+fuel_prices_province_monthly,BASE TABLE,8,fuel_label,nvarchar
+fuel_prices_province_monthly,BASE TABLE,9,price_unit,varchar
+fuel_prices_province_monthly,BASE TABLE,10,is_self,bit
+fuel_prices_province_monthly,BASE TABLE,11,observation_count,bigint
+fuel_prices_province_monthly,BASE TABLE,12,eligible_count,bigint
+fuel_prices_province_monthly,BASE TABLE,13,anomaly_count,bigint
+fuel_prices_province_monthly,BASE TABLE,14,matched_count,bigint
+fuel_prices_province_monthly,BASE TABLE,15,station_count,bigint
+fuel_prices_province_monthly,BASE TABLE,16,eligible_station_count,bigint
+fuel_prices_province_monthly,BASE TABLE,17,days_covered,bigint
+fuel_prices_province_monthly,BASE TABLE,18,eligible_days,bigint
+fuel_prices_province_monthly,BASE TABLE,19,raw_sum_milli,decimal
+fuel_prices_province_monthly,BASE TABLE,20,raw_square_sum,decimal
+fuel_prices_province_monthly,BASE TABLE,21,eligible_sum_milli,decimal
+fuel_prices_province_monthly,BASE TABLE,22,eligible_square_sum,decimal
+fuel_prices_province_monthly,BASE TABLE,23,min_milli,bigint
+fuel_prices_province_monthly,BASE TABLE,24,max_milli,bigint
+fuel_prices_province_monthly,BASE TABLE,25,p25_milli,decimal
+fuel_prices_province_monthly,BASE TABLE,26,median_milli,decimal
+fuel_prices_province_monthly,BASE TABLE,27,p75_milli,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,1,aggregation_run_id,uniqueidentifier
+fuel_prices_province_weekly_brand,BASE TABLE,2,group_sha256,binary
+fuel_prices_province_weekly_brand,BASE TABLE,3,partition_sha256,binary
+fuel_prices_province_weekly_brand,BASE TABLE,4,period_start,date
+fuel_prices_province_weekly_brand,BASE TABLE,5,province_state,varchar
+fuel_prices_province_weekly_brand,BASE TABLE,6,province_source,nvarchar
+fuel_prices_province_weekly_brand,BASE TABLE,7,fuel_family,varchar
+fuel_prices_province_weekly_brand,BASE TABLE,8,fuel_label,nvarchar
+fuel_prices_province_weekly_brand,BASE TABLE,9,price_unit,varchar
+fuel_prices_province_weekly_brand,BASE TABLE,10,is_self,bit
+fuel_prices_province_weekly_brand,BASE TABLE,11,observation_count,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,12,eligible_count,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,13,anomaly_count,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,14,matched_count,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,15,station_count,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,16,eligible_station_count,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,17,days_covered,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,18,eligible_days,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,19,raw_sum_milli,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,20,raw_square_sum,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,21,eligible_sum_milli,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,22,eligible_square_sum,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,23,min_milli,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,24,max_milli,bigint
+fuel_prices_province_weekly_brand,BASE TABLE,25,p25_milli,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,26,median_milli,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,27,p75_milli,decimal
+fuel_prices_province_weekly_brand,BASE TABLE,28,brand_source,nvarchar
+hicp_packed_axis,BASE TABLE,1,scope_id,int
+hicp_packed_axis,BASE TABLE,2,pos,int
+hicp_packed_axis,BASE TABLE,3,raw_period,nvarchar
+hicp_packed_original,BASE TABLE,1,scope_id,int
+hicp_packed_original,BASE TABLE,2,source_id,varchar
+hicp_packed_original,BASE TABLE,3,original_sha256,char
+hicp_packed_original,BASE TABLE,4,role,varchar
+hicp_packed_scope,BASE TABLE,1,scope_id,int
+hicp_packed_scope,BASE TABLE,2,source_id,varchar
+hicp_packed_scope,BASE TABLE,3,scope_code,varchar
+hicp_packed_scope,BASE TABLE,4,export_sha256,char
+hicp_packed_scope,BASE TABLE,5,matrix_sha256,char
+hicp_packed_scope,BASE TABLE,6,header_json,nvarchar
+hicp_packed_scope,BASE TABLE,7,expected_series,bigint
+hicp_packed_scope,BASE TABLE,8,expected_numeric,bigint
+hicp_packed_scope,BASE TABLE,9,expected_missing,bigint
+hicp_packed_scope,BASE TABLE,10,complete,bit
+hicp_packed_series,BASE TABLE,1,scope_id,int
+hicp_packed_series,BASE TABLE,2,row_id,int
+hicp_packed_series,BASE TABLE,3,native_key,nvarchar
+hicp_packed_series,BASE TABLE,4,geo,varchar
+hicp_packed_series,BASE TABLE,5,numeric_count,bigint
+hicp_packed_series,BASE TABLE,6,missing_count,bigint
+hicp_packed_series,BASE TABLE,7,runs_payload,varbinary
+hicp_packed_series,BASE TABLE,8,payload_sha256,binary
+iea_ev_observations,BASE TABLE,1,source_id,varchar
+iea_ev_observations,BASE TABLE,2,source_snapshot_sha256,char
+iea_ev_observations,BASE TABLE,3,locator,varchar
+iea_ev_observations,BASE TABLE,4,format,varchar
+iea_ev_observations,BASE TABLE,5,edition,int
+iea_ev_observations,BASE TABLE,6,section,nvarchar
+iea_ev_observations,BASE TABLE,7,source_page,int
+iea_ev_observations,BASE TABLE,8,source_row,int
+iea_ev_observations,BASE TABLE,9,source_column,int
+iea_ev_observations,BASE TABLE,10,region,nvarchar
+iea_ev_observations,BASE TABLE,11,category,nvarchar
+iea_ev_observations,BASE TABLE,12,parameter,nvarchar
+iea_ev_observations,BASE TABLE,13,mode,nvarchar
+iea_ev_observations,BASE TABLE,14,powertrain,nvarchar
+iea_ev_observations,BASE TABLE,15,year,int
+iea_ev_observations,BASE TABLE,16,unit,nvarchar
+iea_ev_observations,BASE TABLE,17,aggregate_group,nvarchar
+iea_ev_observations,BASE TABLE,18,original_value,nvarchar
+iea_ev_observations,BASE TABLE,19,value,decimal
+iea_ev_observations,BASE TABLE,20,bbox_json,nvarchar
+incentive_application_windows,BASE TABLE,1,source_id,varchar
+incentive_application_windows,BASE TABLE,2,source_snapshot_sha256,char
+incentive_application_windows,BASE TABLE,3,window_id,varchar
+incentive_application_windows,BASE TABLE,4,program_code,varchar
+incentive_application_windows,BASE TABLE,5,measure_code,varchar
+incentive_application_windows,BASE TABLE,6,window_label,nvarchar
+incentive_application_windows,BASE TABLE,7,installation_from,date
+incentive_application_windows,BASE TABLE,8,installation_to,date
+incentive_application_windows,BASE TABLE,9,opens_at_local,datetime2
+incentive_application_windows,BASE TABLE,10,closes_at_local,datetime2
+incentive_application_windows,BASE TABLE,11,closed_early_at_local,datetime2
+incentive_application_windows,BASE TABLE,12,window_rule,nvarchar
+incentive_application_windows,BASE TABLE,13,quality_flag,varchar
+incentive_funding,BASE TABLE,1,source_id,varchar
+incentive_funding,BASE TABLE,2,source_snapshot_sha256,char
+incentive_funding,BASE TABLE,3,funding_id,varchar
+incentive_funding,BASE TABLE,4,program_code,varchar
+incentive_funding,BASE TABLE,5,measure_code,varchar
+incentive_funding,BASE TABLE,6,article_ref,nvarchar
+incentive_funding,BASE TABLE,7,measure_item,nvarchar
+incentive_funding,BASE TABLE,8,fiscal_year,smallint
+incentive_funding,BASE TABLE,9,funding_kind,varchar
+incentive_funding,BASE TABLE,10,amount_eur,decimal
+incentive_funding,BASE TABLE,11,share_percent,decimal
+incentive_funding,BASE TABLE,12,base_amount_eur,decimal
+incentive_grant_terms,BASE TABLE,1,source_id,varchar
+incentive_grant_terms,BASE TABLE,2,source_snapshot_sha256,char
+incentive_grant_terms,BASE TABLE,3,term_id,varchar
+incentive_grant_terms,BASE TABLE,4,program_code,varchar
+incentive_grant_terms,BASE TABLE,5,measure_code,varchar
+incentive_grant_terms,BASE TABLE,6,article_ref,nvarchar
+incentive_grant_terms,BASE TABLE,7,vehicle_category,nvarchar
+incentive_grant_terms,BASE TABLE,8,vehicle_condition,nvarchar
+incentive_grant_terms,BASE TABLE,9,beneficiary,nvarchar
+incentive_grant_terms,BASE TABLE,10,scrappage_condition,nvarchar
+incentive_grant_terms,BASE TABLE,11,component,varchar
+incentive_grant_terms,BASE TABLE,12,amount_eur,decimal
+incentive_grant_terms,BASE TABLE,13,percent_value,decimal
+incentive_grant_terms,BASE TABLE,14,cap_eur,decimal
+incentive_grant_terms,BASE TABLE,15,price_cap_eur,decimal
+incentive_grant_terms,BASE TABLE,16,valid_from,date
+incentive_grant_terms,BASE TABLE,17,valid_to,date
+incentive_grant_terms,BASE TABLE,18,superseded_on,date
+incentive_grant_terms,BASE TABLE,19,quality_flag,varchar
+incentive_programs,BASE TABLE,1,source_id,varchar
+incentive_programs,BASE TABLE,2,source_snapshot_sha256,char
+incentive_programs,BASE TABLE,3,program_code,varchar
+incentive_programs,BASE TABLE,4,program_name,nvarchar
+incentive_programs,BASE TABLE,5,program_url,nvarchar
+incentive_utilization,BASE TABLE,1,source_id,varchar
+incentive_utilization,BASE TABLE,2,source_snapshot_sha256,char
+incentive_utilization,BASE TABLE,3,observation_id,varchar
+incentive_utilization,BASE TABLE,4,program_code,varchar
+incentive_utilization,BASE TABLE,5,funding_year,smallint
+incentive_utilization,BASE TABLE,6,report_scope,varchar
+incentive_utilization,BASE TABLE,7,geography_level,varchar
+incentive_utilization,BASE TABLE,8,geography_name,nvarchar
+incentive_utilization,BASE TABLE,9,dimension,varchar
+incentive_utilization,BASE TABLE,10,entity_label,nvarchar
+incentive_utilization,BASE TABLE,11,booking_status,varchar
+incentive_utilization,BASE TABLE,12,measure_code,varchar
+incentive_utilization,BASE TABLE,13,value_count,int
+incentive_utilization,BASE TABLE,14,unit,varchar
+incentive_utilization,BASE TABLE,15,published_share_pct,decimal
+incentive_utilization,BASE TABLE,16,report_as_of,datetime2
+incentive_utilization,BASE TABLE,17,report_as_of_basis,varchar
+incentive_utilization,BASE TABLE,18,retrieved_at_utc,datetime2
+incentive_utilization,BASE TABLE,19,extraction_method,varchar
+incentive_utilization,BASE TABLE,20,quality_flag,varchar
+incentive_utilization_reported,BASE TABLE,1,source_id,varchar
+incentive_utilization_reported,BASE TABLE,2,source_snapshot_sha256,char
+incentive_utilization_reported,BASE TABLE,3,observation_id,varchar
+incentive_utilization_reported,BASE TABLE,4,program_code,varchar
+incentive_utilization_reported,BASE TABLE,5,funding_year,smallint
+incentive_utilization_reported,BASE TABLE,6,scope,varchar
+incentive_utilization_reported,BASE TABLE,7,segment,nvarchar
+incentive_utilization_reported,BASE TABLE,8,measure_code,varchar
+incentive_utilization_reported,BASE TABLE,9,value,decimal
+incentive_utilization_reported,BASE TABLE,10,unit,varchar
+incentive_utilization_reported,BASE TABLE,11,value_qualifier,varchar
+incentive_utilization_reported,BASE TABLE,12,reference_date,date
+incentive_utilization_reported,BASE TABLE,13,reference_date_basis,varchar
+incentive_utilization_reported,BASE TABLE,14,published_date,date
+incentive_utilization_reported,BASE TABLE,15,retrieved_at_utc,datetime2
+incentive_utilization_reported,BASE TABLE,16,source_text,nvarchar
+incentive_utilization_reported,BASE TABLE,17,extraction_method,varchar
+incentive_utilization_reported,BASE TABLE,18,quality_flag,varchar
+market_event_decisions,BASE TABLE,1,source_id,varchar
+market_event_decisions,BASE TABLE,2,release_key,varchar
+market_event_decisions,BASE TABLE,3,decision_index,int
+market_event_decisions,BASE TABLE,4,decision_type,varchar
+market_event_decisions,BASE TABLE,5,statement_text,nvarchar
+market_event_decisions,BASE TABLE,6,quantity_text,nvarchar
+market_event_decisions,BASE TABLE,7,unit_text,nvarchar
+market_event_decisions,BASE TABLE,8,quantity_value,decimal
+market_event_decisions,BASE TABLE,9,effective_from_phrase,nvarchar
+market_event_decisions,BASE TABLE,10,effective_from,varchar
+market_event_decisions,BASE TABLE,11,published_date,date
+market_event_decisions,BASE TABLE,12,source_snapshot_sha256,char
+market_event_decisions,BASE TABLE,13,extraction_rule,varchar
+market_event_decisions,BASE TABLE,14,owner_review,varchar
+market_event_decisions,BASE TABLE,15,certifiable,bit
+market_event_decisions,BASE TABLE,16,attribution,nvarchar
+market_event_quantities,BASE TABLE,1,source_id,varchar
+market_event_quantities,BASE TABLE,2,release_key,varchar
+market_event_quantities,BASE TABLE,3,table_ref,nvarchar
+market_event_quantities,BASE TABLE,4,row,int
+market_event_quantities,BASE TABLE,5,col,int
+market_event_quantities,BASE TABLE,6,page,int
+market_event_quantities,BASE TABLE,7,table_role,varchar
+market_event_quantities,BASE TABLE,8,row_label,nvarchar
+market_event_quantities,BASE TABLE,9,entity_type,varchar
+market_event_quantities,BASE TABLE,10,country_code,char
+market_event_quantities,BASE TABLE,11,group_code,varchar
+market_event_quantities,BASE TABLE,12,column_label,nvarchar
+market_event_quantities,BASE TABLE,13,measure,varchar
+market_event_quantities,BASE TABLE,14,period_label,nvarchar
+market_event_quantities,BASE TABLE,15,period_start,char
+market_event_quantities,BASE TABLE,16,period_end,char
+market_event_quantities,BASE TABLE,17,effective_from,varchar
+market_event_quantities,BASE TABLE,18,period_rule,varchar
+market_event_quantities,BASE TABLE,19,value_text,nvarchar
+market_event_quantities,BASE TABLE,20,value_numeric,decimal
+market_event_quantities,BASE TABLE,21,unit,nvarchar
+market_event_quantities,BASE TABLE,22,unit_source,varchar
+market_event_quantities,BASE TABLE,23,reading,varchar
+market_event_quantities,BASE TABLE,24,file_sha256,char
+market_event_quantities,BASE TABLE,25,flag,nvarchar
+market_event_quantities,BASE TABLE,26,note,nvarchar
+market_event_quantities,BASE TABLE,27,certifiable,bit
+market_event_quantities,BASE TABLE,28,attribution,nvarchar
+market_event_snapshot_lineage,BASE TABLE,1,source_id,varchar
+market_event_snapshot_lineage,BASE TABLE,2,snapshot_sha256,char
+market_event_snapshot_lineage,BASE TABLE,3,url,nvarchar
+market_event_snapshot_lineage,BASE TABLE,4,kind,varchar
+market_event_snapshot_lineage,BASE TABLE,5,linked_from,nvarchar
+market_event_snapshot_lineage,BASE TABLE,6,bytes,bigint
+market_event_snapshot_lineage,BASE TABLE,7,saved_by,nvarchar
+market_event_snapshot_lineage,BASE TABLE,8,saving_method,varchar
+market_event_snapshot_lineage,BASE TABLE,9,snapshot_manifest,nvarchar
+market_event_snapshot_lineage,BASE TABLE,10,storage,varchar
+market_events,BASE TABLE,1,source_id,varchar
+market_events,BASE TABLE,2,release_key,varchar
+market_events,BASE TABLE,3,url,nvarchar
+market_events,BASE TABLE,4,series,varchar
+market_events,BASE TABLE,5,headline,nvarchar
+market_events,BASE TABLE,6,meeting_body,varchar
+market_events,BASE TABLE,7,meeting_number,int
+market_events,BASE TABLE,8,extraordinary,bit
+market_events,BASE TABLE,9,published_date,date
+market_events,BASE TABLE,10,available_from_date,date
+market_events,BASE TABLE,11,event_date,date
+market_events,BASE TABLE,12,event_date_phrase,nvarchar
+market_events,BASE TABLE,13,event_date_rule,varchar
+market_events,BASE TABLE,14,place,nvarchar
+market_events,BASE TABLE,15,retrieved_at_utc,datetime2
+market_events,BASE TABLE,16,source_snapshot_sha256,char
+market_events,BASE TABLE,17,snapshot_file,nvarchar
+market_events,BASE TABLE,18,attribution,nvarchar
+mimit_charging_observations,BASE TABLE,1,source_id,varchar
+mimit_charging_observations,BASE TABLE,2,source_snapshot_sha256,char
+mimit_charging_observations,BASE TABLE,3,locator,varchar
+mimit_charging_observations,BASE TABLE,4,report_month,char
+mimit_charging_observations,BASE TABLE,5,observation_month,char
+mimit_charging_observations,BASE TABLE,6,page_no,int
+mimit_charging_observations,BASE TABLE,7,metric,varchar
+mimit_charging_observations,BASE TABLE,8,charging_class,varchar
+mimit_charging_observations,BASE TABLE,9,operator_group,varchar
+mimit_charging_observations,BASE TABLE,10,tariff_basis,varchar
+mimit_charging_observations,BASE TABLE,11,unit,varchar
+mimit_charging_observations,BASE TABLE,12,method,varchar
+mimit_charging_observations,BASE TABLE,13,original_token,nvarchar
+mimit_charging_observations,BASE TABLE,14,value,decimal
+mimit_charging_observations,BASE TABLE,15,uncertainty,decimal
+mimit_charging_observations,BASE TABLE,16,quality_flag,varchar
+mimit_charging_observations,BASE TABLE,17,source_coordinates,nvarchar
+mimit_charging_reports,BASE TABLE,1,source_id,varchar
+mimit_charging_reports,BASE TABLE,2,source_snapshot_sha256,char
+mimit_charging_reports,BASE TABLE,3,report_month,char
+mimit_charging_reports,BASE TABLE,4,acquisition_kind,varchar
+mimit_charging_reports,BASE TABLE,5,archive_sha256,char
+mimit_charging_reports,BASE TABLE,6,original_url,nvarchar
+mimit_charging_reports,BASE TABLE,7,retrieval_url,nvarchar
+mimit_charging_reports,BASE TABLE,8,capture_timestamp,varchar
+mimit_charging_reports,BASE TABLE,9,pdf_creation_date,nvarchar
+mimit_charging_reports,BASE TABLE,10,pages,int
+motus_workbook_cells,BASE TABLE,1,source_id,varchar
+motus_workbook_cells,BASE TABLE,2,document_id,char
+motus_workbook_cells,BASE TABLE,3,source_snapshot_sha256,char
+motus_workbook_cells,BASE TABLE,4,row_no,int
+motus_workbook_cells,BASE TABLE,5,column_no,int
+motus_workbook_cells,BASE TABLE,6,cell_json,nvarchar
+motus_workbook_cells,BASE TABLE,7,exact_numeric_value,decimal
+news_event_act_links,BASE TABLE,1,source_id,varchar
+news_event_act_links,BASE TABLE,2,source_snapshot_sha256,char
+news_event_act_links,BASE TABLE,3,item_url,nvarchar
+news_event_act_links,BASE TABLE,4,citation_where,varchar
+news_event_act_links,BASE TABLE,5,citation_kind,varchar
+news_event_act_links,BASE TABLE,6,quoted_text,nvarchar
+news_event_act_links,BASE TABLE,7,act_key,varchar
+news_event_act_links,BASE TABLE,8,match_basis,varchar
+news_event_act_links,BASE TABLE,9,linked_source_id,varchar
+news_event_act_links,BASE TABLE,10,linked_source_snapshot_sha256,char
+news_event_act_links,BASE TABLE,11,linked_event_code,varchar
+news_event_act_links,BASE TABLE,12,linked_event_title,nvarchar
+news_event_act_links,BASE TABLE,13,link_status,varchar
+news_event_act_links,BASE TABLE,14,evidence_basis,varchar
+news_event_act_links,BASE TABLE,15,evidence,nvarchar
+news_event_relevance,BASE TABLE,1,source_id,varchar
+news_event_relevance,BASE TABLE,2,source_snapshot_sha256,char
+news_event_relevance,BASE TABLE,3,item_url,nvarchar
+news_event_relevance,BASE TABLE,4,rule_version,varchar
+news_event_relevance,BASE TABLE,5,rule_file_sha256,char
+news_event_relevance,BASE TABLE,6,is_adopted_rule,bit
+news_event_relevance,BASE TABLE,7,relevance_class,varchar
+news_event_relevance,BASE TABLE,8,fuel_terms,nvarchar
+news_event_relevance,BASE TABLE,9,ignored_fuel_terms,nvarchar
+news_event_relevance,BASE TABLE,10,energy_terms,nvarchar
+news_event_relevance,BASE TABLE,11,energy_terms_body_only,nvarchar
+news_event_relevance,BASE TABLE,12,matched_in,varchar
+news_event_relevance,BASE TABLE,13,exclusion_reason,nvarchar
+news_event_relevance,BASE TABLE,14,owner_review,varchar
+news_events,BASE TABLE,1,source_id,varchar
+news_events,BASE TABLE,2,source_snapshot_sha256,char
+news_events,BASE TABLE,3,publisher,nvarchar
+news_events,BASE TABLE,4,publisher_country,char
+news_events,BASE TABLE,5,item_url,nvarchar
+news_events,BASE TABLE,6,source_item_id,int
+news_events,BASE TABLE,7,title,nvarchar
+news_events,BASE TABLE,8,body_text,nvarchar
+news_events,BASE TABLE,9,body_utf8_valid,bit
+news_events,BASE TABLE,10,section,nvarchar
+news_events,BASE TABLE,11,tags,nvarchar
+news_events,BASE TABLE,12,attachment_urls,nvarchar
+news_events,BASE TABLE,13,published_text,nvarchar
+news_events,BASE TABLE,14,published_date,date
+news_events,BASE TABLE,15,published_at_source,varchar
+news_events,BASE TABLE,16,published_at_precision,varchar
+news_events,BASE TABLE,17,available_from_date,date
+news_events,BASE TABLE,18,modified_text,nvarchar
+news_events,BASE TABLE,19,modified_at_source,varchar
+news_events,BASE TABLE,20,listing_date,date
+news_events,BASE TABLE,21,listing_snapshot_sha256,char
+news_events,BASE TABLE,22,event_date,date
+news_events,BASE TABLE,23,event_date_status,varchar
+news_events,BASE TABLE,24,event_date_quoted,nvarchar
+news_events,BASE TABLE,25,event_date_rule_version,varchar
+news_events,BASE TABLE,26,snapshot_file,nvarchar
+policy_events,BASE TABLE,1,source_id,varchar
+policy_events,BASE TABLE,2,source_snapshot_sha256,char
+policy_events,BASE TABLE,3,event_code,varchar
+policy_events,BASE TABLE,4,program_code,varchar
+policy_events,BASE TABLE,5,event_type,varchar
+policy_events,BASE TABLE,6,event_title,nvarchar
+policy_events,BASE TABLE,7,event_url,nvarchar
+policy_events,BASE TABLE,8,document_date,date
+policy_events,BASE TABLE,9,announced_date,date
+policy_events,BASE TABLE,10,enacted_date,date
+policy_events,BASE TABLE,11,effective_date,date
+policy_events,BASE TABLE,12,gazette_publication_date,date
+policy_events,BASE TABLE,13,site_publication_date,date
+policy_events,BASE TABLE,14,mimit_list_date,date
+policy_events,BASE TABLE,15,public_known_date,date
+policy_events,BASE TABLE,16,public_date_basis,varchar
+policy_events,BASE TABLE,17,date_evidence_sha256,char
+policy_events,BASE TABLE,18,effective_evidence_sha256,char
+station_fuel_prices,BASE TABLE,1,source_id,varchar
+station_fuel_prices,BASE TABLE,2,source_snapshot_sha256,char
+station_fuel_prices,BASE TABLE,3,archive_member,nvarchar
+station_fuel_prices,BASE TABLE,4,snapshot_date,date
+station_fuel_prices,BASE TABLE,5,station_id,int
+station_fuel_prices,BASE TABLE,6,source_fuel_label,nvarchar
+station_fuel_prices,BASE TABLE,7,fuel_type,varchar
+station_fuel_prices,BASE TABLE,8,price_eur_per_unit,decimal
+station_fuel_prices,BASE TABLE,9,price_unit,varchar
+station_fuel_prices,BASE TABLE,10,is_self,bit
+station_fuel_prices,BASE TABLE,11,last_communicated_at,datetime2
+station_fuel_prices,BASE TABLE,12,price_anomaly,bit
+station_fuel_prices,BASE TABLE,13,source_fuel_label_sha256,binary
+unrae_european_market_observations,BASE TABLE,1,source_id,varchar
+unrae_european_market_observations,BASE TABLE,2,source_snapshot_sha256,char
+unrae_european_market_observations,BASE TABLE,3,cell_id,char
+unrae_european_market_observations,BASE TABLE,4,page,int
+unrae_european_market_observations,BASE TABLE,5,table_key,varchar
+unrae_european_market_observations,BASE TABLE,6,row_no,int
+unrae_european_market_observations,BASE TABLE,7,column_no,int
+unrae_european_market_observations,BASE TABLE,8,area_kind,varchar
+unrae_european_market_observations,BASE TABLE,9,geo,char
+unrae_european_market_observations,BASE TABLE,10,area_label,nvarchar
+unrae_european_market_observations,BASE TABLE,11,label_basis,varchar
+unrae_european_market_observations,BASE TABLE,12,source_heading,nvarchar
+unrae_european_market_observations,BASE TABLE,13,source_provider,nvarchar
+unrae_european_market_observations,BASE TABLE,14,report_year,int
+unrae_european_market_observations,BASE TABLE,15,observation_year,int
+unrae_european_market_observations,BASE TABLE,16,comparison_year,int
+unrae_european_market_observations,BASE TABLE,17,metric,varchar
+unrae_european_market_observations,BASE TABLE,18,original_token,nvarchar
+unrae_european_market_observations,BASE TABLE,19,value,decimal
+unrae_european_market_observations,BASE TABLE,20,bbox,varchar
+unrae_european_market_observations,BASE TABLE,21,quality_flag,varchar
+unrae_november_native_tokens,BASE TABLE,1,source_id,varchar
+unrae_november_native_tokens,BASE TABLE,2,source_snapshot_sha256,char
+unrae_november_native_tokens,BASE TABLE,3,page,int
+unrae_november_native_tokens,BASE TABLE,4,line_no,int
+unrae_november_native_tokens,BASE TABLE,5,token_no,int
+unrae_november_native_tokens,BASE TABLE,6,family,varchar
+unrae_november_native_tokens,BASE TABLE,7,original_token,nvarchar
+unrae_november_native_tokens,BASE TABLE,8,row_text,nvarchar
+unrae_november_native_tokens,BASE TABLE,9,bbox,varchar
+unrae_registration_observations,BASE TABLE,1,source_id,varchar
+unrae_registration_observations,BASE TABLE,2,source_snapshot_sha256,char
+unrae_registration_observations,BASE TABLE,3,cell_id,char
+unrae_registration_observations,BASE TABLE,4,family,varchar
+unrae_registration_observations,BASE TABLE,5,page,int
+unrae_registration_observations,BASE TABLE,6,table_key,varchar
+unrae_registration_observations,BASE TABLE,7,row_no,int
+unrae_registration_observations,BASE TABLE,8,column_no,int
+unrae_registration_observations,BASE TABLE,9,geo,char
+unrae_registration_observations,BASE TABLE,10,market_scope,varchar
+unrae_registration_observations,BASE TABLE,11,source_heading,nvarchar
+unrae_registration_observations,BASE TABLE,12,label,nvarchar
+unrae_registration_observations,BASE TABLE,13,role,varchar
+unrae_registration_observations,BASE TABLE,14,parent_label,nvarchar
+unrae_registration_observations,BASE TABLE,15,metric,varchar
+unrae_registration_observations,BASE TABLE,16,period_start,date
+unrae_registration_observations,BASE TABLE,17,period_end,date
+unrae_registration_observations,BASE TABLE,18,report_month,date
+unrae_registration_observations,BASE TABLE,19,report_year,int
+unrae_registration_observations,BASE TABLE,20,comparison_year,int
+unrae_registration_observations,BASE TABLE,21,original_token,nvarchar
+unrae_registration_observations,BASE TABLE,22,cell_state,varchar
+unrae_registration_observations,BASE TABLE,23,value,decimal
+unrae_registration_observations,BASE TABLE,24,bbox,varchar
+unrae_registration_observations,BASE TABLE,25,quality_flag,varchar
+unrae_report_snapshots,BASE TABLE,1,source_id,varchar
+unrae_report_snapshots,BASE TABLE,2,snapshot_sha256,char
+unrae_report_snapshots,BASE TABLE,3,archive_sha256,char
+unrae_report_snapshots,BASE TABLE,4,archive_name,nvarchar
+unrae_report_snapshots,BASE TABLE,5,member_path,nvarchar
+unrae_report_snapshots,BASE TABLE,6,url,nvarchar
+unrae_report_snapshots,BASE TABLE,7,published_date,date
+unrae_report_snapshots,BASE TABLE,8,retrieved_at,varchar
+unrae_report_snapshots,BASE TABLE,9,publication_date_status,varchar
+v_brent_eur_daily,VIEW,1,source_id,varchar
+v_brent_eur_daily,VIEW,2,source_snapshot_sha256,char
+v_brent_eur_daily,VIEW,3,observation_date,date
+v_brent_eur_daily,VIEW,4,commodity_code,varchar
+v_brent_eur_daily,VIEW,5,source_quote_text,varchar
+v_brent_eur_daily,VIEW,6,brent_usd_per_barrel,decimal
+v_brent_eur_daily,VIEW,7,ecb_snapshot_sha256,char
+v_brent_eur_daily,VIEW,8,usd_per_eur,decimal
+v_brent_eur_daily,VIEW,9,brent_eur_per_barrel,decimal
+v_brent_monthly,VIEW,1,source_id,varchar
+v_brent_monthly,VIEW,2,period_start,date
+v_brent_monthly,VIEW,3,commodity_code,varchar
+v_brent_monthly,VIEW,4,quote_currency,char
+v_brent_monthly,VIEW,5,quote_unit,varchar
+v_brent_monthly,VIEW,6,avg_brent_usd_per_barrel,decimal
+v_brent_monthly,VIEW,7,observed_quote_days,int
+v_cat4_document_numeric_candidates,VIEW,1,cell_key,char
+v_cat4_document_numeric_candidates,VIEW,2,object_key,char
+v_cat4_document_numeric_candidates,VIEW,3,scope,varchar
+v_cat4_document_numeric_candidates,VIEW,4,ref_year,int
+v_cat4_document_numeric_candidates,VIEW,5,ref_month,int
+v_cat4_document_numeric_candidates,VIEW,6,measure,nvarchar
+v_cat4_document_numeric_candidates,VIEW,7,state,varchar
+v_cat4_document_numeric_candidates,VIEW,8,raw_value,nvarchar
+v_cat4_document_numeric_candidates,VIEW,9,unit,nvarchar
+v_cat4_document_numeric_candidates,VIEW,10,projected,decimal
+v_cat4_document_numeric_candidates,VIEW,11,locator,nvarchar
+v_cat4_document_numeric_candidates,VIEW,12,payload,nvarchar
+v_cat4_document_numeric_candidates,VIEW,13,payload_sha,char
+v_cat4_document_numeric_candidates,VIEW,14,analytical_role,varchar
+v_cat4_document_numeric_candidates,VIEW,15,source_id,varchar
+v_cat4_document_numeric_candidates,VIEW,16,parent_sha,char
+v_cat4_document_numeric_candidates,VIEW,17,object_sha,char
+v_cat4_document_numeric_candidates,VIEW,18,member,nvarchar
+v_cat4_euro_numeric_native,VIEW,1,source_id,varchar
+v_cat4_euro_numeric_native,VIEW,2,scope_code,varchar
+v_cat4_euro_numeric_native,VIEW,3,export_sha,char
+v_cat4_euro_numeric_native,VIEW,4,scope_key,char
+v_cat4_euro_numeric_native,VIEW,5,scope_id,int
+v_cat4_euro_numeric_native,VIEW,6,batch_no,int
+v_cat4_euro_numeric_native,VIEW,7,row_id,int
+v_cat4_euro_numeric_native,VIEW,8,native_key,varbinary
+v_cat4_euro_numeric_native,VIEW,9,geo,varchar
+v_cat4_euro_numeric_native,VIEW,10,raw_period,varbinary
+v_cat4_euro_numeric_native,VIEW,11,raw_token,varbinary
+v_cat4_euro_numeric_native,VIEW,12,projected,decimal
+v_cat4_istat_numeric_native,VIEW,1,source_id,varchar
+v_cat4_istat_numeric_native,VIEW,2,scope_code,varchar
+v_cat4_istat_numeric_native,VIEW,3,export_sha,char
+v_cat4_istat_numeric_native,VIEW,4,scope_key,char
+v_cat4_istat_numeric_native,VIEW,5,scope_id,int
+v_cat4_istat_numeric_native,VIEW,6,batch_no,int
+v_cat4_istat_numeric_native,VIEW,7,sid,int
+v_cat4_istat_numeric_native,VIEW,8,dimension_key,nvarchar
+v_cat4_istat_numeric_native,VIEW,9,period,varchar
+v_cat4_istat_numeric_native,VIEW,10,raw_value,nvarchar
+v_cat4_istat_numeric_native,VIEW,11,series_attrs,nvarchar
+v_cat4_istat_numeric_native,VIEW,12,obs_attrs,nvarchar
+v_cat4_istat_numeric_native,VIEW,13,present,int
+v_cat4_istat_numeric_native,VIEW,14,projected,decimal
+v_cat4_oil_supply_candidate,VIEW,1,pair_key,char
+v_cat4_oil_supply_candidate,VIEW,2,effective_snapshot_sha256,char
+v_cat4_oil_supply_candidate,VIEW,3,source_id,varchar
+v_cat4_oil_supply_candidate,VIEW,4,source_snapshot_sha256,char
+v_cat4_oil_supply_candidate,VIEW,5,dataset_code,varchar
+v_cat4_oil_supply_candidate,VIEW,6,original_series_key,varchar
+v_cat4_oil_supply_candidate,VIEW,7,period_start,date
+v_cat4_oil_supply_candidate,VIEW,8,geo_code,varchar
+v_cat4_oil_supply_candidate,VIEW,9,product_code,varchar
+v_cat4_oil_supply_candidate,VIEW,10,unit_code,varchar
+v_cat4_oil_supply_candidate,VIEW,11,stock_flow_code,varchar
+v_cat4_oil_supply_candidate,VIEW,12,partner_code,varchar
+v_cat4_oil_supply_candidate,VIEW,13,quantity_thousand_tonnes,decimal
+v_cat4_oil_supply_candidate,VIEW,14,original_numeric_text,varchar
+v_cat4_oil_supply_candidate,VIEW,15,original_flag,varchar
+v_cat4_oil_supply_candidate,VIEW,16,original_tsv_row,int
+v_cat4_oil_supply_candidate,VIEW,17,storage_kind,varchar
+v_eafo_quarterly_public_points,VIEW,1,source_id,varchar
+v_eafo_quarterly_public_points,VIEW,2,document_id,char
+v_eafo_quarterly_public_points,VIEW,3,source_snapshot_sha256,char
+v_eafo_quarterly_public_points,VIEW,4,geography,nvarchar
+v_eafo_quarterly_public_points,VIEW,5,period_label,nvarchar
+v_eafo_quarterly_public_points,VIEW,6,observation_year,int
+v_eafo_quarterly_public_points,VIEW,7,observation_quarter,int
+v_eafo_quarterly_public_points,VIEW,8,ac_points,decimal
+v_eafo_quarterly_public_points,VIEW,9,dc_points,decimal
+v_eafo_quarterly_public_points,VIEW,10,total_points,decimal
+v_eafo_quarterly_public_points,VIEW,11,quality_flag,varchar
+v_ember_monthly_ev_share,VIEW,1,source_id,varchar
+v_ember_monthly_ev_share,VIEW,2,source_snapshot_sha256,char
+v_ember_monthly_ev_share,VIEW,3,area,nvarchar
+v_ember_monthly_ev_share,VIEW,4,iso3,varchar
+v_ember_monthly_ev_share,VIEW,5,area_type,varchar
+v_ember_monthly_ev_share,VIEW,6,period_start,date
+v_ember_monthly_ev_share,VIEW,7,ev_registrations,bigint
+v_ember_monthly_ev_share,VIEW,8,total_registrations,bigint
+v_ember_monthly_ev_share,VIEW,9,ev_share_pct,decimal
+v_eurostat_charging_annual_points,VIEW,1,source_id,varchar
+v_eurostat_charging_annual_points,VIEW,2,source_snapshot_sha256,char
+v_eurostat_charging_annual_points,VIEW,3,dataset_code,varchar
+v_eurostat_charging_annual_points,VIEW,4,geo,varchar
+v_eurostat_charging_annual_points,VIEW,5,observation_year,int
+v_eurostat_charging_annual_points,VIEW,6,observation_date,date
+v_eurostat_charging_annual_points,VIEW,7,member_code,varchar
+v_eurostat_charging_annual_points,VIEW,8,unit,varchar
+v_eurostat_charging_annual_points,VIEW,9,value,decimal
+v_eurostat_charging_annual_points,VIEW,10,source_flag,varchar
+v_eurostat_charging_annual_points,VIEW,11,flat_index,int
+v_eurostat_regional_charging,VIEW,1,source_id,varchar
+v_eurostat_regional_charging,VIEW,2,source_snapshot_sha256,char
+v_eurostat_regional_charging,VIEW,3,dataset_code,varchar
+v_eurostat_regional_charging,VIEW,4,flat_index,int
+v_eurostat_regional_charging,VIEW,5,frequency,varchar
+v_eurostat_regional_charging,VIEW,6,geo,varchar
+v_eurostat_regional_charging,VIEW,7,observation_year,int
+v_eurostat_regional_charging,VIEW,8,unit,varchar
+v_eurostat_regional_charging,VIEW,9,access_code,varchar
+v_eurostat_regional_charging,VIEW,10,power_code,varchar
+v_eurostat_regional_charging,VIEW,11,vehicle_code,varchar
+v_eurostat_regional_charging,VIEW,12,original_value,varchar
+v_eurostat_regional_charging,VIEW,13,source_flag,varchar
+v_eurostat_regional_charging,VIEW,14,cell_state,varchar
+v_eurostat_regional_charging,VIEW,15,value,decimal
+v_exchange_rates_monthly,VIEW,1,source_id,varchar
+v_exchange_rates_monthly,VIEW,2,period_start,date
+v_exchange_rates_monthly,VIEW,3,base_currency,char
+v_exchange_rates_monthly,VIEW,4,quote_currency,char
+v_exchange_rates_monthly,VIEW,5,avg_usd_per_eur,decimal
+v_exchange_rates_monthly,VIEW,6,avg_eur_per_usd,decimal
+v_exchange_rates_monthly,VIEW,7,observed_trading_days,int
+v_fuel_demand_core_monthly,VIEW,1,source_id,varchar
+v_fuel_demand_core_monthly,VIEW,2,month,date
+v_fuel_demand_core_monthly,VIEW,3,product,varchar
+v_fuel_demand_core_monthly,VIEW,4,family,varchar
+v_fuel_demand_core_monthly,VIEW,5,series_role,varchar
+v_fuel_demand_core_monthly,VIEW,6,fact_value_id,char
+v_fuel_demand_core_monthly,VIEW,7,source_unit,varchar
+v_fuel_demand_core_monthly,VIEW,8,original_value_text,varchar
+v_fuel_demand_core_monthly,VIEW,9,value_tonnes,decimal
+v_fuel_demand_core_monthly,VIEW,10,selection_basis,varchar
+v_fuel_demand_native_resolved,VIEW,1,source_id,varchar
+v_fuel_demand_native_resolved,VIEW,2,observation_key,char
+v_fuel_demand_native_resolved,VIEW,3,fact_value_id,char
+v_fuel_demand_native_resolved,VIEW,4,family,varchar
+v_fuel_demand_native_resolved,VIEW,5,reference_start,date
+v_fuel_demand_native_resolved,VIEW,6,reference_end,date
+v_fuel_demand_native_resolved,VIEW,7,grain,varchar
+v_fuel_demand_native_resolved,VIEW,8,geo_level,varchar
+v_fuel_demand_native_resolved,VIEW,9,geo_code,nvarchar
+v_fuel_demand_native_resolved,VIEW,10,geo_name,nvarchar
+v_fuel_demand_native_resolved,VIEW,11,product_code,nvarchar
+v_fuel_demand_native_resolved,VIEW,12,product_label,nvarchar
+v_fuel_demand_native_resolved,VIEW,13,channel,nvarchar
+v_fuel_demand_native_resolved,VIEW,14,source_unit,varchar
+v_fuel_demand_native_resolved,VIEW,15,cell_state,varchar
+v_fuel_demand_native_resolved,VIEW,16,value,varchar
+v_fuel_demand_native_resolved,VIEW,17,value_scale,smallint
+v_fuel_demand_native_resolved,VIEW,18,value_decimal_exact,decimal
+v_fuel_demand_native_resolved,VIEW,19,selection_basis,varchar
+v_fuel_prices_monthly,VIEW,1,source_id,varchar
+v_fuel_prices_monthly,VIEW,2,category,varchar
+v_fuel_prices_monthly,VIEW,3,dataset_slug,varchar
+v_fuel_prices_monthly,VIEW,4,source_snapshot_sha256,char
+v_fuel_prices_monthly,VIEW,5,country_code,char
+v_fuel_prices_monthly,VIEW,6,period_start,date
+v_fuel_prices_monthly,VIEW,7,frequency,varchar
+v_fuel_prices_monthly,VIEW,8,fuel_type,varchar
+v_fuel_prices_monthly,VIEW,9,fuel_grade,varchar
+v_fuel_prices_monthly,VIEW,10,service_mode,varchar
+v_fuel_prices_monthly,VIEW,11,source_product_code,int
+v_fuel_prices_monthly,VIEW,12,retail_price_eur_l,decimal
+v_fuel_prices_monthly,VIEW,13,net_price_eur_l,decimal
+v_fuel_prices_monthly,VIEW,14,vat_eur_l,decimal
+v_fuel_prices_monthly,VIEW,15,excise_eur_l,decimal
+v_fuel_prices_weekly,VIEW,1,source_id,varchar
+v_fuel_prices_weekly,VIEW,2,category,varchar
+v_fuel_prices_weekly,VIEW,3,dataset_slug,varchar
+v_fuel_prices_weekly,VIEW,4,source_snapshot_sha256,char
+v_fuel_prices_weekly,VIEW,5,country_code,char
+v_fuel_prices_weekly,VIEW,6,period_start,date
+v_fuel_prices_weekly,VIEW,7,source_report_date,date
+v_fuel_prices_weekly,VIEW,8,frequency,varchar
+v_fuel_prices_weekly,VIEW,9,fuel_type,varchar
+v_fuel_prices_weekly,VIEW,10,fuel_grade,varchar
+v_fuel_prices_weekly,VIEW,11,service_mode,varchar
+v_fuel_prices_weekly,VIEW,12,source_product_code,int
+v_fuel_prices_weekly,VIEW,13,retail_price_eur_l,decimal
+v_fuel_prices_weekly,VIEW,14,net_price_eur_l,decimal
+v_fuel_prices_weekly,VIEW,15,vat_eur_l,decimal
+v_fuel_prices_weekly,VIEW,16,excise_eur_l,decimal
+v_household_electricity_eur_kwh,VIEW,1,source_id,varchar
+v_household_electricity_eur_kwh,VIEW,2,source_snapshot_sha256,char
+v_household_electricity_eur_kwh,VIEW,3,geo,varchar
+v_household_electricity_eur_kwh,VIEW,4,period,char
+v_household_electricity_eur_kwh,VIEW,5,period_start,date
+v_household_electricity_eur_kwh,VIEW,6,consumption,varchar
+v_household_electricity_eur_kwh,VIEW,7,tax,varchar
+v_household_electricity_eur_kwh,VIEW,8,flag,varchar
+v_household_electricity_eur_kwh,VIEW,9,price_eur_kwh,decimal
+v_iea_ev_2025_vintage,VIEW,1,source_id,varchar
+v_iea_ev_2025_vintage,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_2025_vintage,VIEW,3,locator,varchar
+v_iea_ev_2025_vintage,VIEW,4,edition,int
+v_iea_ev_2025_vintage,VIEW,5,observation_year,int
+v_iea_ev_2025_vintage,VIEW,6,region,nvarchar
+v_iea_ev_2025_vintage,VIEW,7,category,nvarchar
+v_iea_ev_2025_vintage,VIEW,8,parameter,nvarchar
+v_iea_ev_2025_vintage,VIEW,9,mode,nvarchar
+v_iea_ev_2025_vintage,VIEW,10,powertrain,nvarchar
+v_iea_ev_2025_vintage,VIEW,11,unit,nvarchar
+v_iea_ev_2025_vintage,VIEW,12,original_token,nvarchar
+v_iea_ev_2025_vintage,VIEW,13,value,decimal
+v_iea_ev_2025_vintage,VIEW,14,context_json,nvarchar
+v_iea_ev_2026_canonical,VIEW,1,source_id,varchar
+v_iea_ev_2026_canonical,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_2026_canonical,VIEW,3,locator,varchar
+v_iea_ev_2026_canonical,VIEW,4,edition,int
+v_iea_ev_2026_canonical,VIEW,5,region,nvarchar
+v_iea_ev_2026_canonical,VIEW,6,category,nvarchar
+v_iea_ev_2026_canonical,VIEW,7,parameter,nvarchar
+v_iea_ev_2026_canonical,VIEW,8,mode,nvarchar
+v_iea_ev_2026_canonical,VIEW,9,powertrain,nvarchar
+v_iea_ev_2026_canonical,VIEW,10,year,int
+v_iea_ev_2026_canonical,VIEW,11,unit,nvarchar
+v_iea_ev_2026_canonical,VIEW,12,aggregate_group,nvarchar
+v_iea_ev_2026_canonical,VIEW,13,original_value,nvarchar
+v_iea_ev_2026_canonical,VIEW,14,value,decimal
+v_iea_ev_2026_canonical,VIEW,15,quality_flag,varchar
+v_iea_ev_historical,VIEW,1,source_id,varchar
+v_iea_ev_historical,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_historical,VIEW,3,locator,varchar
+v_iea_ev_historical,VIEW,4,edition,int
+v_iea_ev_historical,VIEW,5,region,nvarchar
+v_iea_ev_historical,VIEW,6,category,nvarchar
+v_iea_ev_historical,VIEW,7,parameter,nvarchar
+v_iea_ev_historical,VIEW,8,mode,nvarchar
+v_iea_ev_historical,VIEW,9,powertrain,nvarchar
+v_iea_ev_historical,VIEW,10,year,int
+v_iea_ev_historical,VIEW,11,unit,nvarchar
+v_iea_ev_historical,VIEW,12,aggregate_group,nvarchar
+v_iea_ev_historical,VIEW,13,original_value,nvarchar
+v_iea_ev_historical,VIEW,14,value,decimal
+v_iea_ev_historical,VIEW,15,quality_flag,varchar
+v_iea_ev_legacy,VIEW,1,source_id,varchar
+v_iea_ev_legacy,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_legacy,VIEW,3,locator,varchar
+v_iea_ev_legacy,VIEW,4,edition,int
+v_iea_ev_legacy,VIEW,5,section,nvarchar
+v_iea_ev_legacy,VIEW,6,source_page,int
+v_iea_ev_legacy,VIEW,7,region,nvarchar
+v_iea_ev_legacy,VIEW,8,category,nvarchar
+v_iea_ev_legacy,VIEW,9,parameter,nvarchar
+v_iea_ev_legacy,VIEW,10,mode,nvarchar
+v_iea_ev_legacy,VIEW,11,powertrain,nvarchar
+v_iea_ev_legacy,VIEW,12,year,int
+v_iea_ev_legacy,VIEW,13,unit,nvarchar
+v_iea_ev_legacy,VIEW,14,original_value,nvarchar
+v_iea_ev_legacy,VIEW,15,value,decimal
+v_iea_ev_legacy_supplement,VIEW,1,source_id,varchar
+v_iea_ev_legacy_supplement,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_legacy_supplement,VIEW,3,locator,varchar
+v_iea_ev_legacy_supplement,VIEW,4,representation,varchar
+v_iea_ev_legacy_supplement,VIEW,5,edition,int
+v_iea_ev_legacy_supplement,VIEW,6,observation_year,int
+v_iea_ev_legacy_supplement,VIEW,7,region,nvarchar
+v_iea_ev_legacy_supplement,VIEW,8,category,nvarchar
+v_iea_ev_legacy_supplement,VIEW,9,parameter,nvarchar
+v_iea_ev_legacy_supplement,VIEW,10,mode,nvarchar
+v_iea_ev_legacy_supplement,VIEW,11,powertrain,nvarchar
+v_iea_ev_legacy_supplement,VIEW,12,unit,nvarchar
+v_iea_ev_legacy_supplement,VIEW,13,row_label,nvarchar
+v_iea_ev_legacy_supplement,VIEW,14,series_label,nvarchar
+v_iea_ev_legacy_supplement,VIEW,15,original_token,nvarchar
+v_iea_ev_legacy_supplement,VIEW,16,cell_state,varchar
+v_iea_ev_legacy_supplement,VIEW,17,value,decimal
+v_iea_ev_legacy_supplement,VIEW,18,context_json,nvarchar
+v_iea_ev_model_assumptions,VIEW,1,source_id,varchar
+v_iea_ev_model_assumptions,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_model_assumptions,VIEW,3,locator,varchar
+v_iea_ev_model_assumptions,VIEW,4,representation,varchar
+v_iea_ev_model_assumptions,VIEW,5,edition,int
+v_iea_ev_model_assumptions,VIEW,6,observation_year,int
+v_iea_ev_model_assumptions,VIEW,7,region,nvarchar
+v_iea_ev_model_assumptions,VIEW,8,category,nvarchar
+v_iea_ev_model_assumptions,VIEW,9,parameter,nvarchar
+v_iea_ev_model_assumptions,VIEW,10,mode,nvarchar
+v_iea_ev_model_assumptions,VIEW,11,powertrain,nvarchar
+v_iea_ev_model_assumptions,VIEW,12,unit,nvarchar
+v_iea_ev_model_assumptions,VIEW,13,row_label,nvarchar
+v_iea_ev_model_assumptions,VIEW,14,series_label,nvarchar
+v_iea_ev_model_assumptions,VIEW,15,original_token,nvarchar
+v_iea_ev_model_assumptions,VIEW,16,cell_state,varchar
+v_iea_ev_model_assumptions,VIEW,17,value,decimal
+v_iea_ev_model_assumptions,VIEW,18,context_json,nvarchar
+v_iea_ev_periodic_supplement,VIEW,1,source_id,varchar
+v_iea_ev_periodic_supplement,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_periodic_supplement,VIEW,3,locator,varchar
+v_iea_ev_periodic_supplement,VIEW,4,representation,varchar
+v_iea_ev_periodic_supplement,VIEW,5,edition,int
+v_iea_ev_periodic_supplement,VIEW,6,observation_year,int
+v_iea_ev_periodic_supplement,VIEW,7,region,nvarchar
+v_iea_ev_periodic_supplement,VIEW,8,category,nvarchar
+v_iea_ev_periodic_supplement,VIEW,9,parameter,nvarchar
+v_iea_ev_periodic_supplement,VIEW,10,mode,nvarchar
+v_iea_ev_periodic_supplement,VIEW,11,powertrain,nvarchar
+v_iea_ev_periodic_supplement,VIEW,12,unit,nvarchar
+v_iea_ev_periodic_supplement,VIEW,13,row_label,nvarchar
+v_iea_ev_periodic_supplement,VIEW,14,series_label,nvarchar
+v_iea_ev_periodic_supplement,VIEW,15,original_token,nvarchar
+v_iea_ev_periodic_supplement,VIEW,16,cell_state,varchar
+v_iea_ev_periodic_supplement,VIEW,17,value,decimal
+v_iea_ev_periodic_supplement,VIEW,18,context_json,nvarchar
+v_iea_ev_projections,VIEW,1,source_id,varchar
+v_iea_ev_projections,VIEW,2,source_snapshot_sha256,char
+v_iea_ev_projections,VIEW,3,locator,varchar
+v_iea_ev_projections,VIEW,4,edition,int
+v_iea_ev_projections,VIEW,5,region,nvarchar
+v_iea_ev_projections,VIEW,6,category,nvarchar
+v_iea_ev_projections,VIEW,7,parameter,nvarchar
+v_iea_ev_projections,VIEW,8,mode,nvarchar
+v_iea_ev_projections,VIEW,9,powertrain,nvarchar
+v_iea_ev_projections,VIEW,10,year,int
+v_iea_ev_projections,VIEW,11,unit,nvarchar
+v_iea_ev_projections,VIEW,12,aggregate_group,nvarchar
+v_iea_ev_projections,VIEW,13,original_value,nvarchar
+v_iea_ev_projections,VIEW,14,value,decimal
+v_iea_ev_projections,VIEW,15,quality_flag,varchar
+v_incentive_terms,VIEW,1,source_id,varchar
+v_incentive_terms,VIEW,2,source_snapshot_sha256,char
+v_incentive_terms,VIEW,3,term_id,varchar
+v_incentive_terms,VIEW,4,program_code,varchar
+v_incentive_terms,VIEW,5,measure_code,varchar
+v_incentive_terms,VIEW,6,article_ref,nvarchar
+v_incentive_terms,VIEW,7,vehicle_category,nvarchar
+v_incentive_terms,VIEW,8,vehicle_condition,nvarchar
+v_incentive_terms,VIEW,9,beneficiary,nvarchar
+v_incentive_terms,VIEW,10,scrappage_condition,nvarchar
+v_incentive_terms,VIEW,11,component,varchar
+v_incentive_terms,VIEW,12,amount_eur,decimal
+v_incentive_terms,VIEW,13,percent_value,decimal
+v_incentive_terms,VIEW,14,cap_eur,decimal
+v_incentive_terms,VIEW,15,price_cap_eur,decimal
+v_incentive_terms,VIEW,16,valid_from,date
+v_incentive_terms,VIEW,17,valid_to,date
+v_incentive_terms,VIEW,18,superseded_on,date
+v_incentive_terms,VIEW,19,quality_flag,varchar
+v_incentive_terms,VIEW,20,event_title,nvarchar
+v_incentive_terms,VIEW,21,public_known_date,date
+v_incentive_terms,VIEW,22,applies_from,date
+v_incentive_terms,VIEW,23,applies_to,date
+v_mimit_charging_estimates,VIEW,1,source_id,varchar
+v_mimit_charging_estimates,VIEW,2,source_snapshot_sha256,char
+v_mimit_charging_estimates,VIEW,3,locator,varchar
+v_mimit_charging_estimates,VIEW,4,report_month,char
+v_mimit_charging_estimates,VIEW,5,observation_month,char
+v_mimit_charging_estimates,VIEW,6,page_no,int
+v_mimit_charging_estimates,VIEW,7,metric,varchar
+v_mimit_charging_estimates,VIEW,8,charging_class,varchar
+v_mimit_charging_estimates,VIEW,9,operator_group,varchar
+v_mimit_charging_estimates,VIEW,10,tariff_basis,varchar
+v_mimit_charging_estimates,VIEW,11,unit,varchar
+v_mimit_charging_estimates,VIEW,12,method,varchar
+v_mimit_charging_estimates,VIEW,13,original_token,nvarchar
+v_mimit_charging_estimates,VIEW,14,value,decimal
+v_mimit_charging_estimates,VIEW,15,uncertainty,decimal
+v_mimit_charging_estimates,VIEW,16,quality_flag,varchar
+v_mimit_charging_estimates,VIEW,17,source_coordinates,nvarchar
+v_mimit_charging_exact_prices,VIEW,1,source_id,varchar
+v_mimit_charging_exact_prices,VIEW,2,source_snapshot_sha256,char
+v_mimit_charging_exact_prices,VIEW,3,locator,varchar
+v_mimit_charging_exact_prices,VIEW,4,report_month,char
+v_mimit_charging_exact_prices,VIEW,5,observation_month,char
+v_mimit_charging_exact_prices,VIEW,6,page_no,int
+v_mimit_charging_exact_prices,VIEW,7,metric,varchar
+v_mimit_charging_exact_prices,VIEW,8,charging_class,varchar
+v_mimit_charging_exact_prices,VIEW,9,operator_group,varchar
+v_mimit_charging_exact_prices,VIEW,10,tariff_basis,varchar
+v_mimit_charging_exact_prices,VIEW,11,unit,varchar
+v_mimit_charging_exact_prices,VIEW,12,method,varchar
+v_mimit_charging_exact_prices,VIEW,13,original_token,nvarchar
+v_mimit_charging_exact_prices,VIEW,14,value,decimal
+v_mimit_charging_exact_prices,VIEW,15,uncertainty,decimal
+v_mimit_charging_exact_prices,VIEW,16,quality_flag,varchar
+v_mimit_charging_exact_prices,VIEW,17,source_coordinates,nvarchar
+v_mimit_charging_headlines,VIEW,1,source_id,varchar
+v_mimit_charging_headlines,VIEW,2,source_snapshot_sha256,char
+v_mimit_charging_headlines,VIEW,3,locator,varchar
+v_mimit_charging_headlines,VIEW,4,report_month,char
+v_mimit_charging_headlines,VIEW,5,observation_month,char
+v_mimit_charging_headlines,VIEW,6,page_no,int
+v_mimit_charging_headlines,VIEW,7,metric,varchar
+v_mimit_charging_headlines,VIEW,8,charging_class,varchar
+v_mimit_charging_headlines,VIEW,9,operator_group,varchar
+v_mimit_charging_headlines,VIEW,10,tariff_basis,varchar
+v_mimit_charging_headlines,VIEW,11,unit,varchar
+v_mimit_charging_headlines,VIEW,12,method,varchar
+v_mimit_charging_headlines,VIEW,13,original_token,nvarchar
+v_mimit_charging_headlines,VIEW,14,value,decimal
+v_mimit_charging_headlines,VIEW,15,uncertainty,decimal
+v_mimit_charging_headlines,VIEW,16,quality_flag,varchar
+v_mimit_charging_headlines,VIEW,17,source_coordinates,nvarchar
+v_mimit_charging_survey,VIEW,1,source_id,varchar
+v_mimit_charging_survey,VIEW,2,source_snapshot_sha256,char
+v_mimit_charging_survey,VIEW,3,locator,varchar
+v_mimit_charging_survey,VIEW,4,report_month,char
+v_mimit_charging_survey,VIEW,5,observation_month,char
+v_mimit_charging_survey,VIEW,6,page_no,int
+v_mimit_charging_survey,VIEW,7,metric,varchar
+v_mimit_charging_survey,VIEW,8,charging_class,varchar
+v_mimit_charging_survey,VIEW,9,operator_group,varchar
+v_mimit_charging_survey,VIEW,10,tariff_basis,varchar
+v_mimit_charging_survey,VIEW,11,unit,varchar
+v_mimit_charging_survey,VIEW,12,method,varchar
+v_mimit_charging_survey,VIEW,13,original_token,nvarchar
+v_mimit_charging_survey,VIEW,14,value,decimal
+v_mimit_charging_survey,VIEW,15,uncertainty,decimal
+v_mimit_charging_survey,VIEW,16,quality_flag,varchar
+v_mimit_charging_survey,VIEW,17,source_coordinates,nvarchar
+v_motus_charging_observations_exact,VIEW,1,source_id,varchar
+v_motus_charging_observations_exact,VIEW,2,document_id,char
+v_motus_charging_observations_exact,VIEW,3,source_snapshot_sha256,char
+v_motus_charging_observations_exact,VIEW,4,row_no,int
+v_motus_charging_observations_exact,VIEW,5,column_no,int
+v_motus_charging_observations_exact,VIEW,6,geography,nvarchar
+v_motus_charging_observations_exact,VIEW,7,original_row_label,nvarchar
+v_motus_charging_observations_exact,VIEW,8,period_label,nvarchar
+v_motus_charging_observations_exact,VIEW,9,frequency,varchar
+v_motus_charging_observations_exact,VIEW,10,metric,varchar
+v_motus_charging_observations_exact,VIEW,11,unit,varchar
+v_motus_charging_observations_exact,VIEW,12,regime,nvarchar
+v_motus_charging_observations_exact,VIEW,13,original_header,nvarchar
+v_motus_charging_observations_exact,VIEW,14,series_label,nvarchar
+v_motus_charging_observations_exact,VIEW,15,original_value,nvarchar
+v_motus_charging_observations_exact,VIEW,16,cell_state,varchar
+v_motus_charging_observations_exact,VIEW,17,value,decimal
+v_motus_charging_observations_exact,VIEW,18,quality_flag,varchar
+v_motus_charging_observations_exact,VIEW,19,source_family,nvarchar
+v_motus_charging_observations_exact,VIEW,20,source_section,nvarchar
+v_motus_charging_observations_exact,VIEW,21,exact_value,decimal
+v_nonhousehold_electricity_eur_kwh,VIEW,1,source_id,varchar
+v_nonhousehold_electricity_eur_kwh,VIEW,2,source_snapshot_sha256,char
+v_nonhousehold_electricity_eur_kwh,VIEW,3,geo,varchar
+v_nonhousehold_electricity_eur_kwh,VIEW,4,period,varchar
+v_nonhousehold_electricity_eur_kwh,VIEW,5,consumption,varchar
+v_nonhousehold_electricity_eur_kwh,VIEW,6,tax,varchar
+v_nonhousehold_electricity_eur_kwh,VIEW,7,flag,varchar
+v_nonhousehold_electricity_eur_kwh,VIEW,8,price_eur_kwh,decimal
+v_sanction_events_brent,VIEW,1,event_code,varchar
+v_sanction_events_brent,VIEW,2,published_date,date
+v_sanction_events_brent,VIEW,3,effective_date,date
+v_sanction_events_brent,VIEW,4,brent_last_date_before,date
+v_sanction_events_brent,VIEW,5,brent_last_usd_bbl_before,decimal
+v_sanction_events_brent,VIEW,6,brent_first_date_on_or_after,date
+v_sanction_events_brent,VIEW,7,brent_first_usd_bbl_on_or_after,decimal
+v_unrae_monthly_ev_counts,VIEW,1,source_id,varchar
+v_unrae_monthly_ev_counts,VIEW,2,source_snapshot_sha256,char
+v_unrae_monthly_ev_counts,VIEW,3,cell_id,char
+v_unrae_monthly_ev_counts,VIEW,4,page,int
+v_unrae_monthly_ev_counts,VIEW,5,geo,char
+v_unrae_monthly_ev_counts,VIEW,6,period_start,date
+v_unrae_monthly_ev_counts,VIEW,7,report_month,date
+v_unrae_monthly_ev_counts,VIEW,8,drivetrain,nvarchar
+v_unrae_monthly_ev_counts,VIEW,9,registrations,decimal
+v_unrae_monthly_ev_counts,VIEW,10,published_date,date
+v_unrae_monthly_ev_counts,VIEW,11,quality_flag,varchar
+vehicle_fleet,BASE TABLE,1,source_id,varchar
+vehicle_fleet,BASE TABLE,2,source_snapshot_sha256,char
+vehicle_fleet,BASE TABLE,3,fact_id,char
+vehicle_fleet,BASE TABLE,4,source_sheet_id,char
+vehicle_fleet,BASE TABLE,5,source_row_no,int
+vehicle_fleet,BASE TABLE,6,source_column_no,int
+vehicle_fleet,BASE TABLE,7,period_start_year,int
+vehicle_fleet,BASE TABLE,8,period_end_year,int
+vehicle_fleet,BASE TABLE,9,geography_level,varchar
+vehicle_fleet,BASE TABLE,10,geography_code,nvarchar
+vehicle_fleet,BASE TABLE,11,geography_label,nvarchar
+vehicle_fleet,BASE TABLE,12,vehicle_category,nvarchar
+vehicle_fleet,BASE TABLE,13,fuel_label,nvarchar
+vehicle_fleet,BASE TABLE,14,stock_basis,varchar
+vehicle_fleet,BASE TABLE,15,metric,varchar
+vehicle_fleet,BASE TABLE,16,unit,varchar
+vehicle_fleet,BASE TABLE,17,cell_state,varchar
+vehicle_fleet,BASE TABLE,18,original_value,nvarchar
+vehicle_fleet,BASE TABLE,19,value,bigint
+vehicle_fleet,BASE TABLE,20,quality_flag,varchar
+vehicle_fleet,BASE TABLE,21,source_locator,nvarchar

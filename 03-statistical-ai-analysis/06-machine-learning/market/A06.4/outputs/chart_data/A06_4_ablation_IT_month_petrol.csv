@@ -1,0 +1,5 @@
+source,frequency,country,fuel,series_id,model,n_test,n_train,full_mae_log_pp,omitted_group,ablated_mae_log_pp,delta_mae_log_pp,refit_same_config,chart_value_unit
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,fx,3.5678193714464164,-0.18967880455667485,True,change in holdout MAE (log pp)
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,oil_usd,4.465106170902565,0.7076079948994733,True,change in holdout MAE (log pp)
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,price_dynamics,3.535375648621248,-0.22212252738184324,True,change in holdout MAE (log pp)
+MASE,month,IT,petrol,IT_month_petrol,gradient_boosting,22,71,3.757498176003091,prior_events,3.757498176003091,0.0,True,change in holdout MAE (log pp)

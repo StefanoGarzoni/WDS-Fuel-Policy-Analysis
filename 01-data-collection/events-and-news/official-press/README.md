@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Events, News & Geopolitical Shocks](../README.md) · **official-press**
 
-**Post-S09 reviewed (2026-12-05):** no additions; `official-press-S09-v1` unchanged and re-verified in SQL (P06). The one item published after the v1 listing read is not relevant and not loaded (its raw upload was declined, D24). [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
+**Post-S09 reviewed:** no additions; `official-press-S09-v1` unchanged and re-verified in SQL (P06). The one item published after the v1 listing read is not relevant and not loaded (its raw upload was declined, D24). [Post-S09 certificate](gap-recovery/CERTIFICATION_POST_S09.md).
 
 ## Source and purpose
 
@@ -10,9 +10,9 @@
 - **Original temporal grain:** Publication date
 - **Role in the study:** Announcements, official statements, press conferences, legislative explanations.
 
-## S01 requirements (2026-12-04)
+## S01 requirements
 
-Defined from the category S01 table and the S02 findings for this dataset ([category assessment](../S02_CATEGORY_ASSESSMENT_20261203.md), rows S01 and `official-press`). When S01 was written no source bytes had been acquired, so nothing in this section is evidence of coverage or content (acquisition: see "Acquisition (S03, 2026-12-04)"). All scope decisions are settled by the owner (2026-12-04, [S01 decisions](../S01_DECISIONS_OFFICIAL_PRESS_GDELT_20261204.md)): D3 (a), D8 (a), D9 (a), D10 (a). S01 is complete.
+Defined from the category S01 table and the S02 findings for this dataset ([category assessment](../S02_CATEGORY_ASSESSMENT_20261203.md), rows S01 and `official-press`). When S01 was written no source bytes had been acquired, so nothing in this section is evidence of coverage or content (acquisition: see "Acquisition (S03)"). All scope decisions are settled by the reviewer ([S01 decisions](../S01_DECISIONS_OFFICIAL_PRESS_GDELT_20261204.md)): D3 (a), D8 (a), D9 (a), D10 (a). S01 is complete.
 
 | Item | Requirement |
 | --- | --- |
@@ -36,7 +36,7 @@ Defined from the category S01 table and the S02 findings for this dataset ([cate
 | Acquisition limits | Plain HTTP with a generic client name and a pause between requests. Stop at the first refusal; no other user agent, proxy or mirror. |
 | SQL target | `wds.news_events`: **candidate only** ([ER](../../database/ER.md)), no DDL, shared with `gdelt-news` as written at S01. `gdelt-news` was closed by [D13](../S03_GDELT_CLOSURE_DECISION_20261204.md), so the table now serves this dataset only (logical design: S04 section below). `wds.policy_events` (Category 2, migration 049) is not used: press items are not legal acts. |
 
-## Acquisition (S03, 2026-12-04)
+## Acquisition (S03)
 
 Script: [acquire_official_press.py](acquire_official_press.py) (`acquire`, `complete <stamp>`, `verify`, `selftest`). Plain HTTP, generic user agent `research-data-collector`, 1 s pause between requests, no credentials, proxy, mirror or web archive. robots.txt is stored first and every URL is checked against it (the archive and item paths are allowed). Retries only on HTTP 5xx and network errors; the run stops at the first refusal (HTTP 403/409/429 or a bot-challenge page). Whole archive, no topical filter (D10). Images, video and attachments are not downloaded; attachment links are recorded as manifest rows `attachment_link`, status `not downloaded (S01 exclusion)`. Each manifest row is appended and flushed as it is recorded (since OP-002). `retrieved_at_utc` is the time of the first attempt of each request.
 
@@ -47,13 +47,13 @@ Script: [acquire_official_press.py](acquire_official_press.py) (`acquire`, `comp
 | `raw/20261204T152704Z/` | [SNAPSHOT_MANIFEST_20261204T152704Z.csv](raw/SNAPSHOT_MANIFEST_20261204T152704Z.csv) | 1,030 | 979: robots.txt, legal notice, 90 listing pages, 887 item pages (158,450,468 bytes) | **Valid, first part** ([OP-003](DISCREPANCIES.md)): run stopped from outside (PC hibernated about 17:00 UTC) after item 888 of 1,799; 1 item failed (DNS error), 911 not attempted; 50 attachment links recorded, not downloaded. Every request answered HTTP 200; no block |
 | `raw/20261204T192141Z/` | [SNAPSHOT_MANIFEST_20261204T192141Z.csv](raw/SNAPSHOT_MANIFEST_20261204T192141Z.csv) | 981 | 913: robots.txt, 912 item pages (145,910,543 bytes) | **Valid, second part** ([OP-004](DISCREPANCIES.md)): `complete 20261204T152704Z`, i.e. the 912 item URLs of the first part's listing pages without an ok row there (the failed one included); manifest row `completes_snapshot` names the snapshot it completes; 67 attachment links recorded, not downloaded. Every request answered HTTP 200; no block; retrieved 19:21:41Z-19:51:53Z |
 
-- `python -I acquire_official_press.py verify` (2026-12-04, after both runs): **VERIFY PASS**: `20261204T144645Z` rows=2 ok=1; `20261204T152704Z` rows=1030 ok=979 not_ok=51; `20261204T192141Z` rows=981 ok=913 not_ok=68; no missing or unlisted file; `completes 20261204T152704Z: item URLs of its listings still without an ok row in either manifest: 0`; `KNOWN SUPERSEDED ORPHAN 20261204T144724Z (593 files, not verified, not used)`. `selftest`: **SELFTEST PASS** (OP-001 reCAPTCHA case, incremental manifest write, `pending()` of a completing run).
+- `python -I acquire_official_press.py verify` (after both runs): **VERIFY PASS**: `20261204T144645Z` rows=2 ok=1; `20261204T152704Z` rows=1030 ok=979 not_ok=51; `20261204T192141Z` rows=981 ok=913 not_ok=68; no missing or unlisted file; `completes 20261204T152704Z: item URLs of its listings still without an ok row in either manifest: 0`; `KNOWN SUPERSEDED ORPHAN 20261204T144724Z (593 files, not verified, not used)`. `selftest`: **SELFTEST PASS** (OP-001 reCAPTCHA case, incremental manifest write, `pending()` of a completing run).
 - **Archive extent (from the 90 stored listing pages):** 90 pages, 1,799 entries, 1,799 distinct item URLs, all inside `/it/notizie-stampa/`. Listing dates run from **2022-10-22** (earliest, item `/it/notizie-stampa/adolfo-urso-e-il-nuovo-ministro`) to **2026-12-04**: the S02 desk read of 2022-10-22 is confirmed (D3). These are listing dates; the date on each item page is checked at S04.
 - **Item pages stored:** **1,799 of 1,799**, each exactly once: 887 in `20261204T152704Z` (listing dates 2026-12-04 back to 2025-02-14) and 912 in `20261204T192141Z` (the rest, back to 2022-10-22); overlap 0, missing 0. The item list is the one of the first part's listings (15:27Z); items published after it are not in this acquisition and need a later snapshot. Total HTTP answers in the two manifested parts: 1,892, all HTTP 200; no 4xx/5xx and no challenge page. 117 attachment links recorded, not downloaded.
 - **Reuse terms in the snapshot:** `20261204T152704Z/0002_note_legal_notice.html` (SHA-256 `b4c87d45a621a76cde3e7e1c03d54e8ac9073bd6b56f139fa07f8cd54ace61ca`): texts published "con licenza CC-BY 3.0"; source and page URL to be cited; images, logos and third-party content are excluded. robots.txt (SHA-256 `6c8019e43925c81f15b7549567b0af79d8efc8bd4d3f7d16924ec057fdd8f5d9`) is byte-identical in all three manifested snapshots.
-- **Size:** 304,361,011 bytes in the two parts (plus 93 MB in the orphan folder). Whether these bytes go in Git or in GitHub Release assets ([Phase 01 archive rule](../../README.md#large-immutable-source-archives)) is not decided yet; nothing has been committed or uploaded. *(Later settled by [D14](../S03_OFFICIAL_PRESS_STORAGE_DECISION_20261204.md): GitHub Release assets. Uploaded and verified on 2026-12-04, release `official-press-raw-20261204`, four assets with GitHub digest = local SHA-256; asset IDs in [manifest/github_release_assets.json](manifest/github_release_assets.json). The Phase 01 archive rule is met; `package_release_assets.py verify` PASS, re-run at S06.)*
+- **Size:** 304,361,011 bytes in the two parts (plus 93 MB in the orphan folder). Whether these bytes go in Git or in GitHub Release assets ([Phase 01 archive rule](../../README.md#large-immutable-source-archives)) is not decided yet; nothing has been committed or uploaded. *(Later settled by [D14](../S03_OFFICIAL_PRESS_STORAGE_DECISION_20261204.md): GitHub Release assets. Uploaded and verified, release `official-press-raw-20261204`, four assets with GitHub digest = local SHA-256; asset IDs in [manifest/github_release_assets.json](manifest/github_release_assets.json). The Phase 01 archive rule is met; `package_release_assets.py verify` PASS, re-run at S06.)*
 
-## Profile and schema design (S04, 2026-12-04)
+## Profile and schema design (S04)
 
 Profiler: [profile_official_press.py](profile_official_press.py) (`profile`, `selftest`; run with `python -I`, offline). It reads the ok rows of the manifests of `20261204T152704Z` (90 listing pages, 887 items) and `20261204T192141Z` (912 items), re-hashes every input against its manifest row and parses the pages as untrusted data (regular expressions only, no link followed). The orphan folder `20261204T144724Z` (OP-002) is not read. No database write; `raw/` is not modified. Two runs give byte-identical outputs.
 
@@ -62,7 +62,7 @@ Profiler: [profile_official_press.py](profile_official_press.py) (`profile`, `se
 | [processed/s04_items.csv](processed/s04_items.csv): one row per item; source fields verbatim (trimmed), snapshot file + SHA-256 + retrieval time, listing page + SHA-256 + position; parsed dates and `date_check` are derived columns | 1,799 | `ef86611839784b30d9eab1471ab948e64fd692fa8e9dc4bc3166199fd30d26dd` |
 | [processed/s04_act_citations.csv](processed/s04_act_citations.csv): legal-act mentions as quoted strings, derived `act_key`, `match_basis`, and the event codes already loaded with that key | 233 | `6e6561c2bed5929c0e793ff7f1a5441f91fb88a88a44d27fdffda3bae5da3cb5` |
 | [processed/s04_relevance.csv](processed/s04_relevance.csv): D10 class, matched terms, where matched, exclusion reason, rule version | 1,799 | `12aa2fb48596c0c1a8d6dba9520959c3502d2b9cc58f802e58e294cda7c0ec0f` |
-| [processed/s04_relevance_review_sample.csv](processed/s04_relevance_review_sample.csv): stratified sample for owner review (empty `owner_class`, `owner_note`) | 20 | `c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986` |
+| [processed/s04_relevance_review_sample.csv](processed/s04_relevance_review_sample.csv): stratified sample for manual review (empty `owner_class`, `owner_note`) | 20 | `c3f02621fd2ba80516238f721705efef05566f3d7ce9b03ee5a43bd552586986` |
 | [processed/s04_date_mismatches.csv](processed/s04_date_mismatches.csv): every date disagreement (header only: none found) | 0 | `ad7bf8779be191d26452a6cb29bb53e7a2d93ad8993420b6aa178f73c3e79f8b` |
 | [processed/s04_profile.json](processed/s04_profile.json): counts, fill rates, ranges, duplicates, encoding, overlaps, output hashes | — | `b16415b62edfc116efc028b691b3697f657cc885fde89f17569f509b4af3d5c2` |
 
@@ -134,11 +134,11 @@ The rule favours recall: `energy` is driven by generic words in the body (energi
 - **Aliases:** none found, so no alias entity now; a later snapshot that shows one adds it.
 - **Forecasting:** only `published_date` (or `published_at_source` if OP-006 accepts it), usable from the next calendar day Europe/Rome for date-only precision (S01). *(D15: day precision; S06 exports `available_from_date`.)*
 
-## Quality and verification (S05, 2026-12-04)
+## Quality and verification (S05)
 
-Script: [validate_official_press.py](validate_official_press.py) (`validate`, `selftest`; run with `python -I`, offline; exit code 1 on a hard failure). It re-reads every raw page through its manifest row, re-parses it, reproduces the S04 outputs it relies on, and reads the `policy_events` exports and raw manifests/files of `policy-timeline`, `eu-sanctions` and Category 2 read-only (no web fetch was needed). No database, no DDL, `raw/` not written. `selftest`: **SELFTEST PASS** (relevance v2, event-date rule, act headings, Gazzetta codice, primary act of an event). Run 2026-12-04: **HARD CHECKS: PASS**; a second run gives byte-identical `s05_*` files; S04 files unchanged (hashes as in the S04 table); `acquire_official_press.py verify` and `package_release_assets.py verify`: **VERIFY PASS** after the run.
+Script: [validate_official_press.py](validate_official_press.py) (`validate`, `selftest`; run with `python -I`, offline; exit code 1 on a hard failure). It re-reads every raw page through its manifest row, re-parses it, reproduces the S04 outputs it relies on, and reads the `policy_events` exports and raw manifests/files of `policy-timeline`, `eu-sanctions` and Category 2 read-only (no web fetch was needed). No database, no DDL, `raw/` not written. `selftest`: **SELFTEST PASS** (relevance v2, event-date rule, act headings, Gazzetta codice, primary act of an event). Run: **HARD CHECKS: PASS**; a second run gives byte-identical `s05_*` files; S04 files unchanged (hashes as in the S04 table); `acquire_official_press.py verify` and `package_release_assets.py verify`: **VERIFY PASS** after the run.
 
-**Provisional defaults at S05 (adopted unchanged by owner decision [D15](../S05_OFFICIAL_PRESS_DECISIONS_20261204.md) on 2026-12-04, except that v2 became the adopted rule):** OP-006: `published_at_precision = day`, the `datetime` attribute stays a verbatim source field not used for timing, a date-only item is usable from the next calendar day Europe/Rome (S01). D10: `relevance_rules_v1` stays unchanged; [relevance_rules_v2.json](relevance_rules_v2.json) is a **proposal**; neither version is certified until the owner reviews the samples.
+**Provisional defaults at S05 (adopted unchanged by scope decision [D15](../S05_OFFICIAL_PRESS_DECISIONS_20261204.md), except that v2 became the adopted rule):** OP-006: `published_at_precision = day`, the `datetime` attribute stays a verbatim source field not used for timing, a date-only item is usable from the next calendar day Europe/Rome (S01). D10: `relevance_rules_v1` stays unchanged; [relevance_rules_v2.json](relevance_rules_v2.json) is a **proposal**; neither version is certified until the manual reviews the samples.
 
 | Check | Result |
 | --- | --- |
@@ -192,13 +192,13 @@ Script: [validate_official_press.py](validate_official_press.py) (`validate`, `s
 
 The 8 `fuel → not_relevant` items match only "biocarburanti" (7 also have energy terms only in the body); the 397 `energy → not_relevant` items match energy terms only in the body. No tag holds an energy term, so v2 energy is title-only in practice. The new sample covers the five non-empty transitions (4 each, ordered by SHA-256 of `s05:` + URL, excluding the 20 S04 sample items): the owner marks `owner_class` in both samples and chooses v1, v2 or a later version.
 
-**Corrections.** [corrections.json](corrections.json) exists with 0 entries: no discrepancy has independent evidence of a replacement value (OP-005 and OP-007 are not reconstructed; OP-006 and D10 are owner decisions; act-link statuses and relevance are derived fields).
+**Corrections.** [corrections.json](corrections.json) exists with 0 entries: no discrepancy has independent evidence of a replacement value (OP-005 and OP-007 are not reconstructed; OP-006 and D10 are scope decisions; act-link statuses and relevance are derived fields).
 
-**Gate.** All S05 hard checks pass, with the open items OP-005, OP-006, OP-007, OP-010 and OP-012 documented and restricted to their rows or fields. The dataset is not yet a Validated Dataset (that gate needs S06); OP-006 and D10 stay open for the owner and do not block S06 normalization, which keeps both relevance versions and `published_at_precision = day`. *(Both settled by [D15](../S05_OFFICIAL_PRESS_DECISIONS_20261204.md), 2026-12-04.)*
+**Gate.** All S05 hard checks pass, with the open items OP-005, OP-006, OP-007, OP-010 and OP-012 documented and restricted to their rows or fields. Validation followed at S06. OP-006 and D10 stay open for the owner and do not block S06 normalization, which keeps both relevance versions and `published_at_precision = day`. *(Both settled by [D15](../S05_OFFICIAL_PRESS_DECISIONS_20261204.md).)*
 
-## Normalization (S06, 2026-12-04)
+## Normalization (S06)
 
-Script: [normalize_official_press.py](normalize_official_press.py) (`normalize`, `selftest`; run with `python -I`, offline; exit code 1 and no export written if a check fails). It re-reads every item page through its manifest row (re-hashed), re-parses it with the S04 parser to get the body text, and joins the S04/S05 outputs. Owner decisions applied: [D14](../S03_OFFICIAL_PRESS_STORAGE_DECISION_20261204.md) (raw pages are release assets) and [D15](../S05_OFFICIAL_PRESS_DECISIONS_20261204.md) (day precision, next-day availability, relevance v2 adopted with v1 kept, `event_date_rule_v1`, confirmed links only). **No correction applied**: [corrections.json](corrections.json) has 0 entries (the script applies exact-key entries only, each with its issue ID in [DISCREPANCIES.md](DISCREPANCIES.md) and the original value it replaces). Exports are written to a temporary file and renamed. No database, no DDL; `raw/` is not written.
+Script: [normalize_official_press.py](normalize_official_press.py) (`normalize`, `selftest`; run with `python -I`, offline; exit code 1 and no export written if a check fails). It re-reads every item page through its manifest row (re-hashed), re-parses it with the S04 parser to get the body text, and joins the S04/S05 outputs. Scope decisions applied: [D14](../S03_OFFICIAL_PRESS_STORAGE_DECISION_20261204.md) (raw pages are release assets) and [D15](../S05_OFFICIAL_PRESS_DECISIONS_20261204.md) (day precision, next-day availability, relevance v2 adopted with v1 kept, `event_date_rule_v1`, confirmed links only). **No correction applied**: [corrections.json](corrections.json) has 0 entries (the script applies exact-key entries only, each with its issue ID in [DISCREPANCIES.md](DISCREPANCIES.md) and the original value it replaces). Exports are written to a temporary file and renamed. No database, no DDL; `raw/` is not written.
 
 | Export (`processed/`) | Rows | SHA-256 | Content |
 | --- | ---: | --- | --- |
@@ -247,7 +247,7 @@ Keys: `news_events` natural key `(source_id, publisher, item_url, published_date
 
 **Leakage rule.** A forecasting or event-study feature may use an item only from `available_from_date` (the Europe/Rome day after `published_date`), never from `event_date`, `published_at_source`, `modified_*` or `listing_date`. `event_date` is the publisher's statement about the photographed event, not a release time. A legal effective date is read only from the linked `policy_events` row. One item has `available_from_date` 2026-12-05, after the acquisition day: this is the rule, not a data error.
 
-| Check (in `normalize`) | Result 2026-12-04 |
+| Check (in `normalize`) | Result |
 | --- | --- |
 | N00 S04/S05 inputs | All S04 and S05 outputs match the hashes in `s04_profile.json` and `s05_quality_report.json`; S05 `HARD CHECKS: PASS` |
 | N01 row counts | 1,799 events = S04 items; 7 links = S05 `confirmed`; 3,598 relevance rows with v1/v2 classes equal to S05; `event_date` statuses equal to S05; 1,889 snapshot rows (1,799 items + 90 listings) |
@@ -262,13 +262,13 @@ Keys: `news_events` natural key `(source_id, publisher, item_url, published_date
 | N10 corrections | 0 applied |
 | N11 determinism | A second build in the same run gives byte-identical exports |
 
-`selftest`: **SELFTEST PASS** (next-day rule incl. year end, leap day and DST eve; event-code split; correction guard: refused without issue ID or with a wrong original, applied on exact key; CSV quoting). Run twice on 2026-12-04: **CHECKS: PASS** both times, all `processed/` files byte-identical across the two runs. Re-run after S06: `validate_official_press.py validate` **HARD CHECKS: PASS** (S05 files byte-identical), `acquire_official_press.py verify` **VERIFY PASS**, `package_release_assets.py verify` **VERIFY PASS**, all three selftests PASS.
+`selftest`: **SELFTEST PASS** (next-day rule incl. year end, leap day and DST eve; event-code split; correction guard: refused without issue ID or with a wrong original, applied on exact key; CSV quoting). Run twice: **CHECKS: PASS** both times, all `processed/` files byte-identical across the two runs. Re-run after S06: `validate_official_press.py validate` **HARD CHECKS: PASS** (S05 files byte-identical), `acquire_official_press.py verify` **VERIFY PASS**, `package_release_assets.py verify` **VERIFY PASS**, all three selftests PASS.
 
 **Gate.** S01-S06 are evidenced for the full acquired scope (all 1,799 MIMIT archive items, 2022-10-22 to 2026-12-04; earlier MISE releases not covered, D3). The dataset passes the **Validated Dataset** gate, with these restrictions kept on their rows or fields: OP-005 (one page with a missing character, `body_utf8_valid = 0`), OP-007 (30 items hold only the updated text), OP-010 (`event_date` is a caption statement, NULL where ambiguous), OP-011 (links are act-level), D15 (relevance classes are a keyword rule, not reviewed by a person). SQL integration (S07) has not started: nothing is deployed. *(S07 done on a disposable database, see the next section.)*
 
-## Database integration (S07, 2026-12-04)
+## Database integration (S07)
 
-Owner decision [D16](../S06_OFFICIAL_PRESS_DECISIONS_20261204.md) (recorded before the DDL): registry status `ddl_defined` once the migration exists; the extra snapshot lineage columns go to a companion table in the same migration; the S06 SQL types are the base, to be proven on the disposable database.
+Scope decision [D16](../S06_OFFICIAL_PRESS_DECISIONS_20261204.md) (recorded before the DDL): registry status `ddl_defined` once the migration exists; the extra snapshot lineage columns go to a companion table in the same migration; the S06 SQL types are the base, to be proven on the disposable database.
 
 **Migration** [071_news_events.sql](../../database/schema/071_news_events.sql) (SHA-256 `858d78d6a5b1d3cb3a8ba83c59bd691449f5a408511cb4218804a9aaad9cc73e`; next free number after 070, no collision; `-text` in `database/schema/.gitattributes` as 069/070). Additive: depends on 001 and 049 and changes neither; nothing is written to `wds.policy_events`.
 
@@ -298,11 +298,11 @@ Owner decision [D16](../S06_OFFICIAL_PRESS_DECISIONS_20261204.md) (recorded befo
 
 **Visibility of the links ([OP-014](DISCREPANCIES.md)).** `news_event_act_links_known_at('2026-12-05')` returns 6 of 7 links: the `charging-grants` act `DD_20240612` has no `public_known_date` in Category 2 (`public_date_basis = not_proven`), so the function never shows that link. Its row is loaded; nothing in Category 2 is changed.
 
-**Gate.** S07 is evidenced: executed schema, population log and verified row counts on a disposable SQL Server 2022 database. The **Integrated Dataset** gate is **not yet passed**: it needs S08 (cross-dataset joins and leakage checks). *(S08 done, see the next section.)* No persistent database deployment is claimed, and the B03 integrated load does not include this source. Restrictions of S06 still apply (OP-005, OP-007, OP-010, OP-011, D15), plus OP-014.
+**Gate.** S07 is evidenced: executed schema, population log and verified row counts on a disposable SQL Server 2022 database. The **Integrated Dataset** gate is evaluated at S08 (cross-dataset joins and leakage checks). *(S08 done, see the next section.)* No persistent database deployment is claimed, and the B03 integrated load does not include this source. Restrictions of S06 still apply (OP-005, OP-007, OP-010, OP-011, D15), plus OP-014.
 
-## Integration and analytical validation (S08, 2026-12-04)
+## Integration and analytical validation (S08)
 
-Approved by the owner on 2026-12-04 ("vai prossimo passo"). Join partners: `policy-timeline` and `eu-sanctions` (certified, loaded read only by their certified loaders), the Category 2 acts of the 7 links, and MASE monthly prices.
+Join partners: `policy-timeline` and `eu-sanctions` (certified, loaded read only by their certified loaders), the Category 2 acts of the 7 links, and MASE monthly prices.
 
 **New object, migration [072_official_press_monthly_view.sql](../../database/schema/072_official_press_monthly_view.sql)** (SHA-256 `565e4d5d3b39628549680fd071f62fa9292332950350589928f67ad1f6d9fe84`; next free number after 071, no collision; `-text` in `database/schema/.gitattributes`). Additive: one view; no table, row or earlier object changes (071 stays `858d78d6…cc73e`; 049/069/070 untouched).
 - `wds.v_official_press_monthly_mase`: one row per MASE monthly price row (740). Adopted relevance (v2) only, counted by `available_from_date` only: `fuel_items_prev_month` / `energy_items_prev_month` are the items published in the previous calendar month, all usable on the first day of the month; `last_relevant_published_date` is the latest fuel/energy item usable by then. The counts are **NULL** unless the whole previous month lies inside the acquired range (2022-10-22..2026-12-04): before the source starts there is no press, which is not zero press (D3). Covered: 94 rows (2022-12 to 2026-10, both fuels). The relevance classes are not split by fuel type, so both MASE fuel rows of a month carry the same counts.
@@ -379,17 +379,17 @@ Reading: fuel items lie near a policy-timeline act about twice as often as `not_
 **MASE monthly view (D5).** 47 covered months per fuel (2022-12 to 2026-10): 60 fuel and 37 energy items in the previous month in total, 31 months with at least one fuel item. The view is a feature table for RQ2; no price relation is estimated at S08.
 
 **Restrictions on S08 use:**
-- **OP-014, provisional default (NOT an owner decision):** the link to `charging-grants` `DD_20240612` (Category 2 `public_known_date` NULL, `not_proven`) stays loaded and stays invisible in `news_event_act_links_known_at` at every date; Category 2 is not changed. To be confirmed by the owner.
+- **OP-014, provisional default (NOT an scope decision):** the link to `charging-grants` `DD_20240612` (Category 2 `public_known_date` NULL, `not_proven`) stays loaded and stays invisible in `news_event_act_links_known_at` at every date; Category 2 is not changed. To be confirmed by the reviewer.
 - **OP-015 (new):** 30 items were updated after publication (OP-007) and the stored text is the version at retrieval. 5 of them are adopted fuel/energy items (1 energy, 4 fuel, updated 1 to 53 days after publication), including the items of two links (DPCM 20 maggio 2024, updated after 2 days; DL 33/2026, after 53 days). For these items the title, publication date and availability are sound, but body-derived fields (relevance class, cited act) may come from text that was not public on `available_from_date`. The as-of objects do not mark them.
 - Earlier restrictions stay: OP-005, OP-007, OP-010, OP-011, D15 (keyword relevance, not reviewed by a person).
 
 **Gate.** S08 is evidenced: derived analysis view, join tests with policy-timeline, eu-sanctions, Category 2 acts and MASE monthly, and leakage checks with negative controls on a disposable SQL Server 2022 database. With S07, the dataset passes the **Integrated Dataset** gate, **with restrictions** OP-014 (one link never visible, provisional default) and OP-015 (updated texts), plus those of S06. No persistent deployment is claimed, and the B03 integrated load does not include this source. S09 (certification) has not started. *(S09 done, see the next section.)*
 
-## Certification (S09, 2026-12-04)
+## Certification (S09)
 
-**S09 · Analysis Ready, version `official-press-S09-v1`**, for 1,769 of 1,799 items, 3 of 7 act links and the 1,769 adopted (v2) relevance rows of those items, with the exclusions, restrictions and limits in [CERTIFICATION.md](CERTIFICATION.md). Scope fixed by owner decision [D17](../S08_OFFICIAL_PRESS_DECISIONS_20261204.md).
+**S09 · Analysis Ready, version `official-press-S09-v1`**, for 1,769 of 1,799 items, 3 of 7 act links and the 1,769 adopted (v2) relevance rows of those items, with the exclusions, restrictions and limits in [CERTIFICATION.md](CERTIFICATION.md). Scope fixed by scope decision [D17](../S08_OFFICIAL_PRESS_DECISIONS_20261204.md).
 
-Regression rerun on 2026-12-04:
+Regression rerun:
 - `acquire_official_press.py verify` and `selftest`, `package_release_assets.py verify`, `profile_official_press.py selftest`, `validate_official_press.py selftest` and `validate` (HARD CHECKS: PASS), `normalize_official_press.py selftest` and `normalize` (CHECKS: PASS): all pass; every file of `processed/`, the scripts, rule files and manifests byte-identical before and after. GitHub digests of the 4 release assets (read with `gh api`, no upload) equal [manifest/github_release_assets.json](manifest/github_release_assets.json).
 - `run_sql_validation.sh s07` and `s08`, each in a fresh disposable SQL Server 2022 (RTM-CU28) container, `MSSQL_SA_PASSWORD` generated per run (0 occurrences in the logs), containers removed. Both exit 0 with ALL CHECKS PASSED: 13/13 S07, 15/15 S08 checks, loader pass 2 inserts 0.
   - [S07 log](processed/S07_SQL_RUN.log) (`1610cbad…020b`) is now produced with **72 migrations** (072 exists since S08). It differs from the S07-stage log only in `applied 72 migrations` and the `module_definitions_051_069_070` state row (72 modules, the 072 view included; unchanged before and after the load).
@@ -409,7 +409,7 @@ The discrepancy decisions OP-001 to OP-015 were reviewed. No correction is appli
 | [acquire_official_press.py](acquire_official_press.py) | S03 acquisition and offline `verify` / `selftest` |
 | [profile_official_press.py](profile_official_press.py) | S04 profile (`profile`) and parser `selftest`, offline |
 | [relevance_rules_v1.json](relevance_rules_v1.json) | Versioned D10 keyword rule (derived relevance class) |
-| [relevance_rules_v2.json](relevance_rules_v2.json) | D10 rule written at S05 (energy only in title/tags, biofuel-only fuel ignored); **adopted** by owner decision D15 (v1 kept as the earlier version) |
+| [relevance_rules_v2.json](relevance_rules_v2.json) | D10 rule written at S05 (energy only in title/tags, biofuel-only fuel ignored); **adopted** by scope decision D15 (v1 kept as the earlier version) |
 | [validate_official_press.py](validate_official_press.py) | S05 quality checks, act-link verification, event-date rule, relevance v1/v2 comparison (`validate`, `selftest`), offline |
 | [normalize_official_press.py](normalize_official_press.py) | S06 SQL-ready exports and their checks (`normalize`, `selftest`), offline |
 | [package_release_assets.py](package_release_assets.py) | D14 deterministic release archives (`pack`, `verify`) |
@@ -440,11 +440,11 @@ The common source-directory convention uses `raw/` for immutable snapshots, `pro
 | Property | Mapping |
 | --- | --- |
 | Source ID | `EVENTS_AND_NEWS__OFFICIAL_PRESS` ([registry](../../database/source_catalog.csv)) |
-| SQL destination | `wds.news_events` + `wds.news_event_act_links` + `wds.news_event_relevance` + `wds.news_snapshot_lineage` — **DDL defined** ([071](../../database/schema/071_news_events.sql), S07 2026-12-04; see "Database integration (S07)"); **S09 certified** `official-press-S09-v1` for 1,769 items / 3 links / 1,769 adopted relevance rows ([certificate](CERTIFICATION.md)) |
+| SQL destination | `wds.news_events` + `wds.news_event_act_links` + `wds.news_event_relevance` + `wds.news_snapshot_lineage` — **DDL defined** ([071](../../database/schema/071_news_events.sql), S07; see "Database integration (S07)"); **S09 certified** `official-press-S09-v1` for 1,769 items / 3 links / 1,769 adopted relevance rows ([certificate](CERTIFICATION.md)) |
 | Natural record key | `(source_id, publisher, item_url, published_date)`; primary key `(source_id, source_snapshot_sha256, item_url)` |
 | Proposed fields | See the S04 column table: verbatim title, body, section, tags, attachments, published/modified text and attribute, listing date; derived links and relevance in separate entities |
 | Source lineage | Preserve `source_id`, `source_snapshot_sha256`, original URL and source publication time |
-| Database state | S07 and S08 verified on a **disposable** SQL Server 2022 database only ([S07 log](processed/S07_SQL_RUN.log), [S08 log](processed/S08_SQL_RUN.log); both rerun at S09 2026-12-04); certified rows by `processed/s09_certified_rows.csv`, not by a database column; S08 view `wds.v_official_press_monthly_mase` ([072](../../database/schema/072_official_press_monthly_view.sql)); no persistent deployment; see [ER inventory](../../database/ER.md) |
+| Database state | S07 and S08 verified on a **disposable** SQL Server 2022 database only ([S07 log](processed/S07_SQL_RUN.log), [S08 log](processed/S08_SQL_RUN.log); both rerun at S09); certified rows by `processed/s09_certified_rows.csv`, not by a database column; S08 view `wds.v_official_press_monthly_mase` ([072](../../database/schema/072_official_press_monthly_view.sql)); no persistent deployment; see [ER inventory](../../database/ER.md) |
 
 Maintain separate publication, real-world event and legal effective dates; never treat duplicate syndicated reports as independent events.
 

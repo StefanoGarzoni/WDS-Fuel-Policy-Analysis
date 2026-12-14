@@ -1,0 +1,33 @@
+{
+  "analysis_id": "A05.2-ext2026",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_monthly_2026.parquet": "0ccbb0b4a5009c51d11f2adcd3b3be6c243e05ad4b7029af137b5e7f053a3a0a",
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly_2026.parquet": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9"
+  },
+  "period": "2019-01..2026-10",
+  "definitions": "as main",
+  "n_input_rows": 94,
+  "n_output_rows": 208,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 4.89,
+  "output_sha256": {
+    "coefficients_extended.csv": "a816055eefdf360a87d375bc2c5e9990440a46c84b2194063f651ce3f3f63b88",
+    "coefficients_panel_extended.csv": "c03ab9e6c7dd46cb24ab20b45756a420a2fb51eb8c9f493c1b6f3b5636a1758f",
+    "main_vs_extended.csv": "96bdd00df1c7ac779ae276dc24f06694c1a9afc7c0f094d7861f5193c517ef78",
+    "qa.json": "1868d871fed3f6366f60b0a4140c7cfd79998b80e1f9171414d795c1a0033714",
+    "chart_data/A05.2x26_fig01_main_vs_extended.csv": "1e25afeded4e34de1a41fb75c3984c2968850fb859a3892903200a2194b5e474"
+  }
+}

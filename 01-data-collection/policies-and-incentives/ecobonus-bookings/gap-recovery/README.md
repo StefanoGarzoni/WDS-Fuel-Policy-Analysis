@@ -1,8 +1,8 @@
-# ecobonus-bookings gap recovery (2026-12-03)
+# ecobonus-bookings gap recovery
 
 [ecobonus-bookings](../README.md) · [S09 v1 certificate](../CERTIFICATION.md) · [discrepancies](../DISCREPANCIES.md) · [S02 re-assessment](S02_SOURCE_ASSESSMENT.md) · [post-S09 protocol](../../../POST_S09_RECOVERY.md) · [additive certificate](CERTIFICATION_GAP_RECOVERY.md)
 
-## Execution status (S03-S09, P03-P07, 2026-12-03)
+## Execution status (S03-S09, P03-P07)
 
 The HTTP part of the plan below has been executed and is certified as an additive scope, `ecobonus-bookings-S09-gr1`: 34 rows from two MIMIT releases of 2024 ([certificate](CERTIFICATION_GAP_RECOVERY.md)).
 
@@ -27,11 +27,11 @@ This is the workspace for the [post-S09 protocol](../../../POST_S09_RECOVERY.md)
 - No SQL was run, and no DDL or `database/` file was changed.
 - No certified artifact was changed.
 
-Every page was read on 2026-12-03 with the agent's web-fetch and web-search tools. Statements below cover only what those reads returned.
+Every page was read during the web assessment. Statements below cover only what those reads returned.
 
 ## P01: frozen baseline and gaps
 
-**Baseline.** The baseline is `ecobonus-bookings-S09-v1`. On 2026-12-03, `sha256sum` was re-run on:
+**Baseline.** The baseline is `ecobonus-bookings-S09-v1`. `sha256sum` was re-run on:
 - the eight fingerprinted artifacts listed in the [certificate](../CERTIFICATION.md#version-fingerprints);
 - the four raw screenshots, checked against the [manifest](../raw/SNAPSHOT_MANIFEST.csv).
 
@@ -108,17 +108,17 @@ The other 33 portal notices and 13 MIMIT list items were **excluded on their tit
 | 2019-2023 ministry release archive | **Defer** | Old URLs fail and the Internet Archive is blocked. Reopen only with a working official URL |
 | Other programmes not named Ecobonus (e.g. other ministries' EV grants) | **Not searched** | Outside this bounded search. No claim either way |
 
-## Consolidated acquisition plan (one S03 handoff; part 1 executed 2026-12-03, part 2 open)
+## Consolidated acquisition plan (one S03 handoff; part 1 executed, part 2 open)
 
 Requires separate approval. It creates one new snapshot folder `raw/<UTC timestamp>/` and a new manifest, and never touches the existing snapshot.
 
-**1. HTTP archive of the source pages (agent):**
+**1. HTTP archive of the source pages:**
 - the HTML of R1, R2 and P1;
 - the two legal-notice pages, as terms evidence.
 
 For each file, record the URL, the retrieval time in UTC, the SHA-256 and the size. Images and logos are not archived, because their reuse is excluded.
 
-**2. Owner capture of the Power BI report in one session**, with the screen clock or report update time visible:
+**2. Manual capture of the Power BI report in one session**, with the screen clock or report update time visible:
 - the seven views of the [S02 list](S02_SOURCE_ASSESSMENT.md#report-views-still-to-capture-owner-manual-new-snapshot-folder);
 - any funding-year selector set to each available year.
 

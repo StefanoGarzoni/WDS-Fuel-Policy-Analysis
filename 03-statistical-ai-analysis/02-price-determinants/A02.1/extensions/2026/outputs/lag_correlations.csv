@@ -1,0 +1,517 @@
+source,frequency,country,fuel,window,feature,lag,n_obs,pearson_r,last_pair_date
+MASE,month,IT,diesel,core,d_eur,0,84,0.580411870429563,2025-12-01
+MASE,month,IT,diesel,core,d_eur,1,84,0.4552680884148297,2025-12-01
+MASE,month,IT,diesel,core,d_eur,2,84,0.11821354242858446,2025-12-01
+MASE,month,IT,diesel,core,d_eur,3,84,-0.08771159754252228,2025-12-01
+MASE,month,IT,diesel,core,d_eur,4,84,-0.0009589135875852763,2025-12-01
+MASE,month,IT,diesel,core,d_eur,5,84,0.10213952082247992,2025-12-01
+MASE,month,IT,diesel,core,d_eur,6,84,0.07356590149819005,2025-12-01
+MASE,month,IT,diesel,core,d_usd,0,84,0.5394020864853875,2025-12-01
+MASE,month,IT,diesel,core,d_usd,1,84,0.4391403901594484,2025-12-01
+MASE,month,IT,diesel,core,d_usd,2,84,0.11698240123320154,2025-12-01
+MASE,month,IT,diesel,core,d_usd,3,84,-0.08900627912263039,2025-12-01
+MASE,month,IT,diesel,core,d_usd,4,84,-0.004687184434406272,2025-12-01
+MASE,month,IT,diesel,core,d_usd,5,84,0.11098499190923049,2025-12-01
+MASE,month,IT,diesel,core,d_usd,6,84,0.07963951819447167,2025-12-01
+MASE,month,IT,diesel,core,d_fx,0,84,0.33219480967338694,2025-12-01
+MASE,month,IT,diesel,core,d_fx,1,84,0.1337084660799232,2025-12-01
+MASE,month,IT,diesel,core,d_fx,2,84,0.005280785219788083,2025-12-01
+MASE,month,IT,diesel,core,d_fx,3,84,0.010805256906778169,2025-12-01
+MASE,month,IT,diesel,core,d_fx,4,84,0.0329756098070051,2025-12-01
+MASE,month,IT,diesel,core,d_fx,5,84,-0.07417056580868578,2025-12-01
+MASE,month,IT,diesel,core,d_fx,6,84,-0.05103763220974629,2025-12-01
+MASE,month,IT,diesel,extended,d_eur,0,94,0.6299521171572454,2026-10-01
+MASE,month,IT,diesel,extended,d_eur,1,94,0.38574191584031947,2026-10-01
+MASE,month,IT,diesel,extended,d_eur,2,94,0.01798458526250378,2026-10-01
+MASE,month,IT,diesel,extended,d_eur,3,94,-0.1566314785084317,2026-10-01
+MASE,month,IT,diesel,extended,d_eur,4,94,0.013901162556232003,2026-10-01
+MASE,month,IT,diesel,extended,d_eur,5,94,0.13239546469831823,2026-10-01
+MASE,month,IT,diesel,extended,d_eur,6,94,0.07596282019581076,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,0,94,0.6036313254161542,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,1,94,0.3731902935083011,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,2,94,0.016193442080778997,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,3,94,-0.14952461111402787,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,4,94,0.011432028686360953,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,5,94,0.13125777358135549,2026-10-01
+MASE,month,IT,diesel,extended,d_usd,6,94,0.07883648970396098,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,0,94,0.242471441808091,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,1,94,0.11634951053967318,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,2,94,0.014140797680377225,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,3,94,-0.06058675063778219,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,4,94,0.02268565393065261,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,5,94,0.011237826447017233,2026-10-01
+MASE,month,IT,diesel,extended,d_fx,6,94,-0.02283827468426796,2026-10-01
+MASE,month,IT,petrol,core,d_eur,0,84,0.6113417706647666,2025-12-01
+MASE,month,IT,petrol,core,d_eur,1,84,0.47928054777470114,2025-12-01
+MASE,month,IT,petrol,core,d_eur,2,84,0.1070177914745716,2025-12-01
+MASE,month,IT,petrol,core,d_eur,3,84,-0.09718669980719087,2025-12-01
+MASE,month,IT,petrol,core,d_eur,4,84,-0.029173841204824875,2025-12-01
+MASE,month,IT,petrol,core,d_eur,5,84,0.03971061646726455,2025-12-01
+MASE,month,IT,petrol,core,d_eur,6,84,0.0006713101634765842,2025-12-01
+MASE,month,IT,petrol,core,d_usd,0,84,0.5838198541653252,2025-12-01
+MASE,month,IT,petrol,core,d_usd,1,84,0.4737697815208027,2025-12-01
+MASE,month,IT,petrol,core,d_usd,2,84,0.11527342397699387,2025-12-01
+MASE,month,IT,petrol,core,d_usd,3,84,-0.0880319351273138,2025-12-01
+MASE,month,IT,petrol,core,d_usd,4,84,-0.025316309165711866,2025-12-01
+MASE,month,IT,petrol,core,d_usd,5,84,0.05790632203304132,2025-12-01
+MASE,month,IT,petrol,core,d_usd,6,84,0.004550817150354489,2025-12-01
+MASE,month,IT,petrol,core,d_fx,0,84,0.2241065364135656,2025-12-01
+MASE,month,IT,petrol,core,d_fx,1,84,0.04703666789686778,2025-12-01
+MASE,month,IT,petrol,core,d_fx,2,84,-0.0732488334991135,2025-12-01
+MASE,month,IT,petrol,core,d_fx,3,84,-0.07512653051348214,2025-12-01
+MASE,month,IT,petrol,core,d_fx,4,84,-0.029410744331295327,2025-12-01
+MASE,month,IT,petrol,core,d_fx,5,84,-0.15213077929282603,2025-12-01
+MASE,month,IT,petrol,core,d_fx,6,84,-0.032544371200772644,2025-12-01
+MASE,month,IT,petrol,extended,d_eur,0,94,0.6554553113943922,2026-10-01
+MASE,month,IT,petrol,extended,d_eur,1,94,0.44101625260476296,2026-10-01
+MASE,month,IT,petrol,extended,d_eur,2,94,0.06985457107586956,2026-10-01
+MASE,month,IT,petrol,extended,d_eur,3,94,-0.14246177135272717,2026-10-01
+MASE,month,IT,petrol,extended,d_eur,4,94,-0.02414228810772975,2026-10-01
+MASE,month,IT,petrol,extended,d_eur,5,94,0.06905888179571718,2026-10-01
+MASE,month,IT,petrol,extended,d_eur,6,94,0.02648453565557549,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,0,94,0.6350831760755395,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,1,94,0.4383000592528267,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,2,94,0.07493291474229594,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,3,94,-0.13014417651579316,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,4,94,-0.019903063943690506,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,5,94,0.07993175964655509,2026-10-01
+MASE,month,IT,petrol,extended,d_usd,6,94,0.02731717413533074,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,0,94,0.1947057956609186,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,1,94,0.03379742196002621,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,2,94,-0.046459080678071495,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,3,94,-0.10585628817027364,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,4,94,-0.03521032238195733,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,5,94,-0.09316631364542965,2026-10-01
+MASE,month,IT,petrol,extended,d_fx,6,94,-0.00731617780550496,2026-10-01
+Oil Bulletin,week,DE,diesel,core,d_eur,0,348,0.5542639411343951,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,1,348,0.14337663036842635,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,2,348,0.10427199990739072,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,3,348,0.08474511369327786,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,4,348,0.0717771660166616,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,5,348,0.08153467404897818,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,6,348,0.12590620396637267,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,7,348,0.029181942608758983,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_eur,8,348,0.001707194650873006,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,0,348,0.5284057204292645,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,1,348,0.12806252013612626,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,2,348,0.10441650359043894,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,3,348,0.08472866537299396,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,4,348,0.08220073335173132,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,5,348,0.07686801080168895,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,6,348,0.11101569058122929,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,7,348,0.024974632290529326,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_usd,8,348,0.0014246511791001471,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,0,348,0.190145725293223,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,1,348,0.1087480826025522,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,2,348,0.0025196386284127162,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,3,348,0.007681532275273963,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,4,348,-0.061840847893094145,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,5,348,0.031446158327700285,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,6,348,0.10757938035577191,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,7,348,0.03155536412998118,2025-12-29
+Oil Bulletin,week,DE,diesel,core,d_fx,8,348,0.0019371002653928784,2025-12-29
+Oil Bulletin,week,DE,diesel,extended,d_eur,0,394,0.5608881726519384,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,1,394,0.09539967145602896,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,2,394,0.08213352066906285,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,3,394,0.05876906821817898,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,4,394,0.017164974009010316,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,5,394,0.020962438468231252,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,6,394,0.0744453041398338,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,7,394,0.03379697195990062,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_eur,8,394,0.012497759724842948,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,0,394,0.5394842689868339,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,1,394,0.08342972357120469,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,2,394,0.07792769407092233,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,3,394,0.05830872772680453,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,4,394,0.02297227161894441,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,5,394,0.02950211577348155,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,6,394,0.06497629714973693,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,7,394,0.03169973017166298,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_usd,8,394,0.007288933364081607,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,0,394,0.18938857693526945,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,1,394,0.09425871574998734,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,2,394,0.036149277067608246,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,3,394,0.009796365354886262,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,4,394,-0.039120715553187545,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,5,394,-0.06134576677893118,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,6,394,0.07523735158250891,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,7,394,0.018007009449229117,2026-11-16
+Oil Bulletin,week,DE,diesel,extended,d_fx,8,394,0.040213656416765046,2026-11-16
+Oil Bulletin,week,DE,petrol,core,d_eur,0,348,0.6020866533367037,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,1,348,0.22183817294189875,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,2,348,0.13070671676091652,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,3,348,0.12877866779575184,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,4,348,0.10411746388103357,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,5,348,0.12228126864594861,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,6,348,0.13021546404390635,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,7,348,0.027222575454434905,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_eur,8,348,-0.0349477061097185,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,0,348,0.5796228599863589,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,1,348,0.21865114402724278,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,2,348,0.13178660189845504,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,3,348,0.12148960496642762,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,4,348,0.11782290547651651,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,5,348,0.12438268268376551,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,6,348,0.11405449673298786,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,7,348,0.029062805623075647,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_usd,8,348,-0.025370402343739648,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,0,348,0.16734832913294367,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,1,348,0.02805461366358484,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,2,348,-0.003026434187072883,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,3,348,0.06299154622080534,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,4,348,-0.08119487056595358,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,5,348,-0.01521044535752362,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,6,348,0.11665591827937666,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,7,348,-0.011721539891899576,2025-12-29
+Oil Bulletin,week,DE,petrol,core,d_fx,8,348,-0.06934920048695754,2025-12-29
+Oil Bulletin,week,DE,petrol,extended,d_eur,0,394,0.6139015504556926,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,1,394,0.1509610961788725,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,2,394,0.10348987609964545,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,3,394,0.12356955710944205,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,4,394,0.06557477189344196,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,5,394,0.07314530026579524,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,6,394,0.13479864649457052,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,7,394,0.03330896569462049,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_eur,8,394,-0.025615618735362104,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,0,394,0.5921378158183381,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,1,394,0.15125622058856744,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,2,394,0.10480408122918548,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,3,394,0.11892578193784645,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,4,394,0.07708413753595462,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,5,394,0.08417274839657853,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,6,394,0.12367913119595036,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,7,394,0.03449970590000404,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_usd,8,394,-0.02348191717178554,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,0,394,0.1946733942493141,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,1,394,0.0062882595212291085,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,2,394,-0.002951780041173967,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,3,394,0.04843847368206258,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,4,394,-0.07470525603501016,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,5,394,-0.07819250149788302,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,6,394,0.08971892051939905,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,7,394,-0.006889518440613315,2026-11-16
+Oil Bulletin,week,DE,petrol,extended,d_fx,8,394,-0.017352577984409766,2026-11-16
+Oil Bulletin,week,ES,diesel,core,d_eur,0,348,0.4854178303026202,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,1,348,0.5183038116755513,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,2,348,0.2646145558920967,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,3,348,0.1718729253358249,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,4,348,0.08358238688029344,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,5,348,0.11672218303545327,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,6,348,0.13928056380421547,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,7,348,0.08312251247263926,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_eur,8,348,0.03730327508904965,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,0,348,0.4615979899979598,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,1,348,0.4931326112759187,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,2,348,0.25384028533137254,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,3,348,0.1640994485188952,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,4,348,0.0882297928705903,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,5,348,0.1199395133360263,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,6,348,0.12859804115832305,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,7,348,0.07503000077857853,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_usd,8,348,0.03085662034812576,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,0,348,0.1760217748480738,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,1,348,0.1884285930239214,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,2,348,0.08374631536473438,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,3,348,0.0694896381320902,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,4,348,-0.023603305158795974,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,5,348,-0.021496424549643085,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,6,348,0.07731513066804538,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,7,348,0.058938944841368926,2025-12-29
+Oil Bulletin,week,ES,diesel,core,d_fx,8,348,0.0478359866981339,2025-12-29
+Oil Bulletin,week,ES,diesel,extended,d_eur,0,394,0.5370055935327457,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,1,394,0.5187639691170561,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,2,394,0.23044667559954596,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,3,394,0.14571887770315084,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,4,394,0.04935742216000622,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,5,394,0.047663655948435135,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,6,394,0.07950990439072206,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,7,394,0.06273817193716438,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_eur,8,394,0.030666505715247136,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,0,394,0.5178897848310338,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,1,394,0.49821683308004133,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,2,394,0.2210482214600719,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,3,394,0.13885180892128504,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,4,394,0.04886381517171308,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,5,394,0.05430150984950874,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,6,394,0.07903615720948237,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,7,394,0.059884812670482616,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_usd,8,394,0.025300677169382422,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,0,394,0.17119763556422607,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,1,394,0.185282658505576,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,2,394,0.08362466987183194,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,3,394,0.06754474092196719,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,4,394,0.008795020661263132,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,5,394,-0.04664622697368343,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,6,394,0.006076516852004834,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,7,394,0.024528543152943515,2026-11-16
+Oil Bulletin,week,ES,diesel,extended,d_fx,8,394,0.0428028122223142,2026-11-16
+Oil Bulletin,week,ES,petrol,core,d_eur,0,348,0.49672031920484516,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,1,348,0.5388586879729204,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,2,348,0.28013191714588526,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,3,348,0.18605391664922546,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,4,348,0.09981510646371045,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,5,348,0.12581957635012875,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,6,348,0.11689284083652059,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,7,348,0.07224449774109996,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_eur,8,348,0.06383330905679563,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,0,348,0.4875014531649847,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,1,348,0.5238377650776505,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,2,348,0.2703125819813849,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,3,348,0.17936242190267312,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,4,348,0.10311143909364721,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,5,348,0.13351765851684694,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,6,348,0.11233384929237798,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,7,348,0.07282695571746967,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_usd,8,348,0.05842350009343173,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,0,348,0.07370506841396797,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,1,348,0.1192674956383987,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,2,348,0.07758036713178086,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,3,348,0.06336073482136062,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,4,348,-0.013539891885268537,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,5,348,-0.05241225967530656,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,6,348,0.03287141575803298,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,7,348,-0.00323341765795156,2025-12-29
+Oil Bulletin,week,ES,petrol,core,d_fx,8,348,0.04145738817910023,2025-12-29
+Oil Bulletin,week,ES,petrol,extended,d_eur,0,394,0.5584638126974213,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,1,394,0.5443425288764391,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,2,394,0.25679453305526256,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,3,394,0.15350683702665827,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,4,394,0.06122931752684792,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,5,394,0.05847147888463681,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,6,394,0.08273652966756155,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,7,394,0.08434185280650423,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_eur,8,394,0.06281952777193506,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,0,394,0.5486101345341875,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,1,394,0.5308510906230002,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,2,394,0.2481354468484677,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,3,394,0.14964077627602704,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,4,394,0.06362161359577018,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,5,394,0.07212698876659872,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,6,394,0.08663557085468612,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,7,394,0.08896804301517547,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_usd,8,394,0.058892041184314105,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,0,394,0.10254339129929178,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,1,394,0.1343529719001126,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,2,394,0.07955207413724019,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,3,394,0.0458150209769184,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,4,394,-0.010273012221620777,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,5,394,-0.09769131562781613,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,6,394,-0.027464044840185317,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,7,394,-0.03140258125903813,2026-11-16
+Oil Bulletin,week,ES,petrol,extended,d_fx,8,394,0.033945815136209284,2026-11-16
+Oil Bulletin,week,FR,diesel,core,d_eur,0,348,0.4644427971586459,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,1,348,0.3214981129027551,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,2,348,0.14681420888732494,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,3,348,0.0697184018491971,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,4,348,-0.019533417350245847,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,5,348,0.05468270320748513,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,6,348,0.10914421689191593,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,7,348,0.036165831452930106,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_eur,8,348,0.016144188229524944,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,0,348,0.4463724096227211,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,1,348,0.3117067455006481,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,2,348,0.1436136647166648,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,3,348,0.07563315908189551,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,4,348,-0.007847662689626845,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,5,348,0.05576884620478612,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,6,348,0.1003438611884831,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,7,348,0.03684186681418036,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_usd,8,348,0.012800186623730862,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,0,348,0.13372920702681204,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,1,348,0.07739256084626475,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,2,348,0.027529658917886973,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,3,348,-0.03662336698157628,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,4,348,-0.07602749178718825,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,5,348,-0.006732903691491106,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,6,348,0.06353343481161673,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,7,348,-0.004004606741392864,2025-12-29
+Oil Bulletin,week,FR,diesel,core,d_fx,8,348,0.024146464042521205,2025-12-29
+Oil Bulletin,week,FR,diesel,extended,d_eur,0,394,0.529377853734316,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,1,394,0.3378263828875669,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,2,394,0.13400411538574597,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,3,394,0.06823409165852998,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,4,394,-0.04127007276521734,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,5,394,0.017738340898636337,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,6,394,0.07998989286017517,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,7,394,0.014565162167238596,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_eur,8,394,-0.0027468291405734874,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,0,394,0.5134391239656589,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,1,394,0.33095620086847277,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,2,394,0.12956574296559908,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,3,394,0.07094986822515685,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,4,394,-0.0341394511155848,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,5,394,0.02468389026833327,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,6,394,0.07761506225575387,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,7,394,0.015908047938992764,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_usd,8,394,-0.006294260289607179,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,0,394,0.14564579406097106,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,1,394,0.072632071541188,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,2,394,0.04121058358182687,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,3,394,-0.013606383686403137,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,4,394,-0.05347640183102983,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,5,394,-0.049486401469416935,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,6,394,0.020592364008629613,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,7,394,-0.009170720496249403,2026-11-16
+Oil Bulletin,week,FR,diesel,extended,d_fx,8,394,0.02646817955125654,2026-11-16
+Oil Bulletin,week,FR,petrol,core,d_eur,0,348,0.44819345759750623,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,1,348,0.3861307882622506,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,2,348,0.20360482334767824,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,3,348,0.08959399330483789,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,4,348,-0.02015945385209675,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,5,348,0.053537820614139385,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,6,348,0.05744454361322574,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,7,348,0.010532094100106684,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_eur,8,348,-0.009688653121617551,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,0,348,0.4374267293893935,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,1,348,0.3852461351533862,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,2,348,0.201069838989888,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,3,348,0.09190507129617634,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,4,348,-0.01156518412571172,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,5,348,0.05996782430906732,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,6,348,0.058485656814012674,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,7,348,0.014328187076662075,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_usd,8,348,-0.00635963120233996,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,0,348,0.08287980619743465,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,1,348,0.01797354439205208,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,2,348,0.024543786009729028,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,3,348,-0.009187201218477001,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,4,348,-0.055841730173682824,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,5,348,-0.04308888101478298,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,6,348,-0.007675498749727414,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,7,348,-0.027490297664372332,2025-12-29
+Oil Bulletin,week,FR,petrol,core,d_fx,8,348,-0.024291879351186194,2025-12-29
+Oil Bulletin,week,FR,petrol,extended,d_eur,0,394,0.4872159311091139,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,1,394,0.39742187063164985,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,2,394,0.1788010076769213,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,3,394,0.0732965952932278,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,4,394,-0.015234479965494041,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,5,394,0.030501606705046484,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,6,394,0.05861953356068643,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,7,394,0.03172874060275479,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_eur,8,394,-0.0014230202169721075,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,0,394,0.4775154446583215,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,1,394,0.3969348775457366,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,2,394,0.17805125791854592,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,3,394,0.07502100927954242,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,4,394,-0.00709412696726477,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,5,394,0.04117102898704192,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,6,394,0.06341693442336387,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,7,394,0.03557251563190011,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_usd,8,394,0.0002779815109266562,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,0,394,0.09722415837372357,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,1,394,0.028620501391453643,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,2,394,0.01642549408097453,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,3,394,-0.005633610129433325,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,4,394,-0.05777960765296319,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,5,394,-0.0762184601278879,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,6,394,-0.03519900718371088,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,7,394,-0.028112405452585667,2026-11-16
+Oil Bulletin,week,FR,petrol,extended,d_fx,8,394,-0.013103046078349181,2026-11-16
+Oil Bulletin,week,IT,diesel,core,d_eur,0,348,0.38183550407321565,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,1,348,0.41812015604811825,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,2,348,0.2542877282642705,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,3,348,0.1622509542310602,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,4,348,0.05897914137832444,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,5,348,0.10351776766434838,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,6,348,0.11810838317470437,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,7,348,0.1005906690979305,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_eur,8,348,0.08480815748795871,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,0,348,0.35877625695393195,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,1,348,0.38939126969761684,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,2,348,0.244942529340418,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,3,348,0.155100125798493,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,4,348,0.061913710500068025,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,5,348,0.10911329434576819,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,6,348,0.10769930471076271,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,7,348,0.08767154466737036,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_usd,8,348,0.0835790188087323,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,0,348,0.16929783451162964,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,1,348,0.2095820182607247,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,2,348,0.07326359433699892,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,3,348,0.06417722544824775,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,4,348,-0.014350772954139631,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,5,348,-0.03746309722555118,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,6,348,0.07581956362650893,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,7,348,0.0938429501050158,2025-12-29
+Oil Bulletin,week,IT,diesel,core,d_fx,8,348,0.01139033736651269,2025-12-29
+Oil Bulletin,week,IT,diesel,extended,d_eur,0,394,0.4171482386943866,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,1,394,0.43556155808249536,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,2,394,0.26592522889418385,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,3,394,0.07903195196019909,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,4,394,0.029437588367696263,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,5,394,0.04719126661064198,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,6,394,0.06204091969421707,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,7,394,0.046415322955752,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_eur,8,394,0.07241422316535595,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,0,394,0.40134702356251767,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,1,394,0.4166311120142786,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,2,394,0.2573072187417799,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,3,394,0.07300504788224084,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,4,394,0.026387931491980075,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,5,394,0.05252114938546368,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,6,394,0.05686460181550709,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,7,394,0.041760060876701866,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_usd,8,394,0.0681197936184606,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,0,394,0.14115304281886812,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,1,394,0.1678440110272787,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,2,394,0.07972424625793371,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,3,394,0.05398268848767763,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,4,394,0.024642652407929976,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,5,394,-0.03672098872510371,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,6,394,0.04212371209129502,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,7,394,0.03699631787991168,2026-11-16
+Oil Bulletin,week,IT,diesel,extended,d_fx,8,394,0.03772383341608755,2026-11-16
+Oil Bulletin,week,IT,petrol,core,d_eur,0,348,0.4402361427001641,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,1,348,0.41245528341365884,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,2,348,0.2752434726253705,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,3,348,0.18926584577855213,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,4,348,0.07831144916454924,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,5,348,0.1039473043802756,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,6,348,0.12779012872312376,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,7,348,0.10139783133675559,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_eur,8,348,0.0853707238114855,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,0,348,0.4207636619709337,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,1,348,0.3908252635615516,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,2,348,0.2743345605029709,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,3,348,0.18386133895459808,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,4,348,0.08422996465864707,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,5,348,0.11091610347400466,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,6,348,0.11990465457742541,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,7,348,0.0913145498638016,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_usd,8,348,0.08703310023320864,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,0,348,0.14522861503922643,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,1,348,0.16064822098525308,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,2,348,0.015868468052372995,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,3,348,0.05394995136057353,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,4,348,-0.03230142499800428,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,5,348,-0.046666987429033545,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,6,348,0.057130900113871994,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,7,348,0.07383203784713303,2025-12-29
+Oil Bulletin,week,IT,petrol,core,d_fx,8,348,-0.009489029098984398,2025-12-29
+Oil Bulletin,week,IT,petrol,extended,d_eur,0,394,0.40438103099739153,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,1,394,0.4345524923956412,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,2,394,0.260384837231345,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,3,394,0.07899215357962973,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,4,394,0.009204404752748111,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,5,394,0.08541044327151981,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,6,394,0.03873968948396356,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,7,394,0.08382703567326798,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_eur,8,394,0.07810707890521343,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,0,394,0.39236328379435176,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,1,394,0.4218146435068015,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,2,394,0.2555952001931803,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,3,394,0.07598780508645918,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,4,394,0.013851520709477923,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,5,394,0.09390727565556373,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,6,394,0.036078683105744205,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,7,394,0.08381449981015905,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_usd,8,394,0.0773685019887407,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,0,394,0.11212311011183954,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,1,394,0.12172724695598143,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,2,394,0.050971589201430106,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,3,394,0.03169856308075373,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,4,394,-0.031871367072062194,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,5,394,-0.05818181453119804,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,6,394,0.020349494167855458,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,7,394,0.004546288468700119,2026-11-16
+Oil Bulletin,week,IT,petrol,extended,d_fx,8,394,0.010652805037439778,2026-11-16

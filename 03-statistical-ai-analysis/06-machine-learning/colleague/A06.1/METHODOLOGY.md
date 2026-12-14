@@ -1,10 +1,8 @@
-# A06.1 — Method
-
-- **Question:** Benchmark domanda/EV.
-- **Data:** A04/A05.
-- **Method:** Benchmark domanda e EV: baseline naive/lineare, ridge e alberi; split per date condivise, tuning solo su training/validation, test finale.
-- **QA / limits:** Nessun leakage; feature disponibili al cutoff se previsione; confronto a parità di target/sample; campioni piccoli.
-- **Phase 2:** ST040 (protocollo). [Synthesis](../../../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** metrics.csv; predictions.csv; split_manifest.json. Figures: Actual-vs-estimated, errori e confronto modelli.
-
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+# A06.1 methodology
+Interpretive out-of-sample comparison with observed lags (one-step protocol); not forecasting (Phase 4).
+- Targets (independent): (1) m/m change of the BEV share of new registrations in pp, panel ITA/DEU/FRA/ESP, one row per country-month; (2) and (3) m/m log change of Italian consumption (%, x100) for petrol and diesel separately. Predicting the change makes the naive baseline "no change" (equal to the last known level) and removes the trivial persistence of levels. Metrics are in target units (pp or %); level errors are the same as share-level errors because the previous level is observed.
+- Features (see `feature_groups.csv`), all dated t-1 or earlier except deterministic calendar terms and the statutory incentive amount (known by law in advance). BEV: A = own lags (dy 1,2,3,12, previous share level), month sin/cos, country dummies; B = household electricity price of the last complete semester (as-of); C = EAFO public points / DC share at the previous quarter end (missing before 2020 and for France before 2021Q2); D = EU Oil Bulletin fuel price level and log change, lag 1, all four countries (with tax, monthly mean of weekly; replaces the earlier Italy-only MASE version); E = Italian statutory Ecobonus base amount step function and months since the last event (NaN elsewhere). Demand: A = own lags and calendar; B = retail price change lags 1-2; C = excise change lags 1-2; D = 2020 pandemic flag. No outcome-contemporaneous variable and no component of the target (BEV/All counts) among the features.
+- Splits (time-ordered): expanding validation folds (val 2022 trained on <=2021; val 2023 trained on <=2022), whole months in one fold (all countries of a month together); selection by mean validation MAE; final fit on <=2023-12 (only train rows, preprocessing fitted on train only: median imputation with missing indicators and standardisation for Ridge); frozen test Jan 2024-Dec 2025 scored once. Training rows start at the first available month (2019-02) with missing lags imputed.
+- Models: baselines (zero change; seasonal naive = change 12 months earlier), Ridge (alpha in {0.1,1,10,100,1000}), HistGradientBoosting (6 configs, depth 2-4, leaf 10-20). 11 configurations per dataset, seed 42. No deep learning.
+- Metrics: MAE, RMSE, R2 and skill = 1 - MAE/MAE_naive; train MAE reported for the train/test gap. 2026 is a separate evaluation of the same frozen models (`extensions/2026`), never used for selection.
+- SHAP and other interpretation: see A06.2.

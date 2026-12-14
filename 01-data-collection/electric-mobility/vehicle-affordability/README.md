@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Electric Mobility](../README.md)
 
-**S09 · Analysis Ready for defined native annual and chart scopes (2026-11-30).** [Certification](CERTIFICATION.md). [Candidate manifest](processed/sql_candidate_manifest.json) · [Discrepancies](DISCREPANCIES.md) · [Acquisition checkpoint](processed/acquisition_checkpoint.json).
+**S09 · Analysis Ready for defined native annual and chart scopes.** [Certification](CERTIFICATION.md). [Candidate manifest](processed/sql_candidate_manifest.json) · [Discrepancies](DISCREPANCIES.md) · [Acquisition checkpoint](processed/acquisition_checkpoint.json).
 
 ## Sources and scope
 
@@ -39,7 +39,7 @@ Verified views: `wds.v_iea_affordability_annual` (26,007 canonical entries, XLSX
 
 [Acquisition](acquire_iea_affordability.py) · [Native chart profile](profile_iea_affordability_charts.py) · [GitHub archive manifest](processed/github_archive_manifest.json). Original companion archive and shared IEA originals are already recoverable from GitHub. Handoff uses frozen Git paths, pinned prior parser and PyMuPDF 1.26.7; SQL Server 2022 test is disposable. Scripts, DDL, five full exports, proof and handoff are retained in the dataset/canonical schema locations. Private repository only; no blanket redistribution permission inferred.
 
-**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 previously pinned additional entries verified on 2026-11-30. The [S06/S09 artifact extension](processed/s06_artifact_manifest.json) pins 15 additional files (including the contract and attributes). These are separate from the previously closed 58-entry archive checkpoint; independent reviewer recomputed 13 blob identities locally. Owner loaded the frozen inputs from GitHub; fresh retrieval of the new commit remains part of final category audit.
+**Archive and replay preservation:** [GitHub-first storage contract](../ARCHIVE.md) · [Fresh retrieval evidence](../archive_retrieval_evidence.json). 2/2 previously pinned additional entries verified. The [S06/S09 artifact extension](processed/s06_artifact_manifest.json) pins 15 additional files (including the contract and attributes). These are separate from the previously closed 58-entry archive checkpoint; independent reviewer recomputed 13 blob identities locally. Owner loaded the frozen inputs from GitHub; fresh retrieval of the new commit remains part of final category audit.
 
 ### Reproduce from the repository
 
@@ -47,10 +47,6 @@ From a clean checkout of a certified commit, install [requirements](requirements
 
 Global EV Trends supplementary 065 joint SQL regression confirms all existing affordability annual/chart views unchanged. Eight cross-category chart references retained separately; review during affordability recovery without double counting. [Trends certificate](../global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md).
 
-**Post-S09 P01–P04 staged:** [review](gap-recovery/POST_S09_REVIEW_20261202.md). Targeted 2020 and focus-country gaps, TCO/payback, model and operating-cost evidence, official 2026 corrigenda; existing 043/045/065 unchanged.
-
-**Current post-S09 P05 candidate:** [cumulative review](gap-recovery/CUMULATIVE_CANDIDATE_20261202.md), 985 new source-native positions, 20 snapshots, 624 shared 065 references. Four focus-country TCO pairs, selected 2020/2021 report claims, 2026 corrigendum evidence. No MSRP imputation; real SQL and P07 pending.
-
 **Current post-S09 status: P07 closed (selected scope).** [Certificate](gap-recovery/CERTIFICATION_POST_S09.md). 985 additive positions, 51,125 physically stored affordability positions, 624 shared references, 20 new snapshots, 066 certified. Earlier candidate statuses historical.
 
-**Persistent integration (2026-12-05):** B03E1 PASS, baseline and 066 supplement replayed exactly; 624 shared 065 references preserved without copies. [Evidence review](../../database/b03e1_review_20261205.json). Final B04–B06 remain open.
+**Persistent integration:** B03E1 PASS, baseline and 066 supplement replayed exactly; 624 shared 065 references preserved without copies. [Evidence review](../../database/b03e1_review_20261205.json).

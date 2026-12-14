@@ -1,0 +1,134 @@
+{
+  "commit": "046e2f2f79f07509babf942a25c410f25c04d49c",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s03_archive_sha256": "90bd04117e653da7188ac42d3996616ea01f0680554770749941d8eebaa4fd7e",
+  "colleague_commit": "58349f6aa37977519fee731491403b79ce1ad09d",
+  "colleague_panel_sha256": {
+    "demand_it_monthly": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528",
+    "mobility_country_monthly": "486301fe46e8e9e6ee53ff4a2a5cd3d56ec8ab338e07ee936d938ff92c0f58d3",
+    "demand_it_monthly_2026": "d3a4ffb9c579b06e4412e75d5a7263acfd31ddb3074273aaa6de08eff862b7a9",
+    "mobility_country_monthly_2026": "0ccbb0b4a5009c51d11f2adcd3b3be6c243e05ad4b7029af137b5e7f053a3a0a"
+  },
+  "seed": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyodbc": "5.5.0"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A08.3",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A08_3_crude_russia.png",
+      "bytes": 167814,
+      "sha256": "f7cabfd91462d8d2be9240f252772d3fb094bed996bb71bd672d73323a828074"
+    },
+    {
+      "path": "figures/A08_3_crude_russia.svg",
+      "bytes": 36101,
+      "sha256": "779c3946807875c6ec3b90a0bc5e6132202181477270ad398a7d4f44b19e345e"
+    },
+    {
+      "path": "figures/A08_3_crude_total.png",
+      "bytes": 236582,
+      "sha256": "0fdfe38e2367291c01d927415890bd4f39fe0b50d1e8848d3cc42dba7c97655f"
+    },
+    {
+      "path": "figures/A08_3_crude_total.svg",
+      "bytes": 34845,
+      "sha256": "bf534b30b40df850b53cfbb94b3b76501535a03ab037a964bb9350da6cd636f0"
+    },
+    {
+      "path": "figures/A08_3_emergency_stock.png",
+      "bytes": 142109,
+      "sha256": "f114fcec902d4fbc88ba547faec88f64e4d5b5fd5115d09c5c52eac90c44405a"
+    },
+    {
+      "path": "figures/A08_3_emergency_stock.svg",
+      "bytes": 37754,
+      "sha256": "e451a012d175cb51e634fad744baa609c4072017aade641106fe7d397b2a7013"
+    },
+    {
+      "path": "figures/A08_3_russia_share_pct.png",
+      "bytes": 156707,
+      "sha256": "405530e65f84d291fe56c163cabe759ffffd7eb3cda7cdc812a85a9ff42740ec"
+    },
+    {
+      "path": "figures/A08_3_russia_share_pct.svg",
+      "bytes": 33345,
+      "sha256": "a5faac969ac43fcbeff69b7836d505ad773a0c3c6d86a42d18429e9d02710578"
+    },
+    {
+      "path": "outputs/chart_data/A08_3_crude_russia.csv",
+      "bytes": 11593,
+      "sha256": "51c56591209c5289725b7c02e0f293ca230d4fcec6d873b6c29ab7c5b8ea6273"
+    },
+    {
+      "path": "outputs/chart_data/A08_3_crude_total.csv",
+      "bytes": 11593,
+      "sha256": "51c56591209c5289725b7c02e0f293ca230d4fcec6d873b6c29ab7c5b8ea6273"
+    },
+    {
+      "path": "outputs/chart_data/A08_3_emergency_stock.csv",
+      "bytes": 11593,
+      "sha256": "51c56591209c5289725b7c02e0f293ca230d4fcec6d873b6c29ab7c5b8ea6273"
+    },
+    {
+      "path": "outputs/chart_data/A08_3_russia_share_pct.csv",
+      "bytes": 10745,
+      "sha256": "e0833f25c81bc1c310b05960c5179f3d634cc1e96f0d5de352d6de831e134d00"
+    },
+    {
+      "path": "outputs/coefficients.csv",
+      "bytes": 12772,
+      "sha256": "5424eaee8a5ce5801b7b6957801243179ec502fedfb6869fd369b6d0fecef092"
+    },
+    {
+      "path": "outputs/diagnostics.csv",
+      "bytes": 2062,
+      "sha256": "2edd3febb2b715edb32d2fc69981cbdd4468eaa1b7787bda576212cc59a0422e"
+    },
+    {
+      "path": "outputs/oil_supply_original.parquet",
+      "bytes": 11654,
+      "sha256": "6f22a18a7d5a98c69915a806f7ad798aca10e334ff082039fb5cddf7a8b8033d"
+    },
+    {
+      "path": "outputs/oil_supply_original_qa.json",
+      "bytes": 588,
+      "sha256": "23cc950f29e6a53e75c7f760acfc5e547f0342adb646bb44d7de6d85e37b1604"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 244,
+      "sha256": "cf420064832bb04f2b3f07f42bcc0dddfb99c652e6c3329ced68939336218efe"
+    },
+    {
+      "path": "outputs/skipped_models.csv",
+      "bytes": 8,
+      "sha256": "36f24cf8664d184d32bf5bd5355a82d5387010837a815869327cd57e8992f571"
+    },
+    {
+      "path": "outputs/source_rows.csv",
+      "bytes": 66976,
+      "sha256": "fd9d206a167c8a4efb68b6ee943bef1299be7ee2520f5d5087513b338f9cc741"
+    },
+    {
+      "path": "outputs/supply_panel.csv",
+      "bytes": 9880,
+      "sha256": "84299bd5595b333dc1b6ee00d46cb03ccc2d91ccf9fd3ea4429297a58ada5c68"
+    },
+    {
+      "path": "queries/oil_supply_original.sql",
+      "bytes": 595,
+      "sha256": "8a0efad5a0e4fb31b02ecb48a472b4d06f20f8da0b797519a9a0caacae309d9f"
+    }
+  ]
+}

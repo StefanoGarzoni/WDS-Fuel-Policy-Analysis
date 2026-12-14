@@ -1,0 +1,41 @@
+{
+  "status": "RUN_PASS",
+  "model": "chronos2",
+  "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "logical_cpu": 20,
+    "torch": "2.8.0+cpu",
+    "model_package": "chronos-forecasting",
+    "model_package_version": "2.3.2",
+    "torch_threads": 8,
+    "device": "cpu"
+  },
+  "additional_dependencies": {},
+  "source_p4_sha256": "a71f76fea0bf5d15f2f374fe98cf7af37c7e4d0e23994c1029e801143eaf4463",
+  "source_p3_sha256": "8e87c70ad1dc094126d6a4fedd1920b4857d5ff52406269855caa94ba050779c",
+  "window": {
+    "month": 30,
+    "week": 156
+  },
+  "availability_reference_lags": {
+    "market_month": 1,
+    "market_week": 0,
+    "fiscal": 1,
+    "supply": 3,
+    "demand": 2,
+    "mobility": 2
+  },
+  "expected_rows": 3906,
+  "prediction_rows": 3906,
+  "successful_calls": 705,
+  "failed_calls": 0,
+  "load_seconds": 6.832393000000593,
+  "inference_seconds": 35.27431849997083,
+  "rss_max_sampled_bytes": 850071552,
+  "neural_weights_updated": false,
+  "future_actual_covariates_used": false,
+  "xreg_future_assumption": null,
+  "point_in_time_certified": false
+}

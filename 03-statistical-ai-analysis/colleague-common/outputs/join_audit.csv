@@ -1,0 +1,12 @@
+panel,join,left_rows,right_rows,out_rows,validate
+demand_it_monthly,demand x mase,168,168,168,one_to_one
+demand_it_monthly,panel x mimit,168,168,168,one_to_one
+mobility_country_monthly,ember x ember_view (check),336,336,336,one_to_one
+mobility_country_monthly,ember x mase prices (ITA),336,84,336,one_to_one
+mobility_country_quarterly,flows x ITA fuel prices,112,28,112,one_to_one
+mobility_country_quarterly,flows x EAFO stock,112,96,112,one_to_one
+mobility_country_quarterly,flows x electricity (semester),112,56,112,many_to_one
+mobility_country_monthly,panel x oil_bulletin (month),336,380,336,one_to_one
+mobility_country_monthly_2026,panel x oil_bulletin (month),40,380,40,one_to_one
+mobility_country_quarterly,panel x oil_bulletin (quarter),112,128,112,one_to_one
+mobility_country_quarterly_2026,panel x oil_bulletin (quarter),12,128,12,one_to_one

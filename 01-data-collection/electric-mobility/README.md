@@ -2,8 +2,6 @@
 
 Vehicle adoption and charging infrastructure, including the relative cost of driving electrically.
 
-**Status (2026-12-03): 10/10 S09 and 10/10 post-S09 P01–P07 dispositions for selected scopes. Final integrated audit and backup/restore remain pending.**
-
 **Place in the hierarchy:** [Project](../../README.md) → [Data Collection](../README.md) → **Electric Mobility** → individual datasets.
 
 ## Dataset directories
@@ -43,94 +41,4 @@ EV registrations, fleet stocks, charging points and capacity, electricity tariff
 
 [Collection workflow and SQL-compatible data contract](../README.md).
 
-## Residual acquisition and extraction recovery (in progress)
-
-All ten datasets now have S09 for defined source scopes. Begin systematic gap recovery before category closure. S09 remains scoped to each certified version, not a completeness claim.
-
-| Priority | Scope |
-| --- | --- |
-| High | EAFO: 25 declared CSV URLs with repeated 404; check official chart endpoints. UNRAE: 21 unresolved legacy hints, nine missing months, 12 unused PDFs and additional unselected tables. Motus-E: post-S09 selected scope closed; territorial and public-source limitations documented. MIMIT charging: post-S09 selected recovery closed; repeated vintages and access limits documented. |
-| Medium | Eurostat household prices: historic annex equivalence; ACI: six missing PRA years and excluded stock material; Eurostat charging: missing national observations and separate regional statistics. |
-| Additional | IEA Trends: older editions beyond 2016/2020, separate 2026 monthly products and source-native report chart data where pertinent. IEA Affordability: 2020 gap, Italy/France after 2022, Spain absent, PDF-only statistics (136 candidate pages), mixed chart units/axes and unknown geography. Ember: verify remaining provider-specific gaps. |
-
-[Recovery overview](gap-recovery/README.md) · [Central discrepancy register](gap-recovery/DISCREPANCIES.md) · [Evidence protocol](gap-recovery/RECOVERY_PROTOCOL.md). Retain separate immutable editions, distinguish unavailable vs unextracted vs failed acquisition, and recertify only additional verified scopes. See each certificate and discrepancy register.
-
-[Governance and reproducibility audit checkpoint](GOVERNANCE_AUDIT.md) — intermediate documentation, durable archive locations, schema reuse, replay code and ER consistency must be checked before category closure.
-
-## Preservation checkpoint
-
-[GitHub-first storage contract](ARCHIVE.md) · [Pinned inventory](archive_inventory.json). **Archive retrieval PASS (2026-11-30):** fresh clone and Release downloads verified 145 historical Git files, 58/58 additional entries and seven ACI historical delivery packages. [Evidence](archive_retrieval_evidence.json) · [Review](archive_retrieval_review.json). Affordability S09 now adds five exact exports, code and handoff with [new artifact manifest](vehicle-affordability/processed/s06_artifact_manifest.json). Full category replay, gap recovery, final documentation audit and integrated database build/restore remain mandatory.
-
-**UNRAE R8 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R8.md); 255 comparative cells in canonical 047, 60,566 combined / 211 snapshots. 035/036 unchanged; real SQL PASS. Residual quantitative panels and historical gaps remain open.
-
-**UNRAE R9 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R9.md), 484 additional press positions and four newly contributing archived PDFs; 61,050 combined / 215 snapshots. 43 cross-vintage differences preserved; 035/036/047 unchanged. Eight unused PDFs remain.
-
-**UNRAE R10 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R10.md), 278 printed chart-label positions and seven newly contributing archived Book identities, 61,328 cells / 222 snapshots. Manual transcription and identical variants flagged; repeatable source-image identity and SQL verification, not independent pixel interpretation. One unused finance PDF remains.
-
-**UNRAE R11 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R11.md). 26 selected credit/market press positions, 61,354 combined / 223 snapshots. All 223 previously archived identities contribute; not exhaustive content coverage. Full linked report acquisition rejected by optional identity gate; excluded from R11.
-
-**UNRAE R12 additive S09:** [R12 certificate](italy-registrations/gap-recovery/CERTIFICATION_R12.md); 334 printed positions across all 18 selected quantitative textless panels, 61,688 / 223. Two reused snapshots, no new DDL. Identical variants and manual transcription flagged. Full report downloaded by owner into separate quarantine; independent byte review pending.
-
-**UNRAE R13 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R13.md). 289 credit chart positions, 61,977 / 224; private source Release and real SQL verified. September 2026 report verified in quarantine; four older editions require corrected URL retrieval.
-
-**UNRAE R14 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R14.md). 668 positions, 62,645 / 229; all six Credit & Mobility originals archived and contributing, real SQL verified. Further chart extraction and historical gaps remain open.
-
-**UNRAE R15 additive S09:** [certificate](italy-registrations/gap-recovery/CERTIFICATION_R15.md). 985 positions, 63,630 / 229; all February chart pages represented by selected values. Real SQL verified. Other edition contents and historical gaps remain open.
-
-**UNRAE R16 additive S09:** [credit demographics and monthly series](italy-registrations/gap-recovery/R16_CREDIT_DEMOGRAPHICS_MONTHLY_20261201.md), 794 positions, 44 pages, no new snapshots; 64,424 / 229. One preserved source discrepancy; real SQL and original replay PASS. [Certificate](italy-registrations/gap-recovery/CERTIFICATION_R16.md). 72 residual pages at R16 freeze; R17A separate candidate.
-
-**Motus-E post-S09 recovery:** [audit and consolidated acquisition plan](motus-e-charging/gap-recovery/POST_S09_REVIEW_20261201.md). National quarter coverage 25/25; targeted territorial, power and activation gaps. Initial checkpoint; subsequent additive certificate below.
-
-**Motus-E post-S09 P05:** [candidate](motus-e-charging/gap-recovery/POST_S09_CANDIDATE_20261201.md), 192 additions and three new originals; frozen candidate now certified below.
-
-**Motus-E post-S09 closed:** [additive certificate](motus-e-charging/gap-recovery/CERTIFICATION_POST_S09.md). 192 added positions; 1,849 / 329, real SQL and independent replay PASS. No DDL. Move to MIMIT charging; source limitations retained.
-
-**MIMIT charging post-S09:** [P01–P05 review](public-charging-costs/gap-recovery/POST_S09_REVIEW_20261201.md). Full target-month coverage; bounded source refresh and conditional final SQL pending. No new data/schema changes.
-
-**MIMIT P05 October candidate:** [review](public-charging-costs/gap-recovery/OCTOBER_CANDIDATE_20261201.md). 45 additional positions, 15th report, 24 months across 32 main series; final SQL pending. No new DDL.
-
-**MIMIT P07 closed (selected scope):** [additive certificate](public-charging-costs/gap-recovery/CERTIFICATION_POST_S09.md), 4,188 facts / 15 reports, 32 x 24 months. Real SQL and replay PASS; no new DDL. Next Eurostat electricity prices.
-
-**Eurostat electricity P01–P04:** [post-S09 review](electricity-prices/gap-recovery/POST_S09_REVIEW_20261202.md); complete 900/900 target EUR cells from 2019, earlier Italian gaps only. One consolidated official refresh, historical comparison and material complementary acquisition pending.
-
-**Electricity P05 candidate:** [three complementary sources](electricity-prices/gap-recovery/COMPLEMENTARY_CANDIDATE_20261202.md), 554,883 cells / 240,378 numeric; exact double replay. Historical annex disposition and one cumulative SQL pending; baseline S09 unchanged.
-
-**Electricity final P05 candidate:** [review](electricity-prices/gap-recovery/FINAL_CANDIDATE_20261202.md). 688,683 new cells; 927,768 cumulative physical source positions across six snapshots; distinct historical and modern grains. Cumulative SQL and publication pending.
-
-**Electricity P07 closed:** [additive certificate](electricity-prices/gap-recovery/CERTIFICATION_POST_S09.md), 927,768 source cells, six snapshots; 056/057 verified. Next ACI fleet. Historical overlap and source limits retained.
-
-**ACI P01–P04:** [bounded review](aci-fleet/gap-recovery/POST_S09_REVIEW_20261202.md). Existing stock coverage 30,485 typed positions; six earlier gaps retained, targeted annual/monthly turnover sources for policy analysis. One owner acquisition and stock audit pending.
-
-**ACI P05 candidate:** [turnover](aci-fleet/gap-recovery/TURNOVER_FINAL_CANDIDATE_20261202.md), 87,110 provisional typed counts / 278,493 native positions, 409 selected sheets. SQL and exact final reader census pending; stock S09 unchanged.
-
-**ACI P07 closed:** [certificate](aci-fleet/gap-recovery/CERTIFICATION_POST_S09.md). 93,031 typed additions, 294,195 native cells, complete Auto-Trend series; stock unchanged. Next Eurostat Charging.
-
-**Eurostat Charging P01–P04:** [review](eurostat-charging/gap-recovery/POST_S09_REVIEW_20261202.md). National baseline unchanged; targeted national refresh and regional charging/vehicle-stock acquisition in one batch.
-
-**Eurostat Charging P05:** [regional candidate](eurostat-charging/gap-recovery/REGIONAL_CANDIDATE_20261202.md), 596,808 new native positions, 322,790 numeric; national baseline unchanged. Real SQL and publication pending.
-
-**Eurostat Charging P07 closed:** [certificate](eurostat-charging/gap-recovery/CERTIFICATION_POST_S09.md), 596,808 additional cells, 601,078 combined; national unchanged. Next IEA Global EV Trends.
-
-**IEA Trends P01–P04:** [review](global-ev-trends/gap-recovery/POST_S09_REVIEW_20261202.md). Legacy editions and H1 2026 update selected; baseline audit and owner acquisition pending.
-
-IEA Trends first batch verified: [review](global-ev-trends/gap-recovery/FIRST_BATCH_REVIEW_20261202.md); 2025 workbook, 36 legacy tables and 52 charts profiled, no new SQL yet.
-
-IEA Trends cumulative P05: [review](global-ev-trends/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md). 35,051 new native positions, 176 snapshots, all selected acquisition links recovered; real SQL and P07 pending.
-
-**IEA Global EV Trends P07 closed:** [certificate](global-ev-trends/gap-recovery/CERTIFICATION_POST_S09.md). 35,051 new positions, 95,336 trend total; 065 certified. Next Vehicle Affordability.
-
-**Vehicle Affordability P01–P04:** [review](vehicle-affordability/gap-recovery/POST_S09_REVIEW_20261202.md). Consolidated recovery staged; shared Trends originals reused.
-
-**Vehicle Affordability P05 candidate:** [review](vehicle-affordability/gap-recovery/CUMULATIVE_CANDIDATE_20261202.md), 985 new native positions and 624 shared chart references, proposed 066. Real SQL pending.
-
-**IEA Vehicle Affordability P07 closed:** [certificate](vehicle-affordability/gap-recovery/CERTIFICATION_POST_S09.md), 985 new positions and 624 shared references; 066 certified. Next Ember.
-
-**Final three combined recovery:** [review](gap-recovery/FINAL_THREE_REVIEW_20261202.md). Ember, EAFO and UNRAE staged together; seven of ten post-S09 reviews closed, remaining three not yet certified.
-
-**Final three P05 candidate:** [review](gap-recovery/FINAL_THREE_CANDIDATE_20261202.md). Ember 93,625, EAFO 17,737, UNRAE 65,720 expected physical rows; one cumulative SQL and P07 pending.
-
-**Final three P07 closed:** [joint certificate](gap-recovery/CERTIFICATION_FINAL_THREE.md). 10/10 post-S09 dispositions complete; 67 canonical migrations; category-wide audit and integrated database still pending. Earlier checkpoints are historical.
-
-## Persistent integration — 2026-12-05
-
-10/10 primary mobility datasets integrated through B03E2 ([proof](../database/b03e2_review_20261205.json)); both IEA scopes and supplementary replays passed in E1, ACI frozen stock/turnover loads passed in E2. Selected S09 scope remains distinct from integrated proof; residual ACI full raw extraction and B04–B06 remain open.
+All ten dataset scopes have S09 certification and a documented post-certification review. [Additional coverage](gap-recovery/README.md) · [Database](../../02.5-database-engineering/README.md)

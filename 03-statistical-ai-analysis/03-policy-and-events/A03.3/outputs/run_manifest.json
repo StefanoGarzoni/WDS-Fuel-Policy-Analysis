@@ -1,0 +1,109 @@
+{
+  "commit": "a5a6918151eb90ebc8f8f8d1f036449c0164d933",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "s01_archive_sha256": "2231da42b4c5ed553d5f8c89c92750243542df4c1aeffe52b7655ddbef1aac59",
+  "s02b_archive_sha256": "8e7cd86c9247f655c7751ca009e968721010b3ea1d58d852910c1c7607e70d0a",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "pyarrow": "19.0.1",
+    "matplotlib": "3.10.1",
+    "statsmodels": "0.14.5",
+    "scipy": "1.15.3"
+  },
+  "scientific_review_pending": true,
+  "analysis_id": "A03.3",
+  "status": "RUN_PASS",
+  "artifacts": [
+    {
+      "path": "figures/A03_3_brent.png",
+      "bytes": 170467,
+      "sha256": "fe12dcb84dd8a940b0f4f236a4daed7ce3f0ba9e952b9b33614feddf41f2ae3a"
+    },
+    {
+      "path": "figures/A03_3_brent.svg",
+      "bytes": 33567,
+      "sha256": "28d89862bc4be382af73c0552f2139421443af6c6f6fbf99059765c4cfa44489"
+    },
+    {
+      "path": "figures/A03_3_net_price.png",
+      "bytes": 250001,
+      "sha256": "8cbca2943eb955f8678ffbb2e8b7fe8c8bc5d89663d50a4b91b2081402cb4fd2"
+    },
+    {
+      "path": "figures/A03_3_net_price.svg",
+      "bytes": 38017,
+      "sha256": "745c9c2515f580a0592ff018bb0957d83ed80d63c1ea79be5ce9eecc5d215a8b"
+    },
+    {
+      "path": "figures/A03_3_opec.png",
+      "bytes": 143913,
+      "sha256": "fdbc60bef4a80d96c1ff84e5103795da03ecf0093d3e871ebf6a016e59716486"
+    },
+    {
+      "path": "figures/A03_3_opec.svg",
+      "bytes": 41710,
+      "sha256": "4576ed73fe6de387166ccaea3d611927813b8ed6e0fbc09378e8f64b6f38375a"
+    },
+    {
+      "path": "figures/A03_3_sanctions.png",
+      "bytes": 189699,
+      "sha256": "8c05def8165fa004f1ff28afea2ea6e4dcd76cf5f647abe1589f398c1e68db6a"
+    },
+    {
+      "path": "figures/A03_3_sanctions.svg",
+      "bytes": 34039,
+      "sha256": "66e2080928350ef1f0f2a8f0f34e5a7596a40a9ed1c7fb54de0a120322473fe7"
+    },
+    {
+      "path": "outputs/chart_data/A03_3_brent.csv",
+      "bytes": 18622,
+      "sha256": "bcf26d1106c7daf81219d2708dfad9f12f1a5c86d534c38e8c288b585c7e7fe9"
+    },
+    {
+      "path": "outputs/chart_data/A03_3_net_price.csv",
+      "bytes": 36880,
+      "sha256": "94a50fd03d4450a0ff890cd8241ab33ac8450b65891467719467269493272aa5"
+    },
+    {
+      "path": "outputs/chart_data/A03_3_opec.csv",
+      "bytes": 8323,
+      "sha256": "d960ec7ed43d1bde301e7368cc608e97eb89633125be008d5d86de27462f29a0"
+    },
+    {
+      "path": "outputs/chart_data/A03_3_sanctions.csv",
+      "bytes": 18528,
+      "sha256": "e50dc64b955e40f25c15ccedd03b64070c58872c11c77e370a045737b7bb9187"
+    },
+    {
+      "path": "outputs/coefficients.csv",
+      "bytes": 8489,
+      "sha256": "05b10ed43475ecab685734dbce758fe9f26da60a104169cef2a173bba0844d7d"
+    },
+    {
+      "path": "outputs/diagnostics.csv",
+      "bytes": 1268,
+      "sha256": "cd6f8c271790843716db24b3df77111aeab59b42f2961ea0d3d6b549fdae812b"
+    },
+    {
+      "path": "outputs/monthly_event_panel.csv",
+      "bytes": 34795,
+      "sha256": "dace51ef23e9a6cf622e836ed580e43f5c328e5fc4fa95723fd7602091973c82"
+    },
+    {
+      "path": "outputs/monthly_event_panel.parquet",
+      "bytes": 19700,
+      "sha256": "4e3e79e751c506ef9bf2ef482ef5c59bb4e34112bbd83fc94af05fa231c3036d"
+    },
+    {
+      "path": "outputs/qa.json",
+      "bytes": 364,
+      "sha256": "6ccb9e67297061899182f57cdfb062376710996fbeee9ad9a3f7ac1b55985350"
+    },
+    {
+      "path": "outputs/skipped_models.csv",
+      "bytes": 8,
+      "sha256": "36f24cf8664d184d32bf5bd5355a82d5387010837a815869327cd57e8992f571"
+    }
+  ]
+}

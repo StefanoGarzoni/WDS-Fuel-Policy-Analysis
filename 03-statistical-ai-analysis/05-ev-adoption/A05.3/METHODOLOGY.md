@@ -1,10 +1,7 @@
-# A05.3 — Method
-
-- **Question:** Ecobonus.
-- **Data:** Incentivi, bookings, UNRAE.
-- **Method:** Calendario Ecobonus con apertura, esaurimento e bande ammissibili certificate; event windows mensili rispetto a trend e stagionalità.
-- **QA / limits:** Separare annunci da efficacia, band e round; nessuna imputazione di date; sovrapposizioni e anticipazione.
-- **Phase 2:** ST036, ST030, ST047. [Synthesis](../../../02-literature-review/SYNTHESIS.md).
-- **Deliverables:** incentive_events.csv; event_windows.csv; coefficients.csv. Figures: Timeline, immatricolazioni intorno agli eventi.
-
-Record deviations in local RESULTS or run manifest; update method before accepting results.
+# A05.3 methodology
+- Events (3), fixed from documented dates BEFORE looking at registrations: ECO2020_DL104 (DL 104/2020 art. 74, effective 2020-08-15), ECO2022_DPCM (DPCM 6 Apr 2022, terms apply from 2022-05-16; the DPCM's own effective date is missing in the DB), ECO2024_DPCM (DPCM 20 May 2024, effective 2024-05-25). Candidate dropped for coverage: the 2019 Ecobonus (effective 2019-03-01): only two pre-months exist in the Ember window.
+- Dates kept separate: announced (missing), enacted, effective, public-known, opening of bookings and exhaustion: opening and exhaustion are not in the DB (its booking dataset is a limited snapshot plus two 2024 press releases, not a time series) and come from `inputs/external_booking_dates.csv` with a status and source per date; a blank exhaustion date must be read with its status. The 2020 extra fund had money remaining on 14 December, the 2022 allocation had a year-end surplus and the 2024 allocation ran out on opening day. The law date is not used as opening.
+- t0 = month containing the effective date; mid-month events have partial exposure (fraction of days left: 0.55, 0.52, 0.23). Window -6..+6 (sensitivity -3..+3), baseline = mean of months -6..-1 (fixed in advance), sensitivity: month 0 excluded (post +1..+6), and t0 shifted to the first full month.
+- Outcomes: BEV and PHEV registrations, All registrations, shares (%), and YoY change in share (pp, vs same month of previous year: a seasonal control), YoY % of registrations. Estimate = difference of post and pre means with Welch 95% CI; it ignores autocorrelation and is descriptive [D].
+- Grant table (`grant_scenarios.csv`) takes statutory amounts from `v_incentive_terms` by term_id; "additional" terms are treated as additive; funds allocated or spent are not used.
+- No control group (BEV/PHEV are not a control for each other), no ITS model; confounders: overlapping events, anticipation (waiting for the new decree), supply, 2020 pandemic.

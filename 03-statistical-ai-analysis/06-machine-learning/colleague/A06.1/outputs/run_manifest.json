@@ -1,0 +1,72 @@
+{
+  "analysis_id": "A06.1",
+  "code_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "base_commit": "5ce2bd944d48591949607bb766cabeb0714247a3",
+  "backup_sha256": "c99e4b9c40880527672db86fe2a6bcccbca91ccbc955f7f2717287a3505993d1",
+  "inputs": {
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_monthly.parquet": "486301fe46e8e9e6ee53ff4a2a5cd3d56ec8ab338e07ee936d938ff92c0f58d3",
+    "03-statistical-ai-analysis/colleague-common/outputs/demand_it_monthly.parquet": "a109734426cd4f72a4bd23f6ed86a4a98d4a87583fa7395286307025588fb528",
+    "03-statistical-ai-analysis/colleague-common/outputs/mobility_country_quarterly.parquet": "0321649c3f59e41ee11a979163605a1492104d320d59b54ee780c4749ebb5a00"
+  },
+  "period": "2019-01..2025-12 (train/val 2020-2023, test 2024-2025)",
+  "definitions": "target: m/m change of BEV share (pp) / m/m log change of consumption (%); features lag>=1; fit preprocessing on train only",
+  "n_input_rows": 504,
+  "n_output_rows": 24,
+  "seed": 42,
+  "package_versions": {
+    "python": "3.11.9",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.1",
+    "matplotlib": "3.11.2"
+  },
+  "runtime_seconds": 6.29,
+  "output_sha256": {
+    "feature_groups.csv": "dd40bbbd95787721b63fad4b6c34f5a6d229a4c67f55ff116590d81b7a9cc2c6",
+    "fold_metrics.csv": "40ee88958ef222cd2eceb7772709330f8b85fc6d7acdfe60b1ba8fdeaa9ef5a9",
+    "metrics.csv": "71d42c4a5ea85f7a824f1f8af389bbd61a9e2fcc820120d0e289c0e155b7840c",
+    "ml_features_bev_share_panel.parquet": "e15b7a29b89d748825b066bb10e8bbabec530d30d556bcae10e24f8e72f8046b",
+    "ml_features_demand_diesel.parquet": "d1675ad3ec1b55f2e0c13986e936c8c2c54190ae9b57fea07a2d061d0365c762",
+    "ml_features_demand_petrol.parquet": "335f10a90efca053fd575df98befb7e6dc738e7dbe55d4cda175f12f6b1eefaf",
+    "model_configs.csv": "fe4ee821cbe2e8ffab308eb0c151e3eec37cb9cf8bb717cdc1fcc3fda6e325d6",
+    "predictions.csv": "19503157c32ee0b6f37ff19ddf1393d9e4cb1f665fec75babbfdd45473ab9d84",
+    "qa.json": "0e7af4b4356526691804033d6fdeca01e822b9d652a12318f4daf09c83f4225f",
+    "split_manifest.csv": "33a6aa0697d5564a52fd26e4f82bba9df4d1de5d6a5faaeea28f9b782492dedf",
+    "chart_data/A06.1_fig01_test_metrics.csv": "c65a6ca9e31ef3864e01cdb92a1bc0b20d4ef5af38c850e8bb978f098db37f8c",
+    "chart_data/A06.1_fig02_observed_vs_pred_bev_share_panel.csv": "3815f5ecfd013612a835ab5b2c29aee00db121005b28cd12027c394c7adb447d",
+    "chart_data/A06.1_fig02_observed_vs_pred_demand_diesel.csv": "5c12699985279805f3e6fb865702524e0c204d36bb11320ee2c85ad62c760b3e",
+    "chart_data/A06.1_fig02_observed_vs_pred_demand_petrol.csv": "d08429247c8c78276772d1cdbd65c6d5b8199c12b9f9c81caf484a1968e95cb6",
+    "chart_data/A06.1_fig03_residuals.csv": "df1528d5662fc940fbc5c371dfc2f6918b064d1ec04d1998a7bf8aa52a37c8fa",
+    "chart_data/A06.1_fig04_error_by_country.csv": "63f9d64b13aa67fbcbccf181ccb495974f7ea1441b9b458d0cc2dac2c5292b66",
+    "skill_intervals.csv": "d099e3573a7e5cb1eb8fe8b26b3a3fcd54a355fdfcf01687ca693ab5a974a00e"
+  },
+  "best_configs": {
+    "bev_share_panel": {
+      "ridge": "ridge_a1000",
+      "hgb": "hgb_6"
+    },
+    "demand_petrol": {
+      "ridge": "ridge_a100",
+      "hgb": "hgb_3"
+    },
+    "demand_diesel": {
+      "ridge": "ridge_a1000",
+      "hgb": "hgb_2"
+    }
+  },
+  "post_run_review": {
+    "source_commit": "bd29cef0329f2227d6a386600a78f4734e06b27e",
+    "original_qa_sha256": "5520236f63f5ae2a85d49010166288da886526c1d93f8b4af0882da3ca84ceb7",
+    "changes": "SHAP reference corrected to A06.2. Added paired intervals using the archived main and extension predictions. No refit.",
+    "interval_script": "scripts/skill_intervals.py",
+    "bootstrap": {
+      "replications": 5000,
+      "block_months": 3,
+      "seed": 42,
+      "coverage": 0.95
+    }
+  }
+}

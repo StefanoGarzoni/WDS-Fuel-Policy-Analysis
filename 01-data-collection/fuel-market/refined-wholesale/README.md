@@ -2,7 +2,7 @@
 
 [Project](../../../README.md) → [Phase 01](../../README.md) → [Category 1](../README.md)
 
-**S09 · Analysis Ready (2026-11-26): 8,213 original source cells.** [Certificate](CERTIFICATION.md) · [Discrepancies](DISCREPANCIES.md). Source ID: `FUEL_MARKET__REFINED_WHOLESALE`.
+**S09 · Analysis Ready: 8,213 original source cells.** [Certificate](CERTIFICATION.md) · [Discrepancies](DISCREPANCIES.md). Source ID: `FUEL_MARKET__REFINED_WHOLESALE`.
 
 ## Source and purpose
 
@@ -44,7 +44,7 @@ FIGISC 2025 report cover says 1998–2025 but actual table starts in 1997. The b
 
 Load base and recovery once each. The recovery workspace's intermediate exports are evidence/runner inputs, not additional facts. Unified series view returns NULL agreed value for conflicting comparable observations.
 
-## Normalization review — 2026-11-25
+## Normalization review
 
 Base original scope: [source audit](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20261124.md), [original manifest](../refined-wholesale/processed/source_manifest.json), [QA](../refined-wholesale/processed/extraction_qa.json), [base SQL proof](../refined-wholesale/processed/sql_integration_evidence.json). Printed source cells only; unlabeled or ambiguous chart points are excluded, not estimated.
 
@@ -52,10 +52,10 @@ Base original scope: [source audit](../refined-wholesale/SOURCE_HANDOFF_AUDIT_20
 
 [Base extractor](../refined-wholesale/extract_cif.py) · [tests](../refined-wholesale/test_cif_pipeline.py) · [recovery extraction, routing and QA](../gap-recovery/README.md).
 
-### Owner-side final execution (no hosted Actions)
+### Local validation (no hosted Actions)
 
 [Base SQL runner](../refined-wholesale/run_cif_sql_local.py) and [combined SQL runner](../gap-recovery/run_gap_sql_local.py) were executed successfully. See [combined proof](../gap-recovery/recovery_20261125/sql_integration_evidence.json) and [independent review](../gap-recovery/recovery_20261125/s09_review.json). No new hosted Actions required.
 
-## Source acquisition audit — 2026-11-24
+## Source acquisition audit
 
 [Base handoff](SOURCE_HANDOFF_AUDIT_20261124.md) records the original acquisition; [historical recovery search](../gap-recovery/HISTORICAL_GAP_RECOVERY_20261125.md) and [completion audit](../gap-recovery/EXTRACTION_COMPLETION_20261126.md) record the later expansion. [Previous detailed documentation](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/blob/06ed63609abdd705f6b49390b2ffd18dbede77ae/01-data-collection/fuel-market/refined-wholesale/README.md) (historical states; not current status).

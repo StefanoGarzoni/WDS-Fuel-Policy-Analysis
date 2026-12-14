@@ -12,9 +12,9 @@
 | [ISTAT historical series](https://seriestoriche.istat.it/) | [ISTAT historical compendium, table 14.4 p.276](https://www.istat.it/it/files/2011/03/sommariostatistichestoriche1926-1985_pp201-300.pdf) located, annual tax-paid stock through 1984; PDF acquired (separate tax-paid definition) |
 | [ACI transparency metadata](https://trasparenza.aci.it/media/vco/file_archive/altri_contenuti/autoritratto.pdf) | Acquired: CC BY 3.0 for Autoritratto and Annuario; verify applicability separately to historical and third-party material |
 
-[recover_aci_historical.py](recover_aci_historical.py) requests the exact historical workbook, catalogue and rights PDF, plus separately identified xlrd 2.0.2 wheel (pinned official PyPI SHA-256) for offline reviewer use. No dependency installation on owner PC. Owner execution PASS, 4/4 files verified. Historical extraction is a verified intermediate result, not SQL-certified. Earlier national fuel detail, territorial detail, and date completeness remain to profile. No additional dataset count.
+[recover_aci_historical.py](recover_aci_historical.py) requests the exact historical workbook, catalogue and rights PDF, plus separately identified xlrd 2.0.2 wheel (pinned official PyPI SHA-256) for offline reviewer use. No dependency installation on owner PC. Local execution PASS, 4/4 files verified. Historical extraction is a verified intermediate result, not SQL-certified. Earlier national fuel detail, territorial detail, and date completeness remain to profile. No additional dataset count.
 
-## Remaining identified historical sources (2026-11-27)
+## Remaining identified historical sources
 
 Primary historical ACI workbook lacks 1970, 1972, 1973, 1974, 1976, 1977; annual national totals continuous 1978–2025 via overlapping owner matrices (not a claim of identical geography throughout). Acquired 2004 DOC methodological note, table 3, identifies detailed fuel counts 1995–2004. Regional Annuario count tables include 1990, 1995, 2000, 2003 and 2005 onward. Earlier detailed primary fleet fuel observations still incomplete. [MIT CNIT 2004 table II.1.2](https://www.mit.gov.it/nfsmitgov/files/media/pubblicazioni/2018-08/CNIT___Conto_nazionale_Infrastrutture_e_Anno_2004_intero.pdf) corroborates national totals but fuel distributions differ between vintages. ISTAT tax-paid counts are distinct from modern PRA stock; maintain separate provenance and methodology. Direct binary download fails DNS in reviewer environment; web text visible, screenshot retrieval failed. [recover_aci_early_comparison.py](recover_aci_early_comparison.py) is a targeted acquisition helper (executed; ISTAT PASS, MIT TLS failure). No imputation or assertion that the six PRA gaps are solved.
 
@@ -28,7 +28,7 @@ The 2004 DOC and 2006 PDF table 3 are now transcribed (140 source positions, 199
 
 **S09 closure:** [certificate](../CERTIFICATION.md) covers the defined stock subset only. Earlier PRA gaps and omitted complementary tables remain open as documented, not imputed. Keep the three original ZIPs (exact filenames and SHA-256 in [manifest](../processed/sql_candidate_manifest.json)) in durable project storage and retain the verified normalized exports separately. No additional dataset count.
 
-## Post-S09 bounded continuation — 2026-12-02
+## Post-S09 bounded continuation
 
 [Review and consolidated owner acquisition](POST_S09_REVIEW_20261202.md). Reuse archived annual radiazioni and Annuario chapter 4, acquire selected Auto-Trend reports. Six early gaps remain, no imputation. Direct owner core audit and actual source inspection pending; no S09 increment.
 

@@ -1,0 +1,9 @@
+# Local CPU setup
+
+Python 3.11 x64, Windows, i9-10850K (10 physical cores/20 logical), 32 GB RAM. Use separate virtualenvs under LOCALAPPDATA/WDS; CPU PyTorch pinned 2.8.0, model-specific package pinned as registry, NumPy/pandas pinned as Phase 4. Install from official PyTorch CPU wheel index and PyPI; run pip check. No modification of venv-phase3-market, no Docker/SQL. Allow at least 20 GB free for three environments and cache (planning estimate; actual measured separately).
+
+`python scripts/run_foundation.py --model <timesfm25|timesfm30|chronos2> --stage prepare --cache <external cache> --out <new external dir>` resolves approved checkpoint revision, downloads only config/card/license/safetensors, hashes weights and runs CPU smoke. `--stage benchmark --s01 <accepted ZIP> --receipt <prepare receipt.json> --cache ... --out ...` verifies local snapshot, switches offline, runs exact common-date univariate inference, outputs ZIP with manifest. Use eight Torch intraop threads, one interop thread; batch modest, no compile for TimesFM2.5. Package locks stored in receipts. Each model run independent so a failed environment does not invalidate others. All three CPU setups and univariate runs verified on fixed desktop. Keep existing environments/cache; preserve exact pins. S03 APIs still need dedicated local smoke. 
+
+## S03
+
+Run `scripts/run_multivariate.ps1 -Base <WDS> -Downloads <Downloads> -Model all` after exact S01/S02 archive import. Existing environments and weights reused. TimesFM2.5 adds pinned jax/jaxlib 0.4.38, scipy 1.15.3, sklearn 1.6.1 under original constraints; no neural model reinstallation. Native Chronos2 and TimesFM3 run independently. All models rehash snapshot against receipt, verify original package freeze, perform real-context joint/full smoke, then run offline. Windows XReg/JAX API still requires actual local validation. S03 inputs: existing P4-S01 and P3-S06 evidence ZIPs and six accepted foundation ZIPs. No SQL.

@@ -1,0 +1,4 @@
+source,frequency,country,fuel,series_id,model,n_test,n_train,full_mae_log_pp,feature_group,mean_abs_shap_log_pp,mean_signed_shap_log_pp,background_rows,efficiency_max_error,chart_value_unit
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,fx,0.12635374230808888,-0.003393312872972052,32,1.3877787807814457e-17,100 × mean absolute contribution
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,oil_usd,0.8508877077283822,0.07344779682006193,32,1.3877787807814457e-17,100 × mean absolute contribution
+Oil Bulletin,week,IT,petrol,IT_week_petrol,gradient_boosting,98,288,1.637938902241973,price_dynamics,0.8016189876009661,0.281676617330615,32,1.3877787807814457e-17,100 × mean absolute contribution

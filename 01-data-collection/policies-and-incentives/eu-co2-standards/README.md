@@ -2,9 +2,9 @@
 
 [Project](../../../README.md) · [Phase 01](../../README.md) · [Fiscal Policies & Incentives](../README.md) · **eu-co2-standards**
 
-**Status: S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `eu-co2-standards-S09-v1` (2026-12-02): 23 legal events and 27 fleet-target rows from the Official Journal texts of Regulations (EC) No 443/2009, (EU) No 510/2011, (EU) 2019/631 and every act Cellar records as amending them. Limits are listed in the certificate and in [DISCREPANCIES.md](DISCREPANCIES.md).
+**Status: S09 · Analysis Ready for a defined subset** — [certificate](CERTIFICATION.md) `eu-co2-standards-S09-v1`: 23 legal events and 27 fleet-target rows from the Official Journal texts of Regulations (EC) No 443/2009, (EU) No 510/2011, (EU) 2019/631 and every act Cellar records as amending them. Limits are listed in the certificate and in [DISCREPANCIES.md](DISCREPANCIES.md).
 
-**Post-S09 reviewed (P01-P07, 2026-12-03):** additive certificate [`eu-co2-standards-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md), companion source `POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY`: 10 events and 28 targets (absolute 2025/2030 EU fleet-wide targets of Implementing Decision 2023/1623, 1999-2000 ACEA/KAMA/JAMA recommendations, super-credits) and 4 Commission-proposal `announced_date` resolutions not applied to v1 rows. Workspace: [gap-recovery/](gap-recovery/README.md).
+**Post-S09 reviewed (P01-P07):** additive certificate [`eu-co2-standards-GR1`](gap-recovery/CERTIFICATION_GAP_RECOVERY.md), companion source `POLICIES_AND_INCENTIVES__EU_CO2_STANDARDS_GAP_RECOVERY`: 10 events and 28 targets (absolute 2025/2030 EU fleet-wide targets of Implementing Decision 2023/1623, 1999-2000 ACEA/KAMA/JAMA recommendations, super-credits) and 4 Commission-proposal `announced_date` resolutions not applied to v1 rows. Workspace: [gap-recovery/](gap-recovery/README.md).
 
 ## Source and purpose
 
@@ -14,7 +14,7 @@
 
 ## Requirements (S01)
 
-**Status: requirements derived from the project question, as accepted by the dataset owner for the other datasets of this category on 2026-12-02.** They are requirements, not claims about acquired data.
+These requirements describe the research scope. See the certificate for actual coverage.
 
 1. **RQ1 — Chronology:** which EU fleet-wide CO2 targets for new cars and vans were adopted, published, entered into force and replaced, and when?
 2. **RQ2 — Stringency:** what target level (g CO2/km, or % reduction of the 2021 target), zero- and low-emission benchmark and excess-emissions premium applied to each vehicle category and target year?
@@ -74,7 +74,7 @@
 | SQL destination | `wds.policy_events` (049) + `wds.fleet_co2_targets` (061) — **DDL defined** |
 | Natural record key | source, regulation (`act_code`), provision, vehicle category, metric, period (first target year), setting event |
 | Source lineage | every row carries `source_id` and the SHA-256 of the OJ text it was cut from; events also carry the date-evidence snapshot |
-| Database state | Executed only in a disposable SQL Server 2022 container on 2026-12-02 ([log](processed/S07_S08_SQL_RUN.log)); **no persistent deployment** |
+| Database state | Executed only in a disposable SQL Server 2022 container ([log](processed/S07_S08_SQL_RUN.log)); **no persistent deployment** |
 
 ## Integration
 

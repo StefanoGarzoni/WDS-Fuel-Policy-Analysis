@@ -1,4 +1,4 @@
-# charging-grants post-S09 recovery (P01-P07, 2026-12-03)
+# charging-grants post-S09 recovery (P01-P07)
 
 [charging-grants](../README.md) · [S09 v2 certificate](../CERTIFICATION.md) · [discrepancies](../DISCREPANCIES.md) · [protocol](../../../POST_S09_RECOVERY.md)
 
@@ -8,9 +8,9 @@ Additive workspace for the post-S09 gates. **Nothing certified in S09 v2 is chan
 
 [P01_BASELINE_20261203.json](P01_BASELINE_20261203.json) (first freeze, unchanged) and [P01_BASELINE_20261203_r2.json](P01_BASELINE_20261203_r2.json) (completed: semantic repeats, zeros, conflicting vintages, independent arithmetic, ledger status, a quantified gap for every open issue), both from [build_p01_baseline.py](build_p01_baseline.py) at HEAD `47b0372`. Findings are summarized in [DISCREPANCIES.md](../DISCREPANCIES.md).
 
-## P02 — bounded search of the exact gaps (2026-12-03)
+## P02 — bounded search of the exact gaps
 
-Web searches and page reads on 2026-12-03; nothing was downloaded into `raw/` in P02. Every finding below is from an official source unless marked secondary; a secondary source is never used for a value.
+Web searches and page reads; nothing was downloaded into `raw/` in P02. Every finding below is from an official source unless marked secondary; a secondary source is never used for a value.
 
 | Gap | Searched (official paths first) | Finding | Disposition |
 | --- | --- | --- | --- |
@@ -30,17 +30,17 @@ Web searches and page reads on 2026-12-03; nothing was downloaded into `raw/` in
 | --- | --- | --- |
 | PNIRE regional programme amounts (CG-016) | Regional grant intensity 2018 (RQ2/RQ3), regional join key | **Include** (existing raw) |
 | DM Ambiente 22 dicembre 2000 (CG-019) | Earliest national charging grant found (RQ1/RQ2) | **Include**: event, program, art. 4(4) term. Funding in lire (68,000 million, area c 28,000 million) is **not normalized**: `wds.incentive_funding` stores EUR only and the charging share of each area is not stated |
-| ARERA ARG/elt 242/10 pilot tariff incentives (2011-) | National incentive for public charging, but tariff-financed and regulator-set | **Defer: owner decision** whether S01 "grants" covers regulatory tariff incentives |
+| ARERA ARG/elt 242/10 pilot tariff incentives (2011-) | National incentive for public charging, but tariff-financed and regulator-set | **Defer: scope decision** whether S01 "grants" covers regulatory tariff incentives |
 | Concession and ranking beneficiary lists (CG-011) | Beneficiary grain, personal data | **Exclude** (unchanged decision) |
 | Application counts in MIMIT press releases | Utilization, not grant terms | **Exclude**: belongs to utilization data (`wds.incentive_utilization`) |
 | Regional/municipal charger grants | — | **Exclude** (S01) |
 | MASE consultation page, GSE operating guide | Context, no new values | **Exclude** |
 
-## P04 — acquisition (2026-12-03)
+## P04 — acquisition
 
 One batch with `../acquire_charging_grants.py`: snapshot `raw/20261203T155143Z/` (9 files, 0 failed), manifest [SNAPSHOT_MANIFEST_20261203T155143Z.csv](../raw/SNAPSHOT_MANIFEST_20261203T155143Z.csv) (SHA-256 `4cebb68e…`, every file re-hashed equal). Refs used below: `E000` GU SG 80/2001 (DM Ambiente 22 dicembre 2000), `E001` GU SG 151/2016 (DPCM 18 aprile 2016), `E002` GU SG 36/2023 (DM 10 and 11 of 12 gennaio 2023), `E003` GU SG 101/2024 (DM 109 and 110 of 18 marzo 2024), `E004`-`E008` MIMIT press releases of 7 Nov 2023, 14 Feb 2024, 2 Jul 2024, 18 Apr 2025 and 15 Sep 2026. Official Gazzetta Ufficiale PDFs and MIMIT pages; no access restriction was bypassed.
 
-## P05 — additive normalization (2026-12-03)
+## P05 — additive normalization
 
 `python gap-recovery/build_gap_recovery.py` (from the dataset folder) writes, deterministically and without network or SQL:
 
@@ -53,7 +53,7 @@ One batch with `../acquire_charging_grants.py`: snapshot `raw/20261203T155143Z/`
 
 A separate source ID is used because the v2 loader and S08 script assert exact row counts for their own ID (as in the [ev-incentives worked example](../../ev-incentives/gap-recovery/README.md)). The resolutions are **not applied to the v2 rows in SQL**: the v2 files stay certified, and the resolved values are a documented condition of use. Amounts are kept as printed (CG-021); DM 2000 funding in lire is not loaded (CG-022). [test_gap_recovery.py](test_gap_recovery.py): 16/16 checks ([report](processed/S05_GAP_RECOVERY_QA_REPORT.json)), including v2 fingerprints unchanged, deterministic rebuild, every quote in its raw text, exact-key corrections and a mutation check (an edited amount fails the rebuild check).
 
-## P06 — cumulative SQL gate (2026-12-03)
+## P06 — cumulative SQL gate
 
 [run_sql_validation_gap_recovery.sh](run_sql_validation_gap_recovery.sh) in a disposable SQL Server 2022 container (RTM-CU28, 16.0.4325.4; random password in the container environment only; no published port; removed on exit): schema 001, 048-051, 059 and the v2 loader twice; additive loader twice; [validate_gap_recovery.sql](validate_gap_recovery.sql); v2 loader rerun; ev-incentives loader; v2 S08; additive checks again; ev-incentives source-filtered S08; one negative check (altered additive amount rejected). Exit 0, [log](processed/P06_SQL_RUN.log). Measured interaction (CG-024): the unfiltered ev-incentives check `known_before_first_publication` (2018-12-30) would count 1 charging-grants v2 row and 1 additive row, because the views are not filtered by source.
 

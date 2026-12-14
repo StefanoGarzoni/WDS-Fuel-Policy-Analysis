@@ -1,0 +1,28 @@
+{
+  "status": "PARTIAL_REUSABLE_EXTRACTS",
+  "archive_sha256": "e73dda61c9b6448336d0b3161250317744e4a673c1824a265d2595beee0af1c5",
+  "commit": "a1a257724eaa40aa500e3f2f0266498dca97136d",
+  "zip_crc_pass": true,
+  "entries": 8,
+  "reader_pass": true,
+  "daily_rows": 1088,
+  "province_monthly_rows": 3888,
+  "calendar_2025_missing": [
+    "2025-01-11"
+  ],
+  "calendar_2026_missing": [
+    "2026-09-05"
+  ],
+  "date_dictionary_values_2026": 272,
+  "month_dictionary_values_2026": 9,
+  "review_method": "Parquet compact-Thrift metadata and Snappy date dictionaries decoded; full Parquet frames not decoded in reviewer environment. R3 verifies all rows and exact moments by month/fuel/mode on fixed PC.",
+  "common_month_days": 271,
+  "common_complete_iso_weeks": 36,
+  "excluded_iso_weeks": [
+    2,
+    36
+  ],
+  "seconds": 46.025,
+  "research_tables_modified": false,
+  "root_cause": "Overstrict calendar assertion; source gap cause not established"
+}

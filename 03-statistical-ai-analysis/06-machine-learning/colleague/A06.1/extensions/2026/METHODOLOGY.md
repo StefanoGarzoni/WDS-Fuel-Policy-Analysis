@@ -1,0 +1,2 @@
+# A06.1 2026 extension - methodology
+Separate evaluation of the same frozen models (selected on the 2022/2023 validation folds, fitted on <=2023) on Jan-Oct 2026. The script asserts that the selected configurations are identical to the main run (2026 never enters selection or fitting). Demand 2026 uses the preliminary series; the Jan 2026 change (definitive -> preliminary) is excluded (n = 9 per fuel). BEV: 4 countries x 10 months = 40 rows; EAFO charging features for 2026Q2 onward are missing (flagged source) and imputed by Ridge / handled natively by HistGB.
