@@ -1,5 +1,15 @@
 # Phase 6 — Reporting and presentation
 
+## Technical reports
+
+[Download the English technical report (PDF)](WDS_Technical_Report_EN.pdf)
+
+[Download the Italian technical report (PDF)](WDS_Technical_Report_IT.pdf)
+
+Both versions contain the same eight-page technical report, including the bibliography, with the Politecnico di Milano logo on the first page. They cover the research questions, data sources and engineering, methodology, statistical results, forecasting benchmarks, evaluation, reproducibility and limitations. The reports explain the reduction from an estimated original volume exceeding 600 million records to approximately 43 million analytical records to make the analyses feasible on the available hardware.
+
+## Presentation decks
+
 [Download the Italian PowerPoint](WDS-IT.pptx) · [Download the English PowerPoint](WDS-EN.pptx)
 
 Both decks contain the same ten slides, six editable charts and speaker notes. The talk follows three questions from the cost of a 50-litre tank to the decision to buy an electric car and the accuracy of fuel price forecasts. The final three slides answer those questions in order.
