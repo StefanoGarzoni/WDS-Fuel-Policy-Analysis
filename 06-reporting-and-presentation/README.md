@@ -12,7 +12,7 @@ Both versions contain the same eight-page technical report, including the biblio
 
 [Download the Italian PowerPoint](WDS-IT.pptx) · [Download the English PowerPoint](WDS-EN.pptx)
 
-Both decks contain the same ten slides, six editable charts and speaker notes. The talk follows three questions from the cost of a 50-litre tank to the decision to buy an electric car and the accuracy of fuel price forecasts. The final three slides answer those questions in order.
+Both decks contain the same eleven slides (the last one is a thank-you slide), six editable charts and speaker notes. The talk follows three questions from the cost of a 50-litre tank to the decision to buy an electric car and the accuracy of fuel price forecasts. The final three slides answer those questions in order.
 
 ## How to present in five minutes
 
