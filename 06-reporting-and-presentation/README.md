@@ -8,6 +8,12 @@
 
 Both versions contain the same eight-page technical report, including the bibliography, with the Politecnico di Milano logo on the first page. They cover the research questions, data sources and engineering, methodology, statistical results, forecasting benchmarks, evaluation, reproducibility and limitations. The reports explain the reduction from an estimated original volume exceeding 600 million records to approximately 43 million analytical records to make the analyses feasible on the available hardware.
 
+## AI-use documentation
+
+[Download the AI-use document (PDF)](AI-use_document.pdf)
+
+This document accompanies the final project submission and records the use of AI in the project.
+
 ## Presentation decks
 
 [Download the Italian PowerPoint](WDS-IT.pptx) · [Download the English PowerPoint](WDS-EN.pptx)

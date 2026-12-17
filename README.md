@@ -25,7 +25,7 @@ How closely do pump prices track crude oil? Do fuel taxes and prices help explai
 | [4 · Forecasts](04-time-series-forecasting/README.md) | Time-ordered benchmarks, uncertainty and conditional scenarios. |
 | [4.5 · Pretrained models](04.5-foundation-model-forecasting/README.md) | TimesFM 2.5, TimesFM 3.0 and Chronos-2 on the same evaluation dates. |
 | [5 · Research website](05-agentic-dashboard/README.md) | Bilingual static guide and interactive charts. |
-| [6 · Reporting](06-reporting-and-presentation/README.md) | Five-minute presentation in Italian and English, speaker notes and chart selection guide. |
+| [6 · Reporting](06-reporting-and-presentation/README.md) | Technical reports and five-minute presentations in Italian and English, speaker notes, chart selection guide and [AI-use documentation (PDF)](06-reporting-and-presentation/AI-use_document.pdf). |
 
 ## Reproduce the study
 
