@@ -72,3 +72,9 @@ python 01-data-collection/fuel-market/mase-weekly-prices/load_weekly_sqlserver.p
 ```
 
 To download the latest official snapshot explicitly: `prepare_weekly.py --fetch`. Acquisition is separate from replaying the archived, immutable 2026-11-21 snapshot.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows preserve MASE weekly source acquisition and SQL integration validation.
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

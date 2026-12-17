@@ -37,7 +37,7 @@ The original price snapshots do **not** contain province, coordinates or brand. 
 | [`normalize_station_quarter.py`](normalize_station_quarter.py) | Streaming daily CSV → deterministic compressed source-labelled subset and QA report |
 | [`test_probe_archive.py`](test_probe_archive.py) / [`test_normalize_station_quarter.py`](test_normalize_station_quarter.py) | No-network regression tests based on explicitly synthetic fixtures |
 | [`test_station_schema_sqlserver.py`](test_station_schema_sqlserver.py) | Disposable SQL Server schema/constraint test using **synthetic** station data only |
-| [`mimit-station-sql-contract.yml`](../../../.github/workflows/mimit-station-sql-contract.yml) | CI execution of the proposed schema; **not** a production import or S07 data integration |
+| [`mimit-station-sql-contract.yml`](workflows/mimit-station-sql-contract.yml) | CI execution of the proposed schema; **not** a production import or S07 data integration |
 | [`DISCREPANCIES.md`](DISCREPANCIES.md) | Source-access verification and quality-assessment decisions |
 | [Shared station-price SQL design](../../database/schema/007_station_fuel_prices.sql) | Proposed `wds.station_fuel_prices` table; also reusable by the current-price dataset |
 | [ER registry](../../database/ER.md) | Status, keys, relationships and deployment evidence |
@@ -111,7 +111,7 @@ The real **2020-Q2 registry** also duplicates a TAR member for May 7, with one m
 
 ## S04 — Core research-window source profile: 2019–2025
 
-[Full original-source study QA](../mimit-station-registry/processed/2019_2025_research_window_source_QA.json) · [Automatic replay of all seven annual reports](../../../.github/workflows/mimit-research-window-s04.yml) · [28 quarterly original-source inspections](../mimit-station-registry/processed/)
+[Full original-source study QA](../mimit-station-registry/processed/2019_2025_research_window_source_QA.json) · [Archived annual-report replay workflow](../mimit-station-registry/workflows/mimit-research-window-s04.yml) · [28 quarterly original-source inspections](../mimit-station-registry/processed/)
 
 | Original 2019–2025 evidence | Verified |
 | --- | ---: |
@@ -155,7 +155,7 @@ python 01-data-collection/fuel-market/mimit-station-prices/probe_archive.py --ar
 python 01-data-collection/fuel-market/mimit-station-prices/normalize_station_quarter.py --archive <path-to-original-2019Q1.tar.gz> --output <normalized.csv.gz> --report <validation.json>
 ```
 
-The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes offline tests; its live ministerial-index request also timed out from GitHub Actions ([index diagnostic](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303596)), while the catalog URLs were independently inspected on the official web page. The historical archive host timed out in the [initial direct download](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). A [separate SQL contract workflow](../../../.github/workflows/mimit-station-sql-contract.yml) **passed** on SQL Server 2022 ([run #44908303611](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611)) using **two synthetic test records only**, including source/snapshot foreign keys, primary key, decimal values and repeatable DDL. Source acquisition and historical-price SQL integration remain separate, evidence-gated steps.
+The [automated probe](workflows/mimit-station-probe.yml) passes offline tests; its live ministerial-index request also timed out from GitHub Actions ([index diagnostic](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303596)), while the catalog URLs were independently inspected on the official web page. The historical archive host timed out in the [initial direct download](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44906955340). A [separate SQL contract workflow](workflows/mimit-station-sql-contract.yml) **passed** on SQL Server 2022 ([run #44908303611](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44908303611)) using **two synthetic test records only**, including source/snapshot foreign keys, primary key, decimal values and repeatable DDL. Source acquisition and historical-price SQL integration remain separate, evidence-gated steps.
 
 **External comparison, not a source substitution:** [Palumbo (2023), Italian Automotive Fuel Prices](https://data.mendeley.com/datasets/7sx5knn6y8/1) reprocesses MIMIT historical observations for 2018–2023. It may support secondary reconciliation after original acquisition, but changes station identifiers/attributes and does not cover the complete 2019–2025 research period. Never register it as an original MIMIT quarter.
 
@@ -164,3 +164,9 @@ The [automated probe](../../../.github/workflows/mimit-station-probe.yml) passes
 385,935,154 canonical original price facts in 47 source quarters (2015 Q1–2026 Q3); 42 historical successful GitHub SQL jobs and five owner-executed local SQL Server 2022 Developer tests, 196 source-anchored quarantined observations and three identical original duplicates. No permanent WDS database deployment or full-history SQL join is claimed.
 
 The [local execution handoff](LOCAL_SQL_S09_HANDOFF.md) was run with Actions disabled. [Recheck the archived original evidence](verify_offline_s09_handoff.py) using Python; `--check-github` independently checks historical job metadata while available. Normalized full exports are reproducible from the immutable source TARs; they are not all retained as large CSVs in Git. Only the source labels Benzina/Gasolio have the documented canonical mapping; unmapped labels remain exact with NULL family/unit. See [CERTIFICATION.md](CERTIFICATION.md) for evidence and limitations.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows preserve historical station-price acquisition and profiling, duplicate/timestamp forensics, normalization, aggregation, SQL contract and proof checks, and S09 certification/publication. Cross-source audits controlled by the station-registry scripts are archived in the [registry workflows](../mimit-station-registry/workflows/).
+
+The definitions are retained alongside their authoritative data or schema for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

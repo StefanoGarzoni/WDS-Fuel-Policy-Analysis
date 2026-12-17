@@ -57,3 +57,9 @@ The certified SQL execution was in an **ephemeral container** and does not asser
 ### Frozen-vintage replay correction
 
 The known original ZIP SHA-256 binds default replay to its acquisition date 2026-11-22; the final published quote is 2026-11-20. Unknown ZIPs retain wall-clock acquisition freshness checks and explicit `today` overrides remain available. No original, derived or SQL fact changed; all value, duplicate, future-date and freshness guards are retained. The integrated B03A loader pins the same date and original SHA in its frozen adapter.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. The workflow covers full-history ECB exchange-rate acquisition, quality checks and S09 SQL certification.
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

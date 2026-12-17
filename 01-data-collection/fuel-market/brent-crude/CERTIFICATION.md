@@ -42,7 +42,7 @@ The raw source is an original **Excel BIFF8 XLS** workbook, not a reconstructed 
 | **S08** | Exact row-by-row SQL comparison, 475 monthly aggregates, 6,642 same-day ECB matches, **740** MASE monthly matches; idempotent 0-insert repeat and intentional corruption/rollback verified |
 | **S09** | [Successful complete SQL CI run #45061330178](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45061330178); synthetic regression tests, official-source replay, real SQL execution, provenance and all cross-dataset checks passed |
 
-[Machine-readable SQL integration summary](processed/sql_integration_evidence.json) · [CI implementation](../../../.github/workflows/brent-full-history-s09.yml).
+[Machine-readable SQL integration summary](processed/sql_integration_evidence.json) · [CI implementation](workflows/brent-full-history-s09.yml).
 
 ## Restrictions / interpretation
 

@@ -59,3 +59,9 @@ python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py
 ```
 
 Successful S07/S08 verification used an **ephemeral SQL Server 2022 test database** in [CI #45064897959](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/45064897959), not an asserted permanent shared deployment. For new weekly publications acquire another unchanged original version and rerun S03–S09 before updating certification.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows preserve the original source audit and full-history S09 integration and certification for the EU Weekly Oil Bulletin.
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

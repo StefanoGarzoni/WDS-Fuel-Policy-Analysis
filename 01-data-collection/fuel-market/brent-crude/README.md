@@ -70,3 +70,9 @@ python 01-data-collection/fuel-market/brent-crude/load_brent_sqlserver.py --chec
 ```
 
 Source cell values are not corrected or rewritten. All missing/unknown rates remain missing, not invented. **EIA observation dates do not establish exact public release timestamps**, so strict causal forecasting must enforce an evidence-based as-of availability rule. See [S09 certification](CERTIFICATION.md).
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. The workflow covers full-history Brent source acquisition, validation and S09 SQL certification.
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

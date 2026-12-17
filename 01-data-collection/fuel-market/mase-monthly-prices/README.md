@@ -75,7 +75,7 @@ python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserv
 python 01-data-collection/fuel-market/mase-monthly-prices/load_canonical_sqlserver.py --check
 ```
 
-`--apply` installs `wds` DDL, registers the source/snapshot, imports and checks every record in one SQL transaction. Re-running it must insert **0** duplicates; a conflicting row causes rollback. The [GitHub Actions test](../../../.github/workflows/mase-sql-validation.yml) runs these checks in a temporary SQL Server DB. **S09 was verified by [SQL Server integration run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759);** a persistent project instance can be populated with the same loader. Release timestamps are not derived from the JSON; do not treat this historical source as a known-in-advance predictive covariate.
+`--apply` installs `wds` DDL, registers the source/snapshot, imports and checks every record in one SQL transaction. Re-running it must insert **0** duplicates; a conflicting row causes rollback. The [GitHub Actions test](workflows/mase-sql-validation.yml) was used to run these checks in a temporary SQL Server DB. **S09 was verified by [SQL Server integration run #44903306759](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44903306759);** a persistent project instance can be populated with the same loader. Release timestamps are not derived from the JSON; do not treat this historical source as a known-in-advance predictive covariate.
 
 ## Reproduce the processed dataset
 
@@ -85,3 +85,9 @@ python -m unittest discover -s 01-data-collection/fuel-market/mase-monthly-price
 ```
 
 The source has 3,234 records across multiple petroleum products and period types. The normalized petrol/diesel CSV has **740 monthly observations**; the 2019–2025 study extract has **168 observations**. The immutable source is reconciled using the verified [corrections manifest](corrections.json); the issue-level evidence is in [DISCREPANCIES.md](DISCREPANCIES.md).
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. This workflow verifies canonical MASE monthly-price SQL import, provenance, row-level reconciliation, analytical views and idempotency.
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

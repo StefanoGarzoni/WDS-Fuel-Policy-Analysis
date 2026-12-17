@@ -72,3 +72,9 @@ python 01-data-collection/fuel-market/mimit-daily-prices/load_daily_sqlserver.py
 ```
 
 When new daily originals are collected, store both unmodified CSVs in separate date-based `raw/vintages/YYYY-MM-DD/` folders; record original bytes/hash and capture time, replay QA and independently certify each source vintage before adding SQL facts. **Never overwrite the already certified originals**. No missing 2026-10/11 daily records may be reconstructed from this single snapshot.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows preserve official daily source probing, alternative official host diagnostics, uploaded-source forensic audit and S09 certification/publication.
+
+The definitions are retained alongside their authoritative data or schema for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

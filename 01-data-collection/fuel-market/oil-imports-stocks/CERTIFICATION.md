@@ -70,4 +70,4 @@ python 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver
 python 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver.py --check
 ```
 
-**Full evidence:** [source QA](processed/source_quality.json), [SQL evidence](processed/sql_integration_evidence.json), [original data integrity](DISCREPANCIES.md), [workflow](../../../.github/workflows/eurostat-oil-full-history-s09.yml).
+**Full evidence:** [source QA](processed/source_quality.json), [SQL evidence](processed/sql_integration_evidence.json), [original data integrity](DISCREPANCIES.md), [workflow](workflows/eurostat-oil-full-history-s09.yml).

@@ -106,3 +106,9 @@ The price-to-station exact-day match rate across **239,893,681** parseable price
 ## Integration
 
 Station coordinates, brands, motorway locations and stable identifiers for price joins. The integrated analysis joins this source to complementary datasets only through compatible geographical, product and temporal keys. For database transformations and shared conventions, see [Phase 01 data contract](../../README.md).
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows preserve historical station-registry profiling, original-source anomaly triage and recovery, annual and cross-quarter QA, registry SQL integration, price/registry join checks and S09 certification. The workflows that use both historical datasets are kept here when their controlling scripts and QA outputs belong to the registry; the [historical price workflows](../mimit-station-prices/workflows/) remain separate.
+
+The definitions are retained alongside their authoritative data or schema for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

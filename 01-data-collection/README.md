@@ -125,7 +125,7 @@ The private project GitHub repository is the authoritative store for all project
 
 The project's canonical tables use the **`wds` SQL Server schema**. This deliberately isolates them from older `dbo.FuelPrices` / `dbo.Refineries` tables (SQL Server names are often case-insensitive). A physical table or view is not marked deployed until a real SQL execution and data-integrity audit proves it.
 
-For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/README.md) provides a transactional, repeatable `wds.fuel_prices` importer. The [SQL Server validation workflow](../.github/workflows/mase-sql-validation.yml) tests schema creation, source provenance, full-row comparison, analytical view and idempotency in an isolated database. A transient CI environment demonstrates repeatability; it does not certify a persistent shared server.
+For the first dataset, [MASE monthly prices](fuel-market/mase-monthly-prices/README.md) provides a transactional, repeatable `wds.fuel_prices` importer. The [SQL Server validation workflow](fuel-market/mase-monthly-prices/workflows/mase-sql-validation.yml) was used to test schema creation, source provenance, full-row comparison, analytical view and idempotency in an isolated database. A transient CI environment demonstrates repeatability; it does not certify a persistent shared server.
 
 ## Global Database ER & SQL Table Inventory
 
@@ -134,3 +134,7 @@ The continuously maintained [database ER diagram and table registry](database/ER
 ## Post-S09 category gate
 
 The [recovery protocol](POST_S09_RECOVERY.md) covers additional acquisition, scope decisions, schema checks and SQL validation. The [Category 5 closure](events-and-news/gap-recovery/CATEGORY_CLOSE_20261205.md) records the local-only OPEC originals and the resulting replay restriction.
+
+## Archived automation and validation workflows
+
+The 66 original GitHub Actions YAML files have been moved out of the root `.github/workflows/` directory and archived with the data/schema that they validate. The [fuel-market datasets](fuel-market/README.md) own 65 source-specific workflows; the [canonical database](database/README.md#archived-github-actions-workflows) owns the remaining DB02 shared offline contract workflow. Each responsible README explains its local `workflows/` directory. This preserves the historical validation procedures without triggering CI on the final submission. To execute a workflow in GitHub Actions again, first review and restore the required definitions under `.github/workflows/`, including dependent workflows and any still-available pinned inputs. Existing release evidence, historical run links and local validation scripts are retained.

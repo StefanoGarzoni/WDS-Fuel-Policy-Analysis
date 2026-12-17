@@ -83,3 +83,9 @@ python 01-data-collection/fuel-market/refinery-capacity/load_undata_sqlserver.py
 ```
 
 A future UNdata export with revised country-years or 2025 data must be downloaded and preserved as a **new vintage** with independent ZIP/member SHA-256 fingerprints and recertified, not overwritten into the 2026-11-23 source.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows preserve the refinery workbook/source audit, UNdata original acquisition, normalization and S09 certification/publication.
+
+The definitions are retained alongside their authoritative data or schema for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

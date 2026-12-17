@@ -74,3 +74,9 @@ python 01-data-collection/fuel-market/opec-production/load_eia_production_sqlser
 ```
 
 Freeze each revised EIA bulk version under a new original vintage and SHA; compare historical source keys/values exactly and recertify before appending/updating certified source facts. No original file is ever rewritten.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows implement EIA/OPEC production normalization (S06) and final SQL certification and publication (S09).
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.

@@ -8,7 +8,7 @@ This is the living inventory for SQL Server. **Designed** means a DDL file is ve
 
 ## Database namespace and execution evidence
 
-The `wds` namespace deliberately prevents a name collision with the older `dbo.FuelPrices` table on case-insensitive SQL Server installations. The canonical `wds.fuel_prices` DDL, `source_report_date` migration and the monthly/weekly analytical views are versioned. Use the [integration workflow](../../.github/workflows/mase-sql-validation.yml) and the [MASE canonical loader](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to check actual schema creation and per-row values. [Weekly importer](../fuel-market/mase-weekly-prices/load_weekly_sqlserver.py) and [weekly CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) also verify 2,946 combined source-aware records.
+The `wds` namespace deliberately prevents a name collision with the older `dbo.FuelPrices` table on case-insensitive SQL Server installations. The canonical `wds.fuel_prices` DDL, `source_report_date` migration and the monthly/weekly analytical views are versioned. Consult the [archived integration workflow](../fuel-market/mase-monthly-prices/workflows/mase-sql-validation.yml) and the [MASE canonical loader](../fuel-market/mase-monthly-prices/load_canonical_sqlserver.py) to check actual schema creation and per-row values. [Weekly importer](../fuel-market/mase-weekly-prices/load_weekly_sqlserver.py) and [weekly CI](https://github.com/StefanoGarzoni/WDS-Fuel-Policy-Analysis/actions/runs/44904904171) also verify 2,946 combined source-aware records.
 
 ## Source lineage and defined canonical schema
 

@@ -59,4 +59,4 @@
 
 ## Reproduction
 
-From repository root: install `openpyxl==3.1.5`, run `python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py`, then `python -m unittest discover -s 01-data-collection/fuel-market/eu-oil-bulletin -p 'test_*.py' -v`. Next run `python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py` for safe offline replay or `--apply` / `--check` with authorized SQL Server configuration. [Source+database CI workflow](../../../.github/workflows/eu-bulletin-full-history-s09.yml).
+From repository root: install `openpyxl==3.1.5`, run `python 01-data-collection/fuel-market/eu-oil-bulletin/prepare_bulletin.py`, then `python -m unittest discover -s 01-data-collection/fuel-market/eu-oil-bulletin -p 'test_*.py' -v`. Next run `python 01-data-collection/fuel-market/eu-oil-bulletin/load_bulletin_sqlserver.py` for safe offline replay or `--apply` / `--check` with authorized SQL Server configuration. [Source+database CI workflow](workflows/eu-bulletin-full-history-s09.yml).

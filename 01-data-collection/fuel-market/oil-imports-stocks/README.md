@@ -69,3 +69,9 @@ python 01-data-collection/fuel-market/oil-imports-stocks/load_eurostat_sqlserver
 ```
 
 The original TSVs are provided directly through Eurostat. This S09 certification applies specifically to the original-source 2026-11-22 vintage. A new vintage must be stored alongside these originals, compared by exact source key/month/flag, and revalidated; never overwrite already certified historical prices or quantities.
+
+## Archived GitHub Actions workflows
+
+[Workflows (`workflows/`)](workflows/) contains the original YAML automation definitions used during data engineering and validation. These workflows cover Eurostat oil stocks and imports: source probing, normalization, contract tests and full-history S09 SQL certification.
+
+The definitions are retained alongside their authoritative dataset for traceability and reproducibility. They are **archived, not active GitHub Actions**: GitHub only discovers workflow definitions under the repository-root `.github/workflows/` directory. To replay one via Actions, review its original triggers, branch filters, permissions, dependencies and pinned run/artifact IDs, restore the necessary YAML files to that directory, and verify that the historical inputs and required services are still available. Local scripts and versioned evidence remain the primary replay and certification references.
